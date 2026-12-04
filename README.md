@@ -14,9 +14,15 @@ An interactive guide to ships, boats and offshore units.
   - Offshore units: jack-up rig, drill ship, semi-submersible, crane vessel, FPSO, pipelay vessel, wind turbine installation vessel.
   - Small craft: pilot boat, rescue lifeboat, motor yacht, harbour fireboat, push boat.
 
-  Hover over a part to see its name and what it does. Click it to pin it below the drawing. Propellers, radars, flags, sails and water jets move gently; the motion stops when the system asks for reduced motion.
+  Hover over a part (or tap it on a phone) to see its name and what it does. Click it to pin it below the drawing. Under each drawing, a size strip compares the vessel with a person, a city bus and a football pitch. Propellers, radars, flags, sails and water jets move gently; the motion stops when the system asks for reduced motion.
 - **Quiz:** "Name it" (pick the name of the highlighted part) and "Find it" (click the named part on the drawing), with score and streaks. Quiz one vessel or all of them.
 - **Search:** across all part names and descriptions.
+- **Links:** the address follows what you look at, so any ship, view and part can be shared. Examples:
+  - `#ferry/12`: the ferry, side view, part 12.
+  - `#tanker/front/3`: the chemical tanker, front view, part 3.
+  - `#quiz`: start the quiz.
+
+  The "Copy link to this part" button copies the current one.
 
 ## Files
 
@@ -27,6 +33,7 @@ An interactive guide to ships, boats and offshore units.
 | `design/project/Main.dc.html` | The source design (Claude design-canvas artboard): markup, drawings and data |
 | `design/project/canvas.json` | Canvas index for the design |
 | `tools/build.py` | Builds `index.html` from the design file |
+| `tools/drawings/` | Scripts that generate the ship drawings in the design file; see its README |
 | `icons/` | Favicon and app icons; `icon.svg` is the source |
 | `tools/make_icons.py` | Renders the PNG and ICO icons from `icons/icon.svg` (needs `pymupdf` and `pillow`) |
 | `site.webmanifest` | App name, colours and icons for "Add to Home Screen" |

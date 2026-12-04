@@ -15,7 +15,7 @@ body{margin:0;background:#F3F0E8}
 a{color:#B8441A}a:hover{color:#7E2C10}
 button{font:inherit;cursor:pointer}
 button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offset:2px}
-.swipe-hint{display:none}@keyframes skturn{from{opacity:0;transform:scaleX(.55)}to{opacity:1;transform:none}}.sk-turn{animation:skturn .4s ease-out;transform-origin:50% 50%}@media (prefers-reduced-motion:reduce){.sk-turn{animation:none}}@media (max-width:740px){.swipe-hint{display:flex}}
+.swipe-hint{display:none}@keyframes skturn{from{opacity:0;transform:scaleX(.55)}to{opacity:1;transform:none}}.sk-turn{animation:skturn .4s ease-out;transform-origin:50% 50%}@media (prefers-reduced-motion:reduce){.sk-turn{animation:none}}@media (max-width:740px){.swipe-hint{display:flex}}@media (max-width:740px){.sk-pick{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin:0 -32px;padding:2px 32px;scroll-padding:0 32px}.sk-pick::-webkit-scrollbar{display:none}.sk-pick>*{flex:none}.sk-pick>span:first-child{width:auto!important;min-width:0;padding-right:4px}[aria-label="View"] button{padding:0 11px!important}button[aria-label^="Turn the ship"]{display:none}}.sk-touch{display:none}@media (hover:none){.sk-touch{display:inline}.sk-mouse{display:none}}
 @keyframes qpulse{0%,100%{box-shadow:0 0 0 0 rgba(224,123,42,.8)}50%{box-shadow:0 0 0 12px rgba(224,123,42,0)}}
 @keyframes skwave{to{transform:translateX(-40px)}}@keyframes skbow{0%,100%{transform:scale(1,1)}50%{transform:scale(1.08,1.35)}}@keyframes skwake{0%{transform:translateX(0);opacity:0}15%{opacity:.9}100%{transform:translateX(-90px);opacity:0}}.sk-wave{animation:skwave 2.6s linear infinite}.sk-bow{animation:skbow 1.8s ease-in-out infinite}.sk-wake path[style]{opacity:.6;animation:skwake 3.2s linear infinite}@media (prefers-reduced-motion:reduce){.sk-wave,.sk-bow,.sk-wake path[style]{animation:none}}
 </style>
@@ -28,7 +28,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 <div style="display: flex; flex-direction: column; gap: 4px">
 <p style="margin: 0; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #C9D3DA">Interactive guide</p>
 <h1 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.05; letter-spacing: -0.01em">Ship Knowledge</h1>
-<p style="margin: 0; color: #C9D3DA; max-width: 620px">39 ships and boats drawn from the side, front and rear. Hover over any part to see what it is and what it does, then test yourself in the quiz.</p>
+<p style="margin: 0; color: #C9D3DA; max-width: 620px">39 ships and boats drawn from the side, front and rear. <span class="sk-mouse">Hover over</span><span class="sk-touch">Tap</span> any part to see what it is and what it does, then test yourself in the quiz.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px; width: 340px; max-width: 100%">
 <label for="q" style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #C9D3DA">Search all parts</label>
@@ -63,37 +63,37 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 <sc-if value="{{showShip}}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; flex-direction: column; gap: 8px">
-<div role="group" aria-label="Ships" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<div role="group" class="sk-pick" aria-label="Ships" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="width: 120px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Ships</span>
 <sc-for list="{{shipsA}}" as="sh" hint-placeholder-count="6">
 <button onClick="{{sh.pick}}" aria-pressed="{{sh.on}}" style="{{sh.style}}">{{sh.label}}</button>
 </sc-for>
 </div>
-<div role="group" aria-label="Cargo ships" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<div role="group" class="sk-pick" aria-label="Cargo ships" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="width: 120px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Cargo ships</span>
 <sc-for list="{{shipsC}}" as="sh" hint-placeholder-count="6">
 <button onClick="{{sh.pick}}" aria-pressed="{{sh.on}}" style="{{sh.style}}">{{sh.label}}</button>
 </sc-for>
 </div>
-<div role="group" aria-label="Passenger ships" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<div role="group" class="sk-pick" aria-label="Passenger ships" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="width: 120px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Passenger ships</span>
 <sc-for list="{{shipsD}}" as="sh" hint-placeholder-count="6">
 <button onClick="{{sh.pick}}" aria-pressed="{{sh.on}}" style="{{sh.style}}">{{sh.label}}</button>
 </sc-for>
 </div>
-<div role="group" aria-label="Service and navy vessels" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<div role="group" class="sk-pick" aria-label="Service and navy vessels" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="width: 120px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Service &amp; navy</span>
 <sc-for list="{{shipsE}}" as="sh" hint-placeholder-count="6">
 <button onClick="{{sh.pick}}" aria-pressed="{{sh.on}}" style="{{sh.style}}">{{sh.label}}</button>
 </sc-for>
 </div>
-<div role="group" aria-label="Offshore units" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<div role="group" class="sk-pick" aria-label="Offshore units" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="width: 120px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Offshore units</span>
 <sc-for list="{{shipsB}}" as="sh" hint-placeholder-count="6">
 <button onClick="{{sh.pick}}" aria-pressed="{{sh.on}}" style="{{sh.style}}">{{sh.label}}</button>
 </sc-for>
 </div>
-<div role="group" aria-label="Small craft" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<div role="group" class="sk-pick" aria-label="Small craft" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="width: 120px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Small craft</span>
 <sc-for list="{{shipsF}}" as="sh" hint-placeholder-count="5">
 <button onClick="{{sh.pick}}" aria-pressed="{{sh.on}}" style="{{sh.style}}">{{sh.label}}</button>
@@ -2170,18 +2170,31 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 </div>
 </div>
 </sc-if>
+<sc-if value="{{hasSize}}" hint-placeholder-val="{{ true }}">
+<section aria-label="Size comparison" style="background: #FFFDF8; border: 1px solid #D6CFBF; border-radius: 12px; padding: 14px 18px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A66">How big is it?</p>
+<p style="margin: 0; font-family: Archivo, sans-serif; font-weight: 700; font-size: 17px; color: #0B2233">{{size.line}}</p>
+<div style="display: flex; flex-direction: column; gap: 5px">
+<sc-for list="{{size.rows}}" as="r" hint-placeholder-count="4">
+<div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 10px; align-items: center"><span style="font-size: 13px; color: #33444F; white-space: nowrap">{{r.label}}</span><div style="display: flex; align-items: center; gap: 8px; min-width: 0"><div style="{{r.bar}}"></div><span style="font-size: 12px; color: #4A5A66; white-space: nowrap">{{r.len}}</span></div></div>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 12px; color: #4A5A66">{{size.note}}</p>
+</section>
+</sc-if>
 <sc-if value="{{isExplore}}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; flex-wrap: wrap; gap: 18px; align-items: stretch">
 <div style="flex: 1 1 320px; background: #0B2233; color: #F3F0E8; border-radius: 12px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D3DA">Part {{part.n}}</p>
 <h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 28px; line-height: 1.15">{{part.name}}</h3>
 <p style="margin: 0; color: #DCE3E8">{{part.purpose}}</p>
+<button onClick="{{copyLink}}" style="align-self: flex-start; margin-top: auto; min-height: 36px; padding: 0 12px; border-radius: 8px; border: 1px solid #5B7182; background: transparent; color: #DCE3E8; font-size: 13px; font-weight: 600">{{copyLabel}}</button>
 </div>
 <div style="flex: 2 1 420px; display: flex; flex-direction: column; gap: 8px">
 <sc-if value="{{ship.hasFacts}}" hint-placeholder-val="{{ true }}">
 <dl style="margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 10px">
 <sc-for list="{{ship.facts}}" as="f" hint-placeholder-count="4">
-<div style="flex: 1 1 130px; background: #FFFDF8; border: 1px solid #D6CFBF; border-radius: 10px; padding: 10px 14px"><dt style="font-size: 12px; color: #4A5A66">{{f.k}}</dt><dd style="margin: 0; font-family: Archivo, sans-serif; font-weight: 700; font-size: 20px">{{f.v}}</dd></div>
+<div style="flex: 1 1 130px; box-sizing: border-box; background: #FFFDF8; border: 1px solid #D6CFBF; border-radius: 10px; padding: 10px 14px"><dt style="font-size: 12px; color: #4A5A66">{{f.k}}</dt><dd style="margin: 0; font-family: Archivo, sans-serif; font-weight: 700; font-size: 20px">{{f.v}}</dd></div>
 </sc-for>
 </dl>
 </sc-if>
@@ -2936,11 +2949,66 @@ const FACES = [['side', 'Side'], ['front', 'Front'], ['rear', 'Rear']];
 SHIPS.forEach((sh) => { if (!sh.views) return; Object.keys(sh.views).forEach((k) => { sh.views[k] = sh.views[k].map(([n, x, y, w, h, ex, dot]) => {
   const side = sh.spots.find((z) => z[0] === n); return [n, side ? side[1] : (ex ? ex.ch : 1), x, y, w, h, (ex && ex.p) || (side ? side[6] : ''), dot]; }); }); });
 function sub(no, i){ return no + '.' + (i + 1); }
+function readHash(){
+  const h = decodeURIComponent((location.hash || '').slice(1)).split('/').filter(Boolean);
+  if (!h.length) return null;
+  if (h[0] === 'quiz') return { quiz: true };
+  const si = SHIPS.findIndex((x) => x.id === h[0]);
+  if (si < 0) return null;
+  const S = SHIPS[si]; let face = 'side', i = 1;
+  if (FACES.some((f) => f[0] === h[1])) { if (h[1] !== 'side' && S.views && S.views[h[1]]) face = h[1]; i = 2; }
+  const SP = face === 'side' ? S.spots : S.views[face], n = parseInt(h[i], 10);
+  return { view: 'ship', ship: si, face, part: SP.some((z) => z[0] === n) ? n : SP[0][0], hover: null, query: '' };
+}
+function centreView(face){
+  const sc = document.querySelector('[data-ship-scroller]');
+  if (sc) sc.scrollLeft = face === 'side' ? 0 : Math.max(0, (sc.scrollWidth - sc.clientWidth) / 2);
+}
+function hashOf(s){ if (s.view === 'quiz') return '#quiz'; return '#' + SHIPS[s.ship].id + (s.face !== 'side' ? '/' + s.face : '') + '/' + s.part; }
+// Length overall in metres; true = this exact ship, false = typical for the type.
+const LEN = { capricorn: [118.55, true], container: [266, true], ferry: [215, true], tanker: [180], ahts: [75], fishing: [24],
+  jackup: [70], drillship: [230], semisub: [120], cranevessel: [200], fpso: [300], pipelay: [200], bulk: [230], vlcc: [328],
+  lng: [295], reefer: [150], roro: [200], heavylift: [215], cattle: [130], cruise: [300], yacht: [15], tug: [32],
+  icebreaker: [120], dredger: [167], cableship: [140], frigate: [130], submarine: [70], cutterdredger: [120], carrier: [330],
+  pctc: [200], lpg: [230], fastcat: [100], research: [90], wtiv: [160], pilotboat: [20], sarboat: [17], motoryacht: [25],
+  fireboat: [30], pushboat: [40] };
+const NOUN = { capricorn: 'multi-purpose ship', ferry: 'ferry “Pride of Hull”', container: 'container ship “Nedlloyd Europa”', pushboat: 'push boat on its own' };
+function sizeOf(sh){
+  const L = LEN[sh.id]; if (!L) return null;
+  const m = L[0], fmtM = (v) => String(+v.toFixed(2)) + ' m';
+  const frac = (q) => { const w = Math.floor(q), f = q - w, g = f === 0.25 ? '¼' : f === 0.5 ? '½' : f === 0.75 ? '¾' : '';
+    return w ? w + g : g; };
+  const [unit, one, many] = m >= 95 ? [105, 'football pitch', 'football pitches'] : [12, 'bus', 'buses'];
+  const n = m / unit, q = n < 3 ? Math.round(n * 4) / 4 : n < 10 ? Math.round(n * 2) / 2 : Math.round(n);
+  const lbl = sh.label || sh.id, noun = NOUN[sh.id] || (/^[A-Z][a-z]/.test(lbl) ? lbl[0].toLowerCase() + lbl.slice(1) : lbl);
+  const line = 'The ' + noun + ' is ' + (q === 1 ? 'about as long as a ' + one : 'about ' + frac(q) + ' ' + many + ' long') + ' (' + fmtM(m) + ').';
+  const max = Math.max(m, 105);
+  const bar = (v, c) => 'height:12px;border-radius:3px;flex:none;min-width:3px;width:' + (v / max * 80).toFixed(2) + '%;background:' + c;
+  const rows = [['This vessel', m, '#0B2233'], ['Football pitch', 105, '#5E8C4F'], ['City bus', 12, '#D2873A'], ['Person', 1.8, '#7D8B95']]
+    .map(([label, v, c]) => ({ label, len: fmtM(v), bar: bar(v, c) }));
+  return { line, rows, note: L[1] ? 'Length overall of this ship.' : 'Typical length overall for this type of vessel. The drawings are not to scale.' };
+}
+const TOUCH = typeof matchMedia === 'function' && matchMedia('(hover: none)').matches;
 const KICK = { capricorn: 'General cargo ships', container: 'Container ships', ferry: 'Ro-ro passenger ferries', tanker: 'Tankers', ahts: 'Offshore supply', fishing: 'Fishing vessels' };
 class Component extends DCLogic {
   constructor(p){ super(p); this.state = { view: 'ship', ship: 0, part: 12, hover: null, numbers: true, query: '', face: 'side',
     quiz: null, qScope: 'all', qMode: 'mix', qNo: 0, score: 0, total: 0, streak: 0, best: 0 };
     window.__skInst = this;
+    const h0 = readHash();
+    if (h0 && !h0.quiz) {
+      Object.assign(this.state, h0);
+      if (location.hash !== hashOf(this.state)) try { history.replaceState(null, '', hashOf(this.state)); } catch (e) {}
+      if (h0.face !== 'side') setTimeout(() => centreView(h0.face), 60);
+    }
+    if (h0 && h0.quiz) setTimeout(() => this.newQ({ view: 'quiz', query: '' }), 0);
+    if (!window.__skHash) {
+      window.__skHash = true;
+      window.addEventListener('hashchange', () => {
+        const me = window.__skInst, h = readHash();
+        if (!h || location.hash === hashOf(me.state)) return;
+        if (h.quiz) me.newQ({ view: 'quiz', query: '' }); else me.setState(h);
+      });
+    }
     if (!window.__skSwipe) {
       window.__skSwipe = true;
       let t0 = null;
@@ -2965,11 +3033,15 @@ class Component extends DCLogic {
   }
   setFace(face){
     const S = SHIPS[this.state.ship], sp = face === 'side' ? S.spots : S.views[face];
-    const sc = document.querySelector('[data-ship-scroller]');
-    if (sc) sc.scrollLeft = face === 'side' ? 0 : Math.max(0, (sc.scrollWidth - sc.clientWidth) / 2);
     this.setState({ face, part: sp[0][0], hover: null });
   }
   componentDidUpdate(prevProps, prevState){
+    const st = this.state;
+    if (prevState && ['view', 'ship', 'face', 'part'].some((k) => prevState[k] !== st[k])) {
+      const h = hashOf(st);
+      if (location.hash !== h) try { history.replaceState(null, '', h); } catch (e) {}
+      if (st.view === 'ship' && (prevState.face !== st.face || prevState.ship !== st.ship)) centreView(st.face);
+    }
     if (!prevState || prevState.quiz === this.state.quiz) return;
     const t = document.querySelector('[data-quiz-target]'), sc = document.querySelector('[data-ship-scroller]');
     if (!t || !sc || sc.scrollWidth <= sc.clientWidth) return;
@@ -2999,7 +3071,13 @@ class Component extends DCLogic {
     const streak = ok ? s.streak + 1 : 0;
     this.setState({ quiz: Object.assign({}, q, { answer: n }), score: s.score + (ok ? 1 : 0), total: s.total + 1, streak, best: Math.max(s.best, streak) });
   }
-  spot(si, n){ this.setState({ view: 'ship', ship: si, part: n, hover: null, query: '' }); }
+  spot(si, n){ this.setState({ view: 'ship', ship: si, part: n, hover: null, query: '', face: 'side' }); }
+  copyLink(){
+    const url = location.href.split('#')[0] + hashOf(this.state), key = hashOf(this.state);
+    try { history.replaceState(null, '', key); } catch (e) {}
+    const done = () => this.setState({ copied: key });
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, done); else done();
+  }
   renderVals() {
     const s = this.state;
     const q = s.query.trim().toLowerCase();
@@ -3083,6 +3161,8 @@ class Component extends DCLogic {
     SHIPS.forEach((sh, i) => { is[sh.id] = i === s.ship && face === 'side'; if (sh.views) { is[sh.id + 'F'] = i === s.ship && face === 'front'; is[sh.id + 'R'] = i === s.ship && face === 'rear'; } });
     return {
       tabs: [tab('ship', 'Ship anatomy'), tab('quiz', 'Quiz')],
+      ...((z) => ({ hasSize: !!z && isExplore, size: z || { line: '', rows: [], note: '' } }))(sizeOf(S)),
+      copyLink: () => this.copyLink(), copyLabel: s.copied === hashOf(s) ? 'Link copied' : 'Copy link to this part',
       quiz, isQuiz, isExplore,
       ...((list) => ({ shipsA: list.filter((x) => !x.group), shipsB: list.filter((x) => x.group === 'off'), shipsC: list.filter((x) => x.group === 'cargo'), shipsD: list.filter((x) => x.group === 'pass'), shipsE: list.filter((x) => x.group === 'work'), shipsF: list.filter((x) => x.group === 'small') }))((isQuiz ? [{ label: 'Everything', all: true }] : []).concat(SHIPS.map((sh, i) => ({ label: sh.label, i, group: sh.group }))).map((it) => {
         const on = isQuiz ? (it.all ? s.qScope === 'all' : s.qScope === 'ship' && s.ship === it.i) : it.i === s.ship;
@@ -3093,12 +3173,12 @@ class Component extends DCLogic {
       is,
       hasFaces: isExplore && !!S.views,
       faces: FACES.map(([id, label]) => ({ label: label + ' view', on: face === id ? 'true' : 'false', pick: () => this.setFace(id),
-        style: 'min-height:40px;padding:0 14px;border:0;border-radius:6px;font-weight:600;' + (face === id ? 'background:#0B2233;color:#F3F0E8;' : 'background:transparent;color:#0B2233;') })),
+        style: 'min-height:40px;padding:0 14px;border:0;border-radius:6px;font-weight:600;white-space:nowrap;' + (face === id ? 'background:#0B2233;color:#F3F0E8;' : 'background:transparent;color:#0B2233;') })),
       prevFace: () => this.turn(-1), nextFace: () => this.turn(1),
       swipeHint: S.views && isExplore ? 'Swipe sideways to see the whole drawing. Swipe on at either end to turn the ship.' : 'Swipe sideways to see the whole drawing.',
       ship: { title: S.title, intro: S.intro, count: SP.length,
         kicker: isQuiz ? 'Quiz · ' + (s.qScope === 'all' ? 'all vessels' : 'this one only') : (S.kicker || KICK[S.id] || 'Ships') + ' · ' + (face === 'side' ? '' : FACES.find((f) => f[0] === face)[1] + ' view · ') + SP.length + ' parts to explore',
-        hint: isQuiz ? (Q && Q.type === 'find' ? 'Click the part on the drawing.' : 'Look at the highlighted part and pick its name.') : 'Hover over any part to see its name and what it does. Click it to pin it below.', facts: S.facts.map(([k, v]) => ({ k, v })), hasFacts: S.facts.length > 0,
+        hint: isQuiz ? (Q && Q.type === 'find' ? (TOUCH ? 'Tap' : 'Click') + ' the part on the drawing.' : 'Look at the highlighted part and pick its name.') : (TOUCH ? 'Tap any part to see its name and what it does.' : 'Hover over any part to see its name and what it does. Click it to pin it below.'), facts: S.facts.map(([k, v]) => ({ k, v })), hasFacts: S.facts.length > 0,
         list: S.list.map((name, i) => ({ n: i + 1, name })), listCount: S.list.length, listTitle: S.group && S.group !== 'off' ? 'Parts on this drawing' : 'Full parts list' },
       parts, part, tip, hasTip: !!tip,
       leave: () => this.setState({ hover: null }),

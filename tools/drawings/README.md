@@ -1,0 +1,20 @@
+# Drawing scripts
+
+The ship drawings in `design/project/Main.dc.html` are generated SVG. These scripts build them.
+
+Run everything with `tools/drawings/run.sh`. It rewrites the drawings and rebuilds `index.html`. On an unchanged tree it makes no diff.
+
+| File | What it does |
+| --- | --- |
+| `cargo.py`, `offshore.py`, `detail.py`, `other.py`, `boats.py`, `new.py` | Drawing helpers: hulls, houses, cranes, machinery, lifeboats |
+| `endkit.py` | Builder for front and rear views |
+| `more.py`, `putmore.py` | The added vessels and small craft |
+| `endviews.py`, `endall.py`, `putviews.py` | Front and rear views (`viewfix.json` holds hand fixes) |
+| `setdot.py`, `dots-more.json` | Balloon positions |
+| `animate.py` | Classes and CSS for the moving parts |
+| `trucks.py` | Ferry vehicle deck |
+| `balloons.js` | Checks that number balloons are at least 30 units apart |
+| `nudge.js` | Suggests balloon moves for any that are too close |
+| `sea.py` | One-off: sea and waterline pass (already applied) |
+
+Generated JSON goes to `out/`, which is not committed.
