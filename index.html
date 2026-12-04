@@ -68,6 +68,25 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 </div>
 </sc-if>
 
+<sc-if value="{{isGloss}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 34px">Glossary</h2>
+<p style="margin: 0; color: #33444F; max-width: 760px">The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px">
+<sc-for list="{{gloss}}" as="g" hint-placeholder-count="12">
+<article data-term="{{g.id}}" style="{{g.style}}">
+<p style="{{g.catStyle}}">{{g.cat}}</p>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 20px">{{g.term}}</h3>
+<p style="margin: 0; color: #33444F; font-size: 14px; line-height: 1.5">{{g.def}}</p>
+<button onClick="{{g.see}}" style="{{g.seeStyle}}">{{g.seeLabel}}</button>
+</article>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
 <sc-if value="{{showShip}}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; flex-direction: column; gap: 8px">
@@ -131,6 +150,8 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 </div>
 </div>
 <p class="swipe-hint" style="margin: 0; align-items: center; gap: 8px; font-size: 13px; color: #4A5A66"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M3 12h18"></path></svg>{{swipeHint}}</p>
+<sc-if value="{{quiz.sil}}" hint-placeholder-val="{{ false }}"><style>[data-ship-scroller]{background:#E9EEF0!important}[data-ship-scroller] svg *{fill:#1C3344!important;stroke:#1C3344!important;opacity:1!important;fill-opacity:1!important;stroke-opacity:1!important;animation:none!important}[data-ship-scroller] svg [fill="none"]{fill:none!important}[data-ship-scroller] svg>rect:nth-of-type(-n+2),[data-ship-scroller] svg>path:nth-of-type(-n+2),[data-ship-scroller] svg>rect[opacity],[data-ship-scroller] svg>ellipse[opacity],[data-ship-scroller] svg [mask],[data-ship-scroller] svg text,[data-ship-scroller] .sk-wake,[data-ship-scroller] .sk-bow,[data-ship-scroller] .sk-wave,[data-ship-scroller] svg [fill="#B7A88C"]{display:none!important}</style></sc-if>
+<sc-if value="{{quiz.hideLabels}}" hint-placeholder-val="{{ false }}"><style>[data-ship-scroller] svg>g[pointer-events="none"]:last-child,[data-ship-scroller] svg g[letter-spacing="2"][font-size="11"]{display:none}</style></sc-if>
 <div data-ship-scroller="" style="overflow-x: auto; background: #DCE6EA; border-radius: 14px">
 <div style="position: relative; width: 100%; min-width: 680px; aspect-ratio: 1000 / 340; container-type: inline-size">
 <sc-if value="{{is.capricorn}}" hint-placeholder-val="{{ true }}">
@@ -2149,7 +2170,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 <div style="flex: 2 1 480px; background: #FFFDF8; border: 1px solid #D6CFBF; border-radius: 14px; padding: 22px 24px; display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A66">Question {{quiz.no}} · {{quiz.kind}}</p>
 <h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 26px; line-height: 1.2">{{quiz.prompt}}</h3>
-<sc-if value="{{quiz.isName}}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{quiz.hasOptions}}" hint-placeholder-val="{{ true }}">
 <div role="group" aria-label="Answer options" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
 <sc-for list="{{quiz.options}}" as="o" hint-placeholder-count="4">
 <button onClick="{{o.pick}}" style="{{o.style}}"><span>{{o.label}}</span><span style="font-size: 12px; font-weight: 700">{{o.mark}}</span></button>
@@ -2174,6 +2195,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 <button onClick="{{m.pick}}" aria-pressed="{{m.on}}" style="{{m.style}}">{{m.label}}</button>
 </sc-for>
 </div>
+<button onClick="{{quiz.toggleEasy}}" aria-pressed="{{quiz.easyOn}}" style="{{quiz.easyStyle}}">{{quiz.easyLabel}}</button>
 <button onClick="{{quiz.reset}}" style="align-self: flex-start; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #C9D3DA; background: transparent; color: #F3F0E8; font-weight: 600">Restart score</button>
 </div>
 </div>
@@ -2196,6 +2218,13 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 <p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D3DA">Part {{part.n}}</p>
 <h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 28px; line-height: 1.15">{{part.name}}</h3>
 <p style="margin: 0; color: #DCE3E8">{{part.purpose}}</p>
+<sc-if value="{{part.hasWords}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center"><span style="font-size: 12px; color: #C9D3DA; margin-right: 2px">Words to know:</span>
+<sc-for list="{{part.words}}" as="w" hint-placeholder-count="2">
+<button onClick="{{w.pick}}" style="min-height: 32px; padding: 0 10px; border-radius: 999px; border: 1px solid #E07B2A; background: rgba(224,123,42,.14); color: #F3F0E8; font-size: 13px; font-weight: 600">{{w.label}}</button>
+</sc-for>
+</div>
+</sc-if>
 <button onClick="{{copyLink}}" style="align-self: flex-start; margin-top: auto; min-height: 36px; padding: 0 12px; border-radius: 8px; border: 1px solid #5B7182; background: transparent; color: #DCE3E8; font-size: 13px; font-weight: 600">{{copyLabel}}</button>
 </div>
 <div style="flex: 2 1 420px; display: flex; flex-direction: column; gap: 8px">
@@ -2957,10 +2986,54 @@ const FACES = [['side', 'Side'], ['front', 'Front'], ['rear', 'Rear']];
 SHIPS.forEach((sh) => { if (!sh.views) return; Object.keys(sh.views).forEach((k) => { sh.views[k] = sh.views[k].map(([n, x, y, w, h, ex, dot]) => {
   const side = sh.spots.find((z) => z[0] === n); return [n, side ? side[1] : (ex ? ex.ch : 1), x, y, w, h, (ex && ex.p) || (side ? side[6] : ''), dot]; }); }); });
 function sub(no, i){ return no + '.' + (i + 1); }
+// Glossary: plain-language terms. see = [ship id, view, part no] to show the term on a drawing.
+const GLOSS = [
+  { id: 'bow', cat: 'Directions', term: 'Bow', def: 'The front end of a ship.', see: ['ferry', 'front', 44], kw: ['bow', 'bows'] },
+  { id: 'stern', cat: 'Directions', term: 'Stern', def: 'The back end of a ship. The rudder and propellers are usually here.', see: ['ferry', 'rear', 8], kw: ['stern'] },
+  { id: 'port-starboard', cat: 'Directions', term: 'Port and starboard', def: 'Left and right, as seen by someone on board facing the bow. They stay the same whichever way you turn. At night the port side shows a red light and the starboard side a green one. Starboard comes from the old “steering board”, a steering oar that hung on the right-hand side.', see: ['ferry', 'front', 42], kw: ['starboard', 'port side', 'port and starboard'] },
+  { id: 'fore-aft', cat: 'Directions', term: 'Fore and aft', def: 'Fore means towards the bow, aft towards the stern. A ship going ahead moves forwards; going astern, it moves backwards.', kw: ['fore', 'aft', 'astern'] },
+  { id: 'midships', cat: 'Directions', term: 'Midships', def: 'The middle of the ship, halfway between bow and stern.', kw: ['midship', 'midships', 'amidships'] },
+  { id: 'hull', cat: 'Hull and structure', term: 'Hull', def: 'The watertight body of the ship: its bottom, sides and main deck. Everything else is built on top of it.', see: ['vlcc', 'side', 13], kw: ['hull', 'hulls'] },
+  { id: 'keel', cat: 'Hull and structure', term: 'Keel', def: 'The backbone of the ship, running along the middle of the bottom from bow to stern. Bilge keels are long fins lower down on the sides that damp the rolling.', see: ['fishing', 'side', 22], kw: ['keel'] },
+  { id: 'double-bottom', cat: 'Hull and structure', term: 'Double bottom', def: 'A second, inner bottom above the outer one. If the outer bottom is holed on a rock, the ship stays afloat. The space between is used for ballast water or fuel.', see: ['tanker', 'side', 13], kw: ['double bottom', 'double hull', 'tanktop'] },
+  { id: 'bulkhead', cat: 'Hull and structure', term: 'Bulkhead', def: 'A wall inside the ship. Watertight bulkheads split the hull into compartments, so one leak cannot flood the whole ship. The collision bulkhead, just behind the bow, is the strongest.', see: ['capricorn', 'side', 36], kw: ['bulkhead', 'bulkheads'] },
+  { id: 'deck', cat: 'Hull and structure', term: 'Deck', def: 'A floor of the ship. The main deck closes the top of the hull; the decks above it belong to the superstructure.', see: ['ferry', 'side', 12], kw: ['deck', 'decks'] },
+  { id: 'forecastle', cat: 'Hull and structure', term: 'Forecastle', def: 'The raised deck right at the bow, where the anchors and mooring winches are. Sailors say “foc’sle”.', see: ['bulk', 'side', 11], kw: ['forecastle'] },
+  { id: 'superstructure', cat: 'Hull and structure', term: 'Superstructure', def: 'Everything built on top of the main deck, such as the accommodation block where the crew live and the bridge.', see: ['bulk', 'side', 6], kw: ['superstructure', 'accommodation'] },
+  { id: 'bridge', cat: 'Hull and structure', term: 'Bridge', def: 'The room from where the ship is steered and navigated, high up with a view all round. Also called the wheelhouse.', see: ['ahts', 'side', 18], kw: ['bridge', 'wheelhouse'] },
+  { id: 'bulbous-bow', cat: 'Moving and steering', term: 'Bulbous bow', def: 'A rounded bulb sticking out under water at the bow. It makes a wave of its own that cancels part of the bow wave, so the ship uses less fuel.', see: ['bulk', 'side', 12], kw: ['bulbous'] },
+  { id: 'rudder', cat: 'Moving and steering', term: 'Rudder', def: 'A flat blade behind the propeller. Turning it pushes the stern sideways, so the ship turns.', see: ['capricorn', 'side', 1], kw: ['rudder', 'rudders'] },
+  { id: 'propeller', cat: 'Moving and steering', term: 'Propeller', def: 'Turning blades that push water backwards so the ship moves forwards. Sailors also call it the screw.', see: ['ferry', 'side', 2], kw: ['propeller', 'propellers'] },
+  { id: 'thruster', cat: 'Moving and steering', term: 'Thruster', def: 'A propeller in a tunnel across the bow or stern. It pushes the ship sideways, so it can berth without tugs.', see: ['ferry', 'side', 47], kw: ['thruster', 'thrusters'] },
+  { id: 'loa', cat: 'Size and weight', term: 'Length overall', def: 'The length of the ship from the tip of the bow to the end of the stern, often written LOA. The size strip under each drawing compares it with things you know.', kw: ['length o.a.', 'length overall'] },
+  { id: 'beam', cat: 'Size and weight', term: 'Beam', def: 'The width of the ship at its widest point. Also called breadth.', kw: ['beam', 'breadth'] },
+  { id: 'waterline', cat: 'Size and weight', term: 'Waterline', def: 'The line where the water meets the hull. It moves up the side as the ship is loaded, and down as it is unloaded.', kw: ['waterline'] },
+  { id: 'draught', cat: 'Size and weight', term: 'Draught', def: 'How deep the bottom of the ship is below the waterline. A loaded ship has a deeper draught, so it needs deeper water. Numbers painted on the bow and stern show it. Spelled “draft” in American English.', kw: ['draught', 'draft'] },
+  { id: 'freeboard', cat: 'Size and weight', term: 'Freeboard', def: 'The height of the ship’s side above the water, from the waterline up to the main deck. More freeboard keeps the deck drier in waves.', kw: ['freeboard'] },
+  { id: 'load-line', cat: 'Size and weight', term: 'Load line', def: 'A mark painted on the ship’s side, also called the Plimsoll mark, that shows how deep it may be loaded. There are separate lines for summer, winter, the tropics and fresh water.', kw: ['load line', 'plimsoll'] },
+  { id: 'displacement', cat: 'Size and weight', term: 'Displacement', def: 'The weight of the water the ship pushes aside. It equals the weight of the ship and everything on board.', kw: ['displacement'] },
+  { id: 'deadweight', cat: 'Size and weight', term: 'Deadweight', def: 'How much weight the ship can carry: cargo, fuel, fresh water, stores and crew together, in tonnes. Written DWT.', kw: ['deadweight', 'dwt'] },
+  { id: 'gross-tonnage', cat: 'Size and weight', term: 'Gross tonnage', def: 'A measure of how much space is enclosed inside the ship, not of its weight. Harbour fees and many rules are based on it.', kw: ['gross tonnage'] },
+  { id: 'ballast', cat: 'Size and weight', term: 'Ballast', def: 'Sea water pumped into tanks to make an empty ship sit deeper and steadier, so the propeller stays under water. It is pumped out again when cargo comes on board.', see: ['bulk', 'side', 3], kw: ['ballast'] },
+  { id: 'hold', cat: 'Cargo', term: 'Hold', def: 'A large cargo space inside the hull, below the main deck.', see: ['bulk', 'side', 2], kw: ['cargo hold', 'the hold', 'holds 1'] },
+  { id: 'hatch', cat: 'Cargo', term: 'Hatch', def: 'The opening in the deck above a hold, closed by steel hatch covers. The raised rim around it is the hatch coaming.', see: ['bulk', 'side', 1], kw: ['hatch', 'hatches', 'coaming'] },
+  { id: 'teu', cat: 'Cargo', term: 'TEU', def: 'Twenty-foot equivalent unit: the space of one standard 20-foot container. A ship of 3,604 TEU can carry 3,604 of them, or about half as many 40-foot ones.', see: ['container', 'side', 5], kw: ['teu', 'feu'] },
+  { id: 'ro-ro', cat: 'Cargo', term: 'Ro-ro', def: 'Roll on, roll off: cargo that drives on and off on its own wheels over ramps, such as cars, trucks and trailers.', see: ['ferry', 'rear', 8], kw: ['ro-ro', 'roll on'] },
+  { id: 'mooring', cat: 'Cargo', term: 'Mooring', def: 'Tying a ship to a quay or buoy with ropes called mooring lines, using winches, bollards and fairleads.', see: ['tanker', 'side', 23], kw: ['mooring', 'bollard', 'bollards', 'fairlead', 'fairleads'] },
+  { id: 'anchor', cat: 'Cargo', term: 'Anchor and windlass', def: 'The anchor holds the ship in place on the sea bed. The windlass is the winch that lets the anchor chain out and heaves it back in.', see: ['capricorn', 'side', 35], kw: ['anchor', 'anchors', 'windlass'] },
+  { id: 'knot', cat: 'Speed and distance', term: 'Knot', def: 'The unit of speed at sea: one nautical mile per hour, about 1.85 km/h. A ship doing 20 knots goes about 37 km/h.', kw: ['knot', 'knots'] },
+  { id: 'nautical-mile', cat: 'Speed and distance', term: 'Nautical mile', def: '1,852 metres: the distance of one minute of latitude on the globe, which is why sea charts use it.', kw: ['nautical mile', 'nautical miles'] }
+];
+GLOSS.forEach((g) => { g.re = new RegExp('\\b(' + g.kw.map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')\\b', 'i'); });
+function wordsIn(text){
+  return GLOSS.map((g) => { const m = g.re.exec(text); return m ? [m.index, g] : null; }).filter(Boolean)
+    .sort((a, b) => a[0] - b[0]).slice(0, 3).map((x) => x[1]);
+}
 function readHash(){
   const h = decodeURIComponent((location.hash || '').slice(1)).split('/').filter(Boolean);
   if (!h.length) return null;
   if (h[0] === 'quiz') return { quiz: true };
+  if (h[0] === 'glossary') return { view: 'glossary', gTerm: GLOSS.some((g) => g.id === h[1]) ? h[1] : null, query: '' };
   const si = SHIPS.findIndex((x) => x.id === h[0]);
   if (si < 0) return null;
   const S = SHIPS[si]; let face = 'side', i = 1;
@@ -2972,7 +3045,7 @@ function centreView(face){
   const sc = document.querySelector('[data-ship-scroller]');
   if (sc) sc.scrollLeft = face === 'side' ? 0 : Math.max(0, (sc.scrollWidth - sc.clientWidth) / 2);
 }
-function hashOf(s){ if (s.view === 'quiz') return '#quiz'; return '#' + SHIPS[s.ship].id + (s.face !== 'side' ? '/' + s.face : '') + '/' + s.part; }
+function hashOf(s){ if (s.view === 'quiz') return '#quiz'; if (s.view === 'glossary') return '#glossary' + (s.gTerm ? '/' + s.gTerm : ''); return '#' + SHIPS[s.ship].id + (s.face !== 'side' ? '/' + s.face : '') + '/' + s.part; }
 // Length overall in metres; true = this exact ship, false = typical for the type.
 const LEN = { capricorn: [118.55, true], container: [266, true], ferry: [215, true], tanker: [180], ahts: [75], fishing: [24],
   jackup: [70], drillship: [230], semisub: [120], cranevessel: [200], fpso: [300], pipelay: [200], bulk: [230], vlcc: [328],
@@ -3000,13 +3073,14 @@ const TOUCH = typeof matchMedia === 'function' && matchMedia('(hover: none)').ma
 const KICK = { capricorn: 'General cargo ships', container: 'Container ships', ferry: 'Ro-ro passenger ferries', tanker: 'Tankers', ahts: 'Offshore supply', fishing: 'Fishing vessels' };
 class Component extends DCLogic {
   constructor(p){ super(p); this.state = { view: 'ship', ship: 0, part: 12, hover: null, numbers: true, query: '', face: 'side',
-    quiz: null, qScope: 'all', qMode: 'mix', qNo: 0, score: 0, total: 0, streak: 0, best: 0 };
+    quiz: null, qScope: 'all', qMode: 'mix', qEasy: false, gTerm: null, qNo: 0, score: 0, total: 0, streak: 0, best: 0 };
     window.__skInst = this;
     const h0 = readHash();
     if (h0 && !h0.quiz) {
       Object.assign(this.state, h0);
       if (location.hash !== hashOf(this.state)) try { history.replaceState(null, '', hashOf(this.state)); } catch (e) {}
-      if (h0.face !== 'side') setTimeout(() => centreView(h0.face), 60);
+      if (h0.face && h0.face !== 'side') setTimeout(() => centreView(h0.face), 60);
+      if (h0.gTerm) setTimeout(() => { const el = document.querySelector('[data-term="' + h0.gTerm + '"]'); if (el) el.scrollIntoView({ block: 'center' }); }, 120);
     }
     if (h0 && h0.quiz) setTimeout(() => this.newQ({ view: 'quiz', query: '' }), 0);
     if (!window.__skHash) {
@@ -3045,12 +3119,18 @@ class Component extends DCLogic {
   }
   componentDidUpdate(prevProps, prevState){
     const st = this.state;
-    if (prevState && ['view', 'ship', 'face', 'part'].some((k) => prevState[k] !== st[k])) {
+    if (prevState && ['view', 'ship', 'face', 'part', 'gTerm'].some((k) => prevState[k] !== st[k])) {
       const h = hashOf(st);
       if (location.hash !== h) try { history.replaceState(null, '', h); } catch (e) {}
       if (st.view === 'ship' && (prevState.face !== st.face || prevState.ship !== st.ship)) centreView(st.face);
     }
+    if (prevState && st.view === 'glossary' && st.gTerm && (prevState.gTerm !== st.gTerm || prevState.view !== 'glossary')) {
+      const id = st.gTerm;
+      setTimeout(() => { const el = document.querySelector('[data-term="' + id + '"]'); if (el) el.scrollIntoView({ block: 'center' }); }, 40);
+    }
     if (!prevState || prevState.quiz === this.state.quiz) return;
+    if (st.quiz && st.quiz.type === 'face') { centreView('front'); return; }
+    if (st.quiz && st.quiz.type === 'ship') { centreView('side'); return; }
     const t = document.querySelector('[data-quiz-target]'), sc = document.querySelector('[data-ship-scroller]');
     if (!t || !sc || sc.scrollWidth <= sc.clientWidth) return;
     const tr = t.getBoundingClientRect(), sr = sc.getBoundingClientRect();
@@ -3059,23 +3139,43 @@ class Component extends DCLogic {
   }
   newQ(over){
     const st = Object.assign({}, this.state, over);
-    const pool = st.qScope === 'all' ? SHIPS.map((x, i) => i) : [st.ship];
     const rnd = (a) => a[Math.floor(Math.random() * a.length)];
-    const prev = st.quiz;
+    const shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
+    const prev = st.quiz, nOpts = st.qEasy ? 2 : 4;
+    const kinds = st.qScope === 'all' ? ['name', 'name', 'find', 'find', 'ship', 'face'] : ['name', 'name', 'find', 'find', 'face'];
+    const type = st.qMode === 'mix' ? rnd(kinds) : st.qMode;
+    const pool = st.qScope === 'all' || type === 'ship' ? SHIPS.map((x, i) => i) : [st.ship];
+    const base = { qNo: st.qNo + 1, hover: null };
+    if (type === 'ship') {
+      let si, guard = 0;
+      do { si = rnd(pool); guard++; } while (prev && prev.si === si && guard < 20);
+      // Wrong answers come from the same group first, so the choice is not too easy.
+      const same = shuffle(SHIPS.map((x, i) => i).filter((i) => i !== si && SHIPS[i].group === SHIPS[si].group));
+      const rest = shuffle(SHIPS.map((x, i) => i).filter((i) => i !== si && SHIPS[i].group !== SHIPS[si].group));
+      const opts = shuffle([si].concat(same.concat(rest).slice(0, nOpts - 1)));
+      this.setState(Object.assign({}, over, base, { qScope: 'all', ship: si, quiz: { type, si, opts, answer: null } }));
+      return;
+    }
+    if (type === 'face') {
+      let si, face, guard = 0;
+      do { si = rnd(pool.filter((i) => SHIPS[i].views)); face = Math.random() < 0.5 ? 'front' : 'rear'; guard++; }
+      while (prev && prev.si === si && prev.face === face && guard < 20);
+      this.setState(Object.assign({}, over, base, { ship: si, quiz: { type, si, face, opts: ['front', 'rear'], answer: null } }));
+      return;
+    }
     let si, spot, guard = 0;
     do { si = rnd(pool); spot = rnd(SHIPS[si].spots); guard++; } while (prev && prev.si === si && prev.n === spot[0] && guard < 20);
     const L = SHIPS[si].list, name = L[spot[0] - 1];
-    const type = st.qMode === 'mix' ? (Math.random() < 0.5 ? 'name' : 'find') : st.qMode;
-    const others = SHIPS[si].spots.map((x) => x[0]).filter((n) => L[n - 1] !== name).sort(() => Math.random() - 0.5);
+    const others = shuffle(SHIPS[si].spots.map((x) => x[0]).filter((n) => L[n - 1] !== name));
     const opts = [spot[0]];
-    others.forEach((n) => { if (opts.length < 4 && !opts.some((o) => L[o - 1] === L[n - 1])) opts.push(n); });
-    opts.sort(() => Math.random() - 0.5);
-    this.setState(Object.assign({}, over, { ship: si, hover: null, quiz: { si, n: spot[0], type, opts, answer: null }, qNo: st.qNo + 1 }));
+    others.forEach((n) => { if (opts.length < nOpts && !opts.some((o) => L[o - 1] === L[n - 1])) opts.push(n); });
+    this.setState(Object.assign({}, over, base, { ship: si, quiz: { si, n: spot[0], type, opts: shuffle(opts), answer: null } }));
   }
   answer(n){
     const s = this.state, q = s.quiz;
     if (!q || q.answer !== null) return;
-    const L = SHIPS[q.si].list, ok = L[n - 1] === L[q.n - 1];
+    const L = SHIPS[q.si].list;
+    const ok = q.type === 'ship' ? n === q.si : q.type === 'face' ? n === q.face : L[n - 1] === L[q.n - 1];
     const streak = ok ? s.streak + 1 : 0;
     this.setState({ quiz: Object.assign({}, q, { answer: n }), score: s.score + (ok ? 1 : 0), total: s.total + 1, streak, best: Math.max(s.best, streak) });
   }
@@ -3091,7 +3191,8 @@ class Component extends DCLogic {
     const q = s.query.trim().toLowerCase();
     const pc = (v, of) => (v / of * 100).toFixed(2) + '%';
     const S = SHIPS[s.ship];
-    const face = s.view === 'ship' && S.views ? s.face : 'side';
+    const QF = s.view === 'quiz' && s.quiz && s.quiz.type === 'face' ? s.quiz.face : null;
+    const face = s.view === 'ship' && S.views ? s.face : QF || 'side';
     const SP = face === 'side' ? S.spots : S.views[face];
     const parts = SP.map(([n, ch, x, y, w, h, purpose, dotAt]) => {
       const on = s.part === n, hot = s.hover === n;
@@ -3114,26 +3215,67 @@ class Component extends DCLogic {
         style: 'flex:none;box-sizing:border-box;width:min(var(--tipw),100%);max-height:100%;overflow:hidden;background:#0B2233;color:#F3F0E8;border-radius:10px;box-shadow:0 8px 24px rgba(11,34,51,.35);display:flex;flex-direction:column' };
     }
     const sp = parts.find((p) => p.n === s.part) || parts[0];
-    const part = { n: sp.n, name: sp.name, purpose: sp.purpose };
+    const part = { n: sp.n, name: sp.name, purpose: sp.purpose,
+      words: wordsIn(sp.name + '. ' + sp.purpose).map((g) => ({ label: g.term, pick: () => this.setState({ view: 'glossary', gTerm: g.id, hover: null }) })) };
+    part.hasWords = part.words.length > 0;
     const results = [];
     if (q) {
       SHIPS.forEach((sh, si) => sh.spots.forEach(([n, chn, x, y, w, h, purpose]) => {
         const name = sh.list[n - 1];
         if (name.toLowerCase().includes(q) || purpose.toLowerCase().includes(q)) results.push({ label: name, where: 'Part ' + n + ' on the ' + sh.title, pick: () => this.spot(si, n) });
       }));
+      GLOSS.filter((g) => g.term.toLowerCase().includes(q) || g.def.toLowerCase().includes(q)).reverse().forEach((g) =>
+        results.unshift({ label: g.term, where: 'Glossary · ' + g.def, pick: () => this.setState({ view: 'glossary', gTerm: g.id, query: '' }) }));
     }
     const isQuiz = s.view === 'quiz', isExplore = s.view === 'ship';
     const box = (x, y, w, h) => 'position:absolute;left:' + pc(x, 1000) + ';top:' + pc(y, 340) + ';width:' + pc(w, 1000) + ';height:' + pc(h, 340) + ';border-radius:6px;';
-    let quiz = { showTarget: false, isFind: false, isName: false, answered: false, spots: [], options: [], modes: [] };
+    let quiz = { showTarget: false, isFind: false, isName: false, hasOptions: false, sil: false, hideLabels: false, answered: false, spots: [], options: [], modes: [] };
     const Q = s.quiz;
-    if (isQuiz && Q) {
+    const optStyle = (st) => 'min-height:52px;padding:10px 14px;border-radius:10px;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600;' + st;
+    const optLook = (answered, right, chosen) => {
+      if (answered && right) return ['border:2px solid #1F6B4A;background:#E3F1E8;color:#12402C;', 'Correct'];
+      if (answered && chosen) return ['border:2px solid #9B2C1C;background:#F8E1DC;color:#6E1F14;', 'Your answer'];
+      return ['border:1px solid #B9B09C;background:#FFFDF8;color:#0B2233;' + (answered ? 'opacity:.55;' : ''), ''];
+    };
+    const nounOf = (sh) => (/^[A-Z]{2,}/.test(sh.label) ? sh.label : sh.label.charAt(0).toLowerCase() + sh.label.slice(1));
+    const common = (ok) => ({
+      no: s.qNo, score: s.score, total: s.total, streak: s.streak, best: s.best,
+      percent: s.total ? Math.round(s.score / s.total * 100) + '%' : '0%',
+      next: () => this.newQ({}),
+      reset: () => this.newQ({ score: 0, total: 0, streak: 0, best: 0, qNo: 0 }),
+      easyOn: s.qEasy ? 'true' : 'false', toggleEasy: () => this.newQ({ qEasy: !s.qEasy }),
+      easyLabel: s.qEasy ? 'Easy mode: 2 choices' : 'Easy mode: off',
+      easyStyle: 'align-self:flex-start;min-height:40px;padding:0 14px;border-radius:999px;font-weight:600;' + (s.qEasy ? 'border:1px solid #7FC29B;background:#7FC29B;color:#0B2233;' : 'border:1px solid #6B7F8C;background:transparent;color:#F3F0E8;'),
+      modes: [['mix', 'Mixed'], ['name', 'Name it'], ['find', 'Find it'], ['ship', 'Which ship?'], ['face', 'Front or rear?']].map(([id, label]) => ({ label, on: s.qMode === id ? 'true' : 'false', pick: () => this.newQ({ qMode: id }),
+        style: 'min-height:40px;padding:0 14px;border-radius:999px;font-weight:600;' + (s.qMode === id ? 'border:1px solid #E07B2A;background:#E07B2A;color:#0B2233;' : 'border:1px solid #6B7F8C;background:transparent;color:#F3F0E8;') })),
+      verdict: ok ? 'Correct!' : 'Not quite',
+      feedbackStyle: 'display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:10px;' + (ok ? 'background:#E3F1E8;border:1px solid #1F6B4A;color:#12402C;' : 'background:#F8E1DC;border:1px solid #9B2C1C;color:#6E1F14;')
+    });
+    if (isQuiz && Q && Q.type === 'ship') {
+      const QS = SHIPS[Q.si], answered = Q.answer !== null, ok = answered && Q.answer === Q.si;
+      quiz = Object.assign(common(ok), {
+        kind: 'Which ship?', prompt: 'Which vessel has this outline?', hasOptions: true, isName: false, isFind: false, answered, showTarget: false, sil: !answered,
+        options: Q.opts.map((i) => { const [st, mark] = optLook(answered, i === Q.si, Q.answer === i);
+          return { label: SHIPS[i].label, mark, pick: () => this.answer(i), style: optStyle(st) }; }),
+        answerLine: answered ? 'It’s the ' + QS.title + '.' : '', purpose: QS.intro });
+    } else if (isQuiz && Q && Q.type === 'face') {
+      const QS = SHIPS[Q.si], answered = Q.answer !== null, ok = answered && Q.answer === Q.face;
+      quiz = Object.assign(common(ok), {
+        kind: 'Front or rear?', prompt: 'Are you looking at the front or the rear of the ' + nounOf(QS) + '?', hasOptions: true, isName: false, isFind: false, answered, showTarget: false, hideLabels: true,
+        options: [['front', 'Front (bow)'], ['rear', 'Rear (stern)']].map(([id, label]) => { const [st, mark] = optLook(answered, id === Q.face, Q.answer === id);
+          return { label, mark, pick: () => this.answer(id), style: optStyle(st) }; }),
+        answerLine: answered ? 'It’s the ' + (Q.face === 'front' ? 'front, seen from ahead.' : 'rear, seen from behind.') : '',
+        purpose: Q.face === 'front'
+          ? 'At the bow you see the anchors and the pointed stem. From ahead, the starboard side (green light) is on your left.'
+          : 'At the stern you see the rudder and propellers. From behind, the starboard side (green light) is on your right.' });
+    } else if (isQuiz && Q) {
       const QS = SHIPS[Q.si], L = QS.list, T = QS.spots.find((x) => x[0] === Q.n);
       const answered = Q.answer !== null, ok = answered && L[Q.answer - 1] === L[Q.n - 1];
       const tname = L[Q.n - 1];
-      quiz = {
-        no: s.qNo, kind: Q.type === 'name' ? 'Name the part' : 'Find the part',
-        prompt: Q.type === 'name' ? 'Which part is highlighted on the ' + (/^[A-Z]{3,}/.test(QS.label) ? QS.label : QS.label.toLowerCase()) + '?' : 'Find the ' + tname.charAt(0).toLowerCase() + tname.slice(1) + '.',
-        isName: Q.type === 'name', isFind: Q.type === 'find', answered,
+      quiz = Object.assign(common(ok), {
+        kind: Q.type === 'name' ? 'Name the part' : 'Find the part',
+        prompt: Q.type === 'name' ? 'Which part is highlighted on the ' + nounOf(QS) + '?' : 'Find the ' + tname.charAt(0).toLowerCase() + tname.slice(1) + '.',
+        isName: Q.type === 'name', hasOptions: Q.type === 'name', isFind: Q.type === 'find', answered,
         showTarget: Q.type === 'name' || answered,
         targetStyle: box(T[2], T[3], T[4], T[5]) + 'z-index:4;pointer-events:none;border:3px solid #E07B2A;background:rgba(224,123,42,.32);animation:qpulse 1.6s ease-in-out infinite;',
         spots: QS.spots.map((z, i) => {
@@ -3141,26 +3283,10 @@ class Component extends DCLogic {
           return { label: 'Area ' + (i + 1), pick: () => this.answer(z[0]),
             style: box(z[2], z[3], z[4], z[5]) + 'padding:0;cursor:pointer;' + (wrong ? 'border:3px solid #9B2C1C;background:rgba(155,44,28,.3);' : 'border:1px dashed rgba(11,34,51,.35);background:transparent;') };
         }),
-        options: Q.opts.map((n) => {
-          const right = L[n - 1] === tname, chosen = Q.answer === n;
-          let st = 'border:1px solid #B9B09C;background:#FFFDF8;color:#0B2233;', mark = '';
-          if (answered && right) { st = 'border:2px solid #1F6B4A;background:#E3F1E8;color:#12402C;'; mark = 'Correct'; }
-          else if (answered && chosen) { st = 'border:2px solid #9B2C1C;background:#F8E1DC;color:#6E1F14;'; mark = 'Your answer'; }
-          else if (answered) st += 'opacity:.55;';
-          return { label: L[n - 1], mark, pick: () => this.answer(n),
-            style: 'min-height:52px;padding:10px 14px;border-radius:10px;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600;' + st };
-        }),
-        verdict: ok ? 'Correct!' : 'Not quite',
+        options: Q.opts.map((n) => { const [st, mark] = optLook(answered, L[n - 1] === tname, Q.answer === n);
+          return { label: L[n - 1], mark, pick: () => this.answer(n), style: optStyle(st) }; }),
         answerLine: !answered ? '' : (ok ? 'That’s the ' + tname + '.' : (Q.type === 'find' ? 'You picked the ' + L[Q.answer - 1] + '. The ' + tname + ' is now highlighted.' : 'It’s the ' + tname + '.')),
-        purpose: T[6],
-        feedbackStyle: 'display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:10px;' + (ok ? 'background:#E3F1E8;border:1px solid #1F6B4A;color:#12402C;' : 'background:#F8E1DC;border:1px solid #9B2C1C;color:#6E1F14;'),
-        next: () => this.newQ({}),
-        score: s.score, total: s.total, streak: s.streak, best: s.best,
-        percent: s.total ? Math.round(s.score / s.total * 100) + '%' : '0%',
-        reset: () => this.newQ({ score: 0, total: 0, streak: 0, best: 0, qNo: 0 }),
-        modes: [['mix', 'Mixed'], ['name', 'Name it'], ['find', 'Find it']].map(([id, label]) => ({ label, on: s.qMode === id ? 'true' : 'false', pick: () => this.newQ({ qMode: id }),
-          style: 'min-height:40px;padding:0 14px;border-radius:999px;font-weight:600;' + (s.qMode === id ? 'border:1px solid #E07B2A;background:#E07B2A;color:#0B2233;' : 'border:1px solid #6B7F8C;background:transparent;color:#F3F0E8;') }))
-      };
+        purpose: T[6] });
     }
     const tab = (id, label) => { const on = s.view === id && !q; return { label, on: on ? 'true' : 'false',
       pick: () => (id === 'quiz' && !s.quiz ? this.newQ({ view: 'quiz', query: '' }) : this.setState({ view: id, query: '' })),
@@ -3168,14 +3294,23 @@ class Component extends DCLogic {
     const is = {};
     SHIPS.forEach((sh, i) => { is[sh.id] = i === s.ship && face === 'side'; if (sh.views) { is[sh.id + 'F'] = i === s.ship && face === 'front'; is[sh.id + 'R'] = i === s.ship && face === 'rear'; } });
     return {
-      tabs: [tab('ship', 'Ship anatomy'), tab('quiz', 'Quiz')],
+      tabs: [tab('ship', 'Ship anatomy'), tab('glossary', 'Glossary'), tab('quiz', 'Quiz')],
+      isGloss: s.view === 'glossary' && !q,
+      gloss: GLOSS.map((g, i) => {
+        const on = s.gTerm === g.id, sh = g.see && SHIPS.find((x) => x.id === g.see[0]);
+        return { id: g.id, term: g.term, def: g.def, cat: g.cat, catStyle: 'margin:0;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#4A5A66;' + (i && GLOSS[i - 1].cat === g.cat ? 'display:none;' : ''),
+          style: 'display:flex;flex-direction:column;gap:8px;padding:16px 18px;border-radius:12px;background:#FFFDF8;scroll-margin:90px;' + (on ? 'border:2px solid #E07B2A;box-shadow:0 0 0 4px rgba(224,123,42,.18);' : 'border:1px solid #D6CFBF;'),
+          seeLabel: sh ? 'See it on the ' + nounOf(sh) + (g.see[1] === 'side' ? '' : ' (' + g.see[1] + ' view)') : '',
+          seeStyle: (sh ? '' : 'display:none;') + 'align-self:flex-start;margin-top:auto;min-height:36px;padding:0 12px;border-radius:8px;border:1px solid #0B2233;background:transparent;color:#0B2233;font-size:13px;font-weight:600',
+          see: () => { if (!sh) return; const [id, f, n] = g.see; this.setState({ view: 'ship', ship: SHIPS.indexOf(sh), face: f, part: n, hover: null, query: '' }); } };
+      }),
       ...((z) => ({ hasSize: !!z && isExplore, size: z || { line: '', rows: [], note: '' } }))(sizeOf(S)),
       copyLink: () => this.copyLink(), copyLabel: s.copied === hashOf(s) ? 'Link copied' : 'Copy link to this part',
       quiz, isQuiz, isExplore,
       ...((list) => ({ shipsA: list.filter((x) => !x.group), shipsB: list.filter((x) => x.group === 'off'), shipsC: list.filter((x) => x.group === 'cargo'), shipsD: list.filter((x) => x.group === 'pass'), shipsE: list.filter((x) => x.group === 'work'), shipsF: list.filter((x) => x.group === 'small') }))((isQuiz ? [{ label: 'Everything', all: true }] : []).concat(SHIPS.map((sh, i) => ({ label: sh.label, i, group: sh.group }))).map((it) => {
         const on = isQuiz ? (it.all ? s.qScope === 'all' : s.qScope === 'ship' && s.ship === it.i) : it.i === s.ship;
         return { label: it.label, group: it.group, on: on ? 'true' : 'false',
-          pick: () => (isQuiz ? this.newQ(it.all ? { qScope: 'all' } : { qScope: 'ship', ship: it.i }) : this.setState({ ship: it.i, part: SHIPS[it.i].spots[0][0], hover: null, face: 'side' })),
+          pick: () => (isQuiz ? this.newQ(it.all ? { qScope: 'all' } : Object.assign({ qScope: 'ship', ship: it.i }, s.qMode === 'ship' ? { qMode: 'mix' } : {})) : this.setState({ ship: it.i, part: SHIPS[it.i].spots[0][0], hover: null, face: 'side' })),
           style: 'min-height:44px;padding:0 16px;border-radius:999px;font-weight:600;' + (on ? 'border:1px solid #0B2233;background:#0B2233;color:#F3F0E8;' : 'border:1px solid #B9B09C;background:#FFFDF8;color:#0B2233;') };
       })),
       is,
@@ -3184,9 +3319,9 @@ class Component extends DCLogic {
         style: 'min-height:40px;padding:0 14px;border:0;border-radius:6px;font-weight:600;white-space:nowrap;' + (face === id ? 'background:#0B2233;color:#F3F0E8;' : 'background:transparent;color:#0B2233;') })),
       prevFace: () => this.turn(-1), nextFace: () => this.turn(1),
       swipeHint: S.views && isExplore ? 'Swipe sideways to see the whole drawing. Swipe on at either end to turn the ship.' : 'Swipe sideways to see the whole drawing.',
-      ship: { title: S.title, intro: S.intro, count: SP.length,
+      ship: { title: quiz.sil ? 'Mystery vessel' : S.title, intro: quiz.sil ? 'Look closely at the outline, then pick its name below the drawing.' : S.intro, count: SP.length,
         kicker: isQuiz ? 'Quiz · ' + (s.qScope === 'all' ? 'all vessels' : 'this one only') : (S.kicker || KICK[S.id] || 'Ships') + ' · ' + (face === 'side' ? '' : FACES.find((f) => f[0] === face)[1] + ' view · ') + SP.length + ' parts to explore',
-        hint: isQuiz ? (Q && Q.type === 'find' ? (TOUCH ? 'Tap' : 'Click') + ' the part on the drawing.' : 'Look at the highlighted part and pick its name.') : (TOUCH ? 'Tap any part to see its name and what it does.' : 'Hover over any part to see its name and what it does. Click it to pin it below.'), facts: S.facts.map(([k, v]) => ({ k, v })), hasFacts: S.facts.length > 0,
+        hint: isQuiz ? (Q && Q.type === 'ship' ? 'Hull shape, masts, cranes and funnels are the clues.' : Q && Q.type === 'face' ? 'Anchors are at the bow; rudder and propellers at the stern.' : Q && Q.type === 'find' ? (TOUCH ? 'Tap' : 'Click') + ' the part on the drawing.' : 'Look at the highlighted part and pick its name.') : (TOUCH ? 'Tap any part to see its name and what it does.' : 'Hover over any part to see its name and what it does. Click it to pin it below.'), facts: S.facts.map(([k, v]) => ({ k, v })), hasFacts: S.facts.length > 0,
         list: S.list.map((name, i) => ({ n: i + 1, name })), listCount: S.list.length, listTitle: S.group && S.group !== 'off' ? 'Parts on this drawing' : 'Full parts list' },
       parts, part, tip, hasTip: !!tip,
       leave: () => this.setState({ hover: null }),
