@@ -7,12 +7,13 @@ An interactive guide to ships and offshore units, based on
 
 ## What's inside
 
-- **Ship anatomy:** 29 vessels drawn in side view, grouped as in the book:
-  - Ships from Chapter 1: multi-purpose ship, container ship, car & passenger ferry, chemical tanker, anchor handling tug supplier, fishing vessel. Each also has a front view and a rear view with their own numbered parts: switch with the Side / Front / Rear buttons, or swipe past either end of the drawing on a phone.
-  - Cargo ships from Chapter 3: bulk carrier, crude oil tanker, LNG carrier, reefer, ro-ro carrier, heavy-lift ship, cattle ship.
+- **Ship anatomy:** 39 vessels, each drawn three ways (side, front and rear) with numbered parts. Switch with the Side / Front / Rear buttons, or swipe past either end of the drawing on a phone. They are grouped as in the book:
+  - Ships from Chapter 1: multi-purpose ship, container ship, car & passenger ferry, chemical tanker, anchor handling tug supplier, fishing vessel.
+  - Cargo ships from Chapter 3: bulk carrier (with a midship cross-section of its ballast tanks), crude oil tanker, LNG carrier, reefer, ro-ro carrier, heavy-lift ship, cattle ship.
   - Passenger ships from Chapter 3: cruise ship, sailing yacht.
   - Service and navy vessels from Chapter 3: tug, icebreaker, trailing suction hopper dredger, cutter suction dredger, cable-laying ship, frigate, submarine, aircraft carrier.
   - Offshore units from Chapter 3: jack-up rig, drill ship, semi-submersible, crane vessel, FPSO, pipelay vessel.
+  - Beyond the book, added for this project: car carrier, LPG carrier, fast ferry, research vessel and wind turbine installation vessel in their groups, plus a Small craft group: pilot boat, rescue lifeboat, motor yacht, harbour fireboat and push boat. Their part names and figures are typical values, not taken from the book.
 
   Hover over a part to see its name and what it does. Click it to pin it and jump to the chapter that explains it.
 - **Quiz:** "Name it" (pick the name of the highlighted part) and "Find it" (click the named part on the drawing), with score and streaks. Quiz one vessel or all of them.
