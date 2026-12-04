@@ -1,0 +1,1401 @@
+# ui
+xl0ugl	The {ship} is about as long as a football pitch ({len}).
+jj2x6o	The {ship} is about {n} football pitches long ({len}).
+1jeg56i	The {ship} is about as long as a bus ({len}).
+1usj85z	The {ship} is about {n} buses long ({len}).
+iumml1	This vessel
+1iq85am	Football pitch
+5cycm0	City bus
+1i84mn4	Person
+1cf15s3	Length overall of this ship.
+1fpxt5y	Typical length overall for this type of vessel. The drawings are not to scale.
+jsxwnz	Ship Knowledge — Interactive Guide
+z566ko	Part {n} on the {ship}
+mbtrw5	Glossary
+cjza8h	Correct
+978jqg	Your answer
+1478gr2	{p} correct · streak {s} · best {b}
+1975d4i	Easy mode: 2 choices
+1eah51l	Easy mode: off
+1fii6jc	Mixed
+122bklr	Name it
+1pkraxv	Find it
+ppvqvt	Which ship?
+wrxa2m	Front or rear?
+1tb0hlc	Correct!
+lhrdqo	Not quite
+wwfv0r	Which vessel has this outline?
+je25kx	It’s the {x}.
+1h8awh5	Are you looking at the front or the rear of the {ship}?
+1gwec5j	Front (bow)
+85iyya	Rear (stern)
+1i2d6xy	It’s the front, seen from ahead.
+1m9fgse	It’s the rear, seen from behind.
+12403s	At the bow you see the anchors and the pointed stem. From ahead, the starboard side (green light) is on your left.
+hk2urf	At the stern you see the rudder and propellers. From behind, the starboard side (green light) is on your right.
+1ar26	Name the part
+r2rtwi	Find the part
+3zit1p	Which part is highlighted on the {ship}?
+1ssoa12	Find the {part}.
+1w5vdlg	Area {n}
+15f0651	That’s the {x}.
+1msjqgg	You picked the {a}. The {b} is now highlighted.
+1mm1nn7	Side view
+1bo1g3t	Front view
+oervz8	Rear view
+1scrs9d	39 ships and boats drawn from the side, front and rear. Tap any part to see what it is and what it does, then test yourself in the quiz.
+1v0ci4i	39 ships and boats drawn from the side, front and rear. Hover over any part to see what it is and what it does, then test yourself in the quiz.
+1i847u7	Interactive guide
+1wdrmeb	Ship Knowledge
+16binjc	Search all parts
+1bm6j4r	e.g. rudder, ballast tank, winch
+13ulfuc	{n} results for “{q}”
+ozrfba	Clear search
+d8bual	Answer options
+1ql9y3r	Question type
+s36fud	Size comparison
+1keh1vx	Sections
+q5w460	View
+1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
+1yn5uv8	Ships
+t5o7r8	Cargo ships
+1drt8fk	Passenger ships
+16gq7da	Service & navy
+rvp050	Offshore units
+1rvdcge	Small craft
+1r2xdf8	Part
+6ikx1	Question
+ns6pt0	Next question
+khd7f0	Your score
+1h99ke	Restart score
+183ypxb	How big is it?
+1yjodl0	Words to know:
+e9bumu	Drawings are simplified schematics, not to scale.
+2kiv4e	Turn the ship one way
+1kj5h4z	Turn the ship the other way
+16us7mj	Language
+ig9vv2	Ship anatomy
+1m6nthw	Quiz
+pckhfd	See it on the {ship}
+1k72qkl	See it on the {ship} ({view})
+foo2qb	Link copied
+867cs4	Copy link to this part
+1unt64g	Everything
+1y7mixd	Swipe sideways to see the whole drawing. Swipe on at either end to turn the ship.
+tnxce2	Swipe sideways to see the whole drawing.
+1rawewg	Mystery vessel
+1503tw0	Look closely at the outline, then pick its name below the drawing.
+1gv5oe7	all vessels
+tm4xy5	this one only
+10ebeod	{n} parts to explore
+ij6lz8	Hull shape, masts, cranes and funnels are the clues.
+f3d4hv	Anchors are at the bow; rudder and propellers at the stern.
+1odmqdo	Tap the part on the drawing.
+j8ttib	Click the part on the drawing.
+39yxox	Look at the highlighted part and pick its name.
+1ccwot9	Tap any part to see its name and what it does.
+19rxguv	Hover over any part to see its name and what it does. Click it to pin it below.
+13wndei	{title} · {n} items
+za6jxo	Parts on this drawing
+1jeawsu	Full parts list
+1gq1ozj	Hide numbers
+1jn8gki	Show numbers
+1mucpah	FRONT VIEW
+5r5wp0	REAR VIEW
+e02o6g	from ahead, looking aft
+1q2izns	from astern, looking forward
+15bxtlr	STARBOARD
+a9kw12	PORT
+mk2cv9	MIDSHIP CROSS-SECTION
+65vpcg	ballast
+11608iv	cargo
+1c7sa7s	hold
+ngmf2i	waterline
+yufhe0	General cargo ships
+i4nbkz	Container ships
+yfjo5a	Ro-ro passenger ferries
+n5rt8j	Tankers
+vjicwm	Offshore supply
+1ddwhva	Fishing vessels
+mngm69	multi-purpose ship
+1b8v3mm	ferry “Pride of Hull”
+1urtgbm	container ship “Nedlloyd Europa”
+19vxdc	push boat on its own
+# glossary
+1gjwkfv	Directions
+1o5i5xn	Bow
+bhurdo	The front end of a ship.
+1obxazl	Stern
+iy23vd	The back end of a ship. The rudder and propellers are usually here.
+gkqqzn	Port and starboard
+13ab6an	Left and right, as seen by someone on board facing the bow. They stay the same whichever way you turn. At night the port side shows a red light and the starboard side a green one. Starboard comes from the old “steering board”, a steering oar that hung on the right-hand side.
+1kifsbn	Fore and aft
+8ep3vb	Fore means towards the bow, aft towards the stern. A ship going ahead moves forwards; going astern, it moves backwards.
+njyg84	Midships
+1lpqkhe	The middle of the ship, halfway between bow and stern.
+z4mfiy	Hull and structure
+1u9gm3a	Hull
+1prafc9	The watertight body of the ship: its bottom, sides and main deck. Everything else is built on top of it.
+i4vpik	Keel
+1vncuuc	The backbone of the ship, running along the middle of the bottom from bow to stern. Bilge keels are long fins lower down on the sides that damp the rolling.
+1eqqnzf	Double bottom
+15ut6r1	A second, inner bottom above the outer one. If the outer bottom is holed on a rock, the ship stays afloat. The space between is used for ballast water or fuel.
+13sxu0r	Bulkhead
+1ajc41g	A wall inside the ship. Watertight bulkheads split the hull into compartments, so one leak cannot flood the whole ship. The collision bulkhead, just behind the bow, is the strongest.
+4x2nd4	Deck
+12p6pho	A floor of the ship. The main deck closes the top of the hull; the decks above it belong to the superstructure.
+14g0orn	Forecastle
+mt58l6	The raised deck right at the bow, where the anchors and mooring winches are. Sailors say “foc’sle”.
+1hz8j2x	Superstructure
+pacvqr	Everything built on top of the main deck, such as the accommodation block where the crew live and the bridge.
+1nybcq8	Bridge
+207oxp	The room from where the ship is steered and navigated, high up with a view all round. Also called the wheelhouse.
+35fzdt	Moving and steering
+8lzkrn	Bulbous bow
+oo7opc	A rounded bulb sticking out under water at the bow. It makes a wave of its own that cancels part of the bow wave, so the ship uses less fuel.
+1ffbu7j	Rudder
+1oi83jy	A flat blade behind the propeller. Turning it pushes the stern sideways, so the ship turns.
+2hov98	Propeller
+1ms1bz8	Turning blades that push water backwards so the ship moves forwards. Sailors also call it the screw.
+p0g66o	Thruster
+1odfcbs	A propeller in a tunnel across the bow or stern. It pushes the ship sideways, so it can berth without tugs.
+1pgmu0b	Size and weight
+130kv90	Length overall
+dt6sel	The length of the ship from the tip of the bow to the end of the stern, often written LOA. The size strip under each drawing compares it with things you know.
+3xsn4q	Beam
+javjjt	The width of the ship at its widest point. Also called breadth.
+1lz5jze	Waterline
+1936fer	The line where the water meets the hull. It moves up the side as the ship is loaded, and down as it is unloaded.
+1sb25ra	Draught
+6yjag7	How deep the bottom of the ship is below the waterline. A loaded ship has a deeper draught, so it needs deeper water. Numbers painted on the bow and stern show it. Spelled “draft” in American English.
+h33sb5	Freeboard
+x65v6k	The height of the ship’s side above the water, from the waterline up to the main deck. More freeboard keeps the deck drier in waves.
+6wvjwh	Load line
+dyhnp4	A mark painted on the ship’s side, also called the Plimsoll mark, that shows how deep it may be loaded. There are separate lines for summer, winter, the tropics and fresh water.
+1ooa8za	Displacement
+1v1cygs	The weight of the water the ship pushes aside. It equals the weight of the ship and everything on board.
+y7w2pv	Deadweight
+1x94lr5	How much weight the ship can carry: cargo, fuel, fresh water, stores and crew together, in tonnes. Written DWT.
+37gfmz	Gross tonnage
+1543xba	A measure of how much space is enclosed inside the ship, not of its weight. Harbour fees and many rules are based on it.
+1crwbzk	Ballast
+cdx5vo	Sea water pumped into tanks to make an empty ship sit deeper and steadier, so the propeller stays under water. It is pumped out again when cargo comes on board.
+ct5tqf	Cargo
+cqyh94	Hold
+1u98foh	A large cargo space inside the hull, below the main deck.
+1a9s81	Hatch
+1vjfff8	The opening in the deck above a hold, closed by steel hatch covers. The raised rim around it is the hatch coaming.
+bpwin9	TEU
+zlj6vs	Twenty-foot equivalent unit: the space of one standard 20-foot container. A ship of 3,604 TEU can carry 3,604 of them, or about half as many 40-foot ones.
+z6uwgq	Ro-ro
+kkplb3	Roll on, roll off: cargo that drives on and off on its own wheels over ramps, such as cars, trucks and trailers.
+1al3e1w	Mooring
+1lf5ufx	Tying a ship to a quay or buoy with ropes called mooring lines, using winches, bollards and fairleads.
+1rd7vwg	Anchor and windlass
+bhzm8k	The anchor holds the ship in place on the sea bed. The windlass is the winch that lets the anchor chain out and heaves it back in.
+1wjcct0	Speed and distance
+1brr29j	Knot
+1xvvato	The unit of speed at sea: one nautical mile per hour, about 1.85 km/h. A ship doing 20 knots goes about 37 km/h.
+vaup49	Nautical mile
+8y9dx1	1,852 metres: the distance of one minute of latitude on the globe, which is why sea charts use it.
+# ship capricorn
+16hn1xl	Multi-purpose
+754h93	Multi-purpose ship “Capricorn”
+pc8dxb	A general cargo ship that carries almost anything: bulk, steel coils, paper, project cargo and containers, in holds that movable bulkheads can divide.
+ak274d	Length o.a.
+j76yx8	118.55 m
+foch1t	Breadth
+1gvvcuu	15.20 m
+1p1j8m6	Design draught
+1be9cfx	6.30 m
+lbkksv	8600 t
+1rj0qr0	Steers the ship. Turned by the steering engine, it deflects the water flowing from the propeller and turns the stern to one side.
+4frfom	Turns the engine’s power into thrust that pushes the ship forward, driven by the shaft from the main engine.
+m1ivba	Main engine with gearbox and shaft generator
+u5jooz	The diesel engine that drives the propeller through a reduction gearbox. The shaft generator on the same line makes electricity while sailing.
+1j2i24k	CO₂ bottles in CO₂ room
+h6l5i4	Storage of CO₂ bottles for the fixed fire-extinguishing system. In a fire, CO₂ floods a closed space such as the engine room and smothers the flames.
+11q8m7g	Man overboard boat (MOB)
+12p6goc	A fast rescue boat used to pick up a person who has fallen overboard, or to help other boats in the water.
+1ra9e1w	Free fall lifeboat
+14aotsj	An enclosed lifeboat on a sloping ramp at the stern. When released it slides into the sea with the crew strapped in, so the ship can be abandoned in seconds.
+1gurctl	Crane for MOB, lifeboat, liferaft and provisions
+19050m3	A deck crane that lowers and lifts the rescue boat, lifeboat and liferafts, and brings the ship’s stores on board.
+ir2z83	Funnel with all exhaust pipes
+86vtgk	Carries the exhaust pipes of the main engine and generators high above the deck, so smoke and fumes blow clear of the ship.
+wra5ff	Rear mast with navigation lights
+2i50td	The aft mast. It carries the navigation lights that tell other ships at night which way this ship is heading and what it is doing.
+1oa0345	Cross trees with radar scanners
+nmpvwm	A cross-piece high on the mast that holds the radar scanners, giving them a clear, long-range view all around.
+1gx8c7y	Topdeck with magnetic compass and search light
+1riwyf2	The open deck on top of the wheelhouse. The magnetic compass sits here, away from steel that would disturb it, together with the searchlight.
+1t4lnhn	Accommodation
+bu613m	Living quarters for the crew — cabins, galley and mess rooms — with the wheelhouse (bridge) on top, from where the ship is navigated.
+negd3s	Hatch cradle
+c8jf64	Heavy fuel oil tank
+6laclf	A tank holding heavy fuel oil, the thick and cheap fuel burnt by the main engine. It is heated so it can be pumped.
+ksl7x1	Bulk cargo
+15pa6oy	Loose cargo such as grain, ore or coal, poured straight into the hold. Its surface is trimmed level so it cannot shift when the ship rolls.
+1fg2ugl	Vertical bulkhead or pontoon
+n8g1u8	A movable bulkhead (pontoon) that can be placed in different positions to split a hold, so different cargoes can be kept apart.
+imub57	Heavy cargo, steel coils
+1d4oov2	Heavy cargo with a high weight in a small space. It is stowed low on the tanktop and wedged and lashed so it cannot roll.
+lg6nv6	Project cargo
+1xxb2w1	Large single items such as machinery or plant parts that do not fit a container and need their own securing plan.
+1u3d5si	Horizontal decks or hatch covers
+z8702w	Steel covers that close the hold openings weathertight at sea. When lifted they can also serve as an extra deck inside the hold.
+81wz6k	General cargo, rolls of paper
+1qb2zl8	Typical general cargo: rolls of paper stowed on end. The hold must stay dry and clean, which is why hold maintenance matters.
+1lv18f4	Shear strake
+1nq4v66	The top strake of plating on the ship’s side. It is one of the most highly stressed parts of the hull when the ship bends in waves, so it is made extra strong.
+1ylull9	Hold fan
+lrelfl	Fixed bulkhead
+n5pshx	A fixed watertight wall across the hull. It divides the ship into compartments so one leak does not flood everything, and it stiffens the hull.
+k8g5ou	Container pedestal
+1m08ksg	Tanktop, max. load 15 t/m²
+ss76ti	The top plating of the double bottom, which forms the floor of the hold. The Capricorn’s tanktop can carry up to 15 tonnes per square metre.
+5ayuyv	Containers, 5 rows, 3 bays
+1pxfll1	Containers carried on top of the hatch covers. On the Capricorn they stand 5 rows wide and 3 bays long, locked to the covers with twistlocks and lashings.
+phuppp	Hatch coaming
+1wrjw63	The raised steel rim around a hatch opening. It keeps sea water out of the hold and carries the hatch covers and their seals.
+a36wzw	Wing tank (ballast)
+1jqm3jz	Void
+p4svbg	Stacked hatches
+1ywrzr9	Top light, range light
+1kef2fr	The fore mast with the top (masthead) light. Seen together with the lower aft light, it shows other ships the direction this ship is heading.
+zshkk7	Breakwater
+d47e8f	An angled steel wall on the forecastle. It deflects sea water breaking over the bow and protects the deck cargo behind it.
+1tzczkh	Anchor winch
+29i1iy	The windlass, which heaves in and pays out the anchor chain. Its drums are also used to handle mooring lines.
+1f3owjn	Collision bulkhead
+uj8qq9	The strongest watertight bulkhead, just behind the bow. If the bow is holed in a collision, it stops water from flooding the rest of the ship.
+1e92peb	Deeptank
+1adpyh1	Bow thruster in nozzle
+1nre4tz	A propeller in a tunnel across the bow. It pushes the bow sideways so the ship can berth without tugs.
+1wg6dhk	Forepeak tank in bulbous stem
+thksio	A ballast tank inside the bulb at the bow. The bulbous bow itself reduces the bow wave, which saves fuel at service speed.
+alxvnl	Port side
+t3ystl	The left-hand side of the ship when you look forward. At night it shows a red sidelight. Seen from ahead it is on your right; seen from astern, on your left.
+ob4cpi	Starboard side
+rs3ai4	The right-hand side of the ship when you look forward. At night it shows a green sidelight. Seen from ahead it is on your left; seen from astern, on your right.
+# ship container
+x0jipu	Container ship
+18dstwo	Open container ship “Nedlloyd Europa”
+1b7gm9e	An open-top container ship: the holds have no hatch covers, so containers stand in cell guides from the tanktop to high above deck. Every box has an address: bay, row and tier.
+serueh	Capacity
+oc4062	3604 TEU
+yokw26	48,508
+2w2xwg	Speed
+7hyl0g	23.5 knots
+1ovbg4b	Engine
+xvhrif	41,615 hp Sulzer
+4d40nv	Steers the ship. Turned by the steering engine, it deflects the water flowing from the propeller and swings the stern to one side.
+g7sfjs	Stem
+1u9tmsi	The front edge of the hull where the two sides meet. It cuts through the water and is strengthened against impact.
+z62kjb	Container with a length of 40 feet (FEU) on a 40′ stack
+14dgmwf	A 40-foot container (FEU, forty-foot equivalent unit) stowed on a stack built for 40-foot boxes.
+jqv649	Container with a length of 20 feet (TEU) on a 20′ stack
+pcmt8c	20-foot containers (TEU, twenty-foot equivalent unit) stowed two in the space of one 40-footer. The TEU is the unit for a ship’s capacity: this one carries 3604.
+1li09b9	Accommodation ladder
+1rsx2w5	A gangway that is lowered along the ship’s side so people can board from the quay or a launch.
+p7x5b1	Pilot or bunker door
+11bnzk2	A door in the hull side through which the pilot boards and the fuel (bunker) hoses are taken in.
+1y8owso	Container guide rail
+13skooq	Vertical steel guides (cell guides) in the hold. Containers slide down them into place, so no lashing is needed below deck.
+x1q9fs	Row no 11
+7rle64	Rows run across the ship and are numbered from the centreline outwards: odd numbers to starboard, even numbers to port. Row 11 is the sixth row to starboard, the outermost here.
+ujqop2	Row no 04
+1yx0ifc	Rows are numbered from the centreline outwards, odd to starboard and even to port. Row 04 is the second row to port of the centreline.
+qbx0eg	Tier no 08
+qit089	Below deck the tiers are numbered 02, 04, 06… from the tanktop up, so tier 08 is the fourth layer in the hold.
+1rlfqc9	Wing tank (water ballast)
+1kj0m9e	Service gallery
+2mspf1	Fixed stack
+hcfba5	Movable stack
+w7nypc	Bay no 15
+1hruok7	A bay is one cross-section of container positions, counted from bow to stern. Odd numbers such as 15 mark positions for 20-foot boxes.
+whkewc	Bay no 06
+d2glv1	Even bay numbers such as 06 mark a 40-foot position, which takes the space of two odd-numbered 20-foot bays.
+u8ivpm	Tier no 86
+c9duu1	A tier is one horizontal layer of containers. Above deck the tiers are numbered upward from 82 in even numbers, so tier 86 is the third layer on deck.
+scjydf	Cells, hold 1 and 2, for containers with dangerous goods (explosives)
+1wwob0q	Cells in the forward holds kept for containers with dangerous goods such as explosives, well away from the accommodation and engine room.
+1veyyrz	Container support
+v7s86y	An angled wall on the forecastle that deflects green seas breaking over the bow, protecting the containers behind it.
+1gv16mm	A bulb below the waterline at the bow. It makes its own wave that cancels part of the bow wave, cutting resistance and fuel use.
+# ship ferry
+1lq4x97	Ferry
+kdc7lm	Car & passenger ferry “Pride of Hull”
+m7q7qe	A Ro-Ro passenger ferry: trailers and cars drive on through the stern, while passengers spend the night in cabins, lounges and restaurants above the vehicle decks.
+biki2t	Becker rudder
+wosqrl	A rudder with a hinged flap on its trailing edge. The flap gives much more steering force at low speed, which helps when berthing.
+1fw71av	Controllable pitch propeller
+hedfpl	A propeller whose blades can be turned to change their pitch, so speed and even astern thrust are set without changing engine speed.
+2wktgz	Sterntube
+u4cwfk	Ballast tank
+1d42kg1	Aft engine room with gearbox
+136pxny	The aft engine room, with the gearbox that connects the main engines to the propeller shafts.
+1sj23tm	Seawater inlet chest
+jhv8cy	Forward engine room with 1 of the 4 main engines
+sgd76k	One of the two engine rooms. The four main engines are split between them, so the ship can keep going if one room is lost.
+16c79z7	Stern ramp
+207ob	A hinged ramp in the stern that is lowered onto the quay so vehicles can drive straight on and off.
+8wx49b	Mooring gear
+70erf0	CO₂ battery space
+t6ep4h	Harbour control room for loading officer
+1kn3ej	Maindeck for trailers and double stacked containers
+65wg0y	The main vehicle deck. Freight trailers and double-stacked containers drive on and off through the stern ramp.
+1p9xnah	Gangway
+nuf8yq	Outside decks
+iegzmb	Lifeboat hanging in davits
+1bllaf0	Lifeboats hanging in davits along the ship’s side, ready to be lowered with passengers on board.
+bvsir2	Deck 11
+1qkllax	Funnel
+3jt89q	Carries the exhaust pipes of the main engines and generators high above the decks, so fumes blow clear of passengers.
+1f74okg	Exhaust pipes
+2wcoas	Panorama lounge
+176sh2f	Officer and crew mess
+1yw11a7	Passenger cabins
+3gi9f3	Cabins for passengers on the overnight crossing, on the decks above the vehicle decks.
+8krjp3	Fast-rescue boat
+m69qcd	A fast rescue boat for man-overboard situations and for marshalling liferafts during an evacuation.
+1rw4lv7	Driver accommodation
+4y5r7t	Upper trailer deck
+10btf8t	A second vehicle deck above the main deck, reached by internal ramps, so more trailers fit on board.
+1wiufn4	Ramp to lower hold
+1tij185	Stabilizer, retractable
+bp8b3x	Fins that swing out from the hull at sea to reduce rolling for passenger comfort. They fold back into the hull in port.
+zbz497	Shops and restaurants
+5u4yh	Helicopter deck
+17c8tex	Entertainment spaces and bars
+18sxasi	Lounges, bars and other public spaces where passengers spend the crossing.
+opr9vh	Fan room
+36ltkv	Heeling tank
+10vf4um	Ro-ro cargo
+x3kqnc	Web frame
+1iimpt2	Car deck
+1t7fv8f	Marine evacuation system
+1gexa9t	A chute or slide that drops from the ship’s side into large inflatable rafts, so hundreds of passengers can leave quickly.
+1s0fg6y	Cinema
+14xu3fr	Satellite dome for internet
+1vkqs3j	A white radome over the satellite antenna that gives passengers and crew internet at sea.
+1dgtj8g	Satellite dome for communication (Inmarsat)
+1i7ydk1	The radome of the Inmarsat satellite antenna, for telephone, data and distress messages (GMDSS).
+1jn75f4	Radar mast
+1hlc8ne	The mast carrying the radar scanners, high above the superstructure for a clear view all around.
+1xczya9	Officer cabins
+1nhsw68	Wheelhouse
+1uwcp6z	The navigation bridge at the front of the top deck, with the controls for engines, rudders and thrusters.
+1piuwb2	Car deck fan room
+1k87d45	The deck at the bow that carries the anchor windlasses and mooring winches.
+1eagvkk	Anchor
+adqk1s	Holds the ship in place when it is not alongside; dropped and heaved by the windlass on the forecastle.
+castql	Bow thrusters
+# ship tanker
+1z6cy4	Chemical tanker
+1brqh2l	A tanker built to carry many different liquid chemicals at once. Each tank has its own pump and pipes, and the tank walls are smooth so they can be cleaned between cargoes.
+1hei1ig	Balanced rudder with conventional propeller
+8ldukc	A balanced rudder has part of its blade ahead of the rudder stock, so less force is needed to turn it. A conventional fixed propeller turns ahead of it.
+15xrvkr	Auxiliary unit
+1nv1in1	Lifeboat in gravity davits
+4mwda0	Davits whose arms swing out under the lifeboat’s own weight when the brake is released, so it can be lowered without power.
+1pppc5c	Hydraulic prime mover
+1u98t5l	Cargo control room
+19s0ju4	From here the officers run loading and discharging: pumps, valves, tank levels and pressures.
+15v8in8	Tank heating / tankwash room
+f6aemu	Cofferdam, empty space between two tanks
+1vrxjyr	An empty space between two tanks, or between the tanks and the engine room, so a leak from one cannot reach the other.
+ct6t7r	Vent pipes with pressure-vacuum valves
+1q1bm6d	Each tank breathes through a vent pipe. Its pressure-vacuum valve lets vapour out while loading and air in while discharging, keeping the tank within safe pressure.
+1kf8ivs	Hydraulic high pressure oil and return lines for anchor and mooring gear
+1694sp5	Hose crane
+feqnk8	A small crane that lifts the heavy cargo hoses between the quay and the manifold.
+1yplqm9	Manifold
+3oe42j	The row of pipe connections midships where the shore hoses are coupled for loading and discharging.
+s31u79	Wing tank in double hull
+1upwfzp	Double bottom tank
+1lz12c4	The space between the outer bottom and the tanktop, used for ballast water. It protects the cargo if the bottom is damaged.
+16u69x4	Tanktop
+1d6g5eq	Longitudinal vertically corrugated bulkhead
+15jgpf1	Transverse horizontally corrugated bulkhead
+l3w7fl	A tank wall folded into corrugations. The folds make it stiff without internal frames, so the tanks have smooth walls that are easy to clean.
+t1txe3	Cargo pump
+wvqznc	Every tank has its own pump, so different chemicals never share a pipe and cannot mix.
+1sc4crm	Catwalk
+uaiy2m	A raised walkway above the deck pipes, so the crew can move fore and aft safely, even with water on deck.
+19a5bnr	Railing
+12gzs7d	Deck longitudinals
+1e30au4	Deck transverses
+1kjr5gw	Cargo heater
+13jdpaa	Forecastle deck with anchor and mooring gear
+10uwmww	The raised deck at the bow carrying the anchor windlass and mooring winches.
+ef1smk	Bow thruster
+# ship ahts
+oylxtt	AHTS
+1dq4egi	Anchor Handling Tug Supplier (AHTS)
+1ylcka9	A workhorse of the offshore industry: it tows drilling rigs, lifts and sets their anchors, and supplies platforms with fuel, water, cement and drilling mud.
+171clc1	Stern roll for anchor handling
+jkgxnl	A large roller across the stern. Rig anchors and their wires are hauled up over it onto the deck.
+eh4wuk	Stoppers for anchor handling
+4fwi7h	Stoppers that clamp a chain or wire on deck, so it can be connected or disconnected safely while under load.
+1ojeh64	Steering engine
+1nzk0ce	Hydraulic machinery that turns the rudder on orders from the bridge.
+4hv9tr	Starboard ducted propeller
+5z331p	A propeller turning inside a ring-shaped nozzle (duct). The duct adds thrust at low speed, which is exactly what towing needs.
+b3xg95	Stern tube
+8ygej7	Transverse thruster
+ys7fse	A tunnel thruster in the stern. With the bow thrusters it can push the ship sideways and hold it next to a platform.
+1jxtttm	Cofferdam
+1c7so4e	An empty space between tanks, so a leak from one tank cannot contaminate the next.
+s6jjv6	Tanks for dry bulk cargo, e.g. cement
+1fsptn9	Pressure tanks below deck for dry bulk such as cement, which is blown ashore to the platform with compressed air.
+54fud0	Mud tanks
+c3e9e0	Tanks for drilling mud, the heavy fluid a platform uses to cool the drill and control the pressure in the well.
+1afa6nc	Propeller shaft
+17pthnn	(Reduction) gear box
+1e1lx7d	Reduces the high engine speed to the slower speed at which the propeller works best.
+1f2oy0q	Main engine
+sp0702	The diesel engine that drives the propeller; a big AHTS needs a lot of power for towing.
+lza0mx	Fire pump
+gx8hz3	Life rafts
+tc5mn0	Inflatable liferafts packed in canisters that open automatically if the ship sinks.
+7ui7xb	MOB-boat with crane
+9omwnm	A man-overboard boat with its own crane, to pick up people from the water.
+10kwb19	Storage reel for steel wires for anchor handling
+hqy48	Drums holding the long steel wires used for towing and anchor handling.
+1jkaey4	Anchor handling winch
+h75zyk	A very powerful winch that tows rigs and lifts their anchors from the seabed.
+of78it	Bridge with controls for deck gear and ship’s steering
+1p48z2z	Besides the forward steering position, the bridge has an aft-facing station with controls for the deck winches and steering, so the officer can watch the work on deck.
+1qtpotz	Fire fighting monitor
+yqiocf	A powerful water cannon to fight fires on other ships or offshore platforms.
+16fy9el	Radar antennas
+1imxm3h	Radar scanners on the mast, used for navigation and keeping clear of platforms and other ships.
+1me0e1z	Antenna for communication system / satellite antenna
+zesoql	A dome for satellite communication: telephone, data and distress messages.
+1pthlle	Watertight bulkhead
+1pravl2	A watertight wall across the hull, so a leak in one compartment cannot flood the next.
+i2f2jt	Anchor windlass, below deck
+1yba53n	The anchor windlass, placed below deck where it is protected from the heavy seas that sweep the bow.
+86ivcw	Azimuth thruster
+1nn7cbg	A propeller that can turn through 360° under the hull, giving thrust in any direction for manoeuvring and holding position.
+# ship fishing
+1v73rb5	Fishing vessel
+j46jhu	Fishing vessel (Eurocutter) “Z575”
+1cknypt	A Eurocutter: a compact fishing vessel with the wheelhouse forward and an open working deck aft, rigged with derricks, winch and net drum to handle the fishing gear.
+n16fmo	Jet nozzle
+qa3ms6	A nozzle (duct) around the propeller that gives extra pull at low speed, ideal for towing nets.
+y7yzlq	Engine room
+1sb5z3v	The machinery space at the aft end of the hull, closed off from the fish hold by a watertight bulkhead.
+347h6w	Engine room bulkhead
+1sapur2	A watertight wall that separates the engine room from the fish hold.
+1erkx2d	The diesel engine that drives the propeller and powers the winch and net drum.
+1ow88ub	Fuel tanks, two wing tanks and a centre tank
+1du9d8g	Fuel is carried in two wing tanks and a centre tank, so trim and heel stay balanced as fuel is used.
+1oha48g	Starboard bracket pole, used when fishing with nets and otter boards
+17v03fg	A boom swung out over the starboard side. While fishing it spreads the nets and otter boards away from the hull; in port it is topped up against the mast.
+wouhn9	Mast aft
+qsazqv	The aft mast, carrying lights and blocks for handling the gear.
+13qtzua	Revolving drum for nets
+1g8o4c4	A drum on which the net is wound in and stored.
+17f910j	Carries the engine exhaust up and away from the deck.
+1nnn6k7	Messroom, dayroom
+11dd4bw	Where the crew eats and rests between hauls.
+trnoar	Bridge with navigational equipment and control panels for main engine, drum for nets and fish winch
+1blo1v6	Has the navigation equipment and the control panels for the main engine, net drum and fish winch.
+1dvp2ub	Cabin for four
+14fsalr	Capping
+jiyzt5	Scupper hole
+1tzjuhh	Wooden workdeck
+1201ds2	The aft working deck is covered with wood, giving the crew grip and protecting the gear.
+1axic7o	Hatch on fish tank
+19ebjnn	The hatch through which the catch goes down into the fish tank.
+1vnqld5	Drop chute
+y9a9pp	Fish tank, with an insulation layer of about 20 cm all around
+1ay9x1r	The hold where the catch is kept on ice. About 20 cm of insulation all around keeps it cold.
+1xs0ssd	Bilge keel
+1c0tkkz	A fin along the turn of the bilge that damps the rolling of the vessel in a seaway.
+1o5bgm0	The top strake of the side plating, a strong band that helps the hull resist bending.
+b3aiad	A space between the outer bottom and the inner bottom, giving protection against grounding and room for tanks.
+1wyihok	Bow thruster installation
+15c1o8e	Name of the ship and fishery (registration) number
+1kwz88e	Every fishing vessel shows its name and fishery registration number (port letters and number) on the bow, so it can be identified at sea.
+1pve5oe	Fish winch
+d6ode6	Hauls in the fish wires that tow the nets.
+1lto3q1	Conveyor belt and fish cleaning table
+pqj92q	Guide pulleys for fish line
+12c9i70	Forecastle deck
+1xh02xy	The raised deck at the bow, which keeps the vessel drier in a head sea.
+18lt4xm	Fish wire blocks
+88bvj0	Fish wire
+11u0k9s	Steel wire running from the winch, over the derrick blocks, down to the net.
+1lcnrkv	Fish derrick
+11ulaec	A boom that swings out over the side to tow the fishing gear and to lift the catch aboard.
+jsnc04	Mast
+1sb31v7	The main mast, carrying the derricks, the radar and the lights.
+hon216	Radar antenna on mast
+12g1ho7	The radar antenna, mounted high on the mast for the best range.
+# ship jackup
+kgp5ri	Jack-up rig
+6pphl	Jack-up drilling rig
+1d5k1zt	A drilling rig that stands on the seabed. It is towed to location as a floating barge, lowers its legs to the bottom and jacks its hull up clear of the waves. Used in water depths from about 10 to 150 metres.
+1jzo905	Water depth
+e8ajre	10–150 m
+16l0jzg	Legs
+ksnn4l	3 drilling · 4 construction
+14154hi	Drilling derrick
+fhege7	The tower above the well. It carries the hoisting gear that lowers and pulls the drill string and casing.
+141ie54	A-frame
+tlbn2f	A lifting frame on top of the derrick, used to handle heavy parts such as the crown block.
+1atcn0h	Crown block
+1cdbugs	The fixed set of sheaves at the top of the derrick. The drilling line runs over it to the travelling block that carries the drill string.
+1mmedug	Monkey board
+pf1ey5	A small platform high in the derrick where a crew member handles the stands of pipe when the drill string is pulled or run in.
+1qn16v8	Drill floor
+1c4exmi	The working floor around the well centre, where the drill crew connects pipe and controls the drilling.
+13fen4b	Jacking gear & jack houses
+13140xk	The jacking machinery in these houses climbs up and down the legs (rack and pinion), lifting the hull out of the water on location.
+18xrh7b	Leg
+12uferm	One of the lattice legs. On location they are lowered until their feet rest on the seabed. Drilling rigs usually have 3 legs, construction barges 4.
+j53p39	Deck crane
+1w6aiy3	Moves pipe, equipment and supplies between the deck and the supply vessels alongside.
+9y71s0	Living quarters for the crew, with the lifeboat stations alongside.
+1tnla6g	Helideck
+1ssoazc	The landing deck for helicopters that bring crew to and from the rig.
+1vfb2q9	Deck incl. tanks & workspaces
+1jrpxbw	The hull of the jack-up: a barge holding tanks and workspaces. Afloat, it is towed to the location; there it is jacked up above the waves.
+o8fyio	Cantilever, supporting the derrick
+19ff466	A beam structure that slides out beyond the hull, carrying the derrick and drill floor so the rig can drill over the well or alongside a platform.
+# ship drillship
+1knmx6o	Drill ship
+3tifgs	Drilling ship
+1jou989	A ship-shaped drilling unit for exploration and production wells in medium to deep water. It sails to the location under its own power and holds position with an anchor pattern or dynamic positioning (DP).
+1w1iqoc	150–3,000 m
+87xxrr	Transit speed
+muh384	about 14 knots
+gle45j	The tower above the well. It stands over an opening in the hull (the moonpool) through which the drill string goes down to the seabed.
+dc4jas	Riser and pipe storage
+nq7g15	Racks for the riser, the pipe that connects the ship to the well on the seabed, and for drill pipe. A drill ship stores a lot of it, so it can drill well after well.
+1g3110a	Supply handling board crane
+1bujzxf	A crane that lifts pipe and supplies from the supply vessels alongside onto the deck.
+1lrf2jr	Accommodation / helideck / lifeboat stations
+2gjyf5	Crew quarters with the helicopter deck on top and the lifeboat stations alongside.
+# ship semisub
+1wwm6fx	Semi-submersible
+1lpuvae	Semi-submersible drilling unit
+1uqqjzi	A drilling unit that floats on pontoons deep below the surface, with only slim columns through the waterline. That gives it far calmer motion than a ship in harsh weather. Used in water depths from about 150 to 2,500 metres.
+w7ncl4	150–2,500 m
+5zu7gl	Anchored
+7ejj0q	up to 1,500 m
+13gsqp6	The tower above the well, with the hoisting gear for the drill string.
+b54y6h	The box-shaped upper hull that carries the drilling equipment, cranes and accommodation, high above the waves.
+1sy73ks	Columns
+1qpvlzg	Vertical columns linking the floaters to the deck. Only these slim columns pass through the waterline, so the waves have little to push against.
+kwql9n	Blisters
+6fofoe	Bulges on the columns near the waterline that add buoyancy and stability.
+ahl4kk	Cross brace
+1adxrkc	A horizontal tube between the columns that ties the structure together.
+1uv16k1	Diagonal brace
+1k9j8lz	Diagonal tubes that brace the deck against the columns and take the forces of the waves.
+1ov5fb0	Anchor racks
+wg7rou	Racks on the outside of the columns where the anchors are stowed while the unit is moved.
+fi6352	Anchor winches (on corner edges)
+fmxxvr	Winches on the corners of the deck that handle the anchor chains or wires holding the unit in place.
+lt0jk5	Lifeboat station
+ljnisr	Lifeboats ready for abandoning the unit in an emergency.
+r0m5k3	M.O.B. boat
+tz01fv	A man-overboard boat for picking people out of the water.
+m91v2a	Deck cranes
+1cabmfr	Cranes that lift pipe, equipment and supplies from supply vessels.
+hv62pi	Floater
+muz101	The large pontoons deep below the surface that give most of the buoyancy. Deep down they feel little of the waves, which keeps the unit steady.
+nermx5	Sponson (additional buoyancy)
+tmh5vl	An extra buoyancy box added to the floater, giving more buoyancy and allowing more deck load.
+# ship cranevessel
+8t81og	Crane vessel
+199f082	Semi-submersible crane vessel
+7j0r2h	A dual-purpose semi-submersible crane vessel: its two heavy cranes install whole platform jackets and modules (and remove old platforms), and its J-lay tower lays pipelines.
+12f44wc	Max lift per crane
+682fd8	7,000 t (2003)
+1s6didm	Modules
+13ihnus	up to 12,000 t
+1378pzn	J-lay tower
+d3cp1u	A tall tower in which pipe sections are welded together and lowered almost vertically to the seabed, used in deep water.
+1q8kxce	3,000 tonnes crane
+1vnohlo	One of the two main cranes. Working together they lift complete platform modules into place.
+23cqop	4,000 tonnes crane
+1h1nk0y	The larger of the two main cranes.
+o3qc15	Crane A-frame
+8y1ffj	A frame on top of the crane house that carries the wires holding up the jib.
+mzsfru	Jib
+9fnw2t	The long boom of the crane. Changing its angle (luffing) sets how far out the crane can reach.
+1o3ynvv	Storage barge
+1mtaj4y	A barge moored alongside carrying the modules or pipe that the crane vessel installs.
+1kz4a5z	Supply vessel / tugboat
+1f2c3ly	Brings supplies and helps move the barge and the crane vessel.
+1wiupyi	Crew quarters with the helideck on top and the lifeboat stations alongside.
+10q2djn	Pipe storage rack
+147plmr	Racks holding the pipe sections for the J-lay tower.
+# ship fpso
+165ojut	FPSO
+l4bgxp	FPSO with shuttle tanker
+vvo0yf	A Floating Production, Storage and Offloading vessel. It receives oil and gas from the wells, treats it on board, stores the oil in its tanks and pumps it over to a shuttle tanker for the trip to shore.
+b0f7v7	Internal turret (riser connections of flowlines coming from the seabed)
+1g5qwv	A turret built into the bow where the risers from the seabed flowlines come on board. The ship swings around it to face wind and waves.
+s99yt6	Flare boom
+148y224	A long boom that burns off surplus gas safely, far away from the living quarters.
+650r70	Topsides
+yriae7	The process plant on deck, which separates the well stream into oil, gas and water and treats them.
+44zosn	Offloading hose
+117x9cq	The hose through which the stored oil is pumped from the FPSO into the shuttle tanker.
+1h0o1y5	Shuttle tanker
+wvwb4u	A tanker that carries the oil from the FPSO to a shore terminal where there is no pipeline.
+# ship pipelay
+1y4gdjx	Pipelay vessel
+1o0dauj	Pipelaying vessel (reel-lay and J-lay)
+11gkmwi	A vessel that lays subsea pipelines. It can unwind pipe from huge reels (reel-lay) or weld pipe sections in its tower and lower them almost vertically (J-lay), which suits deep water.
+1fo6phr	J-lay used
+1rpqcmv	deeper than 1,000 m
+1828wil	Pipe tensioners
+qmibj1	40–250 t
+pro0g6	J-lay tower / Reeling ramp
+1q27alm	The tower at the stern. In reel-lay, pipe comes off the reel over its top, is straightened and fed into the sea; in J-lay, pipe sections are welded inside it and lowered almost vertically.
+mo5jkl	Storage reels for flexibles / rigid reeled pipe line
+16z2cil	Huge drums holding flexible pipe, or rigid pipe welded and spooled on shore, so it can be laid quickly.
+dowo0a	Piperack for rigid pipe sections
+pmey6s	Racks for rigid pipe sections, which are welded together on board for J-lay.
+18esfsl	Board crane 400 ton capacity
+vm2bmd	A 400-tonne crane for lifting pipe, reels and subsea equipment.
+1i8ey5q	Accommodation / helideck / lifeboat station
+1uuuy9y	Crew quarters with the helideck at the bow and the lifeboat stations alongside.
+# ship bulk
+1rkn3j1	Bulk carrier
+17y8r6y	Bulk carriers
+10iw49y	A ship for loose cargo poured straight into the holds: coal, ore, grain, fertiliser or cement. It is loaded by shooters or conveyor belts and discharged by grabs or suction pipes. Large ballast tanks give the empty ship enough draught to sail well.
+j0p0wq	Handysize
+1xfbqsi	30,000 dwt, own cargo gear
+tej5sv	Panamax
+ympx3w	80,000 dwt, no cargo gear
+1a4va83	Capesize
+11g1pr9	160,000 dwt, no cargo gear
+ed8ujv	Hatch covers
+5b3cov	Large steel lids over the hatch openings. They keep the cargo dry at sea and roll or fold aside for loading.
+10fd2u0	Cargo hold
+1x0h5sq	One of the seven holds. The cargo is poured in loose and forms a heap; the sloping tank tops guide it to the centre so the grab can reach it all.
+1tyi06h	Upper (topside) ballast tank
+ymh4sq	A ballast tank in the upper corner of the hold. Filled with water it lifts the centre of gravity when the ship carries heavy ore, so the ship does not roll too sharply.
+z7vrn0	Lower (hopper) ballast tank
+yzjceg	A ballast tank in the lower corner of the hold, joined to the double bottom. Its sloping top makes the cargo slide to the middle.
+1jcccs8	Transverse bulkhead
+yfv58p	A watertight steel wall across the ship between two holds. It keeps water out of the rest of the ship if one hold floods.
+huid47	Accommodation and bridge
+uzoxje	Crew cabins, galley and mess, with the wheelhouse on top from where the ship is navigated.
+1omuo64	Carries the exhaust gases of the main engine and generators up and away from the deck.
+tmnd7o	The machinery space at the stern with the main engine, which drives the propeller shaft.
+1gs7h77	Forecastle with anchor and mooring gear
+71j37k	The raised deck at the bow with the windlass that hoists the anchors and the winches for the mooring lines.
+yf5jm5	Free-fall lifeboat
+1en89zj	A fully enclosed lifeboat on a sloping ramp at the stern. In an emergency it slides off and drops into the sea with the crew strapped in.
+11e1n1w	Double bottom ballast tank
+12uj8zs	The space between the outer bottom and the inner bottom (tank top), divided into ballast tanks. Steel plates called floors stiffen it every few metres. A double bottom also keeps the ship afloat if the outer bottom is torn on a rock.
+d04bb2	The raised steel rim around the hatch opening that the hatch cover rests on. It keeps green water on deck out of the hold.
+1wl0pe0	Side frames
+1kx1t0w	Vertical stiffeners on the single side shell of the hold, with brackets at both ends. Grabs often hit them during discharge, so they are inspected closely.
+hja8uq	Duct keel
+1f0xe2y	A tunnel along the centreline of the double bottom that carries the ballast and bilge pipes, so they stay out of the cargo and can be inspected.
+# ship vlcc
+19y0yc3	Crude oil tanker
+10i8vhm	Crude oil tanker (VLCC)
+rlnkdd	A very large tanker that carries crude oil from a loading port near an oil field to a refinery. Crude tankers have few, big tanks: usually about 15 cargo tanks plus two slop tanks. Loading or discharging takes some 24 to 36 hours.
+1kpdcfp	Length
+nhum7	328 m
+yixol2	57 m
+1rx4ovm	20.20 m
+r58add	291,613 t
+oyvje6	Cargo tanks
+zr00cj	Large tanks that hold the crude oil. A crude tanker has a limited number of them, usually about 15, each with branches from the bottom lines.
+14a3ubs	Slop tanks
+1bugv5j	Two tanks at the aft end of the cargo area that collect oily tank-washing water and residues, so they are not pumped overboard.
+lh4g8e	Pump room
+6r2d6l	A vertical space between the cargo tanks and the engine room. Its pumps draw oil from the tanks and push it up to the deck lines.
+njvksf	Deck pipelines
+ka906b	Pipes that run along the deck from the pump room to the manifold, carrying the oil to and from the tanks.
+ounfs0	The transverse pipes at mid-length where the shore hoses or loading arms are connected.
+1jam7i7	Hose-handling crane
+1phx3fg	A small crane next to the manifold that lifts the heavy cargo hoses on board and holds them while they are connected.
+1qlbgcg	A raised walkway along the deck, so the crew can walk fore and aft safely above the pipes and the water that washes over the deck.
+1f5tqnw	Vent mast (inert gas system)
+1m6uyd	A tall pipe that lets gas escape from the tanks high above the deck. The tanks are filled with inert gas (less than 5% oxygen) so the oil vapour cannot explode.
+1b20i6b	Crew cabins, galley and mess, with the wheelhouse on top. On a tanker it stands far aft, away from the cargo.
+ekfzpq	Double hull (ballast tanks)
+1a7gsgn	A second skin of ballast tanks around the cargo tanks. If the outer hull is damaged in a collision or grounding, the oil stays inside. Tankers are now required to have one.
+# ship lng
+165l0d0	LNG carrier
+211nkn	LNG carrier (gas tanker)
+11kotlf	A gas tanker that carries liquefied natural gas, cooled to about −161 °C so it stays liquid. The cargo sits in heavily insulated spherical tanks. Gas that boils off is often burned in the boilers of the ship’s steam turbine.
+17i3pm5	LNG kept at
+e9m8kz	about −161 °C
+r07zui	LPG (propane)
+cztxyr	about −42 °C
+115m6zc	Propulsion
+mpdaub	often a steam turbine
+xtw0xp	Spherical cargo tanks
+10j1dia	Spheres of aluminium or nickel steel, wrapped in thick insulation, that hold the liquid gas. The insulation keeps heat out: warm steel would boil off the cargo, and the cold would make ordinary steel brittle.
+u47a4z	Tank covers
+1vr3zef	Weather covers over the top half of each sphere. They protect the tank and its insulation; this is the round shape you see on deck.
+b3v7kd	Tank domes
+1h6qn8i	The opening on top of each tank, where the cargo pipes, pumps and measuring gear go in.
+15g3ocv	The pipe connections at mid-length where the shore loading arms are coupled to load or discharge the gas.
+dfrguj	Vent mast
+1m2cbzg	A tall pipe for releasing gas from the tanks safely, high above the deck, if the pressure gets too high.
+1usys30	Crew cabins, galley and mess, with the wheelhouse on top, far aft away from the cargo.
+1mtlm7q	Carries the exhaust gases away from the deck. On many gas tankers the boilers burn the boil-off gas from the cargo.
+1ss6u68	Engine room (steam turbine)
+8jad7y	The machinery space. Gas tankers are often driven by steam turbines, with boilers that can burn the gas that boils off the cargo.
+dpkw8z	Ballast tanks between the cargo tanks and the outer hull. They protect the tanks if the hull is damaged and give the ship weight when it sails empty.
+# ship reefer
+16duhfs	Reefer
+1kpbtg5	Refrigerated ship (reefer)
+f6zuwk	Refrigerated ships
+r00js4	A fast ship with cooled holds for fruit, vegetables, meat and fish. Compared with a multi-purpose ship it has smaller hatches, more tweendecks and light cargo gear. Reefer containers on deck plug into the ship’s power supply.
+td8hla	Cargo gear
+1dnpxtk	about 40 t per crane
+1yzxd81	Holds
+12lgmg	cooled or frozen
+1yjp5l3	Service speed
+h5yol9	high
+lhopsz	Refrigerated hold with tweendecks
+7nmfra	An insulated hold divided by several tweendecks, so pallets of fruit or meat are not crushed and cold air can flow around them.
+zuogg	Insulated lids over the hatch openings. On a reefer they are smaller than on a general cargo ship, to keep the cold in.
+wia0fh	Cranes that lift pallets and containers in and out of the holds. On a reefer they are light, about 40 tonnes each.
+v197bo	Reefer containers
+qm1cxc	Containers with their own refrigeration unit. They are plugged into the ship’s electricity grid and blow out their excess heat, so they need good ventilation.
+963z6n	Refrigeration machinery room
+60nyqj	The plant that makes the cold: compressors and coolers that chill the air or brine piped to the holds.
+jmlxxm	Ventilation fans and air ducts
+1u3xoy5	Fans on deck and ducts in the holds that blow cooled air through the cargo and change the air, so the ripening of fruit can be controlled.
+gshfoh	Crew cabins, galley and mess, with the wheelhouse on top.
+vlnc16	The machinery space at the stern with the main engine and the generators that also power the refrigeration plant.
+# ship roro
+1tggfv2	Ro-ro carrier
+wea5us	Roll on / roll off carrier
+tyw3m3	Roll on Roll off
+xofxuc	A ship that carries cargo on wheels: trucks, trailers, cars and even trains drive on and off over ramps. Its long, open vehicle decks make loading fast but mean the ship can quickly lose stability if water gets onto them.
+1eai5vt	trucks, trailers, cars, trains
+rkk6a	measured in lane length
+bc01yy	A heavy hinged ramp at the stern. Lowered onto the quay it is the driveway for the vehicles; raised, it closes the stern watertight.
+sq9euo	Vehicle deck
+13uh8wx	A continuous deck running the whole length of the ship, where trucks and trailers are parked and lashed for the voyage.
+13r69rj	Hoistable car deck
+1174w6j	A deck that can be raised or lowered, so the height between decks fits either cars or taller trucks.
+e6ljs8	Internal ramp
+keq6vh	A sloping driveway inside the ship that links the vehicle decks.
+iquo84	Weather deck with trailers
+yxv7j7	The open top deck, also used for trailers and containers on wheels.
+11ym4uf	Anti-heeling tanks
+ys5c3c	Two ballast tanks on opposite sides. While vehicles drive on and off, water is pumped between them automatically to keep the ship upright, so the ramp is not bent.
+jo4776	Ventilation fans
+h65d2r	Large fans that change the air in the vehicle decks during loading and discharging, to get rid of the exhaust fumes.
+1ms47oz	Crew cabins and, on ferries, passenger spaces, with the wheelhouse on top at the bow.
+# ship heavylift
+1o4syb8	Heavy-lift ship
+1jozeku	Semi-submersible heavy-lift ship
+115kj9u	Heavy-cargo ships
+1vxag9g	A ship for extremely large and heavy objects such as drilling rigs, factory parts and floating units. It can sink its open deck below the water: the cargo is floated over it and the ship rises again to lift it out (float on / float off).
+n7wu3b	Loading
+14ib7i8	float on / float off
+1g19l1p	rigs, modules, factory parts
+9bfpqu	Open cargo deck
+1zvt12	A long, flat deck with no hatches or obstacles, strong enough to carry the full weight of the cargo. It can be lowered below the waterline.
+jtjsw9	Cargo: jack-up drilling rig
+bsmp0	The cargo: here a jack-up drilling rig, floated onto the submerged deck and then lifted out of the water as the ship pumped out its ballast.
+1e7lfkw	Cribbing and sea fastening
+16gyr8z	Wooden or steel blocks under the cargo spread its weight, and steel braces welded to the deck hold it in place at sea.
+24j7fq	Buoyancy casing
+16lcgu0	A tall box at the stern that stays above water when the deck is submerged. It gives the ship stability while it is sunk down for loading.
+b3emwp	Ballast tanks
+og5sbs	Huge tanks in the hull. Filling them sinks the deck below the water; pumping them out lifts the ship and its cargo up again.
+1t8uvlb	Crew cabins and the wheelhouse, at the bow so the whole deck behind stays free for cargo.
+1hj00zj	Anchor gear
+xgwhcw	The anchors and the windlass that hoists them.
+# ship cattle
+1nu4m9c	Cattle ship
+13tfiej	Cattle ship (livestock carrier)
+hv7iex	Cattle ships
+1p6d88s	A ship that carries live animals, such as sheep from Australia to the Far East or cows from Northwest Europe to the Mediterranean. Its decks are set up as stables. It is built slender so it rolls and pitches gently and the animals do not break their legs.
+1mrmk3e	Air changes
+ac55z	at least 45 per hour
+5eq30p	cows, sheep, goats, camels, horses
+1e0wn8v	Open livestock decks
+qdhf7l	Decks above the main deck, fenced in as pens and open to fresh air.
+i77nrn	Stables in the holds
+1p6y0sc	The holds, fitted out as stables on several decks with a special floor system.
+f3guuj	Fodder silos
+grf5bp	Tall silos that hold the fodder. Feed is moved from them to the decks: automatically for sheep, by conveyor and wheelbarrow for cows.
+10rafbk	Big fans that change the air in the stables at least 45 times an hour, to keep the animals healthy.
+j8mdnc	Manure conveyor
+4eyemr	A network of conveyor belts and lifts that carries the manure away and dumps it overboard.
+1b395q1	Crew cabins, galley and mess, with the wheelhouse on top at the bow.
+hl5br	Carries the exhaust gases of the engines up and away from the deck.
+11uo99m	Lifeboats
+j16k9y	The ship’s lifeboats, hanging in davits beside the accommodation.
+# ship cruise
+hfk5zw	Cruise ship
+662871	Cruise ships
+nnak4z	A floating holiday resort that makes luxurious trips to distant countries and ports. On board are swimming pools, cinemas, bars, casinos and theatres. Good air conditioning is standard, and stability fins keep the rolling very small.
+upctdz	People on board
+1tygv6p	up to 4,000
+634tco	Crew
+las1ny	half to two-thirds of that
+fu5v9u	Rolling
+17ml3ew	limited to 2°, at most 4°
+1rr0akt	Passenger cabins with balconies
+pi55d7	Rows of outside cabins with private balconies. Their number, size, luxury and position on the ship set the price of a cruise.
+x1sm8i	Large enclosed lifeboats along both sides, with room for everyone on board.
+ioi90l	Pool and lido deck
+73zayb	The top deck with swimming pools, sun decks and bars.
+14pstw3	The wheelhouse, from where the ship is navigated, with bridge wings for berthing.
+1bdy117	Carries the exhaust gases of the engines high above the passenger decks.
+1h8gjrj	Public rooms (restaurants, theatre, casino)
+x89l8m	Restaurants, theatres, cinemas, bars and casinos with large windows.
+1da73tq	Crew cabins
+1se9700	Cabins for the crew in the hull, low down where there are only portholes.
+wh0lxy	Stabilizer fins
+g3j4zt	Wings that stick out from the hull below the water and swivel to work against the waves. They limit the rolling to about 2°.
+167d9gf	The anchor, pulled into its hawse pipe in the bow while sailing.
+1cawjg2	Stern thruster
+2hb8du	A propeller in a tunnel across the stern. With the bow thrusters it moves the ship sideways, so it can berth without tugs.
+# ship yacht
+13w7nw7	Sailing yacht
+1q14h4p	Yachts
+10wzewy	A seaworthy sailing yacht with an auxiliary motor, about 15 metres long. Yachts are built much like commercial ships, but with more attention to finish and appearance. Yachts of 25 metres and over are called mega-yachts.
+92zdg4	15 m
+lzt0ve	Mega-yachts
+1go9tkg	25 m and over
+kuq1pc	Driven by
+cwtdw5	sails, plus an auxiliary motor
+w42ycr	The tall spar that carries the sails, held up by the stays and shrouds.
+x4lfid	Mainsail
+nqlkyo	The sail behind the mast, set between the mast and the boom.
+17mb8wl	Genoa (headsail)
+1x97yos	A large headsail set on the forestay, overlapping the mast.
+cw0hxm	Boom
+ozch95	The horizontal spar along the foot of the mainsail. It swings across when the yacht changes tack.
+12y5oqb	Forestay and backstay
+j9rqul	The wires that hold the mast up from the bow (forestay) and from the stern (backstay).
+1nqkt98	Deckhouse
+b20bb8	The raised cabin roof with windows, giving headroom and light below deck.
+mjs0u	Cockpit with steering wheel
+13382h9	The sunken seating area at the stern where the yacht is steered and the sails are handled.
+1y0i18q	Keel with ballast bulb
+odldxt	A deep fin under the hull with a heavy bulb at its tip. It stops the yacht drifting sideways and keeps it upright against the push of the wind.
+1ejmthb	Auxiliary engine
+1qderb3	A small diesel engine for sailing in and out of port and when there is no wind.
+7lxera	Saloon and berths
+auhmt3	The living space below deck, with the saloon table, galley and berths.
+# ship tug
+1x09gqn	Tug
+fqbit6	Seagoing escort tug
+4o71pg	Tugs
+bt8t83	A small, powerful ship for towing and pushing other ships. Seagoing tugs tow wrecks, docks and drilling rigs, help with salvage and fight fires. Escort tugs stay close to large tankers in dangerous waters, ready to pull them clear.
+1vrcho2	Bollard pull
+zgbjhu	towing force at zero speed
+fzjmnh	Tasks
+3dbig2	towing, salvage, fire fighting
+r2rl5i	Escort tugs
+wxp7mr	often azimuthing thrusters
+lypqik	A high wheelhouse with windows all round, so the captain can see the ship being towed and the towline.
+1njojc2	Towing winch
+1ihvjfb	A powerful winch that holds the towline. It must be able to take the full force of the propellers.
+zp6wpf	Towline
+12qbq02	The heavy line between the tug and the ship or object being towed.
+h2qdhp	Low aft deck
+7rwbxy	A low working deck aft. It lets the towline move freely from side to side.
+nh3shc	Towing staple
+es5y1t	A steel arch over the aft deck that keeps the towline clear of the deck and the crew.
+15ucopx	Fire-fighting monitors
+8k7uc0	Water cannons high on the mast for fighting fires on other ships and on shore.
+l336em	Fenders
+11nniyl	Thick rubber fenders around the hull and on the bow, so the tug can push against other ships without damage.
+17rhow9	Azimuth thrusters
+1eqy3il	Propellers that can turn all the way round. They push the tug in any direction, which makes it very manoeuvrable.
+1o8vga5	Escort skeg
+1ofzh8z	A large fin under the fore body. When the tug is towed sideways at speed it acts like a wing and adds a lot of steering force.
+1i9bodv	Two big diesel engines that drive the thrusters. The power installed sets the bollard pull.
+49wrh2	Exhaust uptakes
+1kphqgn	Pipes that carry the exhaust gases of the engines up and away.
+1grmmqg	Crew accommodation
+19np43p	Cabins, mess and galley for the crew.
+# ship icebreaker
+ft3nx0	Icebreaker
+obzlk5	Icebreakers
+f8zt37	A ship that cuts a channel through ice at sea, in ports and on rivers. It sails its sloping bow onto the ice until the weight of the fore ship breaks it. Its hull is very strong and smooth, because floating ice tears off anything that sticks out.
+suvitn	Breaks ice by
+1enp9dk	riding up onto it
+uy22vp	Key figures
+9ol9vd	engine power, bollard pull, mass
+w27xqp	Some
+xy63lg	nuclear-powered
+wo2v4h	Icebreaking bow
+64ai37	The long, sloping bow. It slides up onto the ice so the weight of the fore ship breaks it. The shape of the fore ship sets how the ship breaks ice.
+167k08x	Ice belt
+3zyjg	A band of extra-thick, very tough steel along the waterline, where the ice grinds against the hull.
+zwisvb	A high wheelhouse with a wide view over the ice ahead.
+1u9q3us	A landing deck for a helicopter, used to scout the ice ahead.
+4y0py1	A crane for lifting stores, boats and equipment.
+1nq10mh	Towing notch
+1alpi3v	A notch in the stern where the bow of a ship being towed through the ice fits snugly.
+mysfkj	Diesel generators that make electricity for the electric propulsion motors.
+6lmqhg	Strong propellers that drive the ship into the ice. Their blades must resist hitting ice.
+13erfg2	Enclosed lifeboats beside the accommodation.
+# ship dredger
+14flrus	Dredger
+17by0mn	Trailing suction hopper dredger
+17vbt79	Dredgers
+4hli59	A ship that sucks sand, gravel or mud from the sea floor into its own hold, called the hopper. It keeps channels and fairways deep and builds artificial islands. By 2003 these ships could dredge down to 155 metres.
+3g2f2s	167 m
+1jwywia	31 m
+1v03764	Carrying capacity
+zmsuzi	30,000 t
+1a1i7sj	Largest hopper
+klnb0b	13,000 m³
+bo2rcv	Hopper
+y8kgcw	The hold where the dredged material settles. The water runs off and the sand stays behind.
+exuxig	Suction pipe
+gsmt76	A long, jointed pipe lowered over the side. It drags over the bottom while the ship sails slowly ahead.
+djlqdz	Drag head
+hp0aq5	The mouthpiece at the end of the suction pipe that is dragged over the seabed and loosens the soil.
+1fjpe2i	Gantries
+1f29z2n	Frames on deck that lower and lift the suction pipe and hold it alongside the ship.
+rdgb9r	Swell compensator
+r7odnb	A heave compensator that keeps the drag head on the bottom while the ship moves up and down in the waves.
+u9zjos	Dredge pump
+w76uc3	A big pump that sucks the mix of water and soil up the pipe and into the hopper.
+gwozuz	Overflow
+dkgg9d	An adjustable pipe in the hopper through which the excess water flows overboard.
+13pky0j	Bottom doors
+wfarfu	Doors in the bottom of the hopper. At the dump site they open and the load drops out at once.
+113ujun	Bow coupling and rainbow nozzle
+jyz6cq	A connection at the bow for a floating pipeline to pump the load ashore, and a nozzle that sprays it in an arc. Spraying is called rainbowing.
+1jnitr3	The machinery space with the main engines, which drive the propellers and the dredge pumps.
+# ship cableship
+1cnyom0	Cable ship
+8sa49m	Cable laying ship
+i6h2kr	Cable laying ships
+wu8u42	A ship that lays telephone, data and power cables on the sea floor and repairs broken ones. The cable must end up exactly where it is on the map, so the ship holds its position and track very precisely with several adjustable propellers.
+1408ead	Position keeping
+19fuh75	DP and DT (dynamic positioning and tracking)
+1cic109	new cables, old cables, repair equipment
+mxy7uj	Cable tanks
+ndfskg	Large round tanks in the hull where the cable is coiled down, layer on layer, around a central cone.
+fp50zq	Cable
+1uest1q	The cable running from the stern down to the sea floor as the ship moves ahead.
+1nkyr6d	Linear cable engine
+68enag	A row of wheel pairs that grip the cable and control the speed and tension at which it is paid out.
+y0uquj	Stern sheave
+t4moye	A large wheel at the stern over which the cable runs into the sea without being bent too sharply.
+1vtq2t3	A lifting frame at the stern for handling repeaters, ploughs and other heavy gear over the stern.
+6qvti5	Cable jointing room
+szbtvs	A workshop where cable ends are joined together, for example when one length of cable is not long enough.
+1ld6wgp	Bow sheave
+n78snw	A sheave at the bow, used when picking up a broken cable from the sea floor for repair.
+uxsl4d	Position reference antennas
+1o6ikwy	Satellite antennas that tell the dynamic positioning system exactly where the ship is.
+agwrfb	A propeller that can turn all the way round. Together with the bow thrusters it holds the ship on position and track.
+# ship frigate
+6w8h4v	Frigate
+1mk3nxe	Navy vessels
+1d0go7h	A versatile warship for air defence, anti-submarine and surface warfare. It carries many sensors and weapon systems, controlled from the command room. Gas turbines in two engine rooms make it fast, and it is very manoeuvrable.
+se5qup	about 130 m
+os1n84	about 150
+1yoelwz	From 30 knots
+1qszg5y	stops within 1.5 ship lengths
+1v1jas2	Main gun
+14s8end	The gun on the foredeck, used against ships, aircraft and targets on shore.
+opmvwu	Vertical missile launchers
+1nrqbnl	Missile cells set into the deck. The missiles are launched straight up.
+1gqto30	The wheelhouse from where the ship is navigated. The weapons are directed from the command room below.
+1a4guv7	Main mast with radar
+3483tc	The mast with the main radar in its dome. It searches the sky and sea around the ship.
+n03wbf	Exhausts for the gas turbines and diesels.
+1nswp5a	Hangar
+1fl1zhg	A garage for the ship’s helicopter.
+172vmh9	The landing deck at the stern for the helicopter.
+1rvb6dw	Close-in weapon system
+1rnhyqt	A fast-firing gun that automatically shoots down missiles close to the ship.
+dcbxof	Engine rooms (gas turbines)
+10irsvi	Two separate engine rooms with gas turbines, so one hit cannot stop the ship.
+9r3i0o	Bow sonar
+1a8aryo	A sonar in a dome under the bow that listens for submarines.
+# ship submarine
+j5r8fr	Submarine
+19uua9z	Diesel-electric submarine (SSK)
+1auqxp3	A small to medium submarine armed with torpedoes and missiles. It runs on electric motors fed by large batteries. To recharge them with its diesel generators, it must come up to periscope depth regularly and snorkel.
+nn1113	batteries and diesel generators
+v5mshb	Recharging
+txak7v	snorkelling at periscope depth
+1t2tdmv	Nuclear subs (SSN)
+1yewuy2	70–150 m long
+1e86kbs	Sail (fin)
+syf3vv	The tower on top of the hull that holds the periscope, snorkel and antennas, and the bridge for sailing on the surface.
+1cq0z1x	Periscope
+5qj8ix	A tube with lenses and mirrors that lets the crew look above the water while the submarine stays below.
+o8x2u7	Snorkel
+j7cwcx	A pipe that draws in air at periscope depth, so the diesel generators can run and recharge the batteries.
+7r0fef	Sail planes
+6ok9ww	Small wings on the sail that steer the submarine up and down.
+3grdkl	Stern planes and rudder
+170ueb8	Fins at the stern that steer the submarine up and down and from side to side.
+1htsb9v	A large, slow-turning propeller, shaped to be as quiet as possible.
+10i1nd7	Torpedo room
+jxp6mv	Racks with spare torpedoes and missiles, ready to load into the tubes.
+1wbk27d	Bow sonar and torpedo tubes
+ow60i8	Torpedo tubes in the bow, and the sonar around them that listens for ships and submarines.
+1gngdbq	Batteries
+yni58o	Hundreds of large battery cells that power the submarine when it is submerged.
+1ocxowr	Diesel generators
+7hdd4g	Diesel engines driving generators that recharge the batteries while snorkelling.
+y8bxoa	Electric propulsion motor
+1jma635	The electric motor that turns the propeller, almost silently.
+qvryah	Control room
+nqruh	The room under the sail from where the submarine is steered, dived and fought.
+yxqq7t	Bunks, mess and galley for the crew, packed into every free space.
+# ship cutterdredger
+p2q905	Cutter dredger
+dwe1ou	Cutter suction dredger
+1moxy97	A dredger for tough soils that cannot simply be sucked up. A rotating cutter on a long ladder rakes the seabed loose and a pump sucks it away through a floating pipeline. It holds itself in place on a spud pole and swings around it, cutting an arc. Cutter dredgers are used to make new ports and waterways.
+1e8rjlr	Used for
+1b15sps	tough soils, new ports and waterways
+kxgare	Moves by
+1n06su3	swinging around a spud pole
+xs495j	Discharge
+1kl7pgb	floating pipeline or barges, never a hopper
+3vri1o	Cutter head
+1248ifo	A rotating crown with cutting blades at the end of the ladder. It rakes the seabed loose, even clay and soft rock.
+52hr7e	Cutter ladder
+1v07iyg	A long steel truss hinged at the bow. It carries the cutter head and the suction pipe down to the seabed. Its length and angle set the maximum dredging depth.
+1diydnf	Ladder gantry and hoist wire
+1g3fcqa	A frame at the bow with the hoist wire that raises and lowers the ladder.
+1rm64eh	Ladder pump
+cyjngw	A pump on the ladder itself, close to the cutter, that helps lift the soil when dredging deep.
+4w9tia	Working spud
+3ts4va	A heavy steel pole driven into the seabed at the stern. The dredger pivots around it while it swings from side to side.
+1circsz	Auxiliary spud
+875ufx	A second spud, raised here. The two spuds are used in turn to step the dredger forward.
+hn6il3	Spud carrier
+19fagbk	A carriage on rails that holds the working spud and pushes it aft, so the dredger moves forward into the cut.
+1ugdxp9	Inboard dredge pump
+k4t42z	The main pump that sucks the soil and water up and pushes it through the pipeline to the dump site.
+lgals3	Diesel engines that drive the dredge pumps and the cutter.
+exf2fr	Floating discharge pipeline
+cjm665	A pipeline on floats that carries the soil and water away to the dump site or to a barge.
+juompn	Control cabin
+16wvjlz	A cabin with big windows facing the cutter, from where the dredge master controls ladder, swing and pumps.
+ou8dqi	Cabins, mess and galley for the crew, who work in shifts around the clock.
+3icpis	Swing winches
+9uwudh	Winches that pull on wires to anchors on both sides, swinging the dredger around its spud.
+# ship carrier
+1tixx6j	Aircraft carrier
+26waei	Aircraft carrier (CTOL)
+kqdidz	A medium-size to large warship from which aircraft and helicopters take off and land. Conventional (CTOL) carriers launch their jets with steam catapults and stop landing aircraft with arresting wires on an angled deck. Smaller STOVL carriers use a ski-jump instead.
+1ok720u	CTOL carriers
+16ms8md	steam catapults, angled deck, arresting wires
+24m8ay	STOVL carriers
+18f5eh4	smaller, with a ski-jump
+13cc4po	Flight deck
+ev3xvz	The long, flat top deck where aircraft are parked, launched and recovered.
+toj3xt	Catapult
+1f5m2a8	A steam-driven track in the deck that slings the jet to flying speed in about two seconds.
+1xejvso	Jet blast deflector
+vh0694	A panel that rises behind the jet on the catapult to deflect its hot exhaust.
+nsxgi	Arresting wires
+1xuk9jj	Steel cables across the landing area. The tail hook of the landing jet catches one and it stops within about 100 metres.
+ecs2jl	Island with bridge
+zdx9pw	The superstructure on the side of the flight deck, with the ship’s bridge and the flight control room.
+211s0z	The mast with radars and communication antennas.
+1iz9ex7	Aircraft elevator
+1hc9ya5	A large platform on the ship’s side that lifts aircraft between the hangar and the flight deck.
+g8bzb7	Hangar deck
+5tstd2	The large hall under the flight deck where aircraft and helicopters are stored and maintained.
+1n29wun	Propulsion machinery (steam)
+12xi77p	Boilers (on many carriers heated by nuclear reactors) make steam for the turbines and the catapults.
+ky1kki	Landing aircraft
+1xyzbtk	A jet coming in to land, tail hook down, aiming to catch one of the arresting wires.
+vix7q5	Propellers
+i4jzpi	Large propellers driven by the steam turbines.
+# ship pctc
+qq0xpl	Car carrier
+73xtgi	Pure car and truck carrier (PCTC)
+x4wxta	Car carriers
+pflcso	A floating multi-storey car park. Up to 13 decks hold several thousand cars, driven on and off over a big stern ramp and a side ramp. The slab-sided hull is tall and light, so wind is a big issue when manoeuvring.
+rskxsb	up to about 8,000 cars
+199dyzl	Decks
+1o8eqzp	up to 13, some of them hoistable
+1iwbpvz	stern quarter ramp and side ramp
+wupwyz	Stern quarter ramp
+1p0lswl	A long, heavy ramp at the starboard quarter, angled so ships can berth at an ordinary quay. Here it is folded up against the stern for the voyage.
+cl6pp2	Side ramp
+1dxbxdd	A smaller ramp in the ship’s side for quays without room at the stern, and for faster loading.
+19lju1b	Car decks
+112se3n	Low, fixed decks stacked one above the other, each with lashing points in the floor to tie the cars down.
+1bhpllx	Hoistable deck
+163iwol	A deck panel that can be raised on wires to make room for high trucks, buses or machinery below.
+1ydq2h9	Fixed ramps between the decks, so the drivers can reach every deck from the stern ramp.
+2ye6k1	The bridge on top of the box-shaped hull, the only place with windows. It looks over the whole length of the ship.
+fbjldd	The exhaust pipes of the main engine and generators, led up through the decks.
+rncf9a	An enclosed lifeboat on a ramp at the stern. The crew strap in and the boat slides off and drops into the sea.
+1iknh6n	The main engine and gearbox sit low in the stern, below the lowest car deck.
+5jzlgg	Ventilation louvres
+1yradoa	Big fans change the air on the car decks many times an hour, to clear exhaust fumes when cars are driven on and off.
+# ship lpg
+12jtx12	LPG carrier
+1tlpj6h	Liquefied petroleum gas carrier
+38tjhr	Gas carriers
+1alqbvu	A gas tanker for propane and butane. Small LPG carriers keep the gas liquid under pressure in round steel tanks; larger ones cool it to about −45 °C. A reliquefaction plant on deck turns boil-off gas back into liquid.
+bm5w7d	propane, butane, ammonia
+1hj1zc8	Kept liquid by
+1kwzbcw	pressure (small ships) or cooling to −45 °C
+1b5ov1q	Tanks
+vpf02e	independent, not part of the hull
+1ezmgv2	Pressure tank
+heyuhx	A round steel tank that keeps the gas liquid under pressure. It is not part of the hull: it rests on saddles and can move a little as it cools and warms.
+1rbqfn0	Tank dome
+15mornm	The top of the tank sticking through the deck, with the valves, gauges and pump connections.
+1gv1caw	Compressor house
+180qv1w	The reliquefaction plant: compressors suck off the gas that boils off in the tanks, cool it and send it back as liquid.
+1i8mdt0	Pipe rack
+10vasdv	Pipes for liquid, vapour and nitrogen running along the deck from the tanks to the manifold.
+6zc79g	The connections midships where the shore hoses or loading arms are coupled for loading and discharging.
+zcp2xu	A tall pipe that lets gas escape high above the deck if a safety valve opens, well away from people and sparks.
+ojyh6w	A small crane that lifts the cargo hoses to the manifold.
+suhc7e	Cabins, galley and mess, with the wheelhouse on top. On gas carriers it is kept well aft of the cargo area.
+c3qisq	The main engine and generators, below the accommodation.
+1awskat	An enclosed lifeboat on a ramp at the stern, launched by letting it slide and drop into the sea.
+grzybp	Seawater ballast under the cargo tanks keeps the ship deep enough when it sails empty.
+# ship fastcat
+ttmcdv	Fast ferry
+vtgltd	High-speed catamaran ferry
+1gz1doz	Fast ferries
+1rl6x5a	A light aluminium ferry on two slender hulls that cruises at 35 to 40 knots. Waterjets instead of propellers push it, and a ride-control system with foils and interceptors damps the motion in waves.
+1u3zhhl	35 to 40 knots
+1l7mmep	two slender aluminium hulls joined by a bridging deck
+94kcw	high-speed diesels driving waterjets
+137p010	Waterjets
+4we6f0	Pumps that suck water in under the hull and blast it out at the stern. A steering bucket swings the jet sideways or reverses it.
+1g4efs4	Demi-hull
+1nfhlyi	One of the two slender hulls. Two narrow hulls make far less wave than one wide hull, which allows the high speed.
+pf8au5	High-speed diesel engines, one in each hull, small and light for their power.
+2gorxn	Gearbox
+1obvaxp	Reduces the engine speed to the speed of the waterjet pump.
+1g6if71	Passenger saloon
+438ae9	Rows of aircraft-style seats with big windows. Passengers must stay seated at speed.
+14hcxe2	Upper deck lounge
+yh4anc	A smaller lounge on the upper deck, often with a bar and better seats.
+bpwf8b	The bridge with a wide view forward. At 40 knots everything happens fast, so the controls are like an aircraft cockpit.
+symqes	Radar scanner and antennas. Radar is vital when crossing busy shipping lanes at high speed.
+73k12o	A packed inflatable slide and raft. In an emergency it unfolds down the ship’s side so passengers slide straight into the raft.
+1nh4bv4	Inflatable life rafts in canisters that float free and open if the ship sinks.
+1lkohz8	Ride control foil
+n78q3u	A T-shaped foil under each bow. It moves up and down automatically to damp the pitching in waves.
+i7zxs5	Interceptors
+1ytgdqr	Thin plates that slide down at the stern to trim the ship and steady it at speed.
+# ship research
+pld6n2	Research vessel
+1psl40z	Oceanographic research vessel
+1qpapnb	Research vessels
+m6j8q0	A floating laboratory for scientists who study the sea, the seabed and the weather. It carries winches and gantries to lower instruments deep into the water, sonars to map the seabed, and labs where samples are examined at once.
+1oz7yps	Work
+e1wdmc	water sampling, seabed mapping, fisheries research
+somprl	quiet diesel-electric
+ibqvxj	sailors plus up to about 30 scientists
+1wd2xde	Stern A-frame
+1v1jc3h	A big hinged frame at the stern that swings heavy instruments, nets and coring tubes over the stern and into the sea.
+102y18n	Towed sonar
+1b0gp7u	An instrument towed behind the ship on a long cable, for example a side-scan sonar that images the seabed.
+lnb0xp	Side gantry
+1i0plts	A frame on the ship’s side that lowers instruments straight down, close to the hull.
+6uiaxo	CTD rosette
+1alz7uh	A frame of sampling bottles with sensors for conductivity (salt), temperature and depth. It closes the bottles at chosen depths on the way up.
+z5nkf1	Winch room
+1ibcbm5	Winches with kilometres of cable for the A-frame and gantry, controlled to keep the instruments steady while the ship rolls.
+1buwuqc	Wet lab
+38juui	A lab next to the working deck where wet samples are sorted, rinsed and stored straight from the sea.
+12o9bep	Dry lab
+l008s8	A lab with computers and instruments for the measurements and data from sensors and sonars.
+ngonwe	Moon pool
+dgehad	A shaft open to the sea through the bottom of the ship. Instruments can be lowered through it in rough weather.
+zloxoh	Drop keel
+1uhfxbg	A keel that is lowered below the hull, carrying sensors in quiet water away from the bubbles under the ship.
+1ts8352	Multibeam echosounder
+vningr	A sonar in a blister under the hull that sends a fan of sound beams to map a wide strip of the seabed.
+1qmlgyz	Generators make electricity for electric propulsion motors, which are quieter and disturb measurements less.
+17dogd6	Cabins for the crew and the scientists, with a mess and a meeting room.
+ughngl	Besides the usual controls it has a dynamic positioning system to hold the ship still over a sampling spot.
+1lnk1l4	Weather mast
+1cqbrkv	A mast with wind, temperature and humidity sensors, plus radar and antennas.
+# ship wtiv
+yphqos	Wind turbine installer
+1qfekym	Wind turbine installation vessel
+1ut2f9r	Offshore wind
+1vu7en5	A self-propelled jack-up ship that builds offshore wind farms. It sails to the site with towers, nacelles and blades on deck, lowers its four legs to the seabed and lifts itself clear of the waves. Then its giant crane sets the parts on the foundation.
+bwd9uu	four, up to about 100 m long
+1am8nja	Crane
+w4arl0	wrapped around one leg, lifts over 1,000 t
+758t1g	Carries
+1na593k	parts for several turbines per trip
+bkg2jw	Jack-up leg
+iwisug	A lattice leg that is lowered to the seabed. With all four legs down, the hull is jacked up out of the water to make a stable crane platform.
+19du5fp	Spud can
+1vr42ve	The wide foot at the bottom of each leg that spreads the load on the seabed.
+1k3kum3	Jacking system
+16zqkfe	Racks on the legs and hydraulic or electric pinions in the jack house climb the hull up and down the legs.
+1xtuxo3	Leg-encircling crane
+pf0c0y	The main crane, built around the aft leg to save deck space. It lifts tower sections, nacelles and blades high above the sea.
+1jetwzk	Blades in rack
+tgd1v0	Turbine blades over 100 m long, stacked in racks on deck for the voyage.
+1vhw0dq	Tower sections
+t8kmsi	Steel tower sections, transported standing up and bolted on top of each other at the site.
+tkb7lk	Nacelles
+1nikvrm	The housing on top of the tower with the generator and the hub where the blades are fixed.
+nhyquq	Cabins for the crew and turbine technicians, more than a hundred people on the largest ships.
+1mtcllw	A landing deck for helicopters that fly technicians and supplies in and out.
+1xy544p	Propellers that turn all the way round, for sailing and for holding position before the legs go down.
+7kjxl0	Diesel generators supply the power for the thrusters, the jacking system and the crane.
+# ship pilotboat
+1u1rx5d	Pilot boat
+17zsfye	Pilot boats
+1a7r2bv	A fast, very seaworthy boat that brings the pilot out to a ship and takes another one home. It runs alongside the moving ship, and the pilot climbs over from the foredeck onto the pilot ladder.
+1lffib9	about 15 to 25 m
+19nuu70	about 25 knots
+1pfwfs	Works in
+1o2eb3q	any weather, day and night
+qzyll6	Fender collar
+g3utfj	A thick rubber fender all round the hull. The boat leans against the ship’s side while the pilot climbs over.
+191ll8o	Boarding platform
+gzvnn7	A flat, non-slip foredeck where the pilot waits and steps onto the pilot ladder of the ship.
+wesutd	Handrails
+1ho49sy	Strong rails to hold on to on the way to the bow, also on the wheelhouse roof.
+zctmzg	The helmsman steers from here with an all-round view, keeping the boat exactly alongside the moving ship.
+12xpvsj	Searchlight
+80u6nh	A powerful light to see the pilot ladder and the ship’s side at night.
+kyilkr	Radar
+12r99ty	The radar for finding the ship in fog and darkness.
+93pvrg	Twin engines
+1xigphn	Two powerful diesels, so the boat can keep up with ships at full speed and still has power if one fails.
+1rfrzey	PILOT marking
+1ybzm5r	Pilot boats must show the word PILOT in big letters, and at night a white light over a red one.
+1s48v2h	Recovery platform
+w2yw9q	A platform and ladder at the stern to pull someone out of the water if they fall in.
+# ship sarboat
+18eowy4	Rescue lifeboat
+1sqka0l	All-weather search and rescue lifeboat
+1mj7wer	Rescue boats
+10vkiwn	A rescue boat that goes out when everyone else comes in. It is built to survive breaking seas: if it capsizes, it rights itself in seconds. Volunteer crews launch it day and night to help ships, yachts and people in the water.
+1sxg0z8	Self-righting
+piocdr	comes upright again after capsizing
+onlzi3	about 6, often volunteers
+htjlay	Waterjets have no propeller sticking out, so they are safe close to people in the water and work in very shallow water.
+gujsaw	Two diesels: if one fails or takes in water, the other brings the boat and the survivors home.
+12y72wd	Self-righting wheelhouse
+xzsrm4	A watertight superstructure with a lot of buoyancy high up. If the boat rolls over, it comes upright again by itself.
+3exqc2	Survivors’ cabin
+1psya2z	A cabin with seats and a stretcher where rescued people are kept warm and given first aid.
+8mm0xn	Recovery deck
+1up7ybd	A low deck with a door and a net in the side, to pull people out of the water close to the surface.
+cdb0uz	Flying bridge
+gpi6h0	An open steering position on top, for a clear view when searching or coming alongside.
+1js5nqg	A powerful light for searching the water at night.
+1wpsvym	Radar and antennas
+1fleahj	Radar, radio antennas and a direction finder that points to a distress radio signal.
+fsd1i5	Blue flashing light
+zpq6ga	Shows that the lifeboat is on a rescue mission.
+z1mhh3	Towing post
+2jgx9r	A strong post on the aft deck to tow a disabled boat to port.
+8d1s4p	Fender
+4a3a5b	A heavy rubbing band along the hull for going alongside other boats in a swell.
+# ship motoryacht
+1at9nc9	Motor yacht
+18ftc1z	Motor yacht with flybridge
+1mic2on	A private motor yacht for cruising in comfort. Big windows, a saloon and cabins make it a floating holiday home. A planing or semi-planing hull lets it run fast when the owner is in a hurry.
+1d8bd1w	about 15 to 40 m
+13o4xd0	20 to 30 knots
+qle7ci	GRP or aluminium, semi-planing
+646fv7	Flybridge
+1yh66od	An open upper deck with a second steering position under a hardtop, with the best view and the sun.
+1jtn4z0	Main saloon
+1fviaum	The living room with sofas, dining table and big windows all round.
+1tdluua	Lower helm
+1lnste7	The inside steering position at the front of the saloon, for bad weather.
+1tqh8lx	Owner’s cabin
+1fkpb3p	The main cabin in the hull, lit by long windows in the topsides.
+782il0	Two diesels under the aft deck, each driving its own propeller through a long inclined shaft.
+5lank5	Radar arch
+o9aalb	An arch over the flybridge carrying the radar, antennas and lights.
+1l0p7nw	Tender garage
+ubbv7s	A garage in the stern for a small motorboat or jet ski, launched through a door in the transom.
+iya9uw	Swim platform
+vwl191	A low platform at the stern to swim from and to step into the tender.
+waarsu	The anchor in its bow roller, lowered by an electric windlass.
+1re5vf	Spray rails
+pjc1je	Narrow strips along the bow that throw the spray sideways, keeping the boat drier and helping it plane.
+26tndy	Sun deck
+1n6ginm	Cushions on the foredeck for sunbathing.
+# ship fireboat
+reh69r	Fireboat
+4jtmlm	Harbour fireboat
+132stg	Fireboats
+13845ko	A floating fire engine for ports and rivers. Its engines drive big pumps that suck up seawater and shoot it through monitors high over a burning ship or quay. A water curtain protects the boat itself from the heat.
+10ptr3c	Pumps
+pij83q	several thousand m³ of water an hour
+8xnwzz	Throw
+13yw5u1	over 100 m from the tower monitor
+1qmplmb	Water supply
+9306xs	unlimited: it pumps the sea
+drkdbc	Tower monitor
+17jbmfj	A water cannon on a tall tower, aimed by remote control to throw water high over a ship’s side or into a warehouse.
+6egv0l	Bow monitor
+vffwfn	A smaller water cannon on the foredeck for close work.
+18rbql0	A big centrifugal pump driven by the main engine, pushing seawater to the monitors at high pressure.
+100tu60	Engines
+c78nz2	Diesels that drive both the propellers and the fire pumps, through a gearbox with a clutch.
+bnbm7l	Sea chest
+paafcv	A grated opening in the bottom where the pumps take in seawater.
+culwuc	Foam tank
+1sqpu2l	Foam concentrate is mixed into the water for oil and chemical fires, smothering the flames.
+vgbkay	Water curtain
+114jqnr	Sprinkler nozzles all round the superstructure that cover the boat in a curtain of water against the heat.
+8k4bba	Hydrants
+ypw43r	Outlets on deck where fire hoses can be coupled to fight fires ashore.
+1jwadjg	The control position, where the master steers and also controls the monitors and pumps.
+1whn691	A strong light for working at night, often in thick smoke.
+# ship pushboat
+19oju45	Push boat
+fzt326	Inland push boat with barge
+1ctocln	Inland shipping
+7a48u	A river tug that pushes instead of pulls. One push boat can move a convoy of up to six barges with coal, ore or containers along the big rivers. The barges are lashed tightly to its square bow, so the whole convoy steers like one ship.
+11ywgdd	Pushes
+1nd7ii8	up to six barges, over 10,000 t
+15ep7oh	shallow, for rivers
+qrs2re	Steering
+1fuzpv4	steering rudders plus flanking rudders
+mwnte5	Push knees
+1uc1reu	Tall, padded pushing posts on the square bow that rest against the stern of the barge.
+opng1r	Coupling winches
+17joswb	Winches that pull the coupling wires tight, so the barges and the push boat cannot move against each other.
+ml0m3p	Lifting wheelhouse
+k1eq4f	The wheelhouse sits on a hydraulic column. It goes up to see over the barges and down to pass under low bridges.
+1xvzwsm	Lifting column
+1oeok3i	The hydraulic column that raises and lowers the wheelhouse.
+ujokiv	Radar for sailing at night and in fog. The mast folds down for low bridges.
+1hm4n9k	Flanking rudders
+mcgaig	Rudders in front of the propellers. They steer the stream going backwards, so the convoy can be steered while slowing down.
+4oqze1	Steering rudders
+f6digl	Rudders behind the propellers for normal steering ahead.
+8tuunb	Propellers in tunnels
+fgcmsz	Propellers set in tunnels in the flat bottom, so they can be large while the boat stays shallow.
+n62wds	Two or three diesels, one for each propeller.
+gxh0iq	Cabins and galley. The crew often lives on board for weeks.
+op5xnq	Barge
+1v08is0	A box-shaped hull with no engine, pushed by the push boat. Barges are coupled together in a convoy.
+1xo4jnr	Cargo of coal
+1o3y9qf	Bulk cargo such as coal, ore or sand, carried in open barges.

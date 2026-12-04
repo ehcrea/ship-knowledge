@@ -15,12 +15,22 @@ An interactive guide to ships, boats and offshore units.
   - Small craft: pilot boat, rescue lifeboat, motor yacht, harbour fireboat, push boat.
 
   Hover over a part (or tap it on a phone) to see its name and what it does. Click it to pin it below the drawing. Under each drawing, a size strip compares the vessel with a person, a city bus and a football pitch. Propellers, radars, flags, sails and water jets move gently; the motion stops when the system asks for reduced motion.
-- **Quiz:** "Name it" (pick the name of the highlighted part) and "Find it" (click the named part on the drawing), with score and streaks. Quiz one vessel or all of them.
-- **Search:** across all part names and descriptions.
+- **Words to know:** under a selected part, chips link the maritime words in its description to the glossary.
+- **Glossary:** 34 maritime terms in plain language (bow and stern, port and starboard, draught, ballast, bulkhead and more), grouped by topic. Where a word can be seen on a drawing, a button takes you there.
+- **Quiz:** four kinds of question, alone or mixed:
+  - "Name it": pick the name of the highlighted part.
+  - "Find it": click the named part on the drawing.
+  - "Which ship?": name the vessel from its silhouette.
+  - "Front or rear?": say which end of the ship you are looking at.
+
+  Easy mode gives two answers to choose from instead of four. The score keeps your streak and best streak. Quiz one vessel or all of them.
+- **Search:** across all part names and descriptions, and the glossary.
+- **Languages:** English, Turkish, Dutch and German, switched with the EN / TR / NL / DE buttons at the top. The choice is remembered; `?lang=tr` in the address opens a language directly. The words in the drawings and the flags on the ships follow the language.
 - **Links:** the address follows what you look at, so any ship, view and part can be shared. Examples:
   - `#ferry/12`: the ferry, side view, part 12.
   - `#tanker/front/3`: the chemical tanker, front view, part 3.
   - `#quiz`: start the quiz.
+  - `#glossary/ballast`: the glossary, at "ballast".
 
   The "Copy link to this part" button copies the current one.
 
@@ -34,6 +44,7 @@ An interactive guide to ships, boats and offshore units.
 | `design/project/canvas.json` | Canvas index for the design |
 | `tools/build.py` | Builds `index.html` from the design file |
 | `tools/drawings/` | Scripts that generate the ship drawings in the design file; see its README |
+| `tools/i18n/` | Translations (`tr.tsv`, `nl.tsv`, `de.tsv`) and the scripts that extract and embed them |
 | `icons/` | Favicon and app icons; `icon.svg` is the source |
 | `tools/make_icons.py` | Renders the PNG and ICO icons from `icons/icon.svg` (needs `pymupdf` and `pillow`) |
 | `site.webmanifest` | App name, colours and icons for "Add to Home Screen" |
@@ -49,6 +60,23 @@ python3 -m http.server 8765
 
 Open http://127.0.0.1:8765 to check it, then commit and push. GitHub Pages republishes automatically.
 
+### Translations
+
+Every English text in the page is looked up in the translation files by a short code made from the text itself. If you change an English text, its translations no longer match and the page shows English there until they are updated:
+
+```bash
+cd tools/i18n
+python3 extract.py
+```
+
+This lists every English text with its code in `en.tsv`. Add or fix the lines with the same code in `tr.tsv`, `nl.tsv` and `de.tsv` (code, a tab, the translation), then:
+
+```bash
+python3 embed.py
+```
+
+It reports how many texts each language has and which are missing, and copies the translations into the design file. Then rebuild with `python3 tools/build.py`.
+
 ## Notes
 
-The ship drawings are simplified schematics drawn for this project, not to scale. The "what it does" descriptions are written in plain language for this project.
+The ship drawings are simplified schematics drawn for this project, not to scale. The "what it does" descriptions are written in plain language for this project. The Turkish, Dutch and German translations use standard maritime terms but have not yet been reviewed by a native-speaking mariner; corrections are welcome in the `.tsv` files.

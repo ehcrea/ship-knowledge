@@ -1,0 +1,1403 @@
+# Nederlands. Scheepvaarttermen: boeg/achtersteven, bakboord/stuurboord, diepgang, ballast, schot, ruim, kiel, vrijboord.
+# ui
+xl0ugl	{Ship}: ongeveer zo lang als een voetbalveld ({len}).
+jj2x6o	{Ship}: ongeveer {n} voetbalvelden lang ({len}).
+1jeg56i	{Ship}: ongeveer zo lang als een bus ({len}).
+1usj85z	{Ship}: ongeveer {n} bussen lang ({len}).
+iumml1	Dit vaartuig
+1iq85am	Voetbalveld
+5cycm0	Stadsbus
+1i84mn4	Mens
+1cf15s3	Lengte over alles van dit schip.
+1fpxt5y	Gangbare lengte over alles voor dit type vaartuig. De tekeningen zijn niet op schaal.
+jsxwnz	Scheepskennis — Interactieve gids
+z566ko	Onderdeel {n} · {ship}
+mbtrw5	Woordenlijst
+cjza8h	Goed
+978jqg	Jouw antwoord
+1478gr2	{p} goed · reeks {s} · beste {b}
+1975d4i	Makkelijk: 2 keuzes
+1eah51l	Makkelijk: uit
+1fii6jc	Gemengd
+122bklr	Benoem het
+1pkraxv	Zoek het
+ppvqvt	Welk schip?
+wrxa2m	Voor of achter?
+1tb0hlc	Goed zo!
+lhrdqo	Niet helemaal
+wwfv0r	Van welk vaartuig is dit silhouet?
+je25kx	Het juiste antwoord: {x}.
+1h8awh5	Kijk je naar de voorkant of de achterkant? ({Ship})
+1gwec5j	Voorkant (boeg)
+85iyya	Achterkant (achtersteven)
+1i2d6xy	Dit is de voorkant, van voren gezien.
+1m9fgse	Dit is de achterkant, van achteren gezien.
+12403s	Bij de boeg zie je de ankers en de spitse voorsteven. Van voren gezien is stuurboord (groen licht) links van je.
+hk2urf	Bij de achtersteven zie je het roer en de schroeven. Van achteren gezien is stuurboord (groen licht) rechts van je.
+1ar26	Benoem het onderdeel
+r2rtwi	Zoek het onderdeel
+3zit1p	Welk onderdeel is gemarkeerd? ({Ship})
+1ssoa12	Zoek: {part}.
+1w5vdlg	Gebied {n}
+15f0651	Klopt, dat is: {x}.
+1msjqgg	Je koos: {a}. Het juiste onderdeel ({b}) is nu gemarkeerd.
+1mm1nn7	Zijaanzicht
+1bo1g3t	Vooraanzicht
+oervz8	Achteraanzicht
+1scrs9d	39 schepen en boten, getekend van opzij, van voren en van achteren. Tik op een onderdeel om te zien wat het is en wat het doet, en test jezelf daarna in de quiz.
+1v0ci4i	39 schepen en boten, getekend van opzij, van voren en van achteren. Beweeg over een onderdeel om te zien wat het is en wat het doet, en test jezelf daarna in de quiz.
+1i847u7	Interactieve gids
+1wdrmeb	Scheepskennis
+16binjc	Zoek in alle onderdelen
+1bm6j4r	bijv. roer, ballasttank, lier
+13ulfuc	{n} resultaten voor “{q}”
+ozrfba	Zoekopdracht wissen
+1quaprv	De woorden die zeelieden en scheepsbouwers gebruiken, in gewone taal. Is een woord op een van de tekeningen te zien, dan brengt de knop je erheen.
+1yn5uv8	Schepen
+t5o7r8	Vrachtschepen
+1drt8fk	Passagiersschepen
+16gq7da	Dienst & marine
+rvp050	Offshore-eenheden
+1rvdcge	Kleine vaartuigen
+1r2xdf8	Onderdeel
+6ikx1	Vraag
+ns6pt0	Volgende vraag
+khd7f0	Jouw score
+1h99ke	Score opnieuw
+183ypxb	Hoe groot is het?
+1yjodl0	Woorden om te kennen:
+e9bumu	De tekeningen zijn vereenvoudigde schema’s, niet op schaal.
+2kiv4e	Draai het schip de ene kant op
+1kj5h4z	Draai het schip de andere kant op
+16us7mj	Taal
+ig9vv2	Scheepsanatomie
+1m6nthw	Quiz
+pckhfd	Bekijk op de tekening ({ship})
+1k72qkl	Bekijk op de tekening ({ship}, {view})
+foo2qb	Link gekopieerd
+867cs4	Kopieer de link naar dit onderdeel
+1unt64g	Alles
+1y7mixd	Veeg opzij om de hele tekening te zien. Veeg aan een van de uiteinden verder om het schip te draaien.
+tnxce2	Veeg opzij om de hele tekening te zien.
+1rawewg	Mysterieus vaartuig
+1503tw0	Kijk goed naar het silhouet en kies dan de naam onder de tekening.
+1gv5oe7	alle vaartuigen
+tm4xy5	alleen dit vaartuig
+10ebeod	{n} onderdelen om te ontdekken
+ij6lz8	Rompvorm, masten, kranen en schoorstenen zijn de aanwijzingen.
+f3d4hv	De ankers zitten aan de boeg; roer en schroeven aan de achtersteven.
+1odmqdo	Tik op het onderdeel in de tekening.
+j8ttib	Klik op het onderdeel in de tekening.
+39yxox	Kijk naar het gemarkeerde onderdeel en kies de naam.
+1ccwot9	Tik op een onderdeel om de naam te zien en wat het doet.
+19rxguv	Beweeg over een onderdeel om de naam te zien en wat het doet. Klik om het hieronder vast te zetten.
+13wndei	{title} · {n} onderdelen
+za6jxo	Onderdelen op deze tekening
+1jeawsu	Volledige onderdelenlijst
+1gq1ozj	Nummers verbergen
+1jn8gki	Nummers tonen
+1mucpah	VOORAANZICHT
+5r5wp0	ACHTERAANZICHT
+e02o6g	van voren, naar achteren kijkend
+1q2izns	van achteren, naar voren kijkend
+15bxtlr	STUURBOORD
+a9kw12	BAKBOORD
+mk2cv9	DWARSDOORSNEDE MIDSCHEEPS
+65vpcg	ballast
+11608iv	lading
+1c7sa7s	ruim
+ngmf2i	waterlijn
+yufhe0	Stukgoedschepen
+i4nbkz	Containerschepen
+yfjo5a	Ro-ro-passagiersveerboten
+n5rt8j	Tankers
+vjicwm	Offshorebevoorrading
+1ddwhva	Vissersschepen
+mngm69	multipurpose schip
+1b8v3mm	veerboot “Pride of Hull”
+1urtgbm	containerschip “Nedlloyd Europa”
+19vxdc	duwboot zonder bak
+# glossary
+1gjwkfv	Richtingen
+1o5i5xn	Boeg
+bhurdo	Het voorste uiteinde van een schip.
+1obxazl	Achtersteven
+iy23vd	Het achterste uiteinde van een schip. Roer en schroeven zitten meestal hier.
+gkqqzn	Bakboord en stuurboord
+13ab6an	Links en rechts, gezien door iemand aan boord die naar de boeg kijkt. Ze blijven hetzelfde, welke kant je ook op draait. ’s Nachts voert bakboord een rood licht en stuurboord een groen. Stuurboord komt van het oude stuurboord: de stuurriem die aan de rechterkant hing.
+1kifsbn	Vooruit en achteruit
+8ep3vb	Voorlijk betekent naar de boeg toe, achterlijk naar de achtersteven. Een schip dat vooruit vaart beweegt naar voren; slaat het achteruit, dan beweegt het naar achteren.
+njyg84	Midscheeps
+1lpqkhe	Het midden van het schip, halverwege boeg en achtersteven.
+z4mfiy	Romp en constructie
+1u9gm3a	Romp
+1prafc9	Het waterdichte lichaam van het schip: bodem, zijden en hoofddek. Al het andere is erop gebouwd.
+i4vpik	Kiel
+1vncuuc	De ruggengraat van het schip, die midden over de bodem van boeg tot achtersteven loopt. Slingerkielen zijn lange vinnen lager op de zijkanten die het slingeren dempen.
+1eqqnzf	Dubbele bodem
+15ut6r1	Een tweede, binnenste bodem boven de buitenste. Wordt de buitenbodem op een rots opengescheurd, dan blijft het schip drijven. De ruimte ertussen wordt gebruikt voor ballastwater of brandstof.
+13sxu0r	Schot
+1ajc41g	Een wand binnen in het schip. Waterdichte schotten verdelen de romp in compartimenten, zodat één lek niet het hele schip kan laten vollopen. Het aanvaringsschot, net achter de boeg, is het sterkst.
+4x2nd4	Dek
+12p6pho	Een vloer van het schip. Het hoofddek sluit de bovenkant van de romp af; de dekken daarboven horen bij de bovenbouw.
+14g0orn	Bak
+mt58l6	Het verhoogde dek helemaal voorin, waar de ankers en de meerlieren staan.
+1hz8j2x	Bovenbouw
+pacvqr	Alles wat op het hoofddek is gebouwd, zoals het accommodatieblok waar de bemanning woont en de brug.
+1nybcq8	Brug
+207oxp	De ruimte van waaruit het schip wordt gestuurd en genavigeerd, hoog geplaatst met zicht rondom. Ook stuurhuis genoemd.
+35fzdt	Voortstuwing en sturen
+8lzkrn	Bulbsteven
+oo7opc	Een ronde bol die onder water uit de boeg steekt. Hij maakt een eigen golf die een deel van de boeggolf opheft, zodat het schip minder brandstof gebruikt.
+1ffbu7j	Roer
+1oi83jy	Een plat blad achter de schroef. Draai je het, dan duwt het de achtersteven opzij en draait het schip.
+2hov98	Schroef
+1ms1bz8	Draaiende bladen die water naar achteren duwen, zodat het schip vooruit gaat. Ook propeller genoemd.
+p0g66o	Boegschroef (thruster)
+1odfcbs	Een schroef in een tunnel dwars door de boeg of het achterschip. Hij duwt het schip zijwaarts, zodat het zonder sleepboten kan aanleggen.
+1pgmu0b	Afmetingen en gewicht
+130kv90	Lengte over alles
+dt6sel	De lengte van het schip van de punt van de boeg tot het einde van de achtersteven, vaak geschreven als LOA. De maatstrook onder elke tekening vergelijkt die met dingen die je kent.
+3xsn4q	Breedte
+javjjt	De breedte van het schip op het breedste punt.
+1lz5jze	Waterlijn
+1936fer	De lijn waar het water de romp raakt. Ze komt hoger op de zijkant te liggen als het schip wordt beladen, en zakt als het wordt gelost.
+1sb25ra	Diepgang
+6yjag7	Hoe diep de bodem van het schip onder de waterlijn ligt. Een beladen schip heeft meer diepgang en heeft dus dieper water nodig. Cijfers op de boeg en de achtersteven, de diepgangsmerken, tonen het.
+h33sb5	Vrijboord
+x65v6k	De hoogte van de scheepszijde boven water, van de waterlijn tot het hoofddek. Meer vrijboord houdt het dek droger in de golven.
+6wvjwh	Uitwateringsmerk
+dyhnp4	Een merk op de scheepszijde, ook plimsollmerk genoemd, dat aangeeft hoe diep het schip geladen mag worden. Er zijn aparte lijnen voor zomer, winter, de tropen en zoet water.
+1ooa8za	Waterverplaatsing
+1v1cygs	Het gewicht van het water dat het schip opzij duwt. Dat is gelijk aan het gewicht van het schip en alles aan boord.
+y7w2pv	Draagvermogen
+1x94lr5	Hoeveel gewicht het schip kan dragen: lading, brandstof, drinkwater, proviand en bemanning samen, in ton. Geschreven als DWT.
+37gfmz	Brutotonnage
+1543xba	Een maat voor de ingesloten ruimte in het schip, niet voor het gewicht. Havengelden en veel regels zijn erop gebaseerd.
+1crwbzk	Ballast
+cdx5vo	Zeewater dat in tanks wordt gepompt, zodat een leeg schip dieper en stabieler ligt en de schroef onder water blijft. Het wordt weer uitgepompt als er lading aan boord komt.
+ct5tqf	Lading
+cqyh94	Ruim
+1u98foh	Een grote laadruimte in de romp, onder het hoofddek.
+1a9s81	Luik
+1vjfff8	De opening in het dek boven een ruim, afgesloten met stalen luikdeksels. De verhoogde rand eromheen is de luikhoofdrand (luiksüll).
+bpwin9	TEU
+zlj6vs	Twenty-foot equivalent unit: de ruimte van één standaardcontainer van 20 voet. Een schip van 3.604 TEU kan er 3.604 van vervoeren, of ongeveer half zoveel van 40 voet.
+z6uwgq	Ro-ro
+kkplb3	Roll on, roll off: lading die op eigen wielen via rampen aan en van boord rijdt, zoals auto’s, vrachtwagens en opleggers.
+1al3e1w	Afmeren
+1lf5ufx	Een schip aan een kade of boei vastleggen met trossen, met behulp van lieren, bolders en verhaalklampen.
+1rd7vwg	Anker en ankerlier
+bhzm8k	Het anker houdt het schip op zijn plaats op de zeebodem. De ankerlier is de lier die de ankerketting laat uitlopen en weer inhaalt.
+1wjcct0	Snelheid en afstand
+1brr29j	Knoop
+1xvvato	De eenheid van snelheid op zee: één zeemijl per uur, ongeveer 1,85 km/u. Een schip dat 20 knopen vaart, gaat ongeveer 37 km/u.
+vaup49	Zeemijl
+8y9dx1	1.852 meter: de afstand van één boogminuut breedte op de aardbol, en daarom gebruiken zeekaarten haar.
+# ship capricorn
+16hn1xl	Multipurpose
+754h93	Multipurpose schip “Capricorn”
+pc8dxb	Een vrachtschip dat bijna alles vervoert: bulk, staalrollen, papier, projectlading en containers, in ruimen die met verplaatsbare schotten kunnen worden verdeeld.
+ak274d	Lengte o.a.
+j76yx8	118,55 m
+foch1t	Breedte
+1gvvcuu	15,20 m
+1p1j8m6	Ontwerpdiepgang
+1be9cfx	6,30 m
+lbkksv	8600 t
+1rj0qr0	Stuurt het schip. Het roer wordt door de stuurmachine gedraaid, buigt het water van de schroef af en zwaait de achtersteven opzij.
+4frfom	Zet het vermogen van de motor om in stuwkracht die het schip vooruit duwt, aangedreven door de as van de hoofdmotor.
+m1ivba	Hoofdmotor met tandwielkast en asgenerator
+u5jooz	De dieselmotor die de schroef aandrijft via een reductiekast. De asgenerator op dezelfde lijn maakt onderweg stroom.
+1j2i24k	CO₂-flessen in de CO₂-kamer
+h6l5i4	Opslag van de CO₂-flessen voor de vaste blusinstallatie. Bij brand vult CO₂ een afgesloten ruimte, zoals de machinekamer, en verstikt het vuur.
+11q8m7g	Man-over-boordboot (MOB)
+12p6goc	Een snelle reddingsboot om iemand op te pikken die overboord is gevallen, of om andere boten in het water te helpen.
+1ra9e1w	Vrijevalreddingsboot
+14aotsj	Een gesloten reddingsboot op een schuine helling achterop. Bij het loslaten glijdt hij met de vastgegespte bemanning in zee, zodat het schip in seconden verlaten kan worden.
+1gurctl	Kraan voor MOB, reddingsboot, reddingsvlot en proviand
+19050m3	Een dekkraan die de reddingsboten en reddingsvlotten laat zakken en ophijst, en de scheepsvoorraad aan boord brengt.
+ir2z83	Schoorsteen met alle uitlaatpijpen
+86vtgk	Draagt de uitlaatpijpen van hoofdmotor en generatoren hoog boven het dek, zodat rook en gassen vrij van het schip wegwaaien.
+wra5ff	Achtermast met navigatielichten
+2i50td	De achterste mast. Hij draagt de navigatielichten die andere schepen ’s nachts laten zien welke kant dit schip op vaart en wat het doet.
+1oa0345	Zaling met radarscanners
+nmpvwm	Een dwarsstuk hoog aan de mast dat de radarscanners draagt, zodat ze vrij en ver rondom kunnen kijken.
+1gx8c7y	Peildek met magnetisch kompas en zoeklicht
+1riwyf2	Het open dek boven op het stuurhuis. Hier staat het magnetisch kompas, ver van staal dat het zou verstoren, samen met het zoeklicht.
+1t4lnhn	Accommodatie
+bu613m	Woonruimte voor de bemanning — hutten, kombuis en messrooms — met bovenop het stuurhuis (de brug), van waaruit het schip wordt genavigeerd.
+negd3s	Luikwieg
+c8jf64	Zware stookolietank
+6laclf	Een tank met zware stookolie, de dikke en goedkope brandstof die de hoofdmotor verbrandt. Ze wordt verwarmd zodat ze verpompt kan worden.
+ksl7x1	Bulklading
+15pa6oy	Losse lading zoals graan, erts of kolen, rechtstreeks in het ruim gestort. Het oppervlak wordt vlak getrimd, zodat het niet kan verschuiven als het schip slingert.
+1fg2ugl	Verticaal schot of ponton
+n8g1u8	Een verplaatsbaar schot (ponton) dat op verschillende plaatsen kan worden gezet om een ruim te verdelen, zodat verschillende ladingen gescheiden blijven.
+imub57	Zware lading, staalrollen
+1d4oov2	Zware lading met veel gewicht op weinig ruimte. Ze wordt laag op de tanktop gestuwd, vastgezet met wiggen en gesjord, zodat ze niet kan rollen.
+lg6nv6	Projectlading
+1xxb2w1	Grote losse stukken zoals machines of installatiedelen die niet in een container passen en een eigen sjorplan nodig hebben.
+1u3d5si	Horizontale dekken of luikdeksels
+z8702w	Stalen deksels die de ruimopeningen op zee weerdicht afsluiten. Opgetild kunnen ze ook als extra dek in het ruim dienen.
+81wz6k	Stukgoed, papierrollen
+1qb2zl8	Typisch stukgoed: rechtop gestuwde papierrollen. Het ruim moet droog en schoon blijven; daarom is onderhoud van het ruim belangrijk.
+1lv18f4	Zetbordgang (dekgang)
+1nq4v66	De bovenste plaatgang van de scheepszijde. Die wordt het zwaarst belast wanneer het schip in de golven doorbuigt, en is daarom extra sterk.
+1ylull9	Ruimventilator
+lrelfl	Vast schot
+n5pshx	Een vaste waterdichte wand dwars door de romp. Hij verdeelt het schip in compartimenten, zodat één lek niet alles laat vollopen, en verstevigt de romp.
+k8g5ou	Containersokkel
+1m08ksg	Tanktop, max. belasting 15 t/m²
+ss76ti	De bovenplaat van de dubbele bodem, die de vloer van het ruim vormt. De tanktop van de Capricorn kan tot 15 ton per vierkante meter dragen.
+5ayuyv	Containers, 5 rijen, 3 bays
+1pxfll1	Containers op de luikdeksels. Op de Capricorn staan ze 5 rijen breed en 3 bays lang, vastgezet met twistlocks en sjorringen.
+phuppp	Luikhoofd
+1wrjw63	De verhoogde stalen rand rond een luikopening. Hij houdt zeewater uit het ruim en draagt de luikdeksels en hun afdichtingen.
+a36wzw	Zijtank (ballast)
+1jqm3jz	Lege ruimte (void)
+p4svbg	Gestapelde luiken
+1ywrzr9	Toplicht, geleidelicht
+1kef2fr	De voormast met het toplicht. Samen met het lagere achterlicht gezien laat het andere schepen zien in welke richting dit schip vaart.
+zshkk7	Golfbreker
+d47e8f	Een schuine stalen wand op de bak. Hij leidt zeewater dat over de boeg slaat af en beschermt de deklading erachter.
+1tzczkh	Ankerlier
+29i1iy	De lier die de ankerketting inhaalt en laat uitlopen. De trommels worden ook gebruikt voor de meertrossen.
+1f3owjn	Aanvaringsschot
+uj8qq9	Het sterkste waterdichte schot, net achter de boeg. Raakt de boeg lek bij een aanvaring, dan houdt het water uit de rest van het schip.
+1e92peb	Dieptank
+1adpyh1	Boegschroef in straalbuis
+1nre4tz	Een schroef in een tunnel dwars door de boeg. Hij duwt de boeg opzij, zodat het schip zonder sleepboten kan aanleggen.
+1wg6dhk	Voorpiektank in de bulbsteven
+thksio	Een ballasttank in de bulb aan de boeg. De bulbsteven zelf verkleint de boeggolf, wat bij dienstsnelheid brandstof bespaart.
+alxvnl	Bakboordzijde
+t3ystl	De linkerkant van het schip als je naar voren kijkt. ’s Nachts voert hij een rood boordlicht. Van voren gezien is hij rechts van je; van achteren gezien links.
+ob4cpi	Stuurboordzijde
+rs3ai4	De rechterkant van het schip als je naar voren kijkt. ’s Nachts voert hij een groen boordlicht. Van voren gezien is hij links van je; van achteren gezien rechts.
+# ship container
+x0jipu	Containerschip
+18dstwo	Open containerschip “Nedlloyd Europa”
+1b7gm9e	Een containerschip zonder luiken: de ruimen hebben geen luikdeksels, dus de containers staan in celgeleiders van de tanktop tot hoog boven dek. Elke container heeft een adres: bay, rij en laag.
+serueh	Capaciteit
+oc4062	3604 TEU
+yokw26	48.508
+2w2xwg	Snelheid
+7hyl0g	23,5 knopen
+1ovbg4b	Motor
+xvhrif	41.615 pk Sulzer
+4d40nv	Stuurt het schip. Het roer wordt door de stuurmachine gedraaid, buigt het water van de schroef af en zwaait de achtersteven opzij.
+g7sfjs	Voorsteven
+1u9tmsi	De voorkant van de romp, waar de twee zijden samenkomen. Hij snijdt door het water en is versterkt tegen stoten.
+z62kjb	Container van 40 voet (FEU) op een 40′-stapel
+14dgmwf	Een container van 40 voet (FEU, forty-foot equivalent unit) op een stapel die voor 40-voets containers is gebouwd.
+jqv649	Container van 20 voet (TEU) op een 20′-stapel
+pcmt8c	Containers van 20 voet (TEU, twenty-foot equivalent unit), twee op de plaats van één 40-voeter. De TEU is de eenheid voor de capaciteit van een schip: dit schip vervoert er 3604.
+1li09b9	Valreep
+1rsx2w5	Een loopplank die langs de scheepszijde wordt neergelaten, zodat mensen vanaf de kade of een sloep aan boord kunnen.
+p7x5b1	Loods- of bunkerdeur
+11bnzk2	Een deur in de scheepszijde waardoor de loods aan boord komt en de bunkerslangen (brandstof) naar binnen gaan.
+1y8owso	Containergeleider
+13skooq	Verticale stalen geleiders (celgeleiders) in het ruim. Containers glijden erlangs op hun plaats, zodat onder dek niet gesjord hoeft te worden.
+x1q9fs	Rij nr. 11
+7rle64	Rijen lopen dwarsscheeps en worden vanaf het midden naar buiten genummerd: oneven naar stuurboord, even naar bakboord. Rij 11 is de zesde rij naar stuurboord, hier de buitenste.
+ujqop2	Rij nr. 04
+1yx0ifc	Rijen worden vanaf het midden naar buiten genummerd, oneven naar stuurboord en even naar bakboord. Rij 04 is de tweede rij aan bakboord van het midden.
+qbx0eg	Laag nr. 08
+qit089	Onder dek worden de lagen vanaf de tanktop omhoog genummerd 02, 04, 06…, dus laag 08 is de vierde laag in het ruim.
+1rlfqc9	Zijtank (waterballast)
+1kj0m9e	Dienstgang
+2mspf1	Vaste stapel
+hcfba5	Verplaatsbare stapel
+w7nypc	Bay nr. 15
+1hruok7	Een bay is één dwarsdoorsnede van containerplaatsen, geteld van boeg naar achtersteven. Oneven nummers zoals 15 geven plaatsen voor 20-voeters aan.
+whkewc	Bay nr. 06
+d2glv1	Even baynummers zoals 06 geven een 40-voetsplaats aan, die de ruimte van twee oneven 20-voetsbays inneemt.
+u8ivpm	Laag nr. 86
+c9duu1	Een laag (tier) is één horizontale laag containers. Aan dek worden de lagen vanaf 82 in even nummers omhoog geteld, dus laag 86 is de derde laag aan dek.
+scjydf	Cellen, ruim 1 en 2, voor containers met gevaarlijke stoffen (explosieven)
+1wwob0q	Cellen in de voorste ruimen voor containers met gevaarlijke stoffen zoals explosieven, ver van de accommodatie en de machinekamer.
+1veyyrz	Containersteun
+v7s86y	Een schuine wand op de bak die groen water dat over de boeg slaat afbuigt en de containers erachter beschermt.
+1gv16mm	Een bol onder de waterlijn aan de boeg. Hij maakt een eigen golf die een deel van de boeggolf opheft, wat weerstand en brandstofverbruik vermindert.
+# ship ferry
+1lq4x97	Veerboot
+kdc7lm	Auto- en passagiersveerboot “Pride of Hull”
+m7q7qe	Een ro-ro-passagiersveerboot: opleggers en auto’s rijden via de achtersteven aan boord, terwijl passagiers de nacht doorbrengen in hutten, lounges en restaurants boven de autodekken.
+biki2t	Beckerroer
+wosqrl	Een roer met een scharnierende flap aan de achterrand. De flap geeft bij lage snelheid veel meer stuurkracht, wat helpt bij het aanleggen.
+1fw71av	Verstelbare schroef
+hedfpl	Een schroef waarvan de bladen verdraaid kunnen worden om de spoed te veranderen, zodat snelheid en zelfs achteruitstuwing worden ingesteld zonder het motortoerental te wijzigen.
+2wktgz	Schroefaskoker
+u4cwfk	Ballasttank
+1d42kg1	Achterste machinekamer met tandwielkast
+136pxny	De achterste machinekamer, met de tandwielkast die de hoofdmotoren met de schroefassen verbindt.
+1sj23tm	Zeewaterinlaatkist
+jhv8cy	Voorste machinekamer met 1 van de 4 hoofdmotoren
+sgd76k	Een van de twee machinekamers. De vier hoofdmotoren zijn erover verdeeld, zodat het schip kan doorvaren als één kamer uitvalt.
+16c79z7	Hekdeur (achterklep)
+207ob	Een scharnierende klep in de achtersteven die op de kade wordt neergelaten, zodat voertuigen rechtstreeks aan en van boord kunnen rijden.
+8wx49b	Meeruitrusting
+70erf0	CO₂-batterijruimte
+t6ep4h	Havencontrolekamer voor de laadofficier
+1kn3ej	Hoofddek voor opleggers en dubbel gestapelde containers
+65wg0y	Het hoofdautodek. Vrachtopleggers en dubbel gestapelde containers rijden via de hekdeur aan en van boord.
+1p9xnah	Loopbrug
+nuf8yq	Buitendekken
+iegzmb	Reddingsboot in davits
+1bllaf0	Reddingsboten die in davits langs de scheepszijde hangen, klaar om met passagiers aan boord te worden gestreken.
+bvsir2	Dek 11
+1qkllax	Schoorsteen
+3jt89q	Draagt de uitlaatpijpen van de hoofdmotoren en generatoren hoog boven de dekken, zodat de gassen vrij van de passagiers wegwaaien.
+1f74okg	Uitlaatpijpen
+2wcoas	Panoramalounge
+176sh2f	Officiers- en bemanningsmess
+1yw11a7	Passagiershutten
+3gi9f3	Hutten voor passagiers op de nachtovertocht, op de dekken boven de autodekken.
+8krjp3	Snelle reddingsboot
+m69qcd	Een snelle reddingsboot voor man-over-boord en om reddingsvlotten bijeen te brengen bij een evacuatie.
+1rw4lv7	Chauffeursverblijven
+4y5r7t	Bovenste opleggerdek
+10btf8t	Een tweede autodek boven het hoofddek, bereikbaar via interne hellingen, zodat er meer opleggers aan boord passen.
+1wiufn4	Helling naar het onderruim
+1tij185	Intrekbare stabilisator
+bp8b3x	Vinnen die op zee uit de romp klappen om het slingeren te verminderen voor het comfort van de passagiers. In de haven klappen ze terug in de romp.
+zbz497	Winkels en restaurants
+5u4yh	Helikopterdek
+17c8tex	Amusementsruimten en bars
+18sxasi	Lounges, bars en andere openbare ruimten waar passagiers de overtocht doorbrengen.
+opr9vh	Ventilatorruimte
+36ltkv	Krengtank
+10vf4um	Ro-ro-lading
+x3kqnc	Raamspant
+1iimpt2	Autodek
+1t7fv8f	Evacuatiesysteem (MES)
+1gexa9t	Een glijkoker of glijbaan die van de scheepszijde in grote opblaasbare vlotten uitkomt, zodat honderden passagiers snel van boord kunnen.
+1s0fg6y	Bioscoop
+14xu3fr	Satellietkoepel voor internet
+1vkqs3j	Een witte radome over de satellietantenne die passagiers en bemanning op zee internet geeft.
+1dgtj8g	Satellietkoepel voor communicatie (Inmarsat)
+1i7ydk1	De radome van de Inmarsat-satellietantenne, voor telefoon, data en noodberichten (GMDSS).
+1jn75f4	Radarmast
+1hlc8ne	De mast met de radarscanners, hoog boven de bovenbouw voor vrij zicht rondom.
+1xczya9	Officiershutten
+1nhsw68	Stuurhuis
+1uwcp6z	De navigatiebrug voorin op het bovenste dek, met de bediening van motoren, roeren en boegschroeven.
+1piuwb2	Ventilatorruimte autodek
+1k87d45	Het dek aan de boeg met de ankerlieren en meerlieren.
+1eagvkk	Anker
+adqk1s	Houdt het schip op zijn plaats als het niet langszij ligt; wordt gestreken en ingehaald met de ankerlier op de bak.
+castql	Boegschroeven
+# ship tanker
+1z6cy4	Chemicaliëntanker
+1brqh2l	Een tanker die veel verschillende vloeibare chemicaliën tegelijk vervoert. Elke tank heeft een eigen pomp en leidingen, en de tankwanden zijn glad, zodat ze tussen ladingen schoongemaakt kunnen worden.
+1hei1ig	Balansroer met conventionele schroef
+8ldukc	Bij een balansroer ligt een deel van het blad vóór de roerkoning, zodat er minder kracht nodig is om het te draaien. Ervoor draait een conventionele vaste schroef.
+15xrvkr	Hulpaggregaat
+1nv1in1	Reddingsboot in zwaartekrachtdavits
+4mwda0	Davits waarvan de armen door het eigen gewicht van de reddingsboot uitzwaaien als de rem loskomt, zodat de boot zonder stroom gestreken kan worden.
+1pppc5c	Hydraulisch aggregaat
+1u98t5l	Ladingcontrolekamer
+19s0ju4	Vanaf hier regelen de officieren het laden en lossen: pompen, kleppen, tankniveaus en drukken.
+15v8in8	Tankverwarmings- / tankwasruimte
+f6aemu	Kofferdam, lege ruimte tussen twee tanks
+1vrxjyr	Een lege ruimte tussen twee tanks, of tussen de tanks en de machinekamer, zodat een lek van de ene de andere niet kan bereiken.
+ct6t7r	Ontluchtingspijpen met druk-vacuümkleppen
+1q1bm6d	Elke tank ademt door een ontluchtingspijp. De druk-vacuümklep laat bij het laden damp naar buiten en bij het lossen lucht naar binnen, zodat de tank binnen een veilige druk blijft.
+1kf8ivs	Hydraulische hogedruk- en retourleidingen voor anker- en meeruitrusting
+1694sp5	Slangenkraan
+feqnk8	Een kleine kraan die de zware ladingslangen tussen de kade en het manifold tilt.
+1yplqm9	Manifold
+3oe42j	De rij leidingaansluitingen midscheeps waar de walslangen voor laden en lossen worden aangekoppeld.
+s31u79	Zijtank in de dubbele huid
+1upwfzp	Dubbelebodemtank
+1lz12c4	De ruimte tussen de buitenbodem en de tanktop, gebruikt voor ballastwater. Ze beschermt de lading als de bodem beschadigd raakt.
+16u69x4	Tanktop
+1d6g5eq	Langsschot, verticaal gegolfd
+15jgpf1	Dwarsschot, horizontaal gegolfd
+l3w7fl	Een tankwand die in golven is gezet. De plooien maken hem stijf zonder inwendige spanten, zodat de tanks gladde wanden hebben die makkelijk schoon te maken zijn.
+t1txe3	Ladingpomp
+wvqznc	Elke tank heeft een eigen pomp, zodat verschillende chemicaliën nooit een leiding delen en niet kunnen mengen.
+1sc4crm	Loopbrug (catwalk)
+uaiy2m	Een verhoogde loopbrug boven de dekleidingen, zodat de bemanning veilig van voor naar achter kan, zelfs met water aan dek.
+19a5bnr	Reling
+12gzs7d	Dekslangsspanten
+1e30au4	Dekdwarsbalken
+1kjr5gw	Ladingverwarmer
+13jdpaa	Bakdek met anker- en meeruitrusting
+10uwmww	Het verhoogde dek aan de boeg met de ankerlier en de meerlieren.
+ef1smk	Boegschroef
+# ship ahts
+oylxtt	AHTS
+1dq4egi	Ankerbehandelings-, sleep- en bevoorradingsschip (AHTS)
+1ylcka9	Een werkpaard van de offshore: het sleept booreilanden, licht en plaatst hun ankers, en bevoorraadt platforms met brandstof, water, cement en boorspoeling.
+171clc1	Hekrol voor ankerbehandeling
+jkgxnl	Een grote rol dwars over het hek. Ankers van booreilanden en hun draden worden eroverheen aan dek gehaald.
+eh4wuk	Stoppers voor ankerbehandeling
+4fwi7h	Stoppers die een ketting of draad aan dek vastklemmen, zodat die onder belasting veilig kan worden gekoppeld of losgemaakt.
+1ojeh64	Stuurmachine
+1nzk0ce	Hydraulische machine die het roer draait op bevel van de brug.
+4hv9tr	Stuurboordschroef in straalbuis
+5z331p	Een schroef die draait in een ringvormige straalbuis (nozzle). De straalbuis geeft extra stuwkracht bij lage snelheid, precies wat slepen nodig heeft.
+b3xg95	Schroefaskoker
+8ygej7	Dwarsschroef
+ys7fse	Een tunnelschroef in het hek. Samen met de boegschroeven kan hij het schip zijwaarts duwen en naast een platform houden.
+1jxtttm	Kofferdam
+1c7so4e	Een lege ruimte tussen tanks, zodat een lek van de ene tank de volgende niet kan verontreinigen.
+s6jjv6	Tanks voor droge bulklading, bijv. cement
+1fsptn9	Druktanks onder dek voor droge bulk zoals cement, dat met perslucht naar het platform wordt geblazen.
+54fud0	Spoelingtanks
+c3e9e0	Tanks voor boorspoeling, de zware vloeistof die een platform gebruikt om de boor te koelen en de druk in de put te beheersen.
+1afa6nc	Schroefas
+17pthnn	(Reductie)tandwielkast
+1e1lx7d	Brengt het hoge motortoerental terug naar het lagere toerental waarbij de schroef het best werkt.
+1f2oy0q	Hoofdmotor
+sp0702	De dieselmotor die de schroef aandrijft; een grote AHTS heeft veel vermogen nodig om te slepen.
+lza0mx	Brandbluspomp
+gx8hz3	Reddingsvlotten
+tc5mn0	Opblaasbare reddingsvlotten in containers die vanzelf opengaan als het schip zinkt.
+7ui7xb	MOB-boot met kraan
+9omwnm	Een man-over-boordboot met eigen kraan, om mensen uit het water te halen.
+10kwb19	Opslaghaspel voor staaldraden voor ankerbehandeling
+hqy48	Trommels met de lange staaldraden die voor slepen en ankerbehandeling worden gebruikt.
+1jkaey4	Ankerbehandelingslier
+h75zyk	Een zeer sterke lier die booreilanden sleept en hun ankers van de zeebodem licht.
+of78it	Brug met bediening voor dekuitrusting en besturing
+1p48z2z	Naast de voorste stuurplaats heeft de brug een naar achteren gerichte post met bediening voor de deklieren en de besturing, zodat de officier het werk aan dek kan zien.
+1qtpotz	Bluskanon
+yqiocf	Een krachtig waterkanon om branden op andere schepen of offshoreplatforms te bestrijden.
+16fy9el	Radarantennes
+1imxm3h	Radarscanners op de mast, gebruikt voor navigatie en om vrij te blijven van platforms en andere schepen.
+1me0e1z	Antenne voor communicatiesysteem / satellietantenne
+zesoql	Een koepel voor satellietcommunicatie: telefoon, data en noodberichten.
+1pthlle	Waterdicht schot
+1pravl2	Een waterdichte wand dwars door de romp, zodat een lek in het ene compartiment het volgende niet kan laten vollopen.
+i2f2jt	Ankerlier, onder dek
+1yba53n	De ankerlier, onder dek geplaatst waar hij beschermd is tegen de zware zeeën die over de boeg slaan.
+86ivcw	Roerpropeller (azimuth thruster)
+1nn7cbg	Een schroef die onder de romp 360° kan draaien en zo in elke richting stuwkracht geeft voor manoeuvreren en positie houden.
+# ship fishing
+1v73rb5	Vissersschip
+j46jhu	Vissersschip (Eurokotter) “Z575”
+1cknypt	Een Eurokotter: een compact vissersschip met het stuurhuis voorin en een open werkdek achter, uitgerust met gieken, lier en nettrommel om het vistuig te behandelen.
+n16fmo	Straalbuis
+qa3ms6	Een buis rond de schroef die bij lage snelheid extra trekkracht geeft, ideaal om netten te slepen.
+y7yzlq	Machinekamer
+1sb5z3v	De machineruimte achterin de romp, met een waterdicht schot afgesloten van het visruim.
+347h6w	Machinekamerschot
+1sapur2	Een waterdichte wand die de machinekamer van het visruim scheidt.
+1erkx2d	De dieselmotor die de schroef aandrijft en de lier en nettrommel van vermogen voorziet.
+1ow88ub	Brandstoftanks, twee zijtanks en een middentank
+1du9d8g	De brandstof zit in twee zijtanks en een middentank, zodat trim en slagzij in balans blijven als brandstof wordt verbruikt.
+1oha48g	Stuurboordgiek, gebruikt bij vissen met netten en scheerborden
+17v03fg	Een giek die over stuurboord wordt uitgezwaaid. Tijdens het vissen houdt hij netten en scheerborden van de romp af; in de haven wordt hij tegen de mast opgetopt.
+wouhn9	Achtermast
+qsazqv	De achtermast, met lichten en blokken voor het behandelen van het tuig.
+13qtzua	Nettrommel
+1g8o4c4	Een trommel waarop het net wordt opgerold en opgeborgen.
+17f910j	Voert de motoruitlaat omhoog en weg van het dek.
+1nnn6k7	Messroom, verblijf
+11dd4bw	Waar de bemanning eet en uitrust tussen de trekken door.
+trnoar	Brug met navigatieapparatuur en bediening voor hoofdmotor, nettrommel en vislier
+1blo1v6	Heeft de navigatieapparatuur en de bedieningspanelen voor hoofdmotor, nettrommel en vislier.
+1dvp2ub	Hut voor vier
+14fsalr	Potdeksel (dekrand)
+jiyzt5	Spuigat
+1tzjuhh	Houten werkdek
+1201ds2	Het achterste werkdek is met hout bekleed; dat geeft de bemanning grip en beschermt het tuig.
+1axic7o	Luik van het visruim
+19ebjnn	Het luik waardoor de vangst in het visruim gaat.
+1vnqld5	Stortkoker
+y9a9pp	Visruim, rondom geïsoleerd met ongeveer 20 cm
+1ay9x1r	Het ruim waar de vangst op ijs wordt bewaard. Ongeveer 20 cm isolatie rondom houdt het koud.
+1xs0ssd	Slingerkiel
+1c0tkkz	Een vin langs de kim die het slingeren van het schip in golven dempt.
+1o5bgm0	De bovenste gang van de huidbeplating, een sterke band die de romp helpt doorbuigen te weerstaan.
+b3aiad	Een ruimte tussen buitenbodem en binnenbodem, die bescherming geeft bij aan de grond lopen en ruimte biedt voor tanks.
+1wyihok	Boegschroefinstallatie
+15c1o8e	Scheepsnaam en visserijnummer (registratie)
+1kwz88e	Elk vissersschip voert zijn naam en visserijregistratie (havenletters en nummer) op de boeg, zodat het op zee herkend kan worden.
+1pve5oe	Vislier
+d6ode6	Haalt de kurrelijnen (sleepdraden) in waarmee de netten worden gesleept.
+1lto3q1	Transportband en schoonmaaktafel voor vis
+pqj92q	Geleidewielen voor de vislijn
+12c9i70	Bakdek
+1xh02xy	Het verhoogde dek aan de boeg, dat het schip droger houdt bij tegenzee.
+18lt4xm	Blokken voor de visdraad
+88bvj0	Visdraad
+11u0k9s	Staaldraad die van de lier over de giekblokken naar het net loopt.
+1lcnrkv	Visgiek
+11ulaec	Een giek die over de zijkant uitzwaait om het vistuig te slepen en de vangst aan boord te hijsen.
+jsnc04	Mast
+1sb31v7	De hoofdmast, met de gieken, de radar en de lichten.
+hon216	Radarantenne op de mast
+12g1ho7	De radarantenne, hoog op de mast voor het grootste bereik.
+# ship jackup
+kgp5ri	Hefplatform (jack-up)
+6pphl	Hefbooreiland (jack-up)
+1d5k1zt	Een booreiland dat op de zeebodem staat. Het wordt als drijvende bak naar de locatie gesleept, laat zijn poten tot op de bodem zakken en vijzelt de romp boven de golven uit. Gebruikt in waterdiepten van ongeveer 10 tot 150 meter.
+1jzo905	Waterdiepte
+e8ajre	10–150 m
+16l0jzg	Poten
+ksnn4l	3 boren · 4 bouw
+14154hi	Boortoren
+fhege7	De toren boven de put. Hij draagt het hijswerk dat de boorstreng en de verbuizing laat zakken en ophaalt.
+141ie54	A-frame
+tlbn2f	Een hijsframe boven op de boortoren, gebruikt om zware delen zoals het kroonblok te verplaatsen.
+1atcn0h	Kroonblok
+1cdbugs	De vaste set schijven boven in de boortoren. De boorlijn loopt erover naar het loopblok dat de boorstreng draagt.
+1mmedug	Monkey board
+pf1ey5	Een klein platform hoog in de boortoren waar een bemanningslid de pijpstrengen hanteert als de boorstreng wordt opgehaald of ingelaten.
+1qn16v8	Boorvloer
+1c4exmi	De werkvloer rond het putcentrum, waar de boorploeg pijpen koppelt en het boren regelt.
+13fen4b	Vijzelinstallatie en vijzelhuizen
+13140xk	De vijzelmachines in deze huizen klimmen langs de poten op en neer (heugel en rondsel) en tillen de romp op locatie uit het water.
+18xrh7b	Poot
+12uferm	Een van de vakwerkpoten. Op locatie worden ze gezakt tot hun voeten op de zeebodem staan. Booreilanden hebben meestal 3 poten, bouwplatforms 4.
+j53p39	Dekkraan
+1w6aiy3	Verplaatst pijpen, apparatuur en voorraden tussen het dek en de bevoorradingsschepen langszij.
+9y71s0	Woonverblijven voor de bemanning, met de reddingsbootstations ernaast.
+1tnla6g	Helidek
+1ssoazc	Het landingsdek voor helikopters die de bemanning naar en van het platform brengen.
+1vfb2q9	Dek met tanks en werkruimten
+1jrpxbw	De romp van de jack-up: een bak met tanks en werkruimten. Drijvend wordt hij naar de locatie gesleept; daar wordt hij boven de golven opgevijzeld.
+o8fyio	Cantilever, die de boortoren draagt
+19ff466	Een liggerconstructie die buiten de romp uitschuift en de boortoren en boorvloer draagt, zodat het platform boven de put of naast een platform kan boren.
+# ship drillship
+1knmx6o	Boorschip
+3tifgs	Boorschip
+1jou989	Een booreenheid in scheepsvorm voor exploratie- en productieputten in middeldiep tot diep water. Het vaart op eigen kracht naar de locatie en houdt positie met ankers of dynamische positionering (DP).
+1w1iqoc	150–3.000 m
+87xxrr	Transitsnelheid
+muh384	ongeveer 14 knopen
+gle45j	De toren boven de put. Hij staat boven een opening in de romp (de moonpool) waardoor de boorstreng naar de zeebodem gaat.
+dc4jas	Opslag van risers en pijpen
+nq7g15	Rekken voor de riser, de pijp die het schip met de put op de zeebodem verbindt, en voor boorpijp. Een boorschip heeft er veel van aan boord, zodat het put na put kan boren.
+1g3110a	Boordkraan voor bevoorrading
+1bujzxf	Een kraan die pijpen en voorraden van de bevoorradingsschepen langszij aan dek tilt.
+1lrf2jr	Accommodatie / helidek / reddingsbootstations
+2gjyf5	Bemanningsverblijven met het helikopterdek erbovenop en de reddingsbootstations ernaast.
+# ship semisub
+1wwm6fx	Halfafzinkbaar
+1lpuvae	Halfafzinkbaar booreiland
+1uqqjzi	Een booreenheid die drijft op pontons diep onder het wateroppervlak, met alleen slanke kolommen door de waterlijn. Daardoor beweegt hij bij zwaar weer veel rustiger dan een schip. Gebruikt in waterdiepten van ongeveer 150 tot 2.500 meter.
+w7ncl4	150–2.500 m
+5zu7gl	Verankerd
+7ejj0q	tot 1.500 m
+13gsqp6	De toren boven de put, met het hijswerk voor de boorstreng.
+b54y6h	De doosvormige bovenromp die de booruitrusting, kranen en accommodatie draagt, hoog boven de golven.
+1sy73ks	Kolommen
+1qpvlzg	Verticale kolommen die de pontons met het dek verbinden. Alleen deze slanke kolommen gaan door de waterlijn, zodat de golven weinig aangrijpingspunt hebben.
+kwql9n	Blisters
+6fofoe	Uitstulpingen op de kolommen bij de waterlijn die drijfvermogen en stabiliteit toevoegen.
+ahl4kk	Dwarsverband
+1adxrkc	Een horizontale buis tussen de kolommen die de constructie bij elkaar houdt.
+1uv16k1	Diagonaal verband
+1k9j8lz	Schuine buizen die het dek tegen de kolommen schoren en de golfkrachten opvangen.
+1ov5fb0	Ankerrekken
+wg7rou	Rekken aan de buitenkant van de kolommen waar de ankers liggen terwijl de eenheid wordt verplaatst.
+fi6352	Ankerlieren (op de hoeken)
+fmxxvr	Lieren op de hoeken van het dek die de ankerkettingen of -draden bedienen die de eenheid op haar plaats houden.
+lt0jk5	Reddingsbootstation
+ljnisr	Reddingsboten, klaar om de eenheid in een noodgeval te verlaten.
+r0m5k3	MOB-boot
+tz01fv	Een man-over-boordboot om mensen uit het water te halen.
+m91v2a	Dekkranen
+1cabmfr	Kranen die pijp, uitrusting en voorraden van bevoorradingsschepen hijsen.
+hv62pi	Ponton
+muz101	De grote pontons diep onder water die het meeste drijfvermogen leveren. Diep onder water merken ze weinig van de golven, wat de eenheid stil houdt.
+nermx5	Sponson (extra drijfvermogen)
+tmh5vl	Een extra drijfkast aan het ponton, voor meer drijfvermogen en meer deklast.
+# ship cranevessel
+8t81og	Kraanschip
+199f082	Halfafzinkbaar kraanschip
+7j0r2h	Een halfafzinkbaar kraanschip voor twee taken: de twee zware kranen installeren complete platformjackets en -modules (en verwijderen oude platforms), en de J-lay-toren legt pijpleidingen.
+12f44wc	Max. hijslast per kraan
+682fd8	7.000 t (2003)
+1s6didm	Modules
+13ihnus	tot 12.000 t
+1378pzn	J-lay-toren
+d3cp1u	Een hoge toren waarin pijpdelen aan elkaar worden gelast en bijna verticaal naar de zeebodem worden gevierd, voor diep water.
+1q8kxce	Kraan van 3.000 ton
+1vnohlo	Een van de twee hoofdkranen. Samen tillen ze complete platformmodules op hun plaats.
+23cqop	Kraan van 4.000 ton
+1h1nk0y	De grootste van de twee hoofdkranen.
+o3qc15	A-bok van de kraan
+8y1ffj	Een frame boven op het kraanhuis dat de draden draagt waaraan de giek hangt.
+mzsfru	Giek
+9fnw2t	De lange arm van de kraan. De hoek ervan (toppen) bepaalt hoe ver de kraan kan reiken.
+1o3ynvv	Opslagbak
+1mtaj4y	Een bak langszij met de modules of pijp die het kraanschip installeert.
+1kz4a5z	Bevoorradingsschip / sleepboot
+1f2c3ly	Brengt voorraden en helpt de bak en het kraanschip te verplaatsen.
+1wiupyi	Bemanningsverblijven met het helidek erop en de reddingsbootstations ernaast.
+10q2djn	Pijpopslagrek
+147plmr	Rekken met de pijpdelen voor de J-lay-toren.
+# ship fpso
+165ojut	FPSO
+l4bgxp	FPSO met shuttletanker
+vvo0yf	Een drijvende productie-, opslag- en overslageenheid (Floating Production, Storage and Offloading). Ze ontvangt olie en gas uit de putten, behandelt die aan boord, slaat de olie op in haar tanks en pompt die over naar een shuttletanker voor de reis naar de wal.
+b0f7v7	Interne turret (risers van de flowlines vanaf de zeebodem)
+1g5qwv	Een turret in de boeg waar de risers van de flowlines op de zeebodem aan boord komen. Het schip draait eromheen om met de kop in wind en golven te liggen.
+s99yt6	Fakkelgiek
+148y224	Een lange giek die overtollig gas veilig verbrandt, ver van de accommodatie.
+650r70	Topsides
+yriae7	De procesinstallatie op het dek, die de putstroom scheidt in olie, gas en water en die behandelt.
+44zosn	Overslagslang
+117x9cq	De slang waardoor de opgeslagen olie van de FPSO naar de shuttletanker wordt gepompt.
+1h0o1y5	Shuttletanker
+wvwb4u	Een tanker die de olie van de FPSO naar een walterminal brengt waar geen pijpleiding is.
+# ship pipelay
+1y4gdjx	Pijpenlegger
+1o0dauj	Pijpenlegschip (reel-lay en J-lay)
+11gkmwi	Een schip dat pijpleidingen op de zeebodem legt. Het kan pijp van enorme haspels afwikkelen (reel-lay) of pijpdelen in zijn toren lassen en bijna verticaal laten zakken (J-lay), wat geschikt is voor diep water.
+1fo6phr	J-lay gebruikt
+1rpqcmv	dieper dan 1.000 m
+1828wil	Pijpspanners
+qmibj1	40–250 t
+pro0g6	J-lay-toren / haspelhelling
+1q27alm	De toren op het achterschip. Bij reel-lay komt de pijp van de haspel over de top, wordt rechtgemaakt en in zee gevoerd; bij J-lay worden pijpdelen erin gelast en bijna verticaal gevierd.
+mo5jkl	Opslaghaspels voor flexibele / gehaspelde starre pijpleiding
+16z2cil	Enorme trommels met flexibele pijp, of starre pijp die aan wal is gelast en opgerold, zodat hij snel gelegd kan worden.
+dowo0a	Pijprek voor starre pijpdelen
+pmey6s	Rekken voor starre pijpdelen, die aan boord aan elkaar worden gelast voor J-lay.
+18esfsl	Boordkraan, 400 ton capaciteit
+vm2bmd	Een kraan van 400 ton voor het hijsen van pijp, haspels en onderzeese uitrusting.
+1i8ey5q	Accommodatie / helidek / reddingsbootstation
+1uuuy9y	Bemanningsverblijven met het helidek voorop en de reddingsbootstations ernaast.
+# ship bulk
+1rkn3j1	Bulkcarrier
+17y8r6y	Bulkcarriers
+10iw49y	Een schip voor losse lading die rechtstreeks in de ruimen wordt gestort: kolen, erts, graan, kunstmest of cement. Het wordt geladen met stortkokers of transportbanden en gelost met grijpers of zuigleidingen. Grote ballasttanks geven het lege schip genoeg diepgang om goed te varen.
+j0p0wq	Handysize
+1xfbqsi	30.000 dwt, eigen laadgerei
+tej5sv	Panamax
+ympx3w	80.000 dwt, geen laadgerei
+1a4va83	Capesize
+11g1pr9	160.000 dwt, geen laadgerei
+ed8ujv	Luiken
+5b3cov	Grote stalen deksels over de luikopeningen. Ze houden de lading op zee droog en rollen of vouwen opzij om te laden.
+10fd2u0	Laadruim
+1x0h5sq	Een van de zeven ruimen. De lading wordt los gestort en vormt een hoop; de schuine tanktoppen leiden haar naar het midden, zodat de grijper alles kan bereiken.
+1tyi06h	Bovenste (topside) ballasttank
+ymh4sq	Een ballasttank in de bovenhoek van het ruim. Gevuld met water verhoogt hij het zwaartepunt als het schip zwaar erts vervoert, zodat het niet te scherp slingert.
+z7vrn0	Onderste (hopper) ballasttank
+yzjceg	Een ballasttank in de onderhoek van het ruim, verbonden met de dubbele bodem. De schuine bovenkant laat de lading naar het midden glijden.
+1jcccs8	Dwarsschot
+yfv58p	Een waterdichte stalen wand dwars door het schip tussen twee ruimen. Als één ruim volloopt, houdt hij het water uit de rest van het schip.
+huid47	Accommodatie en brug
+uzoxje	Bemanningshutten, kombuis en messroom, met daarboven de stuurhut van waaruit het schip wordt genavigeerd.
+1omuo64	Voert de uitlaatgassen van de hoofdmotor en generatoren omhoog en weg van het dek.
+tmnd7o	De machinekamer op het achterschip met de hoofdmotor, die de schroefas aandrijft.
+1gs7h77	Bak met anker- en meergerei
+71j37k	Het verhoogde dek op het voorschip met de ankerlier die de ankers ophaalt en de lieren voor de meertrossen.
+yf5jm5	Vrijevalreddingsboot
+1en89zj	Een volledig gesloten reddingsboot op een schuine helling op het achterschip. In een noodgeval glijdt hij eraf en valt in zee, met de bemanning vastgegespt.
+11e1n1w	Dubbele-bodemballasttank
+12uj8zs	De ruimte tussen de buitenbodem en de binnenbodem (tanktop), verdeeld in ballasttanks. Stalen platen, wrangen genoemd, verstijven haar om de paar meter. Een dubbele bodem houdt het schip ook drijvend als de buitenbodem op een rots openscheurt.
+d04bb2	De verhoogde stalen rand rond de luikopening waarop het luikdeksel rust (luikhoofd). Hij houdt overkomend water uit het ruim.
+1wl0pe0	Zijspanten
+1kx1t0w	Verticale verstijvers op de enkele zijhuid van het ruim, met knieën aan beide uiteinden. Grijpers raken ze vaak tijdens het lossen, dus ze worden nauwkeurig geïnspecteerd.
+hja8uq	Kokerkiel
+1f0xe2y	Een tunnel langs de hartlijn van de dubbele bodem met de ballast- en lenspijpen, zodat die buiten de lading blijven en geïnspecteerd kunnen worden.
+# ship vlcc
+19y0yc3	Ruwe-olietanker
+10i8vhm	Ruwe-olietanker (VLCC)
+rlnkdd	Een zeer grote tanker die ruwe olie vervoert van een laadhaven bij een olieveld naar een raffinaderij. Ruwe-olietankers hebben weinig, grote tanks: meestal ongeveer 15 ladingtanks plus twee sloptanks. Laden of lossen duurt zo'n 24 tot 36 uur.
+1kpdcfp	Lengte
+nhum7	328 m
+yixol2	57 m
+1rx4ovm	20,20 m
+r58add	291.613 t
+oyvje6	Ladingtanks
+zr00cj	Grote tanks met de ruwe olie. Een ruwe-olietanker heeft er een beperkt aantal, meestal ongeveer 15, elk met aftakkingen van de bodemleidingen.
+14a3ubs	Sloptanks
+1bugv5j	Twee tanks aan het achtereinde van het ladinggebied die olieachtig tankwaswater en restanten opvangen, zodat die niet overboord worden gepompt.
+lh4g8e	Pompkamer
+6r2d6l	Een verticale ruimte tussen de ladingtanks en de machinekamer. De pompen zuigen olie uit de tanks en persen die omhoog naar de dekleidingen.
+njvksf	Dekleidingen
+ka906b	Leidingen over het dek van de pompkamer naar het manifold, die de olie naar en van de tanks voeren.
+ounfs0	De dwarsleidingen midscheeps waar de walslangen of laadarmen worden aangesloten.
+1jam7i7	Slangenkraan
+1phx3fg	Een kleine kraan naast het manifold die de zware ladingslangen aan boord tilt en vasthoudt terwijl ze worden aangesloten.
+1qlbgcg	Een verhoogde loopbrug over het dek, zodat de bemanning veilig van voor naar achter kan lopen boven de leidingen en het overkomende water.
+1f5tqnw	Ventilatiemast (inertgassysteem)
+1m6uyd	Een hoge pijp die gas uit de tanks hoog boven het dek laat ontsnappen. De tanks zijn gevuld met inert gas (minder dan 5% zuurstof), zodat de oliedamp niet kan ontploffen.
+1b20i6b	Bemanningshutten, kombuis en messroom, met de stuurhut erbovenop. Op een tanker staat dit ver achteruit, weg van de lading.
+ekfzpq	Dubbele huid (ballasttanks)
+1a7gsgn	Een tweede huid van ballasttanks rond de ladingtanks. Als de buitenhuid beschadigd raakt bij een aanvaring of stranding, blijft de olie binnen. Tankers zijn dit nu verplicht.
+# ship lng
+165l0d0	LNG-tanker
+211nkn	LNG-tanker (gastanker)
+11kotlf	Een gastanker die vloeibaar aardgas vervoert, gekoeld tot ongeveer −161 °C zodat het vloeibaar blijft. De lading zit in zwaar geïsoleerde bolvormige tanks. Gas dat verdampt wordt vaak verstookt in de ketels van de stoomturbine van het schip.
+17i3pm5	LNG bewaard op
+e9m8kz	ongeveer −161 °C
+r07zui	LPG (propaan)
+cztxyr	ongeveer −42 °C
+115m6zc	Voortstuwing
+mpdaub	vaak een stoomturbine
+xtw0xp	Bolvormige ladingtanks
+10j1dia	Bollen van aluminium of nikkelstaal, omhuld met dikke isolatie, die het vloeibare gas bevatten. De isolatie houdt warmte buiten: warm staal zou de lading laten verdampen, en de kou zou gewoon staal bros maken.
+u47a4z	Tankkappen
+1vr3zef	Weerkappen over de bovenste helft van elke bol. Ze beschermen de tank en de isolatie; dit is de ronde vorm die je op het dek ziet.
+b3v7kd	Tankdomes
+1h6qn8i	De opening boven op elke tank, waar de ladingleidingen, pompen en meetapparatuur naar binnen gaan.
+15g3ocv	De leidingaansluitingen midscheeps waar de laadarmen van de wal worden gekoppeld om het gas te laden of te lossen.
+dfrguj	Ventilatiemast
+1m2cbzg	Een hoge pijp om gas uit de tanks veilig af te blazen, hoog boven het dek, als de druk te hoog wordt.
+1usys30	Bemanningshutten, kombuis en messroom, met de stuurhut erbovenop, ver achteruit weg van de lading.
+1mtlm7q	Voert de uitlaatgassen weg van het dek. Op veel gastankers verstoken de ketels het verdampte gas van de lading.
+1ss6u68	Machinekamer (stoomturbine)
+8jad7y	De machineruimte. Gastankers worden vaak aangedreven door stoomturbines, met ketels die het van de lading verdampte gas kunnen verstoken.
+dpkw8z	Ballasttanks tussen de ladingtanks en de buitenhuid. Ze beschermen de tanks als de romp beschadigd raakt en geven het schip gewicht als het leeg vaart.
+# ship reefer
+16duhfs	Koelschip
+1kpbtg5	Koelschip (reefer)
+f6zuwk	Koelschepen
+r00js4	Een snel schip met gekoelde ruimen voor fruit, groente, vlees en vis. Vergeleken met een multipurpose schip heeft het kleinere luiken, meer tussendekken en licht laadgerei. Koelcontainers aan dek worden aangesloten op de stroomvoorziening van het schip.
+td8hla	Laadgerei
+1dnpxtk	ongeveer 40 t per kraan
+1yzxd81	Ruimen
+12lgmg	gekoeld of bevroren
+1yjp5l3	Dienstsnelheid
+h5yol9	hoog
+lhopsz	Gekoeld ruim met tussendekken
+7nmfra	Een geïsoleerd ruim, verdeeld door meerdere tussendekken, zodat pallets fruit of vlees niet worden geplet en koude lucht eromheen kan stromen.
+zuogg	Geïsoleerde deksels over de luikopeningen. Op een koelschip zijn ze kleiner dan op een vrachtschip, om de kou binnen te houden.
+wia0fh	Kranen die pallets en containers in en uit de ruimen tillen. Op een koelschip zijn ze licht, ongeveer 40 ton elk.
+v197bo	Koelcontainers
+qm1cxc	Containers met een eigen koelinstallatie. Ze worden aangesloten op het elektriciteitsnet van het schip en blazen hun overtollige warmte uit, dus ze hebben goede ventilatie nodig.
+963z6n	Koelmachinekamer
+60nyqj	De installatie die de kou maakt: compressoren en koelers die de lucht of pekel koelen die naar de ruimen gaat.
+jmlxxm	Ventilatoren en luchtkanalen
+1u3xoy5	Ventilatoren aan dek en kanalen in de ruimen die gekoelde lucht door de lading blazen en de lucht verversen, zodat het rijpen van fruit kan worden geregeld.
+gshfoh	Bemanningshutten, kombuis en messroom, met de stuurhut erbovenop.
+vlnc16	De machinekamer op het achterschip met de hoofdmotor en de generatoren die ook de koelinstallatie voeden.
+# ship roro
+1tggfv2	Ro-roschip
+wea5us	Roll-on/roll-offschip
+tyw3m3	Roll on Roll off
+xofxuc	Een schip dat lading op wielen vervoert: vrachtwagens, opleggers, auto's en zelfs treinen rijden over rampen aan en van boord. De lange, open autodekken maken het laden snel, maar het schip kan snel zijn stabiliteit verliezen als er water op komt.
+1eai5vt	vrachtwagens, opleggers, auto's, treinen
+rkk6a	gemeten in strekkende meters
+bc01yy	Een zware scharnierende klep op het achterschip. Neergelaten op de kade is hij de oprit voor de voertuigen; opgehaald sluit hij het achterschip waterdicht af.
+sq9euo	Autodek
+13uh8wx	Een doorlopend dek over de hele lengte van het schip, waar vrachtwagens en opleggers worden geparkeerd en gesjord voor de reis.
+13r69rj	Hijsbaar autodek
+1174w6j	Een dek dat omhoog of omlaag kan, zodat de hoogte tussen de dekken past bij auto's of bij hogere vrachtwagens.
+e6ljs8	Interne ramp
+keq6vh	Een hellende oprit binnen in het schip die de autodekken verbindt.
+iquo84	Weerdek met opleggers
+yxv7j7	Het open bovendek, ook gebruikt voor opleggers en containers op wielen.
+11ym4uf	Antislagzijtanks
+ys5c3c	Twee ballasttanks aan weerszijden. Terwijl voertuigen aan en van boord rijden, wordt automatisch water tussen beide gepompt om het schip rechtop te houden, zodat de klep niet verbuigt.
+jo4776	Ventilatoren
+h65d2r	Grote ventilatoren die de lucht in de autodekken verversen tijdens laden en lossen, om de uitlaatgassen af te voeren.
+1ms47oz	Bemanningsverblijven en, op veerboten, passagiersruimten, met de stuurhut erbovenop aan de voorkant.
+# ship heavylift
+1o4syb8	Zwaarladingschip
+1jozeku	Halfafzinkbaar zwaarladingschip
+115kj9u	Zwaarladingschepen
+1vxag9g	Een schip voor uitzonderlijk grote en zware objecten zoals booreilanden, fabrieksonderdelen en drijvende eenheden. Het kan zijn open dek onder water laten zakken: de lading wordt erboven gedreven en het schip komt weer omhoog om haar uit het water te tillen (float on / float off).
+n7wu3b	Laden
+14ib7i8	float on / float off
+1g19l1p	booreilanden, modules, fabrieksonderdelen
+9bfpqu	Open ladingdek
+1zvt12	Een lang, vlak dek zonder luiken of obstakels, sterk genoeg om het volle gewicht van de lading te dragen. Het kan onder de waterlijn worden afgezonken.
+jtjsw9	Lading: jack-upbooreiland
+bsmp0	De lading: hier een jack-upbooreiland, op het afgezonken dek gedreven en daarna uit het water getild toen het schip zijn ballast uitpompte.
+1e7lfkw	Stuwhout en zeevastzetting
+16gyr8z	Houten of stalen blokken onder de lading verdelen het gewicht, en op het dek gelaste stalen steunen houden haar op zee op haar plaats.
+24j7fq	Drijfkast
+16lcgu0	Een hoge kast op het achterschip die boven water blijft als het dek is afgezonken. Ze geeft het schip stabiliteit terwijl het voor het laden is afgezonken.
+b3emwp	Ballasttanks
+og5sbs	Enorme tanks in de romp. Vullen laat het dek onder water zakken; leegpompen tilt het schip en de lading weer omhoog.
+1t8uvlb	Bemanningshutten en de stuurhut, voorop zodat het hele dek erachter vrij blijft voor lading.
+1hj00zj	Ankergerei
+xgwhcw	De ankers en de ankerlier die ze ophaalt.
+# ship cattle
+1nu4m9c	Veeschip
+13tfiej	Veeschip (veetransportschip)
+hv7iex	Veeschepen
+1p6d88s	Een schip dat levende dieren vervoert, zoals schapen van Australië naar het Verre Oosten of koeien van Noordwest-Europa naar de Middellandse Zee. De dekken zijn ingericht als stallen. Het is slank gebouwd zodat het rustig slingert en stampt en de dieren hun poten niet breken.
+1mrmk3e	Luchtverversing
+ac55z	minstens 45 keer per uur
+5eq30p	koeien, schapen, geiten, kamelen, paarden
+1e0wn8v	Open veedekken
+qdhf7l	Dekken boven het hoofddek, met hekken afgezet als hokken en open naar de buitenlucht.
+i77nrn	Stallen in de ruimen
+1p6y0sc	De ruimen, ingericht als stallen op meerdere dekken met een speciaal vloersysteem.
+f3guuj	Voedersilo's
+grf5bp	Hoge silo's met het voer. Het voer gaat ervandaan naar de dekken: automatisch voor schapen, met transportband en kruiwagen voor koeien.
+10rafbk	Grote ventilatoren die de lucht in de stallen minstens 45 keer per uur verversen, om de dieren gezond te houden.
+j8mdnc	Mesttransportband
+4eyemr	Een netwerk van transportbanden en liften dat de mest afvoert en overboord stort.
+1b395q1	Bemanningshutten, kombuis en messroom, met de stuurhut erbovenop aan de voorkant.
+hl5br	Voert de uitlaatgassen van de motoren omhoog en weg van het dek.
+11uo99m	Reddingsboten
+j16k9y	De reddingsboten van het schip, hangend in davits naast de accommodatie.
+# ship cruise
+hfk5zw	Cruiseschip
+662871	Cruiseschepen
+nnak4z	Een drijvend vakantieoord dat luxe reizen maakt naar verre landen en havens. Aan boord zijn zwembaden, bioscopen, bars, casino's en theaters. Goede airconditioning is standaard, en stabilisatorvinnen houden het slingeren heel klein.
+upctdz	Mensen aan boord
+1tygv6p	tot 4.000
+634tco	Bemanning
+las1ny	de helft tot twee derde daarvan
+fu5v9u	Slingeren
+17ml3ew	beperkt tot 2°, hoogstens 4°
+1rr0akt	Passagiershutten met balkon
+pi55d7	Rijen buitenhutten met eigen balkon. Hun aantal, grootte, luxe en plaats op het schip bepalen de prijs van een cruise.
+x1sm8i	Grote gesloten reddingsboten aan beide zijden, met plaats voor iedereen aan boord.
+ioi90l	Zwembad- en lidodek
+73zayb	Het bovenste dek met zwembaden, zonnedekken en bars.
+14pstw3	De stuurhut, van waaruit het schip wordt genavigeerd, met brugvleugels voor het aanleggen.
+1bdy117	Voert de uitlaatgassen van de motoren hoog boven de passagiersdekken weg.
+1h8gjrj	Openbare ruimten (restaurants, theater, casino)
+x89l8m	Restaurants, theaters, bioscopen, bars en casino's met grote ramen.
+1da73tq	Bemanningshutten
+1se9700	Hutten voor de bemanning laag in de romp, waar alleen patrijspoorten zijn.
+wh0lxy	Stabilisatorvinnen
+g3j4zt	Vleugels die onder water uit de romp steken en draaien om tegen de golven in te werken. Ze beperken het slingeren tot ongeveer 2°.
+167d9gf	Het anker, tijdens het varen opgetrokken in de kluis in de boeg.
+1cawjg2	Hekschroef
+2hb8du	Een schroef in een dwarstunnel in het achterschip. Samen met de boegschroeven beweegt hij het schip zijwaarts, zodat het zonder sleepboten kan aanleggen.
+# ship yacht
+13w7nw7	Zeiljacht
+1q14h4p	Jachten
+10wzewy	Een zeewaardig zeiljacht met hulpmotor, ongeveer 15 meter lang. Jachten worden grotendeels gebouwd als vrachtschepen, maar met meer aandacht voor afwerking en uiterlijk. Jachten van 25 meter en meer heten megajachten.
+92zdg4	15 m
+lzt0ve	Megajachten
+1go9tkg	25 m en meer
+kuq1pc	Aangedreven door
+cwtdw5	zeilen, plus een hulpmotor
+w42ycr	De hoge rondhout die de zeilen draagt, overeind gehouden door de stagen en het want.
+x4lfid	Grootzeil
+nqlkyo	Het zeil achter de mast, gezet tussen mast en giek.
+17mb8wl	Genua (voorzeil)
+1x97yos	Een groot voorzeil aan het voorstag, dat de mast overlapt.
+cw0hxm	Giek
+ozch95	Het horizontale rondhout langs de onderkant van het grootzeil. Het zwaait over als het jacht overstag gaat.
+12y5oqb	Voorstag en achterstag
+j9rqul	De draden die de mast overeind houden vanaf de boeg (voorstag) en het hek (achterstag).
+1nqkt98	Opbouw
+b20bb8	Het verhoogde kajuitdak met ramen, dat stahoogte en licht geeft onderdeks.
+mjs0u	Kuip met stuurwiel
+13382h9	De verdiepte zitplaats op het achterschip waar het jacht wordt gestuurd en de zeilen worden bediend.
+1y0i18q	Kiel met ballastbulb
+odldxt	Een diepe vin onder de romp met een zware bulb aan het uiteinde. Hij voorkomt dat het jacht zijwaarts wegdrijft en houdt het rechtop tegen de druk van de wind.
+1ejmthb	Hulpmotor
+1qderb3	Een kleine dieselmotor om de haven in en uit te varen en als er geen wind is.
+7lxera	Salon en kooien
+auhmt3	De leefruimte onderdeks, met de salontafel, kombuis en kooien.
+# ship tug
+1x09gqn	Sleepboot
+fqbit6	Zeegaande escortsleepboot
+4o71pg	Sleepboten
+bt8t83	Een klein, krachtig schip om andere schepen te slepen en te duwen. Zeesleepboten slepen wrakken, dokken en booreilanden, helpen bij berging en bestrijden branden. Escortsleepboten blijven dicht bij grote tankers in gevaarlijk vaarwater, klaar om ze vrij te trekken.
+1vrcho2	Trekkracht (bollard pull)
+zgbjhu	trekkracht bij stilstand
+fzjmnh	Taken
+3dbig2	slepen, bergen, brandbestrijding
+r2rl5i	Escortsleepboten
+wxp7mr	vaak azimuth-schroeven
+lypqik	Een hoge stuurhut met rondom ramen, zodat de kapitein het gesleepte schip en de sleeplijn kan zien.
+1njojc2	Sleeplier
+1ihvjfb	Een krachtige lier die de sleeptros vasthoudt. Hij moet de volle kracht van de schroeven kunnen opvangen.
+zp6wpf	Sleeptros
+12qbq02	De zware lijn tussen de sleepboot en het schip of object dat wordt gesleept.
+h2qdhp	Laag achterdek
+7rwbxy	Een laag werkdek achteruit. De sleeptros kan er vrij van boord naar boord bewegen.
+nh3shc	Sleepboog
+es5y1t	Een stalen boog over het achterdek die de sleeptros vrij houdt van het dek en de bemanning.
+15ucopx	Bluskanonnen
+8k7uc0	Waterkanonnen hoog op de mast voor het blussen van branden op andere schepen en aan de wal.
+l336em	Stootwillen
+11nniyl	Dikke rubberen stootwillen rond de romp en op de boeg, zodat de sleepboot zonder schade tegen andere schepen kan duwen.
+17rhow9	Azimuth-schroeven
+1eqy3il	Schroeven die helemaal rond kunnen draaien. Ze duwen de sleepboot in elke richting, wat hem zeer wendbaar maakt.
+1o8vga5	Escortscheg
+1ofzh8z	Een grote vin onder het voorschip. Als de sleepboot met snelheid dwars wordt meegesleept, werkt hij als een vleugel en levert hij veel stuurkracht.
+1i9bodv	Twee grote dieselmotoren die de schroeven aandrijven. Het geïnstalleerde vermogen bepaalt de trekkracht.
+49wrh2	Uitlaten
+1kphqgn	Pijpen die de uitlaatgassen van de motoren omhoog en weg voeren.
+1grmmqg	Bemanningsverblijven
+19np43p	Hutten, messroom en kombuis voor de bemanning.
+# ship icebreaker
+ft3nx0	IJsbreker
+obzlk5	IJsbrekers
+f8zt37	Een schip dat een vaargeul door het ijs breekt op zee, in havens en op rivieren. Het vaart met zijn schuine boeg op het ijs tot het gewicht van het voorschip het breekt. De romp is zeer sterk en glad, omdat drijfijs alles afscheurt wat uitsteekt.
+suvitn	Breekt ijs door
+1enp9dk	erop te varen
+uy22vp	Kerngetallen
+9ol9vd	motorvermogen, trekkracht, massa
+w27xqp	Sommige
+xy63lg	nucleair aangedreven
+wo2v4h	IJsbrekende boeg
+64ai37	De lange, schuine boeg. Hij schuift op het ijs, zodat het gewicht van het voorschip het breekt. De vorm van het voorschip bepaalt hoe het schip ijs breekt.
+167k08x	IJsgordel
+3zyjg	Een band van extra dik, zeer taai staal langs de waterlijn, waar het ijs langs de romp schuurt.
+zwisvb	Een hoge stuurhut met een wijds uitzicht over het ijs vooruit.
+1u9q3us	Een landingsdek voor een helikopter, gebruikt om het ijs vooruit te verkennen.
+4y0py1	Een kraan voor het hijsen van voorraden, boten en uitrusting.
+1nq10mh	Sleepinkeping
+1alpi3v	Een inkeping in het hek waarin de boeg van een door het ijs gesleept schip precies past.
+mysfkj	Dieselgeneratoren die elektriciteit maken voor de elektrische voortstuwingsmotoren.
+6lmqhg	Sterke schroeven die het schip het ijs in drijven. De bladen moeten bestand zijn tegen het raken van ijs.
+13erfg2	Gesloten reddingsboten naast de accommodatie.
+# ship dredger
+14flrus	Baggerschip
+17by0mn	Sleephopperzuiger
+17vbt79	Baggerschepen
+4hli59	Een schip dat zand, grind of slib van de zeebodem in zijn eigen ruim zuigt, de beun. Het houdt vaargeulen diep en bouwt kunstmatige eilanden. In 2003 konden deze schepen tot 155 meter diep baggeren.
+3g2f2s	167 m
+1jwywia	31 m
+1v03764	Laadvermogen
+zmsuzi	30.000 t
+1a1i7sj	Grootste beun
+klnb0b	13.000 m³
+bo2rcv	Beun
+y8kgcw	Het ruim waar het gebaggerde materiaal bezinkt. Het water loopt weg en het zand blijft achter.
+exuxig	Zuigbuis
+gsmt76	Een lange, gelede buis die over de zijkant wordt neergelaten. Hij sleept over de bodem terwijl het schip langzaam vooruit vaart.
+djlqdz	Sleepkop
+hp0aq5	Het mondstuk aan het eind van de zuigbuis dat over de zeebodem wordt gesleept en de grond losmaakt.
+1fjpe2i	Portalen
+1f29z2n	Frames aan dek die de zuigbuis laten zakken en ophalen en langszij vasthouden.
+rdgb9r	Deiningscompensator
+r7odnb	Een compensator die de sleepkop op de bodem houdt terwijl het schip in de golven op en neer gaat.
+u9zjos	Baggerpomp
+w76uc3	Een grote pomp die het mengsel van water en grond door de buis omhoog en de beun in zuigt.
+gwozuz	Overloop
+dkgg9d	Een verstelbare pijp in de beun waardoor het overtollige water overboord loopt.
+13pky0j	Bodemdeuren
+wfarfu	Deuren in de bodem van de beun. Op de stortplaats gaan ze open en valt de lading er in één keer uit.
+113ujun	Boegkoppeling en rainbowsproeier
+jyz6cq	Een aansluiting op de boeg voor een drijvende leiding om de lading aan wal te pompen, en een sproeier die haar in een boog spuit. Dat spuiten heet rainbowen.
+1jnitr3	De machineruimte met de hoofdmotoren, die de schroeven en de baggerpompen aandrijven.
+# ship cableship
+1cnyom0	Kabelschip
+8sa49m	Kabellegschip
+i6h2kr	Kabellegschepen
+wu8u42	Een schip dat telefoon-, data- en stroomkabels op de zeebodem legt en kapotte kabels repareert. De kabel moet precies op de plek komen te liggen die op de kaart staat, dus het schip houdt zijn positie en koers zeer nauwkeurig met meerdere verstelbare schroeven.
+1408ead	Positiehouden
+19fuh75	DP en DT (dynamische positionering en tracking)
+1cic109	nieuwe kabels, oude kabels, reparatiemateriaal
+mxy7uj	Kabeltanks
+ndfskg	Grote ronde tanks in de romp waarin de kabel laag op laag rond een middenkegel wordt opgeschoten.
+fp50zq	Kabel
+1uest1q	De kabel die van het hek naar de zeebodem loopt terwijl het schip vooruit vaart.
+1nkyr6d	Lineaire kabelmachine
+68enag	Een rij wielparen die de kabel vastgrijpen en de snelheid en spanning regelen waarmee hij wordt uitgevierd.
+y0uquj	Hekschijf
+t4moye	Een groot wiel op het hek waarover de kabel de zee in loopt zonder te scherp te buigen.
+1vtq2t3	Een hijsframe op het hek voor het overboord zetten van repeaters, ploegen en ander zwaar materieel.
+6qvti5	Kabellasruimte
+szbtvs	Een werkplaats waar kabeleinden aan elkaar worden verbonden, bijvoorbeeld als één lengte kabel niet lang genoeg is.
+1ld6wgp	Boegschijf
+n78snw	Een schijf op de boeg, gebruikt om een kapotte kabel voor reparatie van de zeebodem op te pikken.
+uxsl4d	Positiereferentie-antennes
+1o6ikwy	Satellietantennes die het dynamische-positioneringssysteem precies vertellen waar het schip is.
+agwrfb	Een schroef die helemaal rond kan draaien. Samen met de boegschroeven houdt hij het schip op positie en koers.
+# ship frigate
+6w8h4v	Fregat
+1mk3nxe	Marineschepen
+1d0go7h	Een veelzijdig oorlogsschip voor luchtverdediging, onderzeebootbestrijding en oppervlakteoorlogvoering. Het draagt veel sensoren en wapensystemen, bediend vanuit de commandocentrale. Gasturbines in twee machinekamers maken het snel, en het is zeer wendbaar.
+se5qup	ongeveer 130 m
+os1n84	ongeveer 150
+1yoelwz	Vanaf 30 knopen
+1qszg5y	stopt binnen 1,5 scheepslengte
+1v1jas2	Hoofdkanon
+14s8end	Het kanon op het voordek, gebruikt tegen schepen, vliegtuigen en doelen aan wal.
+opmvwu	Verticale raketlanceerders
+1nrqbnl	Raketcellen in het dek. De raketten worden recht omhoog afgevuurd.
+1gqto30	De stuurhut van waaruit het schip wordt genavigeerd. De wapens worden vanuit de commandocentrale eronder geleid.
+1a4guv7	Hoofdmast met radar
+3483tc	De mast met de hoofdradar in zijn koepel. Hij doorzoekt de lucht en de zee rond het schip.
+n03wbf	Uitlaten voor de gasturbines en diesels.
+1nswp5a	Hangar
+1fl1zhg	Een garage voor de helikopter van het schip.
+172vmh9	Het landingsdek op het achterschip voor de helikopter.
+1rvb6dw	Nabijheidsverdedigingssysteem
+1rnhyqt	Een snelvurend kanon dat automatisch raketten dicht bij het schip neerschiet.
+dcbxof	Machinekamers (gasturbines)
+10irsvi	Twee gescheiden machinekamers met gasturbines, zodat één treffer het schip niet kan stilleggen.
+9r3i0o	Boegsonar
+1a8aryo	Een sonar in een koepel onder de boeg die naar onderzeeboten luistert.
+# ship submarine
+j5r8fr	Onderzeeboot
+19uua9z	Diesel-elektrische onderzeeboot (SSK)
+1auqxp3	Een kleine tot middelgrote onderzeeboot, bewapend met torpedo's en raketten. Hij vaart op elektromotoren die worden gevoed door grote accu's. Om die met zijn dieselgeneratoren op te laden, moet hij regelmatig naar periscoopdiepte komen en snorkelen.
+nn1113	accu's en dieselgeneratoren
+v5mshb	Opladen
+txak7v	snorkelen op periscoopdiepte
+1t2tdmv	Kernonderzeeboten (SSN)
+1yewuy2	70–150 m lang
+1e86kbs	Toren
+syf3vv	De toren boven op de romp met de periscoop, snorkel en antennes, en de brug voor varen aan de oppervlakte.
+1cq0z1x	Periscoop
+5qj8ix	Een buis met lenzen en spiegels waarmee de bemanning boven water kan kijken terwijl de onderzeeboot onder blijft.
+o8x2u7	Snorkel
+j7cwcx	Een pijp die op periscoopdiepte lucht aanzuigt, zodat de dieselgeneratoren kunnen draaien en de accu's opladen.
+7r0fef	Torenroeren
+6ok9ww	Kleine vleugels aan de toren die de onderzeeboot omhoog en omlaag sturen.
+3grdkl	Achterste diepteroeren en roer
+170ueb8	Vinnen op het achterschip die de onderzeeboot omhoog en omlaag en opzij sturen.
+1htsb9v	Een grote, langzaam draaiende schroef, gevormd om zo stil mogelijk te zijn.
+10i1nd7	Torpedoruimte
+jxp6mv	Rekken met reservetorpedo's en -raketten, klaar om in de buizen te laden.
+1wbk27d	Boegsonar en torpedobuizen
+ow60i8	Torpedobuizen in de boeg, en de sonar eromheen die naar schepen en onderzeeboten luistert.
+1gngdbq	Accu's
+yni58o	Honderden grote accucellen die de onderzeeboot onder water van stroom voorzien.
+1ocxowr	Dieselgeneratoren
+7hdd4g	Dieselmotoren met generatoren die de accu's opladen tijdens het snorkelen.
+y8bxoa	Elektrische voortstuwingsmotor
+1jma635	De elektromotor die de schroef bijna geluidloos laat draaien.
+qvryah	Centrale
+nqruh	De ruimte onder de toren van waaruit de onderzeeboot wordt gestuurd, onder water gebracht en gevochten.
+yxqq7t	Kooien, messroom en kombuis voor de bemanning, in elke vrije ruimte gepropt.
+# ship cutterdredger
+p2q905	Cutterzuiger
+dwe1ou	Snijkopzuiger
+1moxy97	Een baggerschip voor harde grond die niet zomaar kan worden opgezogen. Een draaiende snijkop aan een lange ladder maakt de zeebodem los en een pomp zuigt die weg door een drijvende leiding. Het schip houdt zich op zijn plaats met een spudpaal en zwaait eromheen, waarbij het een boog snijdt. Snijkopzuigers worden gebruikt om nieuwe havens en vaarwegen aan te leggen.
+1e8rjlr	Gebruikt voor
+1b15sps	harde grond, nieuwe havens en vaarwegen
+kxgare	Verplaatst zich door
+1n06su3	te zwaaien rond een spudpaal
+xs495j	Afvoer
+1kl7pgb	drijvende leiding of bakken, nooit een beun
+3vri1o	Snijkop
+1248ifo	Een draaiende kroon met snijbladen aan het eind van de ladder. Hij maakt de zeebodem los, zelfs klei en zacht gesteente.
+52hr7e	Snijkopladder
+1v07iyg	Een lang stalen vakwerk, scharnierend aan de boeg. Het draagt de snijkop en de zuigbuis naar de zeebodem. Lengte en hoek bepalen de maximale baggerdiepte.
+1diydnf	Ladderportaal en hijsdraad
+1g3fcqa	Een frame op de boeg met de hijsdraad die de ladder ophaalt en laat zakken.
+1rm64eh	Ladderpomp
+cyjngw	Een pomp op de ladder zelf, dicht bij de snijkop, die helpt de grond op te tillen bij diep baggeren.
+4w9tia	Werkspud
+3ts4va	Een zware stalen paal die op het achterschip in de zeebodem wordt gezet. De zuiger draait eromheen terwijl hij heen en weer zwaait.
+1circsz	Hulpspud
+875ufx	Een tweede spud, hier opgehaald. De twee spuds worden om beurten gebruikt om de zuiger vooruit te stappen.
+hn6il3	Spudwagen
+19fagbk	Een wagen op rails die de werkspud vasthoudt en naar achteren duwt, zodat de zuiger de snede in schuift.
+1ugdxp9	Binnenboordbaggerpomp
+k4t42z	De hoofdpomp die de grond en het water opzuigt en door de leiding naar de stortplaats perst.
+lgals3	Dieselmotoren die de baggerpompen en de snijkop aandrijven.
+exf2fr	Drijvende persleiding
+cjm665	Een leiding op drijvers die de grond en het water naar de stortplaats of een bak voert.
+juompn	Bedieningshut
+16wvjlz	Een hut met grote ramen naar de snijkop, van waaruit de baggermeester ladder, zwaai en pompen bedient.
+ou8dqi	Hutten, messroom en kombuis voor de bemanning, die dag en nacht in ploegen werkt.
+3icpis	Zwaailieren
+9uwudh	Lieren die aan draden naar ankers aan weerszijden trekken en de zuiger rond zijn spud laten zwaaien.
+# ship carrier
+1tixx6j	Vliegdekschip
+26waei	Vliegdekschip (CTOL)
+kqdidz	Een middelgroot tot groot oorlogsschip van waaraf vliegtuigen en helikopters opstijgen en landen. Conventionele (CTOL) vliegdekschepen lanceren hun jets met stoomkatapulten en stoppen landende toestellen met vangkabels op een schuin dek. Kleinere STOVL-schepen gebruiken in plaats daarvan een skischans.
+1ok720u	CTOL-vliegdekschepen
+16ms8md	stoomkatapulten, schuin dek, vangkabels
+24m8ay	STOVL-vliegdekschepen
+18f5eh4	kleiner, met een skischans
+13cc4po	Vliegdek
+ev3xvz	Het lange, vlakke bovendek waar vliegtuigen worden geparkeerd, gelanceerd en opgevangen.
+toj3xt	Katapult
+1f5m2a8	Een door stoom aangedreven baan in het dek die de jet in ongeveer twee seconden op vliegsnelheid slingert.
+1xejvso	Straalafbuigscherm
+vh0694	Een paneel dat achter de jet op de katapult omhoogkomt om de hete uitlaat af te buigen.
+nsxgi	Vangkabels
+1xuk9jj	Staalkabels dwars over het landingsgebied. De staarthaak van de landende jet grijpt er één en hij stopt binnen ongeveer 100 meter.
+ecs2jl	Eiland met brug
+zdx9pw	De opbouw aan de zijkant van het vliegdek, met de brug van het schip en de vluchtleiding.
+211s0z	De mast met radars en communicatieantennes.
+1iz9ex7	Vliegtuiglift
+1hc9ya5	Een groot platform aan de zijkant van het schip dat vliegtuigen tussen hangar en vliegdek verplaatst.
+g8bzb7	Hangardek
+5tstd2	De grote hal onder het vliegdek waar vliegtuigen en helikopters worden gestald en onderhouden.
+1n29wun	Voortstuwingsinstallatie (stoom)
+12xi77p	Ketels (op veel vliegdekschepen verhit door kernreactoren) maken stoom voor de turbines en de katapulten.
+ky1kki	Landend vliegtuig
+1xyzbtk	Een jet die binnenkomt voor de landing, staarthaak omlaag, om een van de vangkabels te grijpen.
+vix7q5	Schroeven
+i4jzpi	Grote schroeven, aangedreven door de stoomturbines.
+# ship pctc
+qq0xpl	Autoschip
+73xtgi	Auto- en vrachtwagenschip (PCTC)
+x4wxta	Autoschepen
+pflcso	Een drijvende parkeergarage met vele verdiepingen. Tot 13 dekken bieden plaats aan duizenden auto's, die over een grote hekklep en een zijklep aan en van boord rijden. De vlakke, hoge romp is licht, dus wind is een groot probleem bij het manoeuvreren.
+rskxsb	tot ongeveer 8.000 auto's
+199dyzl	Dekken
+1o8eqzp	tot 13, sommige hijsbaar
+1iwbpvz	schuine hekklep en zijklep
+wupwyz	Schuine hekklep
+1p0lswl	Een lange, zware klep op de stuurboordhoek van het hek, schuin geplaatst zodat het schip aan een gewone kade kan afmeren. Hier is hij voor de reis tegen het hek opgeklapt.
+cl6pp2	Zijklep
+1dxbxdd	Een kleinere klep in de zijkant van het schip voor kades zonder ruimte achter het schip, en voor sneller laden.
+19lju1b	Autodekken
+112se3n	Lage, vaste dekken boven elkaar, elk met sjorpunten in de vloer om de auto's vast te zetten.
+1bhpllx	Hijsbaar dek
+163iwol	Een dekpaneel dat aan draden omhoog kan om ruimte te maken voor hoge vrachtwagens, bussen of machines eronder.
+1ydq2h9	Vaste rampen tussen de dekken, zodat de chauffeurs elk dek kunnen bereiken vanaf de hekklep.
+2ye6k1	De brug boven op de doosvormige romp, de enige plek met ramen. Ze kijkt uit over de hele lengte van het schip.
+fbjldd	De uitlaatpijpen van de hoofdmotor en generatoren, door de dekken omhoog geleid.
+rncf9a	Een gesloten reddingsboot op een helling op het hek. De bemanning gespt zich vast en de boot glijdt af en valt in zee.
+1iknh6n	De hoofdmotor en keerkoppeling liggen laag in het achterschip, onder het laagste autodek.
+5jzlgg	Ventilatieroosters
+1yradoa	Grote ventilatoren verversen de lucht op de autodekken vele keren per uur, om uitlaatgassen af te voeren als auto's aan en van boord rijden.
+# ship lpg
+12jtx12	LPG-tanker
+1tlpj6h	Tanker voor vloeibaar petroleumgas
+38tjhr	Gastankers
+1alqbvu	Een gastanker voor propaan en butaan. Kleine LPG-tankers houden het gas vloeibaar onder druk in ronde stalen tanks; grotere koelen het tot ongeveer −45 °C. Een herverdichtingsinstallatie aan dek maakt verdampt gas weer vloeibaar.
+bm5w7d	propaan, butaan, ammoniak
+1hj1zc8	Vloeibaar gehouden door
+1kwzbcw	druk (kleine schepen) of koeling tot −45 °C
+1b5ov1q	Tanks
+vpf02e	onafhankelijk, geen deel van de romp
+1ezmgv2	Druktank
+heyuhx	Een ronde stalen tank die het gas onder druk vloeibaar houdt. Hij is geen deel van de romp: hij rust op zadels en kan een beetje bewegen als hij afkoelt en opwarmt.
+1rbqfn0	Tankdome
+15mornm	De bovenkant van de tank die door het dek steekt, met de kleppen, meters en pompaansluitingen.
+1gv1caw	Compressorhuis
+180qv1w	De herverdichtingsinstallatie: compressoren zuigen het in de tanks verdampte gas af, koelen het en sturen het vloeibaar terug.
+1i8mdt0	Leidingrek
+10vasdv	Leidingen voor vloeistof, damp en stikstof die over het dek van de tanks naar het manifold lopen.
+6zc79g	De aansluitingen midscheeps waar de walslangen of laadarmen worden gekoppeld voor laden en lossen.
+zcp2xu	Een hoge pijp die gas hoog boven het dek laat ontsnappen als een veiligheidsklep opengaat, ver van mensen en vonken.
+ojyh6w	Een kleine kraan die de ladingslangen naar het manifold tilt.
+suhc7e	Hutten, kombuis en messroom, met de stuurhut erbovenop. Op gastankers staat dit ruim achter het ladinggebied.
+c3qisq	De hoofdmotor en generatoren, onder de accommodatie.
+1awskat	Een gesloten reddingsboot op een helling op het hek, gestreken door hem te laten afglijden en in zee te laten vallen.
+grzybp	Zeewaterballast onder de ladingtanks houdt het schip diep genoeg als het leeg vaart.
+# ship fastcat
+ttmcdv	Snelle veerboot
+vtgltd	Snelle catamaranveerboot
+1gz1doz	Snelle veerboten
+1rl6x5a	Een lichte aluminium veerboot op twee slanke rompen die met 35 tot 40 knopen vaart. Waterjets in plaats van schroeven stuwen hem voort, en een ride-controlsysteem met foils en interceptors dempt de bewegingen in golven.
+1u3zhhl	35 tot 40 knopen
+1l7mmep	twee slanke aluminium rompen verbonden door een brugdek
+94kcw	snellopende diesels die waterjets aandrijven
+137p010	Waterjets
+4we6f0	Pompen die water onder de romp aanzuigen en het op het hek naar buiten spuiten. Een stuurbak zwaait de straal opzij of keert hem om.
+1g4efs4	Halfromp
+1nfhlyi	Een van de twee slanke rompen. Twee smalle rompen maken veel minder golven dan één brede romp, wat de hoge snelheid mogelijk maakt.
+pf8au5	Snellopende dieselmotoren, één in elke romp, klein en licht voor hun vermogen.
+2gorxn	Tandwielkast
+1obvaxp	Brengt het motortoerental terug tot het toerental van de waterjetpomp.
+1g6if71	Passagierssalon
+438ae9	Rijen vliegtuigstoelen met grote ramen. Passagiers moeten op snelheid blijven zitten.
+14hcxe2	Lounge op het bovendek
+yh4anc	Een kleinere lounge op het bovendek, vaak met een bar en betere stoelen.
+bpwf8b	De brug met een wijds uitzicht naar voren. Bij 40 knopen gaat alles snel, dus de bediening lijkt op een vliegtuigcockpit.
+symqes	Radarscanner en antennes. Radar is onmisbaar bij het met hoge snelheid kruisen van drukke vaarroutes.
+73k12o	Een opgevouwen opblaasbare glijbaan en vlot. In een noodgeval ontvouwt hij zich langs de scheepszijde, zodat passagiers direct het vlot in glijden.
+1nh4bv4	Opblaasbare reddingsvlotten in containers die vrij opdrijven en opengaan als het schip zinkt.
+1lkohz8	Ride-controlfoil
+n78q3u	Een T-vormige foil onder elke boeg. Hij beweegt automatisch op en neer om het stampen in golven te dempen.
+i7zxs5	Interceptors
+1ytgdqr	Dunne platen die op het hek naar beneden schuiven om het schip te trimmen en op snelheid stabiel te houden.
+# ship research
+pld6n2	Onderzoeksschip
+1psl40z	Oceanografisch onderzoeksschip
+1qpapnb	Onderzoeksschepen
+m6j8q0	Een drijvend laboratorium voor wetenschappers die de zee, de zeebodem en het weer bestuderen. Het heeft lieren en portalen om instrumenten diep het water in te laten, sonars om de zeebodem in kaart te brengen, en labs waar monsters direct worden onderzocht.
+1oz7yps	Werk
+e1wdmc	watermonsters nemen, zeebodem karteren, visserijonderzoek
+somprl	stil diesel-elektrisch
+ibqvxj	zeelieden plus tot ongeveer 30 wetenschappers
+1wd2xde	A-frame op het hek
+1v1jc3h	Een groot scharnierend frame op het hek dat zware instrumenten, netten en boorkernbuizen over het hek in zee zwaait.
+102y18n	Gesleepte sonar
+1b0gp7u	Een instrument dat aan een lange kabel achter het schip wordt gesleept, bijvoorbeeld een side-scansonar die de zeebodem in beeld brengt.
+lnb0xp	Zijportaal
+1i0plts	Een frame aan de scheepszijde dat instrumenten recht naar beneden laat zakken, dicht bij de romp.
+6uiaxo	CTD-rozet
+1alz7uh	Een frame met monsterflessen en sensoren voor geleidbaarheid (zout), temperatuur en diepte. Het sluit de flessen op gekozen diepten op weg naar boven.
+z5nkf1	Lierruimte
+1ibcbm5	Lieren met kilometers kabel voor het A-frame en het portaal, zo geregeld dat de instrumenten stil hangen terwijl het schip slingert.
+1buwuqc	Nat lab
+38juui	Een lab naast het werkdek waar natte monsters direct uit zee worden gesorteerd, gespoeld en opgeslagen.
+12o9bep	Droog lab
+l008s8	Een lab met computers en instrumenten voor de metingen en gegevens van sensoren en sonars.
+ngonwe	Moon pool
+dgehad	Een schacht door de bodem van het schip, open naar zee. Bij zwaar weer kunnen instrumenten erdoor worden neergelaten.
+zloxoh	Valkiel
+1uhfxbg	Een kiel die onder de romp wordt neergelaten, met sensoren in rustig water, weg van de luchtbellen onder het schip.
+1ts8352	Multibeam-echolood
+vningr	Een sonar in een uitstulping onder de romp die een waaier van geluidsbundels uitzendt om een brede strook zeebodem in kaart te brengen.
+1qmlgyz	Generatoren maken stroom voor elektrische voortstuwingsmotoren, die stiller zijn en de metingen minder verstoren.
+17dogd6	Hutten voor de bemanning en de wetenschappers, met een messroom en een vergaderruimte.
+ughngl	Naast de gewone bediening heeft ze een dynamisch positioneringssysteem om het schip stil te houden boven een bemonsteringspunt.
+1lnk1l4	Weermast
+1cqbrkv	Een mast met sensoren voor wind, temperatuur en luchtvochtigheid, plus radar en antennes.
+# ship wtiv
+yphqos	Windturbine-installatieschip
+1qfekym	Installatieschip voor windturbines
+1ut2f9r	Offshore wind
+1vu7en5	Een zelfvarend jack-upschip dat offshore windparken bouwt. Het vaart naar de locatie met torens, gondels en bladen aan dek, laat zijn vier poten op de zeebodem zakken en tilt zichzelf boven de golven. Dan zet de reuzenkraan de onderdelen op de fundering.
+bwd9uu	vier, tot ongeveer 100 m lang
+1am8nja	Kraan
+w4arl0	rond één poot gebouwd, hijst meer dan 1.000 t
+758t1g	Vervoert
+1na593k	onderdelen voor meerdere turbines per reis
+bkg2jw	Jack-uppoot
+iwisug	Een vakwerkpoot die op de zeebodem wordt gezet. Met alle vier de poten omlaag wordt de romp uit het water gevijzeld voor een stabiel kraanplatform.
+19du5fp	Spud can
+1vr42ve	De brede voet onder aan elke poot die de last over de zeebodem verdeelt.
+1k3kum3	Vijzelsysteem
+16zqkfe	Tandheugels op de poten en hydraulische of elektrische rondsels in het vijzelhuis laten de romp langs de poten op en neer klimmen.
+1xtuxo3	Kraan rond de poot
+pf0c0y	De hoofdkraan, rond de achterste poot gebouwd om dekruimte te sparen. Hij hijst torendelen, gondels en bladen hoog boven zee.
+1jetwzk	Bladen in rek
+tgd1v0	Turbinebladen van meer dan 100 m lang, voor de reis in rekken aan dek gestapeld.
+1vhw0dq	Torendelen
+t8kmsi	Stalen torendelen, rechtop vervoerd en op locatie op elkaar gebout.
+tkb7lk	Gondels
+1nikvrm	De behuizing boven op de toren met de generator en de naaf waaraan de bladen worden bevestigd.
+nhyquq	Hutten voor de bemanning en turbinetechnici, meer dan honderd mensen op de grootste schepen.
+1mtcllw	Een landingsdek voor helikopters die technici en voorraden aan- en afvoeren.
+1xy544p	Schroeven die helemaal rond kunnen draaien, om te varen en om op positie te blijven voordat de poten omlaag gaan.
+7kjxl0	Dieselgeneratoren leveren de stroom voor de schroeven, het vijzelsysteem en de kraan.
+# ship pilotboat
+1u1rx5d	Loodsboot
+17zsfye	Loodsboten
+1a7r2bv	Een snelle, zeer zeewaardige boot die de loods naar een schip brengt en een andere mee terugneemt. Hij vaart langszij het varende schip, en de loods stapt vanaf het voordek over op de loodsladder.
+1lffib9	ongeveer 15 tot 25 m
+19nuu70	ongeveer 25 knopen
+1pfwfs	Werkt in
+1o2eb3q	elk weer, dag en nacht
+qzyll6	Stootrand
+g3utfj	Een dikke rubberen stootrand rond de hele romp. De boot leunt tegen de scheepszijde terwijl de loods overstapt.
+191ll8o	Overstapplatform
+gzvnn7	Een vlak, antislip voordek waar de loods wacht en op de loodsladder van het schip stapt.
+wesutd	Handrelingen
+1ho49sy	Stevige relingen om je aan vast te houden op weg naar de boeg, ook op het dak van de stuurhut.
+zctmzg	De roerganger stuurt van hieruit met rondom zicht en houdt de boot precies langszij het varende schip.
+12xpvsj	Zoeklicht
+80u6nh	Een krachtige lamp om 's nachts de loodsladder en de scheepszijde te zien.
+kyilkr	Radar
+12r99ty	De radar om het schip in mist en duisternis te vinden.
+93pvrg	Twee motoren
+1xigphn	Twee krachtige diesels, zodat de boot schepen op volle snelheid kan bijhouden en nog vermogen heeft als er één uitvalt.
+1rfrzey	Opschrift PILOT
+1ybzm5r	Loodsboten moeten het woord PILOT in grote letters voeren, en 's nachts een wit licht boven een rood.
+1s48v2h	Bergingsplatform
+w2yw9q	Een platform en ladder op het hek om iemand die overboord valt uit het water te halen.
+# ship sarboat
+18eowy4	Reddingboot
+1sqka0l	Reddingboot voor alle weersomstandigheden
+1mj7wer	Reddingboten
+10vkiwn	Een reddingboot die uitvaart als iedereen binnenkomt. Hij is gebouwd om brekende zeeën te doorstaan: als hij omslaat, richt hij zich binnen seconden weer op. Vrijwillige bemanningen varen dag en nacht uit om schepen, jachten en mensen in het water te helpen.
+1sxg0z8	Zelfoprichtend
+piocdr	komt na omslaan weer rechtop
+onlzi3	ongeveer 6, vaak vrijwilligers
+htjlay	Waterjets hebben geen uitstekende schroef, dus ze zijn veilig dicht bij mensen in het water en werken in heel ondiep water.
+gujsaw	Twee diesels: als er één uitvalt of water binnenkrijgt, brengt de andere de boot en de drenkelingen thuis.
+12y72wd	Zelfoprichtende stuurhut
+xzsrm4	Een waterdichte opbouw met veel drijfvermogen hoog in de boot. Als de boot omslaat, komt hij vanzelf weer rechtop.
+3exqc2	Drenkelingenkajuit
+1psya2z	Een kajuit met stoelen en een brancard waar geredde mensen warm worden gehouden en eerste hulp krijgen.
+8mm0xn	Opvangdek
+1up7ybd	Een laag dek met een deur en een net in de zijkant, om mensen dicht bij het wateroppervlak uit het water te trekken.
+cdb0uz	Flybridge
+gpi6h0	Een open stuurpositie bovenop, voor goed zicht bij het zoeken of langszij komen.
+1js5nqg	Een krachtige lamp om 's nachts het water af te zoeken.
+1wpsvym	Radar en antennes
+1fleahj	Radar, radioantennes en een richtingzoeker die naar een noodsignaal wijst.
+fsd1i5	Blauw zwaailicht
+zpq6ga	Laat zien dat de reddingboot op een reddingsactie is.
+z1mhh3	Sleeppaal
+2jgx9r	Een stevige paal op het achterdek om een uitgevallen boot naar de haven te slepen.
+8d1s4p	Stootrand
+4a3a5b	Een zware schuurband langs de romp om in deining langszij andere boten te gaan.
+# ship motoryacht
+1at9nc9	Motorjacht
+18ftc1z	Motorjacht met flybridge
+1mic2on	Een privémotorjacht om comfortabel mee te varen. Grote ramen, een salon en hutten maken het een drijvend vakantiehuis. Een planerende of semi-planerende romp laat het snel varen als de eigenaar haast heeft.
+1d8bd1w	ongeveer 15 tot 40 m
+13o4xd0	20 tot 30 knopen
+qle7ci	polyester of aluminium, semi-planerend
+646fv7	Flybridge
+1yh66od	Een open bovendek met een tweede stuurstand onder een hardtop, met het beste uitzicht en de zon.
+1jtn4z0	Hoofdsalon
+1fviaum	De woonkamer met banken, eettafel en rondom grote ramen.
+1tdluua	Binnenstuurstand
+1lnste7	De stuurstand binnen voor in de salon, voor slecht weer.
+1tqh8lx	Eignershut
+1fkpb3p	De hoofdhut in de romp, verlicht door lange ramen in de zijkant.
+782il0	Twee diesels onder het achterdek, die elk hun eigen schroef aandrijven via een lange schuine as.
+5lank5	Radarboog
+o9aalb	Een boog over de flybridge met de radar, antennes en lichten.
+1l0p7nw	Tendergarage
+ubbv7s	Een garage in het achterschip voor een kleine motorboot of jetski, te water gelaten door een deur in de spiegel.
+iya9uw	Zwemplatform
+vwl191	Een laag platform op het hek om vanaf te zwemmen en in de tender te stappen.
+waarsu	Het anker in de boegrol, gestreken met een elektrische ankerlier.
+1re5vf	Spatlijsten
+pjc1je	Smalle strips langs de boeg die het buiswater opzij werpen, zodat de boot droger blijft en makkelijker gaat planeren.
+26tndy	Zonnedek
+1n6ginm	Kussens op het voordek om te zonnebaden.
+# ship fireboat
+reh69r	Blusboot
+4jtmlm	Havenblusboot
+132stg	Blusboten
+13845ko	Een drijvende brandweerwagen voor havens en rivieren. De motoren drijven grote pompen aan die zeewater opzuigen en via monitors hoog over een brandend schip of kade spuiten. Een watergordijn beschermt de boot zelf tegen de hitte.
+10ptr3c	Pompen
+pij83q	enkele duizenden m³ water per uur
+8xnwzz	Worplengte
+13yw5u1	meer dan 100 m vanaf de torenmonitor
+1qmplmb	Watervoorziening
+9306xs	onbeperkt: hij pompt de zee
+drkdbc	Torenmonitor
+17jbmfj	Een waterkanon op een hoge toren, op afstand gericht om water hoog over een scheepswand of een loods in te spuiten.
+6egv0l	Boegmonitor
+vffwfn	Een kleiner waterkanon op het voordek voor werk van dichtbij.
+18rbql0	Een grote centrifugaalpomp, aangedreven door de hoofdmotor, die zeewater onder hoge druk naar de monitors perst.
+100tu60	Motoren
+c78nz2	Diesels die zowel de schroeven als de bluspompen aandrijven, via een tandwielkast met koppeling.
+bnbm7l	Zeekist
+paafcv	Een opening met rooster in de bodem waar de pompen zeewater aanzuigen.
+culwuc	Schuimtank
+1sqpu2l	Schuimconcentraat wordt bij olie- en chemische branden door het water gemengd en verstikt de vlammen.
+vgbkay	Watergordijn
+114jqnr	Sproeiers rondom de opbouw die de boot in een gordijn van water hullen tegen de hitte.
+8k4bba	Brandkranen
+ypw43r	Aansluitingen aan dek waar brandslangen kunnen worden gekoppeld om branden aan wal te bestrijden.
+1jwadjg	De bedieningspost, waar de schipper stuurt en ook de monitors en pompen bedient.
+1whn691	Een sterke lamp om 's nachts te werken, vaak in dikke rook.
+# ship pushboat
+19oju45	Duwboot
+fzt326	Binnenvaartduwboot met duwbak
+1ctocln	Binnenvaart
+7a48u	Een riviersleepboot die duwt in plaats van trekt. Eén duwboot kan een konvooi van tot zes duwbakken met kolen, erts of containers over de grote rivieren verplaatsen. De bakken zijn strak aan zijn rechte boeg gekoppeld, zodat het hele konvooi stuurt als één schip.
+11ywgdd	Duwt
+1nd7ii8	tot zes bakken, meer dan 10.000 t
+15ep7oh	ondiep, voor rivieren
+qrs2re	Besturing
+1fuzpv4	stuurroeren plus flankroeren
+mwnte5	Duwknieën
+1uc1reu	Hoge, beklede duwstijlen op de rechte boeg die tegen het hek van de bak rusten.
+opng1r	Koppellieren
+17joswb	Lieren die de koppeldraden strak trekken, zodat de bakken en de duwboot niet tegen elkaar kunnen bewegen.
+ml0m3p	Hefbare stuurhut
+k1eq4f	De stuurhut staat op een hydraulische kolom. Hij gaat omhoog om over de bakken te kijken en omlaag om onder lage bruggen door te varen.
+1xvzwsm	Hefkolom
+1oeok3i	De hydraulische kolom die de stuurhut omhoog en omlaag brengt.
+ujokiv	Radar om 's nachts en in mist te varen. De mast klapt neer voor lage bruggen.
+1hm4n9k	Flankroeren
+mcgaig	Roeren voor de schroeven. Ze sturen de stroom die achteruit gaat, zodat het konvooi tijdens het afremmen bestuurbaar blijft.
+4oqze1	Stuurroeren
+f6digl	Roeren achter de schroeven voor normaal sturen vooruit.
+8tuunb	Schroeven in tunnels
+fgcmsz	Schroeven in tunnels in de vlakke bodem, zodat ze groot kunnen zijn terwijl de boot ondiep blijft.
+n62wds	Twee of drie diesels, één per schroef.
+gxh0iq	Hutten en kombuis. De bemanning woont vaak weken aan boord.
+op5xnq	Duwbak
+1v08is0	Een doosvormige romp zonder motor, voortgeduwd door de duwboot. Duwbakken worden in een konvooi aan elkaar gekoppeld.
+1xo4jnr	Lading kolen
+1o3y9qf	Stortgoed zoals kolen, erts of zand, vervoerd in open duwbakken.
+# aria
+d8bual	Antwoordopties
+1ql9y3r	Vraagtype
+s36fud	Groottevergelijking
+1keh1vx	Onderdelen
+q5w460	Aanzicht
