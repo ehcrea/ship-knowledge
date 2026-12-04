@@ -7,11 +7,11 @@ An interactive guide to ships and offshore units, based on
 
 ## What's inside
 
-- **Ship anatomy:** 27 vessels drawn in side view, grouped as in the book:
+- **Ship anatomy:** 29 vessels drawn in side view, grouped as in the book:
   - Ships from Chapter 1: multi-purpose ship, container ship, car & passenger ferry, chemical tanker, anchor handling tug supplier, fishing vessel.
   - Cargo ships from Chapter 3: bulk carrier, crude oil tanker, LNG carrier, reefer, ro-ro carrier, heavy-lift ship, cattle ship.
   - Passenger ships from Chapter 3: cruise ship, sailing yacht.
-  - Service and navy vessels from Chapter 3: tug, icebreaker, trailing suction hopper dredger, cable-laying ship, frigate, submarine.
+  - Service and navy vessels from Chapter 3: tug, icebreaker, trailing suction hopper dredger, cutter suction dredger, cable-laying ship, frigate, submarine, aircraft carrier.
   - Offshore units from Chapter 3: jack-up rig, drill ship, semi-submersible, crane vessel, FPSO, pipelay vessel.
 
   Hover over a part to see its name and what it does. Click it to pin it and jump to the chapter that explains it.
