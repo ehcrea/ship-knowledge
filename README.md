@@ -25,12 +25,14 @@ An interactive guide to ships, boats and offshore units.
 
   A question you miss comes back two questions later, marked "Second try", until you get it right; the score card shows how many are waiting. Easy mode gives two answers to choose from instead of four. The score keeps your streak and best streak. Quiz one vessel or all of them.
 - **Search:** across all part names and descriptions, and the glossary.
+- **About:** what the site is, the author (E. Tozlu · ehcrea.com), links to ehcrea.studio on Instagram and Facebook, the other tools at tools.ehcrea.com, the source on GitHub, and a disclaimer.
 - **Languages:** English, Turkish, Dutch and German, switched with the EN / TR / NL / DE buttons at the top. The choice is remembered; `?lang=tr` in the address opens a language directly. The words in the drawings and the flags on the ships follow the language.
 - **Links:** the address follows what you look at, so any ship, view and part can be shared. Examples:
   - `#ferry/12`: the ferry, side view, part 12.
   - `#tanker/front/3`: the chemical tanker, front view, part 3.
   - `#quiz`: start the quiz.
   - `#glossary/ballast`: the glossary, at "ballast".
+  - `#about`: the About page.
 
   The "Copy link to this part" button copies the current one.
 
