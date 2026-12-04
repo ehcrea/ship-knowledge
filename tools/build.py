@@ -26,8 +26,8 @@ page = f"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ship Knowledge — Interactive Encyclopedia</title>
-<meta name="description" content="Interactive guide to cargo ships, offshore units and more: hover over parts, explore the chapters and test yourself with a quiz.">
+<title>Ship Knowledge — Interactive Guide</title>
+<meta name="description" content="Interactive guide to 39 ships and boats: hover over the numbered parts in side, front and rear views, then test yourself with a quiz.">
 <meta name="theme-color" content="#0B2233">
 <link rel="icon" href="icons/favicon.ico" sizes="48x48">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">

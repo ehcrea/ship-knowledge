@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Ship Knowledge explorer</title>
+<title>Ship Knowledge — Interactive Guide</title>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -26,13 +26,13 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 <div style="max-width: 1360px; margin: 0 auto; padding: 28px 32px 0; display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
 <div style="display: flex; flex-direction: column; gap: 4px">
-<p style="margin: 0; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #C9D3DA">Interactive guide · after K. van Dokkum</p>
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #C9D3DA">Interactive guide</p>
 <h1 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.05; letter-spacing: -0.01em">Ship Knowledge</h1>
-<p style="margin: 0; color: #C9D3DA; max-width: 620px">A modern encyclopedia of ships, shipbuilding and seamanship — 16 chapters, from the shape of a hull to stability at sea.</p>
+<p style="margin: 0; color: #C9D3DA; max-width: 620px">39 ships and boats drawn from the side, front and rear. Hover over any part to see what it is and what it does, then test yourself in the quiz.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px; width: 340px; max-width: 100%">
-<label for="q" style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #C9D3DA">Search the encyclopedia</label>
-<input id="q" type="search" value="{{query}}" onChange="{{onQuery}}" placeholder="e.g. rudder, MARPOL, antifouling" style="height: 44px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #3B5466; background: #13324A; color: #F3F0E8; font: inherit">
+<label for="q" style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #C9D3DA">Search all parts</label>
+<input id="q" type="search" value="{{query}}" onChange="{{onQuery}}" placeholder="e.g. rudder, ballast tank, winch" style="height: 44px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #3B5466; background: #13324A; color: #F3F0E8; font: inherit">
 </div>
 </div>
 <nav aria-label="Views" style="display: flex; gap: 4px; flex-wrap: wrap">
@@ -44,19 +44,6 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 </header>
 
 <main style="max-width: 1360px; margin: 0 auto; padding: 28px 32px 48px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
-
-<sc-if value="{{showSide}}" hint-placeholder-val="{{ false }}">
-<aside aria-label="Chapters" style="flex: 1 1 280px; max-width: 340px; display: flex; flex-direction: column; gap: 2px">
-<p style="margin: 0 0 8px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Contents</p>
-<sc-for list="{{chapters}}" as="c" hint-placeholder-count="16">
-<button onClick="{{c.pick}}" style="{{c.navStyle}}">
-<span style="font-family: Archivo, sans-serif; font-weight: 800; font-size: 18px; width: 30px; flex: none">{{c.num}}</span>
-<span style="flex: 1; text-align: left">{{c.title}}</span>
-<span style="font-size: 12px; opacity: 0.75">p. {{c.page}}</span>
-</button>
-</sc-for>
-</aside>
-</sc-if>
 
 <section style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 
@@ -73,78 +60,34 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 </div>
 </sc-if>
 
-<sc-if value="{{showChapter}}" hint-placeholder-val="{{ true }}">
-<article style="display: flex; flex-direction: column; gap: 22px">
-<div style="display: flex; gap: 22px; align-items: flex-end; flex-wrap: wrap; border-bottom: 2px solid #0B2233; padding-bottom: 18px">
-<span style="font-family: Archivo, sans-serif; font-weight: 800; font-size: 96px; line-height: 0.85; color: #B8441A">{{ch.num}}</span>
-<div style="display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 240px">
-<p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A66">Chapter {{ch.num}} · {{ch.pages}}</p>
-<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 38px; line-height: 1.1">{{ch.title}}</h2>
-<p style="margin: 0; color: #4A5A66">{{ch.sectionCount}} sections · {{ch.subCount}} topics</p>
-</div>
-<div style="display: flex; gap: 8px">
-<button onClick="{{prevCh}}" aria-label="Previous chapter" style="width: 44px; height: 44px; border-radius: 8px; border: 1px solid #0B2233; background: transparent; color: #0B2233; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></button>
-<button onClick="{{nextCh}}" aria-label="Next chapter" style="width: 44px; height: 44px; border-radius: 8px; border: 1px solid #0B2233; background: #0B2233; color: #F3F0E8; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
-</div>
-</div>
-
-<sc-if value="{{ch.hasParts}}" hint-placeholder-val="{{ true }}">
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
-<span style="font-size: 13px; color: #4A5A66; margin-right: 4px">Find it on the ship:</span>
-<sc-for list="{{ch.parts}}" as="p" hint-placeholder-count="3">
-<button onClick="{{p.pick}}" style="min-height: 36px; padding: 0 12px; border-radius: 999px; border: 1px solid #B8441A; background: #FFFDF8; color: #8A3412; font-size: 13px; font-weight: 600">{{p.name}} · {{p.ship}}</button>
-</sc-for>
-</div>
-</sc-if>
-
-<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px">
-<sc-for list="{{ch.sections}}" as="s" hint-placeholder-count="6">
-<li style="background: #FFFDF8; border: 1px solid #D6CFBF; border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px">
-<div style="display: flex; gap: 10px; align-items: baseline">
-<span style="font-family: Archivo, sans-serif; font-weight: 800; color: #B8441A">{{s.no}}</span>
-<h3 style="margin: 0; font-family: Archivo, sans-serif; font-size: 18px; line-height: 1.25">{{s.title}}</h3>
-</div>
-<sc-if value="{{s.hasSubs}}" hint-placeholder-val="{{ true }}">
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: #33444F">
-<sc-for list="{{s.subs}}" as="u" hint-placeholder-count="3">
-<li style="display: flex; gap: 8px"><span style="color: #4A5A66; font-size: 12px; min-width: 28px; padding-top: 2px">{{u.no}}</span><span>{{u.t}}</span></li>
-</sc-for>
-</ul>
-</sc-if>
-</li>
-</sc-for>
-</ol>
-</article>
-</sc-if>
-
 <sc-if value="{{showShip}}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; flex-direction: column; gap: 8px">
-<div role="group" aria-label="Ships from Chapter 1" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<div role="group" aria-label="Ships" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="width: 120px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Ships</span>
 <sc-for list="{{shipsA}}" as="sh" hint-placeholder-count="6">
 <button onClick="{{sh.pick}}" aria-pressed="{{sh.on}}" style="{{sh.style}}">{{sh.label}}</button>
 </sc-for>
 </div>
-<div role="group" aria-label="Cargo ships from Chapter 3" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<div role="group" aria-label="Cargo ships" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="width: 120px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Cargo ships</span>
 <sc-for list="{{shipsC}}" as="sh" hint-placeholder-count="6">
 <button onClick="{{sh.pick}}" aria-pressed="{{sh.on}}" style="{{sh.style}}">{{sh.label}}</button>
 </sc-for>
 </div>
-<div role="group" aria-label="Passenger ships from Chapter 3" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<div role="group" aria-label="Passenger ships" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="width: 120px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Passenger ships</span>
 <sc-for list="{{shipsD}}" as="sh" hint-placeholder-count="6">
 <button onClick="{{sh.pick}}" aria-pressed="{{sh.on}}" style="{{sh.style}}">{{sh.label}}</button>
 </sc-for>
 </div>
-<div role="group" aria-label="Service and navy vessels from Chapter 3" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<div role="group" aria-label="Service and navy vessels" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="width: 120px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Service &amp; navy</span>
 <sc-for list="{{shipsE}}" as="sh" hint-placeholder-count="6">
 <button onClick="{{sh.pick}}" aria-pressed="{{sh.on}}" style="{{sh.style}}">{{sh.label}}</button>
 </sc-for>
 </div>
-<div role="group" aria-label="Offshore units from Chapter 3" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<div role="group" aria-label="Offshore units" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="width: 120px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A66">Offshore units</span>
 <sc-for list="{{shipsB}}" as="sh" hint-placeholder-count="6">
 <button onClick="{{sh.pick}}" aria-pressed="{{sh.on}}" style="{{sh.style}}">{{sh.label}}</button>
@@ -2174,10 +2117,9 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 <div style="display: flex; flex: none; max-height: 100%; min-height: 0">
 <div style="{{tip.sx}}"></div>
 <div role="status" class="sk-tip" style="{{tip.style}}">
-<span class="sk-tip-k" style="letter-spacing: 0.12em; text-transform: uppercase; color: #E9A26B">Part {{tip.n}} · Chapter {{tip.ch}}</span>
+<span class="sk-tip-k" style="letter-spacing: 0.12em; text-transform: uppercase; color: #E9A26B">Part {{tip.n}}</span>
 <strong class="sk-tip-n" style="font-family: Archivo, sans-serif; line-height: 1.2">{{tip.name}}</strong>
 <span class="sk-tip-p" style="color: #DCE3E8">{{tip.purpose}}</span>
-<span class="sk-tip-m" style="font-size: 12px; color: #C9D3DA">More in: {{tip.chTitle}}</span>
 </div>
 </div>
 </div>
@@ -2234,8 +2176,6 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 <p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #C9D3DA">Part {{part.n}}</p>
 <h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 28px; line-height: 1.15">{{part.name}}</h3>
 <p style="margin: 0; color: #DCE3E8">{{part.purpose}}</p>
-<p style="margin: 0; color: #C9D3DA; font-size: 13px">Explained in Chapter {{part.ch}} — {{part.chTitle}}</p>
-<button onClick="{{part.open}}" style="align-self: flex-start; min-height: 44px; padding: 0 18px; border-radius: 8px; border: 0; background: #E07B2A; color: #0B2233; font-weight: 600">Open chapter {{part.ch}}</button>
 </div>
 <div style="flex: 2 1 420px; display: flex; flex-direction: column; gap: 8px">
 <sc-if value="{{ship.hasFacts}}" hint-placeholder-val="{{ true }}">
@@ -2257,31 +2197,13 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 </div>
 </sc-if>
 
-<p style="margin: 0; font-size: 12px; color: #4A5A66">Contents and part names from “Ship Knowledge — A Modern Encyclopedia”, K. van Dokkum, DOKMAR 2003. Drawings are simplified schematics.</p>
+<p style="margin: 0; font-size: 12px; color: #4A5A66">Drawings are simplified schematics, not to scale.</p>
 </section>
 </main>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1080}}'>
-const CH = [
- [1,'Shipwise',8,[['Introduction'],['Multi-purpose ship “Capricorn”'],['Open container ship “Nedlloyd Europa”'],['Car & passenger ferry “Pride of Hull”'],['Chemical tanker and a product tanker'],['Anchor Handling Tug Supplier (AHTS)'],['Fishing vessel (Eurocutter) “Z575”']]],
- [2,'The shape of a ship',22,[['Principal dimensions',['General','Dimensions','Proportions','Volumes and weights']],['Form coefficients',['Waterplane coefficient','Midship section coefficient','Block coefficient','Prismatic coefficient']],['Lines plan'],['Drawings',['General arrangement plan','Midship section','Shell expansion','Other plans']],['Important data on various ships',['General cargo ship','Refrigerated vessel','Coastal trade liner','Ferry','Bitumen tanker','Chemical tanker']]]],
- [3,'Ship’s types',44,[['History of modern shipping',['19th and first half of 20th century','After World War II']],['Classification of ships in types',['Ships for the transport of cargo and passengers','Other ships']],['Several types of ships',['Multipurpose ships','Container ships','Heavy-cargo ships','Refrigerated ships','Tankers','Bulk carriers','Roll on Roll off','Cruise ships','Cattle ships','Yachts','Fishing vessels','Tugs','Icebreakers','Dredgers','Cable laying ships','Navy vessels']],['The “Maritime” Offshore',['Introduction','The early developments','Definition of “Offshore”','Stages of offshore activities','Offshore units']]]],
- [4,'The building of a ship',68,[['Preliminary work',['The application for specification','The preliminary sketch','The tender','The estimate of construction']],['Design and construction',['Design department','Specialist knowledge','Planning','The production','The logistics']],['Delivery',['Sea trials','Period of guarantee']]]],
- [5,'Forces on a ship',82,[['General'],['Longitudinal strength',['Shearing forces','Bending moments','Longitudinal reinforcements','The loading programme']],['Torsion of the hull'],['Local stress',['Panting stresses','Pitching loads','Diagonal loads','Vibration loads','Docking loads']],['Ship in waves'],['Stiffening',['Purpose of stiffeners','Longitudinal and transverse framing systems']]]],
- [6,'Laws and regulations',104,[['IMO'],['Certificates'],['Classification'],['ISM',['Introduction','Objectives','How ISM works','The audits']],['ISO'],['Marine pollution (MARPOL)',['Annex I','Annex II','Annex III','Annex IV','Annex V','Annex VI','Annex VII']],['Documents']]],
- [7,'Construction of the various sections',126,[['Holds'],['Aft ship'],['Engine room'],['Double bottom and wing tanks'],['Foreship'],['Accommodation',['Introduction','Safety','Environment','Methods of insulation','Communication','Maintenance','Overview of the various spaces']]]],
- [8,'Closing arrangements',160,[['Pontoon hatch covers',['General','Types of hatches','Positioning of a hatch','Distortions of the ship','Watertightness','Hatch cradle','Side-rolling hatch covers']],['Hydraulic folding hatches'],['Tween-deck hatches',['Pontoon hatch','Folding hatch']],['Entrances',['Side doors','Companion hatches']],['Miscellaneous',['Accommodation doors','Watertight doors','Ventilation grills (louvres)','Manhole covers','Vent locking devices','Entrances to the ship']]]],
- [9,'Loading gear',174,[['Onboard loading gear',['The opt for own cargo gear','Overview of ship’s cranes','Statutory demands']],['Revolving cranes',['Position of cranes on the ship','Securing the cranes','Load control','The ship’s stability','Safeguards','Drives','Classification of cranes']],['Conventional type crane',['Topping with a steel cable (runner)','Topping with hydraulic cylinders','The crane cabin']],['Revolving crane of the low type',['Construction','Advantages and disadvantages','Bulk crane']],['Automated pallet crane'],['Derricks',['Hoisting diagram','Stabilising pontoons']],['Gantry cranes',['Revolving gantry crane','Gantry crane with trolley and fixed jib','U-gantry with cable trolley']],['Side-loaders'],['Ramps',['Several types of ramps','Quarter ramps']],['Registers and certificates']]],
- [10,'Anchor and mooring gear',196,[['Anchor equipment',['Purpose','Legal requirements','Overview of anchor gear','Anchors','Anchor chain','Hawse-pipes and anchor pockets','Chain stopper / cable stopper','Winches','Chain locker']],['Mooring gear',['Winches','Mooring gear auxiliaries','Emergency towing system for tankers']],['Rigging',['Cables and ropes','Common cables','Load-testing equipment','Various parts','Forces and stresses']]]],
- [11,'Engine room',216,[['Propulsion'],['Engine types'],['Fuel'],['Cooling'],['Lubrication'],['Starting'],['Exhaust gas'],['Combustion air'],['Shafting'],['Electricity'],['Heating'],['Heat exchangers'],['Pumps'],['Safeguarding'],['Firefighting'],['Vibration and noise'],['Fresh water'],['Start-up arrangement'],['Valves'],['Bilge-line arrangement'],['Ballast arrangement'],['Fire-fighting arrangement']]],
- [12,'Propulsion and steering gear',244,[['Propellers',['General','Fixed propellers','Controllable pitch propellers','Nozzles','Rudder propellers','Electrical rudder propellers','Propeller shafting']],['Water-jet propulsion'],['Rudders',['General','Types of rudders','Steering engines']]]],
- [13,'Electrical installations',266,[['Preface electricity'],['Electrical installations'],['Insulated and earthed distribution systems'],['Basic design criteria',['Type of service','Type of operation']],['Electromagnetic compatibility (EMC)'],['Equipment',['Generators','Electric motors','Cables','Switchboards and switchgear','Circuit breakers and contactors','Type-approved equipment','Starting devices','Emergency generator']],['Automation',['Alarm, monitoring and control systems']],['Communication systems',['Internal','External']],['Navigation and nautical equipment'],['Dangerous areas'],['Operational settings',['Factory acceptance tests','Harbour acceptance tests','Sea trials']]]],
- [14,'Maintenance and docking',280,[['Construction materials',['Wood','Steel','Aluminium and its alloys','Copper and its alloys','Synthetic materials']],['Corrosion',['The corrosion process','Protective layers']],['Paint',['General','Conventional paint','Binary paint','Comparing the two systems']],['Painting',['Pre-treatment','Applying the paint layer','Thickness of the layer','Types of paint','Painting systems']],['Cathodic protection',['Chemical reactions','Electro-chemical reactions','Sacrificial element','Sacrificial anodes','Impressed current']],['Antifouling',['Fouling','The shell surface','Purpose of antifouling','Types of antifouling']],['Docking',['Why dry-docking?','Methods of dry-docking','Preparing for dry-docking','Dry-docking','Refloating']],['Maintenance and repairs',['Maintenance','Repairs','Modern ship-repairs','Conversion']]]],
- [15,'Safety',302,[['General',['General','Regulations']],['Fire protection, detection and extinction',['Courses','Combustion process','Fire-fighting','Portable fire extinguishers','Water','Drenching','Fog','Foam','Sprinkler','Fixed gas systems','Detection']],['SOLAS Chapter III: life-saving appliances',['Lifeboats','Man-overboard boat / rescue boat','Life rafts','Life jackets','Life buoys','Immersion suits']],['Precautionary measures',['Courses','Tests and drills','Personal safety gear','Tankers','Markings']],['GMDSS',['GMDSS','SART','EPIRB']],['Pyrotechnics']]],
- [16,'Stability',322,[['Introduction'],['Intact stability'],['Stability of damaged ships'],['Rules and regulations'],['Damage stability on board']]]
-];
-// [part no, chapter, box x, y, w, h in the 1000×340 drawing, purpose]
+// [part no, topic, box x, y, w, h in the 1000×340 drawing, purpose]
 const SPOTS = [
  [12,7,118,48,122,80,'Living quarters for the crew — cabins, galley and mess rooms — with the wheelhouse (bridge) on top, from where the ship is navigated.'],
  [26,9,298,62,154,48,'Containers carried on top of the hatch covers. On the Capricorn they stand 5 rows wide and 3 bays long, locked to the covers with twistlocks and lashings.'],
@@ -2314,8 +2236,8 @@ const SPOTS = [
  [38,12,913,231,30,30,'A propeller in a tunnel across the bow. It pushes the bow sideways so the ship can berth without tugs.',[962,296]],
  [39,2,946,236,40,40,'A ballast tank inside the bulb at the bow. The bulbous bow itself reduces the bow wave, which saves fuel at service speed.']
 ];
-// Each ship: the book's numbered parts list, and hover areas
-// [part no, chapter, box x, y, w, h in the 1000×340 drawing, purpose]
+// Each ship: its numbered parts list, and hover areas
+// [part no, topic, box x, y, w, h in the 1000×340 drawing, purpose]
 const RUDDER = 'Steers the ship. Turned by the steering engine, it deflects the water flowing from the propeller and swings the stern to one side.';
 const PROP = 'Turns the engine’s power into thrust that pushes the ship forward, driven by the shaft from the main engine.';
 const BULB = 'A bulb below the waterline at the bow. It makes its own wave that cancels part of the bow wave, cutting resistance and fuel use.';
@@ -2447,7 +2369,7 @@ const SHIPS = [
   [25,12,825,215,30,30,BOWT,[876,282]],
   [1,12,54,232,34,68,RUDDER],
   [2,12,88,240,34,58,'A nozzle (duct) around the propeller that gives extra pull at low speed, ideal for towing nets.']] },
-{ id: 'jackup', /*views*/views: {"front":[[7,333,220,34,98,null,[350,290]],[6,624,140,52,76,null,[650,176]],[11,376,170,248,40,null,[440,200]],[1,468,34,64,98,null,[478,60]],[9,400,96,200,74,null,[570,136]],[10,390,80,220,20,null,[596,82]]],"rear":[[7,333,220,34,98,null,[350,290]],[6,624,140,52,76,null,[650,176]],[11,376,170,248,40,null,[440,200]],[1,468,34,64,98,null,[478,60]],[12,440,146,120,24,null,[572,158]],[5,440,130,120,12,null,[430,134]],[8,550,60,72,110,null,[580,100]]]},/*end*/ group: 'off', label: 'Jack-up rig', title: 'Jack-up drilling rig', kicker: 'Chapter 3 · Ship’s types · Offshore units',
+{ id: 'jackup', /*views*/views: {"front":[[7,333,220,34,98,null,[350,290]],[6,624,140,52,76,null,[650,176]],[11,376,170,248,40,null,[440,200]],[1,468,34,64,98,null,[478,60]],[9,400,96,200,74,null,[570,136]],[10,390,80,220,20,null,[596,82]]],"rear":[[7,333,220,34,98,null,[350,290]],[6,624,140,52,76,null,[650,176]],[11,376,170,248,40,null,[440,200]],[1,468,34,64,98,null,[478,60]],[12,440,146,120,24,null,[572,158]],[5,440,130,120,12,null,[430,134]],[8,550,60,72,110,null,[580,100]]]},/*end*/ group: 'off', label: 'Jack-up rig', title: 'Jack-up drilling rig', kicker: 'Offshore units',
   intro: 'A drilling rig that stands on the seabed. It is towed to location as a floating barge, lowers its legs to the bottom and jacks its hull up clear of the waves. Used in water depths from about 10 to 150 metres.',
   facts: [['Water depth', '10–150 m'], ['Legs', '3 drilling · 4 construction']],
   list: ['Drilling derrick','A-frame','Crown block','Monkey board','Drill floor','Jacking gear & jack houses','Leg','Deck crane','Accommodation','Helideck','Deck incl. tanks & workspaces','Cantilever, supporting the derrick'],
@@ -2464,7 +2386,7 @@ const SHIPS = [
   [8,9,394,60,90,100,'Moves pipe, equipment and supplies between the deck and the supply vessels alongside.'],
   [9,7,608,106,144,66,'Living quarters for the crew, with the lifeboat stations alongside.'],
   [10,3,744,90,116,40,'The landing deck for helicopters that bring crew to and from the rig.']] },
-{ id: 'drillship', /*views*/views: {"front":[[1,460,16,80,134,null,[474,40]],[4,590,100,60,96,null,[640,150]],[5,410,70,180,126,null,[560,138]]],"rear":[[1,460,16,80,134,null,[474,40]],[2,440,144,120,14,null,[570,150]],[3,396,176,46,20,null,[416,172]],[4,350,100,60,96,null,[360,150]]]},/*end*/ group: 'off', label: 'Drill ship', title: 'Drilling ship', kicker: 'Chapter 3 · Ship’s types · Offshore units',
+{ id: 'drillship', /*views*/views: {"front":[[1,460,16,80,134,null,[474,40]],[4,590,100,60,96,null,[640,150]],[5,410,70,180,126,null,[560,138]]],"rear":[[1,460,16,80,134,null,[474,40]],[2,440,144,120,14,null,[570,150]],[3,396,176,46,20,null,[416,172]],[4,350,100,60,96,null,[360,150]]]},/*end*/ group: 'off', label: 'Drill ship', title: 'Drilling ship', kicker: 'Offshore units',
   intro: 'A ship-shaped drilling unit for exploration and production wells in medium to deep water. It sails to the location under its own power and holds position with an anchor pattern or dynamic positioning (DP).',
   facts: [['Water depth', '150–3,000 m'], ['Transit speed', 'about 14 knots']],
   list: ['Drilling derrick','Drill floor','Riser and pipe storage','Supply handling board crane','Accommodation / helideck / lifeboat stations'],
@@ -2474,7 +2396,7 @@ const SHIPS = [
   [3,3,594,118,202,34,'Racks for the riser, the pipe that connects the ship to the well on the seabed, and for drill pipe. A drill ship stores a lot of it, so it can drill well after well.'],
   [4,9,206,36,110,116,'A crane that lifts pipe and supplies from the supply vessels alongside onto the deck.'],
   [5,7,818,54,144,98,'Crew quarters with the helicopter deck on top and the lifeboat stations alongside.']] },
-{ id: 'semisub', /*views*/views: {"front":[[1,465,10,70,96,null,[520,60]],[2,330,106,340,40,null,[560,120]],[3,600,140,60,72,null,[630,176]],[4,334,212,72,30,null,[370,228]],[5,400,248,200,16,null,[500,256]],[6,396,156,70,96,null,[428,206]],[7,316,146,22,40,null,[304,170]],[8,644,88,22,18,null,[670,92]],[9,586,78,28,26,null,[600,70]],[10,548,84,24,18,null,[560,76]],[11,324,26,72,80,null,[330,46]],[12,590,270,80,40,null,[630,290]]],"rear":[[1,465,10,70,96,null,[520,60]],[2,330,106,340,40,null,[560,120]],[3,600,140,60,72,null,[630,176]],[4,334,212,72,30,null,[370,228]],[5,400,248,200,16,null,[500,256]],[6,396,156,70,96,null,[428,206]],[7,316,146,22,40,null,[304,170]],[8,644,88,22,18,null,[670,92]],[9,386,78,28,26,null,[400,70]],[10,428,84,24,18,null,[440,76]],[11,604,26,72,80,null,[670,46]],[12,590,270,80,40,null,[630,290]]]},/*end*/ group: 'off', label: 'Semi-submersible', title: 'Semi-submersible drilling unit', kicker: 'Chapter 3 · Ship’s types · Offshore units',
+{ id: 'semisub', /*views*/views: {"front":[[1,465,10,70,96,null,[520,60]],[2,330,106,340,40,null,[560,120]],[3,600,140,60,72,null,[630,176]],[4,334,212,72,30,null,[370,228]],[5,400,248,200,16,null,[500,256]],[6,396,156,70,96,null,[428,206]],[7,316,146,22,40,null,[304,170]],[8,644,88,22,18,null,[670,92]],[9,586,78,28,26,null,[600,70]],[10,548,84,24,18,null,[560,76]],[11,324,26,72,80,null,[330,46]],[12,590,270,80,40,null,[630,290]]],"rear":[[1,465,10,70,96,null,[520,60]],[2,330,106,340,40,null,[560,120]],[3,600,140,60,72,null,[630,176]],[4,334,212,72,30,null,[370,228]],[5,400,248,200,16,null,[500,256]],[6,396,156,70,96,null,[428,206]],[7,316,146,22,40,null,[304,170]],[8,644,88,22,18,null,[670,92]],[9,386,78,28,26,null,[400,70]],[10,428,84,24,18,null,[440,76]],[11,604,26,72,80,null,[670,46]],[12,590,270,80,40,null,[630,290]]]},/*end*/ group: 'off', label: 'Semi-submersible', title: 'Semi-submersible drilling unit', kicker: 'Offshore units',
   intro: 'A drilling unit that floats on pontoons deep below the surface, with only slim columns through the waterline. That gives it far calmer motion than a ship in harsh weather. Used in water depths from about 150 to 2,500 metres.',
   facts: [['Water depth', '150–2,500 m'], ['Anchored', 'up to 1,500 m']],
   list: ['Drilling derrick','Deck','Columns','Blisters','Cross brace','Diagonal brace','Anchor racks','Anchor winches (on corner edges)','Lifeboat station','M.O.B. boat','Deck cranes','Floater','Sponson (additional buoyancy)'],
@@ -2492,7 +2414,7 @@ const SHIPS = [
   [10,15,636,76,40,22,'A man-overboard boat for picking people out of the water.'],
   [11,9,138,14,112,90,'Cranes that lift pipe, equipment and supplies from supply vessels.'],
   [13,3,112,258,52,50,'An extra buoyancy box added to the floater, giving more buoyancy and allowing more deck load.']] },
-{ id: 'cranevessel', /*views*/views: {"front":[[2,336,84,88,46,null,[350,100]],[3,576,84,88,46,null,[650,100]],[4,590,50,60,34,null,[620,64]],[5,620,4,64,76,null,[668,30]],[8,450,84,100,46,null,[500,114]]],"rear":[[2,336,84,88,46,null,[350,100]],[3,576,84,88,46,null,[650,100]],[4,590,50,60,34,null,[620,64]],[5,620,4,64,76,null,[668,30]],[1,476,10,48,120,null,[520,50]]]},/*end*/ group: 'off', label: 'Crane vessel', title: 'Semi-submersible crane vessel', kicker: 'Chapter 3 · Ship’s types · Offshore units',
+{ id: 'cranevessel', /*views*/views: {"front":[[2,336,84,88,46,null,[350,100]],[3,576,84,88,46,null,[650,100]],[4,590,50,60,34,null,[620,64]],[5,620,4,64,76,null,[668,30]],[8,450,84,100,46,null,[500,114]]],"rear":[[2,336,84,88,46,null,[350,100]],[3,576,84,88,46,null,[650,100]],[4,590,50,60,34,null,[620,64]],[5,620,4,64,76,null,[668,30]],[1,476,10,48,120,null,[520,50]]]},/*end*/ group: 'off', label: 'Crane vessel', title: 'Semi-submersible crane vessel', kicker: 'Offshore units',
   intro: 'A dual-purpose semi-submersible crane vessel: its two heavy cranes install whole platform jackets and modules (and remove old platforms), and its J-lay tower lays pipelines.',
   facts: [['Max lift per crane', '7,000 t (2003)'], ['Modules', 'up to 12,000 t']],
   list: ['J-lay tower','3,000 tonnes crane','4,000 tonnes crane','Crane A-frame','Jib','Storage barge','Supply vessel / tugboat','Accommodation / helideck / lifeboat stations','Pipe storage rack'],
@@ -2506,7 +2428,7 @@ const SHIPS = [
   [5,9,860,4,76,46,'The long boom of the crane. Changing its angle (luffing) sets how far out the crane can reach.'],
   [6,3,552,180,196,60,'A barge moored alongside carrying the modules or pipe that the crane vessel installs.'],
   [7,3,880,166,116,80,'Brings supplies and helps move the barge and the crane vessel.']] },
-{ id: 'fpso', /*views*/views: {"front":[[3,390,120,220,76,null,[450,160]],[2,580,14,56,116,null,[630,40]],[1,466,148,68,180,null,[460,230]],[4,430,84,140,112,null,[570,128]]],"rear":[[3,390,120,220,76,null,[450,160]],[2,370,14,56,116,null,[370,40]],[4,430,84,140,30,null,[560,96]],[5,520,196,100,104,null,[580,254]]]},/*end*/ group: 'off', label: 'FPSO', title: 'FPSO with shuttle tanker', kicker: 'Chapter 3 · Ship’s types · Offshore units',
+{ id: 'fpso', /*views*/views: {"front":[[3,390,120,220,76,null,[450,160]],[2,580,14,56,116,null,[630,40]],[1,466,148,68,180,null,[460,230]],[4,430,84,140,112,null,[570,128]]],"rear":[[3,390,120,220,76,null,[450,160]],[2,370,14,56,116,null,[370,40]],[4,430,84,140,30,null,[560,96]],[5,520,196,100,104,null,[580,254]]]},/*end*/ group: 'off', label: 'FPSO', title: 'FPSO with shuttle tanker', kicker: 'Offshore units',
   intro: 'A Floating Production, Storage and Offloading vessel. It receives oil and gas from the wells, treats it on board, stores the oil in its tanks and pumps it over to a shuttle tanker for the trip to shore.',
   facts: [],
   list: ['Internal turret (riser connections of flowlines coming from the seabed)','Flare boom','Topsides','Accommodation / helideck / lifeboat stations','Offloading hose','Shuttle tanker'],
@@ -2517,7 +2439,7 @@ const SHIPS = [
   [4,7,578,58,108,84,'Crew quarters with the helideck on top and the lifeboat stations alongside.'],
   [5,3,700,156,100,44,'The hose through which the stored oil is pumped from the FPSO into the shuttle tanker.'],
   [6,3,790,112,200,146,'A tanker that carries the oil from the FPSO to a shore terminal where there is no pipeline.']] },
-{ id: 'pipelay', /*views*/views: {"front":[[2,386,106,88,88,null,[430,150]],[4,590,86,66,110,null,[650,126]],[5,410,70,180,126,null,[560,138]]],"rear":[[2,526,106,88,88,null,[570,150]],[4,350,86,66,110,null,[350,126]],[1,468,16,64,180,null,[526,60]]]},/*end*/ group: 'off', label: 'Pipelay vessel', title: 'Pipelaying vessel (reel-lay and J-lay)', kicker: 'Chapter 3 · Ship’s types · Offshore units',
+{ id: 'pipelay', /*views*/views: {"front":[[2,386,106,88,88,null,[430,150]],[4,590,86,66,110,null,[650,126]],[5,410,70,180,126,null,[560,138]]],"rear":[[2,526,106,88,88,null,[570,150]],[4,350,86,66,110,null,[350,126]],[1,468,16,64,180,null,[526,60]]]},/*end*/ group: 'off', label: 'Pipelay vessel', title: 'Pipelaying vessel (reel-lay and J-lay)', kicker: 'Offshore units',
   intro: 'A vessel that lays subsea pipelines. It can unwind pipe from huge reels (reel-lay) or weld pipe sections in its tower and lower them almost vertically (J-lay), which suits deep water.',
   facts: [['J-lay used', 'deeper than 1,000 m'], ['Pipe tensioners', '40–250 t']],
   list: ['J-lay tower / Reeling ramp','Storage reels for flexibles / rigid reeled pipe line','Piperack for rigid pipe sections','Board crane 400 ton capacity','Accommodation / helideck / lifeboat station'],
@@ -2527,7 +2449,7 @@ const SHIPS = [
   [3,3,464,118,232,32,'Racks for rigid pipe sections, which are welded together on board for J-lay.'],
   [4,9,700,24,130,70,'A 400-tonne crane for lifting pipe, reels and subsea equipment.'],
   [5,7,778,52,186,100,'Crew quarters with the helideck at the bow and the lifeboat stations alongside.']] },
-{ id: 'bulk', /*views*/views: {"front":[[6,440,86,120,110,null,[542,116]],[7,478,32,44,30,null,[474,48]],[1,438,166,124,14,null,[470,172]],[11,384,178,232,18,null,[588,188]],[12,474,260,52,52,null,[500,288]]],"rear":[[6,440,86,120,110,null,[542,116]],[7,478,32,44,30,null,[474,48]],[13,474,140,52,56,null,[530,160]],[9,468,242,64,62,null,[534,296]],[10,493,238,14,76,null,[500,318]]]},/*end*/ group: 'cargo', label: 'Bulk carrier', title: 'Bulk carrier', kicker: 'Chapter 3 · Ship’s types · Bulk carriers',
+{ id: 'bulk', /*views*/views: {"front":[[6,440,86,120,110,null,[542,116]],[7,478,32,44,30,null,[474,48]],[1,438,166,124,14,null,[470,172]],[11,384,178,232,18,null,[588,188]],[12,474,260,52,52,null,[500,288]]],"rear":[[6,440,86,120,110,null,[542,116]],[7,478,32,44,30,null,[474,48]],[13,474,140,52,56,null,[530,160]],[9,468,242,64,62,null,[534,296]],[10,493,238,14,76,null,[500,318]]]},/*end*/ group: 'cargo', label: 'Bulk carrier', title: 'Bulk carrier', kicker: 'Bulk carriers',
   intro: 'A ship for loose cargo poured straight into the holds: coal, ore, grain, fertiliser or cement. It is loaded by shooters or conveyor belts and discharged by grabs or suction pipes. Large ballast tanks give the empty ship enough draught to sail well.',
   facts: [['Handysize', '30,000 dwt, own cargo gear'], ['Panamax', '80,000 dwt, no cargo gear'], ['Capesize', '160,000 dwt, no cargo gear']],
   list: ['Hatch covers','Cargo hold','Upper (topside) ballast tank','Lower (hopper) ballast tank','Transverse bulkhead','Accommodation and bridge','Funnel','Engine room','Propeller','Rudder','Forecastle with anchor and mooring gear','Bulbous bow','Free-fall lifeboat','Double bottom ballast tank','Hatch coaming','Side frames','Duct keel'],
@@ -2549,7 +2471,7 @@ const SHIPS = [
   [15,8,516,24,10,18,'The raised steel rim around the hatch opening that the hatch cover rests on. It keeps green water on deck out of the hold.',[536,30]],
   [16,7,548,60,8,18,'Vertical stiffeners on the single side shell of the hold, with brackets at both ends. Grabs often hit them during discharge, so they are inspected closely.',[566,69]],
   [17,7,486,96,12,11,'A tunnel along the centreline of the double bottom that carries the ballast and bilge pipes, so they stay out of the cargo and can be inspected.',[506,102]]] },
-{ id: 'vlcc', /*views*/views: {"front":[[9,435,86,130,110,null,[460,112]],[6,554,104,82,92,null,[628,150]],[8,424,156,12,40,null,[430,148]],[15,376,178,248,18,null,[596,188]],[14,472,264,56,54,null,[500,292]]],"rear":[[9,435,86,130,110,null,[460,112]],[6,364,104,82,92,null,[372,150]],[11,466,246,68,66,null,[536,302]],[12,493,240,14,78,null,[500,320]]]},/*end*/ group: 'cargo', label: 'Crude oil tanker', title: 'Crude oil tanker (VLCC)', kicker: 'Chapter 3 · Ship’s types · Tankers',
+{ id: 'vlcc', /*views*/views: {"front":[[9,435,86,130,110,null,[460,112]],[6,554,104,82,92,null,[628,150]],[8,424,156,12,40,null,[430,148]],[15,376,178,248,18,null,[596,188]],[14,472,264,56,54,null,[500,292]]],"rear":[[9,435,86,130,110,null,[460,112]],[6,364,104,82,92,null,[372,150]],[11,466,246,68,66,null,[536,302]],[12,493,240,14,78,null,[500,320]]]},/*end*/ group: 'cargo', label: 'Crude oil tanker', title: 'Crude oil tanker (VLCC)', kicker: 'Tankers',
   intro: 'A very large tanker that carries crude oil from a loading port near an oil field to a refinery. Crude tankers have few, big tanks: usually about 15 cargo tanks plus two slop tanks. Loading or discharging takes some 24 to 36 hours.',
   facts: [['Length', '328 m'], ['Breadth', '57 m'], ['Draught', '20.20 m'], ['Deadweight', '291,613 t']],
   list: ['Cargo tanks','Slop tanks','Pump room','Deck pipelines','Manifold','Hose-handling crane','Catwalk','Vent mast (inert gas system)','Accommodation and bridge','Engine room','Propeller','Rudder','Double hull (ballast tanks)','Bulbous bow','Forecastle with anchor and mooring gear'],
@@ -2569,7 +2491,7 @@ const SHIPS = [
   [13,3,640,268,200,18,'A second skin of ballast tanks around the cargo tanks. If the outer hull is damaged in a collision or grounding, the oil stays inside. Tankers are now required to have one.'],
   [14,2,940,236,46,50,BULB],
   [15,10,860,124,90,64,'The raised deck at the bow with the windlass that hoists the anchors and the winches for the mooring lines.']] },
-{ id: 'lng', /*views*/views: {"front":[[2,404,80,192,116,null,[440,130]],[3,486,64,28,24,null,[526,76]],[6,430,52,140,26,null,[576,66]],[7,480,22,40,30,null,[474,36]],[13,390,178,220,18,null,[580,188]],[12,474,258,52,52,null,[500,286]]],"rear":[[2,404,80,192,116,null,[440,130]],[3,486,64,28,24,null,[526,76]],[6,430,52,140,50,null,[570,64]],[7,480,22,40,30,null,[474,36]],[9,468,242,64,62,null,[534,296]],[10,493,238,14,76,null,[500,318]]]},/*end*/ group: 'cargo', label: 'LNG carrier', title: 'LNG carrier (gas tanker)', kicker: 'Chapter 3 · Ship’s types · Tankers',
+{ id: 'lng', /*views*/views: {"front":[[2,404,80,192,116,null,[440,130]],[3,486,64,28,24,null,[526,76]],[6,430,52,140,26,null,[576,66]],[7,480,22,40,30,null,[474,36]],[13,390,178,220,18,null,[580,188]],[12,474,258,52,52,null,[500,286]]],"rear":[[2,404,80,192,116,null,[440,130]],[3,486,64,28,24,null,[526,76]],[6,430,52,140,50,null,[570,64]],[7,480,22,40,30,null,[474,36]],[9,468,242,64,62,null,[534,296]],[10,493,238,14,76,null,[500,318]]]},/*end*/ group: 'cargo', label: 'LNG carrier', title: 'LNG carrier (gas tanker)', kicker: 'Tankers',
   intro: 'A gas tanker that carries liquefied natural gas, cooled to about −161 °C so it stays liquid. The cargo sits in heavily insulated spherical tanks. Gas that boils off is often burned in the boilers of the ship’s steam turbine.',
   facts: [['LNG kept at', 'about −161 °C'], ['LPG (propane)', 'about −42 °C'], ['Propulsion', 'often a steam turbine']],
   list: ['Spherical cargo tanks','Tank covers','Tank domes','Manifold','Vent mast','Accommodation and bridge','Funnel','Engine room (steam turbine)','Propeller','Rudder','Double hull (ballast tanks)','Bulbous bow','Forecastle with anchor and mooring gear'],
@@ -2587,7 +2509,7 @@ const SHIPS = [
   [11,3,640,268,200,18,'Ballast tanks between the cargo tanks and the outer hull. They protect the tanks if the hull is damaged and give the ship weight when it sails empty.'],
   [12,2,940,230,46,50,BULB],
   [13,10,860,110,90,70,'The raised deck at the bow with the windlass that hoists the anchors and the winches for the mooring lines.']] },
-{ id: 'reefer', /*views*/views: {"front":[[7,445,100,110,96,null,[534,130]],[3,512,100,64,96,null,[630,150]],[4,448,150,104,22,null,[474,160]],[2,442,172,116,10,null,[530,178]],[12,396,178,208,18,null,[416,188]],[11,476,256,48,48,null,[500,282]]],"rear":[[7,445,100,110,96,null,[466,130]],[3,428,100,64,96,null,[370,150]],[9,470,242,60,58,null,[532,292]],[10,493,236,14,72,null,[500,312]]]},/*end*/ group: 'cargo', label: 'Reefer', title: 'Refrigerated ship (reefer)', kicker: 'Chapter 3 · Ship’s types · Refrigerated ships',
+{ id: 'reefer', /*views*/views: {"front":[[7,445,100,110,96,null,[534,130]],[3,512,100,64,96,null,[630,150]],[4,448,150,104,22,null,[474,160]],[2,442,172,116,10,null,[530,178]],[12,396,178,208,18,null,[416,188]],[11,476,256,48,48,null,[500,282]]],"rear":[[7,445,100,110,96,null,[466,130]],[3,428,100,64,96,null,[370,150]],[9,470,242,60,58,null,[532,292]],[10,493,236,14,72,null,[500,312]]]},/*end*/ group: 'cargo', label: 'Reefer', title: 'Refrigerated ship (reefer)', kicker: 'Refrigerated ships',
   intro: 'A fast ship with cooled holds for fruit, vegetables, meat and fish. Compared with a multi-purpose ship it has smaller hatches, more tweendecks and light cargo gear. Reefer containers on deck plug into the ship’s power supply.',
   facts: [['Cargo gear', 'about 40 t per crane'], ['Holds', 'cooled or frozen'], ['Service speed', 'high']],
   list: ['Refrigerated hold with tweendecks','Hatch covers','Deck cranes','Reefer containers','Refrigeration machinery room','Ventilation fans and air ducts','Accommodation and bridge','Engine room','Propeller','Rudder','Bulbous bow','Forecastle with anchor and mooring gear'],
@@ -2604,7 +2526,7 @@ const SHIPS = [
   [10,12,68,228,32,60,RUDDER],
   [11,2,940,228,46,50,BULB],
   [12,10,860,100,90,70,'The raised deck at the bow with the windlass that hoists the anchors and the winches for the mooring lines.']] },
-{ id: 'roro', /*views*/views: {"front":[[8,385,76,230,90,null,[440,114]],[7,465,44,70,30,null,[530,60]],[9,440,246,120,20,null,[550,256]],[12,474,264,52,52,null,[500,290]]],"rear":[[8,385,76,230,90,null,[440,114]],[7,465,44,70,30,null,[530,60]],[1,426,172,148,58,null,[540,200]],[5,386,124,40,44,null,[406,146]],[10,516,256,56,54,null,[564,306]],[11,450,248,12,68,null,[456,318]]]},/*end*/ group: 'cargo', label: 'Ro-ro carrier', title: 'Roll on / roll off carrier', kicker: 'Chapter 3 · Ship’s types · Roll on Roll off',
+{ id: 'roro', /*views*/views: {"front":[[8,385,76,230,90,null,[440,114]],[7,465,44,70,30,null,[530,60]],[9,440,246,120,20,null,[550,256]],[12,474,264,52,52,null,[500,290]]],"rear":[[8,385,76,230,90,null,[440,114]],[7,465,44,70,30,null,[530,60]],[1,426,172,148,58,null,[540,200]],[5,386,124,40,44,null,[406,146]],[10,516,256,56,54,null,[564,306]],[11,450,248,12,68,null,[456,318]]]},/*end*/ group: 'cargo', label: 'Ro-ro carrier', title: 'Roll on / roll off carrier', kicker: 'Roll on Roll off',
   intro: 'A ship that carries cargo on wheels: trucks, trailers, cars and even trains drive on and off over ramps. Its long, open vehicle decks make loading fast but mean the ship can quickly lose stability if water gets onto them.',
   facts: [['Cargo', 'trucks, trailers, cars, trains'], ['Capacity', 'measured in lane length']],
   list: ['Stern ramp','Vehicle deck','Hoistable car deck','Internal ramp','Weather deck with trailers','Anti-heeling tanks','Ventilation fans','Accommodation and bridge','Bow thruster','Propeller','Rudder','Bulbous bow'],
@@ -2621,7 +2543,7 @@ const SHIPS = [
   [10,12,118,248,28,48,PROP],
   [11,12,80,240,32,54,RUDDER],
   [12,2,936,236,46,50,BULB]] },
-{ id: 'heavylift', /*views*/views: {"front":[[6,410,106,180,90,null,[560,160]],[2,380,18,240,40,null,[391,40]],[8,436,246,128,20,null,[554,256]],[7,408,196,24,26,null,[420,216]]],"rear":[[6,425,106,150,50,null,[550,116]],[2,380,18,240,132,null,[430,100]],[4,372,156,30,40,null,[384,150]],[3,380,184,240,12,null,[560,190]],[9,524,246,52,48,null,[574,292]],[10,444,240,12,60,null,[450,306]]]},/*end*/ group: 'cargo', label: 'Heavy-lift ship', title: 'Semi-submersible heavy-lift ship', kicker: 'Chapter 3 · Ship’s types · Heavy-cargo ships',
+{ id: 'heavylift', /*views*/views: {"front":[[6,410,106,180,90,null,[560,160]],[2,380,18,240,40,null,[391,40]],[8,436,246,128,20,null,[554,256]],[7,408,196,24,26,null,[420,216]]],"rear":[[6,425,106,150,50,null,[550,116]],[2,380,18,240,132,null,[430,100]],[4,372,156,30,40,null,[384,150]],[3,380,184,240,12,null,[560,190]],[9,524,246,52,48,null,[574,292]],[10,444,240,12,60,null,[450,306]]]},/*end*/ group: 'cargo', label: 'Heavy-lift ship', title: 'Semi-submersible heavy-lift ship', kicker: 'Heavy-cargo ships',
   intro: 'A ship for extremely large and heavy objects such as drilling rigs, factory parts and floating units. It can sink its open deck below the water: the cargo is floated over it and the ship rises again to lift it out (float on / float off).',
   facts: [['Loading', 'float on / float off'], ['Cargo', 'rigs, modules, factory parts']],
   list: ['Open cargo deck','Cargo: jack-up drilling rig','Cribbing and sea fastening','Buoyancy casing','Ballast tanks','Accommodation and bridge','Anchor gear','Bow thruster','Propeller','Rudder'],
@@ -2636,7 +2558,7 @@ const SHIPS = [
   [8,12,896,245,30,30,BOWT,[950,308]],
   [9,12,82,246,28,50,PROP],
   [10,12,44,236,32,54,RUDDER]] },
-{ id: 'cattle', /*views*/views: {"front":[[6,445,62,110,30,null,[460,74]],[7,480,32,40,30,null,[526,46]],[1,400,124,200,72,null,[430,170]],[4,408,110,184,12,null,[470,116]],[3,548,68,24,54,null,[560,86]],[11,416,94,26,34,null,[429,132]],[12,476,258,48,48,null,[500,284]]],"rear":[[6,445,62,110,30,null,[460,74]],[7,480,32,40,30,null,[526,46]],[1,400,124,200,72,null,[430,170]],[4,408,110,184,12,null,[470,116]],[3,428,68,24,54,null,[440,100]],[11,416,94,26,34,null,[429,132]],[9,470,246,60,56,null,[532,296]],[10,493,238,14,74,null,[500,316]]]},/*end*/ group: 'cargo', label: 'Cattle ship', title: 'Cattle ship (livestock carrier)', kicker: 'Chapter 3 · Ship’s types · Cattle ships',
+{ id: 'cattle', /*views*/views: {"front":[[6,445,62,110,30,null,[460,74]],[7,480,32,40,30,null,[526,46]],[1,400,124,200,72,null,[430,170]],[4,408,110,184,12,null,[470,116]],[3,548,68,24,54,null,[560,86]],[11,416,94,26,34,null,[429,132]],[12,476,258,48,48,null,[500,284]]],"rear":[[6,445,62,110,30,null,[460,74]],[7,480,32,40,30,null,[526,46]],[1,400,124,200,72,null,[430,170]],[4,408,110,184,12,null,[470,116]],[3,428,68,24,54,null,[440,100]],[11,416,94,26,34,null,[429,132]],[9,470,246,60,56,null,[532,296]],[10,493,238,14,74,null,[500,316]]]},/*end*/ group: 'cargo', label: 'Cattle ship', title: 'Cattle ship (livestock carrier)', kicker: 'Cattle ships',
   intro: 'A ship that carries live animals, such as sheep from Australia to the Far East or cows from Northwest Europe to the Mediterranean. Its decks are set up as stables. It is built slender so it rolls and pitches gently and the animals do not break their legs.',
   facts: [['Air changes', 'at least 45 per hour'], ['Cargo', 'cows, sheep, goats, camels, horses']],
   list: ['Open livestock decks','Stables in the holds','Fodder silos','Ventilation fans','Manure conveyor','Accommodation and bridge','Funnel','Engine room','Propeller','Rudder','Lifeboats','Bulbous bow','Forecastle with anchor and mooring gear'],
@@ -2654,7 +2576,7 @@ const SHIPS = [
   [11,15,796,136,80,18,'The ship’s lifeboats, hanging in davits beside the accommodation.'],
   [12,2,940,232,46,50,BULB],
   [13,10,880,126,60,56,'The raised deck at the bow with the windlass that hoists the anchors and the winches for the mooring lines.']] },
-{ id: 'cruise', /*views*/views: {"front":[[1,388,78,224,70,null,[440,104]],[6,384,150,232,46,null,[560,172]],[5,470,24,60,32,null,[536,36]],[3,410,54,180,16,null,[430,62]],[2,356,140,32,36,null,[372,182]],[8,610,282,40,16,null,[640,302]],[4,376,58,248,16,null,[596,64]],[9,436,248,128,34,null,[552,264]],[12,416,202,24,26,null,[428,224]]],"rear":[[1,388,78,224,70,null,[440,104]],[6,384,150,232,46,null,[560,172]],[5,470,24,60,32,null,[536,36]],[3,410,54,180,16,null,[430,62]],[2,356,140,32,36,null,[372,182]],[8,610,282,40,16,null,[640,302]],[10,524,260,48,48,null,[570,304]],[11,446,252,12,64,null,[452,320]],[7,384,196,232,20,null,[590,206]]]},/*end*/ group: 'pass', label: 'Cruise ship', title: 'Cruise ship', kicker: 'Chapter 3 · Ship’s types · Cruise ships',
+{ id: 'cruise', /*views*/views: {"front":[[1,388,78,224,70,null,[440,104]],[6,384,150,232,46,null,[560,172]],[5,470,24,60,32,null,[536,36]],[3,410,54,180,16,null,[430,62]],[2,356,140,32,36,null,[372,182]],[8,610,282,40,16,null,[640,302]],[4,376,58,248,16,null,[596,64]],[9,436,248,128,34,null,[552,264]],[12,416,202,24,26,null,[428,224]]],"rear":[[1,388,78,224,70,null,[440,104]],[6,384,150,232,46,null,[560,172]],[5,470,24,60,32,null,[536,36]],[3,410,54,180,16,null,[430,62]],[2,356,140,32,36,null,[372,182]],[8,610,282,40,16,null,[640,302]],[10,524,260,48,48,null,[570,304]],[11,446,252,12,64,null,[452,320]],[7,384,196,232,20,null,[590,206]]]},/*end*/ group: 'pass', label: 'Cruise ship', title: 'Cruise ship', kicker: 'Cruise ships',
   intro: 'A floating holiday resort that makes luxurious trips to distant countries and ports. On board are swimming pools, cinemas, bars, casinos and theatres. Good air conditioning is standard, and stability fins keep the rolling very small.',
   facts: [['People on board', 'up to 4,000'], ['Crew', 'half to two-thirds of that'], ['Rolling', 'limited to 2°, at most 4°']],
   list: ['Passenger cabins with balconies','Lifeboats','Pool and lido deck','Bridge','Funnel','Public rooms (restaurants, theatre, casino)','Crew cabins','Stabilizer fins','Bow thruster','Propeller','Rudder','Anchor','Stern thruster'],
@@ -2672,7 +2594,7 @@ const SHIPS = [
   [11,12,68,240,32,56,RUDDER],
   [12,10,916,186,30,34,'The anchor, pulled into its hawse pipe in the bow while sailing.'],
   [13,12,170,250,28,28,'A propeller in a tunnel across the stern. With the bow thrusters it moves the ship sideways, so it can berth without tugs.',[226,316]]] },
-{ id: 'yacht', /*views*/views: {"front":[[1,495,30,10,180,null,[500,60]],[2,500,30,26,180,null,[520,150]],[3,460,30,40,196,null,[470,190]],[5,428,30,30,200,null,[448,120]],[6,460,218,80,14,null,[520,227]],[4,498,210,34,12,null,[544,206]],[8,484,278,32,48,null,[474,318]]],"rear":[[1,495,30,10,180,null,[500,60]],[2,500,30,26,180,null,[520,150]],[5,428,30,30,200,null,[448,120]],[6,460,218,80,14,null,[520,227]],[4,498,210,34,12,null,[544,206]],[8,484,278,32,48,null,[474,318]],[7,488,214,24,18,null,[478,206]],[9,495,270,10,40,null,[500,300]],[11,512,274,20,20,null,[534,290]]]},/*end*/ group: 'pass', label: 'Sailing yacht', title: 'Sailing yacht', kicker: 'Chapter 3 · Ship’s types · Yachts',
+{ id: 'yacht', /*views*/views: {"front":[[1,495,30,10,180,null,[500,60]],[2,500,30,26,180,null,[520,150]],[3,460,30,40,196,null,[470,190]],[5,428,30,30,200,null,[448,120]],[6,460,218,80,14,null,[520,227]],[4,498,210,34,12,null,[544,206]],[8,484,278,32,48,null,[474,318]]],"rear":[[1,495,30,10,180,null,[500,60]],[2,500,30,26,180,null,[520,150]],[5,428,30,30,200,null,[448,120]],[6,460,218,80,14,null,[520,227]],[4,498,210,34,12,null,[544,206]],[8,484,278,32,48,null,[474,318]],[7,488,214,24,18,null,[478,206]],[9,495,270,10,40,null,[500,300]],[11,512,274,20,20,null,[534,290]]]},/*end*/ group: 'pass', label: 'Sailing yacht', title: 'Sailing yacht', kicker: 'Yachts',
   intro: 'A seaworthy sailing yacht with an auxiliary motor, about 15 metres long. Yachts are built much like commercial ships, but with more attention to finish and appearance. Yachts of 25 metres and over are called mega-yachts.',
   facts: [['Length', '15 m'], ['Mega-yachts', '25 m and over'], ['Driven by', 'sails, plus an auxiliary motor']],
   list: ['Mast','Mainsail','Genoa (headsail)','Boom','Forestay and backstay','Deckhouse','Cockpit with steering wheel','Keel with ballast bulb','Rudder','Auxiliary engine','Propeller','Saloon and berths'],
@@ -2689,7 +2611,7 @@ const SHIPS = [
   [10,11,314,240,48,30,'A small diesel engine for sailing in and out of port and when there is no wind.'],
   [11,12,266,268,30,36,PROP,[269, 300]],
   [12,7,380,240,250,32,'The living space below deck, with the saloon table, galley and berths.']] },
-{ id: 'tug', /*views*/views: {"front":[[1,445,104,110,44,null,[470,124]],[6,422,94,22,18,null,[416,106]],[7,400,198,14,34,null,[407,216]],[8,534,282,36,36,null,[576,304]],[9,490,298,20,24,null,[478,316]],[11,514,104,14,26,null,[520,96]],[12,448,148,104,48,null,[530,172]]],"rear":[[1,445,104,110,44,null,[470,124]],[6,422,94,22,18,null,[416,106]],[7,400,198,14,34,null,[406,219]],[8,534,282,36,36,null,[576,304]],[9,490,298,20,24,null,[478,316]],[11,514,104,14,26,null,[520,96]],[2,466,164,68,28,null,[450,176]],[5,444,146,112,8,null,[566,150]],[3,496,196,16,50,null,[522,220]],[4,404,186,40,12,null,[419,189]]]},/*end*/ group: 'work', label: 'Tug', title: 'Seagoing escort tug', kicker: 'Chapter 3 · Ship’s types · Tugs',
+{ id: 'tug', /*views*/views: {"front":[[1,445,104,110,44,null,[470,124]],[6,422,94,22,18,null,[416,106]],[7,400,198,14,34,null,[407,216]],[8,534,282,36,36,null,[576,304]],[9,490,298,20,24,null,[478,316]],[11,514,104,14,26,null,[520,96]],[12,448,148,104,48,null,[530,172]]],"rear":[[1,445,104,110,44,null,[470,124]],[6,422,94,22,18,null,[416,106]],[7,400,198,14,34,null,[406,219]],[8,534,282,36,36,null,[576,304]],[9,490,298,20,24,null,[478,316]],[11,514,104,14,26,null,[520,96]],[2,466,164,68,28,null,[450,176]],[5,444,146,112,8,null,[566,150]],[3,496,196,16,50,null,[522,220]],[4,404,186,40,12,null,[419,189]]]},/*end*/ group: 'work', label: 'Tug', title: 'Seagoing escort tug', kicker: 'Tugs',
   intro: 'A small, powerful ship for towing and pushing other ships. Seagoing tugs tow wrecks, docks and drilling rigs, help with salvage and fight fires. Escort tugs stay close to large tankers in dangerous waters, ready to pull them clear.',
   facts: [['Bollard pull', 'towing force at zero speed'], ['Tasks', 'towing, salvage, fire fighting'], ['Escort tugs', 'often azimuthing thrusters']],
   list: ['Wheelhouse','Towing winch','Towline','Low aft deck','Towing staple','Fire-fighting monitors','Fenders','Azimuth thrusters','Escort skeg','Engine room','Exhaust uptakes','Crew accommodation'],
@@ -2706,7 +2628,7 @@ const SHIPS = [
   [10,11,320,226,220,56,'Two big diesel engines that drive the thrusters. The power installed sets the bollard pull.'],
   [11,11,470,90,42,96,'Pipes that carry the exhaust gases of the engines up and away.'],
   [12,7,520,132,200,52,'Cabins, mess and galley for the crew.']] },
-{ id: 'icebreaker', /*views*/views: {"front":[[3,415,78,170,26,null,[440,91]],[4,473,48,54,30,null,[532,62]],[12,425,104,150,72,null,[540,144]],[11,396,110,28,34,null,[409,150]],[2,388,212,224,18,null,[596,220]],[1,440,230,120,70,null,[500,276]]],"rear":[[3,415,78,170,26,null,[440,91]],[4,473,48,54,30,null,[532,62]],[12,425,104,150,72,null,[539,144]],[11,396,110,28,34,null,[410,150]],[2,388,212,224,18,null,[596,220]],[7,470,160,60,36,null,[500,186]],[5,450,116,120,24,null,[567,128]],[6,372,104,64,72,null,[379,140]],[9,518,248,48,46,null,[566,290]],[10,452,244,12,52,null,[458,306]]]},/*end*/ group: 'work', label: 'Icebreaker', title: 'Icebreaker', kicker: 'Chapter 3 · Ship’s types · Icebreakers',
+{ id: 'icebreaker', /*views*/views: {"front":[[3,415,78,170,26,null,[440,91]],[4,473,48,54,30,null,[532,62]],[12,425,104,150,72,null,[540,144]],[11,396,110,28,34,null,[409,150]],[2,388,212,224,18,null,[596,220]],[1,440,230,120,70,null,[500,276]]],"rear":[[3,415,78,170,26,null,[440,91]],[4,473,48,54,30,null,[532,62]],[12,425,104,150,72,null,[539,144]],[11,396,110,28,34,null,[410,150]],[2,388,212,224,18,null,[596,220]],[7,470,160,60,36,null,[500,186]],[5,450,116,120,24,null,[567,128]],[6,372,104,64,72,null,[379,140]],[9,518,248,48,46,null,[566,290]],[10,452,244,12,52,null,[458,306]]]},/*end*/ group: 'work', label: 'Icebreaker', title: 'Icebreaker', kicker: 'Icebreakers',
   intro: 'A ship that cuts a channel through ice at sea, in ports and on rivers. It sails its sloping bow onto the ice until the weight of the fore ship breaks it. Its hull is very strong and smooth, because floating ice tears off anything that sticks out.',
   facts: [['Breaks ice by', 'riding up onto it'], ['Key figures', 'engine power, bollard pull, mass'], ['Some', 'nuclear-powered']],
   list: ['Icebreaking bow','Ice belt','Bridge','Funnel','Helicopter deck','Deck crane','Towing notch','Engine room','Propeller','Rudder','Lifeboats','Accommodation'],
@@ -2723,7 +2645,7 @@ const SHIPS = [
   [10,12,76,244,34,48,RUDDER],
   [11,15,556,138,150,18,'Enclosed lifeboats beside the accommodation.'],
   [12,7,520,72,250,64,'Cabins, mess and galley for the crew.']] },
-{ id: 'dredger', /*views*/views: {"front":[[10,430,100,140,96,null,[460,130]],[4,590,144,28,52,null,[604,140]],[2,618,150,14,150,null,[638,230]],[3,610,296,28,20,null,[646,306]],[9,490,130,100,66,null,[560,150]]],"rear":[[10,430,100,140,96,null,[460,130]],[4,382,144,28,52,null,[396,140]],[2,368,150,14,150,null,[362,230]],[3,362,296,28,20,null,[354,306]],[1,420,168,160,28,null,[460,182]],[12,520,242,48,46,null,[564,286]],[13,450,236,12,60,null,[456,306]]]},/*end*/ group: 'work', label: 'Dredger', title: 'Trailing suction hopper dredger', kicker: 'Chapter 3 · Ship’s types · Dredgers',
+{ id: 'dredger', /*views*/views: {"front":[[10,430,100,140,96,null,[460,130]],[4,590,144,28,52,null,[604,140]],[2,618,150,14,150,null,[638,230]],[3,610,296,28,20,null,[646,306]],[9,490,130,100,66,null,[560,150]]],"rear":[[10,430,100,140,96,null,[460,130]],[4,382,144,28,52,null,[396,140]],[2,368,150,14,150,null,[362,230]],[3,362,296,28,20,null,[354,306]],[1,420,168,160,28,null,[460,182]],[12,520,242,48,46,null,[564,286]],[13,450,236,12,60,null,[456,306]]]},/*end*/ group: 'work', label: 'Dredger', title: 'Trailing suction hopper dredger', kicker: 'Dredgers',
   intro: 'A ship that sucks sand, gravel or mud from the sea floor into its own hold, called the hopper. It keeps channels and fairways deep and builds artificial islands. By 2003 these ships could dredge down to 155 metres.',
   facts: [['Length', '167 m'], ['Breadth', '31 m'], ['Carrying capacity', '30,000 t'], ['Largest hopper', '13,000 m³']],
   list: ['Hopper','Suction pipe','Drag head','Gantries','Swell compensator','Dredge pump','Overflow','Bottom doors','Bow coupling and rainbow nozzle','Accommodation and bridge','Engine room','Propeller','Rudder'],
@@ -2741,7 +2663,7 @@ const SHIPS = [
   [11,11,106,208,64,42,'The machinery space with the main engines, which drive the propellers and the dredge pumps.'],
   [12,12,104,252,26,42,PROP],
   [13,12,66,244,34,46,RUDDER]] },
-{ id: 'cableship', /*views*/views: {"front":[[8,425,84,150,112,null,[550,124]],[9,460,68,86,14,null,[470,64]],[11,526,284,36,32,null,[566,306]],[7,484,190,32,30,null,[526,204]],[10,446,238,108,18,null,[456,252]],[2,496,220,20,100,null,[520,260]]],"rear":[[8,425,84,150,112,null,[550,124]],[9,460,68,86,14,null,[470,64]],[11,438,284,36,32,null,[435,307]],[2,496,220,20,100,null,[520,260]],[5,458,106,84,90,null,[464,120]],[4,482,196,36,36,null,[476,226]],[6,450,174,34,22,null,[436,186]],[3,516,178,34,18,null,[556,186]],[12,432,250,48,46,null,[419,279]]]},/*end*/ group: 'work', label: 'Cable ship', title: 'Cable laying ship', kicker: 'Chapter 3 · Ship’s types · Cable laying ships',
+{ id: 'cableship', /*views*/views: {"front":[[8,425,84,150,112,null,[550,124]],[9,460,68,86,14,null,[470,64]],[11,526,284,36,32,null,[566,306]],[7,484,190,32,30,null,[526,204]],[10,446,238,108,18,null,[456,252]],[2,496,220,20,100,null,[520,260]]],"rear":[[8,425,84,150,112,null,[550,124]],[9,460,68,86,14,null,[470,64]],[11,438,284,36,32,null,[435,307]],[2,496,220,20,100,null,[520,260]],[5,458,106,84,90,null,[464,120]],[4,482,196,36,36,null,[476,226]],[6,450,174,34,22,null,[436,186]],[3,516,178,34,18,null,[556,186]],[12,432,250,48,46,null,[419,279]]]},/*end*/ group: 'work', label: 'Cable ship', title: 'Cable laying ship', kicker: 'Cable laying ships',
   intro: 'A ship that lays telephone, data and power cables on the sea floor and repairs broken ones. The cable must end up exactly where it is on the map, so the ship holds its position and track very precisely with several adjustable propellers.',
   facts: [['Position keeping', 'DP and DT (dynamic positioning and tracking)'], ['Cargo', 'new cables, old cables, repair equipment']],
   list: ['Cable tanks','Cable','Linear cable engine','Stern sheave','A-frame','Cable jointing room','Bow sheave','Accommodation and bridge','Position reference antennas','Bow thruster','Azimuth thruster','Propeller'],
@@ -2758,7 +2680,7 @@ const SHIPS = [
   [10,12,880,244,30,30,BOWT,[934,306]],
   [11,12,174,280,60,40,'A propeller that can turn all the way round. Together with the bow thrusters it holds the ship on position and track.',[290,326]],
   [12,12,116,246,28,52,PROP]] },
-{ id: 'frigate', /*views*/views: {"front":[[3,445,76,110,24,null,[460,88]],[4,478,20,44,56,null,[530,46]],[5,480,48,40,28,null,[486,60]],[8,526,60,16,16,null,[554,66]],[1,484,148,32,38,null,[524,150]],[2,470,158,60,20,null,[460,168]],[10,482,274,36,32,null,[500,290]]],"rear":[[3,445,76,110,24,null,[462,91]],[4,478,20,44,56,null,[530,46]],[5,480,48,40,28,null,[486,60]],[8,458,60,16,16,null,[444,63]],[6,450,128,100,58,null,[530,150]],[7,410,182,180,22,null,[430,196]],[11,510,256,40,40,null,[552,290]],[12,464,252,12,48,null,[470,310]]]},/*end*/ group: 'work', label: 'Frigate', title: 'Frigate', kicker: 'Chapter 3 · Ship’s types · Navy vessels',
+{ id: 'frigate', /*views*/views: {"front":[[3,445,76,110,24,null,[460,88]],[4,478,20,44,56,null,[530,46]],[5,480,48,40,28,null,[486,60]],[8,526,60,16,16,null,[554,66]],[1,484,148,32,38,null,[524,150]],[2,470,158,60,20,null,[460,168]],[10,482,274,36,32,null,[500,290]]],"rear":[[3,445,76,110,24,null,[462,91]],[4,478,20,44,56,null,[530,46]],[5,480,48,40,28,null,[486,60]],[8,458,60,16,16,null,[444,63]],[6,450,128,100,58,null,[530,150]],[7,410,182,180,22,null,[430,196]],[11,510,256,40,40,null,[552,290]],[12,464,252,12,48,null,[470,310]]]},/*end*/ group: 'work', label: 'Frigate', title: 'Frigate', kicker: 'Navy vessels',
   intro: 'A versatile warship for air defence, anti-submarine and surface warfare. It carries many sensors and weapon systems, controlled from the command room. Gas turbines in two engine rooms make it fast, and it is very manoeuvrable.',
   facts: [['Length', 'about 130 m'], ['Crew', 'about 150'], ['From 30 knots', 'stops within 1.5 ship lengths']],
   list: ['Main gun','Vertical missile launchers','Bridge','Main mast with radar','Funnel','Hangar','Helicopter deck','Close-in weapon system','Engine rooms (gas turbines)','Bow sonar','Propeller','Rudder'],
@@ -2775,7 +2697,7 @@ const SHIPS = [
   [10,3,910,250,50,34,'A sonar in a dome under the bow that listens for submarines.'],
   [11,12,112,246,28,52,PROP],
   [12,12,76,244,34,48,RUDDER]] },
-{ id: 'submarine', /*views*/views: {"front":[[1,488,64,24,98,null,[476,140]],[2,495,28,10,46,null,[482,40]],[3,505,46,8,28,null,[522,52]],[4,436,108,128,14,null,[564,104]],[8,464,184,72,72,null,[500,220]]],"rear":[[1,488,64,24,98,null,[476,140]],[2,495,28,10,46,null,[482,40]],[3,505,46,8,28,null,[522,52]],[4,436,108,128,14,null,[564,104]],[5,410,140,180,160,null,[580,208]],[6,470,190,60,60,null,[500,220]]]},/*end*/ group: 'work', label: 'Submarine', title: 'Diesel-electric submarine (SSK)', kicker: 'Chapter 3 · Ship’s types · Navy vessels',
+{ id: 'submarine', /*views*/views: {"front":[[1,488,64,24,98,null,[476,140]],[2,495,28,10,46,null,[482,40]],[3,505,46,8,28,null,[522,52]],[4,436,108,128,14,null,[564,104]],[8,464,184,72,72,null,[500,220]]],"rear":[[1,488,64,24,98,null,[476,140]],[2,495,28,10,46,null,[482,40]],[3,505,46,8,28,null,[522,52]],[4,436,108,128,14,null,[564,104]],[5,410,140,180,160,null,[580,208]],[6,470,190,60,60,null,[500,220]]]},/*end*/ group: 'work', label: 'Submarine', title: 'Diesel-electric submarine (SSK)', kicker: 'Navy vessels',
   intro: 'A small to medium submarine armed with torpedoes and missiles. It runs on electric motors fed by large batteries. To recharge them with its diesel generators, it must come up to periscope depth regularly and snorkel.',
   facts: [['Propulsion', 'batteries and diesel generators'], ['Recharging', 'snorkelling at periscope depth'], ['Nuclear subs (SSN)', '70–150 m long']],
   list: ['Sail (fin)','Periscope','Snorkel','Sail planes','Stern planes and rudder','Propeller','Torpedo room','Bow sonar and torpedo tubes','Batteries','Diesel generators','Electric propulsion motor','Control room','Crew accommodation'],
@@ -2793,7 +2715,7 @@ const SHIPS = [
   [11,13,158,194,64,34,'The electric motor that turns the propeller, almost silently.'],
   [12,3,504,186,124,30,'The room under the sail from where the submarine is steered, dived and fought.'],
   [13,7,648,174,128,62,'Bunks, mess and galley for the crew, packed into every free space.']] },
-{ id: 'cutterdredger', /*views*/views: {"front":[[12,425,144,150,52,null,[560,170]],[11,440,114,120,30,null,[460,128]],[1,476,278,48,44,null,[530,300]],[3,458,92,84,104,null,[478,170]],[4,476,232,48,22,null,[536,244]]],"rear":[[12,425,144,150,52,null,[560,170]],[11,440,114,120,30,null,[460,128]],[5,454,40,12,290,null,[440,60]],[6,534,70,12,260,null,[556,90]],[10,260,212,180,20,null,[300,206]]]},/*end*/ group: 'work', label: 'Cutter dredger', title: 'Cutter suction dredger', kicker: 'Chapter 3 · Ship’s types · Dredgers',
+{ id: 'cutterdredger', /*views*/views: {"front":[[12,425,144,150,52,null,[560,170]],[11,440,114,120,30,null,[460,128]],[1,476,278,48,44,null,[530,300]],[3,458,92,84,104,null,[478,170]],[4,476,232,48,22,null,[536,244]]],"rear":[[12,425,144,150,52,null,[560,170]],[11,440,114,120,30,null,[460,128]],[5,454,40,12,290,null,[440,60]],[6,534,70,12,260,null,[556,90]],[10,260,212,180,20,null,[300,206]]]},/*end*/ group: 'work', label: 'Cutter dredger', title: 'Cutter suction dredger', kicker: 'Dredgers',
   intro: 'A dredger for tough soils that cannot simply be sucked up. A rotating cutter on a long ladder rakes the seabed loose and a pump sucks it away through a floating pipeline. It holds itself in place on a spud pole and swings around it, cutting an arc. Cutter dredgers are used to make new ports and waterways.',
   facts: [['Used for', 'tough soils, new ports and waterways'], ['Moves by', 'swinging around a spud pole'], ['Discharge', 'floating pipeline or barges, never a hopper']],
   list: ['Cutter head','Cutter ladder','Ladder gantry and hoist wire','Ladder pump','Working spud','Auxiliary spud','Spud carrier','Inboard dredge pump','Engine room','Floating discharge pipeline','Control cabin','Accommodation','Swing winches'],
@@ -2811,7 +2733,7 @@ const SHIPS = [
   [11,3,598,96,116,40,'A cabin with big windows facing the cutter, from where the dredge master controls ladder, swing and pumps.'],
   [12,7,428,138,154,54,'Cabins, mess and galley for the crew, who work in shifts around the clock.'],
   [13,3,734,160,74,32,'Winches that pull on wires to anchors on both sides, swinging the dredger around its spud.']] },
-{ id: 'carrier', /*views*/views: {"front":[[1,350,92,340,16,null,[430,100]],[5,368,44,44,52,null,[390,74]],[6,380,4,20,40,null,[412,18]],[7,626,110,48,32,null,[650,132]],[8,420,120,160,50,null,[540,146]],[10,331,106,18,18,null,[340,130]]],"rear":[[1,310,92,340,16,null,[430,100]],[5,588,44,44,52,null,[610,74]],[6,600,4,20,40,null,[632,18]],[7,326,110,48,32,null,[350,132]],[8,420,120,160,50,null,[540,146]],[10,651,106,18,18,null,[660,130]],[12,504,262,76,42,null,[584,296]],[13,452,250,12,46,null,[458,312]]]},/*end*/ group: 'work', label: 'Aircraft carrier', title: 'Aircraft carrier (CTOL)', kicker: 'Chapter 3 · Ship’s types · Navy vessels',
+{ id: 'carrier', /*views*/views: {"front":[[1,350,92,340,16,null,[430,100]],[5,368,44,44,52,null,[390,74]],[6,380,4,20,40,null,[412,18]],[7,626,110,48,32,null,[650,132]],[8,420,120,160,50,null,[540,146]],[10,331,106,18,18,null,[340,130]]],"rear":[[1,310,92,340,16,null,[430,100]],[5,588,44,44,52,null,[610,74]],[6,600,4,20,40,null,[632,18]],[7,326,110,48,32,null,[350,132]],[8,420,120,160,50,null,[540,146]],[10,651,106,18,18,null,[660,130]],[12,504,262,76,42,null,[584,296]],[13,452,250,12,46,null,[458,312]]]},/*end*/ group: 'work', label: 'Aircraft carrier', title: 'Aircraft carrier (CTOL)', kicker: 'Navy vessels',
   intro: 'A medium-size to large warship from which aircraft and helicopters take off and land. Conventional (CTOL) carriers launch their jets with steam catapults and stop landing aircraft with arresting wires on an angled deck. Smaller STOVL carriers use a ski-jump instead.',
   facts: [['CTOL carriers', 'steam catapults, angled deck, arresting wires'], ['STOVL carriers', 'smaller, with a ski-jump']],
   list: ['Flight deck','Catapult','Jet blast deflector','Arresting wires','Island with bridge','Radar mast','Aircraft elevator','Hangar deck','Propulsion machinery (steam)','Close-in weapon system','Landing aircraft','Propellers','Rudder'],
@@ -2830,7 +2752,7 @@ const SHIPS = [
   [12,12,120,242,70,56,'Large propellers driven by the steam turbines.'],
   [13,12,80,244,34,48,RUDDER]] }
 /*more*/,
-{ id: 'pctc', /*views*/views: {"front":[[8,440,36,120,24,null,[460,46]],[12,386,66,228,16,null,[600,74]],[14,440,252,120,20,null,[550,262]],[13,474,266,52,52,null,[500,292]]],"rear":[[8,440,36,120,24,null,[520,48]],[12,386,66,228,16,null,[600,74]],[3,380,140,44,90,null,[402,186]],[9,444,36,32,24,null,[460,30]],[10,540,20,40,40,null,[560,14]],[2,468,250,64,64,null,[534,304]],[1,493,246,14,72,null,[500,322]]]},/*end*/ group: 'cargo', label: "Car carrier", title: "Pure car and truck carrier (PCTC)", kicker: "Beyond the book · Ro-ro ships · Car carriers",
+{ id: 'pctc', /*views*/views: {"front":[[8,440,36,120,24,null,[460,46]],[12,386,66,228,16,null,[600,74]],[14,440,252,120,20,null,[550,262]],[13,474,266,52,52,null,[500,292]]],"rear":[[8,440,36,120,24,null,[520,48]],[12,386,66,228,16,null,[600,74]],[3,380,140,44,90,null,[402,186]],[9,444,36,32,24,null,[460,30]],[10,540,20,40,40,null,[560,14]],[2,468,250,64,64,null,[534,304]],[1,493,246,14,72,null,[500,322]]]},/*end*/ group: 'cargo', label: "Car carrier", title: "Pure car and truck carrier (PCTC)", kicker: "Car carriers",
   intro: "A floating multi-storey car park. Up to 13 decks hold several thousand cars, driven on and off over a big stern ramp and a side ramp. The slab-sided hull is tall and light, so wind is a big issue when manoeuvring.",
   facts: [["Capacity", "up to about 8,000 cars"], ["Decks", "up to 13, some of them hoistable"], ["Loading", "stern quarter ramp and side ramp"]],
   list: ["Rudder", "Propeller", "Stern quarter ramp", "Side ramp", "Car decks", "Hoistable deck", "Internal ramp", "Wheelhouse", "Funnel", "Free-fall lifeboat", "Engine room", "Ventilation louvres", "Bulbous bow", "Bow thruster"],
@@ -2849,7 +2771,7 @@ const SHIPS = [
   [12,7,196,64,614,16,"Big fans change the air on the car decks many times an hour, to clear exhaust fumes when cars are driven on and off."],
   [13,2,940,250,50,44,BULB],
   [14,12,888,250,24,24,BOWT]] },
-{ id: 'lpg', /*views*/views: {"front":[[10,445,84,110,50,null,[544,119]],[3,424,114,152,72,null,[460,150]],[4,530,94,20,22,null,[540,87]],[8,564,66,12,50,null,[584,74]],[14,476,256,48,48,null,[500,282]]],"rear":[[10,445,84,110,50,null,[544,118]],[3,400,114,50,72,null,[414,150]],[8,424,66,12,50,null,[416,74]],[12,476,140,48,56,null,[530,158]],[2,470,244,60,56,null,[532,292]],[1,493,236,14,72,null,[500,312]]]},/*end*/ group: 'cargo', label: "LPG carrier", title: "Liquefied petroleum gas carrier", kicker: "Beyond the book · Tankers · Gas carriers",
+{ id: 'lpg', /*views*/views: {"front":[[10,445,84,110,50,null,[544,119]],[3,424,114,152,72,null,[460,150]],[4,530,94,20,22,null,[540,87]],[8,564,66,12,50,null,[584,74]],[14,476,256,48,48,null,[500,282]]],"rear":[[10,445,84,110,50,null,[544,118]],[3,400,114,50,72,null,[414,150]],[8,424,66,12,50,null,[416,74]],[12,476,140,48,56,null,[530,158]],[2,470,244,60,56,null,[532,292]],[1,493,236,14,72,null,[500,312]]]},/*end*/ group: 'cargo', label: "LPG carrier", title: "Liquefied petroleum gas carrier", kicker: "Gas carriers",
   intro: "A gas tanker for propane and butane. Small LPG carriers keep the gas liquid under pressure in round steel tanks; larger ones cool it to about −45 °C. A reliquefaction plant on deck turns boil-off gas back into liquid.",
   facts: [["Cargo", "propane, butane, ammonia"], ["Kept liquid by", "pressure (small ships) or cooling to −45 °C"], ["Tanks", "independent, not part of the hull"]],
   list: ["Rudder", "Propeller", "Pressure tank", "Tank dome", "Compressor house", "Pipe rack", "Manifold", "Vent mast", "Hose crane", "Accommodation", "Engine room", "Free-fall lifeboat", "Double bottom ballast tank", "Bulbous bow"],
@@ -2868,7 +2790,7 @@ const SHIPS = [
   [12,15,54,114,50,36,"An enclosed lifeboat on a ramp at the stern, launched by letting it slide and drop into the sea."],
   [13,7,280,266,560,20,"Seawater ballast under the cargo tanks keeps the ship deep enough when it sails empty."],
   [14,2,940,246,50,44,BULB]] },
-{ id: 'fastcat', /*views*/views: {"front":[[2,570,210,60,56,null,[624,240]],[5,378,136,244,30,null,[440,151]],[7,430,94,140,26,null,[456,107]],[8,482,56,36,40,null,[478,70]],[10,582,104,18,18,null,[590,96]],[11,384,262,32,20,null,[400,290]]],"rear":[[2,570,210,60,56,null,[624,240]],[5,378,136,244,30,null,[440,151]],[7,430,94,140,26,null,[456,107]],[8,482,56,36,40,null,[478,70]],[10,582,104,18,18,null,[590,96]],[1,384,224,32,30,null,[400,238]],[12,576,252,48,10,null,[600,270]],[9,484,198,32,16,null,[500,224]]]},/*end*/ group: 'pass', label: "Fast ferry", title: "High-speed catamaran ferry", kicker: "Beyond the book · Passenger ships · Fast ferries",
+{ id: 'fastcat', /*views*/views: {"front":[[2,570,210,60,56,null,[624,240]],[5,378,136,244,30,null,[440,151]],[7,430,94,140,26,null,[456,107]],[8,482,56,36,40,null,[478,70]],[10,582,104,18,18,null,[590,96]],[11,384,262,32,20,null,[400,290]]],"rear":[[2,570,210,60,56,null,[624,240]],[5,378,136,244,30,null,[440,151]],[7,430,94,140,26,null,[456,107]],[8,482,56,36,40,null,[478,70]],[10,582,104,18,18,null,[590,96]],[1,384,224,32,30,null,[400,238]],[12,576,252,48,10,null,[600,270]],[9,484,198,32,16,null,[500,224]]]},/*end*/ group: 'pass', label: "Fast ferry", title: "High-speed catamaran ferry", kicker: "Fast ferries",
   intro: "A light aluminium ferry on two slender hulls that cruises at 35 to 40 knots. Waterjets instead of propellers push it, and a ride-control system with foils and interceptors damps the motion in waves.",
   facts: [["Speed", "35 to 40 knots"], ["Hull", "two slender aluminium hulls joined by a bridging deck"], ["Propulsion", "high-speed diesels driving waterjets"]],
   list: ["Waterjets", "Demi-hull", "Engine room", "Gearbox", "Passenger saloon", "Upper deck lounge", "Wheelhouse", "Radar mast", "Marine evacuation system", "Life rafts", "Ride control foil", "Interceptors"],
@@ -2885,7 +2807,7 @@ const SHIPS = [
   [10,15,216,104,60,18,"Inflatable life rafts in canisters that float free and open if the ship sinks."],
   [11,12,842,260,36,22,"A T-shaped foil under each bow. It moves up and down automatically to damp the pitching in waves."],
   [12,12,62,250,22,10,"Thin plates that slide down at the stern to trim the ship and steady it at speed.",[76, 262]]] },
-{ id: 'research', /*views*/views: {"front":[[15,430,82,140,28,null,[456,96]],[16,460,46,80,32,null,[530,52]],[14,440,110,120,66,null,[540,140]],[5,358,104,68,72,null,[362,118]],[6,348,280,28,32,null,[336,296]],[11,486,288,28,30,null,[500,304]],[17,450,226,100,20,null,[540,236]]],"rear":[[15,430,82,140,28,null,[540,96]],[16,460,46,80,32,null,[530,52]],[14,440,110,120,66,null,[540,140]],[5,576,104,68,72,null,[638,118]],[6,624,280,28,32,null,[664,296]],[11,486,288,28,30,null,[500,304]],[3,428,56,144,120,null,[436,80]],[4,484,244,34,20,null,[530,253]],[2,474,238,52,50,null,[528,285]]]},/*end*/ group: 'work', label: "Research vessel", title: "Oceanographic research vessel", kicker: "Beyond the book · Other ships · Research vessels",
+{ id: 'research', /*views*/views: {"front":[[15,430,82,140,28,null,[456,96]],[16,460,46,80,32,null,[530,52]],[14,440,110,120,66,null,[540,140]],[5,358,104,68,72,null,[362,118]],[6,348,280,28,32,null,[336,296]],[11,486,288,28,30,null,[500,304]],[17,450,226,100,20,null,[540,236]]],"rear":[[15,430,82,140,28,null,[540,96]],[16,460,46,80,32,null,[530,52]],[14,440,110,120,66,null,[540,140]],[5,576,104,68,72,null,[638,118]],[6,624,280,28,32,null,[664,296]],[11,486,288,28,30,null,[500,304]],[3,428,56,144,120,null,[436,80]],[4,484,244,34,20,null,[530,253]],[2,474,238,52,50,null,[528,285]]]},/*end*/ group: 'work', label: "Research vessel", title: "Oceanographic research vessel", kicker: "Research vessels",
   intro: "A floating laboratory for scientists who study the sea, the seabed and the weather. It carries winches and gantries to lower instruments deep into the water, sonars to map the seabed, and labs where samples are examined at once.",
   facts: [["Work", "water sampling, seabed mapping, fisheries research"], ["Propulsion", "quiet diesel-electric"], ["Crew", "sailors plus up to about 30 scientists"]],
   list: ["Rudder", "Propeller", "Stern A-frame", "Towed sonar", "Side gantry", "CTD rosette", "Winch room", "Wet lab", "Dry lab", "Moon pool", "Drop keel", "Multibeam echosounder", "Engine room", "Accommodation", "Bridge", "Weather mast", "Bow thruster"],
@@ -2907,7 +2829,7 @@ const SHIPS = [
   [15,13,668,60,158,36,"Besides the usual controls it has a dynamic positioning system to hold the ship still over a sampling spot."],
   [16,13,732,8,56,30,"A mast with wind, temperature and humidity sensors, plus radar and antennas."],
   [17,12,898,224,24,24,BOWT]] },
-{ id: 'wtiv', /*views*/views: {"front":[[1,632,4,36,110,null,[650,60]],[2,322,266,56,26,null,[350,300]],[3,620,116,60,34,null,[650,133]],[8,420,70,160,80,null,[550,110]],[9,405,30,190,22,null,[586,34]],[11,440,230,120,20,null,[550,240]]],"rear":[[1,632,4,36,110,null,[650,60]],[2,322,266,56,26,null,[350,300]],[3,620,116,60,34,null,[650,133]],[4,314,10,300,106,null,[440,50]],[6,408,56,26,94,null,[421,80]],[5,500,108,64,42,null,[530,104]],[7,378,118,30,32,null,[393,134]],[10,424,266,152,34,null,[560,306]]]},/*end*/ group: 'off', label: "Wind turbine installer", title: "Wind turbine installation vessel", kicker: "Beyond the book · Offshore · Offshore wind",
+{ id: 'wtiv', /*views*/views: {"front":[[1,632,4,36,110,null,[650,60]],[2,322,266,56,26,null,[350,300]],[3,620,116,60,34,null,[650,133]],[8,420,70,160,80,null,[550,110]],[9,405,30,190,22,null,[586,34]],[11,440,230,120,20,null,[550,240]]],"rear":[[1,632,4,36,110,null,[650,60]],[2,322,266,56,26,null,[350,300]],[3,620,116,60,34,null,[650,133]],[4,314,10,300,106,null,[440,50]],[6,408,56,26,94,null,[421,80]],[5,500,108,64,42,null,[530,104]],[7,378,118,30,32,null,[393,134]],[10,424,266,152,34,null,[560,306]]]},/*end*/ group: 'off', label: "Wind turbine installer", title: "Wind turbine installation vessel", kicker: "Offshore wind",
   intro: "A self-propelled jack-up ship that builds offshore wind farms. It sails to the site with towers, nacelles and blades on deck, lowers its four legs to the seabed and lifts itself clear of the waves. Then its giant crane sets the parts on the foundation.",
   facts: [["Legs", "four, up to about 100 m long"], ["Crane", "wrapped around one leg, lifts over 1,000 t"], ["Carries", "parts for several turbines per trip"]],
   list: ["Jack-up leg", "Spud can", "Jacking system", "Leg-encircling crane", "Blades in rack", "Tower sections", "Nacelles", "Accommodation", "Helideck", "Azimuth thrusters", "Bow thruster", "Engine room"],
@@ -2924,7 +2846,7 @@ const SHIPS = [
   [10,12,160,268,120,24,"Propellers that turn all the way round, for sailing and for holding position before the legs go down."],
   [11,12,918,228,24,24,BOWT],
   [12,11,200,180,170,70,"Diesel generators supply the power for the thrusters, the jacking system and the crane."]] },
-{ id: 'pilotboat', /*views*/views: {"front":[[6,436,118,128,58,null,[460,141]],[8,478,70,44,14,null,[530,76]],[7,532,96,16,14,null,[552,100]],[3,400,166,20,26,null,[392,180]],[4,420,140,160,26,null,[570,150]],[5,444,104,112,14,null,[450,111]]],"rear":[[6,436,118,128,58,null,[460,140]],[8,478,70,44,14,null,[530,76]],[7,452,96,16,14,null,[448,100]],[3,400,166,20,26,null,[392,180]],[5,444,104,112,14,null,[550,112]],[11,450,194,100,36,null,[540,214]],[10,460,186,80,20,null,[500,196]],[1,512,244,28,28,null,[540,274]],[2,470,238,8,34,null,[474,284]]]},/*end*/ group: 'small', label: "Pilot boat", title: "Pilot boat", kicker: "Beyond the book · Small craft · Pilot boats",
+{ id: 'pilotboat', /*views*/views: {"front":[[6,436,118,128,58,null,[460,141]],[8,478,70,44,14,null,[530,76]],[7,532,96,16,14,null,[552,100]],[3,400,166,20,26,null,[392,180]],[4,420,140,160,26,null,[570,150]],[5,444,104,112,14,null,[450,111]]],"rear":[[6,436,118,128,58,null,[460,140]],[8,478,70,44,14,null,[530,76]],[7,452,96,16,14,null,[448,100]],[3,400,166,20,26,null,[392,180]],[5,444,104,112,14,null,[550,112]],[11,450,194,100,36,null,[540,214]],[10,460,186,80,20,null,[500,196]],[1,512,244,28,28,null,[540,274]],[2,470,238,8,34,null,[474,284]]]},/*end*/ group: 'small', label: "Pilot boat", title: "Pilot boat", kicker: "Pilot boats",
   intro: "A fast, very seaworthy boat that brings the pilot out to a ship and takes another one home. It runs alongside the moving ship, and the pilot climbs over from the foredeck onto the pilot ladder.",
   facts: [["Length", "about 15 to 25 m"], ["Speed", "about 25 knots"], ["Works in", "any weather, day and night"]],
   list: ["Propeller", "Rudder", "Fender collar", "Boarding platform", "Handrails", "Wheelhouse", "Searchlight", "Radar", "Twin engines", "PILOT marking", "Recovery platform"],
@@ -2940,7 +2862,7 @@ const SHIPS = [
   [9,11,170,186,250,54,"Two powerful diesels, so the boat can keep up with ships at full speed and still has power if one fails."],
   [10,6,460,128,130,36,"Pilot boats must show the word PILOT in big letters, and at night a white light over a red one."],
   [11,15,64,192,36,44,"A platform and ladder at the stern to pull someone out of the water if they fall in."]] },
-{ id: 'sarboat', /*views*/views: {"front":[[3,442,100,116,80,null,[540,160]],[6,464,82,72,20,null,[544,90]],[8,482,50,36,14,null,[528,58]],[9,494,32,12,14,null,[482,38]],[7,468,70,16,14,null,[460,72]],[11,408,174,18,22,null,[400,186]]],"rear":[[3,442,100,116,80,null,[540,160]],[6,464,82,72,20,null,[470,92]],[8,482,50,36,14,null,[506,58]],[9,494,32,12,14,null,[482,38]],[7,516,70,16,14,null,[528,80]],[11,408,174,18,22,null,[400,186]],[1,456,220,88,26,null,[454,254]],[10,492,160,16,20,null,[500,172]]]},/*end*/ group: 'small', label: "Rescue lifeboat", title: "All-weather search and rescue lifeboat", kicker: "Beyond the book · Small craft · Rescue boats",
+{ id: 'sarboat', /*views*/views: {"front":[[3,442,100,116,80,null,[540,160]],[6,464,82,72,20,null,[544,90]],[8,482,50,36,14,null,[528,58]],[9,494,32,12,14,null,[482,38]],[7,468,70,16,14,null,[460,72]],[11,408,174,18,22,null,[400,186]]],"rear":[[3,442,100,116,80,null,[540,160]],[6,464,82,72,20,null,[470,92]],[8,482,50,36,14,null,[506,58]],[9,494,32,12,14,null,[482,38]],[7,516,70,16,14,null,[528,80]],[11,408,174,18,22,null,[400,186]],[1,456,220,88,26,null,[454,254]],[10,492,160,16,20,null,[500,172]]]},/*end*/ group: 'small', label: "Rescue lifeboat", title: "All-weather search and rescue lifeboat", kicker: "Rescue boats",
   intro: "A rescue boat that goes out when everyone else comes in. It is built to survive breaking seas: if it capsizes, it rights itself in seconds. Volunteer crews launch it day and night to help ships, yachts and people in the water.",
   facts: [["Self-righting", "comes upright again after capsizing"], ["Speed", "about 25 knots"], ["Crew", "about 6, often volunteers"]],
   list: ["Waterjets", "Twin engines", "Self-righting wheelhouse", "Survivors’ cabin", "Recovery deck", "Flying bridge", "Searchlight", "Radar and antennas", "Blue flashing light", "Towing post", "Fender"],
@@ -2956,7 +2878,7 @@ const SHIPS = [
   [9,6,550,20,20,16,"Shows that the lifeboat is on a rescue mission.",[559, 28]],
   [10,10,168,158,26,22,"A strong post on the aft deck to tow a disabled boat to port."],
   [11,7,700,172,180,16,"A heavy rubbing band along the hull for going alongside other boats in a swell."]] },
-{ id: 'motoryacht', /*views*/views: {"front":[[3,440,66,120,32,null,[454,84]],[5,434,128,132,34,null,[550,146]],[8,470,34,60,36,null,[472,44]],[6,538,192,36,14,null,[558,213]],[13,424,204,20,42,null,[416,226]],[9,460,218,80,16,null,[528,227]],[12,490,180,20,26,null,[482,192]]],"rear":[[3,440,66,120,32,null,[454,84]],[4,430,124,140,52,null,[550,168]],[8,470,34,60,36,null,[472,44]],[6,538,192,36,14,null,[556,214]],[11,408,230,184,10,null,[424,222]],[10,456,198,88,30,null,[500,214]],[1,510,252,28,22,null,[540,272]],[2,472,248,8,26,null,[476,288]]]},/*end*/ group: 'small', label: "Motor yacht", title: "Motor yacht with flybridge", kicker: "Beyond the book · Small craft · Yachts",
+{ id: 'motoryacht', /*views*/views: {"front":[[3,440,66,120,32,null,[454,84]],[5,434,128,132,34,null,[550,146]],[8,470,34,60,36,null,[472,44]],[6,538,192,36,14,null,[558,213]],[13,424,204,20,42,null,[416,226]],[9,460,218,80,16,null,[528,227]],[12,490,180,20,26,null,[482,192]]],"rear":[[3,440,66,120,32,null,[454,84]],[4,430,124,140,52,null,[550,168]],[8,470,34,60,36,null,[472,44]],[6,538,192,36,14,null,[556,214]],[11,408,230,184,10,null,[424,222]],[10,456,198,88,30,null,[500,214]],[1,510,252,28,22,null,[540,272]],[2,472,248,8,26,null,[476,288]]]},/*end*/ group: 'small', label: "Motor yacht", title: "Motor yacht with flybridge", kicker: "Yachts",
   intro: "A private motor yacht for cruising in comfort. Big windows, a saloon and cabins make it a floating holiday home. A planing or semi-planing hull lets it run fast when the owner is in a hurry.",
   facts: [["Length", "about 15 to 40 m"], ["Speed", "20 to 30 knots"], ["Hull", "GRP or aluminium, semi-planing"]],
   list: ["Propeller", "Rudder", "Flybridge", "Main saloon", "Lower helm", "Owner’s cabin", "Engine room", "Radar arch", "Bow thruster", "Tender garage", "Swim platform", "Anchor", "Spray rails", "Sun deck"],
@@ -2975,7 +2897,7 @@ const SHIPS = [
   [12,10,900,168,24,32,"The anchor in its bow roller, lowered by an electric windlass."],
   [13,2,620,196,300,36,"Narrow strips along the bow that throw the spray sideways, keeping the boat drier and helping it plane."],
   [14,3,716,152,100,20,"Cushions on the foredeck for sunbathing."]] },
-{ id: 'fireboat', /*views*/views: {"front":[[11,440,104,120,28,null,[540,118]],[1,424,14,48,90,null,[460,56]],[7,435,126,130,8,null,[570,130]],[2,524,150,26,28,null,[530,186]]],"rear":[[11,440,104,120,28,null,[540,118]],[1,504,14,48,90,null,[540,56]],[7,435,126,130,8,null,[570,130]],[9,480,244,40,34,null,[524,270]],[10,496,244,8,32,null,[500,290]]]},/*end*/ group: 'small', label: "Fireboat", title: "Harbour fireboat", kicker: "Beyond the book · Small craft · Fireboats",
+{ id: 'fireboat', /*views*/views: {"front":[[11,440,104,120,28,null,[540,118]],[1,424,14,48,90,null,[460,56]],[7,435,126,130,8,null,[570,130]],[2,524,150,26,28,null,[530,186]]],"rear":[[11,440,104,120,28,null,[540,118]],[1,504,14,48,90,null,[540,56]],[7,435,126,130,8,null,[570,130]],[9,480,244,40,34,null,[524,270]],[10,496,244,8,32,null,[500,290]]]},/*end*/ group: 'small', label: "Fireboat", title: "Harbour fireboat", kicker: "Fireboats",
   intro: "A floating fire engine for ports and rivers. Its engines drive big pumps that suck up seawater and shoot it through monitors high over a burning ship or quay. A water curtain protects the boat itself from the heat.",
   facts: [["Pumps", "several thousand m³ of water an hour"], ["Throw", "over 100 m from the tower monitor"], ["Water supply", "unlimited: it pumps the sea"]],
   list: ["Tower monitor", "Bow monitor", "Fire pump", "Engines", "Sea chest", "Foam tank", "Water curtain", "Hydrants", "Propeller", "Rudder", "Wheelhouse", "Searchlight"],
@@ -2992,7 +2914,7 @@ const SHIPS = [
   [10,12,102,224,28,42,RUDDER],
   [11,13,456,74,208,36,"The control position, where the master steers and also controls the monitors and pumps."],
   [12,13,630,64,22,18,"A strong light for working at night, often in thick smoke."]] },
-{ id: 'pushboat', /*views*/views: {"front":[[11,380,196,240,66,null,[420,226]],[12,382,146,236,50,null,[560,172]],[3,440,36,120,38,null,[460,56]],[4,492,74,16,70,null,[478,110]],[5,496,4,34,32,null,[540,12]]],"rear":[[3,440,36,120,38,null,[460,56]],[4,492,74,16,76,null,[478,110]],[5,496,4,34,32,null,[540,12]],[10,430,150,140,50,null,[550,186]],[11,380,196,40,40,null,[400,216]],[12,380,166,40,30,null,[400,180]],[8,444,240,112,24,null,[566,252]],[7,508,244,54,28,null,[544,282]],[6,440,244,52,28,null,[456,282]]]},/*end*/ group: 'small', label: "Push boat", title: "Inland push boat with barge", kicker: "Beyond the book · Small craft · Inland shipping",
+{ id: 'pushboat', /*views*/views: {"front":[[11,380,196,240,66,null,[420,226]],[12,382,146,236,50,null,[560,172]],[3,440,36,120,38,null,[460,56]],[4,492,74,16,70,null,[478,110]],[5,496,4,34,32,null,[540,12]]],"rear":[[3,440,36,120,38,null,[460,56]],[4,492,74,16,76,null,[478,110]],[5,496,4,34,32,null,[540,12]],[10,430,150,140,50,null,[550,186]],[11,380,196,40,40,null,[400,216]],[12,380,166,40,30,null,[400,180]],[8,444,240,112,24,null,[566,252]],[7,508,244,54,28,null,[544,282]],[6,440,244,52,28,null,[456,282]]]},/*end*/ group: 'small', label: "Push boat", title: "Inland push boat with barge", kicker: "Inland shipping",
   intro: "A river tug that pushes instead of pulls. One push boat can move a convoy of up to six barges with coal, ore or containers along the big rivers. The barges are lashed tightly to its square bow, so the whole convoy steers like one ship.",
   facts: [["Pushes", "up to six barges, over 10,000 t"], ["Draught", "shallow, for rivers"], ["Steering", "steering rudders plus flanking rudders"]],
   list: ["Push knees", "Coupling winches", "Lifting wheelhouse", "Lifting column", "Radar", "Flanking rudders", "Steering rudders", "Propellers in tunnels", "Engines", "Accommodation", "Barge", "Cargo of coal"],
@@ -3014,8 +2936,9 @@ const FACES = [['side', 'Side'], ['front', 'Front'], ['rear', 'Rear']];
 SHIPS.forEach((sh) => { if (!sh.views) return; Object.keys(sh.views).forEach((k) => { sh.views[k] = sh.views[k].map(([n, x, y, w, h, ex, dot]) => {
   const side = sh.spots.find((z) => z[0] === n); return [n, side ? side[1] : (ex ? ex.ch : 1), x, y, w, h, (ex && ex.p) || (side ? side[6] : ''), dot]; }); }); });
 function sub(no, i){ return no + '.' + (i + 1); }
+const KICK = { capricorn: 'General cargo ships', container: 'Container ships', ferry: 'Ro-ro passenger ferries', tanker: 'Tankers', ahts: 'Offshore supply', fishing: 'Fishing vessels' };
 class Component extends DCLogic {
-  constructor(p){ super(p); this.state = { view: 'ship', ch: 0, ship: 0, part: 12, hover: null, numbers: true, query: '', face: 'side',
+  constructor(p){ super(p); this.state = { view: 'ship', ship: 0, part: 12, hover: null, numbers: true, query: '', face: 'side',
     quiz: null, qScope: 'all', qMode: 'mix', qNo: 0, score: 0, total: 0, streak: 0, best: 0 };
     window.__skInst = this;
     if (!window.__skSwipe) {
@@ -3076,7 +2999,6 @@ class Component extends DCLogic {
     const streak = ok ? s.streak + 1 : 0;
     this.setState({ quiz: Object.assign({}, q, { answer: n }), score: s.score + (ok ? 1 : 0), total: s.total + 1, streak, best: Math.max(s.best, streak) });
   }
-  go(ch){ this.setState({ view: 'chapters', ch, query: '' }); }
   spot(si, n){ this.setState({ view: 'ship', ship: si, part: n, hover: null, query: '' }); }
   renderVals() {
     const s = this.state;
@@ -3101,34 +3023,14 @@ class Component extends DCLogic {
       const roomRight = 1000 - (hp.x + hp.w), right = hp.x > roomRight;
       const sx = right ? 'max(0px, calc(' + pc(hp.x, 1000) + ' - var(--tipw) - 18px))' : 'calc(' + pc(hp.x + hp.w, 1000) + ' + 2px)';
       const sy = 'max(0px, calc(' + pc(hp.y + hp.h / 2, 340) + ' - 48px))';
-      tip = { n: hp.n, name: hp.name, purpose: hp.purpose, ch: hp.ch, chTitle: CH[hp.ch - 1][1],
+      tip = { n: hp.n, name: hp.name, purpose: hp.purpose, ch: hp.ch,
         sx: 'flex:0 1 ' + sx + ';min-width:0', sy: 'flex:0 1 ' + sy + ';min-height:0',
         style: 'flex:none;box-sizing:border-box;width:min(var(--tipw),100%);max-height:100%;overflow:hidden;background:#0B2233;color:#F3F0E8;border-radius:10px;box-shadow:0 8px 24px rgba(11,34,51,.35);display:flex;flex-direction:column' };
     }
-    const chapters = CH.map(([num, title, page], i) => {
-      const on = s.view === 'chapters' && !q && s.ch === i;
-      return { num, title, page, pick: () => this.go(i),
-        navStyle: 'display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px;border:0;border-radius:8px;text-align:left;' + (on ? 'background:#0B2233;color:#F3F0E8;' : 'background:transparent;color:#0B2233;') };
-    });
-    const c = CH[s.ch];
-    const next = CH[s.ch + 1];
-    const chParts = [];
-    SHIPS.forEach((sh, si) => sh.spots.forEach(([n, chn]) => { if (chn === c[0]) chParts.push({ name: sh.list[n - 1], ship: sh.label, pick: () => this.spot(si, n) }); }));
-    const ch = { num: c[0], title: c[1], pages: next ? 'pp. ' + c[2] + '–' + (next[2] - 1) : 'from p. ' + c[2],
-      sectionCount: c[3].length, subCount: c[3].reduce((a, x) => a + (x[1] ? x[1].length : 1), 0),
-      parts: chParts.slice(0, 12), hasParts: chParts.length > 0,
-      sections: c[3].map(([t, subs], j) => ({ no: j + 1, title: t, hasSubs: !!subs, subs: (subs || []).map((u, k) => ({ no: sub(j + 1, k), t: u })) })) };
     const sp = parts.find((p) => p.n === s.part) || parts[0];
-    const part = { n: sp.n, name: sp.name, purpose: sp.purpose, ch: sp.ch, chTitle: CH[sp.ch - 1][1], open: () => this.go(sp.ch - 1) };
+    const part = { n: sp.n, name: sp.name, purpose: sp.purpose };
     const results = [];
     if (q) {
-      CH.forEach(([num, title, page, secs], i) => {
-        if (title.toLowerCase().includes(q)) results.push({ label: title, where: 'Chapter ' + num + ' · p. ' + page, pick: () => this.go(i) });
-        secs.forEach(([t, subs], j) => {
-          if (t.toLowerCase().includes(q)) results.push({ label: t, where: 'Chapter ' + num + ' · ' + title + ' · section ' + (j + 1), pick: () => this.go(i) });
-          (subs || []).forEach((u, k) => { if (u.toLowerCase().includes(q)) results.push({ label: u, where: 'Chapter ' + num + ' · ' + t + ' · ' + sub(j + 1, k), pick: () => this.go(i) }); });
-        });
-      });
       SHIPS.forEach((sh, si) => sh.spots.forEach(([n, chn, x, y, w, h, purpose]) => {
         const name = sh.list[n - 1];
         if (name.toLowerCase().includes(q) || purpose.toLowerCase().includes(q)) results.push({ label: name, where: 'Part ' + n + ' on the ' + sh.title, pick: () => this.spot(si, n) });
@@ -3180,7 +3082,7 @@ class Component extends DCLogic {
     const is = {};
     SHIPS.forEach((sh, i) => { is[sh.id] = i === s.ship && face === 'side'; if (sh.views) { is[sh.id + 'F'] = i === s.ship && face === 'front'; is[sh.id + 'R'] = i === s.ship && face === 'rear'; } });
     return {
-      tabs: [tab('ship', 'Ship anatomy'), tab('quiz', 'Quiz'), tab('chapters', 'Chapters')],
+      tabs: [tab('ship', 'Ship anatomy'), tab('quiz', 'Quiz')],
       quiz, isQuiz, isExplore,
       ...((list) => ({ shipsA: list.filter((x) => !x.group), shipsB: list.filter((x) => x.group === 'off'), shipsC: list.filter((x) => x.group === 'cargo'), shipsD: list.filter((x) => x.group === 'pass'), shipsE: list.filter((x) => x.group === 'work'), shipsF: list.filter((x) => x.group === 'small') }))((isQuiz ? [{ label: 'Everything', all: true }] : []).concat(SHIPS.map((sh, i) => ({ label: sh.label, i, group: sh.group }))).map((it) => {
         const on = isQuiz ? (it.all ? s.qScope === 'all' : s.qScope === 'ship' && s.ship === it.i) : it.i === s.ship;
@@ -3195,22 +3097,19 @@ class Component extends DCLogic {
       prevFace: () => this.turn(-1), nextFace: () => this.turn(1),
       swipeHint: S.views && isExplore ? 'Swipe sideways to see the whole drawing. Swipe on at either end to turn the ship.' : 'Swipe sideways to see the whole drawing.',
       ship: { title: S.title, intro: S.intro, count: SP.length,
-        kicker: isQuiz ? 'Quiz · ' + (s.qScope === 'all' ? 'all vessels' : 'this one only') : (S.kicker || 'Chapter 1 · Shipwise') + ' · ' + (face === 'side' ? '' : FACES.find((f) => f[0] === face)[1] + ' view · ') + SP.length + ' parts to explore',
+        kicker: isQuiz ? 'Quiz · ' + (s.qScope === 'all' ? 'all vessels' : 'this one only') : (S.kicker || KICK[S.id] || 'Ships') + ' · ' + (face === 'side' ? '' : FACES.find((f) => f[0] === face)[1] + ' view · ') + SP.length + ' parts to explore',
         hint: isQuiz ? (Q && Q.type === 'find' ? 'Click the part on the drawing.' : 'Look at the highlighted part and pick its name.') : 'Hover over any part to see its name and what it does. Click it to pin it below.', facts: S.facts.map(([k, v]) => ({ k, v })), hasFacts: S.facts.length > 0,
-        list: S.list.map((name, i) => ({ n: i + 1, name })), listCount: S.list.length, listTitle: S.group && S.group !== 'off' ? 'Parts on this drawing' : 'The book’s full parts list' },
-      chapters, ch, parts, part, tip, hasTip: !!tip,
+        list: S.list.map((name, i) => ({ n: i + 1, name })), listCount: S.list.length, listTitle: S.group && S.group !== 'off' ? 'Parts on this drawing' : 'Full parts list' },
+      parts, part, tip, hasTip: !!tip,
       leave: () => this.setState({ hover: null }),
       toggleNumbers: () => this.setState({ numbers: !s.numbers }),
       numbersLabel: s.numbers ? 'Hide numbers' : 'Show numbers',
       numbersOn: s.numbers ? 'true' : 'false',
-      showSide: !q && s.view === 'chapters',
       query: s.query,
       onQuery: (e) => this.setState({ query: e.target.value }),
       clearQuery: () => this.setState({ query: '' }),
       results, resultCount: results.length,
-      showSearch: !!q, showChapter: !q && s.view === 'chapters', showShip: !q && (isExplore || isQuiz),
-      prevCh: () => this.go((s.ch + CH.length - 1) % CH.length),
-      nextCh: () => this.go((s.ch + 1) % CH.length)
+      showSearch: !!q, showShip: !q && (isExplore || isQuiz)
     };
   }
 }
