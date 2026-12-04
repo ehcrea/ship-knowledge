@@ -10,6 +10,7 @@ iumml1	This vessel
 1cf15s3	Length overall of this ship.
 1fpxt5y	Typical length overall for this type of vessel. The drawings are not to scale.
 jsxwnz	Ship Knowledge — Interactive Guide
+1omqhoh	{i} of {n}
 z566ko	Part {n} on the {ship}
 mbtrw5	Glossary
 cjza8h	Correct
@@ -45,6 +46,20 @@ r2rtwi	Find the part
 oervz8	Rear view
 1scrs9d	39 ships and boats drawn from the side, front and rear. Tap any part to see what it is and what it does, then test yourself in the quiz.
 1v0ci4i	39 ships and boats drawn from the side, front and rear. Hover over any part to see what it is and what it does, then test yourself in the quiz.
+1kpdcfp	Length
+1j0itop	Search
+1m6nthw	Quiz
+qz90lz	Explore ships
+1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
+w176br	Name parts, find them on the drawing, recognise ships from their outline, and tell the bow from the stern.
+1unt64g	Everything
+1xbykv7	Choose a ship
+9le630	Hide the ship list
+1my67ih	Ship list
+13g48mx	Vessel details
+1l0xxoj	Close
+1f6ps99	Previous part
+wa6i6l	Next part
 1i847u7	Interactive guide
 1wdrmeb	Ship Knowledge
 16binjc	Search all parts
@@ -56,7 +71,6 @@ d8bual	Answer options
 s36fud	Size comparison
 1keh1vx	Sections
 q5w460	View
-1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
 1yn5uv8	Ships
 t5o7r8	Cargo ships
 1drt8fk	Passenger ships
@@ -75,12 +89,10 @@ e9bumu	Drawings are simplified schematics, not to scale.
 1kj5h4z	Turn the ship the other way
 16us7mj	Language
 ig9vv2	Ship anatomy
-1m6nthw	Quiz
 pckhfd	See it on the {ship}
 1k72qkl	See it on the {ship} ({view})
 foo2qb	Link copied
 867cs4	Copy link to this part
-1unt64g	Everything
 1y7mixd	Swipe sideways to see the whole drawing. Swipe on at either end to turn the ship.
 tnxce2	Swipe sideways to see the whole drawing.
 1rawewg	Mystery vessel
@@ -95,9 +107,9 @@ j8ttib	Click the part on the drawing.
 39yxox	Look at the highlighted part and pick its name.
 1ccwot9	Tap any part to see its name and what it does.
 19rxguv	Hover over any part to see its name and what it does. Click it to pin it below.
-13wndei	{title} · {n} items
 za6jxo	Parts on this drawing
 1jeawsu	Full parts list
+13wndei	{title} · {n} items
 1gq1ozj	Hide numbers
 1jn8gki	Show numbers
 1mucpah	FRONT VIEW
@@ -707,7 +719,6 @@ hja8uq	Duct keel
 19y0yc3	Crude oil tanker
 10i8vhm	Crude oil tanker (VLCC)
 rlnkdd	A very large tanker that carries crude oil from a loading port near an oil field to a refinery. Crude tankers have few, big tanks: usually about 15 cargo tanks plus two slop tanks. Loading or discharging takes some 24 to 36 hours.
-1kpdcfp	Length
 nhum7	328 m
 yixol2	57 m
 1rx4ovm	20.20 m
