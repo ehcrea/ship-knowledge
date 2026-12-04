@@ -27,7 +27,13 @@ page = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ship Knowledge — Interactive Encyclopedia</title>
-<meta name="description" content="Interactive guide to ships and offshore units: hover over parts, explore the chapters and test yourself with a quiz.">
+<meta name="description" content="Interactive guide to cargo ships, offshore units and more: hover over parts, explore the chapters and test yourself with a quiz.">
+<meta name="theme-color" content="#0B2233">
+<link rel="icon" href="icons/favicon.ico" sizes="48x48">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Ship Knowledge">
 {helmet}
 <script src="dc-runtime.js"></script>
 </head>
