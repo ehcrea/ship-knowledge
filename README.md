@@ -25,7 +25,7 @@ An interactive guide to ships, boats and offshore units.
 
   A question you miss comes back two questions later, marked "Second try", until you get it right; the score card shows how many are waiting. Easy mode gives two answers to choose from instead of four. The score keeps your streak and best streak. Quiz one vessel or all of them.
 - **Search:** across all part names and descriptions, and the glossary.
-- **About:** what the site is, the author (E. Tozlu · ehcrea.com), links to ehcrea.studio on Instagram and Facebook, the other tools at tools.ehcrea.com, the source on GitHub, and a disclaimer.
+- **About:** what the site is, the author (E. Tozlu · ehcrea.com), links to ehcrea.studio on Instagram and Facebook, the other tools at tools.ehcrea.com, the license and the source on GitHub, and a disclaimer.
 - **Languages:** English, Turkish, Dutch and German, switched with the EN / TR / NL / DE buttons at the top. The choice is remembered; `?lang=tr` in the address opens a language directly. The words in the drawings and the flags on the ships follow the language.
 - **Links:** the address follows what you look at, so any ship, view and part can be shared. Examples:
   - `#ferry/12`: the ferry, side view, part 12.
@@ -82,3 +82,7 @@ It reports how many texts each language has and which are missing, and copies th
 ## Notes
 
 The ship drawings are simplified schematics drawn for this project, not to scale. The "what it does" descriptions are written in plain language for this project. The Turkish, Dutch and German translations use standard maritime terms but have not yet been reviewed by a native-speaking mariner; corrections are welcome in the `.tsv` files.
+
+## License
+
+[MIT](LICENSE) © 2026 E. Tozlu ([ehcrea](https://ehcrea.com)).
