@@ -12,6 +12,7 @@ body{margin:0;background:#F3F0E8}
 a{color:#B8441A}a:hover{color:#7E2C10}
 button{font:inherit;cursor:pointer}
 button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offset:2px}
+.swipe-hint{display:none}@media (max-width:740px){.swipe-hint{display:flex}}
 @keyframes qpulse{0%,100%{box-shadow:0 0 0 0 rgba(224,123,42,.8)}50%{box-shadow:0 0 0 12px rgba(224,123,42,0)}}
 </style>
 <script src="dc-runtime.js"></script>
@@ -144,8 +145,9 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 <button onClick="{{toggleNumbers}}" aria-pressed="{{numbersOn}}" style="min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #0B2233; background: transparent; color: #0B2233; font-weight: 600">{{numbersLabel}}</button>
 </sc-if>
 </div>
-<div style="overflow-x: auto; background: #DCE6EA; border-radius: 14px">
-<div style="position: relative; width: 100%; min-width: 760px; aspect-ratio: 1000 / 340">
+<p class="swipe-hint" style="margin: 0; align-items: center; gap: 8px; font-size: 13px; color: #4A5A66"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M3 12h18"></path></svg>Swipe sideways to see the whole drawing.</p>
+<div data-ship-scroller="" style="overflow-x: auto; background: #DCE6EA; border-radius: 14px">
+<div style="position: relative; width: 100%; min-width: 680px; aspect-ratio: 1000 / 340">
 <sc-if value="{{is.capricorn}}" hint-placeholder-val="{{ true }}">
 <svg viewBox="0 0 1000 340" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0">
 <defs>
@@ -729,7 +731,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #B8441A;outline-offse
 </sc-if>
 </sc-if>
 <sc-if value="{{quiz.showTarget}}" hint-placeholder-val="{{ false }}">
-<div aria-hidden="true" style="{{quiz.targetStyle}}"></div>
+<div aria-hidden="true" data-quiz-target="" style="{{quiz.targetStyle}}"></div>
 </sc-if>
 <sc-if value="{{quiz.isFind}}" hint-placeholder-val="{{ false }}">
 <sc-for list="{{quiz.spots}}" as="z" hint-placeholder-count="20">
@@ -988,7 +990,7 @@ const SHIPS = [
   [13,13,556,66,158,36,'Has the navigation equipment and the control panels for the main engine, net drum and fish winch.'],
   [12,7,556,110,158,52,'Where the crew eats and rests between hauls.'],
   [30,7,718,122,190,36,'The raised deck at the bow, which keeps the vessel drier in a head sea.'],
-  [26,6,800,184,92,30,'Every fishing vessel shows its name and fishery registration number (port letters and number) on the bow, so it can be identified at sea.'],
+  [26,6,800,184,92,30,'Every fishing vessel shows its name and fishery registration number (port letters and number) on the bow, so it can be identified at sea.','edge'],
   [25,12,826,216,28,28,BOWT],
   [1,12,54,232,34,68,RUDDER],
   [2,12,88,240,34,58,'A nozzle (duct) around the propeller that gives extra pull at low speed, ideal for towing nets.']] },
@@ -1045,8 +1047,8 @@ const SHIPS = [
   [1,3,188,0,56,132,'A tall tower in which pipe sections are welded together and lowered almost vertically to the seabed, used in deep water.'],
   [8,7,262,76,140,58,'Crew quarters with the helideck on top and the lifeboat stations alongside.'],
   [9,3,416,108,148,26,'Racks holding the pipe sections for the J-lay tower.'],
-  [2,9,606,90,88,46,'One of the two main cranes. Working together they lift complete platform modules into place.'],
-  [3,9,756,82,104,52,'The larger of the two main cranes.'],
+  [2,9,606,90,88,46,'One of the two main cranes. Working together they lift complete platform modules into place.','edge'],
+  [3,9,756,82,104,52,'The larger of the two main cranes.','edge'],
   [4,9,770,46,80,38,'A frame on top of the crane house that carries the wires holding up the jib.'],
   [5,9,860,4,76,46,'The long boom of the crane. Changing its angle (luffing) sets how far out the crane can reach.'],
   [6,3,516,214,308,42,'A barge moored alongside carrying the modules or pipe that the crane vessel installs.'],
@@ -1077,6 +1079,14 @@ function sub(no, i){ return no + '.' + (i + 1); }
 class Component extends DCLogic {
   constructor(p){ super(p); this.state = { view: 'ship', ch: 0, ship: 0, part: 12, hover: null, numbers: true, query: '',
     quiz: null, qScope: 'all', qMode: 'mix', qNo: 0, score: 0, total: 0, streak: 0, best: 0 }; }
+  componentDidUpdate(prevProps, prevState){
+    if (!prevState || prevState.quiz === this.state.quiz) return;
+    const t = document.querySelector('[data-quiz-target]'), sc = document.querySelector('[data-ship-scroller]');
+    if (!t || !sc || sc.scrollWidth <= sc.clientWidth) return;
+    const tr = t.getBoundingClientRect(), sr = sc.getBoundingClientRect();
+    const offset = tr.width >= sr.width - 24 ? 12 : (sr.width - tr.width) / 2;
+    sc.scrollLeft = sc.scrollLeft + tr.left - sr.left - offset;
+  }
   newQ(over){
     const st = Object.assign({}, this.state, over);
     const pool = st.qScope === 'all' ? SHIPS.map((x, i) => i) : [st.ship];
@@ -1106,13 +1116,13 @@ class Component extends DCLogic {
     const q = s.query.trim().toLowerCase();
     const pc = (v, of) => (v / of * 100).toFixed(2) + '%';
     const S = SHIPS[s.ship];
-    const parts = S.spots.map(([n, ch, x, y, w, h, purpose]) => {
+    const parts = S.spots.map(([n, ch, x, y, w, h, purpose, dotAt]) => {
       const on = s.part === n, hot = s.hover === n;
       const lit = on || hot;
       return { n, ch, name: S.list[n - 1], purpose, x, y, w, h, on: on ? 'true' : 'false',
         pick: () => this.setState({ part: n }), enter: () => this.setState({ hover: n }),
         style: 'position:absolute;left:' + pc(x, 1000) + ';top:' + pc(y, 340) + ';width:' + pc(w, 1000) + ';height:' + pc(h, 340) + ';padding:0;border-radius:6px;' + (lit ? 'border:2px solid #E07B2A;background:rgba(224,123,42,.28);z-index:3;' : 'border:2px solid transparent;background:transparent;'),
-        dot: 'position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)' + (hot ? ' scale(1.25)' : '') + ';width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;border:2px solid #F3F0E8;box-shadow:0 1px 3px rgba(0,0,0,.35);pointer-events:none;' + (lit ? 'background:#E07B2A;color:#0B2233;' : (s.numbers ? 'background:#0B2233;color:#F3F0E8;' : 'opacity:0;')) };
+        dot: 'position:absolute;' + (dotAt === 'edge' ? 'left:0;top:0;transform:translate(-45%,-45%)' : 'left:50%;top:50%;transform:translate(-50%,-50%)') + (hot ? ' scale(1.25)' : '') + ';width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;border:2px solid #F3F0E8;box-shadow:0 1px 3px rgba(0,0,0,.35);pointer-events:none;' + (lit ? 'background:#E07B2A;color:#0B2233;' : (s.numbers ? 'background:#0B2233;color:#F3F0E8;' : 'opacity:0;')) };
     });
     const hp = parts.find((p) => p.n === s.hover);
     let tip = null;

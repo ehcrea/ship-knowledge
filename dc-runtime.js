@@ -131,6 +131,7 @@
   function DCLogic(props) { this.props = props || {}; this.state = {}; }
   DCLogic.prototype.setState = function (patch) {
     var p = typeof patch === 'function' ? patch(this.state, this.props) : patch;
+    if (!this.__prevState) this.__prevState = this.state;
     this.state = Object.assign({}, this.state, p);
     if (this.__schedule) this.__schedule();
   };
@@ -141,7 +142,10 @@
     var inst = new Component(props || {}), queued = false;
     function render() {
       queued = false;
+      var prev = inst.__prevState;
+      inst.__prevState = null;
       patchChildren(root, buildChildren(template, inst.renderVals()));
+      if (prev && inst.componentDidUpdate) inst.componentDidUpdate(inst.props, prev);
     }
     inst.__schedule = function () { if (!queued) { queued = true; requestAnimationFrame(render); } };
     render();
