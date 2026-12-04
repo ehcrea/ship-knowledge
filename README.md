@@ -23,7 +23,7 @@ An interactive guide to ships, boats and offshore units.
   - "Which ship?": name the vessel from its silhouette.
   - "Front or rear?": say which end of the ship you are looking at.
 
-  Easy mode gives two answers to choose from instead of four. The score keeps your streak and best streak. Quiz one vessel or all of them.
+  A question you miss comes back two questions later, marked "Second try", until you get it right; the score card shows how many are waiting. Easy mode gives two answers to choose from instead of four. The score keeps your streak and best streak. Quiz one vessel or all of them.
 - **Search:** across all part names and descriptions, and the glossary.
 - **Languages:** English, Turkish, Dutch and German, switched with the EN / TR / NL / DE buttons at the top. The choice is remembered; `?lang=tr` in the address opens a language directly. The words in the drawings and the flags on the ships follow the language.
 - **Links:** the address follows what you look at, so any ship, view and part can be shared. Examples:
