@@ -64,6 +64,15 @@ wfqhs6	The righting lever
 30t43j	Weight down through G and buoyancy up through B now act along two different lines. Together they turn the ship back upright. The distance between the two lines is the righting lever, GZ. The height of M above G, the metacentric height GM, shows how strongly the ship comes back.
 2xsslg	G too high
 1cy0rc4	Heavy weights stacked high, such as deck cargo or ice on the superstructure, raise G. Once G is above M, the same two forces turn the ship further over instead of back, and she can capsize. Loose liquid sloshing in half-full tanks has a similar effect. That is why heavy cargo goes low, and the officers check the stability before sailing.
+166m0x	How a jack-up rig works
+mwjrqx	Towed to the site
+ugub4w	A jack-up drilling rig has no engines to sail far. Tugs tow it to the drilling site like a barge, with its legs raised high above the floating hull.
+ng1s8w	Legs down to the seabed
+160jcvl	At the site, the jacking units on deck drive each leg down with a rack and pinion, until the spud cans at their feet stand on the seabed.
+xhqfzb	Preload and jack up
+m839wf	First the hull takes on ballast water, so its weight presses the legs firmly into the seabed: the preload. Then the water is pumped out, and the jacking units climb the hull up the legs, high enough that the biggest waves pass underneath. That clearance is the air gap.
+59ah02	Drilling
+1swsr4x	The cantilever slides the derrick out over the stern, so the well is drilled beside the hull. The drill string turns the bit down through the seabed. When the well is done, the hull is lowered back into the water, the legs are pulled up, and the rig is towed to the next site.
 1n1e26d	Quay
 1uc1qei	Berth
 l336em	Fenders
@@ -120,6 +129,18 @@ fprwbm	GM · metacentric height
 g3txcp	G above M: she heels further
 jweosw	Keep heavy weights low
 sfuyth	Cross-section, seen from astern
+16yf2wm	Legs raised for the tow
+1f8wveb	The hull floats like a barge
+50f7n	Derrick
+s455vs	Legs lowered
+8jms11	Jacking units
+1vp9tc2	Spud cans
+x9r0jh	Preload: ballast presses the legs into the seabed
+1fmqqbj	Air gap
+kjr4d9	Hull jacked up
+872vlu	Cantilever skids out
+1bgo1kj	Drill string
+wfi23t	Well
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -179,7 +200,7 @@ onrqou	About
 1lrzbkg	How it works
 1m6nthw	Quiz
 qz90lz	Explore ships
-wpt2ye	Short animations of how ships moor, dock, keep clear of each other, move, anchor and load cargo. Let them play, or go step by step.
+1i8wt0s	Short animations of how ships moor, dock, keep clear of each other, move, anchor, load cargo and stay upright, and how a jack-up rig stands on the seabed. Let them play, or go step by step.
 1j9p8k1	What this site is, who made it, and where to find more.
 1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
 6iixxn	Name parts, find them on the drawing, recognise ships from their outline and from above, and tell the bow from the stern.

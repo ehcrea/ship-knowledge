@@ -14,6 +14,7 @@ Run everything with `tools/drawings/run.sh`. It rewrites the drawings and rebuil
 | `sidespots.js`, `topviews.py`, `puttop.py` | Top views: x positions come from the side view, so the two line up (`topfix.json` holds balloon moves; balloons closer than 34 units move onto the water with a leader line) |
 | `setdot.py`, `dots-more.json` | Balloon positions |
 | `animate.py` | Classes and CSS for the moving parts |
+| `jackup_lesson.py` | How it works: the jack-up rig lesson (drawing and CSS) |
 | `trucks.py` | Ferry vehicle deck |
 | `balloons.js` | Checks that number balloons are at least 30 units apart |
 | `nudge.js` | Suggests balloon moves for any that are too close |
