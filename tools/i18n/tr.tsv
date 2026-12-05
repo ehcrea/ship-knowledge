@@ -1604,3 +1604,83 @@ wfi23t	Kuyu
 191kstc	Menünün devamını göster
 11kkp8c	Görünümlerde geri kaydır
 1uc4t9f	Daha fazla görünüm göster
+4c6shv	Kanal kilitleri
+nreb27	Kilide giriş
+1ktbnr7	Bir kanal ya da nehir, bir su seviyesinden diğerine basamak basamak yükselebilir. Yukarı çıkan bir gemi, açık alt kapıdan kilit havuzuna girer ve duvara bağlanır.
+1fyyh6q	Kapı kapandı
+5s89tm	Alt kapı geminin arkasından kapanır. Artık havuz her iki kanaldan da ayrılmıştır. Kapılar, su seviyeleri arasındaki farkın tamamına dayanacak şekilde yapılmıştır.
+ji4o45	Havuzun doldurulması
+3riegk	Vanalar açılır ve yüksek kanaldaki su, tabandaki ya da duvarlardaki tünellerden havuza akar. Pompaya gerek yoktur: su kendiliğinden aşağı akar. Gemi suyla birlikte yükselir; bu sırada mürettebat bağlama halatlarını ayarlar.
+tcpfvk	Üstten çıkış
+1w7dske	Havuzdaki su yüksek kanalla aynı seviyeye geldiğinde üst kapı açılır ve gemi yoluna devam eder. Aşağı inmek de tam tersi şekilde olur: havuz alt kanala boşaltılır.
+1ypivp	Demir elleçleme
+7q839p	Platformda
+11zx6u3	Yüzer sondaj platformlarının çoğu, çevrelerine yayılmış sekiz ya da daha fazla demirle yerinde tutulur. Bir demir elleçleme römorkörü (AHTS) kıçı platforma dönük yanaşır ve platformun kreni demiri onun açık kıç güvertesine indirir.
+12kvah4	Uzaklaşma
+15fpftl	Demir kıçtayken AHTS platformdan uzaklaşır; platformun vinci de arkasından bağlama zincirini kaçırır. Güçlü makineleri ve vinçleri bu çekişi karşılar.
+yu5ah4	Demir dipte
+2kyebk	Doğru noktada, çoğu zaman platformdan bir kilometreden fazla uzakta, demir kıç makaradan aşırılır ve deniz dibine oturana kadar bir tel halatla indirilir.
+1waa5nj	Gerildi
+1xb3mc1	Platformun vinci zinciri, demir deniz dibine gömülüp hat gerilene kadar virer. AHTS telini geri alır ve bir sonraki demir için geri döner.
+ej0ngm	Tanker yükü
+duukt9	Terminalde
+15vnbdu	Bir petrol tankeri terminale yanaşmıştır. Güvertenin ortasındaki manifolda bir yükleme kolu ya da yük hortumu bağlanır. Oradan her yük tankına boru hatları gider.
+qi909z	Karaya basma
+1i6s4pz	Tahliye için geminin kendi yük pompaları, aşağıdaki pompa dairesinden, petrolü borulardan ve yükleme kolundan geçirerek karadaki tanklara basar. Yüklemede tersi olur: karadaki pompalar petrolü gemiye basar.
+1rvo076	İnert gaz
+1jyyiud	Petrolün tankta boşalttığı yer havayla dolmamalıdır, çünkü havayla karışan petrol buharı patlayabilir. Bu yüzden o boşluğu doldurmak için inert gaz, yani içinde çok az oksijen bulunan temizlenmiş egzoz gazı basılır.
+wiz0zf	Boş ve hafif
+1mf4olp	Son petrol her tankın dibinden çekilir ve kol sökülür. Boşalan tanker çok daha yüksekte yüzer. Bir sonraki yükü almaya giderken safra suyu alır.
+nidsw2	Ro-ro yükleme
+16zfgp5	Kıç rampa iniyor
+f62bzq	Bir ro-ro gemisi (roll-on, roll-off) tekerlekli yük taşır: otomobil, kamyon ve römork. Rıhtıma yanaşınca büyük kıç rampası, bir kale köprüsü gibi rıhtıma indirilir.
+ghgudo	Gemiye sürülür
+11k8an3	Otomobiller rampadan yukarı sürülür ve önden başlayarak sıra sıra, birbirine yakın park edilir. Büyük bir araç taşıyıcı 6.000'den fazla otomobil alabilir.
+1xugzq5	İç rampalardan yukarı
+1fyo0gy	Geminin içindeki rampalar yukarıdaki ve aşağıdaki güvertelere çıkar. Birçok gemide bazı güverteler, yüksek kamyonlara ve makinelere yer açmak için kaldırılıp indirilebilir.
+1qitnzv	Bağlandı ve kapandı
+sn89ae	Her araç, gemi denizde yalpa yaptığında kaymaması için kayış ya da zincirle güverteye bağlanır. Sonra rampa kaldırılır, kıç su geçirmez biçimde kapanır ve gemi yola çıkar.
+okl1j5	Gemi nasıl döner
+1m19j3r	Dümen bir yana
+zymj6l	İleri giden bir gemi dümeniyle döner. Dümen tam bir yana basıldığında yanından akan su kıçı yana iter; bu yüzden önce kıç, dönüşün ters tarafına savrulur.
+1ef4yem	Dönme noktası
+122u0y8	Gemi ortasından dönmez. İleri giderken, baştan boyunun yaklaşık üçte biri kadar gerideki bir nokta etrafında döner: dönme noktası. Baş dönüşün içine girer, kıç geniş bir yayla dışa savrulur ve gemi giderken biraz yana kayar.
+1j4j3ub	İlerleme ve yanal kayma
+3yrhrz	Rotası 90° değiştiğinde gemi epey ileri gitmiştir: ilerleme mesafesi. O ana kadar yana ne kadar kaydığı yanal kaymadır, 180°'den sonraki ise taktik çaptır. Büyük bir gemide bunların her biri birkaç gemi boyudur.
+14k617j	Dönüş dairesi
+viktwf	Dönmeye devam ederse gemi tam bir daire çizer ve hızının büyük kısmını kaybeder. Zabitler gemilerinin dönüş dairesini deneme seferlerinden bilir ve önceden plan yapar: dar sularda büyük bir gemi olduğu yerde dönemez.
+9jjiw1	Alt kapı
+88adg2	Üst kapı
+1j4dpn4	Kilit havuzu
+1xxzw4s	Alçak seviye
+1qrozpk	Yüksek seviye
+25wids	Su içeri akar
+xw0oxg	Gemi yükselir
+1951i67	Üst kapı açılır
+3z5nig	Sondaj platformu
+y5hn5g	Platform kreni
+o7plup	Demir elleçleme römorkörü
+1tbwjgx	Platformdan kaçırılan zincir
+1cqpeuq	Vinç
+1lzdu0g	Demir indirildi
+bv9p98	Zincir gerildi
+1349x3k	Sonraki demir için geri
+es585h	Yükleme kolu
+1x4k5q	Kara tankı
+2xsu94	Yük pompaları
+j9samm	Petrol karaya basılır
+pl59x6	İnert gaz tankları doldurur
+1lvysho	Kol söküldü
+8snjmb	Boş gemi daha yüksekte yüzer
+1jzi1ht	Ana güverte
+1dfd7vs	Üst güverte
+l6qz5z	Güverteye bağlandı
+1koij2r	Rampa kaldırıldı
+1k4cbny	Dümen tam yana
+jfdvlx	Kıç dışa savrulur
+kw5o81	Dönme noktası
+10tjrq5	İlerleme
+2drbmu	Yanal kayma
+5bvlr3	Taktik çap
+1nd6i8a	Dönüş dairesi
+znv1if	Gemi dönüşte yavaşlar
