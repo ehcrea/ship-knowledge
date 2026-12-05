@@ -36,6 +36,7 @@ class Top:
     def __init__(self, key, side, cy=CY, badge='tl'):
         self.k, self.side, self.cy, self.badge_at = key, side, cy, badge
         self.parts, self.spots, self.hulls, self.wakes = [], [], [], []
+        self.lit, self.ncrane = False, 0
 
     # ---------- helpers ----------
     def X(self, n):
@@ -129,7 +130,17 @@ class Top:
                 self.add(f'<rect x="{f(x+ix)}" y="{f(c-hw+iy)}" width="{f(w-2*ix)}" height="{f(2*hw-2*iy)}" rx="2" fill="{ROOF if i % 2 else fill}" {S(1)}></rect>')
         if front:
             self.add(f'<path d="M{f(x+w-3)} {f(c-hw+4)} V{f(c+hw-4)}" stroke="{N}" stroke-width="3"></path>')
+            if not self.lit:
+                self.lit = True
+                lx, ly = (x + w - 8, wings - 4) if wings else (x + w - 5, hw - 4)
+                self.light(lx, c - ly, '#FF5A4E', 'side')
+                self.light(lx, c + ly, '#4BE08A', 'side')
         self.spot(n, x, c - hw, w, 2 * hw, dot)
+
+    def light(self, cx, cy, color, kind='side', r=3.2):
+        """A navigation light: a glowing halo and a bright core (animated by CSS)."""
+        self.add(f'<g class="sk-tl {kind}" pointer-events="none"><circle class="sk-halo" cx="{f(cx)}" cy="{f(cy)}" r="{f(r*3)}" fill="{color}" fill-opacity=".35"></circle>'
+                 f'<circle cx="{f(cx)}" cy="{f(cy)}" r="{f(r)}" fill="{color}" stroke="{N}" stroke-width=".8"></circle></g>')
 
     def hatches(self, x, w, hw, count=1, n=None, fill=HATCH, gap=8, dot=None, cy=None):
         c = self.cy if cy is None else cy
@@ -177,7 +188,7 @@ class Top:
         c = self.cy if cy is None else cy
         ys = [c] if not twin else [c - twin, c + twin]
         for y in ys:
-            self.add(f'<path d="M{f(x)} {f(y-r)} Q{f(x+7)} {f(y)} {f(x)} {f(y+r)} Q{f(x-7)} {f(y)} {f(x)} {f(y-r)} Z" fill="#C9A34E" fill-opacity=".35" stroke="#F3F0E8" stroke-width="1.6" stroke-dasharray="4 3"></path>')
+            self.add(f'<path d="M{f(x)} {f(y-r)} Q{f(x+7)} {f(y)} {f(x)} {f(y+r)} Q{f(x-7)} {f(y)} {f(x)} {f(y-r)} Z" fill="#C9A34E" fill-opacity=".35" stroke="#F3F0E8" stroke-width="1.6" stroke-dasharray="4 3" class="sk-tprop"></path>')
         y0, y1 = min(ys) - r, max(ys) + r
         self.spot(n, x - 10, y0, 20, y1 - y0, dot)
 
@@ -211,6 +222,10 @@ class Top:
             self.add(f'<rect x="{f(cx-r)}" y="{f(cy-r)}" width="{f(2*r)}" height="{f(2*r)}" rx="4" fill="{GREEN}" {S(1.6)}></rect>')
         else:
             self.add(f'<circle cx="{f(cx)}" cy="{f(cy)}" r="{f(r)}" fill="{GREEN}" {S(1.6)}></circle>')
+        for i in range(8):
+            q = math.radians(i * 45 + 22.5)
+            d = r * .88
+            self.add(f'<circle class="sk-hl" style="animation-delay: {i*.15:.2f}s" cx="{f(cx+d*math.cos(q))}" cy="{f(cy+d*math.sin(q))}" r="1.8" fill="#7CF0A4" pointer-events="none"></circle>')
         rr = r * .62
         self.add(f'<circle cx="{f(cx)}" cy="{f(cy)}" r="{f(rr)}" fill="none" stroke="{YELLOW}" stroke-width="{f(max(2, r*.08))}"></circle>'
                  f'<text x="{f(cx)}" y="{f(cy+rr*.42)}" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="{f(rr*1.15)}" fill="#F3F0E8">H</text>')
@@ -220,6 +235,9 @@ class Top:
         """Pedestal crane from above: round pedestal, boom at angle ang (degrees, 0 = towards the bow)."""
         a = math.radians(ang)
         ex, ey = cx + length * math.cos(a), cy + length * math.sin(a)
+        self.ncrane += 1
+        k = self.ncrane
+        self.add(f'<g class="sk-slew{" rev" if k % 2 == 0 else ""}" style="transform-origin: {f(cx)}px {f(cy)}px; animation-delay: -{(k * 2.3) % 9:.1f}s">')
         if lattice:
             px, py = -math.sin(a) * w / 2, math.cos(a) * w / 2
             self.add(f'<path d="M{f(cx+px)} {f(cy+py)} L{f(ex)} {f(ey)} L{f(cx-px)} {f(cy-py)}" fill="none" stroke="{N}" stroke-width="1.6"></path>'
@@ -227,7 +245,7 @@ class Top:
         else:
             self.add(f'<path d="M{f(cx)} {f(cy)} L{f(ex)} {f(ey)}" stroke="{N}" stroke-width="{f(w+3)}" stroke-linecap="round"></path>'
                      f'<path d="M{f(cx)} {f(cy)} L{f(ex)} {f(ey)}" stroke="{fill}" stroke-width="{f(w)}" stroke-linecap="round"></path>')
-        self.add(f'<circle cx="{f(cx)}" cy="{f(cy)}" r="{f(r)}" fill="{fill}" {S(1.5)}></circle><rect x="{f(cx-r*.55)}" y="{f(cy-r*.4)}" width="{f(r*1.1)}" height="{f(r*.8)}" fill="{HOUSE}" {S(.8)}></rect>')
+        self.add(f'<circle cx="{f(cx)}" cy="{f(cy)}" r="{f(r)}" fill="{fill}" {S(1.5)}></circle><rect x="{f(cx-r*.55)}" y="{f(cy-r*.4)}" width="{f(r*1.1)}" height="{f(r*.8)}" fill="{HOUSE}" {S(.8)}></rect></g>')
         x0, x1 = min(cx - r, ex - w), max(cx + r, ex + w)
         y0, y1 = min(cy - r, ey - w), max(cy + r, ey + w)
         self.spot(n, x0, y0, x1 - x0, y1 - y0, dot or [cx, cy])
@@ -259,13 +277,14 @@ class Top:
         """A mast from above: a post with a yard across."""
         c = self.cy if cy is None else cy
         self.add(f'<path d="M{f(cx)} {f(c-hw)} V{f(c+hw)}" stroke="{N}" stroke-width="3"></path><circle cx="{f(cx)}" cy="{f(c)}" r="{f(r)}" fill="{GREY}" {S(1.2)}></circle>')
+        self.light(cx, c, '#FFF6D8', 'mast', r=2.6)
         self.spot(n, cx - 8, c - hw, 16, 2 * hw, dot)
 
     def radar(self, cx, cy, l=26, n=None, dot=None, ang=12):
         a = math.radians(ang)
         dx, dy = l / 2 * math.cos(a), l / 2 * math.sin(a)
-        self.add(f'<path d="M{f(cx-dx)} {f(cy-dy)} L{f(cx+dx)} {f(cy+dy)}" stroke="{N}" stroke-width="5" stroke-linecap="round"></path>'
-                 f'<path d="M{f(cx-dx)} {f(cy-dy)} L{f(cx+dx)} {f(cy+dy)}" stroke="{HOUSE}" stroke-width="2" stroke-linecap="round"></path><circle cx="{f(cx)}" cy="{f(cy)}" r="3" fill="{N}"></circle>')
+        self.add(f'<g class="sk-tradar" style="transform-origin: {f(cx)}px {f(cy)}px"><path d="M{f(cx-dx)} {f(cy-dy)} L{f(cx+dx)} {f(cy+dy)}" stroke="{N}" stroke-width="5" stroke-linecap="round"></path>'
+                 f'<path d="M{f(cx-dx)} {f(cy-dy)} L{f(cx+dx)} {f(cy+dy)}" stroke="{HOUSE}" stroke-width="2" stroke-linecap="round"></path></g><circle cx="{f(cx)}" cy="{f(cy)}" r="3" fill="{N}"></circle>')
         self.spot(n, cx - l / 2, cy - 8, l, 16, dot)
 
     def winch(self, x, w, hw, n=None, cy=None, dot=None, drums=2):
@@ -307,15 +326,15 @@ class Top:
                 f'<defs><linearGradient id="tsea{k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6F93A6"></stop><stop offset="1" stop-color="#3B6276"></stop></linearGradient>'
                 f'<pattern id="pl{k}" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 39.5 H40 M39.5 0 V40" stroke="#0B2233" stroke-opacity=".12" stroke-width="1" fill="none"></path></pattern></defs>'
                 f'<rect x="0" y="0" width="1000" height="340" fill="url(#tsea{k})"></rect>'
-                + ''.join(f'<path d="M{x} {y} q12 -5 24 0 t24 0" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="2" stroke-linecap="round"></path>'
+                + ''.join(f'<path class="sk-tw" style="animation-delay: -{(x * 7 + y) % 50 / 10:.1f}s" d="M{x} {y} q12 -5 24 0 t24 0" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="2" stroke-linecap="round"></path>'
                           for x, y in [(60, 300), (300, 318), (560, 306), (820, 322), (880, 70), (620, 40), (380, 28), (150, 110), (940, 200), (40, 220)]))
 
     def wake_svg(self):
         o = []
         for x0, c, hb in self.wakes:
             o.append(f'<g class="sk-wake" pointer-events="none" opacity=".75">'
-                     f'<path d="M{f(x0)} {f(c-hb*.5)} L{f(max(0, x0-260))} {f(c-hb*.5-90)}" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="3" stroke-dasharray="14 10" fill="none"></path>'
-                     f'<path d="M{f(x0)} {f(c+hb*.5)} L{f(max(0, x0-260))} {f(c+hb*.5+90)}" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="3" stroke-dasharray="14 10" fill="none"></path>'
+                     f'<path d="M{f(x0)} {f(c-hb*.5)} L{f(max(0, x0-260))} {f(c-hb*.5-90)}" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="3" stroke-dasharray="14 10" fill="none" class="sk-twake"></path>'
+                     f'<path d="M{f(x0)} {f(c+hb*.5)} L{f(max(0, x0-260))} {f(c+hb*.5+90)}" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="3" stroke-dasharray="14 10" fill="none" class="sk-twake"></path>'
                      f'<path d="M{f(x0)} {f(c-hb*.2)} Q{f(x0-60)} {f(c)} {f(max(0, x0-140))} {f(c-hb*.1)} M{f(x0)} {f(c+hb*.2)} Q{f(x0-60)} {f(c)} {f(max(0, x0-140))} {f(c+hb*.1)}" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="2.5" fill="none"></path></g>')
         return ''.join(o)
 
