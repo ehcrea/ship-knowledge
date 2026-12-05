@@ -10,7 +10,6 @@ iumml1	Bu tekne
 1i84mn4	İnsan
 1cf15s3	Bu geminin tam boyu.
 1fpxt5y	Bu tip tekneler için tipik tam boy. Çizimler ölçekli değildir.
-jsxwnz	Gemi Bilgisi — Etkileşimli Rehber
 z566ko	Parça {n} · {ship}
 mbtrw5	Sözlük
 cjza8h	Doğru
@@ -1782,3 +1781,8 @@ istn96	Ambar kapağı
 vvc2xg	Reefer'lar prize takılı
 19vhpdt	Stabilite kontrol edildi
 1h1jj8i	Gemilerin nasıl bağlandığını, yanaştığını, kilitlerden geçtiğini, birbirinden nasıl uzak durduğunu, nasıl hareket edip döndüğünü, demirlediğini, yük aldığını ve dik kaldığını, mürettebatın nasıl balık tuttuğunu, kılavuz aldığını ve acil durumda gemiyi nasıl terk ettiğini gösteren kısa animasyonlar. İzleyin ya da adım adım ilerleyin.
+9k0b14	Gemi Parçaları ve Gemiler Nasıl Çalışır — Gemi Bilgisi
+hbkgot	Gemi parçaları için etkileşimli rehber: etiketli çizimlerle {ships} gemi ve açık deniz ünitesi, gemilerin nasıl çalıştığını anlatan {lessons} animasyonlu ders, bir sözlük ve bir test.
+icv46o	Her geminin yandan, önden, arkadan ve üstten görünüşlerinde numaralı parçaların üzerine gelin, gemilerin nasıl bağlandığını, kilitlerden geçtiğini, demirlediğini, yük aldığını ve dik kaldığını gösteren kısa animasyonları izleyin, kelimelere sözlükte bakın, sonra bir testle kendinizi sınayın.
+cegybp	Parçalar
+19g1wuo	Etkileşimli çizimleri ve animasyonları görmek için JavaScript'i açın.

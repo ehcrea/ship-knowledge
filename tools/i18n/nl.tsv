@@ -10,7 +10,6 @@ iumml1	Dit vaartuig
 1i84mn4	Mens
 1cf15s3	Lengte over alles van dit schip.
 1fpxt5y	Gangbare lengte over alles voor dit type vaartuig. De tekeningen zijn niet op schaal.
-jsxwnz	Scheepskennis — Interactieve gids
 z566ko	Onderdeel {n} · {ship}
 mbtrw5	Woordenlijst
 cjza8h	Goed
@@ -1782,3 +1781,8 @@ istn96	Luikdeksel
 vvc2xg	Reefers aangesloten
 19vhpdt	Stabiliteit gecontroleerd
 1h1jj8i	Korte animaties van hoe schepen afmeren, aanleggen, door sluizen gaan, uit elkaars buurt blijven, varen en draaien, ankeren, lading laden en rechtop blijven, en hoe bemanningen vissen, een loods aan boord nemen en een schip in nood verlaten. Laat ze afspelen, of ga stap voor stap.
+9k0b14	Scheepsonderdelen en hoe schepen werken — Scheepskennis
+hbkgot	Interactieve gids over scheepsonderdelen: {ships} schepen en offshore-eenheden in tekeningen met labels, {lessons} geanimeerde lessen over hoe schepen werken, een woordenlijst en een quiz.
+icv46o	Ga met de muis over de genummerde onderdelen van elk schip in zij-, voor-, achter- en bovenaanzicht, bekijk korte animaties van hoe schepen afmeren, door sluizen gaan, ankeren, lading laden en rechtop blijven, zoek de woorden op in de woordenlijst en test jezelf met een quiz.
+cegybp	Onderdelen
+19g1wuo	Zet JavaScript aan om de interactieve tekeningen en animaties te zien.

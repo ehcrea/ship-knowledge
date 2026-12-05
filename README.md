@@ -43,14 +43,17 @@ An interactive guide to ships, boats and offshore units.
 
 | Path | What it is |
 |---|---|
-| `index.html` | The web page served by GitHub Pages (generated, do not edit by hand) |
+| `index.html`, `tr/`, `nl/`, `de/` | The web pages served by GitHub Pages, one per language, with the page text as plain HTML for search engines (generated, do not edit by hand) |
+| `app.js` | The drawings and page logic shared by those pages (generated) |
+| `sitemap.xml` | The four pages for search engines (generated) |
 | `dc-runtime.js` | Small renderer that runs the design template in any browser |
 | `design/project/Main.dc.html` | The source design (Claude design-canvas artboard): markup, drawings and data |
 | `design/project/canvas.json` | Canvas index for the design |
-| `tools/build.py` | Builds `index.html` from the design file |
+| `tools/build.py` | Builds the pages, `app.js` and `sitemap.xml` from the design file (needs Node) |
+| `tools/seo_content.mjs` | Reads the ships, lessons and glossary out of the design file in each language, for `build.py` |
 | `tools/drawings/` | Scripts that generate the ship drawings in the design file; see its README |
 | `tools/i18n/` | Translations (`tr.tsv`, `nl.tsv`, `de.tsv`) and the scripts that extract and embed them |
-| `icons/` | Favicon and app icons; `icon.svg` is the source |
+| `icons/` | Favicon and app icons (`icon.svg` is the source), and `og-image.png`, the picture shown in link previews |
 | `tools/make_icons.py` | Renders the PNG and ICO icons from `icons/icon.svg` (needs `pymupdf` and `pillow`) |
 | `site.webmanifest` | App name, colours and icons for "Add to Home Screen" |
 

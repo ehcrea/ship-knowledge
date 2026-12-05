@@ -1,4 +1,9 @@
 # ui
+9k0b14	Ship Parts and How Ships Work — Ship Knowledge
+hbkgot	Interactive guide to ship parts: {ships} ships and offshore units in labelled drawings, {lessons} animated lessons on how ships work, a glossary and a quiz.
+icv46o	Hover over the numbered parts of each ship in side, front, rear and top views, watch short animations of how ships moor, pass through locks, anchor, load cargo and stay upright, look up the words in the glossary, then test yourself with a quiz.
+cegybp	Parts
+19g1wuo	Turn on JavaScript to see the interactive drawings and animations.
 eks9dz	Mooring lines
 1hacr5k	Coming alongside
 v6ud2z	The ship comes in slowly, parallel to the quay. Fenders between the hull and the quay edge take the bump and keep the steel apart.
@@ -278,21 +283,6 @@ kw5o81	Pivot point
 5bvlr3	Tactical diameter
 1nd6i8a	Turning circle
 znv1if	The ship slows down in the turn
-lmmbz1	Ship's side, midships
-bihcpu	Deck line
-h33sb5	Freeboard
-1ceciam	Plimsoll mark
-1f5t0of	Load line marks
-gj9bdk	Loaded to the summer mark
-93sdj	In fresh water she floats deeper
-7w4560	Draught marks
-1x1kf43	Draught 8.40 m
-yf5jm5	Free-fall lifeboat
-eqtk7v	Muster station
-1l6np3t	Crew board the lifeboat
-1p4lwwt	Dropped into the sea
-ag4af8	Liferaft inflates
-1xokhl5	Liferaft canister
 1hpef5s	Touchdown circle
 11rcc15	Perimeter lights
 18e95eg	Safety net
@@ -311,6 +301,12 @@ y5gdko	Winches heave in
 1av472f	Cod-end full of fish
 1sc7kit	Catch emptied on board
 1em91ro	Fish hold
+yf5jm5	Free-fall lifeboat
+eqtk7v	Muster station
+1l6np3t	Crew board the lifeboat
+1p4lwwt	Dropped into the sea
+ag4af8	Liferaft inflates
+1xokhl5	Liferaft canister
 1ikg3zw	Every slot has a number
 12ld5tw	Bay 14, seen from astern
 1mgzf67	Bay
@@ -326,6 +322,15 @@ istn96	Hatch cover
 1mia26e	Heavy low, light high
 vvc2xg	Reefers plugged in
 19vhpdt	Stability checked
+lmmbz1	Ship's side, midships
+bihcpu	Deck line
+h33sb5	Freeboard
+1ceciam	Plimsoll mark
+1f5t0of	Load line marks
+gj9bdk	Loaded to the summer mark
+93sdj	In fresh water she floats deeper
+7w4560	Draught marks
+1x1kf43	Draught 8.40 m
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -336,7 +341,6 @@ iumml1	This vessel
 1i84mn4	Person
 1cf15s3	Length overall of this ship.
 1fpxt5y	Typical length overall for this type of vessel. The drawings are not to scale.
-jsxwnz	Ship Knowledge — Interactive Guide
 1omqhoh	{i} of {n}
 z566ko	Part {n} on the {ship}
 mbtrw5	Glossary
