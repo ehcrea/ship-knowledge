@@ -85,14 +85,14 @@ def svg():
              f'<path class="j-bit" d="M763,428 h14 l-7,9 Z" fill="#B8441A" stroke="{N}" stroke-width="1"></path></g>')
     # labels: each shows only while its step is on
     L = [  # (x, y, anchor, step, delay, key)
-        (160, 228, 'middle', 1, 3.5, 'tug'), (312, 44, 'end', 1, 3.5, 'legsUp'), (500, 318, 'middle', 1, 3.5, 'afloat'),
+        (160, 228, 'middle', 1, 3.5, 'tug'), (306, 44, 'end', 1, 3.5, 'legsUp'), (500, 318, 'middle', 1, 3.5, 'afloat'),
         (706, 124, 'start', 1, 3.5, 'derrick'),
-        (312, 200, 'end', 2, 4, 'legsDown'), (296, 232, 'end', 2, 1, 'jacking'), (372, 392, 'start', 2, 5, 'spud'),
-        (272, 233, 'end', 3, 6, 'airGap'), (443, 300, 'middle', 3, 6, 'jackedUp'),
+        (304, 200, 'end', 2, 4, 'legsDown'), (296, 232, 'end', 2, 1, 'jacking'), (284, 392, 'end', 2, 5, 'spud'),
+        (272, 233, 'end', 3, 6, 'airGap'), (584, 300, 'start', 3, 6, 'jackedUp'),
         (990, 182, 'end', 4, 1.5, 'cantilever'), (806, 72, 'start', 4, 1.5, 'derrick'), (786, 330, 'start', 4, 4, 'drillString'),
         (786, 430, 'start', 4, 5, 'well')]
     for x, y, a, st, d, k in L:
-        o.append(f'<text x="{x}" y="{y}" text-anchor="{a}" class="o{st}" style="--d: {d}s">{{{{an.l.j_{k}}}}}</text>')
+        o.append(f'<text x="{x}" y="{y}" text-anchor="{a}" class="o{st}{' j-fit' if k in ('cantilever', 'legsUp') else ''}" style="--d: {d}s">{{{{an.l.j_{k}}}}}</text>')
     o.append(f'<path class="o3" style="--d: 6s" d="M286,200 V256 M281,206 L286,198 L291,206 M281,250 L286,258 L291,250" fill="none" stroke="{N}" stroke-width="1.6"></path>')
     o.append(f'<text x="500" y="330" text-anchor="middle" class="j-pre">{{{{an.l.j_preload}}}}</text>')
     o.append(f'<text x="30" y="430" class="sm">{{{{an.l.seabed}}}}</text>')
@@ -103,6 +103,8 @@ def svg():
 J = '.an.an-jack'
 CSS = ''.join([
     f'{J} .o1,{J} .o2,{J} .o3,{J} .o4,{J} .j-pre{{opacity:0}}',
+    # phone: labels are drawn larger; this one sits between the conductor and the frame edge
+    f'@media (max-width:600px){{{J} text.j-fit{{font-size:19px}}}}',
     ''.join(f'{J}.c{k} .o{k}{{animation:an-fade .9s ease-out var(--d,0s) both}}' for k in range(1, 5)),
     # step 1: towed in
     f'{J}.c1 .j-rig{{animation:j-tow 5s ease-out both}}@keyframes j-tow{{from{{transform:translateX(420px)}}to{{transform:none}}}}',
