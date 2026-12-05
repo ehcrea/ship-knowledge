@@ -30,7 +30,22 @@ CSS = ('@keyframes skspin{to{transform:rotate(360deg)}}@keyframes skspinr{to{tra
        '.sk-flag{animation:skflag 2.2s ease-in-out infinite}.sk-flag path+path{animation:skripple 1.1s ease-in-out infinite}'
        '.sk-sail{animation:sksail 3.4s ease-in-out infinite}.sk-jib{animation:skjib 2.9s ease-in-out infinite}'
        '.sk-flow{animation:skflow 1s linear infinite}.sk-sprop{animation:skblade .45s ease-in-out infinite alternate}'
-       '@media (prefers-reduced-motion:reduce){.sk-prop,.sk-sprop,.sk-radar,.sk-flag,.sk-flag path,.sk-sail,.sk-jib,.sk-flow{animation:none}}')
+       # top views (topkit.py): waves, wake, propellers, radars, cranes, lights, helideck
+       '.sk-tw{animation:sktw 5s ease-in-out infinite alternate}@keyframes sktw{from{transform:translateX(0);opacity:.6}to{transform:translateX(-26px);opacity:1}}'
+       '.sk-twake{animation:sktwake .9s linear infinite}@keyframes sktwake{to{stroke-dashoffset:24}}'
+       '.sk-tprop{animation:sktprop .4s linear infinite}@keyframes sktprop{to{stroke-dashoffset:-7}}'
+       '.sk-tradar{transform-box:view-box;animation:skspin 3s linear infinite}'
+       '.sk-slew{transform-box:view-box;animation:skslew 9s ease-in-out infinite}.sk-slew.rev{animation-name:skslewr}'
+       '@keyframes skslew{0%,12%,100%{transform:rotate(0)}45%,62%{transform:rotate(22deg)}}@keyframes skslewr{0%,12%,100%{transform:rotate(0)}45%,62%{transform:rotate(-22deg)}}'
+       '.sk-tl .sk-halo,.sk-eh{transform-box:fill-box;transform-origin:50% 50%;animation:sktglow 2s ease-in-out infinite}.sk-tl.mast .sk-halo,.sk-eh.mast{animation:sktblink 1.6s steps(1,end) infinite}'
+       '@keyframes sktglow{0%,100%{opacity:.5;transform:scale(.8)}50%{opacity:1;transform:scale(1.25)}}@keyframes sktblink{0%{opacity:1}55%{opacity:.1}}'
+       '.sk-hl{animation:skhl 1.2s ease-in-out infinite}@keyframes skhl{0%,100%{opacity:.25}50%{opacity:1}}'
+       # front and rear views (endkit.py): clouds, exhaust, crane hooks
+       '.sk-cloud{animation:skcloud 18s ease-in-out infinite alternate}@keyframes skcloud{to{transform:translateX(40px)}}'
+       '.sk-smoke{animation:sksmoke 3.6s ease-out infinite;opacity:0}@keyframes sksmoke{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:.7}100%{transform:translate(10px,-30px) scale(2.2);opacity:0}}'
+       '.sk-hook{transform-box:view-box;animation:skhook 3.4s ease-in-out infinite}@keyframes skhook{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}'
+       '@media (prefers-reduced-motion:reduce){.sk-prop,.sk-sprop,.sk-radar,.sk-flag,.sk-flag path,.sk-sail,.sk-jib,.sk-flow,'
+       '.sk-tw,.sk-twake,.sk-tprop,.sk-tradar,.sk-slew,.sk-tl .sk-halo,.sk-eh,.sk-hl,.sk-cloud,.sk-hook{animation:none}.sk-smoke{animation:none;opacity:0}}')
 
 # ---- reset earlier runs
 s = re.sub(r'<style id="skanim">.*?</style>', '', s, flags=re.S)
@@ -157,5 +172,29 @@ for sid, (x, y0) in FLAGS.items():
     assert m, sid
     s = s[:m.start(3)] + flag(x, y0) + s[m.start(3):]
 
+# ---- navigation lights in the front and rear views: a glowing halo behind each
+s = re.sub(r'<circle class="sk-halo sk-eh[^"]*"[^>]*></circle>', '', s)
+n_light = 0
+
+
+def halos(v):
+    global n_light
+
+    def halo(cx, cy, color, kind=''):
+        global n_light
+        n_light += 1
+        return f'<circle class="sk-halo sk-eh{kind}" cx="{cx:g}" cy="{cy:g}" r="9" fill="{color}" fill-opacity=".4" pointer-events="none"></circle>'
+    v = re.sub(r'<circle cx="([\d.]+)" cy="([\d.]+)" r="3.4" fill="(#3FA36B|#D0453A)"',
+               lambda m: halo(float(m.group(1)), float(m.group(2)), m.group(3)) + m.group(0), v)
+    v = re.sub(r'<circle cx="([\d.]+)" cy="([\d.]+)" r="[\d.]+" fill="#FFF6C9"',
+               lambda m: halo(float(m.group(1)), float(m.group(2)), '#FFF6C9', ' mast') + m.group(0), v)
+    v = re.sub(r'<path d="M([\d.]+) ([\d.]+) h12 l-2 -(\d+) h-8 Z" fill="#FFF6C9"',
+               lambda m: halo(float(m.group(1)) + 6, float(m.group(2)) - float(m.group(3)) / 2, '#FFF6C9', ' mast') + m.group(0), v)
+    return v
+
+
+s = re.sub(r'(<sc-if value="\{\{is\.\w+[FR]\}\}"[^>]*>\s*)(<svg.*?</svg>)', lambda m: m.group(1) + halos(m.group(2)), s, flags=re.S)
+
 open(P, 'w', encoding='utf-8').write(s)
+print('end-view lights', n_light)
 print(f'side blades {n_sprop}, props {n_prop}, radars {n_radar}, sails {n_sail}+2, flows {n_flow}+{n_flow2}, flags {len(FLAGS)}')

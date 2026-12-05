@@ -38,9 +38,11 @@ class View:
                 f'<clipPath id="bw{k}"><rect x="0" y="{wl}" width="1000" height="{340-wl}"></rect></clipPath>'
                 f'<mask id="wm{k}"><rect x="0" y="0" width="1000" height="340" fill="#FFFFFF"></rect><path d="{self.hull_d}" fill="#000000"></path></mask></defs>'
                 f'<rect x="0" y="0" width="1000" height="{wl}" fill="url(#sky{k})"></rect>'
-                '<path d="M40 64 Q100 56 160 62 Q210 52 270 60" fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="6" stroke-linecap="round"></path>'
-                '<path d="M700 34 Q760 26 820 32 Q860 24 920 31" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="5" stroke-linecap="round"></path>'
-                f'<rect x="0" y="{wl}" width="1000" height="{340-wl}" fill="url(#sea{k})"></rect>')
+                '<path class="sk-cloud" d="M40 64 Q100 56 160 62 Q210 52 270 60" fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="6" stroke-linecap="round"></path>'
+                '<path class="sk-cloud" style="animation-delay: -9s" d="M700 34 Q760 26 820 32 Q860 24 920 31" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="5" stroke-linecap="round"></path>'
+                f'<rect x="0" y="{wl}" width="1000" height="{340-wl}" fill="url(#sea{k})"></rect>'
+                + ''.join(f'<path class="sk-tw" style="animation-delay: -{i * 1.3 % 5:.1f}s" d="M{x} {wl + dy} q12 -5 24 0 t24 0" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="2" stroke-linecap="round"></path>'
+                          for i, (x, dy) in enumerate([(40, 24), (150, 62), (70, 92), (860, 30), (930, 70), (820, 98)]) if wl + dy < 336))
 
     def close(self):
         k, wl = self.k, self.wl
@@ -188,6 +190,8 @@ def funnel(cx, ybot, w, h, band='#B8441A', top=N, pipes=2):
     for i in range(pipes):
         px = cx - w*.25 + (w*.5) * (i / max(1, pipes-1) if pipes > 1 else .5)
         o.append(f'<rect x="{f(px-3)}" y="{f(ybot-h-9)}" width="6" height="10" fill="{GREY}" {S} stroke-width=".8"></rect>')
+        for j in range(3):   # exhaust: puffs rise, swell and fade
+            o.append(f'<circle class="sk-smoke" style="transform-origin: {f(px)}px {f(ybot-h-12)}px; animation-delay: -{(j * 1.2 + i * .5):.1f}s" cx="{f(px)}" cy="{f(ybot-h-12)}" r="4" fill="#C9CFD2" pointer-events="none"></circle>')
     return ''.join(o)
 
 
@@ -227,6 +231,9 @@ def containers(cx, ybot, rows, tiers, cw, ch, palette=('#B8441A', '#4E6E84', '#C
 # ---------------- stern ----------------
 def transom(cx, yd, ylow, half, name=None, port=None, color=HULL):
     o = [f'<path d="M{f(cx-half*.94)} {f(yd)} H{f(cx+half*.94)} L{f(cx+half*.82)} {f(ylow)} Q{cx} {f(ylow+8)} {f(cx-half*.82)} {f(ylow)} Z" fill="#FFFFFF" fill-opacity=".08" stroke="#0B2233" stroke-opacity=".5" stroke-width="1"></path>']
+    # stern light: steady white, glowing
+    o.append(f'<circle class="sk-eh" cx="{cx}" cy="{f(yd+4)}" r="7" fill="#FFF6C9" fill-opacity=".4" pointer-events="none"></circle>'
+             f'<circle cx="{cx}" cy="{f(yd+4)}" r="2.4" fill="#FFF6C9" stroke="#0B2233" stroke-width=".7"></circle>')
     if name:
         o.append(f'<text x="{cx}" y="{f(yd+(ylow-yd)*.45)}" text-anchor="middle" fill="#F3F0E8" font-family="Archivo, sans-serif" font-weight="800" font-size="13" letter-spacing="2.5">{name}</text>')
     if port:

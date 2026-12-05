@@ -43,14 +43,14 @@ def crane_end(px, pyb, pyt, tx, ty, color='#E2B13C', hw=22):
             f'<rect x="{f(px-hw/2)}" y="{f(pyt-14)}" width="{hw}" height="16" fill="{color}" {S} stroke-width="1.2"></rect>'
             f'<line x1="{f(px)}" y1="{f(pyt-8)}" x2="{f(tx)}" y2="{f(ty)}" stroke="{N}" stroke-width="5"></line>'
             f'<line x1="{f(px)}" y1="{f(pyt-8)}" x2="{f(tx)}" y2="{f(ty)}" stroke="{color}" stroke-width="2.6"></line>'
-            f'<line x1="{f(tx)}" y1="{f(ty)}" x2="{f(tx)}" y2="{f(ty+34)}" stroke="{N}" stroke-width=".8"></line>'
-            f'<path d="M{f(tx-4)} {f(ty+34)} h8 l-2 5 h-4 Z" fill="{N}"></path>')
+            f'<g class="sk-hook" style="transform-origin: {f(tx)}px {f(ty)}px"><line x1="{f(tx)}" y1="{f(ty)}" x2="{f(tx)}" y2="{f(ty+34)}" stroke="{N}" stroke-width=".8"></line>'
+            f'<path d="M{f(tx-4)} {f(ty+34)} h8 l-2 5 h-4 Z" fill="{N}"></path></g>')
 
 
 def helideck_end(cx, y, w):
     return (f'<rect x="{f(cx-w/2)}" y="{f(y)}" width="{f(w)}" height="5" fill="{GREY}" {S} stroke-width=".8"></rect>'
             f'<path d="M{f(cx-w/2+8)} {f(y+5)} L{f(cx)} {f(y+18)} L{f(cx+w/2-8)} {f(y+5)}" fill="none" stroke="{GREY}" stroke-width="2"></path>'
-            f'<g stroke="#2E7D4F" stroke-width="1.4">' + ''.join(f'<line x1="{f(x)}" y1="{f(y-3)}" x2="{f(x)}" y2="{f(y)}"></line>' for x in frange(cx - w / 2 + 2, cx + w / 2 - 2, 8)) + '</g>')
+            f'<g class="sk-hl" stroke="#2E7D4F" stroke-width="1.4">' + ''.join(f'<line x1="{f(x)}" y1="{f(y-3)}" x2="{f(x)}" y2="{f(y)}"></line>' for x in frange(cx - w / 2 + 2, cx + w / 2 - 2, 8)) + '</g>')
 
 
 def ff_ramp(cx, yd, w=40):
