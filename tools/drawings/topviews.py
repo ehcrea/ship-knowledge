@@ -843,7 +843,7 @@ def pilotboat(v):
     hb = 108
     v.hull(90, 962, hb, bow='fine', stern='square')
     v.add(f'<path d="{v.hull_d(90, 962, hb, "fine", "square")}" fill="none" stroke="#0B2233" stroke-width="14"></path>')
-    v.spot(3, 120, C + hb - 10, 760, 12, dot=[300, C + hb - 4])
+    v.spot(3, 100, C + hb - 9, 590, 18, dot=[300, C + hb])
     v.rect(760, C - 40, 130, 80, '#C9D3DA', 4, dot=[825, C])
     v.line(f'M700 {C-70} L760 {C-40} M700 {C+70} L760 {C+40}', LGREY, 3)
     v.spot(5, 696, C - 74, 64, 36, dot=[728, C - 56])
@@ -862,7 +862,7 @@ def sarboat(v):
     hb = 108
     v.hull(70, 966, hb, bow='fine', stern='square')
     v.add(f'<path d="{v.hull_d(70, 966, hb, "fine", "square")}" fill="none" stroke="#2F2F2F" stroke-width="12"></path>')
-    v.spot(11, 700, C + hb - 12, 180, 12, dot=[790, C + hb - 6])
+    v.spot(11, 80, C + hb - 9, 610, 18, dot=[560, C + hb])   # the fender along the straight side
     v.house(470, 270, 84, 3, tiers=1, front=False, fill=ORANGE, dot=[520, C + 50])
     v.house(500, 154, 60, 6, tiers=2, dot=[577, C - 20])
     v.rect(540, C + 26, 124, 30, ROOF, 4, dot=[602, C + 41])
@@ -940,6 +940,62 @@ def pushboat(v):
     v.spot(12, 560, C - 70, 420, 140, dot=[770, C])
 
 
+GAP = 34   # balloon centres closer than this are hard to tell apart (a balloon is at most 28 units wide)
+
+
+def leaders(v, spots):
+    """Balloons that crowd each other move out onto the water above or below the hull, with a
+    leader line back to the part: sp[6] becomes the balloon, sp[7] the point the line ends at."""
+    top = max(18, min(t for t, b in v.ext) - 22) if v.ext else 18
+    bot = min(322, max(b for t, b in v.ext) + 22) if v.ext else 322
+    bx, by = (12, 12) if v.badge_at == 'tl' else (12, 282) if v.badge_at == 'bl' else (752, 282)
+    keep_out = [(bx - 16, by - 16, bx + 252, by + 62), (906, 0, 1000, 36), (866, 304, 1000, 340)]
+    pos = {sp[0]: tuple(sp[6]) for sp in spots}
+    area = {sp[0]: sp[3] * sp[4] for sp in spots}
+    moved = {}
+
+    def d2(a, b):
+        return (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2
+
+    def free(p, me):
+        if not 22 <= p[0] <= 978:
+            return False
+        if any(x0 <= p[0] <= x1 and y0 <= p[1] <= y1 for x0, y0, x1, y1 in keep_out):
+            return False
+        return all(d2(p, q) >= GAP ** 2 for n, q in pos.items() if n != me)
+
+    for _ in range(80):
+        ns = list(pos)
+        pairs = sorted((d2(pos[a], pos[b]), a, b) for i, a in enumerate(ns) for b in ns[i + 1:]
+                       if d2(pos[a], pos[b]) < GAP ** 2 and not (a in moved and b in moved))
+        if not pairs:
+            break
+        _, a, b = pairs[0]
+        m = min([n for n in (a, b) if n not in moved], key=lambda n: area[n])   # the smaller part gets the arrow
+        tx, ty = pos[m]
+        lanes = [top, bot] if abs(ty - top) <= abs(ty - bot) else [bot, top]
+        spot = None
+        for ly in lanes:
+            for step in range(160):
+                for dx in ((0,) if step == 0 else (step * 6, -step * 6)):
+                    if free((tx + dx, ly), m):
+                        spot = (tx + dx, ly)
+                        break
+                if spot:
+                    break
+            if spot:
+                break
+        if not spot:
+            raise SystemExit(f'{v.k}: no room for balloon {m}')
+        moved[m] = (tx, ty)
+        pos[m] = spot
+    for sp in spots:
+        if sp[0] in moved:
+            sp[6] = [round(pos[sp[0]][0]), round(pos[sp[0]][1])]
+            sp.append([round(moved[sp[0]][0]), round(moved[sp[0]][1])])
+    return moved
+
+
 def main():
     fix = json.load(open(os.path.join(_HERE, 'topfix.json')))
     out = {'svgs': {}, 'data': {}}
@@ -969,6 +1025,7 @@ def main():
                 continue
             seen.add(sp[0])
             uniq.append(sp)
+        leaders(v, uniq)
         out['svgs'][k + 'T'] = v.svg()
         out['data'][k] = uniq
     json.dump(out, open(os.path.join(_HERE, 'out', 'top.json'), 'w'), ensure_ascii=False)

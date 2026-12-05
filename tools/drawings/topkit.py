@@ -37,6 +37,7 @@ class Top:
         self.k, self.side, self.cy, self.badge_at = key, side, cy, badge
         self.parts, self.spots, self.hulls, self.wakes = [], [], [], []
         self.lit, self.ncrane = False, 0
+        self.ext = []   # hull extents (top, bottom), for placing balloons on the water
 
     # ---------- helpers ----------
     def X(self, n):
@@ -100,6 +101,7 @@ class Top:
         c = self.cy if cy is None else cy
         d = self.hull_d(x0, x1, hb, bow, stern, c, bowlen)
         self.hulls.append(d)
+        self.ext.append((c - hb, c + hb))
         if wake:
             self.wakes.append((x0, c, hb))
         di = self.hull_d(x0 + rail, x1 - rail * 1.6, hb - rail, bow, stern, c, (bowlen - rail) if bowlen else None)
