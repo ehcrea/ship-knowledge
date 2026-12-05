@@ -55,6 +55,15 @@ ky9j8j	As the shiploader pours cargo into the holds, the ballast is pumped out o
 s1titv	The holds are filled in turns, following a loading plan worked out before loading starts. Too much weight in the middle bends the hull down (sagging); too much at the ends bends it up (hogging). Either can overstress the hull, or even break it.
 1phcodn	Down to her marks
 2n72zr	Loading stops when the ship is down to the right load line for the season and the water, and no deeper. The draught marks at the bow and stern are read to check that she floats level. Then the hatch covers are closed for the voyage.
+jo17cs	Stability and the metacentre
+1s08raq	Weight and buoyancy
+bh2rzo	The whole weight of the ship and everything on board acts straight down through one point, the centre of gravity, G. The water pushes up with an equal force through the centre of the underwater part of the hull, the centre of buoyancy, B. Upright, the two are in line, and the ship floats still.
+10kws7s	Heeled over
+9ffrty	When wind or a wave heels the ship, the underwater shape changes: more of the hull is under water on the low side, so B moves that way. A vertical line up from the new B crosses the centreline at the metacentre, M. For small angles of heel, M stays in about the same place.
+wfqhs6	The righting lever
+30t43j	Weight down through G and buoyancy up through B now act along two different lines. Together they turn the ship back upright. The distance between the two lines is the righting lever, GZ. The height of M above G, the metacentric height GM, shows how strongly the ship comes back.
+2xsslg	G too high
+1cy0rc4	Heavy weights stacked high, such as deck cargo or ice on the superstructure, raise G. Once G is above M, the same two forces turn the ship further over instead of back, and she can capsize. Loose liquid sloshing in half-full tanks has a similar effect. That is why heavy cargo goes low, and the officers check the stability before sailing.
 1n1e26d	Quay
 1uc1qei	Berth
 l336em	Fenders
@@ -100,6 +109,17 @@ b1te1d	Sagging
 1qzuodd	Hatch covers closed
 6wvjwh	Load line
 4t9dal	Loaded draught
+16i5exl	Weight
+efo3g3	Buoyancy
+xyxbk2	Wind or waves
+h9rxm9	G · centre of gravity
+1m6ifmi	B · centre of buoyancy
+xq3z1d	M · metacentre
+18o9a0d	GZ · righting lever
+fprwbm	GM · metacentric height
+g3txcp	G above M: she heels further
+jweosw	Keep heavy weights low
+sfuyth	Cross-section, seen from astern
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).

@@ -24,7 +24,7 @@ An interactive guide to ships, boats and offshore units.
   - "Front or rear?": say which end of the ship you are looking at.
 
   A question you miss comes back two questions later, marked "Second try", until you get it right; the score card shows how many are waiting. Easy mode gives two answers to choose from instead of four. The score keeps your streak and best streak. Quiz one vessel or all of them.
-- **How it works:** six animated lessons, each in steps with a caption: mooring lines (head, stern, spring and breast lines), docking with a tug and bow thruster, navigation lights and the rules for meeting, crossing and overtaking, propulsion and steering (engine, shaft, propeller, thrust, rudder), anchoring, and cargo and ballast (loading and deballasting, sagging and hogging, the load line). They play on their own, or step through them with the buttons or the arrow keys. With reduced motion switched on in the system, each step shows its end state.
+- **How it works:** seven animated lessons, each in steps with a caption: mooring lines (head, stern, spring and breast lines), docking with a tug and bow thruster, navigation lights and the rules for meeting, crossing and overtaking, propulsion and steering (engine, shaft, propeller, thrust, rudder), anchoring, and cargo and ballast (loading and deballasting, sagging and hogging, the load line), and stability (G, B, the metacentre and the righting lever). They play on their own, or step through them with the buttons or the arrow keys. With reduced motion switched on in the system, each step shows its end state.
 - **Search:** across all part names and descriptions, and the glossary.
 - **About:** what the site is, the author (E. Tozlu · ehcrea.com), links to ehcrea.studio on Instagram and Facebook, the other tools at tools.ehcrea.com, the license and the source on GitHub, and a disclaimer.
 - **Languages:** English, Turkish, Dutch and German, switched with the EN / TR / NL / DE buttons at the top. The choice is remembered; `?lang=tr` in the address opens a language directly. The words in the drawings and the flags on the ships follow the language.
@@ -33,7 +33,7 @@ An interactive guide to ships, boats and offshore units.
   - `#tanker/front/3`: the chemical tanker, front view, part 3.
   - `#quiz`: start the quiz.
   - `#glossary/ballast`: the glossary, at "ballast".
-  - `#learn/mooring/3`: the mooring lesson, step 3 (also `docking`, `lights`, `propulsion`, `anchoring`, `cargo`).
+  - `#learn/mooring/3`: the mooring lesson, step 3 (also `docking`, `lights`, `propulsion`, `anchoring`, `cargo`, `stability`).
   - `#about`: the About page.
 
   The "Copy link to this part" button copies the current one.

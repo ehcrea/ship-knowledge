@@ -1547,3 +1547,24 @@ b1te1d	Durchbiegung
 1qzuodd	Lukendeckel geschlossen
 4t9dal	Beladener Tiefgang
 wpt2ye	Kurze Animationen dazu, wie Schiffe festmachen, anlegen, einander ausweichen, fahren, ankern und Ladung übernehmen. Lassen Sie sie ablaufen, oder gehen Sie Schritt für Schritt.
+# stability lesson
+jo17cs	Stabilität und Metazentrum
+1s08raq	Gewicht und Auftrieb
+bh2rzo	Das gesamte Gewicht des Schiffes und von allem an Bord wirkt senkrecht nach unten durch einen Punkt, den Gewichtsschwerpunkt G. Das Wasser drückt mit einer gleich großen Kraft nach oben, durch den Mittelpunkt des Unterwasserteils des Rumpfes, den Auftriebsschwerpunkt B. Aufrecht liegen beide auf einer Linie, und das Schiff schwimmt ruhig.
+10kws7s	Krängung
+9ffrty	Wenn Wind oder eine Welle das Schiff krängt, ändert sich die Unterwasserform: Auf der tiefen Seite taucht mehr Rumpf ein, also wandert B dorthin. Eine senkrechte Linie nach oben vom neuen B schneidet die Mittschiffslinie im Metazentrum M. Bei kleinen Krängungswinkeln bleibt M ungefähr an derselben Stelle.
+wfqhs6	Der aufrichtende Hebelarm
+30t43j	Das Gewicht nach unten durch G und der Auftrieb nach oben durch B wirken jetzt auf zwei verschiedenen Linien. Zusammen drehen sie das Schiff wieder aufrecht. Der Abstand zwischen den beiden Linien ist der aufrichtende Hebelarm GZ. Die Höhe von M über G, die metazentrische Höhe GM, zeigt, wie stark sich das Schiff wieder aufrichtet.
+2xsslg	G zu hoch
+1cy0rc4	Schwere Lasten, die hoch gestapelt sind, etwa Decksladung oder Eis auf den Aufbauten, heben G an. Sobald G über M liegt, drehen dieselben zwei Kräfte das Schiff weiter über statt zurück, und es kann kentern. Flüssigkeit, die in halbvollen Tanks hin und her schwappt, hat eine ähnliche Wirkung. Deshalb kommt schwere Ladung nach unten, und die Offiziere prüfen die Stabilität vor dem Auslaufen.
+16i5exl	Gewicht
+efo3g3	Auftrieb
+xyxbk2	Wind oder Wellen
+h9rxm9	G · Gewichtsschwerpunkt
+1m6ifmi	B · Auftriebsschwerpunkt
+xq3z1d	M · Metazentrum
+18o9a0d	GZ · aufrichtender Hebelarm
+fprwbm	GM · metazentrische Höhe
+g3txcp	G über M: Das Schiff krängt weiter
+jweosw	Schwere Lasten unten halten
+sfuyth	Querschnitt, von achtern gesehen

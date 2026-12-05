@@ -1547,3 +1547,24 @@ b1te1d	Sarkma
 1qzuodd	Ambar kapakları kapalı
 4t9dal	Yüklü su çekimi
 wpt2ye	Gemilerin nasıl bağlandığını, yanaştığını, birbirinden nasıl uzak durduğunu, nasıl yol aldığını, demirlediğini ve yük aldığını gösteren kısa animasyonlar. Kendiliğinden oynasın ya da adım adım ilerleyin.
+# stability lesson
+jo17cs	Denge ve metasantr
+1s08raq	Ağırlık ve kaldırma kuvveti
+bh2rzo	Geminin ve içindeki her şeyin toplam ağırlığı tek bir noktadan, ağırlık merkezi G'den dikey olarak aşağı etki eder. Su da eşit bir kuvvetle, teknenin su altındaki kısmının merkezinden, yani sephiye merkezi B'den yukarı iter. Gemi dikken bu ikisi aynı çizgi üzerindedir ve gemi sakin yüzer.
+10kws7s	Meyilli gemi
+9ffrty	Rüzgâr ya da bir dalga gemiyi yatırınca su altındaki biçim değişir: alçak tarafta teknenin daha çok kısmı suya girer ve B o tarafa kayar. Yeni B'den yukarı çekilen dikey çizgi, gemi ekseniyle metasantr M'de kesişir. Küçük meyil açılarında M aşağı yukarı aynı yerde kalır.
+wfqhs6	Doğrultucu moment kolu
+30t43j	G'den aşağı etki eden ağırlık ile B'den yukarı iten kaldırma kuvveti artık iki ayrı çizgi üzerindedir. Birlikte gemiyi yeniden dik konuma döndürürler. İki çizgi arasındaki uzaklık doğrultucu moment kolu GZ'dir. M'nin G'nin üzerindeki yüksekliği, yani metasantr yüksekliği GM, geminin ne kadar güçlü doğrulduğunu gösterir.
+2xsslg	G çok yüksekte
+1cy0rc4	Yüksekte istiflenmiş ağır yükler, örneğin güverte yükü ya da üst yapıdaki buz, G'yi yükseltir. G, M'nin üzerine çıkınca aynı iki kuvvet gemiyi geri değil daha da fazla yatırır ve gemi alabora olabilir. Yarı dolu tanklarda çalkalanan serbest sıvı da benzer bir etki yapar. Bu yüzden ağır yük aşağıya konur ve zabitler kalkıştan önce dengeyi hesaplar.
+16i5exl	Ağırlık
+efo3g3	Kaldırma kuvveti
+xyxbk2	Rüzgâr ya da dalga
+h9rxm9	G · ağırlık merkezi
+1m6ifmi	B · sephiye merkezi
+xq3z1d	M · metasantr
+18o9a0d	GZ · doğrultucu moment kolu
+fprwbm	GM · metasantr yüksekliği
+g3txcp	G, M'nin üstünde: gemi daha çok yatar
+jweosw	Ağır yükleri aşağıda tutun
+sfuyth	Enine kesit, kıçtan bakış
