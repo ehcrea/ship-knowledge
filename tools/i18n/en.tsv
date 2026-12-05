@@ -176,6 +176,41 @@ coagut	Lashing on deck
 ht62us	On deck, the containers stand on the hatch covers. Twistlocks lock each corner to the container below, and lashing bars tie the lower tiers down. The crew fit them from the lashing bridges, steel walkways between the bays.
 hko9w	The stow plan
 7j1upl	Before the ship arrives, a planner decides where every box goes. Heavy containers go low and light ones high, to keep the ship stable. Reefers, refrigerated containers, need a power socket, and boxes for the next port must come off first. A loading computer checks stability and strength before she sails.
+xi3ehg	How a ship is built
+1g7r4hd	Plates become blocks
+lbfteb	A steel ship starts as flat plates. Machines cut them to shape, and welders join them into panels with stiffeners on one side. The panels are welded together into blocks, big box-shaped pieces of the hull, already fitted with pipes and cables.
+1wzuty3	The first block
+sdj1yf	In the building dock, a gantry crane lowers the first block onto rows of keel blocks. This is the keel laying, often marked with a ceremony and a coin placed under the block for luck.
+bo9qsa	Joining the blocks
+1snwawr	Block by block the hull grows, each one welded to the next. Last comes the superstructure, built as one large block. A big ship is put together from a few hundred blocks in a few months.
+114lqku	Afloat
+ue9499	The dock is flooded and the ship floats for the first time. The dock gate opens and tugs pull her out to the fitting-out quay. Other yards build on a sloping slipway and let the hull slide into the water.
+11zzsnt	Hogging and sagging
+1nkqer6	Along a ship, weight and buoyancy are never spread the same way. The engine and the cargo press down in some places, while the water pushes up all along the bottom. The difference tries to bend the hull, like a long beam.
+1i6vijm	Hogging
+jqmfmi	With a wave crest under the middle and the ends over troughs, the bow and stern lose support and drop. The hull bends with its middle up: hogging. The deck is pulled apart and the bottom is pressed together.
+b1te1d	Sagging
+ed40ex	With crests at both ends and a trough in the middle, the middle loses support and drops: sagging. Now the deck is squeezed and the bottom is stretched. At sea a ship goes from one to the other with every wave.
+1ou3x5w	The hull girder
+be3aqt	The hull works as one long box girder. Like the flanges of an I-beam, the deck and the bottom carry most of the bending, so they get the thickest plates and run with longitudinals. Before sailing, the loading computer checks that the cargo does not bend the hull too far.
+153kggc	Hull materials
+1ea4gpw	Steel
+1yhvnci	Almost every large ship is built of steel. It is strong, cheap and easy to weld, and a shipyard can repair it almost anywhere. Its weak points are its weight and rust: sea water and air attack it, so it must be painted and protected.
+1pimbfq	Aluminium
+1e2hyvg	Aluminium weighs roughly half as much as steel for the same strength, so it is used where speed matters: fast ferries, patrol boats and racing yachts. It does not rust, but it costs more, is harder to weld and loses its strength sooner in a fire.
+1xuzxw4	Composite
+glzqhp	Composite, or GRP, is glass or carbon fibre set in resin, often around a light foam core. It is light, never rusts and can be moulded into any shape, which suits yachts, lifeboats and rescue boats. Minehunters use it because it is not magnetic. It burns, though, and old hulls are hard to recycle.
+17pbjfu	Steel and aluminium together
+9ffyrn	Many cruise ships, ferries and warships have a steel hull with an aluminium superstructure: less weight high up makes the ship more stable. The two metals cannot simply be welded together, and touching in sea water they corrode, so they are joined with a special bonded strip of steel and aluminium.
+154t3j8	Rust, paint and anodes
+17og0ef	Rust
+1oebbf3	Steel rusts wherever water and oxygen reach it, and salty sea water makes it much faster. So the steel is blasted clean and given a system of paint: a primer, two or more thick coats of epoxy and a top coat, each sealing the one below.
+ymtz91	Antifouling
+bg64bk	Under water, weed, shells and barnacles settle on the hull. A fouled hull is rough, and the ship may need a third more fuel for the same speed. Antifouling paint on the underwater hull keeps it smooth and clean.
+j06t4h	Sacrificial anodes
+1rzrq3y	Where the paint is damaged, the steel would still corrode. Blocks of zinc or aluminium, the anodes, are fixed to the hull, the rudder and near the propeller. In sea water they corrode instead of the steel: they are sacrificed. Big ships may use a small electric current instead.
+19lozse	In dry dock
+nhfn17	Every few years the ship goes into dry dock. The water is pumped out and the ship settles on keel blocks. The hull is cleaned and repainted, worn anodes are replaced, and the propeller, rudder and valves are checked.
 1n1e26d	Quay
 1uc1qei	Berth
 l336em	Fenders
@@ -216,8 +251,6 @@ b3emwp	Ballast tanks
 qtapxo	Shiploader
 ct5tqf	Cargo
 wohexv	Ballast pumped out
-b1te1d	Sagging
-1i6vijm	Hogging
 1qzuodd	Hatch covers closed
 6wvjwh	Load line
 4t9dal	Loaded draught
@@ -331,6 +364,53 @@ gj9bdk	Loaded to the summer mark
 93sdj	In fresh water she floats deeper
 7w4560	Draught marks
 1x1kf43	Draught 8.40 m
+1lr5sd6	In the workshop
+1g3ozxt	Steel plates
+huz0ko	Stiffeners welded on
+1ds5xwz	A finished block
+17qxby3	The building dock
+19thxer	First block: keel laying
+1nu43p2	Blocks welded together
+bmh9f8	Superstructure block
+79rjtk	The dock is flooded
+18xbvll	Afloat for the first time
+1cy4fcx	Dock gate
+1p743ri	Weight presses down
+1u2yzne	Buoyancy pushes up
+huv6ky	Hogging: a crest under the middle
+13divek	Deck stretched
+st2ppa	Bottom squeezed
+1sfqbyj	Sagging: crests at both ends
+jgzy6w	Deck squeezed
+14qbulm	Bottom stretched
+11tzk0n	Deck and bottom are the flanges
+18g10ig	The hull is a box girder
+rsqskc	The loading computer checks the bending
+1pjnnu0	Strong, cheap, easy to weld
+wowmbx	Heavy, and it rusts
+r6e4q8	Almost all large ships
+15qk309	Half the weight of steel
+1j9h4zo	Costly, weaker in a fire
+1c2ee63	Fast ferries and patrol boats
+1hn6bdi	Composite (GRP)
+x9kdhd	Light, no rust, any shape
+ml8zf4	Burns, hard to recycle
+2nyieg	Yachts, lifeboats, minehunters
+640pwo	Steel and aluminium
+11lie7k	Lighter on top: more stable
+1xi2t4w	Joined by a bonded strip
+1nrhkvd	Cruise ships and warships
+8savmy	Hull weight
+sesiy9	Bare steel rusts
+1luwpbw	Primer and coats of paint
+1nrnies	Rust needs water and oxygen
+1sz6yth	Fouled: rough and slow
+ztnze6	Antifouling keeps it smooth
+iz0ls9	Zinc anodes
+1cer1vy	They corrode instead of the steel
+jrpso1	In dry dock every few years
+1455b98	Cleaned and repainted
+bwkfw3	New anodes
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -471,6 +551,7 @@ pckhfd	See it on the {ship}
 1k72qkl	See it on the {ship} ({view})
 foo2qb	Link copied
 867cs4	Copy link to this part
+4ls90e	Ship structure
 1y7mixd	Swipe sideways to see the whole drawing. Swipe on at either end to turn the ship.
 tnxce2	Swipe sideways to see the whole drawing.
 1113r7c	Pinch to zoom in on the details.
@@ -537,6 +618,38 @@ i4vpik	Keel
 1ajc41g	A wall inside the ship. Watertight bulkheads split the hull into compartments, so one leak cannot flood the whole ship. The collision bulkhead, just behind the bow, is the strongest.
 4x2nd4	Deck
 12p6pho	A floor of the ship. The main deck closes the top of the hull; the decks above it belong to the superstructure.
+1bgvvdy	Shell plating
+5qjvkp	The steel plates that form the skin of the hull: bottom, sides and deck. They are welded edge to edge and are usually 10 to 25 mm thick on a big ship.
+6ft4kn	Strake
+1flhpyj	One row of hull plates running along the ship. The sheer strake is the top row of the side, where the side meets the deck; it is extra thick because the stress there is highest.
+q7q9fq	Frame
+bq8nke	One of the ribs of the ship: a stiffener on the inside of the shell, repeated every half metre to a metre. Frames are numbered from the stern, so “frame 120” tells you where something is.
+14vj349	Longitudinal
+1el72w8	A stiffener running along the ship, under the deck, on the bottom and in the tanks. Long ships are built with longitudinals, because they add to the strength of the hull along its length.
+1kftkxk	Girder
+zw00rx	A deep plate or beam that carries the stiffeners, like the centre girder in the double bottom. The whole hull also works as one long box girder: the hull girder.
+1u9tni0	Bilge
+594oyr	The rounded turn of the hull between the bottom and the side. Inside the ship it also means the lowest part, where leaking water collects and is pumped out.
+1e8ji2z	Hopper and topside tanks
+a87cfg	The sloping ballast tanks in the lower and upper corners of a bulk carrier's hold. The slopes guide the cargo to the middle and stop grain from shifting.
+1l0ixot	Sheer and camber
+urg9q0	Sheer is the upward curve of the deck towards the bow and stern; camber is the curve across the deck, higher in the middle, so water runs off to the sides.
+1jxtttm	Cofferdam
+1iahvui	A narrow empty space between two tanks or bulkheads. It keeps different liquids apart, for example fuel and drinking water, so a leak cannot mix them.
+1457uvd	Scantlings
+w4ad85	The sizes of the structural parts: plate thicknesses and the dimensions of frames, longitudinals and girders. They are worked out from the rules of a classification society.
+hq0dor	Classification society
+18g3juh	An organisation such as Lloyd's Register, DNV, ABS or Bureau Veritas that writes rules for building ships, checks the drawings and surveys the ship throughout its life. Insurers and ports want a ship “in class”.
+pl5y7s	The bending of the hull in waves. Hogging: a crest under the middle, the ends drop and the deck is stretched. Sagging: crests at the ends, the middle drops and the deck is squeezed.
+1gg5fya	Block
+10a8y80	A large section of a ship, built and fitted out in the shipyard's workshops and then lifted into the dock. A big ship is put together from a few hundred blocks.
+18gn4f3	Welding
+b2iife	Joining steel by melting the edges together. Welded hulls replaced riveted ones in the 1940s and 1950s: they are lighter and watertight without caulking.
+12o42zg	A light metal used for fast ferries, patrol boats and superstructures. An aluminium structure weighs roughly half as much as the same structure in steel, but costs more and loses strength sooner in a fire.
+1hzcuhz	Glass or carbon fibre set in resin, also called fibreglass or GRP. It is light, does not rust and can be moulded into any shape; yachts, lifeboats and minehunters are made of it.
+1m3neo1	Special paint on the underwater hull that stops weed, shells and barnacles from growing on it. A fouled hull is rough and needs much more fuel.
+1hcl64o	Anode
+t31bdn	A block of zinc or aluminium fixed to the hull. In sea water it corrodes instead of the steel, so it is “sacrificed” and renewed in dry dock. Big ships may use a small electric current instead.
 14g0orn	Forecastle
 mt58l6	The raised deck right at the bow, where the anchors and mooring winches are. Sailors say “foc’sle”.
 1hz8j2x	Superstructure
@@ -829,7 +942,6 @@ eh4wuk	Stoppers for anchor handling
 b3xg95	Stern tube
 8ygej7	Transverse thruster
 ys7fse	A tunnel thruster in the stern. With the bow thrusters it can push the ship sideways and hold it next to a platform.
-1jxtttm	Cofferdam
 1c7so4e	An empty space between tanks, so a leak from one tank cannot contaminate the next.
 s6jjv6	Tanks for dry bulk cargo, e.g. cement
 1fsptn9	Pressure tanks below deck for dry bulk such as cement, which is blown ashore to the platform with compressed air.
@@ -1774,3 +1886,44 @@ op5xnq	Barge
 1v08is0	A box-shaped hull with no engine, pushed by the push boat. Barges are coupled together in a convoy.
 1xo4jnr	Cargo of coal
 1o3y9qf	Bulk cargo such as coal, ore or sand, carried in open barges.
+# ship hull
+r87023	Hull structure
+1as0du	Hull structure: midship section of a bulk carrier
+y18gbz	A cut straight across the middle of a bulk carrier, looking forward. A steel hull is a long box girder: plates for the skin, and frames, longitudinals and girders inside that keep the plates from buckling.
+ccmhen	Ship
+1hx6q9h	Panamax bulk carrier
+vz2atb	32.2 m
+1lu11u2	Depth
+1q1jkff	18 m
+f9imys	Plating
+1jzp9dc	12 to 20 mm steel
+12bdftx	The backbone of the ship: a thick, flat plate along the middle of the bottom, from bow to stern. The centre girder stands on it.
+36ypdb	Bottom shell plating
+17da44z	The steel plates of the bottom, about 15 to 20 mm thick. Together with the deck, they carry most of the bending of the hull in waves.
+c1oe61	A second, inner bottom about 1.5 to 2 metres above the outer one. If the ship runs aground, the inner bottom keeps the water out of the hold. The space between is used for ballast water and fuel.
+1yajgcb	Centre girder
+1u3lz1o	A tall plate standing on the keel along the middle of the ship, inside the double bottom. It stiffens the bottom along its length.
+q9caf1	Floor
+176i9ni	An upright plate across the double bottom at every frame or every few frames. The oval lightening holes save weight and let people crawl through to inspect the tanks.
+i9ak8y	Tank top
+13lv5v8	The inner bottom plating, which is also the floor of the hold. In a bulk carrier it is extra thick, because grabs and heavy ore land on it.
+11f2okx	Hopper tank
+wni0x9	The sloping tank in the lower corner of the hold. The slope makes bulk cargo slide to the middle, under the hatch, where the grabs can reach it. It holds ballast water.
+1y24ywl	A long fin along the turn of the bilge. It does not steer: it damps the rolling of the ship in a beam sea.
+1hocevf	Side shell plating
+cnci5k	The steel plates of the ship's side. Below the waterline they are painted with antifouling, so weed and barnacles do not grow on them.
+xy808b	Side frame
+ylrf3o	The ribs of the ship: upright stiffeners on the side shell inside the hold, about 0.8 m apart. Brackets at both ends join them to the tanks above and below.
+1ljqwah	Topside tank
+1i98rhm	The sloping tank under the deck at the side of the hatch. It holds ballast water high up, which helps a ship with heavy ore not to roll too quickly, and its slope keeps grain from shifting.
+1ohuwnw	Sheer strake
+1ce8bin	The top row of side shell plates, where the side meets the deck. It is thicker than the rest, because the bending stress of the hull is highest at the deck edge.
+rsu313	The uppermost continuous deck. With the bottom it forms the flanges of the hull girder, so it is made of thick plate and stiffened by longitudinals underneath.
+akavx0	The steel wall around the hatch opening, about 1.5 m high. It keeps seas off the hatch and carries the hatch cover.
+in9uck	The steel lid on the hatch. It must be watertight; most bulk carriers have covers that fold or roll to the side.
+1tm0dnr	The space for the cargo: ore, coal, grain, fertiliser. A large bulk carrier has seven to nine holds in a row, divided by watertight bulkheads.
+1r5qn4e	Longitudinals
+1yv73jj	Stiffeners running along the ship under the deck, on the bottom and in the tanks. Long ships are built this way, because longitudinals add to the strength of the hull girder.
+ddlpf7	Side girder
+qgucac	A plate like the centre girder, further out in the double bottom. It divides the double bottom into separate tanks.
+1w51vj4	The rounded turn of the hull between the bottom and the side. Inside the ship, bilge also means the lowest part where water collects.

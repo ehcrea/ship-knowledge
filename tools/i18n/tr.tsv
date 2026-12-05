@@ -1786,3 +1786,155 @@ hbkgot	Gemi parçaları için etkileşimli rehber: etiketli çizimlerle {ships} 
 icv46o	Her geminin yandan, önden, arkadan ve üstten görünüşlerinde numaralı parçaların üzerine gelin, gemilerin nasıl bağlandığını, kilitlerden geçtiğini, demirlediğini, yük aldığını ve dik kaldığını gösteren kısa animasyonları izleyin, kelimelere sözlükte bakın, sonra bir testle kendinizi sınayın.
 cegybp	Parçalar
 19g1wuo	Etkileşimli çizimleri ve animasyonları görmek için JavaScript'i açın.
+xi3ehg	Bir gemi nasıl inşa edilir
+1g7r4hd	Saclardan bloklara
+lbfteb	Çelik bir gemi düz saclar olarak başlar. Makineler onları biçimine göre keser, kaynakçılar da bir yüzüne takviyeler kaynatarak paneller yapar. Paneller birbirine kaynatılarak bloklar oluşur: teknenin büyük, kutu biçimli, borusu ve kablosu şimdiden döşenmiş parçaları.
+1wzuty3	İlk blok
+sdj1yf	İnşa havuzunda bir portal vinç ilk bloğu sıra sıra dizilmiş takozların üzerine indirir. Bu, omurga koyma törenidir; çoğu zaman bir törenle kutlanır ve uğur getirsin diye bloğun altına bir madeni para konur.
+bo9qsa	Blokları birleştirmek
+1snwawr	Tekne blok blok büyür; her blok bir sonrakine kaynatılır. En son, tek büyük bir blok olarak yapılan üst yapı gelir. Büyük bir gemi birkaç yüz bloktan birkaç ayda bir araya getirilir.
+114lqku	Su üstünde
+ue9499	Havuz su ile doldurulur ve gemi ilk kez yüzer. Havuz kapısı açılır, römorkörler onu donatım rıhtımına çeker. Bazı tersaneler eğimli bir kızakta inşa eder ve tekneyi suya kaydırır.
+11zzsnt	Kamburlaşma ve çökme
+1nkqer6	Bir gemi boyunca ağırlık ve kaldırma kuvveti hiçbir zaman aynı biçimde dağılmaz. Makine ve yük bazı yerlerde aşağı bastırır, su ise tüm dip boyunca yukarı iter. Aradaki fark, tekneyi uzun bir kiriş gibi bükmeye çalışır.
+jqmfmi	Ortada bir dalga tepesi ve uçlar dalga çukurları üzerindeyken baş ve kıç desteğini kaybeder ve aşağı düşer. Tekne ortası yukarıda olacak biçimde bükülür: kamburlaşma (hogging). Güverte çekilip uzar, dip ise sıkışır.
+ed40ex	Her iki uçta dalga tepeleri ve ortada bir çukur varken orta desteğini kaybeder ve aşağı düşer: çökme (sagging). Şimdi güverte sıkışır, dip uzar. Denizde gemi her dalgada birinden ötekine geçer.
+1ou3x5w	Tekne kirişi
+be3aqt	Tekne tek, uzun bir kutu kiriş gibi çalışır. Bir I profilin başlıkları gibi, eğilmenin çoğunu güverte ve dip taşır; bu yüzden en kalın saclar ve boyuna takviyeler onlardadır. Gemi kalkmadan önce yükleme bilgisayarı yükün tekneyi fazla bükmediğini kontrol eder.
+153kggc	Tekne malzemeleri
+1ea4gpw	Çelik
+1yhvnci	Büyük gemilerin neredeyse hepsi çelikten yapılır. Çelik güçlü, ucuz ve kolay kaynak yapılır; tersaneler onu neredeyse her yerde onarabilir. Zayıf yanları ağırlığı ve paslanmasıdır: deniz suyu ve hava ona saldırır, bu yüzden boyanması ve korunması gerekir.
+1pimbfq	Alüminyum
+1e2hyvg	Alüminyum aynı dayanım için çeliğin kabaca yarısı kadar ağırdır, bu yüzden hızın önemli olduğu yerlerde kullanılır: hızlı feribotlar, karakol botları ve yarış yatları. Paslanmaz ama daha pahalıdır, kaynağı daha zordur ve yangında dayanımını daha çabuk kaybeder.
+1xuzxw4	Kompozit
+glzqhp	Kompozit ya da CTP, reçine içine gömülmüş cam veya karbon elyaftır; çoğu zaman hafif bir köpük çekirdeğin çevresine yapılır. Hafiftir, hiç paslanmaz ve her biçime kalıplanabilir; bu da yatlara, filikalara ve kurtarma botlarına uygundur. Mayın avlama gemileri manyetik olmadığı için onu kullanır. Ama yanar ve eski tekneler zor geri dönüştürülür.
+17pbjfu	Çelik ve alüminyum birlikte
+9ffyrn	Birçok yolcu gemisi, feribot ve savaş gemisinin çelik bir teknesi ve alüminyum bir üst yapısı vardır: yukarıdaki ağırlığın azalması gemiyi daha dengeli yapar. İki metal doğrudan birbirine kaynatılamaz ve deniz suyunda birbirine değince korozyona uğrar; bu yüzden çelik ve alüminyumdan yapılmış özel bir bağlantı şeridiyle birleştirilirler.
+154t3j8	Pas, boya ve anotlar
+17og0ef	Pas
+1oebbf3	Çelik, su ve oksijenin ulaştığı her yerde paslanır ve tuzlu deniz suyu bunu çok hızlandırır. Bu yüzden çelik kumlanarak temizlenir ve bir boya sistemiyle kaplanır: bir astar, iki veya daha fazla kalın epoksi kat ve bir son kat; her biri alttakini kapatır.
+ymtz91	Zehirli boya (antifouling)
+bg64bk	Su altında yosun, kabuklular ve midye benzeri canlılar teknenin üzerine yerleşir. Kirlenmiş bir tekne pürüzlüdür ve gemi aynı hız için üçte bir daha fazla yakıt harcayabilir. Su altı teknesindeki zehirli boya onu pürüzsüz ve temiz tutar.
+j06t4h	Kurban (galvanik) anotlar
+1rzrq3y	Boyanın hasar gördüğü yerlerde çelik yine de korozyona uğrar. Tekneye, dümene ve pervanenin yakınına çinko veya alüminyum bloklar, yani anotlar takılır. Deniz suyunda çelik yerine onlar aşınır: feda edilirler. Büyük gemiler bunun yerine küçük bir elektrik akımı kullanabilir.
+19lozse	Kuru havuzda
+nhfn17	Gemi birkaç yılda bir kuru havuza girer. Su boşaltılır ve gemi takozların üzerine oturur. Tekne temizlenip yeniden boyanır, aşınmış anotlar değiştirilir ve pervane, dümen ve valfler kontrol edilir.
+1lr5sd6	Atölyede
+1g3ozxt	Çelik saclar
+huz0ko	Takviyeler kaynatılır
+1ds5xwz	Bitmiş bir blok
+17qxby3	İnşa havuzu
+19thxer	İlk blok: omurga koyma
+1nu43p2	Bloklar birbirine kaynatılır
+bmh9f8	Üst yapı bloğu
+79rjtk	Havuz su ile doldurulur
+18xbvll	İlk kez yüzüyor
+1cy4fcx	Havuz kapısı
+1p743ri	Ağırlık aşağı bastırır
+1u2yzne	Kaldırma kuvveti yukarı iter
+huv6ky	Kamburlaşma: ortada dalga tepesi
+13divek	Güverte uzar
+st2ppa	Dip sıkışır
+1sfqbyj	Çökme: iki uçta dalga tepeleri
+jgzy6w	Güverte sıkışır
+14qbulm	Dip uzar
+11tzk0n	Güverte ve dip başlıklardır
+18g10ig	Tekne bir kutu kiriştir
+rsqskc	Yükleme bilgisayarı eğilmeyi denetler
+1pjnnu0	Güçlü, ucuz, kolay kaynak
+wowmbx	Ağır ve paslanır
+r6e4q8	Neredeyse tüm büyük gemiler
+15qk309	Çeliğin yarısı ağırlığında
+1j9h4zo	Pahalı, yangında zayıf
+1c2ee63	Hızlı feribotlar, karakol botları
+1hn6bdi	Kompozit (CTP)
+x9kdhd	Hafif, paslanmaz, her biçim
+ml8zf4	Yanar, zor geri dönüşür
+2nyieg	Yatlar, filikalar, mayın avcıları
+640pwo	Çelik ve alüminyum
+11lie7k	Üstü hafif: daha dengeli
+1xi2t4w	Bağlantı şeridiyle birleşir
+1nrhkvd	Yolcu ve savaş gemileri
+8savmy	Tekne ağırlığı
+sesiy9	Çıplak çelik paslanır
+1luwpbw	Astar ve boya katları
+1nrnies	Pas için su ve oksijen gerekir
+1sz6yth	Kirli: pürüzlü ve yavaş
+ztnze6	Zehirli boya onu pürüzsüz tutar
+iz0ls9	Çinko anotlar
+1cer1vy	Çelik yerine onlar aşınır
+jrpso1	Birkaç yılda bir kuru havuzda
+1455b98	Temizlenir ve yeniden boyanır
+bwkfw3	Yeni anotlar
+4ls90e	Gemi yapısı
+1bgvvdy	Dış kaplama
+5qjvkp	Teknenin derisini oluşturan çelik saclar: dip, bordalar ve güverte. Kenar kenara kaynatılırlar ve büyük bir gemide genellikle 10 ile 25 mm kalınlığındadırlar.
+6ft4kn	Sac sırası
+1flhpyj	Gemi boyunca uzanan bir sıra tekne sacı. Borda üst sırası (şirlik), bordanın güverteyle birleştiği en üst sıradır; gerilme orada en yüksek olduğu için ekstra kalındır.
+q7q9fq	Posta
+bq8nke	Geminin kaburgalarından biri: kaplamanın iç yüzünde, her yarım metre ile bir metrede bir tekrarlanan bir takviye. Postalar kıçtan başlayarak numaralanır, böylece “120. posta” bir şeyin nerede olduğunu söyler.
+14vj349	Boyuna takviye
+1el72w8	Gemi boyunca, güvertenin altında, dipte ve tanklarda uzanan bir takviye. Uzun gemiler boyuna takviyelerle inşa edilir, çünkü bunlar teknenin boyuna dayanımına katkıda bulunur.
+1kftkxk	Kiriş
+zw00rx	Takviyeleri taşıyan derin bir sac ya da kiriş; çift dipteki merkez kirişi gibi. Teknenin tamamı da tek ve uzun bir kutu kiriş gibi çalışır: tekne kirişi.
+1u9tni0	Sintine ve karina dönümü
+594oyr	Teknenin dip ile borda arasındaki yuvarlak dönüşü. Geminin içinde ise sızan suyun toplandığı ve pompalandığı en alt kısım anlamına da gelir (sintine).
+1e8ji2z	Hopper ve üst yan tanklar
+a87cfg	Bir dökme yük gemisinin ambarının alt ve üst köşelerindeki eğimli balast tankları. Eğimler yükü ortaya yönlendirir ve tahılın kaymasını önler.
+1l0ixot	Şiyer ve güverte bombesi
+urg9q0	Şiyer, güvertenin baş ve kıça doğru yukarı kıvrılmasıdır; bombe ise güvertenin enine eğrisidir, ortası daha yüksektir, böylece su yanlara akar.
+1iahvui	İki tank veya perde arasındaki dar, boş bir alan. Farklı sıvıları, örneğin yakıtı ve içme suyunu ayrı tutar, böylece bir sızıntı onları karıştıramaz.
+1457uvd	Boyutlandırma (skantling)
+w4ad85	Yapı elemanlarının boyutları: sac kalınlıkları ve postaların, boyuna takviyelerin ve kirişlerin ölçüleri. Bir klas kuruluşunun kurallarından hesaplanırlar.
+hq0dor	Klas kuruluşu
+18g3juh	Lloyd's Register, DNV, ABS veya Bureau Veritas gibi, gemi inşası için kurallar yazan, çizimleri kontrol eden ve gemiyi ömrü boyunca denetleyen bir kuruluş. Sigortacılar ve limanlar geminin “klasta” olmasını ister.
+pl5y7s	Teknenin dalgalarda eğilmesi. Kamburlaşma: ortada bir dalga tepesi, uçlar düşer ve güverte uzar. Çökme: uçlarda tepeler, orta düşer ve güverte sıkışır.
+1gg5fya	Blok
+10a8y80	Tersanenin atölyelerinde inşa edilip donatılan, sonra havuza kaldırılan büyük bir gemi parçası. Büyük bir gemi birkaç yüz bloktan bir araya getirilir.
+18gn4f3	Kaynak
+b2iife	Çeliği kenarlarını eriterek birleştirmek. Kaynaklı tekneler 1940'larda ve 1950'lerde perçinli teknelerin yerini aldı: daha hafiftirler ve kalafat olmadan su geçirmezler.
+12o42zg	Hızlı feribotlarda, karakol botlarında ve üst yapılarda kullanılan hafif bir metal. Alüminyum bir yapı, çelikteki aynı yapının kabaca yarısı ağırlığındadır, ama daha pahalıdır ve yangında dayanımını daha çabuk kaybeder.
+1hzcuhz	Reçine içine gömülmüş cam veya karbon elyaf; fiberglas ya da CTP olarak da bilinir. Hafiftir, paslanmaz ve her biçime kalıplanabilir; yatlar, filikalar ve mayın avlama gemileri bundan yapılır.
+1m3neo1	Su altı teknesine sürülen ve yosun, kabuklu ve midye benzeri canlıların büyümesini önleyen özel boya. Kirlenmiş bir tekne pürüzlüdür ve çok daha fazla yakıt harcar.
+1hcl64o	Anot
+t31bdn	Tekneye takılan bir çinko veya alüminyum blok. Deniz suyunda çelik yerine o aşınır; yani “feda edilir” ve kuru havuzda yenilenir. Büyük gemiler bunun yerine küçük bir elektrik akımı kullanabilir.
+r87023	Tekne yapısı
+1as0du	Tekne yapısı: bir dökme yük gemisinin orta kesiti
+y18gbz	Bir dökme yük gemisinin tam ortasından, başa doğru bakılarak alınmış bir kesit. Çelik bir tekne uzun bir kutu kiriştir: deri için saclar, içeride de sacların burkulmasını önleyen postalar, boyuna takviyeler ve kirişler.
+ccmhen	Gemi
+1hx6q9h	Panamax dökme yük gemisi
+vz2atb	32,2 m
+1lu11u2	Derinlik
+1q1jkff	18 m
+f9imys	Kaplama
+1jzp9dc	12-20 mm çelik
+12bdftx	Geminin bel kemiği: dibin ortası boyunca, baştan kıça uzanan kalın, düz bir sac. Merkez kirişi onun üzerinde durur.
+36ypdb	Dip kaplaması
+17da44z	Dibin çelik sacları, yaklaşık 15-20 mm kalınlığında. Güverteyle birlikte, teknenin dalgalardaki eğilmesinin çoğunu taşırlar.
+c1oe61	Dış dibin yaklaşık 1,5-2 metre üstünde ikinci bir iç dip. Gemi karaya oturursa iç dip suyu ambarın dışında tutar. Aradaki boşluk balast suyu ve yakıt için kullanılır.
+1yajgcb	Merkez kirişi
+1u3lz1o	Çift dibin içinde, geminin ortası boyunca omurganın üzerinde duran yüksek bir sac. Dibi boyuna doğrultuda sağlamlaştırır.
+q9caf1	Döşek
+176i9ni	Çift dibin enine, her postada veya birkaç postada bir duran dik bir sac. Oval hafifletme delikleri ağırlıktan tasarruf sağlar ve insanların tankları denetlemek için içinden geçebilmesini sağlar.
+i9ak8y	İç dip (tank tavanı)
+13lv5v8	İç dip kaplaması; aynı zamanda ambarın tabanıdır. Dökme yük gemisinde ekstra kalındır, çünkü kepçeler ve ağır cevher onun üzerine düşer.
+11f2okx	Hopper tankı
+wni0x9	Ambarın alt köşesindeki eğimli tank. Eğim, dökme yükün ortaya, ambar ağzının altına, kepçelerin ulaşabileceği yere kaymasını sağlar. Balast suyu taşır.
+1y24ywl	Karina dönümü boyunca uzanan uzun bir yüzgeç. Yön vermez: beam denizinde geminin yalpasını azaltır.
+1hocevf	Borda kaplaması
+cnci5k	Geminin bordasının çelik sacları. Su hattının altında, yosun ve midyelerin üremesini önlemek için zehirli boya ile boyanır.
+xy808b	Borda postası
+ylrf3o	Geminin kaburgaları: ambarın içinde borda kaplaması üzerinde, yaklaşık 0,8 m aralıklı dik takviyeler. İki uçtaki braketler onları üstteki ve alttaki tanklara bağlar.
+1ljqwah	Üst yan tank
+1i98rhm	Güvertenin altında, ambar ağzının yanındaki eğimli tank. Balast suyunu yüksekte tutar; bu da ağır cevher yüklü bir geminin çok hızlı yalpa yapmamasına yardım eder, eğimi de tahılın kaymasını önler.
+1ohuwnw	Borda üst sırası (şirlik)
+1ce8bin	Bordanın güverteyle birleştiği en üst sac sırası. Teknenin eğilme gerilmesi güverte kenarında en yüksek olduğundan diğerlerinden kalındır.
+rsu313	En üstteki sürekli güverte. Diple birlikte tekne kirişinin başlıklarını oluşturur; bu yüzden kalın sactan yapılır ve altından boyuna takviyelerle güçlendirilir.
+akavx0	Ambar ağzının çevresindeki, yaklaşık 1,5 m yüksekliğindeki çelik duvar. Denizi ambar ağzından uzak tutar ve ambar kapağını taşır.
+in9uck	Ambar ağzının çelik kapağı. Su geçirmez olmalıdır; çoğu dökme yük gemisinin kapakları katlanarak ya da yana kayarak açılır.
+1tm0dnr	Yükün konduğu alan: cevher, kömür, tahıl, gübre. Büyük bir dökme yük gemisinde, su geçirmez perdelerle ayrılmış, art arda yedi ile dokuz ambar bulunur.
+1r5qn4e	Boyuna takviyeler
+1yv73jj	Güvertenin altında, dipte ve tanklarda gemi boyunca uzanan takviyeler. Uzun gemiler böyle inşa edilir, çünkü boyuna takviyeler tekne kirişinin dayanımına katkıda bulunur.
+ddlpf7	Yan kiriş
+qgucac	Merkez kirişine benzeyen, çift dipte daha dışarıda duran bir sac. Çift dibi ayrı tanklara böler.
+1w51vj4	Teknenin dip ile borda arasındaki yuvarlak dönüşü. Geminin içinde ise sintine, suyun toplandığı en alt kısım demektir.

@@ -1786,3 +1786,155 @@ hbkgot	Interaktiver Leitfaden zu Schiffsteilen: {ships} Schiffe und Offshore-Ein
 icv46o	Fahre über die nummerierten Teile jedes Schiffes in Seiten-, Vorder-, Rück- und Draufsicht, sieh dir kurze Animationen an, wie Schiffe festmachen, Schleusen passieren, ankern, Ladung nehmen und aufrecht bleiben, schlag die Begriffe im Glossar nach und teste dich dann mit einem Quiz.
 cegybp	Teile
 19g1wuo	Aktiviere JavaScript, um die interaktiven Zeichnungen und Animationen zu sehen.
+xi3ehg	Wie ein Schiff gebaut wird
+1g7r4hd	Aus Platten werden Sektionen
+lbfteb	Ein Stahlschiff beginnt als flache Platten. Maschinen schneiden sie zu, und Schweißer machen daraus Paneele mit Steifen auf einer Seite. Die Paneele werden zu Sektionen verschweißt: großen, kastenförmigen Rumpfteilen, in denen Rohre und Kabel schon verlegt sind.
+1wzuty3	Die erste Sektion
+sdj1yf	Im Baudock setzt ein Portalkran die erste Sektion auf Reihen von Kielpallen. Das ist die Kiellegung, oft mit einer Feier und einer Münze unter der Sektion, die Glück bringen soll.
+bo9qsa	Sektionen verbinden
+1snwawr	Sektion für Sektion wächst der Rumpf, jede an die nächste geschweißt. Zuletzt kommt der Aufbau, als eine große Sektion gebaut. Ein großes Schiff wird in wenigen Monaten aus einigen hundert Sektionen zusammengesetzt.
+114lqku	Aufgeschwommen
+ue9499	Das Dock wird geflutet, und das Schiff schwimmt zum ersten Mal. Das Docktor öffnet sich, und Schlepper ziehen es zur Ausrüstungspier. Andere Werften bauen auf einer schrägen Helling und lassen den Rumpf ins Wasser gleiten.
+11zzsnt	Aufbiegen und Durchbiegen
+1nkqer6	Entlang eines Schiffes sind Gewicht und Auftrieb nie gleich verteilt. Maschine und Ladung drücken an manchen Stellen nach unten, während das Wasser am ganzen Boden nach oben drückt. Der Unterschied versucht, den Rumpf wie einen langen Balken zu biegen.
+jqmfmi	Mit einem Wellenberg unter der Mitte und den Enden über Wellentälern verlieren Bug und Heck ihren Halt und sinken ab. Der Rumpf biegt sich mit der Mitte nach oben: Aufbiegen (Hogging). Das Deck wird gedehnt, der Boden gestaucht.
+ed40ex	Mit Wellenbergen an beiden Enden und einem Tal in der Mitte verliert die Mitte ihren Halt und sinkt: Durchbiegen (Sagging). Jetzt wird das Deck gestaucht und der Boden gedehnt. Auf See wechselt ein Schiff mit jeder Welle zwischen beidem.
+1ou3x5w	Der Schiffsträger
+be3aqt	Der Rumpf wirkt wie ein langer Kastenträger. Wie die Gurte eines Doppel-T-Trägers tragen Deck und Boden den größten Teil der Biegung, deshalb bekommen sie die dicksten Platten und Längsspanten. Vor dem Auslaufen prüft der Ladungsrechner, dass die Ladung den Rumpf nicht zu stark biegt.
+153kggc	Rumpfwerkstoffe
+1ea4gpw	Stahl
+1yhvnci	Fast jedes große Schiff ist aus Stahl gebaut. Er ist fest, billig und gut schweißbar, und eine Werft kann ihn fast überall reparieren. Seine Schwächen sind das Gewicht und der Rost: Seewasser und Luft greifen ihn an, darum muss er gestrichen und geschützt werden.
+1pimbfq	Aluminium
+1e2hyvg	Aluminium wiegt bei gleicher Festigkeit etwa halb so viel wie Stahl und wird deshalb verwendet, wo es auf Tempo ankommt: Schnellfähren, Patrouillenboote und Rennyachten. Es rostet nicht, ist aber teurer, schwerer zu schweißen und verliert im Brand schneller seine Festigkeit.
+1xuzxw4	Verbundwerkstoff
+glzqhp	Verbundwerkstoff oder GFK ist Glas- oder Kohlefaser in Harz, oft um einen leichten Schaumkern. Er ist leicht, rostet nie und lässt sich in jede Form bringen, was zu Yachten, Rettungsbooten und Seenotrettern passt. Minenjagdboote nutzen ihn, weil er nicht magnetisch ist. Er brennt aber, und alte Rümpfe sind schwer zu recyceln.
+17pbjfu	Stahl und Aluminium zusammen
+9ffyrn	Viele Kreuzfahrtschiffe, Fähren und Kriegsschiffe haben einen Stahlrumpf mit einem Aufbau aus Aluminium: weniger Gewicht oben macht das Schiff stabiler. Die beiden Metalle lassen sich nicht einfach verschweißen, und wenn sie sich im Seewasser berühren, korrodieren sie, darum werden sie mit einem besonderen, verbundenen Übergangsstreifen aus Stahl und Aluminium verbunden.
+154t3j8	Rost, Farbe und Anoden
+17og0ef	Rost
+1oebbf3	Stahl rostet überall, wo Wasser und Sauerstoff ihn erreichen, und salziges Seewasser beschleunigt das stark. Darum wird der Stahl sauber gestrahlt und bekommt ein Anstrichsystem: eine Grundierung, zwei oder mehr dicke Schichten Epoxid und einen Deckanstrich, die jeweils die Schicht darunter versiegeln.
+ymtz91	Antifouling
+bg64bk	Unter Wasser setzen sich Algen, Muscheln und Seepocken am Rumpf fest. Ein bewachsener Rumpf ist rau, und das Schiff braucht für dieselbe Geschwindigkeit womöglich ein Drittel mehr Brennstoff. Antifouling am Unterwasserschiff hält ihn glatt und sauber.
+j06t4h	Opferanoden
+1rzrq3y	Wo die Farbe beschädigt ist, würde der Stahl trotzdem korrodieren. Blöcke aus Zink oder Aluminium, die Anoden, werden an Rumpf, Ruder und nahe dem Propeller befestigt. Im Seewasser korrodieren sie statt des Stahls: Sie werden geopfert. Große Schiffe nutzen stattdessen manchmal einen kleinen elektrischen Strom.
+19lozse	Im Trockendock
+nhfn17	Alle paar Jahre kommt das Schiff ins Trockendock. Das Wasser wird abgepumpt, und das Schiff setzt sich auf Kielpallen. Der Rumpf wird gereinigt und neu gestrichen, verbrauchte Anoden werden ersetzt, und Propeller, Ruder und Ventile werden geprüft.
+1lr5sd6	In der Werkhalle
+1g3ozxt	Stahlplatten
+huz0ko	Steifen aufgeschweißt
+1ds5xwz	Eine fertige Sektion
+17qxby3	Das Baudock
+19thxer	Erste Sektion: Kiellegung
+1nu43p2	Sektionen verschweißt
+bmh9f8	Aufbausektion
+79rjtk	Das Dock wird geflutet
+18xbvll	Zum ersten Mal schwimmend
+1cy4fcx	Docktor
+1p743ri	Gewicht drückt nach unten
+1u2yzne	Auftrieb drückt nach oben
+huv6ky	Aufbiegen: Wellenberg in der Mitte
+13divek	Deck gedehnt
+st2ppa	Boden gestaucht
+1sfqbyj	Durchbiegen: Wellenberge an den Enden
+jgzy6w	Deck gestaucht
+14qbulm	Boden gedehnt
+11tzk0n	Deck und Boden sind die Gurte
+18g10ig	Der Rumpf ist ein Kastenträger
+rsqskc	Der Ladungsrechner prüft die Biegung
+1pjnnu0	Fest, billig, gut schweißbar
+wowmbx	Schwer, und er rostet
+r6e4q8	Fast alle großen Schiffe
+15qk309	Halb so schwer wie Stahl
+1j9h4zo	Teuer, schwächer im Brand
+1c2ee63	Schnellfähren und Patrouillenboote
+1hn6bdi	Verbundwerkstoff (GFK)
+x9kdhd	Leicht, rostfrei, jede Form
+ml8zf4	Brennt, schwer zu recyceln
+2nyieg	Yachten, Rettungsboote, Minenjäger
+640pwo	Stahl und Aluminium
+11lie7k	Oben leichter: stabiler
+1xi2t4w	Verbunden durch einen Übergangsstreifen
+1nrhkvd	Kreuzfahrt- und Kriegsschiffe
+8savmy	Rumpfgewicht
+sesiy9	Blanker Stahl rostet
+1luwpbw	Grundierung und Farbschichten
+1nrnies	Rost braucht Wasser und Sauerstoff
+1sz6yth	Bewachsen: rau und langsam
+ztnze6	Antifouling hält ihn glatt
+iz0ls9	Zinkanoden
+1cer1vy	Sie korrodieren statt des Stahls
+jrpso1	Alle paar Jahre im Trockendock
+1455b98	Gereinigt und neu gestrichen
+bwkfw3	Neue Anoden
+4ls90e	Schiffbau
+1bgvvdy	Außenhaut
+5qjvkp	Die Stahlplatten, die die Haut des Rumpfes bilden: Boden, Seiten und Deck. Sie werden Kante an Kante verschweißt und sind auf einem großen Schiff meist 10 bis 25 mm dick.
+6ft4kn	Plattengang
+1flhpyj	Eine Reihe von Rumpfplatten in Schiffslängsrichtung. Der Schergang ist die oberste Reihe der Seite, wo Seite und Deck sich treffen; er ist besonders dick, weil die Spannung dort am höchsten ist.
+q7q9fq	Spant
+bq8nke	Eine der Rippen des Schiffes: eine Steife an der Innenseite der Außenhaut, alle halbe bis ganze Meter wiederholt. Spanten werden von achtern gezählt, „Spant 120“ sagt also, wo etwas ist.
+14vj349	Längsspant
+1el72w8	Eine Steife, die längs durchs Schiff läuft, unter dem Deck, am Boden und in den Tanks. Lange Schiffe werden mit Längsspanten gebaut, weil sie zur Längsfestigkeit des Rumpfes beitragen.
+1kftkxk	Träger
+zw00rx	Eine hohe Platte oder ein Balken, der die Steifen trägt, wie der Mittellängsträger im Doppelboden. Der ganze Rumpf wirkt auch wie ein langer Kastenträger: der Schiffsträger.
+1u9tni0	Kimm
+594oyr	Der gerundete Übergang des Rumpfes zwischen Boden und Seite. Im Schiffsinneren heißt Bilge der tiefste Teil, wo sich Leckwasser sammelt und abgepumpt wird.
+1e8ji2z	Hopper- und Topseitentanks
+a87cfg	Die schrägen Ballasttanks in den unteren und oberen Ecken des Laderaums eines Massengutfrachters. Die Schrägen leiten die Ladung zur Mitte und verhindern, dass Getreide übergeht.
+1l0ixot	Sprung und Decksbucht
+urg9q0	Der Decksprung ist die Aufwärtskrümmung des Decks zu Bug und Heck; die Decksbucht ist die Wölbung quer über das Deck, in der Mitte höher, damit Wasser zu den Seiten abläuft.
+1iahvui	Ein schmaler leerer Raum zwischen zwei Tanks oder Schotten. Er hält verschiedene Flüssigkeiten getrennt, zum Beispiel Brennstoff und Trinkwasser, damit ein Leck sie nicht vermischen kann.
+1457uvd	Verbandsabmessungen
+w4ad85	Die Abmessungen der Bauteile: Plattendicken und die Maße von Spanten, Längsspanten und Trägern. Sie werden nach den Regeln einer Klassifikationsgesellschaft bestimmt.
+hq0dor	Klassifikationsgesellschaft
+18g3juh	Eine Organisation wie Lloyd's Register, DNV, ABS oder Bureau Veritas, die Regeln für den Schiffbau schreibt, die Zeichnungen prüft und das Schiff sein ganzes Leben lang besichtigt. Versicherer und Häfen wollen ein Schiff „in Klasse“.
+pl5y7s	Die Biegung des Rumpfes in Wellen. Aufbiegen: ein Wellenberg in der Mitte, die Enden sinken und das Deck wird gedehnt. Durchbiegen: Wellenberge an den Enden, die Mitte sinkt und das Deck wird gestaucht.
+1gg5fya	Sektion
+10a8y80	Ein großes Teilstück eines Schiffes, in den Hallen der Werft gebaut und ausgerüstet und dann ins Dock gehoben. Ein großes Schiff wird aus einigen hundert Sektionen zusammengesetzt.
+18gn4f3	Schweißen
+b2iife	Stahl verbinden, indem man die Kanten zusammenschmilzt. Geschweißte Rümpfe lösten in den 1940er- und 1950er-Jahren die genieteten ab: Sie sind leichter und ohne Kalfatern wasserdicht.
+12o42zg	Ein leichtes Metall für Schnellfähren, Patrouillenboote und Aufbauten. Eine Aluminiumkonstruktion wiegt etwa halb so viel wie dieselbe aus Stahl, kostet aber mehr und verliert im Brand schneller ihre Festigkeit.
+1hzcuhz	Glas- oder Kohlefaser in Harz, auch GFK genannt. Er ist leicht, rostet nicht und lässt sich in jede Form bringen; Yachten, Rettungsboote und Minenjagdboote werden daraus gebaut.
+1m3neo1	Spezielle Farbe am Unterwasserschiff, die verhindert, dass Algen, Muscheln und Seepocken darauf wachsen. Ein bewachsener Rumpf ist rau und braucht viel mehr Brennstoff.
+1hcl64o	Anode
+t31bdn	Ein Block aus Zink oder Aluminium am Rumpf. Im Seewasser korrodiert er statt des Stahls, wird also „geopfert“ und im Trockendock erneuert. Große Schiffe nutzen stattdessen manchmal einen kleinen elektrischen Strom.
+r87023	Rumpfaufbau
+1as0du	Rumpfaufbau: Hauptspantschnitt eines Massengutfrachters
+y18gbz	Ein Schnitt quer durch die Mitte eines Massengutfrachters, mit Blick nach vorn. Ein Stahlrumpf ist ein langer Kastenträger: Platten für die Haut und innen Spanten, Längsspanten und Träger, die die Platten am Ausbeulen hindern.
+ccmhen	Schiff
+1hx6q9h	Panamax-Massengutfrachter
+vz2atb	32,2 m
+1lu11u2	Seitenhöhe
+1q1jkff	18 m
+f9imys	Beplattung
+1jzp9dc	12 bis 20 mm Stahl
+12bdftx	Das Rückgrat des Schiffes: eine dicke, flache Platte mitten auf dem Boden, vom Bug bis zum Heck. Der Mittellängsträger steht darauf.
+36ypdb	Bodenbeplattung
+17da44z	Die Stahlplatten des Bodens, etwa 15 bis 20 mm dick. Zusammen mit dem Deck tragen sie den größten Teil der Biegung des Rumpfes in Wellen.
+c1oe61	Ein zweiter, innerer Boden etwa 1,5 bis 2 Meter über dem äußeren. Läuft das Schiff auf Grund, hält der Innenboden das Wasser aus dem Laderaum. Der Raum dazwischen dient für Ballastwasser und Brennstoff.
+1yajgcb	Mittellängsträger
+1u3lz1o	Eine hohe Platte, die mittschiffs im Doppelboden auf dem Kiel steht. Sie versteift den Boden in Längsrichtung.
+q9caf1	Bodenwrange
+176i9ni	Eine stehende Platte quer durch den Doppelboden, an jedem oder jedem zweiten bis dritten Spant. Die ovalen Erleichterungslöcher sparen Gewicht und lassen Menschen zur Tankbesichtigung hindurchkriechen.
+i9ak8y	Tankdecke
+13lv5v8	Die Innenbodenbeplattung, zugleich der Boden des Laderaums. Auf einem Massengutfrachter ist sie besonders dick, weil Greifer und schweres Erz darauf landen.
+11f2okx	Hoppertank
+wni0x9	Der schräge Tank in der unteren Ecke des Laderaums. Durch die Schräge rutscht die Schüttladung zur Mitte, unter die Luke, wo die Greifer sie erreichen. Er nimmt Ballastwasser auf.
+1y24ywl	Eine lange Flosse entlang der Kimm. Sie steuert nicht: Sie dämpft das Rollen des Schiffes bei querlaufender See.
+1hocevf	Seitenbeplattung
+cnci5k	Die Stahlplatten der Bordwand. Unter der Wasserlinie werden sie mit Antifouling gestrichen, damit keine Algen und Seepocken darauf wachsen.
+xy808b	Seitenspant
+ylrf3o	Die Rippen des Schiffes: stehende Steifen an der Seitenwand im Laderaum, etwa 0,8 m voneinander. Stützknie an beiden Enden verbinden sie mit den Tanks darüber und darunter.
+1ljqwah	Topseitentank
+1i98rhm	Der schräge Tank unter dem Deck neben der Luke. Er hält Ballastwasser weit oben, was einem Schiff mit schwerem Erz hilft, nicht zu schnell zu rollen, und die Schräge verhindert, dass Getreide übergeht.
+1ohuwnw	Schergang
+1ce8bin	Die oberste Reihe der Seitenplatten, wo Seite und Deck sich treffen. Sie ist dicker als der Rest, weil die Biegespannung des Rumpfes an der Deckskante am höchsten ist.
+rsu313	Das oberste durchgehende Deck. Mit dem Boden bildet es die Gurte des Schiffsträgers, deshalb ist es aus dicker Platte und darunter mit Längsspanten versteift.
+akavx0	Die Stahlwand rund um die Lukenöffnung, etwa 1,5 m hoch. Sie hält Seen von der Luke fern und trägt den Lukendeckel.
+in9uck	Der Stahldeckel auf der Luke. Er muss wasserdicht sein; die meisten Massengutfrachter haben Deckel, die sich falten oder zur Seite rollen.
+1tm0dnr	Der Raum für die Ladung: Erz, Kohle, Getreide, Dünger. Ein großer Massengutfrachter hat sieben bis neun Laderäume hintereinander, getrennt durch wasserdichte Schotten.
+1r5qn4e	Längsspanten
+1yv73jj	Steifen, die längs durchs Schiff laufen, unter dem Deck, am Boden und in den Tanks. Lange Schiffe werden so gebaut, weil Längsspanten zur Festigkeit des Schiffsträgers beitragen.
+ddlpf7	Seitenlängsträger
+qgucac	Eine Platte wie der Mittellängsträger, weiter außen im Doppelboden. Sie teilt den Doppelboden in einzelne Tanks.
+1w51vj4	Der gerundete Übergang des Rumpfes zwischen Boden und Seite. Im Schiffsinneren heißt Bilge auch der tiefste Teil, wo sich Wasser sammelt.
