@@ -142,10 +142,10 @@ def page(lang):
 {og_alt}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B2233">
-<link rel="icon" href="{up}icons/favicon.ico" sizes="48x48">
-<link rel="icon" href="{up}icons/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="{up}icons/apple-touch-icon.png">
-<link rel="manifest" href="{up}site.webmanifest">
+<link rel="icon" href="{SITE}icons/favicon.ico" sizes="48x48">
+<link rel="icon" href="{SITE}icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{SITE}icons/apple-touch-icon.png">
+<link rel="manifest" href="{SITE}site.webmanifest">
 <meta name="apple-mobile-web-app-title" content="{e(d["h"]["site"])}">
 <script>document.documentElement.classList.add('js');window.SK_LANG={json.dumps(lang)};window.SK_BASE=new URL({json.dumps(up or "./")},location.href).pathname;</script>
 <script type="application/ld+json">{ld(graph)}</script>
