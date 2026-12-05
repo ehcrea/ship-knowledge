@@ -4,7 +4,7 @@ from lessonkit import N, SEA, WAVE, labels, step_css, arrow, wrap_svg, install
 HULL, MARK = '#33505F', '#F3F0E8'
 DECK, CY, R = 90, 230, 56          # deck line top, Plimsoll ring centre and radius
 VX = 404                           # load line marks: vertical line
-MARKS = {'TF': (176, -1), 'F': (200, -1), 'T': (206, 1), 'S': (230, 1), 'W': (254, 1), 'WNA': (274, 1)}   # top edge, side
+MARKS = {'TF': (176, -1), 'F': (200, -1), 'T': (206, 1), 'S': (230, 1), 'W': (254, 1), 'WNA': (278, 1)}   # top edge, side
 FRESH = '#B9CBB0'
 SCALE = 150                        # px per metre on the bow; 8.0 m at y 380
 def dy(m): return 380 - (m - 8.0) * SCALE
@@ -60,6 +60,7 @@ S = '.an.an-load'
 CSS = ''.join([
     step_css(S, 4),
     f'{S} text.ll-m{{font-size:15px;fill:{MARK};stroke:none;font-weight:700}}{S} text.ll-d{{font-size:21px;fill:{MARK};stroke:none;font-weight:700}}',
+    f'@media (max-width:600px){{{S} text.ll-m{{font-size:19px}}{S} text.ll-d{{font-size:26px}}}}',
     # labels on the dark hull: light text
     f'{S} text.ll-dark{{fill:{MARK};stroke:{HULL}}}',
     # water on the ship's side: below the marks, at S, then fresh water up to F

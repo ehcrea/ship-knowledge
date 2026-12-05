@@ -99,6 +99,7 @@ CSS = ''.join([
     step_css(S, 4),
     f'{S} text.cs-n{{font-size:17px;fill:{N};stroke:none;font-weight:700}}',
     f'{S} text.cs-code{{font-size:40px;fill:{N};stroke:none;font-weight:800;letter-spacing:.02em}}',
+    f'@media (max-width:600px){{{S} text.cs-n{{font-size:23px}}{S} text.cs-code{{font-size:44px}}}}',
     f'{S}.c1 .cs-pick{{animation:an-pulse 1s 4s ease-in-out 3}}',
     # step 2: the deck stack and the hatch cover come off, a container goes down the guides
     f'{S}.c2 .cs-deck,{S}.c2 .cs-hatch,{S}.c2 .cs-bridge{{animation:cs-off 1s both}}@keyframes cs-off{{to{{opacity:.12}}}}',
