@@ -1,4 +1,85 @@
 # ui
+eks9dz	Mooring lines
+1hacr5k	Coming alongside
+v6ud2z	The ship comes in slowly, parallel to the quay. Fenders between the hull and the quay edge take the bump and keep the steel apart.
+1fepv52	Head line and stern line
+j9qrbg	The head line leads forward from the bow and the stern line aft from the stern. Together they hold the two ends of the ship in.
+1459067	Spring lines
+4sxpjm	Springs run along the ship's side: the forward spring leads aft from forward, the aft spring leads forward from aft. They stop the ship moving ahead or astern along the quay. A spring is often the first line ashore.
+1fh7cbj	Breast lines
+ey8ddq	Breast lines run almost straight across to the quay. They keep the ship close in when wind or current tries to push it off.
+19ygd1n	All fast, and kept tended
+108vg56	With every line fast the ship is held in all directions, even when the wind blows it off the quay. The crew keep checking the lines, because the ship rises and falls with the tide and with loading.
+1gtw93a	Docking
+1294oqc	Slow approach
+otljx8	The ship comes towards the berth at dead slow speed, at a small angle, with the bow pointing in. A big ship cannot stop quickly, and it cannot move sideways on its own rudder.
+13vjiyg	Tug and bow thruster ready
+18ozj	A tug comes alongside, and the bow thruster is started: a propeller in a tunnel across the bow. Together they can push the bow and the stern sideways.
+44863r	Pushed sideways
+deac0t	The thruster throws water out to one side, so the bow moves the other way, while the tug pushes the stern. The ship moves sideways and comes parallel to the berth.
+y5qki1	Alongside
+1qxic7v	The ship lands gently on the fenders. The first lines go ashore, and the tug lets go once the ship is held.
+6hz4ge	Lights and rules of the road
+ujb4cw	Navigation lights
+rp691w	At night a power-driven ship shows a white masthead light ahead over 225°, a red light on the port side and a green one on the starboard side, each over 112.5°, and a white stern light over the 135° behind. The lights you see tell you which way another ship is heading.
+wmw7h6	Meeting head-on
+yp8z0z	When two power-driven ships meet head-on, both alter course to starboard, so that they pass port side to port side.
+1vzh5i5	Crossing
+1pqguii	When two ships cross, the one that has the other on her own starboard side gives way: she sees the other ship's red light. She turns to starboard and passes astern. The other ship keeps her course and speed.
+1qax8en	Overtaking
+1qlp1a6	A ship that overtakes another must keep out of her way until she is well past and clear. You are overtaking when you come up from behind and see only the other ship's white stern light.
+1bgcnf4	Propulsion and steering
+u91z12	Engine and shaft
+snj9hc	On many large ships a big, slow-running diesel engine turns a long steel shaft. The shaft runs aft through the stern tube and turns the propeller, often at about 60 to 130 revolutions per minute.
+dkh2iv	The propeller pushes water aft
+sjpt28	The propeller blades are twisted, like the thread of a screw. As they turn, they throw a large mass of water aft.
+68cifn	Thrust
+p4cjam	Pushing water aft pushes the propeller forward with an equal force: thrust. The thrust bearing passes that push from the shaft to the hull, and the ship moves ahead. To go astern, the propeller turns the other way, or its blades are turned.
+11x86sx	Steering with the rudder
+1ddp3el	The rudder sits in the stream of water behind the propeller. Turned to one side, it bends that stream and pushes the stern the other way, so the ship turns. With little water flowing past, at very low speed, the rudder does little.
+mml32c	Anchoring
+129afqm	Stop over the spot
+jle4fb	The ship comes to the chosen spot slowly, heading into the current or the wind, and stops there.
+1x955kc	Let go
+qfk1f6	The windlass brake is released and the anchor falls from the hawse pipe to the seabed, pulling its chain after it.
+11zjzgz	Pay out the chain
+xitmix	As the ship drifts back with the current, more chain is paid out, often several times the depth of the water. Most of it ends up lying on the seabed.
+la17fr	Brought up
+1l97us5	The weight of the chain on the seabed does much of the holding: it keeps the pull on the anchor flat, so the anchor digs in. When the ship surges, the chain lifts and settles again like a spring.
+1n1e26d	Quay
+1uc1qei	Berth
+l336em	Fenders
+1o5i5xn	Bow
+1obxazl	Stern
+67c1ab	Head line
+uiw2vt	Stern line
+1p8uomz	Forward spring
+zp7rzr	Aft spring
+1ost22e	Breast line
+154vjmv	Wind
+1x09gqn	Tug
+ef1smk	Bow thruster
+tst6b4	Masthead light · white · 225°
+1ppskl9	Port sidelight · red
+1w0r3s0	Starboard sidelight · green
+un3qdp	Stern light · white · 135°
+2orlgu	Gives way
+c7guk9	Stands on
+6juwvb	Both turn to starboard and pass port to port
+1f2oy0q	Main engine
+mad9cv	Shaft
+2hov98	Propeller
+1tkt6io	Water pushed aft
+bqiyjt	Thrust bearing
+v1hcj2	Ahead
+68it2n	Seen from above
+1ffbu7j	Rudder
+fwqfp8	Stern swings to port
+1dw4k8q	Current
+1oce4m6	Windlass
+1eagvkk	Anchor
+1vtcnwm	Chain on the seabed
+5bs63	Seabed
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -52,8 +133,10 @@ oervz8	Rear view
 1kpdcfp	Length
 1j0itop	Search
 onrqou	About
+1lrzbkg	How it works
 1m6nthw	Quiz
 qz90lz	Explore ships
+ejl450	Short animations of how ships moor, dock, keep clear of each other, move and anchor. Let them play, or go step by step.
 1j9p8k1	What this site is, who made it, and where to find more.
 1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
 w176br	Name parts, find them on the drawing, recognise ships from their outline, and tell the bow from the stern.
@@ -99,6 +182,16 @@ e9bumu	Drawings are simplified schematics, not to scale.
 1kj5h4z	Turn the ship the other way
 16us7mj	Language
 ig9vv2	Ship anatomy
+1vqtjrz	Step {n} of {m}
+84odjq	Lessons
+1mxszis	Steps
+1xwuz9h	Words in this lesson:
+nf59k0	The animations are simplified to show the idea. They are not to scale, and they are no substitute for proper training.
+1mot8sa	Previous step
+1bhqoze	Next step
+1ywsgdu	Replay
+j4z771	Pause
+bk85tv	Play
 popbel	About this site
 15hxgmu	Author
 1lprbci	Follow ehcrea.studio
@@ -162,9 +255,7 @@ mngm69	multi-purpose ship
 19vxdc	push boat on its own
 # glossary
 1gjwkfv	Directions
-1o5i5xn	Bow
 bhurdo	The front end of a ship.
-1obxazl	Stern
 iy23vd	The back end of a ship. The rudder and propellers are usually here.
 gkqqzn	Port and starboard
 13ab6an	Left and right, as seen by someone on board facing the bow. They stay the same whichever way you turn. At night the port side shows a red light and the starboard side a green one. Starboard comes from the old “steering board”, a steering oar that hung on the right-hand side.
@@ -192,9 +283,7 @@ pacvqr	Everything built on top of the main deck, such as the accommodation block
 35fzdt	Moving and steering
 8lzkrn	Bulbous bow
 oo7opc	A rounded bulb sticking out under water at the bow. It makes a wave of its own that cancels part of the bow wave, so the ship uses less fuel.
-1ffbu7j	Rudder
 1oi83jy	A flat blade behind the propeller. Turning it pushes the stern sideways, so the ship turns.
-2hov98	Propeller
 1ms1bz8	Turning blades that push water backwards so the ship moves forwards. Sailors also call it the screw.
 p0g66o	Thruster
 1odfcbs	A propeller in a tunnel across the bow or stern. It pushes the ship sideways, so it can berth without tugs.
@@ -427,7 +516,6 @@ x3kqnc	Web frame
 1uwcp6z	The navigation bridge at the front of the top deck, with the controls for engines, rudders and thrusters.
 1piuwb2	Car deck fan room
 1k87d45	The deck at the bow that carries the anchor windlasses and mooring winches.
-1eagvkk	Anchor
 adqk1s	Holds the ship in place when it is not alongside; dropped and heaved by the windlass on the forecastle.
 castql	Bow thrusters
 # ship tanker
@@ -468,7 +556,6 @@ uaiy2m	A raised walkway above the deck pipes, so the crew can move fore and aft 
 1kjr5gw	Cargo heater
 13jdpaa	Forecastle deck with anchor and mooring gear
 10uwmww	The raised deck at the bow carrying the anchor windlass and mooring winches.
-ef1smk	Bow thruster
 # ship ahts
 oylxtt	AHTS
 1dq4egi	Anchor Handling Tug Supplier (AHTS)
@@ -493,7 +580,6 @@ c3e9e0	Tanks for drilling mud, the heavy fluid a platform uses to cool the drill
 1afa6nc	Propeller shaft
 17pthnn	(Reduction) gear box
 1e1lx7d	Reduces the high engine speed to the slower speed at which the propeller works best.
-1f2oy0q	Main engine
 sp0702	The diesel engine that drives the propeller; a big AHTS needs a lot of power for towing.
 lza0mx	Fire pump
 gx8hz3	Life rafts
@@ -932,7 +1018,6 @@ odldxt	A deep fin under the hull with a heavy bulb at its tip. It stops the yach
 7lxera	Saloon and berths
 auhmt3	The living space below deck, with the saloon table, galley and berths.
 # ship tug
-1x09gqn	Tug
 fqbit6	Seagoing escort tug
 4o71pg	Tugs
 bt8t83	A small, powerful ship for towing and pushing other ships. Seagoing tugs tow wrecks, docks and drilling rigs, help with salvage and fight fires. Escort tugs stay close to large tankers in dangerous waters, ready to pull them clear.
@@ -953,7 +1038,6 @@ nh3shc	Towing staple
 es5y1t	A steel arch over the aft deck that keeps the towline clear of the deck and the crew.
 15ucopx	Fire-fighting monitors
 8k7uc0	Water cannons high on the mast for fighting fires on other ships and on shore.
-l336em	Fenders
 11nniyl	Thick rubber fenders around the hull and on the bow, so the tug can push against other ships without damage.
 17rhow9	Azimuth thrusters
 1eqy3il	Propellers that can turn all the way round. They push the tug in any direction, which makes it very manoeuvrable.

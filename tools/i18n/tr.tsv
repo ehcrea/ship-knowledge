@@ -1444,3 +1444,88 @@ fsdtk4	Lisans
 10vm76w	MIT Lisansı ile açık kaynaklıdır: telif hakkı ve lisans bildirimi korunduğu sürece serbestçe kullanabilir, kopyalayabilir, değiştirebilir ve paylaşabilirsiniz.
 yfcdep	Lisansı okuyun
 6homid	GitHub'da kaynak kodu
+# how it works
+eks9dz	Bağlama halatları
+1hacr5k	Rıhtıma yanaşma
+v6ud2z	Gemi rıhtıma paralel olarak yavaşça gelir. Gövde ile rıhtım kenarı arasındaki usturmaçalar çarpmayı karşılar ve sacları birbirinden uzak tutar.
+1fepv52	Baş halatı ve kıç halatı
+j9qrbg	Baş halatı baştan ileriye, kıç halatı kıçtan geriye doğru verilir. İkisi birlikte geminin iki ucunu rıhtıma tutar.
+1459067	Spring halatları
+4sxpjm	Springler geminin bordası boyunca uzanır: baş springi baştan geriye, kıç springi kıçtan ileriye doğru verilir. Geminin rıhtım boyunca ileri veya geri gitmesini önler. Rıhtıma ilk verilen halat çoğu zaman bir springdir.
+1fh7cbj	Göğüs halatları
+ey8ddq	Göğüs halatları rıhtıma neredeyse dik uzanır. Rüzgâr veya akıntı gemiyi açığa itmeye çalıştığında onu rıhtıma yakın tutar.
+19ygd1n	Bağlama tamam, halatlar gözetimde
+108vg56	Bütün halatlar volta edildiğinde gemi her yönde tutulur; rüzgâr onu rıhtımdan açığa itse bile. Gemi gelgitle ve yükleme ile inip kalktığı için mürettebat halatları sürekli kontrol eder.
+1gtw93a	Yanaşma
+1294oqc	Yavaş yaklaşma
+otljx8	Gemi yanaşma yerine çok yavaş yolla, küçük bir açıyla ve başı rıhtıma dönük yaklaşır. Büyük bir gemi çabuk duramaz ve kendi dümeniyle yana doğru gidemez.
+13vjiyg	Römorkör ve baş itici hazır
+18ozj	Bir römorkör bordaya gelir ve baş itici çalıştırılır: baştan enine geçen bir tüneldeki pervane. İkisi birlikte başı ve kıçı yana doğru itebilir.
+44863r	Yana doğru itme
+deac0t	İtici suyu bir yana fırlatır, böylece baş öbür yana gider; römorkör de kıçı iter. Gemi yana doğru hareket eder ve yanaşma yerine paralel gelir.
+y5qki1	Rıhtımda
+1qxic7v	Gemi usturmaçalara yavaşça oturur. İlk halatlar rıhtıma verilir ve gemi tutulunca römorkör ayrılır.
+6hz4ge	Fenerler ve yol kuralları
+ujb4cw	Seyir fenerleri
+rp691w	Geceleyin makineli bir gemi, ileriye 225°'lik bir açıda beyaz direk feneri, iskele tarafında kırmızı ve sancak tarafında yeşil birer borda feneri (her biri 112,5°) ve arkadaki 135°'de beyaz pupa feneri gösterir. Gördüğünüz fenerler, öbür geminin hangi yöne gittiğini söyler.
+wmw7h6	Karşı karşıya gelme
+yp8z0z	İki makineli gemi karşı karşıya geldiğinde ikisi de rotasını sancağa değiştirir; böylece iskele bordadan iskele bordaya geçerler.
+1vzh5i5	Kesişme
+1pqguii	İki gemi kesiştiğinde, öbürünü kendi sancak tarafında gören gemi yol verir: öbür geminin kırmızı fenerini görür. Sancağa döner ve onun kıçından geçer. Öbür gemi rotasını ve hızını korur.
+1qax8en	Yetişme
+1qlp1a6	Başka bir gemiye yetişen gemi, onu tamamen geçip açık hale gelene kadar ondan uzak durmalıdır. Arkadan gelip öbür geminin yalnızca beyaz pupa fenerini görüyorsanız, yetişen gemi sizsiniz.
+1bgcnf4	Sevk ve dümen
+u91z12	Makine ve şaft
+snj9hc	Birçok büyük gemide büyük, yavaş devirli bir dizel makine uzun bir çelik şaftı döndürür. Şaft kıç şaft yatağından geçerek pervaneyi döndürür; çoğu zaman dakikada yaklaşık 60 ile 130 devirle.
+dkh2iv	Pervane suyu geriye iter
+sjpt28	Pervane kanatları bir vidanın dişi gibi burulmuştur. Döndükçe büyük bir su kütlesini geriye fırlatırlar.
+68cifn	İtme kuvveti
+p4cjam	Suyu geriye itmek, pervaneyi eşit bir kuvvetle ileri iter: itme kuvveti. Baskı yatağı bu itmeyi şafttan gövdeye aktarır ve gemi ileri gider. Tornistan için pervane ters döner ya da kanatlarının açısı değiştirilir.
+11x86sx	Dümenle yön verme
+1ddp3el	Dümen, pervanenin arkasındaki su akımının içindedir. Bir yana çevrildiğinde bu akımı saptırır ve kıçı öbür yana iter; böylece gemi döner. Çok düşük hızda, yanından az su aktığında dümenin etkisi azdır.
+mml32c	Demirleme
+129afqm	Demir yerinde durma
+jle4fb	Gemi seçilen yere yavaşça, başı akıntıya veya rüzgâra karşı gelir ve orada durur.
+1x955kc	Funda!
+qfk1f6	Irgatın freni açılır ve demir loçadan deniz dibine düşer, zincirini de arkasından çeker.
+11zjzgz	Zinciri kaloma etme
+xitmix	Gemi akıntıyla geriye sürüklendikçe daha fazla zincir kaloma edilir; çoğu zaman su derinliğinin birkaç katı. Zincirin büyük kısmı deniz dibinde yatar.
+la17fr	Demir tuttu
+1l97us5	Tutmanın büyük kısmını deniz dibindeki zincirin ağırlığı sağlar: demire gelen çekişi yatay tutar, böylece demir zemine gömülür. Gemi ileri geri oynadığında zincir bir yay gibi kalkar ve yeniden yerine oturur.
+1n1e26d	Rıhtım
+1uc1qei	Yanaşma yeri
+67c1ab	Baş halatı
+uiw2vt	Kıç halatı
+1p8uomz	Baş springi
+zp7rzr	Kıç springi
+1ost22e	Göğüs halatı
+154vjmv	Rüzgâr
+tst6b4	Direk feneri · beyaz · 225°
+1ppskl9	İskele borda feneri · kırmızı
+1w0r3s0	Sancak borda feneri · yeşil
+un3qdp	Pupa feneri · beyaz · 135°
+2orlgu	Yol verir
+c7guk9	Rotasını korur
+6juwvb	İkisi de sancağa döner, iskeleden iskeleye geçer
+mad9cv	Şaft
+1tkt6io	Geriye itilen su
+bqiyjt	Baskı yatağı
+v1hcj2	İleri
+68it2n	Yukarıdan görünüş
+fwqfp8	Kıç iskeleye kayar
+1dw4k8q	Akıntı
+1oce4m6	Irgat
+1vtcnwm	Deniz dibindeki zincir
+5bs63	Deniz dibi
+1lrzbkg	Nasıl çalışır
+ejl450	Gemilerin nasıl bağlandığını, yanaştığını, birbirinden nasıl uzak durduğunu, nasıl yol aldığını ve demirlediğini gösteren kısa animasyonlar. Kendiliğinden oynasın ya da adım adım ilerleyin.
+1vqtjrz	Adım {n} / {m}
+84odjq	Dersler
+1mxszis	Adımlar
+1xwuz9h	Bu dersteki terimler:
+nf59k0	Animasyonlar fikri göstermek için sadeleştirilmiştir. Ölçekli değildir ve gerçek bir eğitimin yerini tutmaz.
+1mot8sa	Önceki adım
+1bhqoze	Sonraki adım
+1ywsgdu	Yeniden oynat
+j4z771	Duraklat
+bk85tv	Oynat
