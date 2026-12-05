@@ -46,6 +46,7 @@ An interactive guide to ships, boats and offshore units.
 | `index.html`, `tr/`, `nl/`, `de/` | The web pages served by GitHub Pages, one per language, with the page text as plain HTML for search engines (generated, do not edit by hand) |
 | `app.js` | The drawings and page logic shared by those pages (generated) |
 | `sitemap.xml` | The four pages for search engines (generated) |
+| `sw.js` | Service worker: after one visit the whole guide, fonts included, works without a connection. Pages are fetched fresh when online (after 3 s it falls back to the saved copy); a new build replaces the saved copy (generated) |
 | `dc-runtime.js` | Small renderer that runs the design template in any browser |
 | `design/project/Main.dc.html` | The source design (Claude design-canvas artboard): markup, drawings and data |
 | `design/project/canvas.json` | Canvas index for the design |
