@@ -10,6 +10,8 @@ Run everything with `tools/drawings/run.sh`. It rewrites the drawings and rebuil
 | `endkit.py` | Builder for front and rear views |
 | `more.py`, `putmore.py` | The added vessels and small craft |
 | `endviews.py`, `endall.py`, `putviews.py` | Front and rear views (`viewfix.json` holds hand fixes) |
+| `topkit.py` | Builder for top views: hull outlines, deckhouses, hatches, cranes; dashed for parts below deck or under water |
+| `sidespots.js`, `topviews.py`, `puttop.py` | Top views: x positions come from the side view, so the two line up (`topfix.json` holds balloon moves) |
 | `setdot.py`, `dots-more.json` | Balloon positions |
 | `animate.py` | Classes and CSS for the moving parts |
 | `trucks.py` | Ferry vehicle deck |

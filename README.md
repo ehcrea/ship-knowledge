@@ -6,7 +6,7 @@ An interactive guide to ships, boats and offshore units.
 
 ## What's inside
 
-- **Ship anatomy:** 39 vessels, each drawn three ways (side, front and rear) with numbered parts. Switch with the Side / Front / Rear buttons, or swipe past either end of the drawing on a phone. They are grouped as:
+- **Ship anatomy:** 39 vessels, each drawn four ways (side, top, front and rear) with numbered parts. The top view lines up with the side view, and parts below deck or under water are shown dashed. Switch with the Side / Top / Front / Rear buttons, or swipe past either end of the drawing on a phone. They are grouped as:
   - Ships: multi-purpose ship, container ship, car & passenger ferry, chemical tanker, anchor handling tug supplier, fishing vessel.
   - Cargo ships: bulk carrier (with a midship cross-section of its ballast tanks), crude oil tanker, LNG carrier, reefer, ro-ro carrier, heavy-lift ship, cattle ship, car carrier, LPG carrier.
   - Passenger ships: cruise ship, sailing yacht, fast ferry.
