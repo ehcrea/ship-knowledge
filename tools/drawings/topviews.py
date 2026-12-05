@@ -335,7 +335,7 @@ def fpso(v):
         v.rect(x, C - 52, 52, 104, ['#C9D3DA', '#E8E2D4'][i % 2], None, rx=2)
         v.add(f'<circle cx="{x+16}" cy="{C-20}" r="9" fill="{LGREY}" stroke="{N}"></circle><path d="M{x+6} {C+18} H{x+46}" stroke="{YELLOW}" stroke-width="4"></path>')
     v.spot(3, 266, C - 54, 296, 108, dot=[414, C])
-    v.house(580, 106, 52, 4, tiers=3, dot=[633, C])
+    v.house(580, 106, 52, 4, tiers=3, dot=[604, C + 30])
     v.heli(660, C, 30, None)
     v.line(f'M700 {C} C740 {C} 760 {C-30} 800 {C-20}', '#2F2F2F', 5)
     v.spot(5, 700, C - 40, 100, 50, dot=[750, C - 30])
@@ -952,6 +952,7 @@ def leaders(v, spots):
     keep_out = [(bx - 16, by - 16, bx + 252, by + 62), (906, 0, 1000, 36), (866, 304, 1000, 340)]
     pos = {sp[0]: tuple(sp[6]) for sp in spots}
     area = {sp[0]: sp[3] * sp[4] for sp in spots}
+    half = {sp[0]: sp[4] / 2 for sp in spots}
     moved = {}
 
     def d2(a, b):
@@ -964,14 +965,7 @@ def leaders(v, spots):
             return False
         return all(d2(p, q) >= GAP ** 2 for n, q in pos.items() if n != me)
 
-    for _ in range(80):
-        ns = list(pos)
-        pairs = sorted((d2(pos[a], pos[b]), a, b) for i, a in enumerate(ns) for b in ns[i + 1:]
-                       if d2(pos[a], pos[b]) < GAP ** 2 and not (a in moved and b in moved))
-        if not pairs:
-            break
-        _, a, b = pairs[0]
-        m = min([n for n in (a, b) if n not in moved], key=lambda n: area[n])   # the smaller part gets the arrow
+    def move(m):
         tx, ty = pos[m]
         lanes = [top, bot] if abs(ty - top) <= abs(ty - bot) else [bot, top]
         spot = None
@@ -987,8 +981,22 @@ def leaders(v, spots):
                 break
         if not spot:
             raise SystemExit(f'{v.k}: no room for balloon {m}')
+        if m in v.force:   # point at the rim, so the line and its dot leave the H clear
+            ty = ty - half[m] * .82 if spot[1] < ty else ty + half[m] * .82
         moved[m] = (tx, ty)
         pos[m] = spot
+
+    for m in v.force:
+        if m in pos and m not in moved:
+            move(m)
+    for _ in range(80):
+        ns = list(pos)
+        pairs = sorted((d2(pos[a], pos[b]), a, b) for i, a in enumerate(ns) for b in ns[i + 1:]
+                       if d2(pos[a], pos[b]) < GAP ** 2 and not (a in moved and b in moved))
+        if not pairs:
+            break
+        _, a, b = pairs[0]
+        move(min([n for n in (a, b) if n not in moved], key=lambda n: area[n]))   # the smaller part gets the arrow
     for sp in spots:
         if sp[0] in moved:
             sp[6] = [round(pos[sp[0]][0]), round(pos[sp[0]][1])]

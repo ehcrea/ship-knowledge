@@ -38,6 +38,7 @@ class Top:
         self.parts, self.spots, self.hulls, self.wakes = [], [], [], []
         self.lit, self.ncrane = False, 0
         self.ext = []   # hull extents (top, bottom), for placing balloons on the water
+        self.force = []  # parts whose balloon would hide the drawing (the H on a helideck): always on a leader
 
     # ---------- helpers ----------
     def X(self, n):
@@ -228,6 +229,8 @@ class Top:
             q = math.radians(i * 45 + 22.5)
             d = r * .88
             self.add(f'<circle class="sk-hl" style="animation-delay: {i*.15:.2f}s" cx="{f(cx+d*math.cos(q))}" cy="{f(cy+d*math.sin(q))}" r="1.8" fill="#7CF0A4" pointer-events="none"></circle>')
+        if n is not None:
+            self.force.append(n)
         rr = r * .62
         self.add(f'<circle cx="{f(cx)}" cy="{f(cy)}" r="{f(rr)}" fill="none" stroke="{YELLOW}" stroke-width="{f(max(2, r*.08))}"></circle>'
                  f'<text x="{f(cx)}" y="{f(cy+rr*.42)}" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="{f(rr*1.15)}" fill="#F3F0E8">H</text>')
