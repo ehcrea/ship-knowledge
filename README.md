@@ -21,6 +21,7 @@ An interactive guide to ships, boats and offshore units.
   - "Name it": pick the name of the highlighted part.
   - "Find it": click the named part on the drawing.
   - "Which ship?": name the vessel from its silhouette.
+  - "From above": name the vessel from its top view.
   - "Front or rear?": say which end of the ship you are looking at.
 
   A question you miss comes back two questions later, marked "Second try", until you get it right; the score card shows how many are waiting. Easy mode gives two answers to choose from instead of four. The score keeps your streak and best streak. Quiz one vessel or all of them.
