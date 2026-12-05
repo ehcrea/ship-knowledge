@@ -1518,7 +1518,6 @@ fwqfp8	Kıç iskeleye kayar
 1vtcnwm	Deniz dibindeki zincir
 5bs63	Deniz dibi
 1lrzbkg	Nasıl çalışır
-ejl450	Gemilerin nasıl bağlandığını, yanaştığını, birbirinden nasıl uzak durduğunu, nasıl yol aldığını ve demirlediğini gösteren kısa animasyonlar. Kendiliğinden oynasın ya da adım adım ilerleyin.
 1vqtjrz	Adım {n} / {m}
 84odjq	Dersler
 1mxszis	Adımlar
@@ -1529,3 +1528,22 @@ nf59k0	Animasyonlar fikri göstermek için sadeleştirilmiştir. Ölçekli deği
 1ywsgdu	Yeniden oynat
 j4z771	Duraklat
 bk85tv	Oynat
+# cargo and ballast lesson
+1u8hnmp	Yük ve safra
+iwiudv	Safralı geliş
+bdvz95	Boş bir gemi suda yüksek durur. Daha derine oturmak, daha dengeli olmak ve pervaneyle dümeni su altında tutmak için safra tanklarını deniz suyuyla doldurur. Dökme yük gemilerinde bu tankların çoğu ambarların altında, dip boyunca uzanır.
+i8zsug	Yükleme ve safra boşaltma
+ky9j8j	Gemi yükleyici ambarlara yük doldururken safra aynı anda borda dışına basılır; böylece gemi dik ve düz kalır. Başka bir limandan alınmış safra suyu önce bir arıtma sisteminden geçer, böylece deniz canlılarını yeni bir yere taşımaz.
+14mt9ez	Yükü dağıtın
+s1titv	Ambarlar, yükleme başlamadan önce hazırlanan bir yükleme planına göre sırayla doldurulur. Ortada fazla ağırlık tekneyi aşağı doğru büker (sarkma); uçlarda fazla ağırlık yukarı doğru büker (kamburlaşma). İkisi de tekneyi aşırı zorlayabilir, hatta kırabilir.
+1phcodn	Markalara kadar
+2n72zr	Yükleme, gemi mevsime ve suya uygun yükleme sınırı markasına inince durur, daha derine değil. Baştaki ve kıçtaki su çekimi markaları okunarak geminin düz yüzdüğü kontrol edilir. Sonra sefer için ambar kapakları kapatılır.
+1jx15n5	Pervane su altında
+1suanx	Safralı su çekimi
+qtapxo	Gemi yükleyici
+wohexv	Safra dışarı basılıyor
+b1te1d	Sarkma
+1i6vijm	Kamburlaşma
+1qzuodd	Ambar kapakları kapalı
+4t9dal	Yüklü su çekimi
+wpt2ye	Gemilerin nasıl bağlandığını, yanaştığını, birbirinden nasıl uzak durduğunu, nasıl yol aldığını, demirlediğini ve yük aldığını gösteren kısa animasyonlar. Kendiliğinden oynasın ya da adım adım ilerleyin.

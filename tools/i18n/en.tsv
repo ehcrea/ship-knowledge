@@ -46,6 +46,15 @@ qfk1f6	The windlass brake is released and the anchor falls from the hawse pipe t
 xitmix	As the ship drifts back with the current, more chain is paid out, often several times the depth of the water. Most of it ends up lying on the seabed.
 la17fr	Brought up
 1l97us5	The weight of the chain on the seabed does much of the holding: it keeps the pull on the anchor flat, so the anchor digs in. When the ship surges, the chain lifts and settles again like a spring.
+1u8hnmp	Cargo and ballast
+iwiudv	Arriving in ballast
+bdvz95	An empty ship floats high. To sit deeper and steadier, and to keep the propeller and rudder under water, she fills her ballast tanks with sea water. On a bulk carrier many of these tanks run along the bottom, under the holds.
+i8zsug	Loading and deballasting
+ky9j8j	As the shiploader pours cargo into the holds, the ballast is pumped out over the side at the same time, so the ship stays upright and level. Ballast water from another port first goes through a treatment system, so it does not carry sea life to a new place.
+14mt9ez	Spread the load
+s1titv	The holds are filled in turns, following a loading plan worked out before loading starts. Too much weight in the middle bends the hull down (sagging); too much at the ends bends it up (hogging). Either can overstress the hull, or even break it.
+1phcodn	Down to her marks
+2n72zr	Loading stops when the ship is down to the right load line for the season and the water, and no deeper. The draught marks at the bow and stern are read to check that she floats level. Then the hatch covers are closed for the voyage.
 1n1e26d	Quay
 1uc1qei	Berth
 l336em	Fenders
@@ -80,6 +89,17 @@ fwqfp8	Stern swings to port
 1eagvkk	Anchor
 1vtcnwm	Chain on the seabed
 5bs63	Seabed
+b3emwp	Ballast tanks
+1jx15n5	Propeller under water
+1suanx	Ballast draught
+qtapxo	Shiploader
+ct5tqf	Cargo
+wohexv	Ballast pumped out
+b1te1d	Sagging
+1i6vijm	Hogging
+1qzuodd	Hatch covers closed
+6wvjwh	Load line
+4t9dal	Loaded draught
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -136,7 +156,7 @@ onrqou	About
 1lrzbkg	How it works
 1m6nthw	Quiz
 qz90lz	Explore ships
-ejl450	Short animations of how ships moor, dock, keep clear of each other, move and anchor. Let them play, or go step by step.
+wpt2ye	Short animations of how ships moor, dock, keep clear of each other, move, anchor and load cargo. Let them play, or go step by step.
 1j9p8k1	What this site is, who made it, and where to find more.
 1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
 w176br	Name parts, find them on the drawing, recognise ships from their outline, and tell the bow from the stern.
@@ -298,7 +318,6 @@ javjjt	The width of the ship at its widest point. Also called breadth.
 6yjag7	How deep the bottom of the ship is below the waterline. A loaded ship has a deeper draught, so it needs deeper water. Numbers painted on the bow and stern show it. Spelled “draft” in American English.
 h33sb5	Freeboard
 x65v6k	The height of the ship’s side above the water, from the waterline up to the main deck. More freeboard keeps the deck drier in waves.
-6wvjwh	Load line
 dyhnp4	A mark painted on the ship’s side, also called the Plimsoll mark, that shows how deep it may be loaded. There are separate lines for summer, winter, the tropics and fresh water.
 1ooa8za	Displacement
 1v1cygs	The weight of the water the ship pushes aside. It equals the weight of the ship and everything on board.
@@ -308,7 +327,6 @@ y7w2pv	Deadweight
 1543xba	A measure of how much space is enclosed inside the ship, not of its weight. Harbour fees and many rules are based on it.
 1crwbzk	Ballast
 cdx5vo	Sea water pumped into tanks to make an empty ship sit deeper and steadier, so the propeller stays under water. It is pumped out again when cargo comes on board.
-ct5tqf	Cargo
 cqyh94	Hold
 1u98foh	A large cargo space inside the hull, below the main deck.
 1a9s81	Hatch
@@ -937,7 +955,6 @@ bsmp0	The cargo: here a jack-up drilling rig, floated onto the submerged deck an
 16gyr8z	Wooden or steel blocks under the cargo spread its weight, and steel braces welded to the deck hold it in place at sea.
 24j7fq	Buoyancy casing
 16lcgu0	A tall box at the stern that stays above water when the deck is submerged. It gives the ship stability while it is sunk down for loading.
-b3emwp	Ballast tanks
 og5sbs	Huge tanks in the hull. Filling them sinks the deck below the water; pumping them out lifts the ship and its cargo up again.
 1t8uvlb	Crew cabins and the wheelhouse, at the bow so the whole deck behind stays free for cargo.
 1hj00zj	Anchor gear
