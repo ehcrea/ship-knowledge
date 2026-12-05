@@ -1597,7 +1597,6 @@ kjr4d9	Gövde yukarı kaldırıldı
 872vlu	Konsol dışarı kayar
 1bgo1kj	Sondaj dizisi
 wfi23t	Kuyu
-1i8wt0s	Gemilerin nasıl bağlandığını, yanaştığını, birbirinden nasıl uzak durduğunu, nasıl yol aldığını, demirlediğini, yük aldığını ve dik durduğunu, bir kaldırmalı sondaj platformunun da deniz tabanında nasıl durduğunu gösteren kısa animasyonlar. Kendiliğinden oynasın ya da adım adım ilerleyin.
 1e75gtp	Önceki dersleri göster
 19b81dc	Diğer dersleri göster
 1t6oozh	Menüde geri kaydır
@@ -1684,3 +1683,102 @@ kw5o81	Dönme noktası
 5bvlr3	Taktik çap
 1nd6i8a	Dönüş dairesi
 znv1if	Gemi dönüşte yavaşlar
+1esmch8	Yükleme hatları ve draft markaları
+1ib5kyl	Plimsoll markası
+16jxj5h	Geminin iki yanında, ortasında boyanan yükleme hattı markaları, geminin ne kadar derin yüklenebileceğini gösterir. Ortasından çizgi geçen halka Plimsoll markasıdır. Güverte hattından ona kadar olan borda yüksekliği fribordtur: yedek olarak suyun üstünde tutulan tekne.
+1wcwdru	Yaz ve kış
+csgqvt	Gemi, su doğru markaya ulaşana kadar yüklenebilir, daha derine değil. S yaz markasıdır. Fırtınaların daha olası olduğu kışın daha fazla fribord bırakmalıdır: W, Kuzey Atlantik'te WNA. Tropiklerde biraz daha derin yüklenebilir: T.
+1aujpy0	Tatlı su
+1s8dswk	Tatlı su deniz suyundan daha az yoğundur, bu yüzden gemi nehirde daha derin yüzer. Tatlı suda F markasına kadar (tropiklerde TF) yüklenebilir, çünkü denize ulaşınca deniz suyu markasına geri yükselecektir.
+y915t9	Draftı okumak
+1snge14	Baştaki ve kıçtaki draft markaları geminin ne kadar derin yüzdüğünü gösterir. Rakamlar 10 cm yüksekliğinde ve 20 cm aralıklıdır. Su bir rakamın altına değdiğinde draft o rakamdır: burada 8,40 m. Baş ve kıç okumaları birlikte geminin düz yüzüp yüzmediğini gösterir.
+1b6gczl	Filikalar ve can salları
+11kyugu	Genel alarm
+ouiwth	Geminin düdüğü ve alarm zilleriyle yedi veya daha fazla kısa ve bir uzun ses: genel alarm. Herkes sıcak giysiler ve can yeleği giyer ve personelin sayıldığı toplanma istasyonuna gider. Mürettebat bunu düzenli tatbikatlarla çalışır.
+43lfd4	Filikaya
+1gt3tsq	Birçok gemi, tüm mürettebata yetecek büyüklükte kapalı bir filika taşır. Serbest düşüşlü filikada herkes kıça bakarak oturur ve sıkıca bağlanır. Diğer gemiler filikalarını matafora ile suya indirir.
+jt1lw	Serbest düşüş
+aci3xz	İçeriden serbest bırakılan filika rampasından kayar ve denize düşer. Suya dalar, gemiden uzakta tekrar yüzeye çıkar ve motoruyla uzaklaşır. Gemi hâlâ hareket ederken bile hızla indirilebilir.
+n0b94x	Can salları
+i514k5	Şişme can salları güvertedeki kaplarda paketlenir. Borda dışına atılan sal, halatı çekilince saniyeler içinde şişer. Gemi önce batarsa, hidrostatik bir mekanizma kabı birkaç metre su altında serbest bırakır, sal yüzeye çıkar ve kendiliğinden şişer.
+lfdtor	Helikopter iniş
+19quc0l	Helikopter güvertesi
+f6dqm4	Açık deniz platformlarında ve birçok gemide helikopter güvertesi bulunur. Yukarıdan bakıldığında sarı daire pilota helikopteri nereye indireceğini gösterir, büyük H de hizalanmaya yardım eder. Yeşil ışıklar geceleri kenarı belirtir ve çevresinde bir güvenlik ağı bulunur.
+yy22xc	Rüzgâra karşı yaklaşma
+1ab1275	Helikopter rüzgâra karşı gelir, çünkü rüzgâra karşı uçmak yere göre düşük hızda rotora ek kaldırma kuvveti verir. Rüzgâr çorabı pilota rüzgârın hangi yönden estiğini gösterir.
+1gl2t0k	Teker koyma
+p3gzj5	Helikopter dairenin üzerine oturur. Rotorlar dönmeye devam eder ve güverte ekibi, hazırda bekleyen itfaiyecilerle birlikte, pilot öne gelebileceklerini işaret edene kadar bekler.
+26qeh1	Yolcular iniyor
+1n6q1mx	Yolcular pilotun onları görebileceği öne doğru ayrılır ve asla kuyruk rotoruna doğru yürümez. Rotor rüzgârının uçurabileceği her şeyi tutarak güverte ekibini merdivenlere kadar takip ederler.
+16qbilz	Kılavuz alma
+1lhixpi	Kılavuza hazır
+1raopjg	Bir limana yaklaşırken, gemiyi içeri yönlendirmek için yerel bir kılavuz kaptan gemiye gelir. Gemi yavaşlar ve döner, böylece kılavuz merdiveni rüzgâr ve dalgaların öbür tarafında, rüzgâraltı tarafta asılı kalır. G flaması “Kılavuz istiyorum” demektir.
+56hqwb	Kılavuz botu kıçtan gelir ve aynı hızda bordada seyreder, baş tarafını tam merdivenin hizasında geminin bordasına dayar.
+dfwhd3	Gemiye tırmanış
+z5540f	Kılavuz bir dalganın tepesinde karşıya geçer ve tırmanır. Kılavuz merdiveni tek başına 9 metreye kadar bir tırmanış için kullanılabilir; borda daha yüksekse iskele merdiveniyle birlikte kullanılır.
+u5mmtm	Kılavuz gemide
+62bqgg	Kılavuz botu uzaklaşır ve gemi H flamasını çeker: “Gemide kılavuz var”. Kılavuz, gemiyi yönetmeye devam eden kaptana tavsiyede bulunmak için köprüüstüne çıkar.
+bvlu77	Trol balıkçılığı
+1rxz0i4	Ağı atmak
+3ovljk	Kıçtan trol çeken bir tekne ağını kıçtaki rampadan aşağı kaydırır. Ardından iki trol kapısı, ağır çelik levhalar, ve tüm trolü deniz tabanına çeken uzun çelik halatlar gelir.
+1eaxk0n	Çekme
+1dhviu	Trol teknesi ağı yaklaşık 3-4 knot hızla yavaşça çeker. Açılı kapılara baskı yapan su onları birbirinden ayırır ve bu da ağın ağzını açık tutar. Şamandıralar ağın üstünü kaldırır, alt halat deniz tabanında ilerler ve balıklar içeri süpürülür.
+sv5sfx	Toplama
+1dlkz15	Birkaç saatlik çekmeden sonra vinçler halatları toplar. Kapılar kıça çıkar, sonra da avı dar ucunda, torbada toplanmış ağ.
+f4b1f9	Av gemide
+99c4z5	Torba kıç rampasından yukarı çekilir ve boşaltılır. Balıklar ayıklanır, temizlenir ve buzda soğuk tutulur ya da balık ambarında dondurulur, ve ağ yeniden atılır.
+1s8dft8	Konteyner istifi
+1qze7qo	Bay, sıra ve kat
+h1ah12	Gemideki her konteyner yuvasının altı haneli bir numarası vardır. Bay gemi boyunca sayılır, sıra merkez hattından enine doğru, sancakta tek ve iskelede çift sayılar, kat ise yukarı doğru: ambarda 02, 04, 06, güvertede 82 ve yukarısı. Yani 140384, bay 14, sıra 03, kat 84 demektir.
+1qfjgxm	Hücre kılavuzları
+7yev7c	Güverte altında ambar, dik çelik raylarla, hücre kılavuzlarıyla hücrelere bölünmüştür. Vinç her konteyneri dosdoğru kendi hücresine indirir ve kılavuzlar istifi yerinde tutar, bu yüzden ambardaki konteynerlerin bağlanması gerekmez. Sonra ambar kapakları geri takılır.
+coagut	Güvertede bağlama
+ht62us	Güvertede konteynerler ambar kapaklarının üzerinde durur. Twistlock'lar her köşeyi alttaki konteynere kilitler, bağlama çubukları da alt katları aşağıya bağlar. Mürettebat bunları baylar arasındaki çelik yürüme yolları olan bağlama köprülerinden takar.
+hko9w	İstif planı
+7j1upl	Gemi gelmeden önce bir planlamacı her kutunun nereye gideceğine karar verir. Gemiyi dengede tutmak için ağır konteynerler alta, hafifler üste konur. Frigorifik konteynerler (reefer) elektrik prizine ihtiyaç duyar ve bir sonraki limanın kutuları önce çıkabilmelidir. Gemi kalkmadan önce bir yükleme bilgisayarı stabiliteyi ve mukavemeti kontrol eder.
+lmmbz1	Gemi bordası, ortada
+bihcpu	Güverte hattı
+1ceciam	Plimsoll markası
+1f5t0of	Yükleme hattı markaları
+gj9bdk	Yaz markasına kadar yüklü
+93sdj	Tatlı suda daha derin yüzer
+7w4560	Draft markaları
+1x1kf43	Draft 8,40 m
+eqtk7v	Toplanma istasyonu
+1l6np3t	Mürettebat filikaya biniyor
+1p4lwwt	Denize bırakıldı
+ag4af8	Can salı şişiyor
+1xokhl5	Can salı kabı
+1hpef5s	İniş dairesi
+11rcc15	Kenar ışıkları
+18e95eg	Güvenlik ağı
+1n2ns7j	Rüzgâr çorabı
+6u1ms0	Kuyruk rotorundan uzak
+zv93zv	Kılavuz merdiveni
+1x0y37a	G flaması
+1xg45ud	Kılavuz gemiye tırmanıyor
+11pnuv	H flaması
+pio3ub	Ağ kıçtan atılıyor
+ym0qno	Trol halatları
+i0y75g	Deniz tabanında çekiliyor
+rzq2b9	Kapılar ağı açar
+y5gdko	Vinçler topluyor
+1av472f	Balık dolu torba
+1sc7kit	Av gemide boşaltılıyor
+1em91ro	Balık ambarı
+1ikg3zw	Her yuvanın bir numarası var
+12ld5tw	Bay 14, kıçtan görünüş
+1mgzf67	Bay
+1a833mj	Sıra
+1pv6srt	Kat
+1qx5adi	İskele
+2l19gf	Sancak
+3c1wfd	Ambara indiriliyor
+dgm7y4	Twistlock'lar
+17cnia7	Bağlama çubukları
+1dn3df0	Bağlama köprüsü
+istn96	Ambar kapağı
+1mia26e	Ağır alta, hafif üste
+vvc2xg	Reefer'lar prize takılı
+19vhpdt	Stabilite kontrol edildi
+1h1jj8i	Gemilerin nasıl bağlandığını, yanaştığını, kilitlerden geçtiğini, birbirinden nasıl uzak durduğunu, nasıl hareket edip döndüğünü, demirlediğini, yük aldığını ve dik kaldığını, mürettebatın nasıl balık tuttuğunu, kılavuz aldığını ve acil durumda gemiyi nasıl terk ettiğini gösteren kısa animasyonlar. İzleyin ya da adım adım ilerleyin.
