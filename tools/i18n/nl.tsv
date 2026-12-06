@@ -2308,3 +2308,60 @@ bjy96g	Schakelt en bewaakt de navigatieverlichting: toplicht, boordlichten en he
 1i8gwpu	Zonder dak
 1syt91v	Zonder wanden
 fq5bqo	3D-model van de brug. Sleep om hem te draaien en kies een onderdeel om erover te lezen.
+10m0rum	De schroef duwt het schip voort door tegen de as te duwen. Het druklager, aan het achtereinde van de motor, vangt die duw op en geeft hem door aan de romp, zodat de motor zelf niet naar voren wordt gedrukt.
+1195qgp	Stuurmachine
+16cdedn	gestreept: erboven of onder de vloer
+18mzrdu	Een turbine die door de uitlaatgassen wordt aangedreven, drijft een compressor aan die extra lucht in de cilinders perst. Met meer lucht kan de motor meer brandstof verbranden, zodat hij veel meer vermogen levert voor zijn grootte.
+19o8a4v	Pompen zeewater binnen via de zeekisten om in de centrale koelers het zoete koelwater van de motoren te koelen, en sturen het weer overboord. Er is altijd een reservepomp.
+1am74cn	Machinekamer: plattegrond van de machineruimte van een vrachtschip
+1bd2aet	Zoetwatergenerator
+1c30jc8	Een turbine die door de uitlaatgassen wordt aangedreven, met op dezelfde as een compressor die extra lucht in de motor blaast. Hij benut energie die anders door de schoorsteen zou verdwijnen.
+1c4mdid	Een motor waarvan de zuigers bij elke omwenteling van de krukas een arbeidsslag maken. Grote, langzame motoren drijven de schroef direct aan en zijn de zuinigste motoren ter wereld: ze zetten de helft van de energie in de brandstof om in arbeid.
+1c4xg9q	Een kast in de bodem van de romp, achter een rooster, waar zeewater wordt ingenomen voor koeling en brandbestrijding. Er is er een aan elke kant, een hoge en een lage, zodat de pompen nooit lucht aanzuigen.
+1c77fce	Een machinekamer die ’s nachts onbemand mag blijven, omdat de alarmen op de brug en in de hut van de dienstdoende werktuigkundige binnenkomen. Schepen die zo gebouwd zijn, dragen de klassenotatie UMS.
+1cza6m6	Tweetakt-diesel
+1e1pa1m	vooruit
+1h7to1g	Zeewaterpompen
+1hfbpld	Een uitsparing in de bodem van de romp, afgedekt met een rooster, waardoor zeewater wordt ingenomen voor koeling en brandbestrijding.
+1hpc5ri	Drie of vier dieselmotoren, elk met een dynamo, maken de stroom van het schip: voor pompen, ventilatoren, kranen, verlichting en de kombuis. Op zee draaien er meestal twee en staat er één klaar om te starten.
+1ofjh8y	De stalen as van de motor naar de schroef, onderweg gedragen door lagers. Hij draait even snel als de motor, want een langzame tweetaktmotor heeft geen tandwielkast nodig.
+1q9pvyk	De machinekamer van bovenaf gezien, met de boeg rechts. De hoofdmotor staat in het midden en drijft via de as de schroef aan; eromheen staan de machines die hem draaiende en het schip in leven houden: generatoren, pompen, koelers, separatoren en de ketel. De werktuigkundigen volgen alles vanuit de controlekamer.
+1qr5r8s	Werkplaats
+1qymi91	Reinigt het olieachtige water dat zich in de bilges verzamelt. Alleen water met minder dan 15 delen olie per miljoen mag overboord; de olie blijft aan boord en wordt in de haven afgegeven.
+1r0zfu	Een kleine werkplaats met een draaibank, boor en lasapparatuur, zodat de werktuigkundigen op zee onderdelen kunnen repareren of maken, ver van elke werf.
+1rz9exs	Maakt zoet water van zeewater door het bij lage druk te koken met de restwarmte van de hoofdmotor. Hij maakt genoeg voor wassen, koken en de ketels.
+1snbmz	Onbemande machinekamer
+1tzjk1a	Centrifuges die de brandstof heel snel laten draaien, zodat water en vuil eruit worden geslingerd voordat hij de motor bereikt. De smeerolie wordt op dezelfde manier gereinigd.
+1un6q69	Centrale koelers
+1uwvqgx	PLATTEGROND VAN DE MACHINEKAMER
+1vcgap1	Waar de as de romp verlaat. Lagers erin dragen het gewicht van de schroef, en afdichtingen aan beide uiteinden houden het zeewater buiten en de olie binnen.
+1vp8usc	Hulpketel
+1w43tec	Brandstofseparatoren
+2ikpyw	Een langzaam draaiende tweetakt-diesel, zo hoog als een huis van drie verdiepingen, die de schroef direct aandrijft met zo’n 80 tot 120 toeren per minuut. Elk van zijn zes cilinders is breder dan een mens. Hij verbrandt zware stookolie of, op nieuwere schepen, gas of methanol.
+4it7v	Turbocompressor
+5djn8f	Schroefas
+5mv5j6	Olie-waterscheider
+69ju0l	Pompen het water weg dat zich verzamelt in de bilges, het laagste deel van de machinekamer. Ze horen ook bij het noodsysteem van het schip als de machinekamer onder water begint te lopen.
+8d492x	Een rolbrug op rails onder het dek boven de hoofdmotor. Hij tilt cilinderdeksels, zuigers en andere zware onderdelen tijdens revisies.
+9odvsa	Bezink- en dagtanks
+djf507	Hydraulische cilinders of een draaivleugelunit die de roerkoning draaien, in een eigen ruimte boven het roer. De bevelen komen via kabels van de brug; er zijn twee pompen, en de bemanning kan hier ook met de hand sturen.
+dm55y9	Platenwarmtewisselaars waarin zeewater het zoete koelwater van de motoren koelt. Alleen schoon zoet water stroomt door de motoren, zodat zeewater ze niet kan laten roesten of verstoppen.
+dot8pe	Compressoren vullen de luchtvaten tot ongeveer 30 bar. De hoofdmotor en de generatoren worden met deze perslucht gestart, dus de vaten moeten altijd vol zijn.
+eqlawc	Hoofdschakelbord
+ew57eo	Vier werktuigkundigen en drie gezellen
+fwpjnn	Generatoren
+hv1uk5	Startlucht
+ikzurj	Brandstof wordt uit de bunkertanks naar de bezinktank gepompt, waar water en slib naar de bodem zakken. Na de separatoren gaat ze naar de dagtank, die de motoren voedt.
+ir09ja	Maakt stoom om de zware stookolie te verwarmen, die koud zo dik is als teer, en om de tanks en de accommodatie te verwarmen. Op zee doet de warmte van de uitlaatgassen het meeste van dit werk.
+jkabm1	3D-model van de machinekamer, open aan de bovenkant. Sleep om hem te draaien en kies een onderdeel om er meer over te lezen.
+krrk53	Drie dieselgeneratoren
+mmg40l	Waar de stroom van de generatoren wordt verzameld en over het hele schip verdeeld. Het bevat de schakelaars en de regelingen waarmee de generatoren samen kunnen draaien.
+mohtmj	Lenspompen
+nu514u	Elektriciteit
+nxzit1	Machinecontrolekamer
+o6njo6	Een stille ruimte met airconditioning en uitzicht op de machinekamer. Vanaf de console volgen de werktuigkundigen de hoofdmotor en alle systemen, en starten en stoppen ze pompen en generatoren.
+oms5in	Machinekamerkraan
+q89jba	Een centrifuge die brandstof of smeerolie reinigt door hem heel snel te laten draaien, zodat water en vuil, die zwaarder zijn, eruit worden geslingerd.
+ss260e	Tweetakt-diesel, ongeveer 10.000 kW
+vxxfi6	Druklager
+whwhbt	Separator

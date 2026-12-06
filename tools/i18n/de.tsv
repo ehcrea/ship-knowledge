@@ -2308,3 +2308,60 @@ bjy96g	Schaltet und überwacht die Lichterführung: Topplicht, Seitenlichter und
 1i8gwpu	Ohne Dach
 1syt91v	Ohne Wände
 fq5bqo	3D-Modell der Brücke. Ziehe, um es zu drehen, und wähle ein Teil, um mehr darüber zu erfahren.
+10m0rum	Der Propeller schiebt das Schiff, indem er gegen die Welle drückt. Das Drucklager am hinteren Ende des Motors nimmt diesen Schub auf und leitet ihn in den Rumpf, damit der Motor selbst nicht nach vorn geschoben wird.
+1195qgp	Rudermaschine
+16cdedn	gestrichelt: darüber oder unter dem Flurboden
+18mzrdu	Eine von den Abgasen angetriebene Turbine treibt einen Verdichter, der zusätzliche Luft in die Zylinder drückt. Mit mehr Luft kann der Motor mehr Kraftstoff verbrennen und leistet so für seine Größe viel mehr.
+19o8a4v	Pumpen Seewasser über die Seekästen herein, um in den Zentralkühlern das Süßwasser der Motoren zu kühlen, und geben es wieder außenbords. Es gibt immer eine Reservepumpe.
+1am74cn	Maschinenraum: Plan des Maschinenraums eines Frachtschiffs
+1bd2aet	Frischwassererzeuger
+1c30jc8	Eine von den Abgasen angetriebene Turbine mit einem Verdichter auf derselben Welle, der zusätzliche Luft in den Motor bläst. Sie nutzt Energie, die sonst durch den Schornstein ginge.
+1c4mdid	Ein Motor, dessen Kolben bei jeder Umdrehung der Kurbelwelle einen Arbeitstakt machen. Große, langsame Motoren treiben den Propeller direkt an und sind die effizientesten Motoren der Welt: Sie wandeln die Hälfte der Energie des Kraftstoffs in Arbeit um.
+1c4xg9q	Ein Kasten im Boden des Rumpfes hinter einem Gitter, durch den Seewasser für Kühlung und Brandbekämpfung angesaugt wird. Auf jeder Seite gibt es einen, einen hohen und einen tiefen, damit die Pumpen nie Luft ziehen.
+1c77fce	Ein Maschinenraum, der nachts unbesetzt bleiben darf, weil die Alarme auf der Brücke und in der Kammer des diensthabenden Ingenieurs ankommen. So gebaute Schiffe tragen die Klassenotation UMS.
+1cza6m6	Zweitakt-Diesel
+1e1pa1m	voraus
+1h7to1g	Seewasserpumpen
+1hfbpld	Eine mit einem Gitter abgedeckte Vertiefung im Boden des Rumpfes, durch die Seewasser für Kühlung und Brandbekämpfung entnommen wird.
+1hpc5ri	Drei oder vier Dieselmotoren, jeder mit einem Generator, erzeugen den Strom des Schiffes: für Pumpen, Lüfter, Kräne, Licht und die Kombüse. Auf See laufen meist zwei, und einer ist startbereit.
+1ofjh8y	Die Stahlwelle vom Motor zum Propeller, unterwegs von Lagern getragen. Sie dreht so schnell wie der Motor, denn ein langsamer Zweitakter braucht kein Getriebe.
+1q9pvyk	Der Maschinenraum von oben gesehen, mit dem Bug rechts. Der Hauptmotor steht in der Mitte und treibt über die Welle den Propeller an; um ihn herum stehen die Maschinen, die ihn am Laufen und das Schiff am Leben halten: Generatoren, Pumpen, Kühler, Separatoren und der Kessel. Die Ingenieure überwachen alles vom Kontrollraum aus.
+1qr5r8s	Werkstatt
+1qymi91	Reinigt das ölhaltige Wasser, das sich in der Bilge sammelt. Nur Wasser mit weniger als 15 Teilen Öl pro Million darf außenbords; das Öl bleibt an Bord und wird im Hafen abgegeben.
+1r0zfu	Eine kleine Werkstatt mit Drehbank, Bohrmaschine und Schweißgerät, damit die Ingenieure auf See, fern von jeder Werft, Teile reparieren oder anfertigen können.
+1rz9exs	Macht aus Seewasser Süßwasser, indem er es bei niedrigem Druck mit der Abwärme des Hauptmotors verdampft. Er erzeugt genug für Waschen, Kochen und die Kessel.
+1snbmz	Unbesetzter Maschinenraum
+1tzjk1a	Zentrifugen, die den Kraftstoff sehr schnell drehen, sodass Wasser und Schmutz herausgeschleudert werden, bevor er den Motor erreicht. Das Schmieröl wird genauso gereinigt.
+1un6q69	Zentralkühler
+1uwvqgx	MASCHINENRAUMPLAN
+1vcgap1	Wo die Welle den Rumpf verlässt. Lager darin tragen das Gewicht des Propellers, und Dichtungen an beiden Enden halten das Seewasser draußen und das Öl drinnen.
+1vp8usc	Hilfskessel
+1w43tec	Kraftstoffseparatoren
+2ikpyw	Ein langsam laufender Zweitakt-Diesel, so hoch wie ein dreistöckiges Haus, der den Propeller direkt mit etwa 80 bis 120 Umdrehungen pro Minute antreibt. Jeder seiner sechs Zylinder ist breiter als ein Mensch. Er verbrennt Schweröl oder, auf neueren Schiffen, Gas oder Methanol.
+4it7v	Turbolader
+5djn8f	Wellenleitung
+5mv5j6	Bilgenwasserentöler
+69ju0l	Pumpen das Wasser ab, das sich in der Bilge sammelt, dem tiefsten Teil des Maschinenraums. Sie gehören auch zum Notsystem des Schiffes, falls der Maschinenraum vollzulaufen beginnt.
+8d492x	Ein Laufkran auf Schienen unter dem Deck über dem Hauptmotor. Er hebt Zylinderdeckel, Kolben und andere schwere Teile bei Überholungen.
+9odvsa	Absetz- und Tagestanks
+djf507	Hydraulikzylinder oder ein Drehflügelantrieb, die den Ruderschaft drehen, in einem eigenen Raum über dem Ruder. Die Befehle kommen per Kabel von der Brücke; es gibt zwei Pumpen, und die Besatzung kann von hier auch von Hand steuern.
+dm55y9	Plattenwärmetauscher, in denen Seewasser das Süßwasser der Motoren kühlt. Durch die Motoren fließt nur sauberes Süßwasser, sodass Seewasser sie nicht rosten lassen oder verstopfen kann.
+dot8pe	Kompressoren füllen die Druckluftbehälter auf etwa 30 bar. Hauptmotor und Generatoren werden mit dieser Druckluft gestartet, deshalb müssen die Behälter immer voll sein.
+eqlawc	Hauptschalttafel
+ew57eo	Vier Ingenieure und drei Mannschaften
+fwpjnn	Generatoren
+hv1uk5	Anlassluft
+ikzurj	Kraftstoff wird aus den Bunkertanks in den Absetztank gepumpt, wo Wasser und Schlamm zu Boden sinken. Nach den Separatoren geht er in den Tagestank, der die Motoren speist.
+ir09ja	Erzeugt Dampf, um das Schweröl zu heizen, das kalt so zäh wie Teer ist, sowie die Tanks und die Unterkünfte. Auf See erledigt die Wärme der Motorabgase den größten Teil dieser Arbeit.
+jkabm1	3D-Modell des Maschinenraums, oben offen. Ziehen Sie, um es zu drehen, und wählen Sie ein Teil, um mehr darüber zu erfahren.
+krrk53	Drei Dieselgeneratoren
+mmg40l	Wo der Strom der Generatoren gesammelt und auf das ganze Schiff verteilt wird. Sie enthält die Schalter und die Regelungen, mit denen die Generatoren zusammen laufen können.
+mohtmj	Lenzpumpen
+nu514u	Strom
+nxzit1	Maschinenkontrollraum
+o6njo6	Ein ruhiger, klimatisierter Raum mit Blick in den Maschinenraum. Vom Pult aus überwachen die Ingenieure den Hauptmotor und alle Systeme und starten und stoppen Pumpen und Generatoren.
+oms5in	Maschinenraumkran
+q89jba	Eine Zentrifuge, die Kraftstoff oder Schmieröl reinigt, indem sie ihn sehr schnell dreht, sodass Wasser und Schmutz, die schwerer sind, herausgeschleudert werden.
+ss260e	Zweitakt-Diesel, etwa 10.000 kW
+vxxfi6	Drucklager
+whwhbt	Separator

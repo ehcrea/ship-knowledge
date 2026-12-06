@@ -2308,3 +2308,60 @@ bjy96g	Seyir fenerlerini açar ve denetler: direk feneri, borda fenerleri ve pup
 1i8gwpu	Çatı yok
 1syt91v	Duvarlar yok
 fq5bqo	Köprüüstünün 3B modeli. Döndürmek için sürükle; ne olduğunu öğrenmek için bir parça seç.
+10m0rum	Pervane gemiyi şafta dayanarak iter. Makinenin kıç ucundaki itme yatağı bu itişi alıp gövdeye aktarır; böylece makinenin kendisi ileri itilmez.
+1195qgp	Dümen makinesi
+16cdedn	kesik çizgili: yukarıda veya döşeme altında
+18mzrdu	Egzoz gazıyla dönen bir türbin, silindirlere fazladan hava basan bir kompresörü çevirir. Daha fazla hava, makinenin daha fazla yakıt yakmasını sağlar; böylece boyuna göre çok daha fazla güç verir.
+19o8a4v	Deniz suyunu deniz sandıklarından içeri basıp merkezi soğutucularda makinelerin tatlı suyunu soğutur ve sonra denize geri verir. Her zaman yedek bir pompa bulunur.
+1am74cn	Makine dairesi: bir yük gemisinin makine dairesinin planı
+1bd2aet	Tatlı su jeneratörü
+1c30jc8	Egzoz gazıyla çalışan bir türbin ve aynı şaft üzerinde makineye fazladan hava üfleyen bir kompresör. Aksi halde bacadan gidecek enerjiyi kullanır.
+1c4mdid	Pistonları krank milinin her turunda bir güç zamanı yapan makine. Büyük ve yavaş olanlar pervaneyi doğrudan çevirir ve dünyanın en verimli makineleridir: yakıtın enerjisinin yarısını işe dönüştürürler.
+1c4xg9q	Gövdenin dibine yapılmış, ızgara arkasındaki bir kutu; soğutma ve yangınla mücadele için deniz suyu buradan alınır. Her bordada bir tane, biri yüksek biri alçak olmak üzere bulunur; böylece pompalar hiç hava emmez.
+1c77fce	Geceleri insansız bırakılabilen makine dairesi; çünkü alarmlar köprüüstüne ve nöbetçi mühendisin kamarasına ulaşır. Böyle inşa edilen gemiler UMS klas notasyonunu taşır.
+1cza6m6	İki zamanlı dizel
+1e1pa1m	ileri
+1h7to1g	Deniz suyu pompaları
+1hfbpld	Gövdenin dibinde, ızgarayla örtülü, soğutma ve yangınla mücadele için deniz suyunun alındığı bir girinti.
+1hpc5ri	Her biri bir alternatör çeviren üç ya da dört dizel makine geminin elektriğini üretir: pompalar, fanlar, vinçler, ışıklar ve mutfak için. Seyirde genellikle ikisi çalışır, biri çalışmaya hazır bekler.
+1ofjh8y	Makineden pervaneye uzanan, yol boyunca yataklar üzerinde taşınan çelik şaft. Makineyle aynı hızda döner, çünkü yavaş bir iki zamanlı makine dişli kutusuna ihtiyaç duymaz.
+1q9pvyk	Yukarıdan görülen makine dairesi, baş sağda. Ana makine ortada durur ve pervaneyi şaft üzerinden çevirir; çevresinde onu çalışır tutan ve gemiyi yaşatan makineler vardır: jeneratörler, pompalar, soğutucular, separatörler ve kazan. Mühendisler hepsini kontrol odasından izler.
+1qr5r8s	Atölye
+1qymi91	Sintinelerde biriken yağlı suyu temizler. Denize ancak milyonda 15 parçadan az yağ içeren su verilebilir; yağ gemide tutulur ve limanda teslim edilir.
+1r0zfu	Torna, matkap ve kaynak takımlarıyla küçük bir atölye; böylece mühendisler herhangi bir tersaneden uzakta, denizde parça onarabilir ya da yapabilir.
+1rz9exs	Deniz suyunu, ana makinenin atık ısısıyla düşük basınçta kaynatarak tatlı suya dönüştürür. Yıkanma, yemek ve kazanlar için yeterli su üretir.
+1snbmz	İnsansız makine dairesi
+1tzjk1a	Yakıtı çok hızlı döndüren santrifüjler; böylece su ve kir makineye ulaşmadan yakıttan dışarı savrulur. Yağlama yağı da aynı şekilde temizlenir.
+1un6q69	Merkezi soğutucular
+1uwvqgx	MAKİNE DAİRESİ PLANI
+1vcgap1	Şaftın gövdeden çıktığı yer. İçindeki yataklar pervanenin ağırlığını taşır; iki ucundaki salmastralar deniz suyunu dışarıda, yağı içeride tutar.
+1vp8usc	Yardımcı kazan
+1w43tec	Yakıt separatörleri
+2ikpyw	Üç katlı bir ev kadar yüksek, pervaneyi dakikada yaklaşık 80 ila 120 devirle doğrudan çeviren yavaş devirli iki zamanlı bir dizel. Altı silindirinin her biri bir insandan geniştir. Ağır yakıt ya da yeni gemilerde gaz veya metanol yakar.
+4it7v	Turboşarj
+5djn8f	Şaft hattı
+5mv5j6	Yağlı su separatörü
+69ju0l	Makine dairesinin en alçak yeri olan sintinelerde biriken suyu boşaltır. Makine dairesi su almaya başlarsa geminin acil durum sisteminin de bir parçasıdır.
+8d492x	Ana makinenin üstünde, üst güvertenin altındaki raylar üzerinde hareket eden tavan vinci. Bakımlarda silindir kapaklarını, pistonları ve diğer ağır parçaları kaldırır.
+9odvsa	Dinlendirme ve servis tankları
+djf507	Dümen rodunu çeviren hidrolik pistonlar veya döner kanatlı bir ünite; dümenin üstünde kendine ait bir odadadır. Emirler köprüüstünden kabloyla gelir; iki pompa vardır ve mürettebat buradan elle de dümen tutabilir.
+dm55y9	Deniz suyunun makinelerin tatlı suyunu soğuttuğu plakalı ısı eşanjörleri. Makinelerden yalnızca temiz tatlı su geçer; böylece deniz suyu onları paslandıramaz veya tıkayamaz.
+dot8pe	Kompresörler hava tüplerini yaklaşık 30 bar’a doldurur. Ana makine ve jeneratörler bu basınçlı havayla çalıştırılır; bu yüzden tüpler her zaman dolu olmalıdır.
+eqlawc	Ana pano
+ew57eo	Dört mühendis ve üç tayfa
+fwpjnn	Jeneratörler
+hv1uk5	Başlatma havası
+ikzurj	Yakıt, bunker tanklarından dinlendirme tankına basılır; burada su ve çamur dibe çöker. Separatörlerden sonra makineleri besleyen servis tankına gider.
+ir09ja	Soğukken katran kadar koyu olan ağır yakıtı, tankları ve yaşam mahallerini ısıtmak için buhar üretir. Seyirde bu işin çoğunu makine egzozunun ısısı yapar.
+jkabm1	Üstü açık makine dairesinin 3B modeli. Çevirmek için sürükleyin ve bilgi almak için bir parça seçin.
+krrk53	Üç dizel jeneratör
+mmg40l	Jeneratörlerin elektriğinin toplandığı ve bütün gemiye dağıtıldığı yer. Şalterleri ve jeneratörlerin birlikte çalışmasını sağlayan kontrolleri barındırır.
+mohtmj	Sintine pompaları
+nu514u	Elektrik
+nxzit1	Makine kontrol odası
+o6njo6	Makine dairesini gören sessiz, klimalı bir oda. Mühendisler konsoldan ana makineyi ve bütün sistemleri izler, pompaları ve jeneratörleri çalıştırıp durdurur.
+oms5in	Makine dairesi vinci
+q89jba	Yakıtı veya yağlama yağını çok hızlı döndürerek temizleyen santrifüj; daha ağır olan su ve kir dışarı savrulur.
+ss260e	İki zamanlı dizel, yaklaşık 10.000 kW
+vxxfi6	İtme yatağı
+whwhbt	Separatör

@@ -18,8 +18,9 @@ The ship drawings in `design/project/Main.dc.html` are generated SVG. These scri
 | `jackup_lesson.py` | How it works: the jack-up rig lesson (drawing and CSS) |
 | `lessonkit.py`, `lesson_*.py` | How it works lessons: each script draws one lesson and installs it (`lesson_shipbuild`, `lesson_hogsag`, `lesson_materials` and `lesson_corrosion` are the hull structure lessons) |
 | `hull_section.py` | Ship structure: the midship cross-section of a bulk carrier (drawing, entry and its 19 parts) |
-| `hull3d.js`, `hull3d.py` | The 3D models, drawn with WebGL (drag to turn, pinch to zoom, tap to pick, peel away layers, spread apart): `hull()` is the midship section in the 2D section's units, `bulk()` the whole bulk carrier in metres, lofted from its midship section, `bridge()` the ship's bridge in the units of its 2D plan. Ships with a model are the keys of `MODELS`; `hull3d.py` puts `hull3d.js` into the page's script |
+| `hull3d.js`, `hull3d.py` | The 3D models, drawn with WebGL (drag to turn, pinch to zoom, tap to pick, peel away layers, spread apart): `hull()` is the midship section in the 2D section's units, `bulk()` the whole bulk carrier in metres, lofted from its midship section, `bridge()` the ship's bridge in the units of its 2D plan, `engineroom()` the engine room, open at the top, in the units of its 2D plan. Ships with a model are the keys of `MODELS`; `hull3d.py` puts `hull3d.js` into the page's script |
 | `bridge_plan.py` | Ship structure: plan of a typical integrated bridge (drawing, entry and its 22 parts: navigation, alarms and communications), the 8 glossary terms of Bridge and navigation, and the drawing's words in `SVGT` |
+| `engine_room.py` | Ship structure: plan of a cargo ship's engine room (drawing, entry and its 21 parts: main engine, shaft line, generators, pumps, purifiers, boiler, control room), the 5 glossary terms of Engine room, and the drawing's words in `SVGT` |
 | `gloss_structure.py` | The 18 glossary terms of Hull and structure |
 | `trucks.py` | Ferry vehicle deck |
 | `balloons.js` | Checks that number balloons are at least 30 units apart |

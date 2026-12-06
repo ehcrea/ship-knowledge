@@ -563,13 +563,14 @@ rcgk2q	Complete
 1em2b5v	Tanks opened
 1i8gwpu	Roof off
 1syt91v	Walls off
-1f1mqdy	Hatch covers off
 lhm24c	Side cut away
+1f1mqdy	Hatch covers off
 dikzww	Put together
 14mysx4	Spread apart
 156eqq9	Reset view
 1q6gpn0	3D model of a slice of the hull. Drag to turn it, and pick a part to learn about it.
 fq5bqo	3D model of the bridge. Drag to turn it, and pick a part to learn about it.
+jkabm1	3D model of the engine room, open at the top. Drag to turn it, and pick a part to learn about it.
 g5uhcq	3D model of the whole ship. Drag to turn it, and pick a part to learn about it.
 145syda	Drag to turn the model, pinch to zoom, and tap a part to learn about it.
 w48c59	Drag to turn the model, pinch or Ctrl + scroll to zoom, and click a part to learn about it.
@@ -614,6 +615,9 @@ hmh7fd	port wing
 13sr51e	starboard wing
 1yzey7j	stairs
 1reogbr	dashed: on the roof above
+1uwvqgx	ENGINE ROOM PLAN
+1e1pa1m	forward
+16cdedn	dashed: overhead or below the floor
 yufhe0	General cargo ships
 i4nbkz	Container ships
 yfjo5a	Ro-ro passenger ferries
@@ -743,6 +747,17 @@ rhxd0l	Automatic identification system: a radio on every large ship that sends i
 zrse1	Bridge navigational watch alarm system: an alarm that checks every few minutes that the officer on watch is awake, and calls other officers if no one answers.
 1le9ie1	Voyage data recorder (VDR)
 1sz8e1u	The ship's “black box”: it records the position, radar, alarms, radio calls and voices on the bridge, so accident investigators can find out what happened.
+y7yzlq	Engine room
+1cza6m6	Two-stroke diesel
+1c4mdid	An engine whose pistons make a power stroke on every turn of the crankshaft. Big slow ones drive the propeller directly and are the most efficient engines in the world, turning half the energy of the fuel into work.
+4it7v	Turbocharger
+1c30jc8	A turbine driven by the exhaust gas, with a compressor on the same shaft that blows extra air into the engine. It uses energy that would otherwise go up the funnel.
+whwhbt	Purifier
+q89jba	A centrifuge that cleans fuel or lubricating oil by spinning it very fast, so water and dirt, which are heavier, are flung out.
+bnbm7l	Sea chest
+1hfbpld	A recess in the bottom of the hull, covered by a grating, from which sea water is taken in for cooling and fire fighting.
+1snbmz	Unmanned machinery space
+1c77fce	An engine room that may be left without people at night, because alarms reach the bridge and the cabin of the engineer on duty. Ships built this way carry the class notation UMS.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”
@@ -1024,7 +1039,6 @@ j46jhu	Fishing vessel (Eurocutter) “Z575”
 1cknypt	A Eurocutter: a compact fishing vessel with the wheelhouse forward and an open working deck aft, rigged with derricks, winch and net drum to handle the fishing gear.
 n16fmo	Jet nozzle
 qa3ms6	A nozzle (duct) around the propeller that gives extra pull at low speed, ideal for towing nets.
-y7yzlq	Engine room
 1sb5z3v	The machinery space at the aft end of the hull, closed off from the fish hold by a watertight bulkhead.
 347h6w	Engine room bulkhead
 1sapur2	A watertight wall that separates the engine room from the fish hold.
@@ -1889,7 +1903,6 @@ vffwfn	A smaller water cannon on the foredeck for close work.
 18rbql0	A big centrifugal pump driven by the main engine, pushing seawater to the monitors at high pressure.
 100tu60	Engines
 c78nz2	Diesels that drive both the propellers and the fire pumps, through a gearbox with a clutch.
-bnbm7l	Sea chest
 paafcv	A grated opening in the bottom where the pumps take in seawater.
 culwuc	Foam tank
 1sqpu2l	Foam concentrate is mixed into the water for oil and chemical fires, smothering the flames.
@@ -2023,6 +2036,51 @@ hd1o7s	Navigation lights and signals
 bjy96g	Switches and checks the navigation lights: masthead, sidelights and stern light, with an alarm if a lamp fails. The buttons for the ship's whistle and the signal lamp are here too.
 1vm84at	Front windows
 1r7u7xx	Large windows that slope outwards at the top, so they do not reflect the lights inside at night. Some have spinning clear-view screens or wipers and heating, to keep the view ahead clear in rain, spray and snow.
+# ship engineroom
+1am74cn	Engine room: plan of a cargo ship's machinery space
+1q9pvyk	The engine room seen from above, with the bow to the right. The main engine stands in the middle and drives the propeller through the shaft; around it are the machines that keep it running and the ship alive: generators, pumps, coolers, purifiers and the boiler. The engineers watch it all from the control room.
+ss260e	Two-stroke diesel, about 10,000 kW
+nu514u	Electricity
+krrk53	Three diesel generators
+ew57eo	Four engineers and three ratings
+2ikpyw	A slow-speed two-stroke diesel, as tall as a three-storey house, turning the propeller directly at about 80 to 120 revolutions a minute. Each of its six cylinders is wider than a person. It burns heavy fuel oil or, on newer ships, gas or methanol.
+18mzrdu	A turbine spun by the exhaust gas drives a compressor that pushes extra air into the cylinders. More air lets the engine burn more fuel, so it gives far more power for its size.
+vxxfi6	Thrust block
+10m0rum	The propeller pushes the ship by pushing against the shaft. The thrust block, at the aft end of the engine, takes that push and passes it into the hull, so the engine itself is not shoved forward.
+5djn8f	Shaft line
+1ofjh8y	The steel shaft from the engine to the propeller, carried on bearings along the way. It turns at the same speed as the engine, because a slow two-stroke needs no gearbox.
+1vcgap1	Where the shaft leaves the hull. Bearings inside it carry the propeller's weight, and seals at both ends keep sea water out and the oil in.
+1195qgp	Steering gear
+djf507	Hydraulic rams or a rotary vane unit that turn the rudder stock, in a room of its own above the rudder. Orders come from the bridge by wire; there are two pumps, and the crew can also steer by hand from here.
+fwpjnn	Generators
+1hpc5ri	Three or four diesel engines, each driving an alternator, make the ship's electricity: for pumps, fans, cranes, lights and the galley. Usually two run at sea and one is ready to start.
+nxzit1	Engine control room
+o6njo6	A quiet, air-conditioned room with a view of the engine room. From the console the engineers watch the main engine and all the systems, and start and stop pumps and generators.
+eqlawc	Main switchboard
+mmg40l	Where the electricity from the generators is gathered and shared out to the whole ship. It holds the breakers and the controls that let the generators run together.
+1vp8usc	Auxiliary boiler
+ir09ja	Makes steam to heat the heavy fuel oil, which is as thick as tar when cold, and to heat the tanks and the accommodation. At sea the heat from the engine exhaust does most of this work.
+1w43tec	Fuel oil purifiers
+1tzjk1a	Centrifuges that spin the fuel very fast, so water and dirt are flung out of it before it reaches the engine. The lubricating oil is cleaned the same way.
+9odvsa	Settling and service tanks
+ikzurj	Fuel is pumped up from the bunker tanks into the settling tank, where water and sludge sink to the bottom. After the purifiers it goes into the service tank, which feeds the engines.
+hv1uk5	Starting air
+dot8pe	Compressors fill the air receivers to about 30 bar. The main engine and the generators are started with this compressed air, so the receivers must always be full.
+1h7to1g	Sea water pumps
+19o8a4v	Pump sea water in through the sea chests to cool the engines' fresh water in the central coolers, and send it back overboard. There is always a spare pump.
+1un6q69	Central coolers
+dm55y9	Plate heat exchangers where sea water cools the engines' fresh water. Only clean fresh water runs through the engines, so the sea water cannot rust or clog them.
+5mv5j6	Oily water separator
+1qymi91	Cleans the oily water that collects in the bilges. Only water with less than 15 parts of oil in a million may go overboard; the oil is kept on board and landed in port.
+1bd2aet	Fresh water generator
+1rz9exs	Turns sea water into fresh water by boiling it at low pressure with waste heat from the main engine. It makes enough for washing, cooking and the boilers.
+1c4xg9q	A box built into the bottom of the hull, behind a grating, where sea water is drawn in for cooling and fire fighting. There is one on each side, a high one and a low one, so the pumps never suck air.
+1qr5r8s	Workshop
+1r0zfu	A small workshop with a lathe, drill and welding gear, so the engineers can repair or make parts at sea, far from any shipyard.
+oms5in	Engine room crane
+8d492x	An overhead travelling crane on rails under the deck above the main engine. It lifts cylinder covers, pistons and other heavy parts during overhauls.
+mohtmj	Bilge pumps
+69ju0l	Pump out the water that collects in the bilges, the lowest part of the engine room. They are also part of the ship's emergency system if the engine room starts to flood.
 # ship psv
 hpreaw	Supply vessel
 lvaau1	Platform supply vessel (PSV)
