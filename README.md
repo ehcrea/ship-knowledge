@@ -53,7 +53,8 @@ An interactive guide to ships, boats and offshore units.
 | `tools/build.py` | Builds the pages, `app.js` and `sitemap.xml` from the design file (needs Node) |
 | `tools/seo_content.mjs` | Reads the ships, lessons and glossary out of the design file in each language, for `build.py` |
 | `tools/drawings/` | Scripts that generate the ship drawings in the design file; see its README |
-| `tools/i18n/` | Translations (`tr.tsv`, `nl.tsv`, `de.tsv`) and the scripts that extract and embed them |
+| `tools/i18n/` | Translations (`tr.tsv`, `nl.tsv`, `de.tsv`) and the scripts that extract, list (`missing.py`), add (`add.py`) and embed them |
+| `docs/LEARNINGS_AND_SPEC.md` | How the site is built, its content rules, what we learned, and a plan for a sister site (aircraft) |
 | `icons/` | Favicon and app icons (`icon.svg` is the source), and `og-image.png`, the picture shown in link previews |
 | `tools/make_icons.py` | Renders the PNG and ICO icons from `icons/icon.svg` (needs `pymupdf` and `pillow`) |
 | `site.webmanifest` | App name, colours and icons for "Add to Home Screen" |
