@@ -421,6 +421,129 @@ iumml1	This vessel
 1i84mn4	Person
 1cf15s3	Length overall of this ship.
 1fpxt5y	Typical length overall for this type of vessel. The drawings are not to scale.
+1f8dewm	IACS Common Structural Rules for Bulk Carriers and Oil Tankers (CSR BC & OT)
+15cqk7u	The classification societies' rules for the hull structure of bulk carriers and tankers: plate thicknesses, stiffeners and strength.
+7ifgvp	SOLAS, Chapter II-1, Regulation 9
+2txh7k	Double bottoms in passenger ships and cargo ships.
+1svr37s	SOLAS, Chapter XII
+1ns02w1	Additional safety measures for bulk carriers.
+z94sk2	D. J. Eyres and G. J. Bruce, Ship Construction (Butterworth-Heinemann)
+1lx0klj	Textbook: hull structure, framing systems and how ships are built.
+d54iwq	SOLAS, Chapter V, Regulation 19
+b914qy	The navigation equipment every ship must carry, by size: compasses, radars, ECDIS, AIS, BNWAS.
+cv82pq	SOLAS, Chapter V, Regulation 20
+gewn8r	Voyage data recorders.
+xtns21	SOLAS, Chapter IV
+17x92dt	Radio communications and the GMDSS.
+j4s890	IMO Resolution MSC.252(83)
+125vo9u	Performance standards for integrated navigation systems (INS).
+1eikbor	IMO Resolution MSC.128(75)
+vtzx14	Performance standards for a bridge navigational watch alarm system (BNWAS).
+d5ikji	IMO MSC/Circ.982
+1dbwpxg	Guidelines on ergonomic criteria for bridge equipment and layout.
+11rqkke	SOLAS, Chapter II-1, Part C
+k1foiq	Machinery installations, including the steering gear (Regulation 29).
+12bpryc	SOLAS, Chapter II-1, Part E
+7p8ygt	Periodically unattended machinery spaces (UMS).
+n73yjo	MARPOL, Annex I, Regulation 14
+whh1lo	Oil filtering equipment: the 15 ppm limit for oily bilge water.
+19b7h4p	MARPOL, Annex VI
+1hb0app	Air pollution from ships: limits on sulphur in fuel and on NOx from diesel engines.
+19cflyy	D. A. Taylor, Introduction to Marine Engineering (Butterworth-Heinemann)
+it5ksm	Textbook: main engines, auxiliary machinery and ship systems.
+18jo1ho	Additional safety measures for bulk carriers: hold strength, water ingress alarms and hatch covers.
+1f3yn71	International Convention on Load Lines 1966, Annex I
+rgr8u3	Freeboard, and the rules for hatchways, coamings and hatch covers.
+1pj2o38	IMSBC Code
+je8t1e	International Maritime Solid Bulk Cargoes Code: how each bulk cargo may be loaded and carried.
+fh1k9p	International Grain Code
+i8zsjr	Stability of ships carrying grain, which can shift in the holds.
+37lgiw	Structural rules for the holds, bulkheads, stools and hatch coamings of bulk carriers.
+m4bpvj	IMO Intact Stability Code 2008 (IS Code), Part A, 2.2
+1g894x5	The general stability criteria: areas under the GZ curve, GZ at 30°, the angle of largest GZ and GM. The lab below checks them.
+9e5ub3	SOLAS, Chapter II-1, Regulation 5-1
+1vy9ju1	The stability information that must be given to the master.
+1m488ep	B. Barrass and D. R. Derrett, Ship Stability for Masters and Mates (Butterworth-Heinemann)
+lzazae	Textbook: centre of gravity, metacentre, GZ curves and free surface.
+1crpeap	International Convention on Load Lines 1966, and its 1988 Protocol
+be1riq	Freeboard, the load line mark and the seasonal zones.
+znxrnv	How deep a ship may be loaded.
+jm8ldp	Ballast Water Management Convention (BWM Convention), 2004
+m4ihco	Treating ballast water so it does not carry living organisms to other seas.
+1xar7gf	IACS Unified Requirement S11
+18ki2hz	Longitudinal strength standard: still-water and wave bending moments.
+168etnu	Textbook: hull girder strength and the structure that carries it.
+178n39k	Textbook: shipyards, blocks, welding and launching.
+rhip1p	COLREGs 1972, Part C, Rules 20 to 31
+1qw9n4l	Lights and shapes.
+x3fk0a	COLREGs 1972, Part B, Rules 13 to 15
+dehi79	Overtaking, head-on and crossing situations.
+1j4znk1	OCIMF, Mooring Equipment Guidelines (MEG4)
+mnuinh	Design and safe use of mooring lines, winches and fittings.
+utch6f	SOLAS, Chapter III
+1bfnuqo	Life-saving appliances and arrangements.
+1a8jyvs	LSA Code
+1y5wse7	International Life-Saving Appliance Code: lifeboats, liferafts and launching.
+jsmf24	CAP 437, UK Civil Aviation Authority
+10wiwp2	Standards for offshore helicopter landing areas.
+1kptdqy	ISGOTT, International Safety Guide for Oil Tankers and Terminals
+ofmsli	Safe cargo handling, inert gas and tank cleaning.
+mxi3sz	MARPOL, Annex I
+95ka9v	Prevention of oil pollution from ships.
+1sxizxf	IMO Code of Safe Practice for Cargo Stowage and Securing (CSS Code)
+1s1clzf	Stowing and lashing cargo, containers included.
+1yv8jyl	Stowing and lashing vehicles and other cargo.
+cl8h0r	SOLAS, Chapter V, Regulation 23
+mslh1n	Pilot transfer arrangements: pilot ladders and how they are rigged.
+1njkd1s	IMO Resolution MSC.215(82), PSPC
+1syd7sv	Performance standard for protective coatings in ballast tanks.
+1s7afxq	Area under the GZ curve up to 30°
+19j0tn3	Area under the GZ curve up to 40°
+1ycmkhw	Area between 30° and 40°
+11tby7q	Largest GZ at 30° or more
+xbgkob	Angle of the largest GZ
+ur7tf0	Initial GM, free surface included
+1g5p7k8	meets it
+1owfnei	fails
+meyetx	The draught is {t} m: deeper than the summer load line at {s} m. Take some weight off.
+1at3pi	Part-full ballast tanks: the water sloshing to the low side raises G by {f} m (the free surface effect). Tanks are kept full or empty at sea.
+1hr4hhv	A very large GM makes the ship stiff: she snaps back upright quickly and rolls hard, which is hard on the crew and the cargo. Heavy ore cargoes do this; some ballast high up in the topside tanks eases it.
+19qc1fk	The deck edge goes under at about {d}°. Past that the waterplane narrows, so GZ grows more slowly and later falls.
+lgoy80	Iron ore, holds full
+bb85xz	Grain, holds full
+1q8k94y	Grain and logs on deck
+12xkb7d	In ballast
+17w0dk4	Too much on deck
+131tl16	Try it: load a bulk carrier
+l5a9u8	Load the ship with the sliders and watch the centre of gravity G, the metacentric height GM and the curve of righting levers GZ change. The lab checks the IS Code general criteria, as a ship's loading computer does before she sails.
+gm9uu6	The ship is a box 180 m long, 32 m wide and 18 m deep, with an empty weight of 9,000 t. A real ship has a shaped hull and her own stability booklet, but the physics is the same. Grain shift and wind are left out.
+vwvx7p	Start from:
+16lklbf	Cargo in the holds
+e3am85	Iron ore: heavy, a low heap
+mtpfbt	Grain: light, holds full
+cbsq18	Ballast in the double bottom
+159ekch	part full
+119vo8t	Ballast in the topside tanks
+52r4bn	Cargo on deck (logs or steel)
+w4v568	Heel angle
+1cf17ih	The midship section heeled {d}° to starboard, seen from astern
+1rbpeq7	GZ at {d}°: {g} m
+1m2xsy4	Curve of righting levers (GZ) from 0° to 60° of heel
+wqpksz	Heel angle (°)
+17i4kke	GZ (m)
+1shlu5n	slope of GM
+1vin2vi	Loading condition
+1ooa8za	Displacement
+14l1hpt	Mean draught
+gmx2ri	KG, centre of gravity above the keel
+1j1dik8	Free surface correction
+1h3vrga	KM, metacentre above the keel
+1710ykf	GM, metacentric height
+13435mx	IS Code 2008, general criteria
+14zxqno	needed
+n0q0f5	Draught within the summer load line
+1ajhj4i	This loading meets the criteria: the ship may sail.
+1y6osd7	This loading fails: change it before the ship sails.
 1omqhoh	{i} of {n}
 z566ko	Part {n} on the {ship}
 mbtrw5	Glossary
@@ -483,6 +606,8 @@ qz90lz	Explore ships
 1my67ih	Ship list
 13g48mx	Vessel details
 1l0xxoj	Close
+fh1l5v	Sources and rules
+dxrzj	The main rules and books behind this page. The guide simplifies them: for study or work, read the source itself.
 1f6ps99	Previous part
 wa6i6l	Next part
 1egp6e9	Open in the glossary
@@ -709,7 +834,6 @@ javjjt	The width of the ship at its widest point. Also called breadth.
 6yjag7	How deep the bottom of the ship is below the waterline. A loaded ship has a deeper draught, so it needs deeper water. Numbers painted on the bow and stern show it. Spelled “draft” in American English.
 x65v6k	The height of the ship’s side above the water, from the waterline up to the main deck. More freeboard keeps the deck drier in waves.
 dyhnp4	A mark painted on the ship’s side, also called the Plimsoll mark, that shows how deep it may be loaded. There are separate lines for summer, winter, the tropics and fresh water.
-1ooa8za	Displacement
 1v1cygs	The weight of the water the ship pushes aside. It equals the weight of the ship and everything on board.
 y7w2pv	Deadweight
 1x94lr5	How much weight the ship can carry: cargo, fuel, fresh water, stores and crew together, in tonnes. Written DWT.
