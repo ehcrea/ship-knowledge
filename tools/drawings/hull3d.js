@@ -1,7 +1,7 @@
 // Ship structure in 3D, drawn with WebGL: hull() is a 15 m slice of the bulk carrier's midship section, built from flat
 // plates in the units of the 2D section (hull_section.py); bulk() is the whole bulk carrier, lofted from its midship section;
 // bridge() is the ship's bridge, in the units of its 2D plan (bridge_plan.py); engineroom() is the engine room, open at the top,
-// in the units of its 2D plan (engine_room.py).
+// in the units of its 2D plan (engine_room.py); cargohold() is one hold of the bulk carrier, in the units of its 2D section (cargo_hold.py).
 // Drag turns a model, pinch or Ctrl + wheel zooms, a tap or click picks a part. Installed by hull3d.py.
 const H3D = (() => {
   const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
@@ -564,8 +564,111 @@ const H3D = (() => {
       narrow: { yaw: -0.95, pitch: 1.1, fw: 840, fh: 860 } };
   }
 
+  // ---------------- one cargo hold of the bulk carrier, in the units of its 2D section (cargo_hold.py): x along the ship,
+  // h up (310 - y in the drawing), z to starboard. The hatch covers stand rolled open and the starboard side shell is cut away;
+  // the peel opens the starboard tanks too.
+  function cargohold() {
+    const W = (x, h, z) => [x - 500, h, z];
+    const UP = (d) => [0, d, 0];
+    const exn = (n, c) => { const sx = c[0] < 0 ? -1 : 1, sz = c[2] < 0 ? -1 : 1;
+      switch (n) { case 1: return UP(70); case 2: case 3: return UP(40); case 15: case 16: return UP(55); case 4: return [0, 20, sz * 50];
+        case 5: return [0, 0, sz * 70]; case 6: return [0, -10, sz * 50]; case 9: case 10: case 11: return [sx * 60, 0, 0]; case 12: return UP(30);
+        case 8: return UP(-40); default: return [0, 0, 0]; } };
+    const { polys, add } = builder((o, c) => exn(o.n, c));
+    const A = (pts, o) => add(pts.map((p) => W(p[0], p[1], p[2])), Object.assign({}, o, { ref: o.ref ? W(o.ref[0], o.ref[1], o.ref[2]) : null }));
+    const N = '#0B2233', IN = '#C9CFD3', SLOPE = '#B7C0C5', X0 = 280, X1 = 720, BH = [305, 695];
+    function box(x0, x1, h0, h1, z0, z1, o) {
+      const c = [(x0 + x1) / 2, (h0 + h1) / 2, (z0 + z1) / 2], f = [
+        [[x0, h0, z0], [x0, h1, z0], [x0, h1, z1], [x0, h0, z1]], [[x1, h0, z0], [x1, h1, z0], [x1, h1, z1], [x1, h0, z1]],
+        [[x0, h0, z0], [x1, h0, z0], [x1, h1, z0], [x0, h1, z0]], [[x0, h0, z1], [x1, h0, z1], [x1, h1, z1], [x0, h1, z1]],
+        [[x0, h0, z0], [x1, h0, z0], [x1, h0, z1], [x0, h0, z1]], [[x0, h1, z0], [x1, h1, z0], [x1, h1, z1], [x0, h1, z1]]];
+      for (const p of f) A(p, Object.assign({ ref: c }, o));
+    }
+    // a plate running the length of the model between two points of the cross section, [z, h]
+    const run = (a, b, o, x0, x1) => A([[x0 || X0, a[1], a[0]], [x1 || X1, a[1], a[0]], [x1 || X1, b[1], b[0]], [x0 || X0, b[1], b[0]]], o);
+    function cyl(cx, cz, r, h0, h1, o) {
+      const sg = 12, ring = (h) => { const p = []; for (let i = 0; i < sg; i++) { const a = i / sg * 2 * Math.PI; p.push([cx + r * Math.cos(a), h, cz + r * Math.sin(a)]); } return p; };
+      const lo = ring(h0), hi = ring(h1), c = [cx, (h0 + h1) / 2, cz];
+      for (let i = 0; i < sg; i++) { const j = (i + 1) % sg; A([lo[i], lo[j], hi[j], hi[i]], Object.assign({ ref: c, nl: true }, o)); }
+      A(hi, Object.assign({ ref: c }, o));
+    }
+
+    for (const s of [-1, 1]) {
+      const cut = s > 0 ? { tag: 1 } : {}, o = (x) => Object.assign({}, x, cut);
+      // ship's side and bilge: only on the port side, since the starboard side is cut away to look in; deck beside the hatch
+      if (s < 0) {
+        run([s * 225, 25], [s * 225, 140], { co: '#8E3B2E', ci: IN, ref: [500, 125, 0], ex: [0, 0, s * 90] });
+        run([s * 225, 140], [s * 225, 250], { co: '#1F3A4D', ci: IN, ref: [500, 125, 0], ex: [0, 0, s * 90] });
+        run([s * 200, 0], [s * 225, 25], { co: '#8E3B2E', ci: '#9AA5AB', ref: [500, 125, 0], ex: [0, -30, s * 90] });
+      }
+      run([s * 105, 250], [s * 225, 250], o({ co: '#9AA5AB', ci: '#C3CBD0', ref: [500, 125, 0], ex: [0, 40, s * 50] }));
+      // 4 topside tank and the hatch side girder, 6 hopper tank, with their ends cut open at the model's ends
+      run([s * 225, 185], [s * 105, 232], o({ n: 4, co: SLOPE, ref: [500, 125, 0] }));
+      run([s * 105, 232], [s * 105, 250], o({ n: 4, co: SLOPE, ref: [500, 125, 0] }));
+      run([s * 150, 25], [s * 225, 100], o({ n: 6, co: SLOPE, ref: [500, 125, 0] }));
+      for (const x of [X0, X1]) {
+        A([[x, 185, s * 225], [x, 250, s * 225], [x, 250, s * 105], [x, 232, s * 105]], o({ n: 4, co: '#9CC3D5', a: 0.35, cap: true }));
+        A([[x, 25, s * 150], [x, 100, s * 225], [x, 25, s * 225]], o({ n: 6, co: '#9CC3D5', a: 0.35, cap: true }));
+      }
+      // 5 side frames with their brackets, on the port side, whose shell stands
+      if (s < 0) for (let x = 318; x <= 684; x += 20) A([[x, 96, s * 225], [x, 108, s * 211], [x, 176, s * 211], [x, 190, s * 225]], o({ n: 5, co: '#8C979D', ref: [x + 5, 140, 0] }));
+      // 1 hatch cover, rolled open onto the deck on its rails
+      box(372, 628, 272, 284, s * 112, s * 220, o({ n: 1, co: '#2F5D7C' }));
+      for (const x of [378, 614]) box(x, x + 8, 250, 272, s * 108, s * 218, o({ n: 1, co: '#5C6B75' }));
+      // 2 hatch coaming, its long sides
+      box(372, 628, 250, 272, s * 105, s * 108, { n: 2, co: '#7A8A94' });
+    }
+    // bottom shell, 8 double bottom: floors and the centre girder; 7 tank top
+    run([-200, 0], [200, 0], { co: '#8E3B2E', ci: '#9AA5AB', ref: [500, 125, 0], ex: UP(-60) });
+    for (let x = 294; x <= 706; x += 28) A([[x, 0, -200], [x, 0, 200], [x, 25, 200], [x, 25, -200]], { n: 8, co: '#B9C3C8', ref: [x + 1, 12, 0] });
+    run([0, 0], [0, 25], { n: 8, co: '#A7B2B8', ref: [500, 12, 50] });
+    for (const x of [X0, X1]) A([[x, 0, -200], [x, 0, 200], [x, 25, 225], [x, 25, -225]], { n: 8, co: '#9CC3D5', a: 0.35, cap: true, ref: [500, 12, 0] });
+    run([-150, 25], [150, 25], { n: 7, co: '#8F9796', ref: [500, 0, 0] });
+    // 2 coaming ends, 3 cross decks
+    for (const x of [372, 625]) box(x, x + 3, 250, 272, -108, 108, { n: 2, co: '#7A8A94' });
+    run([-105, 250], [105, 250], { n: 3, co: '#9AA5AB', ci: '#C3CBD0', ref: [500, 125, 0] }, X0, 372);
+    run([-105, 250], [105, 250], { n: 3, co: '#9AA5AB', ci: '#C3CBD0', ref: [500, 125, 0] }, 628, X1);
+    // 9 corrugated bulkheads between 10 lower and 11 upper stools
+    for (const xb of BH) {
+      const zz = []; for (let z0 = -130; z0 < 130; z0 += 52) zz.push([z0, -9], [z0 + 16, -9], [z0 + 26, 9], [z0 + 42, 9]); zz.push([130, -9]);
+      for (let i = 1; i < zz.length; i++) { const a = zz[i - 1], b = zz[i]; A([[xb + a[1], 81, a[0]], [xb + b[1], 81, b[0]], [xb + b[1], 220, b[0]], [xb + a[1], 220, a[0]]], { n: 9, co: '#A9B4BA', ref: [xb, 150, 0], nl: Math.abs(a[1] - b[1]) > 1 }); }
+      for (const s of [-1, 1]) A([[xb, 81, s * 130], [xb, 81, s * 206], [xb, 100, s * 225], [xb, 185, s * 225], [xb, 220, s * 136], [xb, 220, s * 130]], { n: 9, co: '#A9B4BA', ref: [xb + 20, 150, 0] });
+      const L = { n: 10, co: '#A7B2B8', ref: [xb, 50, 0] };
+      for (const d of [-1, 1]) A([[xb + d * 25, 25, -150], [xb + d * 25, 25, 150], [xb + d * 12, 81, 206], [xb + d * 12, 81, -206]], L);
+      A([[xb - 12, 81, -206], [xb + 12, 81, -206], [xb + 12, 81, 206], [xb - 12, 81, 206]], L);
+      for (const s of [-1, 1]) A([[xb - 25, 25, s * 150], [xb + 25, 25, s * 150], [xb + 12, 81, s * 206], [xb - 12, 81, s * 206]], L);
+      const U = { n: 11, co: '#A7B2B8', ref: [xb, 240, 0] };
+      for (const d of [-1, 1]) A([[xb + d * 12, 220, -136], [xb + d * 12, 220, 136], [xb + d * 25, 250, 105], [xb + d * 25, 250, -105]], U);
+      A([[xb - 12, 220, -136], [xb + 12, 220, -136], [xb + 12, 220, 136], [xb - 12, 220, 136]], U);
+      for (const s of [-1, 1]) A([[xb - 12, 220, s * 136], [xb + 12, 220, s * 136], [xb + 25, 250, s * 105], [xb - 25, 250, s * 105]], U);
+    }
+    // 12 the cargo, heaped under the hatch
+    { const G = { n: 12, co: '#D8B46A', ref: [500, 40, 0] };
+      A([[390, 25, 100], [610, 25, 100], [530, 105, 0], [470, 105, 0]], G); A([[390, 25, -100], [610, 25, -100], [530, 105, 0], [470, 105, 0]], G);
+      A([[390, 25, -100], [390, 25, 100], [470, 105, 0]], G); A([[610, 25, -100], [610, 25, 100], [530, 105, 0]], G); }
+    // 13 access hatch and ladder, with a resting platform; 14 bilge well; 15 ventilator; 16 air pipe
+    box(316, 340, 250, 262, -112, -88, { n: 13, co: '#E07B2A' });
+    for (const z of [-106, -96]) box(322, 325, 58, 228, z, z + 2, { n: 13, co: N });
+    for (let h = 64; h < 228; h += 12) box(322, 325, h, h + 1.5, -104, -96, { n: 13, co: N, nl: true });
+    box(318, 342, 150, 152, -112, -88, { n: 13, co: '#5C6B75' });
+    A([[340, 25.6, -146], [360, 25.6, -146], [360, 25.6, -128], [340, 25.6, -128]], { n: 14, co: '#22323D', ref: [350, 0, -137] });
+    for (let x = 344; x < 360; x += 4) A([[x, 25.9, -146], [x + 1, 25.9, -146], [x + 1, 25.9, -128], [x, 25.9, -128]], { n: 14, co: '#8C979D', nl: true, ref: [350, 0, -137] });
+    cyl(290, 60, 5, 250, 270, { n: 15, co: '#5C6B75' }); cyl(290, 60, 12, 270, 276, { n: 15, co: '#F3F0E8' });
+    cyl(702, -190, 4, 250, 272, { n: 16, co: '#5C6B75' }); box(696, 708, 272, 280, -196, -184, { n: 16, co: '#5C6B75' });
+
+    const ANCH = { 1: [500, 290, -166], 2: [626, 276, 40], 3: [670, 254, -40], 4: [440, 212, -165], 5: [560, 140, -212], 6: [440, 64, -186], 7: [640, 28, 60],
+      8: [600, 12, 205], 9: [695, 150, 0], 10: [676, 58, 50], 11: [683, 232, 60], 12: [500, 110, 0], 13: [324, 150, -100], 14: [350, 28, -137],
+      15: [290, 282, 60], 16: [702, 286, -190] };
+    const anch = {}; for (const k in ANCH) { const p = W(...ANCH[k]); anch[k] = [p, exn(+k, p)]; }
+    const TAG = {}, open = {}, low = {};
+    for (const q of polys) { if (q.cap) continue; if (!q.tag) open[q.n0] = 1; else low[q.n0] = Math.min(low[q.n0] || 99, q.tag); }
+    for (const k in low) if (!open[k]) TAG[k] = low[k];
+    return { polys, anch, tag: TAG, maxPeel: 1, home: { yaw: -0.4, pitch: 0.5 }, T: [0, 130, 0], D: 2600, fw: 800, fh: 600, sp: 0.2,
+      narrow: { yaw: -0.45, pitch: 0.55, fw: 660, fh: 720 } };
+  }
+
   // ---------------- drawing: WebGL with a depth buffer, numbers and the part name on a 2D canvas above it
-  const MODELS = { hull, bulk, bridgeplan: bridge, engineroom }, BUILT = {};
+  const MODELS = { hull, bulk, bridgeplan: bridge, engineroom, cargohold }, BUILT = {};
   const model = (id) => BUILT[id] || (BUILT[id] = MODELS[id]());
   const V = { yaw: -0.72, pitch: 0.4, zoom: 1, part: 0, hover: 0, numbers: true, peel: 0, spread: 0, spreadTo: 0, cv: null, ui: null, gl: null, M: null, dirty: false, dots: [], cw: 1000, ch: 560, name: String, pick: () => {} };
   const hidden = (n) => V.M.tag[n] && V.M.tag[n] <= V.peel;
