@@ -2,13 +2,14 @@
 
 The ship drawings in `design/project/Main.dc.html` are generated SVG. These scripts build them.
 
-Run everything with `tools/drawings/run.sh`. It rewrites the drawings and rebuilds `index.html`. On an unchanged tree it makes no diff.
+`tools/drawings/run.sh` is stale: the drawings have since been edited by hand, and rerunning it rewrites existing ships. Run single scripts instead; `animate.py`, `trucks.py` and `ships2.py` are safe to rerun.
 
 | File | What it does |
 | --- | --- |
 | `cargo.py`, `offshore.py`, `detail.py`, `other.py`, `boats.py`, `new.py` | Drawing helpers: hulls, houses, cranes, machinery, lifeboats |
 | `endkit.py` | Builder for front and rear views |
 | `more.py`, `putmore.py` | The added vessels and small craft |
+| `ships2.py` | Ten more vessels (PSV, minehunter, coaster, tall ship, DSV, seismic vessel, CTV, ERRV, split hopper barge, floating dock), all four views; `check` tests balloons, `preview` writes `out/ships2.html`, `install` puts them in the page and in `animate.py` |
 | `endviews.py`, `endall.py`, `putviews.py` | Front and rear views (`viewfix.json` holds hand fixes) |
 | `topkit.py` | Builder for top views: hull outlines, deckhouses, hatches, cranes; dashed for parts below deck or under water |
 | `sidespots.js`, `topviews.py`, `puttop.py` | Top views: x positions come from the side view, so the two line up (`topfix.json` holds balloon moves; balloons closer than 34 units move onto the water with a leader line) |

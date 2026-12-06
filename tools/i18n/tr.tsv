@@ -43,8 +43,6 @@ r2rtwi	Parçayı bul
 1mm1nn7	Yandan görünüş
 1bo1g3t	Önden görünüş
 oervz8	Arkadan görünüş
-1vvz262	Yandan, üstten, önden ve arkadan çizilmiş 39 gemi ve tekne. Ne olduğunu ve ne işe yaradığını görmek için herhangi bir parçaya dokun, sonra testte kendini dene.
-fkxfl3	Yandan, üstten, önden ve arkadan çizilmiş 39 gemi ve tekne. Ne olduğunu ve ne işe yaradığını görmek için fareyi herhangi bir parçanın üzerine getir, sonra testte kendini dene.
 1i847u7	Etkileşimli rehber
 1wdrmeb	Gemi Bilgisi
 16binjc	Tüm parçalarda ara
@@ -1938,3 +1936,280 @@ in9uck	Ambar ağzının çelik kapağı. Su geçirmez olmalıdır; çoğu dökme
 ddlpf7	Yan kiriş
 qgucac	Merkez kirişine benzeyen, çift dipte daha dışarıda duran bir sac. Çift dibi ayrı tanklara böler.
 1w51vj4	Teknenin dip ile borda arasındaki yuvarlak dönüşü. Geminin içinde ise sintine, suyun toplandığı en alt kısım demektir.
+uqq9so	Yandan, üstten, önden ve arkadan çizilmiş {n} gemi ve tekne. Ne olduğunu ve ne işe yaradığını görmek için herhangi bir parçaya dokun, sonra testte kendini dene.
+ns0r9l	Yandan, üstten, önden ve arkadan çizilmiş {n} gemi ve tekne. Ne olduğunu ve ne işe yaradığını görmek için fareyi herhangi bir parçanın üzerine getir, sonra testte kendini dene.
+hpreaw	İkmal gemisi
+lvaau1	Platform ikmal gemisi (PSV)
+jrl7af	Petrol ve gaz sahalarının servis aracı. Güverte altındaki tanklarda yakıt, su, sondaj çamuru ve çimento, uzun açık güvertesinde de boru ve konteyner taşır; sonra her şey kaldırılıp ya da pompalanıp aktarılırken platformun yanında kıpırdamadan durur.
+ba3rfk	yaklaşık 70-90 m
+19j0jze	yaklaşık 1.000 m²ye kadar açık güverte
+32fv9y	Konum tutma
+1m1gc2	dinamik konumlandırma (DP2)
+1q556j0	Pencereler hem öne hem arkaya bakar. Kıç taraftaki konsolda zabit güverteyi izler ve gemiyi platformun yanında tam yerinde tutar.
+sxdvn6	Yaklaşık 15-25 kişilik mürettebat için kamaralar, yemekhane ve ofisler; yük güvertesinden uzakta, baş tarafta.
+nsgalg	Güverte yükü
+11ngz2w	Platform için konteynerler, borular ve sepetler; platformun kendi vinciyle alınır.
+11xrmhq	Yük korkulukları
+zy3i0e	Güvertenin iki yanı boyunca sağlam korkuluklar. Yükü korur ve kötü havada denize kaymasını önler.
+zy14yr	Kuru dökme yük tankları
+1enc7th	Çimento ve barit tozu için yuvarlak tanklar. Basınçlı hava tozu bir hortumla platforma üfler.
+12uv312	Sıvı çamur tankları
+xckguy	Sondaj çamuru ve tuzlu su tankları. Karıştırıcılar ağır sıvıyı yolculuk boyunca karışık tutar.
+14yzyxi	Yakıt ve su tankları
+1jbep9i	Gemi ve platform için dizel yakıt ve tatlı su, bir de sondaj suyu. Pompalar bunları hortumlarla aktarır.
+15cqrc8	Hortum istasyonu
+nqu9qw	Platformdan indirilen hortumlar buraya bağlanır; her sıvı ve toz için renk kodlu ayrı bir bağlantı vardır.
+m4d6oq	Yardımcı vinçler
+zvgm1f	Yükü güvertede yerine çekmek için küçük vinçler; böylece kimse onu elle itmek zorunda kalmaz.
+11qbe0i	Kurtarma botu
+1mhmtej	Denize düşen birini almak için kendi mataforasıyla indirilen hızlı bir kurtarma botu.
+m33a74	Dizel-elektrik makine dairesi
+1dcv2w4	Birkaç dizel jeneratör, iticiler için elektrik üretir. Yalnızca iş için gerektiği kadarı çalışır; bu da yakıt tasarrufu sağlar.
+160uuyk	Tam tur dönebilen gondollar içinde iki pervane. Gemiyi her yöne iterler, bu yüzden dümene gerek yoktur.
+fvsjst	Başta, tüneller içinde iki pervane. Azimut iticilerle birlikte dinamik konumlandırma sistemi gemiyi yaklaşık bir metre içinde yerinde tutar.
+15sd7ib	Direk ve konum algılayıcıları
+o2oy0s	Radar ile, gemiyi tek bir noktada tutmak için onu yöneten dinamik konumlandırma sisteminin GPS antenleri ve algılayıcıları.
+pt6se4	Mayın avlama gemisi
+1gkmql9	Mayın karşı tedbir gemisi (mayın avcısı)
+1mj3hem	Savaş gemileri
+r7uuhy	Seyir yollarında bırakılmış deniz mayınlarını bulup yok eden küçük bir savaş gemisi. Teknesi çelikten değil cam elyaf kompozitten yapılır, bu yüzden manyetik mayınları tetiklemez. Mayınları sonar bulur, sonra bir su altı robotu ya da dalgıçlar onları etkisiz hale getirir.
+11nw6uh	yaklaşık 50-60 m
+nioena	cam elyaf kompozit (CTP), manyetik değil
+z5ew3a	Av sırasında hız
+144yqo9	birkaç knot
+1mehcmj	Kompozit tekne
+j94ygt	Tekne çelik değil, reçine içinde cam elyaftır. Manyetik değildir, bu yüzden manyetik mayınları patlatmaz ve su altı patlamasının şokunu iyi karşılar.
+1dllh91	Geminin arama şeritleri boyunca yavaşça ve tam olarak yönetildiği köprü üstü.
+1fduwn6	Harekât odası
+vk0e6z	Köprü üstünün altında ekip sonar görüntüsünü izler ve her mayınla nasıl başa çıkılacağını planlar.
+2iuens	Radarlı direk
+1qvwmf9	Hafif bir direkte radar ve antenler. Bağlantı parçaları bile olabildiğince manyetik olmayan malzemeden seçilir.
+11bgtgu	Mayın avlama sonarı
+1yo9odn	Teknenin altına indirilen bir sonar. Öndeki suyu ve deniz tabanını mayın biçimli cisimler için tarar.
+17j8x75	Mayın imha aracı
+18mbawu	Kameralı, uzaktan kumandalı küçük bir su altı aracı. Bir temasa bakmak için aşağı iner ve mayının yanına bir patlayıcı yerleştirir.
+pm5bjb	İndirme vinci
+17wbaq0	Su altı araçlarını ve dalgıç botunu borda dışına kaldıran bir A çerçeve ve vinç.
+18loddx	Top
+1rnyaju	Baş güvertede küçük bir top; yüzeye çıkan mayınları batırmak ve kendini korumak için kullanılır.
+1fjcnc	Dekompresyon odası
+frmmlu	Mayın temizleme dalgıçları için bir basınç odası. Çok hızlı yükselen bir dalgıç burada tedavi edilir.
+1t4a1y6	Dalgıç botu
+okho9e	Mayın temizleme dalgıçlarını bir mayına götüren sert gövdeli şişme bot.
+lrm25h	Demanyetizasyon kabloları
+6w69m3	Teknenin çevresini dolaşan elektrik kabloları. İçlerinden geçen akım geminin kendi manyetik alanını sıfırlar, böylece manyetizmaya tepki veren mayınlar sessiz kalır.
+dxj4bp	Az manyetik motorlar
+ri5for	Büyük ölçüde manyetik olmayan metallerden yapılmış ve yumuşak takozlara oturtulmuş dizeller; gemi hem sessiz hem manyetik değildir.
+zqwyuu	Koster
+81pt1v	Kısa mesafe genel kargo gemisi (koster)
+1d6yar7	Kısa mesafe deniz taşımacılığı
+147rp04	Avrupa kıyılarının ve nehirlerinin iş atı. Tek, uzun, kutu biçimli bir ambar çelik, kereste, tahıl ya da konteyner alır. Birçok koster büyük nehirlerde çok yukarılara çıkabilir; bu yüzden alçak köprüler için köprü üstü, direk ve baca aşağı iner.
+1c9fwci	yaklaşık 80-110 m
+1h8c461	3.000-6.000 t
+snot15	çoğu zaman yalnızca 5-8 kişi
+ak35j7	Kutu biçimli ambar
+135swp5	Düz yanlı, çevresinde istif yapılacak köşesi olmayan tek uzun ambar. Rulolar, kereste, konteynerler ya da tahıl kolayca sığar.
+1d2n0ww	Çelik rulolar
+1fwnvzx	Çelik rulo gibi ağır yükler tank tavanının üzerinde alçakta durur ve yuvarlanmasın diye takozlanır.
+1x9gpef	Kereste paketleri
+4qk7n	Biçilmiş kereste gibi hafif ve hacimli yük ambarın geri kalanını doldurur.
+1u0cx50	Duba tipi ambar kapakları
+1dxj6np	Bölümler halinde düz çelik kapaklar. Ambarı açmak için tek tek kaldırılıp üst üste istiflenirler.
+12hzqop	Ambar kapağı portal vinci
+wy7mdd	Ambar boyunca raylar üzerinde giden, her ambar kapağını kaldırıp yoldan çeken bir portal vinç.
+i6ef06	Köprü üstü hidrolik bir kolon üzerinde durur. Yüksek güverte yükünün üzerinden görmek için yükselir, nehir ve kanallarda köprülerin altından geçmek için iner.
+1mow08m	Çoğu zaman yalnızca beş altı kişilik küçük bir mürettebat için kamaralar ve yemekhane.
+xx6rhq	Alçak köprüler için direk gibi yatırılabilen alçak bir baca.
+1bxqugz	Yatırılabilir direk
+1nlb9gu	Direk fenerini taşıyan ön direk. Gemi iç sulara girdiğinde bir menteşe üzerinde geriye yatar.
+1v5gols	Irgat ve demir
+1cvv24i	Irgat demir zincirini çeker. Demir, baştaki yuvasında durur.
+uh99nx	Tek bir dizel motor, pervaneyi bir dişli kutusu üzerinden döndürür.
+fvg2eg	Yelkenli eğitim gemisi
+1j7cxx9	Yelkenli eğitim gemisi (barka)
+qczm7z	Yelkenli gemiler
+10cn739	Bugün genç denizcileri ve öğrencileri yetiştirmek için kullanılan büyük, kare armalı bir yelkenli gemi. Barkada öndeki iki direk seren üzerinde kare yelkenler, arkadaki direk ise baş-kıç yelkenleri taşır. Öğrenciler yelkenleri açıp toplamak için armaya tırmanır.
+1y9dksk	yaklaşık 60-110 m
+1yfqacl	Yelkenler
+btiayz	20’den fazla yelken, yaklaşık 2.000-3.000 m²
+46atp7	küçük bir daimi mürettebat ve 100 kadar öğrenci
+14abnaa	Pruva direği
+uvk1uf	Başa en yakın direk. Grandi direği gibi serenler üzerinde kare yelkenler taşır.
+x2y25	Grandi direği
+1r0pdbi	Ortadaki en yüksek direk. Büyük bir eğitim gemisinde güvertenin yaklaşık 50 m üzerine çıkar.
+1mukuwp	Mizana direği
+14v0b6	En arkadaki direk. Barkada yalnızca baş-kıç yelkenleri taşır.
+jk0da8	Kare yelkenler
+dld5ly	Serenlerden gemiye enine asılan dört kenarlı yelkenler. Rüzgâr arkadan ya da yandan geldiğinde gemiyi en iyi onlar yürütür.
+1ahdfge	Serenler
+1z0po1d	Kare yelkenlerin asıldığı, direkleri enine kesen çubuklar. Mürettebat onları halatlarla rüzgâra göre çevirir.
+j53bfj	Flok yelkenleri
+199ru8a	Pruva direği ile civadra arasındaki istralyalara açılan üçgen yelkenler. Geminin dönmesine ve rüzgâra daha dik gitmesine yardım ederler.
+1pramo3	Civadra
+1a28lux	Başın önüne doğru uzanan çubuk. Pruva direğinin istralyaları ve flok yelkenleri ona bağlanır.
+y8f2o9	Randa yelkeni
+1lhvi0k	Mizana direğinin arkasındaki büyük baş-kıç yelkeni; üstte bir gafa, altta bir bumbaya açılır. Gemiyi yönetmeye yardım eder.
+dd7je	Çarmıhlar ve iskalarlar
+144hupk	Her direği yanlardan tutan halatlar. Aralarındaki küçük basamaklar iskalarlardır: mürettebat yukarı çıkmak için onlara tırmanır.
+a3k2fj	Direk çanaklığı
+1d444je	Her direğin ortalarında, mürettebatın yelkenlerde çalışırken durup dinlenebileceği bir platform.
+6c9i87	Pruva figürü
+4d36fc	Civadranın altındaki oymalı figür. Denizciler bir zamanlar onun gemiyi koruduğuna inanırdı.
+17tsgic	Güvertede yemekhaneler ve mutfak. Öğrenciler güverte altında ranzalarda uyur.
+1g1vzfc	Dümen dolabı
+1ndha1q	Kıçtaki büyük ahşap dümen dolabı. Fırtınada dümen tutmak için iki kişi gerekebilir.
+120ijeq	Limanlar, rüzgârsız havalar ve dar sular için bir dizel motor. Denizde gemi yelkenle gider.
+h805gv	Gemi filikası
+1owcme6	Karaya çıkmak ve kurtarma için mataforalardaki bir bot.
+epu3dn	Dalış destek gemisi
+115g6lj	Dalış destek gemisi (DSV)
+hucfok	Açık deniz inşaatı
+d0daz9	Deniz tabanındaki boru hatları ve kuyu başlarında çalışmak için dalgıç gönderen bir gemi. Dalgıçlar gemideki basınç odalarında haftalarca yaşar ve geminin ortasındaki havuzdan indirilen bir dalış çanında deniz tabanına giderler; bu sırada gemi bir metre içinde yerinde durur.
+1vmw51n	yaklaşık 100-150 m
+17borb8	Dalgıçlar
+13ntjeo	yaklaşık 300 m’ye kadar doyma dalışı
+9dn69b	dinamik konumlandırma (DP3)
+32b8l0	Doyma odaları
+4taqw	Dalgıçların, çalıştıkları deniz tabanıyla aynı basınçta dört haftaya kadar yaşadığı basınç odaları; böylece yalnızca bir kez, en sonda dekompresyon yapmaları gerekir.
+jrpu49	Dalış çanı
+1g9qbrt	Çan üç dalgıcı odalardan çalışma yerine götürür ve geri getirir; hep basınç altında.
+ov2i7f	Geminin tam ortasından, en az hareket ettiği yerden geçen ve denize açık bir kuyu. Çan buradan iner.
+qncpva	Çan indirme kulesi
+169calr	Çanı ana teli üzerinde indirip kaldıran kule ve vinçler; dönmesini önleyen kılavuz tellerle birlikte.
+2pmhtm	Hiperbarik can filikası
+b5e2vq	İçinde basınç odası bulunan bir can filikası. Gemi terk edilmek zorunda kalırsa dalgıçlar basınçtan çıkmadan kaçar.
+1u3gnke	Açık deniz vinci
+u4ovq2	Ekipmanı deniz tabanına indirmek için dalga hareketi dengelemeli büyük bir vinç.
+ikjnv2	İş sınıfı ROV
+d2k1cg	Dalgıçları gözeten ve daha derindeki işleri yapan, uzaktan kumandalı bir su altı aracı.
+1asp0ge	Baş üstünde, ekip değişimi helikopterleri için bir iniş platformu.
+1q08be1	Dinamik konumlandırma sistemi için kıça bakan bir kontrol yeri bulunan köprü üstü.
+10nhpte	Gemi mürettebatı, dalış ekipleri ve müşterinin mühendisleri için kamaralar; çoğu zaman 100 kişiden fazla.
+8ewxwf	Dizel jeneratörler iticiler için gücü üretir. Ayrı dairelere bölünmüşlerdir; böylece tek bir yangın ya da su baskını geminin konum tutmasını durduramaz.
+sxn7ie	Tam tur dönebilen gondollar. Dalgıçlar aşağıdayken yerinde durmak bir ölüm kalım meselesidir.
+1eut7ln	Baştaki tünel iticiler; dinamik konumlandırma sisteminin parçası.
+qhthes	Radar, GPS ve dinamik konumlandırma sistemine geminin nerede olduğunu söyleyen konum referans algılayıcıları.
+12h5kcg	Sismik araştırma gemisi
+1g633d0	Araştırma ve ölçüm gemileri
+6xy1o4	Petrol, gaz ya da karbondioksit depolanacak yerler bulmak için deniz tabanının çok altındaki kaya katmanlarının haritasını çıkaran bir gemi. Toprağın içine ses patlamaları gönderen hava tabancalarını ve yankıları dinleyen, hidrofonlarla dolu uzun kabloları çeker.
+nd8hhb	Sismik kablolar (streamer)
+1amp8ab	16 kadar, her biri 10 km’ye kadar uzun
+1qgttuo	Ölçüm hızı
+pajvg2	yaklaşık 5 knot
+1wx6mui	çok geniş, yaklaşık 40 m’ye kadar
+xnl78o	Yankıları duyan hidrofonlarla dolu, 10 km’ye kadar uzun kablolar. Büyük bir araştırma gemisi bir düzine ya da daha fazlasını yan yana çeker.
+1y9lu4t	Hava tabancası dizileri
+1c1o743	Şamandıraların altına asılı hava tabancası sıraları. Birkaç saniyede bir basınçlı hava patlaması salarlar: kayaların içine kadar inen yüksek bir ses.
+jl8u0v	Kablo makaraları
+m6ylqf	Kabloları tutan dev tamburlar. Bir ölçüm hattının başında çözülür, sonunda geri sarılırlar.
+1w0sdzh	Hava kompresörleri
+18p5rsf	Hava tabancalarına yüksek basınçlı hava sağlayan güçlü kompresörler.
+1sxntxv	Cihaz odası
+16nufhd	Gemi düz ölçüm hatları boyunca giderken jeofizikçiler burada gece gündüz veriyi kaydeder ve kontrol eder.
+tm6t7y	Köprü üstü. Gemi yaklaşık 5 knotla yavaş gider ve kabloları dışarıdayken çok geniş döner.
+4q8vdx	Haftalarca süren ölçümlerde ekip değişimi için baş üstünde bir iniş platformu.
+mv3k55	Radar ve her atışın nerede yapıldığını kaydeden uydu konumlama.
+1lstz1a	İş botu
+1vklf4s	Kabloları ve hava tabancalarını su üzerinde onarmak için küçük bir bot.
+rjg6cr	İtme için ve tüm diziyi çekmek için gereken büyük güç için dizel jeneratörler.
+co29zo	Geniş kıç
+1o8gjjk	Tekne kıça doğru çok genişler, yaklaşık 40 m’ye kadar; böylece yan yana birçok kablo makarasına yer olur.
+reobzr	Personel transfer teknesi
+11jgn83	Rüzgâr çiftliği personel transfer teknesi (CTV)
+1ijfgka	Teknisyenleri her sabah açık deniz rüzgâr çiftliğine götürüp her akşam geri getiren hızlı bir alüminyum katamaran. Türbinde, usturmaçalı başını kulenin merdivenine dayar ve orada tutar; böylece teknisyenler karşıya geçebilir.
+1aojv0n	yaklaşık 20-30 m
+7gnwg	Yolcular
+i8qv5c	12-24 teknisyen
+xinpf1	Baş usturmaçası
+u3fnku	Baştaki kalın lastik usturmaça. Tekne onu türbinin iniş merdivenine bastırır ve motor gücüyle orada tutar; böylece teknisyenler geçerken sabit kalır.
+1g9mez	Transfer güvertesi
+1bhixuk	Teknisyenlerin bir emniyet halatına bağlı olarak beklediği, sonra türbinin merdivenine adım attığı baş güverte.
+8m8vmt	Kaptan başa ve türbine dönük oturur, transferi açıkça görür.
+1iiwo2e	Yolcu kabini
+17hso4c	Yaklaşık 12-24 rüzgâr çiftliği teknisyeni için şok emici koltuklar. Gidiş bir saat ya da daha fazla sürebilir.
+zm9214	Yük güvertesi
+1kif8b1	Türbinler için alet, yedek parça ve küçük konteynerlere yer.
+1h08o5y	Yükü türbin platformuna kaldırmak için küçük, eklemli bir vinç.
+96eiuo	Her teknede bir tane olmak üzere iki ya da daha fazla yüksek devirli dizel. Bazı yeni tekneler bataryalı hibrittir.
+6ovjiy	Pervane yerine su jeti: türbinin yakınında suda pervane kanadı yok, hızda iyi tutuş ve dayanırken hassas kontrol.
+bljdjj	Kötü görüşte doğru türbini bulmak için radar, projektör ve antenler.
+ebsfj5	Katamaran tekneleri
+h6t96y	Güverteyle birleştirilmiş iki ince alüminyum tekne. Dengeli, hafif ve hızlıdırlar, yaklaşık 25 knot.
+16s22nf	Nöbetçi kurtarma gemisi
+o22x5	Acil müdahale ve kurtarma gemisi (ERRV)
+18p5gov	Açık deniz güvenliği
+distwz	Açık deniz platformlarının yakınında gece gündüz bekleyen, biri denize düşerse, bir helikopter suya inerse ya da bir platform boşaltılmak zorunda kalırsa insanları denizden almaya hazır bir gemi. Hızlı kurtarma botları taşır ve yüzlerce kazazedeye yeri vardır.
+12smzvi	yaklaşık 50-90 m
+1ovvzus	Kazazedeler
+1xrui2n	yaklaşık 150-500 kişiye yer
+1wgmu83	hızlı kurtarma botları ve yardımcı botlar
+1d75wv6	Kurtarma bölgesi
+1jnyb8l	Bordanın, alçak fribordlu, boş tutulan ve insanların denizden çekildiği işaretli bir kısmı. Geceleri aydınlatılır.
+1tgsjod	Tırmanma ağı
+7g9flu	Sudaki insanların tırmanabilmesi ya da mürettebatın yardımıyla kaldırılabilmesi için bordadan sarkıtılan bir ağ.
+12r32jq	Hızlı kurtarma botu
+1r35vpl	Sudaki insanları almak için mataforasından bir dakikada indirilen küçük, çok hızlı bir kurtarma botu.
+tvt2kn	Yardımcı bot
+1r25j27	Gemiden uzakta saatlerce çalışabilen, bir mürettebat ve kazazedeleri taşıyan daha büyük, kapalı bir bot.
+dcrjdf	Revir
+19nrf5r	Eğitimli bir sağlık görevlisi olan, karadaki doktorlarla telsiz bağlantısı bulunan küçük bir revir.
+3qbevv	Kazazede kamaraları
+bmg67k	Boşaltılan bir platformdan kurtarılan yüzlerce insan için yer, battaniye, kuru giysi ve yiyecek.
+1336w9g	Platformları ve aşağıdaki kurtarma bölgesini gözeten köprü üstü.
+be4wcg	Projektörler
+1etn5rl	Gece sudaki insanları bulmak için güçlü projektörler.
+1hf9o8r	Yangın monitörü
+j2gh4p	Bir platformdaki ya da başka bir gemideki yangınla mücadele için bir su topu.
+1yynxk2	İtme için dizeller. Gemi limana dönmeden haftalarca sahada bekleyebilir.
+1y558c3	Arızalı bir gemiyi ya da sürüklenen bir tankeri platformdan uzaklaştırmak için çekme vinci.
+15tif92	Sahadaki gemileri ve platformları görüp onları birbirinden uzak tutmak için radar.
+1xx30v6	Ortadan açılan klapeli duba
+yyw9ai	Kendinden tahrikli, ortadan açılan klapeli duba
+1wtdn6x	Tarama
+1kwgfob	Bir liman ya da kanaldan taranan kum ve çamuru taşıyıp saniyeler içinde boşaltan bir duba. Teknenin tamamı güvertedeki menteşelerle birleşen iki yarıdan yapılır: hidrolik silindirler yarıları birbirinden ayırır, dip açılır ve yük doğrudan aşağı düşer.
+10dvuf9	yaklaşık 500-3.000 m³
+ud7o6m	Boşaltma
+1umshuz	bir dakikadan kısa sürede
+11r3tcl	güvertede menteşeli iki yarı
+1u78il3	Taramacıdan gelen kum, çakıl ya da çamurla dolan, üstü açık yük bölmesi.
+9wiasf	Tarama malzemesi
+1ycp6sr	Bir liman ya da kanaldan kazılan kum, kil ya da çamur; bir boşaltma alanına götürülür ya da yeni kara yapmak için kullanılır.
+rnfn9p	Menteşeler
+3ylaqu	Güvertenin ortası boyunca sağlam menteşeler. Geminin tamamı bunlar üzerinde dönen iki yarıdan yapılır.
+qx84v1	Hidrolik silindirler
+1d92gxc	İki uçtaki büyük silindirler iki yarıyı birbirine çeker ya da dibi açmak için ayrılmalarına izin verir.
+1buj2n7	Ayrılma hattı
+w9ib43	Tekne bu hat boyunca, yük bölmesinin altında boylamasına açılır. Kapalıyken lastik contalar onu su geçirmez tutar.
+s4zyk0	Yük bölmesi doluyken üzerinden görebilecek kadar yüksek köprü üstü.
+lfxxo0	Küçük bir mürettebat için kamaralar ve yemekhane.
+18n3zi6	Motor egzozu.
+1qtktp9	Motor ve silindirleri çalıştıran hidrolik pompalar.
+zyg2o1	Irgat, demir zincirini baş kasaradan çeker.
+z43bpi	Yüzer havuz
+1jffy1t	Yüzer kuru havuz
+17ahlhg	Tersaneler
+1afjkom	Yüzen bir kuru havuz. Tankları su ile doldurularak bir geminin duvarlarının arasına yüzerek girebileceği kadar batırılır; sonra su pompalanır, havuz yükselir ve gemiyi denizden kaldırır, böylece teknesi temizlenip boyanabilir ve onarılabilir.
+109x0w	Kaldırma kapasitesi
+n8ddh0	birkaç bin tondan 100.000 tonun üzerine
+j21zv9	Kaldırma süresi
+1cr9dfh	birkaç saat
+t90vty	Şuraya çekilebilir
+1rzfqr5	başka bir limana
+3r0f3e	Duba
+11orc8i	Havuzun düz, kutu biçimli tabanı. Gemi onun güvertesine oturur.
+xdgyxc	Duba ve duvarlardaki tanklar. Bunları su ile doldurmak havuzu batırır, böylece bir gemi içeri yüzebilir; suyu pompalamak havuzu ve gemiyi sudan kaldırır.
+13f14gn	Yan duvarlar
+1xdp5fg	Yüksek yan duvarlar. Havuz batmışken onu dengede tutar; tankları, pompaları ve atölyeleri barındırırlar.
+1a0bl0k	Havuzdaki gemi
+1rtagwr	Gemi kupkuru yüksekte durur; böylece ekip tekneyi boyayabilir, pervaneyi, dümeni ve valfleri onarabilir.
+punr9m	Omurga takozları
+rbrwcz	Havuz yükselirken geminin üzerine oturduğu takoz sıraları. Yerleri geminin çizimlerinden planlanır.
+vojyw	Havuz vinçleri
+p18ocb	Duvarların üstünde raylar üzerinde giden, gemiye parça ve ekipman indirip kaldıran vinçler.
+15pxpi5	Havuz şefi pompaları buradan yönetir; havuz batarken ve yükselirken onu düz tutar.
+1ydqvgj	Balast pompaları
+xhkgv4	Balast tanklarını dolduran ve boşaltan büyük pompalar. Büyük bir gemiyi kaldırmak birkaç saat sürer.
+iqp4vm	Bağlama zincirleri
+1u0xb7f	Havuzu limanda yerinde tutan zincirler ve demirler ya da kazıklar.
+1sedqkz	Yan dayaklar
+1l1xk21	Gemiyi omurga takozları üzerinde dik tutan yan destekler.

@@ -461,8 +461,8 @@ r2rtwi	Find the part
 glzmj1	Top view
 1bo1g3t	Front view
 oervz8	Rear view
-1vvz262	39 ships and boats drawn from the side, from above, and from the front and rear. Tap any part to see what it is and what it does, then test yourself in the quiz.
-fkxfl3	39 ships and boats drawn from the side, from above, and from the front and rear. Hover over any part to see what it is and what it does, then test yourself in the quiz.
+uqq9so	{n} ships and boats drawn from the side, from above, and from the front and rear. Tap any part to see what it is and what it does, then test yourself in the quiz.
+ns0r9l	{n} ships and boats drawn from the side, from above, and from the front and rear. Hover over any part to see what it is and what it does, then test yourself in the quiz.
 1kpdcfp	Length
 1j0itop	Search
 onrqou	About
@@ -1927,3 +1927,288 @@ in9uck	The steel lid on the hatch. It must be watertight; most bulk carriers hav
 ddlpf7	Side girder
 qgucac	A plate like the centre girder, further out in the double bottom. It divides the double bottom into separate tanks.
 1w51vj4	The rounded turn of the hull between the bottom and the side. Inside the ship, bilge also means the lowest part where water collects.
+# ship psv
+hpreaw	Supply vessel
+lvaau1	Platform supply vessel (PSV)
+jrl7af	The delivery van of the oil and gas fields. It carries fuel, water, drilling mud and cement in tanks below deck, and pipes and containers on its long open deck, then holds itself still next to the platform while everything is lifted or pumped across.
+ba3rfk	about 70 to 90 m
+19j0jze	up to about 1,000 m² of open deck
+32fv9y	Positioning
+1m1gc2	dynamic positioning (DP2)
+1q556j0	Windows face forward and aft. At the aft console the officer watches the deck and keeps the ship exactly in place next to the platform.
+sxdvn6	Cabins, mess and offices for a crew of about 15 to 25, set at the bow, away from the cargo deck.
+nsgalg	Deck cargo
+11ngz2w	Containers, pipes and baskets for the platform, lifted off by the platform’s own crane.
+11xrmhq	Cargo rails
+zy3i0e	Strong rails along both sides of the deck. They protect the cargo and stop it sliding overboard in rough seas.
+zy14yr	Dry bulk tanks
+1enc7th	Round tanks for cement and barite powder. Compressed air blows the powder through a hose up to the platform.
+12uv312	Liquid mud tanks
+xckguy	Tanks for drilling mud and brine. Agitators keep the heavy liquid mixed during the voyage.
+14yzyxi	Fuel and water tanks
+1jbep9i	Diesel and fresh water for the ship and for the platform, plus drill water. Pumps send them across through hoses.
+15cqrc8	Hose station
+nqu9qw	Hoses lowered from the platform are connected here, a different colour-coded connection for each liquid and powder.
+m4d6oq	Tugger winches
+zvgm1f	Small winches for pulling cargo into place on deck, so nobody has to push it by hand.
+11qbe0i	Rescue boat
+1mhmtej	A fast rescue boat, launched by its own davit to pick up anyone who falls into the sea.
+m33a74	Diesel-electric engine room
+1dcv2w4	Several diesel generators make electricity for the thrusters. Only as many run as the job needs, which saves fuel.
+160uuyk	Two propellers in pods that turn all the way round. They push the ship in any direction, so no rudder is needed.
+fvsjst	Two propellers in tunnels across the bow. With the azimuth thrusters, the dynamic positioning system holds the ship in place within about a metre.
+15sd7ib	Mast and position sensors
+o2oy0s	The radar and the GPS antennas and sensors of the dynamic positioning system, which steers the ship to stay in one spot.
+# ship minehunter
+pt6se4	Minehunter
+1gkmql9	Mine countermeasures vessel (minehunter)
+1mj3hem	Navy ships
+r7uuhy	A small navy ship that finds and destroys sea mines left in shipping lanes. Its hull is made of glass fibre composite, not steel, so it does not trigger magnetic mines. Sonar finds the mines, then an underwater robot or divers deal with them.
+11nw6uh	about 50 to 60 m
+nioena	glass fibre composite (GRP), non-magnetic
+z5ew3a	Speed while hunting
+144yqo9	a few knots
+1mehcmj	Composite hull
+j94ygt	The hull is glass fibre in resin, not steel. It is not magnetic, so it does not set off magnetic mines, and it takes the shock of an underwater blast well.
+1dllh91	The bridge, where the ship is steered slowly and exactly along the search lanes.
+1fduwn6	Operations room
+vk0e6z	Below the bridge, the team watches the sonar picture and plans how to deal with each mine.
+2iuens	Mast with radar
+1qvwmf9	Radar and antennas on a light mast. Even the fittings are chosen to be as non-magnetic as possible.
+11bgtgu	Minehunting sonar
+1yo9odn	A sonar that is lowered below the hull. It searches the water and seabed ahead for objects shaped like mines.
+17j8x75	Mine disposal vehicle
+18mbawu	A small remotely operated underwater vehicle with a camera. It goes down to look at a contact and places a charge next to a mine.
+pm5bjb	Launch crane
+17wbaq0	An A-frame and crane that lift the underwater vehicles and the divers’ boat over the side.
+18loddx	Gun
+1rnyaju	A small gun on the foredeck, used to sink mines that come to the surface and for self-defence.
+1fjcnc	Recompression chamber
+frmmlu	A pressure chamber for the clearance divers. A diver who rises too fast is treated here.
+1t4a1y6	Diving boat
+okho9e	A rigid inflatable boat that takes clearance divers to a mine.
+lrm25h	Degaussing cables
+6w69m3	Electric cables all round the hull. Their current cancels the ship’s own magnetic field, so mines that react to magnetism stay quiet.
+dxj4bp	Low-magnetic engines
+ri5for	Diesels built largely from non-magnetic metals and set on soft mounts, so the ship is quiet as well as non-magnetic.
+# ship coaster
+zqwyuu	Coaster
+81pt1v	Short-sea general cargo ship (coaster)
+1d6yar7	Short-sea shipping
+147rp04	The workhorse of European coasts and rivers. One long box-shaped hold takes steel, timber, grain or containers. Many coasters can sail far up the big rivers, so the wheelhouse, the mast and the funnel come down for low bridges.
+1c9fwci	about 80 to 110 m
+1h8c461	3,000 to 6,000 t
+snot15	often only 5 to 8
+ak35j7	Box-shaped hold
+135swp5	One long hold with straight sides and no corners to stow around. Coils, timber, containers or grain fit in easily.
+1d2n0ww	Steel coils
+1fwnvzx	Heavy cargo such as steel coils sits low on the tank top, wedged so it cannot roll.
+1x9gpef	Timber packages
+4qk7n	Light, bulky cargo such as sawn timber fills the rest of the hold.
+1u0cx50	Pontoon hatch covers
+1dxj6np	Flat steel lids in sections. They are lifted off one by one and stacked to open the hold.
+12hzqop	Hatch cover gantry
+wy7mdd	A portal crane that runs along the hatch on rails, lifting each hatch cover and carrying it out of the way.
+i6ef06	The wheelhouse sits on a hydraulic column. It rises to see over high deck cargo and comes down to pass under bridges on rivers and canals.
+1mow08m	Cabins and mess for a small crew, often only five or six people.
+xx6rhq	A low funnel that can fold down, like the mast, for low bridges.
+1bxqugz	Folding mast
+1nlb9gu	The forward mast with the masthead light. It folds back on a hinge when the ship goes inland.
+1v5gols	Windlass and anchor
+1cvv24i	The windlass hoists the anchor chain. The anchor sits in its pocket in the bow.
+uh99nx	One diesel engine turns the propeller through a gearbox.
+# ship tallship
+fvg2eg	Tall ship
+1j7cxx9	Sail training ship (barque)
+qczm7z	Sailing ships
+10cn739	A big square-rigged sailing ship, used today to train young sailors and cadets. On a barque the front two masts carry square sails on yards and the back mast carries fore-and-aft sails. The trainees climb the rigging to set and take in the sails.
+1y9dksk	about 60 to 110 m
+1yfqacl	Sails
+btiayz	over 20 sails, about 2,000 to 3,000 m²
+46atp7	a small permanent crew plus up to about 100 trainees
+14abnaa	Foremast
+uvk1uf	The mast nearest the bow. Like the mainmast it carries square sails on yards.
+x2y25	Mainmast
+1r0pdbi	The tallest mast, in the middle. On a big training ship it rises about 50 m above the deck.
+1mukuwp	Mizzenmast
+14v0b6	The aftermost mast. On a barque it carries only fore-and-aft sails.
+jk0da8	Square sails
+dld5ly	Four-sided sails hung from the yards across the ship. They drive the ship best with the wind from behind or from the side.
+1ahdfge	Yards
+1z0po1d	The spars across the masts that the square sails hang from. The crew braces them round to the wind with ropes.
+j53bfj	Headsails
+199ru8a	Triangular sails set on the stays between the foremast and the bowsprit. They help the ship turn and point closer to the wind.
+1pramo3	Bowsprit
+1a28lux	The spar sticking out over the bow. The stays of the foremast and the headsails are fixed to it.
+y8f2o9	Spanker
+1lhvi0k	The big fore-and-aft sail behind the mizzenmast, set on a gaff above and a boom below. It helps steer the ship.
+dd7je	Shrouds and ratlines
+144hupk	Ropes that hold each mast up from the sides. The small rungs between them are ratlines: the crew climbs them to go aloft.
+a3k2fj	Mast top
+1d444je	A platform part way up each mast, where the crew can stand and rest while working on the sails.
+6c9i87	Figurehead
+4d36fc	A carved figure under the bowsprit. Sailors once believed it protected the ship.
+17tsgic	Mess rooms and the galley on deck. The trainees sleep below deck in bunks.
+1g1vzfc	Ship’s wheel
+1ndha1q	The big wooden wheel at the stern. Two people may be needed to steer in a gale.
+120ijeq	A diesel engine for harbours, calms and narrow waters. At sea the ship sails.
+h805gv	Ship’s boat
+1owcme6	A boat on davits for going ashore and for rescue.
+# ship dsv
+epu3dn	Diving support vessel
+115g6lj	Diving support vessel (DSV)
+hucfok	Offshore construction
+d0daz9	A ship that sends divers down to work on pipelines and wellheads on the seabed. The divers live for weeks in pressure chambers on board and travel to the seabed in a diving bell lowered through a moon pool in the middle of the ship, while it holds its position to within a metre.
+1vmw51n	about 100 to 150 m
+17borb8	Divers
+13ntjeo	saturation diving to about 300 m
+9dn69b	dynamic positioning (DP3)
+32b8l0	Saturation chambers
+4taqw	Pressure chambers where the divers live for up to four weeks at the same pressure as the seabed they work on, so they need to decompress only once, at the end.
+jrpu49	Diving bell
+1g9qbrt	The bell takes three divers from the chambers down to the work site and back, still under pressure.
+ov2i7f	A shaft open to the sea right through the middle of the ship, where the ship moves least. The bell goes down through it.
+qncpva	Bell launch tower
+169calr	The tower and winches that lower and raise the bell on its main wire, with guide wires to stop it spinning.
+2pmhtm	Hyperbaric lifeboat
+b5e2vq	A lifeboat with a pressure chamber inside. If the ship must be abandoned, the divers escape without leaving pressure.
+1u3gnke	Offshore crane
+u4ovq2	A large crane with motion compensation, for lowering equipment to the seabed.
+ikjnv2	Work-class ROV
+d2k1cg	A remotely operated underwater vehicle that watches over the divers and does the deeper jobs.
+1asp0ge	A landing deck over the bow for crew-change helicopters.
+1q08be1	The bridge, with an aft-looking control station for the dynamic positioning system.
+10nhpte	Cabins for the ship’s crew, the dive teams and the client’s engineers, often over 100 people.
+8ewxwf	Diesel generators make the power for the thrusters. They are split into separate rooms, so one fire or flood cannot stop the ship holding position.
+sxn7ie	Pods that turn all the way round. Holding position exactly is a matter of life and death while divers are down.
+1eut7ln	Tunnel thrusters at the bow, part of the dynamic positioning system.
+qhthes	Radar, GPS and the position reference sensors that tell the dynamic positioning system where the ship is.
+# ship seismic
+12h5kcg	Seismic survey vessel
+1g633d0	Survey ships
+6xy1o4	A ship that maps the rock layers deep under the seabed, to find oil, gas or places to store carbon dioxide. It tows air guns that send bursts of sound down into the ground and long cables full of hydrophones that listen for the echoes.
+nd8hhb	Streamers
+1amp8ab	up to about 16, each up to 10 km long
+1qgttuo	Survey speed
+pajvg2	about 5 knots
+1wx6mui	very wide, up to about 40 m
+xnl78o	Cables up to 10 km long, full of hydrophones that hear the echoes. A big survey ship tows a dozen or more side by side.
+1y9lu4t	Air gun arrays
+1c1o743	Rows of air guns hung under floats. Every few seconds they release a burst of compressed air, a loud sound that travels down into the rock.
+jl8u0v	Streamer reels
+m6ylqf	Huge drums that hold the streamers. They are wound out at the start of a survey line and back in at the end.
+1w0sdzh	Air compressors
+18p5rsf	Powerful compressors that keep the air guns supplied with high-pressure air.
+1sxntxv	Instrument room
+16nufhd	Geophysicists record and check the data here, day and night, while the ship sails along straight survey lines.
+tm6t7y	The bridge. The ship sails slowly, at about 5 knots, and turns very wide with its streamers out.
+4q8vdx	A landing deck over the bow for crew changes during surveys that last for weeks.
+mv3k55	Radar and the satellite positioning that records where every shot was fired.
+1lstz1a	Workboat
+1vklf4s	A small boat for repairing streamers and air guns out on the water.
+rjg6cr	Diesel generators for the propulsion and the heavy power needed to tow the whole spread.
+co29zo	Wide stern
+1o8gjjk	The hull gets very wide aft, up to about 40 m, so there is room for many streamer reels side by side.
+# ship ctv
+reobzr	Crew transfer vessel
+11jgn83	Wind farm crew transfer vessel (CTV)
+1ijfgka	A fast aluminium catamaran that takes technicians out to an offshore wind farm each morning and back each evening. At the turbine it pushes its fendered bow against the tower’s ladder and holds it there, so the technicians can step across.
+1aojv0n	about 20 to 30 m
+7gnwg	Passengers
+i8qv5c	12 to 24 technicians
+xinpf1	Bow fender
+u3fnku	A thick rubber fender on the bow. The boat pushes it against the turbine’s landing ladder and holds it there with engine power, so it stays still while technicians step across.
+1g9mez	Transfer deck
+1bhixuk	The foredeck where the technicians wait, clipped on to a safety line, then step onto the ladder of the turbine.
+8m8vmt	The skipper sits facing the bow and the turbine, with a clear view of the transfer.
+1iiwo2e	Passenger cabin
+17hso4c	Shock-absorbing seats for about 12 to 24 wind farm technicians. The trip out can take an hour or more.
+zm9214	Cargo deck
+1kif8b1	Room for tools, spare parts and small containers for the turbines.
+1h08o5y	A small knuckle-boom crane for lifting cargo onto the turbine platform.
+96eiuo	Two or more high-speed diesels, one in each hull. Some new boats are hybrids with batteries.
+6ovjiy	Waterjets instead of propellers: no blades in the water near the turbine, good grip at speed, and fine control when pushing on.
+bljdjj	Radar, searchlight and antennas for finding the right turbine in poor visibility.
+ebsfj5	Catamaran hulls
+h6t96y	Two slim aluminium hulls joined by the deck. They are stable, light and fast, about 25 knots.
+# ship errv
+16s22nf	Standby rescue vessel
+o22x5	Emergency response and rescue vessel (ERRV)
+18p5gov	Offshore safety
+distwz	A ship that stays close to the offshore platforms day and night, ready to pick people out of the sea if someone falls overboard, a helicopter ditches or a platform has to be evacuated. It carries fast rescue boats and has room for hundreds of survivors.
+12smzvi	about 50 to 90 m
+1ovvzus	Survivors
+1xrui2n	room for about 150 to 500 people
+1wgmu83	fast rescue craft and daughter craft
+1d75wv6	Rescue zone
+1jnyb8l	A marked stretch of the side with low freeboard, kept clear, where people are pulled from the sea. It is lit up at night.
+1tgsjod	Scramble net
+7g9flu	A net hung over the side so people in the water can climb up, or be lifted with help from the crew.
+12r32jq	Fast rescue craft
+1r35vpl	A small, very fast rescue boat, launched from its davit in a minute to pick up people in the water.
+tvt2kn	Daughter craft
+1r25j27	A larger enclosed boat that can work far from the ship for hours, carrying a crew and survivors.
+dcrjdf	Hospital
+19nrf5r	A small hospital with a trained medic, in radio contact with doctors ashore.
+3qbevv	Survivor cabins
+bmg67k	Space, blankets, dry clothes and food for hundreds of rescued people from an evacuated platform.
+1336w9g	The bridge, keeping watch over the platforms and the rescue zone below.
+be4wcg	Searchlights
+1etn5rl	Powerful searchlights for finding people in the water at night.
+1hf9o8r	Fire monitor
+j2gh4p	A water cannon to fight a fire on a platform or another ship.
+1yynxk2	Diesels for propulsion. The ship can stand by in the field for weeks without returning to port.
+1y558c3	A winch for towing a disabled ship or a drifting tanker away from a platform.
+15tif92	Radar that sees ships and platforms in the field, to keep them apart.
+# ship hopper
+1xx30v6	Split hopper barge
+yyw9ai	Self-propelled split hopper barge
+1wtdn6x	Dredging
+1kwgfob	A barge that carries dredged sand and silt away from a harbour or channel and dumps it in seconds. The whole hull is built in two halves joined by hinges on deck: hydraulic cylinders let the halves swing apart, the bottom opens, and the load drops straight out.
+10dvuf9	about 500 to 3,000 m³
+ud7o6m	Unloading
+1umshuz	in less than a minute
+11r3tcl	two halves hinged on deck
+1u78il3	The cargo space, open at the top, filled with sand, gravel or silt from a dredger.
+9wiasf	Dredged spoil
+1ycp6sr	Sand, clay or silt dug up from a harbour or channel, carried out to a dumping site or used to build new land.
+rnfn9p	Hinges
+3ylaqu	Strong hinges along the middle of the deck. The whole ship is built in two halves that pivot on them.
+qx84v1	Hydraulic cylinders
+1d92gxc	Big cylinders at both ends pull the two halves together, or let them swing apart to open the bottom.
+1buj2n7	Split line
+w9ib43	The hull opens lengthwise along this line under the hopper. Rubber seals keep it watertight when closed.
+s4zyk0	The wheelhouse, high enough to see over the hopper when it is full.
+lfxxo0	Cabins and mess for a small crew.
+18n3zi6	The engine exhaust.
+1qtktp9	The engine, with the hydraulic pumps that work the cylinders.
+zyg2o1	The windlass hoists the anchor chain from the forecastle.
+# ship floatingdock
+z43bpi	Floating dock
+1jffy1t	Floating dry dock
+17ahlhg	Shipyards
+1afjkom	A dry dock that floats. Its tanks are flooded so it sinks low enough for a ship to float in between its walls; then the water is pumped out and the dock rises, lifting the ship clear of the sea so its hull can be cleaned, painted and repaired.
+109x0w	Lifting capacity
+n8ddh0	from a few thousand to over 100,000 t
+j21zv9	Lifting time
+1cr9dfh	a few hours
+t90vty	Can be
+1rzfqr5	towed to another port
+3r0f3e	Pontoon
+11orc8i	The flat, box-shaped bottom of the dock. The ship rests on its deck.
+xdgyxc	Tanks in the pontoon and walls. Flooding them sinks the dock so a ship can float in; pumping them out lifts the dock and the ship clear of the water.
+13f14gn	Wing walls
+1xdp5fg	The high side walls. They keep the dock stable while it is sunk, and they hold tanks, pumps and workshops.
+1a0bl0k	Ship in the dock
+1rtagwr	The ship sits high and dry, so the crew can paint the hull and repair the propeller, rudder and valves.
+punr9m	Keel blocks
+rbrwcz	Rows of blocks that the ship settles onto as the dock rises. Their positions are planned from the ship’s drawings.
+vojyw	Dock cranes
+p18ocb	Cranes running on rails along the top of the walls, lifting parts and equipment to and from the ship.
+15pxpi5	The dock master controls the pumps from here, keeping the dock level while it sinks and rises.
+1ydqvgj	Ballast pumps
+xhkgv4	Big pumps that fill and empty the ballast tanks. Lifting a large ship takes a few hours.
+iqp4vm	Mooring chains
+1u0xb7f	Chains and anchors, or piles, that keep the dock in place in the harbour.
+1sedqkz	Shores
+1l1xk21	Side supports that keep the ship upright on the keel blocks.

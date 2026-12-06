@@ -43,8 +43,6 @@ r2rtwi	Finde das Teil
 1mm1nn7	Seitenansicht
 1bo1g3t	Vorderansicht
 oervz8	Heckansicht
-1vvz262	39 Schiffe und Boote, von der Seite, von oben, von vorne und von hinten gezeichnet. Tippe auf ein Teil, um zu sehen, was es ist und wozu es dient, und teste dich dann im Quiz.
-fkxfl3	39 Schiffe und Boote, von der Seite, von oben, von vorne und von hinten gezeichnet. Fahre mit der Maus über ein Teil, um zu sehen, was es ist und wozu es dient, und teste dich dann im Quiz.
 1i847u7	Interaktiver Leitfaden
 1wdrmeb	Schiffskunde
 16binjc	Alle Teile durchsuchen
@@ -1938,3 +1936,280 @@ in9uck	Der Stahldeckel auf der Luke. Er muss wasserdicht sein; die meisten Masse
 ddlpf7	Seitenlängsträger
 qgucac	Eine Platte wie der Mittellängsträger, weiter außen im Doppelboden. Sie teilt den Doppelboden in einzelne Tanks.
 1w51vj4	Der gerundete Übergang des Rumpfes zwischen Boden und Seite. Im Schiffsinneren heißt Bilge auch der tiefste Teil, wo sich Wasser sammelt.
+uqq9so	{n} Schiffe und Boote, von der Seite, von oben, von vorne und von hinten gezeichnet. Tippe auf ein Teil, um zu sehen, was es ist und wozu es dient, und teste dich dann im Quiz.
+ns0r9l	{n} Schiffe und Boote, von der Seite, von oben, von vorne und von hinten gezeichnet. Fahre mit der Maus über ein Teil, um zu sehen, was es ist und wozu es dient, und teste dich dann im Quiz.
+hpreaw	Versorger
+lvaau1	Plattformversorger (PSV)
+jrl7af	Der Lieferwagen der Öl- und Gasfelder. Er bringt Brennstoff, Wasser, Bohrspülung und Zement in Tanks unter Deck und Rohre und Container auf seinem langen offenen Deck, und hält sich dann still neben der Plattform, während alles hinübergehoben oder gepumpt wird.
+ba3rfk	etwa 70 bis 90 m
+19j0jze	bis etwa 1.000 m² offenes Deck
+32fv9y	Positionierung
+1m1gc2	dynamische Positionierung (DP2)
+1q556j0	Die Fenster blicken nach vorn und nach achtern. Am achteren Fahrstand beobachtet der Offizier das Deck und hält das Schiff genau an seinem Platz neben der Plattform.
+sxdvn6	Kabinen, Messe und Büros für eine Besatzung von etwa 15 bis 25 Personen, vorn, weit weg vom Ladedeck.
+nsgalg	Decksladung
+11ngz2w	Container, Rohre und Körbe für die Plattform, die mit dem eigenen Kran der Plattform abgehoben werden.
+11xrmhq	Laderelings
+zy3i0e	Kräftige Relings an beiden Seiten des Decks. Sie schützen die Ladung und verhindern, dass sie bei schwerer See über Bord rutscht.
+zy14yr	Trockenschüttguttanks
+1enc7th	Runde Tanks für Zement- und Barytpulver. Druckluft bläst das Pulver durch einen Schlauch hinauf zur Plattform.
+12uv312	Bohrspülungstanks
+xckguy	Tanks für Bohrspülung und Sole. Rührwerke halten die schwere Flüssigkeit während der Reise in Bewegung.
+14yzyxi	Brennstoff- und Wassertanks
+1jbep9i	Diesel und Frischwasser für das Schiff und für die Plattform, dazu Bohrwasser. Pumpen fördern es durch Schläuche hinüber.
+15cqrc8	Schlauchstation
+nqu9qw	Hier werden die von der Plattform herabgelassenen Schläuche angeschlossen, mit einem eigenen, farbcodierten Anschluss für jede Flüssigkeit und jedes Pulver.
+m4d6oq	Hilfswinden
+zvgm1f	Kleine Winden, um die Ladung an Deck an ihren Platz zu ziehen, damit niemand sie von Hand schieben muss.
+11qbe0i	Bereitschaftsboot
+1mhmtej	Ein schnelles Bereitschaftsboot, mit einem eigenen Davit ausgesetzt, um jeden aufzunehmen, der über Bord fällt.
+m33a74	Dieselelektrischer Maschinenraum
+1dcv2w4	Mehrere Dieselgeneratoren erzeugen Strom für die Antriebe. Es laufen nur so viele, wie die Arbeit verlangt, das spart Brennstoff.
+160uuyk	Zwei Propeller in Gondeln, die sich ganz herumdrehen lassen. Sie schieben das Schiff in jede Richtung, ein Ruder ist daher nicht nötig.
+fvsjst	Zwei Propeller in Tunneln quer durch den Bug. Zusammen mit den Ruderpropellern hält das dynamische Positioniersystem das Schiff auf etwa einen Meter genau an seinem Platz.
+15sd7ib	Mast und Positionssensoren
+o2oy0s	Das Radar und die GPS-Antennen und Sensoren des dynamischen Positioniersystems, das das Schiff so steuert, dass es an einer Stelle bleibt.
+pt6se4	Minenjagdboot
+1gkmql9	Minenabwehrfahrzeug (Minenjagdboot)
+1mj3hem	Kriegsschiffe
+r7uuhy	Ein kleines Kriegsschiff, das Seeminen in Schifffahrtswegen findet und vernichtet. Sein Rumpf ist aus Glasfaserverbund, nicht aus Stahl, so löst er keine Magnetminen aus. Das Sonar findet die Minen, dann räumt ein Unterwasserroboter oder ein Taucher sie.
+11nw6uh	etwa 50 bis 60 m
+nioena	Glasfaserverbund (GFK), nicht magnetisch
+z5ew3a	Fahrt beim Suchen
+144yqo9	wenige Knoten
+1mehcmj	Verbundrumpf
+j94ygt	Der Rumpf ist Glasfaser in Harz, kein Stahl. Er ist nicht magnetisch, löst also keine Magnetminen aus, und er verkraftet den Schock einer Unterwasserexplosion gut.
+1dllh91	Die Brücke, von der aus das Schiff langsam und genau entlang der Suchbahnen gesteuert wird.
+1fduwn6	Operationsraum
+vk0e6z	Unter der Brücke verfolgt das Team das Sonarbild und plant, wie jede Mine behandelt wird.
+2iuens	Mast mit Radar
+1qvwmf9	Radar und Antennen auf einem leichten Mast. Selbst die Beschläge sind möglichst unmagnetisch gewählt.
+11bgtgu	Minenjagdsonar
+1yo9odn	Ein Sonar, das unter den Rumpf abgesenkt wird. Es sucht Wasser und Meeresboden voraus nach Gegenständen in Minenform ab.
+17j8x75	Minenvernichtungsdrohne
+18mbawu	Ein kleines ferngesteuertes Unterwasserfahrzeug mit Kamera. Es taucht hinab, um einen Kontakt anzusehen, und legt eine Ladung neben eine Mine.
+pm5bjb	Aussetzkran
+17wbaq0	Ein A-Rahmen und ein Kran, die die Unterwasserfahrzeuge und das Taucherboot über die Seite heben.
+18loddx	Geschütz
+1rnyaju	Ein kleines Geschütz auf dem Vordeck, um aufgetauchte Minen zu versenken und zur Selbstverteidigung.
+1fjcnc	Dekompressionskammer
+frmmlu	Eine Druckkammer für die Minentaucher. Ein Taucher, der zu schnell aufsteigt, wird hier behandelt.
+1t4a1y6	Taucherboot
+okho9e	Ein Festrumpfschlauchboot, das Minentaucher zu einer Mine bringt.
+lrm25h	Entmagnetisierungskabel
+6w69m3	Elektrische Kabel rund um den Rumpf. Ihr Strom hebt das eigene Magnetfeld des Schiffes auf, sodass Minen, die auf Magnetismus reagieren, still bleiben.
+dxj4bp	Magnetarme Motoren
+ri5for	Diesel weitgehend aus unmagnetischen Metallen, auf weichen Lagern aufgestellt, sodass das Schiff leise und unmagnetisch ist.
+zqwyuu	Kümo
+81pt1v	Küstenmotorschiff für Stückgut (Kümo)
+1d6yar7	Kurzstreckenseeverkehr
+147rp04	Das Arbeitspferd der europäischen Küsten und Flüsse. Ein langer, kastenförmiger Laderaum nimmt Stahl, Holz, Getreide oder Container auf. Viele Kümos fahren weit die großen Flüsse hinauf, deshalb lassen sich Steuerhaus, Mast und Schornstein für niedrige Brücken absenken.
+1c9fwci	etwa 80 bis 110 m
+1h8c461	3.000 bis 6.000 t
+snot15	oft nur 5 bis 8
+ak35j7	Kastenförmiger Laderaum
+135swp5	Ein langer Laderaum mit geraden Wänden und ohne Ecken, um die man herumstauen muss. Coils, Holz, Container oder Getreide passen leicht hinein.
+1d2n0ww	Stahlcoils
+1fwnvzx	Schwere Ladung wie Stahlcoils liegt tief auf der Tankdecke, verkeilt, damit sie nicht rollen kann.
+1x9gpef	Holzpakete
+4qk7n	Leichte, sperrige Ladung wie Schnittholz füllt den Rest des Laderaums.
+1u0cx50	Pontonlukendeckel
+1dxj6np	Flache Stahldeckel in Abschnitten. Sie werden einzeln abgehoben und gestapelt, um den Laderaum zu öffnen.
+12hzqop	Lukenwagen
+wy7mdd	Ein Portalkran, der auf Schienen an der Luke entlangfährt und jeden Lukendeckel anhebt und aus dem Weg bringt.
+i6ef06	Das Steuerhaus steht auf einer hydraulischen Säule. Es fährt hoch, um über hohe Decksladung zu sehen, und herunter, um auf Flüssen und Kanälen unter Brücken hindurchzufahren.
+1mow08m	Kabinen und Messe für eine kleine Besatzung, oft nur fünf oder sechs Personen.
+xx6rhq	Ein niedriger Schornstein, der sich wie der Mast für niedrige Brücken umklappen lässt.
+1bxqugz	Klappmast
+1nlb9gu	Der vordere Mast mit dem Topplicht. Er klappt an einem Scharnier nach achtern, wenn das Schiff ins Binnenland fährt.
+1v5gols	Ankerwinde und Anker
+1cvv24i	Die Ankerwinde holt die Ankerkette ein. Der Anker sitzt in seiner Tasche im Bug.
+uh99nx	Ein Dieselmotor treibt den Propeller über ein Getriebe an.
+fvg2eg	Großsegler
+1j7cxx9	Segelschulschiff (Bark)
+qczm7z	Segelschiffe
+10cn739	Ein großes rahgetakeltes Segelschiff, das heute junge Seeleute und Kadetten ausbildet. Bei einer Bark tragen die beiden vorderen Masten Rahsegel an Rahen und der hintere Mast Schratsegel. Die Auszubildenden entern in die Takelage auf, um die Segel zu setzen und zu bergen.
+1y9dksk	etwa 60 bis 110 m
+1yfqacl	Segel
+btiayz	über 20 Segel, etwa 2.000 bis 3.000 m²
+46atp7	eine kleine Stammbesatzung und bis zu etwa 100 Auszubildende
+14abnaa	Fockmast
+uvk1uf	Der Mast, der dem Bug am nächsten ist. Wie der Großmast trägt er Rahsegel an Rahen.
+x2y25	Großmast
+1r0pdbi	Der höchste Mast, in der Mitte. Auf einem großen Schulschiff ragt er etwa 50 m über das Deck.
+1mukuwp	Besanmast
+14v0b6	Der hinterste Mast. Bei einer Bark trägt er nur Schratsegel.
+jk0da8	Rahsegel
+dld5ly	Viereckige Segel, die quer zum Schiff an den Rahen hängen. Sie treiben das Schiff am besten mit Wind von achtern oder von der Seite.
+1ahdfge	Rahen
+1z0po1d	Die Rundhölzer quer über den Masten, an denen die Rahsegel hängen. Die Besatzung braßt sie mit Tauen in den Wind.
+j53bfj	Vorsegel
+199ru8a	Dreieckige Segel an den Stagen zwischen Fockmast und Bugspriet. Sie helfen dem Schiff zu wenden und höher am Wind zu segeln.
+1pramo3	Bugspriet
+1a28lux	Das Rundholz, das über den Bug hinausragt. Die Stage des Fockmasts und die Vorsegel sind daran befestigt.
+y8f2o9	Besan
+1lhvi0k	Das große Schratsegel hinter dem Besanmast, an einer Gaffel oben und einem Baum unten. Es hilft beim Steuern des Schiffes.
+dd7je	Wanten und Webeleinen
+144hupk	Taue, die jeden Mast von den Seiten halten. Die kleinen Sprossen dazwischen sind Webeleinen: Darauf entert die Besatzung auf.
+a3k2fj	Mars
+1d444je	Eine Plattform auf halber Höhe jedes Masts, auf der die Besatzung bei der Arbeit an den Segeln stehen und ausruhen kann.
+6c9i87	Galionsfigur
+4d36fc	Eine geschnitzte Figur unter dem Bugspriet. Seeleute glaubten einst, dass sie das Schiff beschützt.
+17tsgic	Messen und Kombüse an Deck. Die Auszubildenden schlafen unter Deck in Kojen.
+1g1vzfc	Steuerrad
+1ndha1q	Das große hölzerne Steuerrad am Heck. Im Sturm braucht man manchmal zwei Leute zum Steuern.
+120ijeq	Ein Dieselmotor für Häfen, Flauten und enge Gewässer. Auf See segelt das Schiff.
+h805gv	Beiboot
+1owcme6	Ein Boot in Davits für Landgänge und zur Rettung.
+epu3dn	Tauchunterstützungsschiff
+115g6lj	Tauchunterstützungsschiff (DSV)
+hucfok	Offshore-Bau
+d0daz9	Ein Schiff, das Taucher zur Arbeit an Pipelines und Bohrlochköpfen auf dem Meeresboden schickt. Die Taucher leben wochenlang in Druckkammern an Bord und fahren in einer Taucherglocke zum Grund, die durch einen Moonpool mitten im Schiff abgesenkt wird, während das Schiff auf einen Meter genau seine Position hält.
+1vmw51n	etwa 100 bis 150 m
+17borb8	Taucher
+13ntjeo	Sättigungstauchen bis etwa 300 m
+9dn69b	dynamische Positionierung (DP3)
+32b8l0	Sättigungskammern
+4taqw	Druckkammern, in denen die Taucher bis zu vier Wochen unter demselben Druck leben wie am Meeresboden, auf dem sie arbeiten, sodass sie nur einmal dekomprimieren müssen, am Ende.
+jrpu49	Taucherglocke
+1g9qbrt	Die Glocke bringt drei Taucher von den Kammern zur Arbeitsstelle und zurück, immer unter Druck.
+ov2i7f	Ein zur See offener Schacht mitten durch das Schiff, wo es sich am wenigsten bewegt. Die Glocke fährt hindurch nach unten.
+qncpva	Glockenturm
+169calr	Der Turm und die Winden, die die Glocke am Hauptseil absenken und hieven, mit Führungsseilen, damit sie sich nicht dreht.
+2pmhtm	Hyperbares Rettungsboot
+b5e2vq	Ein Rettungsboot mit einer Druckkammer darin. Muss das Schiff verlassen werden, entkommen die Taucher, ohne den Druck zu verlassen.
+1u3gnke	Offshore-Kran
+u4ovq2	Ein großer Kran mit Seegangskompensation, um Geräte zum Meeresboden abzusenken.
+ikjnv2	Arbeits-ROV
+d2k1cg	Ein ferngesteuertes Unterwasserfahrzeug, das die Taucher überwacht und die tieferen Arbeiten erledigt.
+1asp0ge	Ein Landedeck über dem Bug für Hubschrauber zum Besatzungswechsel.
+1q08be1	Die Brücke, mit einem nach achtern gerichteten Fahrstand für das dynamische Positioniersystem.
+10nhpte	Kabinen für die Besatzung, die Tauchteams und die Ingenieure des Auftraggebers, oft über 100 Personen.
+8ewxwf	Dieselgeneratoren erzeugen den Strom für die Antriebe. Sie stehen in getrennten Räumen, damit ein einzelner Brand oder Wassereinbruch das Schiff nicht von seiner Position bringt.
+sxn7ie	Gondeln, die sich ganz herumdrehen lassen. Genau auf Position zu bleiben ist eine Frage von Leben und Tod, solange Taucher unten sind.
+1eut7ln	Tunnelstrahler im Bug, Teil des dynamischen Positioniersystems.
+qhthes	Radar, GPS und die Positionsreferenzsensoren, die dem dynamischen Positioniersystem sagen, wo das Schiff ist.
+12h5kcg	Seismisches Forschungsschiff
+1g633d0	Vermessungsschiffe
+6xy1o4	Ein Schiff, das die Gesteinsschichten tief unter dem Meeresboden kartiert, um Öl, Gas oder Orte zur Speicherung von Kohlendioxid zu finden. Es schleppt Luftpulser, die Schallstöße in den Boden schicken, und lange Kabel voller Hydrofone, die auf die Echos horchen.
+nd8hhb	Streamer
+1amp8ab	bis etwa 16, jeder bis 10 km lang
+1qgttuo	Messfahrt
+pajvg2	etwa 5 Knoten
+1wx6mui	sehr breit, bis etwa 40 m
+xnl78o	Kabel bis 10 km lang, voller Hydrofone, die die Echos hören. Ein großes Vermessungsschiff schleppt ein Dutzend oder mehr nebeneinander.
+1y9lu4t	Luftpulser-Arrays
+1c1o743	Reihen von Luftpulsern unter Schwimmern. Alle paar Sekunden geben sie einen Stoß Druckluft ab, ein lauter Knall, der bis ins Gestein hinunterdringt.
+jl8u0v	Streamertrommeln
+m6ylqf	Riesige Trommeln für die Streamer. Sie werden zu Beginn einer Messlinie abgespult und am Ende wieder eingeholt.
+1w0sdzh	Luftkompressoren
+18p5rsf	Starke Kompressoren, die die Luftpulser mit Hochdruckluft versorgen.
+1sxntxv	Instrumentenraum
+16nufhd	Geophysiker zeichnen hier Tag und Nacht die Daten auf und prüfen sie, während das Schiff gerade Messlinien abfährt.
+tm6t7y	Die Brücke. Das Schiff fährt langsam, etwa 5 Knoten, und dreht mit ausgebrachten Streamern sehr weite Kurven.
+4q8vdx	Ein Landedeck über dem Bug für Besatzungswechsel bei Vermessungen, die Wochen dauern.
+mv3k55	Radar und die Satellitenortung, die aufzeichnet, wo jeder Schuss abgegeben wurde.
+1lstz1a	Arbeitsboot
+1vklf4s	Ein kleines Boot, um Streamer und Luftpulser draußen auf dem Wasser zu reparieren.
+rjg6cr	Dieselgeneratoren für den Antrieb und die große Leistung, die das Schleppen der ganzen Anordnung braucht.
+co29zo	Breites Heck
+1o8gjjk	Der Rumpf wird achtern sehr breit, bis etwa 40 m, damit viele Streamertrommeln nebeneinander Platz haben.
+reobzr	Crew-Transfer-Schiff
+11jgn83	Crew-Transfer-Schiff für Windparks (CTV)
+1ijfgka	Ein schneller Aluminiumkatamaran, der Techniker jeden Morgen zu einem Offshore-Windpark bringt und abends zurück. An der Anlage drückt er seinen Bug mit Fender gegen die Leiter des Turms und hält ihn dort, damit die Techniker übersteigen können.
+1aojv0n	etwa 20 bis 30 m
+7gnwg	Passagiere
+i8qv5c	12 bis 24 Techniker
+xinpf1	Bugfender
+u3fnku	Ein dicker Gummifender am Bug. Das Boot drückt ihn mit Motorkraft gegen die Leiter der Anlage und bleibt so ruhig, während die Techniker übersteigen.
+1g9mez	Übergabedeck
+1bhixuk	Das Vordeck, auf dem die Techniker angeleint an einer Sicherheitsleine warten und dann auf die Leiter der Anlage steigen.
+8m8vmt	Der Schiffsführer sitzt mit Blick zum Bug und zur Anlage und sieht den Übergang genau.
+1iiwo2e	Passagierkabine
+17hso4c	Stoßgedämpfte Sitze für etwa 12 bis 24 Windparktechniker. Die Fahrt hinaus kann eine Stunde oder länger dauern.
+zm9214	Ladedeck
+1kif8b1	Platz für Werkzeug, Ersatzteile und kleine Container für die Anlagen.
+1h08o5y	Ein kleiner Knickarmkran, um Ladung auf die Plattform der Anlage zu heben.
+96eiuo	Zwei oder mehr schnelllaufende Diesel, einer in jedem Rumpf. Manche neuen Boote sind Hybride mit Batterien.
+6ovjiy	Wasserstrahlantriebe statt Propeller: keine Flügel im Wasser nahe der Anlage, guter Griff bei hoher Fahrt und feine Kontrolle beim Andrücken.
+bljdjj	Radar, Suchscheinwerfer und Antennen, um bei schlechter Sicht die richtige Anlage zu finden.
+ebsfj5	Katamaranrümpfe
+h6t96y	Zwei schlanke Aluminiumrümpfe, verbunden durch das Deck. Sie sind stabil, leicht und schnell, etwa 25 Knoten.
+16s22nf	Bereitschaftsschiff
+o22x5	Notfall- und Rettungsschiff (ERRV)
+18p5gov	Offshore-Sicherheit
+distwz	Ein Schiff, das Tag und Nacht nahe bei den Offshore-Plattformen bleibt, bereit, Menschen aus dem Meer zu holen, wenn jemand über Bord fällt, ein Hubschrauber notwassert oder eine Plattform geräumt werden muss. Es hat schnelle Rettungsboote und Platz für Hunderte Überlebende.
+12smzvi	etwa 50 bis 90 m
+1ovvzus	Überlebende
+1xrui2n	Platz für etwa 150 bis 500 Personen
+1wgmu83	schnelle Bereitschaftsboote und Tochterboote
+1d75wv6	Rettungszone
+1jnyb8l	Ein markierter Abschnitt der Bordwand mit niedrigem Freibord, freigehalten, an dem Menschen aus dem Meer gezogen werden. Nachts ist er beleuchtet.
+1tgsjod	Kletternetz
+7g9flu	Ein über die Seite gehängtes Netz, an dem Menschen im Wasser hochklettern oder mit Hilfe der Besatzung gehoben werden.
+12r32jq	Schnelles Bereitschaftsboot
+1r35vpl	Ein kleines, sehr schnelles Rettungsboot, in einer Minute vom Davit ausgesetzt, um Menschen aus dem Wasser aufzunehmen.
+tvt2kn	Tochterboot
+1r25j27	Ein größeres, geschlossenes Boot, das stundenlang weit vom Schiff entfernt arbeiten kann, mit Besatzung und Überlebenden an Bord.
+dcrjdf	Hospital
+19nrf5r	Ein kleines Hospital mit einem ausgebildeten Sanitäter, in Funkverbindung mit Ärzten an Land.
+3qbevv	Räume für Überlebende
+bmg67k	Platz, Decken, trockene Kleidung und Essen für Hunderte gerettete Menschen von einer geräumten Plattform.
+1336w9g	Die Brücke, die die Plattformen und die Rettungszone darunter im Blick behält.
+be4wcg	Suchscheinwerfer
+1etn5rl	Starke Suchscheinwerfer, um nachts Menschen im Wasser zu finden.
+1hf9o8r	Feuerlöschmonitor
+j2gh4p	Ein Wasserwerfer, um einen Brand auf einer Plattform oder einem anderen Schiff zu bekämpfen.
+1yynxk2	Diesel für den Antrieb. Das Schiff kann wochenlang im Feld bleiben, ohne in den Hafen zurückzukehren.
+1y558c3	Eine Winde, um ein manövrierunfähiges Schiff oder einen treibenden Tanker von einer Plattform wegzuschleppen.
+15tif92	Radar, das Schiffe und Plattformen im Feld sieht, um sie voneinander fernzuhalten.
+1xx30v6	Spaltklappschute
+yyw9ai	Selbstfahrende Spaltklappschute
+1wtdn6x	Baggerei
+1kwgfob	Eine Schute, die gebaggerten Sand und Schlick aus einem Hafen oder Fahrwasser fortbringt und in Sekunden entlädt. Der ganze Rumpf besteht aus zwei Hälften, die an Deck durch Scharniere verbunden sind: Hydraulikzylinder lassen die Hälften auseinanderschwenken, der Boden öffnet sich und die Ladung fällt gerade hinaus.
+10dvuf9	etwa 500 bis 3.000 m³
+ud7o6m	Entladen
+1umshuz	in weniger als einer Minute
+11r3tcl	zwei an Deck verbundene Hälften
+1u78il3	Der oben offene Laderaum, gefüllt mit Sand, Kies oder Schlick von einem Bagger.
+9wiasf	Baggergut
+1ycp6sr	Sand, Ton oder Schlick aus einem Hafen oder Fahrwasser, zu einer Verklappstelle gebracht oder zum Bau von neuem Land verwendet.
+rnfn9p	Scharniere
+3ylaqu	Kräftige Scharniere entlang der Deckmitte. Das ganze Schiff besteht aus zwei Hälften, die sich darum drehen.
+qx84v1	Hydraulikzylinder
+1d92gxc	Große Zylinder an beiden Enden ziehen die beiden Hälften zusammen oder lassen sie auseinanderschwenken, um den Boden zu öffnen.
+1buj2n7	Trennfuge
+w9ib43	Der Rumpf öffnet sich entlang dieser Linie unter dem Laderaum der Länge nach. Gummidichtungen halten ihn im geschlossenen Zustand dicht.
+s4zyk0	Das Steuerhaus, hoch genug, um über den vollen Laderaum zu sehen.
+lfxxo0	Kabinen und Messe für eine kleine Besatzung.
+18n3zi6	Der Abgasschornstein des Motors.
+1qtktp9	Der Motor, mit den Hydraulikpumpen, die die Zylinder bewegen.
+zyg2o1	Die Ankerwinde holt die Ankerkette auf der Back ein.
+z43bpi	Schwimmdock
+1jffy1t	Schwimmendes Trockendock
+17ahlhg	Werften
+1afjkom	Ein Trockendock, das schwimmt. Seine Tanks werden geflutet, sodass es so tief sinkt, dass ein Schiff zwischen seine Wände einschwimmen kann; dann wird das Wasser abgepumpt, das Dock steigt auf und hebt das Schiff aus dem Wasser, damit sein Rumpf gereinigt, gestrichen und repariert werden kann.
+109x0w	Hebefähigkeit
+n8ddh0	von einigen tausend bis über 100.000 t
+j21zv9	Hebezeit
+1cr9dfh	einige Stunden
+t90vty	Lässt sich
+1rzfqr5	in einen anderen Hafen schleppen
+3r0f3e	Ponton
+11orc8i	Der flache, kastenförmige Boden des Docks. Das Schiff ruht auf seinem Deck.
+xdgyxc	Tanks im Ponton und in den Wänden. Sie zu fluten lässt das Dock sinken, damit ein Schiff einschwimmen kann; sie leerzupumpen hebt Dock und Schiff aus dem Wasser.
+13f14gn	Seitenwände
+1xdp5fg	Die hohen Seitenwände. Sie halten das Dock stabil, solange es abgesenkt ist, und enthalten Tanks, Pumpen und Werkstätten.
+1a0bl0k	Schiff im Dock
+1rtagwr	Das Schiff steht hoch und trocken, damit die Mannschaft den Rumpf streichen und Propeller, Ruder und Ventile reparieren kann.
+punr9m	Kielpallen
+rbrwcz	Reihen von Pallen, auf die sich das Schiff setzt, wenn das Dock aufsteigt. Ihre Lage wird nach den Zeichnungen des Schiffes geplant.
+vojyw	Dockkräne
+p18ocb	Kräne, die auf Schienen oben auf den Wänden fahren und Teile und Geräte zum Schiff und zurück heben.
+15pxpi5	Der Dockmeister steuert von hier die Pumpen und hält das Dock gerade, während es sinkt und steigt.
+1ydqvgj	Ballastpumpen
+xhkgv4	Große Pumpen, die die Ballasttanks füllen und leeren. Ein großes Schiff zu heben dauert einige Stunden.
+iqp4vm	Verankerungsketten
+1u0xb7f	Ketten und Anker, oder Pfähle, die das Dock im Hafen an seinem Platz halten.
+1sedqkz	Seitenstützen
+1l1xk21	Seitliche Stützen, die das Schiff auf den Kielpallen aufrecht halten.
