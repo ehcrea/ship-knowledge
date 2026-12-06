@@ -2230,3 +2230,77 @@ dikzww	Samenvoegen
 1f1mqdy	Zonder luikdeksels
 lhm24c	Zijkant weggesneden
 g5uhcq	3D-model van het hele schip. Sleep om het te draaien en kies een onderdeel om erover te lezen.
+odtlnn	PLATTEGROND VAN DE BRUG
+1k353pq	vooruit
+hmh7fd	bakboordvleugel
+13sr51e	stuurboordvleugel
+1yzey7j	trap
+1reogbr	gestreept: op het dak erboven
+10qnu2l	Brug en navigatie
+m1owfm	Radar en ARPA
+1rxqydr	Radar zendt radiopulsen uit en toont hun echo’s van schepen, land en boeien. ARPA (automatisch radarplotsysteem) volgt elke echo en berekent de koers, de snelheid en hoe dichtbij hij zal passeren.
+17vyhy3	ECDIS
+1u4zvca	Elektronisch kaartsysteem: officiële zeekaarten op een scherm, met de positie van het schip erop. Het waarschuwt voor ondiep water langs de geplande route. De meeste schepen varen nu zonder papieren kaarten.
+xmnzri	Gyrokompas
+1207ls	Een kompas rond een snel draaiend wiel dat zich op de aardas richt, zodat het naar het ware noorden wijst en niet naar het magnetische noorden. Het voedt de stuurautomaat, de radar en de ECDIS.
+3ib3kk	Stuurautomaat
+1fk92ym	Stuurt het schip zelf op een ingestelde koers of langs een geplande route, door het roer in kleine stapjes te bewegen. In drukke of nauwe wateren neemt een mens het over.
+waxzhg	AIS
+rhxd0l	Automatisch identificatiesysteem: een radio op elk groot schip die om de paar seconden naam, positie, koers en snelheid uitzendt. Andere schepen en de wal zien ze op hun schermen.
+14osp2d	GMDSS
+6i5k5e	Global Maritime Distress and Safety System: de radio’s, satellietverbindingen en regels waarmee een schip in nood overal alarm kan slaan en de reddingsdiensten kan bereiken.
+1pvxfla	BNWAS
+zrse1	Wachalarmsysteem op de brug: een alarm dat om de paar minuten controleert of de wachtofficier wakker is, en andere officieren oproept als niemand reageert.
+1le9ie1	Reisgegevensrecorder (VDR)
+1sz8e1u	De “zwarte doos” van het schip: hij legt de positie, radar, alarmen, radiogesprekken en stemmen op de brug vast, zodat onderzoekers na een ongeval kunnen nagaan wat er gebeurde.
+ym21sa	Scheepsbrug
+g0n6jh	Scheepsbrug: plattegrond van een geïntegreerde brug
+khfzd1	De brug van boven gezien, met de boeg bovenaan. Een moderne brug is opgebouwd rond werkplekken: navigatie en sturen in het midden, alarmen aan de wanden, radio en veiligheid achterin, en kleine consoles buiten op de vleugels voor het aanleggen. Van hieruit kan één officier het schip sturen, de alarmen in de gaten houden en hulp inroepen.
+cpp9bw	Zeegaand vrachtschip
+1tiu5s8	Wacht
+68g17u	Eén officier en een uitkijk
+igop6o	Regels
+6lpzqe	SOLAS hoofdstuk V
+nzmslw	Radio
+9eh816	Radar (ARPA)
+1ygyazi	Toont schepen, kusten en boeien rond het schip, bij elk weer, dag en nacht. ARPA volgt elk doel en berekent hoe dichtbij het zal passeren. Schepen hebben twee radars: een X-bandradar voor detail en een S-bandradar die beter door regen kijkt.
+x5zqlw	ECDIS (elektronische kaart)
+wsz9od	Officiële zeekaarten op een scherm, met de positie van het schip uit satellietnavigatie erop. Het controleert de geplande route en waarschuwt als het schip op ondiep water afstevent. Met twee aan boord zijn papieren kaarten niet meer nodig.
+otq4kr	Conningdisplay
+ugna7y	Eén scherm met wat de officier in één oogopslag nodig heeft: koers, snelheid, draaisnelheid, roerhoek, toerental en wind. Het staat midden op de brug, waar de officier staat om de roerganger orders te geven.
+v7xjde	Stuurstand
+e5yphg	Het roer: een klein stuurwiel of een hendel die het roerblad beweegt. In nauwe wateren en in de haven stuurt een roerganger met de hand; op zee stuurt de stuurautomaat. Er zijn reserve-stuurstanden, zodat één storing het schip niet stuurloos maakt.
+ti83vy	Houdt het schip op een ingestelde koers, of langs de route die op de ECDIS is uitgezet, door zelf het roer te bewegen. De officier verandert alleen de instelling, en er gaat een alarm af als het schip uit de koers raakt.
+1bktilz	Bediening van motor en schroeven
+11zmrwf	Hendels die het toerental of de spoed van de schroef instellen en de boegschroef bedienen. Op moderne schepen bedient de brug de motor rechtstreeks, zonder dat een werktuigkundige een order op de telegraaf hoeft te beantwoorden.
+15yao9n	Magnetisch kompas
+w239u8	Een kompas dat geen stroom nodig heeft, zodat het blijft werken als al het andere uitvalt. Het staat op het dak, weg van het staal en de kabels, en de roerganger leest het af via een buis of op een scherm. Het gyrokompas, dat naar het ware noorden wijst, is het hoofdkompas.
+10t7ila	Satellietnavigatie-ontvangers
+tcfcw6	Ontvangers voor GPS en de andere satellietsystemen. Ze geven de positie, de snelheid en de precieze tijd aan de ECDIS, de radar, de AIS en de radio’s. Er zijn er twee, voor het geval er een uitvalt.
+1wdgzqg	Echolood en log
+14n0618	Het echolood meet met geluidspulsen de waterdiepte onder de kiel; de log meet de snelheid van het schip door het water. Beide zijn het belangrijkst bij het binnenlopen van ondiep water en de haven.
+buqczs	Het automatisch identificatiesysteem zendt om de paar seconden naam, positie, koers en snelheid van het schip uit en ontvangt hetzelfde van de schepen in de buurt. Hun namen verschijnen dan op de radar en de ECDIS.
+pclw2z	Kaartentafel
+p8efyj	Een grote tafel achter op de brug om de reis te plannen, met laden vol papieren kaarten en nautische publicaties. ’s Nachts is het licht gedimd of rood, zodat het de ogen van de wachtofficier niet verblindt.
+1xkutfq	Console op de brugvleugel
+15kavgl	Een kleine console buiten op elke open vleugel, met de bediening van motor, schroeven en roer. Bij het aanleggen staat de officier hier en kijkt recht langs de scheepszijde naar de kade.
+1nhpiyg	Alarmpaneel van de brug
+mj6e81	Het alarmbeheersysteem van de brug verzamelt de alarmen van de navigatieapparatuur op één plek, deelt ze in als alarm, waarschuwing of attentie, en laat de officier ze bevestigen. Zonder dit systeem zou een dozijn apparaten elk afzonderlijk piepen.
+1mhsiqk	Machinealarmpaneel
+mnryp5	Toont de alarmen uit de machinekamer: een hoge temperatuur, lage oliedruk, een bilge die volloopt. ’s Nachts is de machinekamer vaak onbemand, dus gaan de alarmen naar de brug en naar de hut van de dienstdoende werktuigkundige.
+p7h7dw	Brand- en veiligheidspaneel
+s6nbzc	Toont waar een rook- of hittemelder is afgegaan, en heeft de schakelaars voor het algemeen alarm, de brand- en waterdichte deuren en de ventilatoren. Van hieruit wordt de bemanning naar de brand- of de verlaat-schipposten geroepen.
+bdaeid	Wachalarm (BNWAS)
+18ugpya	Het wachalarmsysteem op de brug controleert of de wachtofficier wakker is. Om de paar minuten gaat een lampje aan en moet de officier op een knop drukken; doet niemand dat, dan gaat het alarm af op de brug en worden daarna de kapitein en de andere officieren opgeroepen.
+t8srce	Reisgegevensrecorder
+geadpt	De “zwarte doos” van het schip. Hij legt de positie, het radarbeeld, de alarmen, de radiogesprekken en de stemmen op de brug vast. Een beschermde capsule op het dak bewaart de opname, zodat die na een ongeval kan worden geborgen.
+1bdr5o	Marifoon (VHF)
+1290wrf	De radio voor korte afstand, om te praten met andere schepen, loodsen, sleepboten en de havendienst binnen ongeveer 20 tot 30 zeemijl. Kanaal 16 is voor oproepen en nood, en de rode DSC-knop verstuurt een noodalarm met de positie van het schip.
+grk8yq	GMDSS-radiostation
+1vmsy4i	Het Global Maritime Distress and Safety System: radio’s en satellietterminals die vanaf elke plek op de oceanen een noodalarm kunnen versturen, en NAVTEX, dat navigatie- en weerwaarschuwingen afdrukt. Officieren hebben een GMDSS-certificaat nodig om ermee te werken.
+qb4zji	Telefoons en omroepinstallatie
+kg3m90	Telefoons naar de machinekamer, de stuurmachine, de kapitein en de meerposten, en de omroepinstallatie voor mededelingen aan het hele schip. Sommige telefoons hebben geen stroom nodig, zodat ze ook bij een black-out werken.
+hd1o7s	Navigatieverlichting en signalen
+bjy96g	Schakelt en bewaakt de navigatieverlichting: toplicht, boordlichten en heklicht, met een alarm als een lamp uitvalt. De knoppen voor de scheepshoorn en de seinlamp zitten hier ook.
+1vm84at	Voorruiten
+1r7u7xx	Grote ramen die bovenaan naar buiten hellen, zodat ze ’s nachts de lichten binnen niet weerspiegelen. Sommige hebben draaiende clear-view-schermen of ruitenwissers en verwarming, zodat het zicht vooruit vrij blijft bij regen, buiswater en sneeuw.

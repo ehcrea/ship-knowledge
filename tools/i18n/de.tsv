@@ -2230,3 +2230,77 @@ dikzww	Zusammensetzen
 1f1mqdy	Ohne Lukendeckel
 lhm24c	Seite aufgeschnitten
 g5uhcq	3D-Modell des ganzen Schiffes. Ziehe, um es zu drehen, und wähle ein Teil, um mehr darüber zu erfahren.
+odtlnn	BRÜCKENPLAN
+1k353pq	voraus
+hmh7fd	Backbordnock
+13sr51e	Steuerbordnock
+1yzey7j	Treppe
+1reogbr	gestrichelt: auf dem Dach darüber
+10qnu2l	Brücke und Navigation
+m1owfm	Radar und ARPA
+1rxqydr	Radar sendet Funkimpulse aus und zeigt ihre Echos von Schiffen, Land und Tonnen. ARPA (automatische Radarplot-Hilfe) verfolgt jedes Echo und berechnet Kurs, Geschwindigkeit und wie nah es vorbeikommen wird.
+17vyhy3	ECDIS
+1u4zvca	Elektronisches Kartendarstellungs- und Informationssystem: amtliche Seekarten auf einem Bildschirm, mit der Position des Schiffes darauf. Es warnt vor flachem Wasser entlang der geplanten Route. Die meisten Schiffe fahren heute ohne Papierkarten.
+xmnzri	Kreiselkompass
+1207ls	Ein Kompass um ein schnell drehendes Rad, das sich nach der Erdachse ausrichtet, sodass er nach geografisch Nord zeigt und nicht nach magnetisch Nord. Er versorgt Autopilot, Radar und ECDIS.
+3ib3kk	Autopilot
+1fk92ym	Steuert das Schiff selbst auf einem eingestellten Kurs oder entlang einer geplanten Route und bewegt das Ruder dazu in kleinen Schritten. In belebten oder engen Gewässern übernimmt ein Mensch.
+waxzhg	AIS
+rhxd0l	Automatisches Identifikationssystem: ein Funkgerät auf jedem großen Schiff, das alle paar Sekunden Namen, Position, Kurs und Geschwindigkeit aussendet. Andere Schiffe und die Küste sehen sie auf ihren Bildschirmen.
+14osp2d	GMDSS
+6i5k5e	Weltweites Seenot- und Sicherheitsfunksystem: die Funkgeräte, Satellitenverbindungen und Regeln, mit denen ein Schiff in Not von überall Alarm schlagen und die Rettungsdienste erreichen kann.
+1pvxfla	BNWAS
+zrse1	Brückenwachalarmsystem: ein Alarm, der alle paar Minuten prüft, ob der Wachoffizier wach ist, und andere Offiziere ruft, wenn niemand antwortet.
+1le9ie1	Schiffsdatenschreiber (VDR)
+1sz8e1u	Die „Blackbox“ des Schiffes: Er zeichnet Position, Radar, Alarme, Funkgespräche und Stimmen auf der Brücke auf, damit Unfallermittler herausfinden können, was geschehen ist.
+ym21sa	Schiffsbrücke
+g0n6jh	Schiffsbrücke: Plan einer integrierten Brücke
+khfzd1	Die Brücke von oben gesehen, mit dem Bug oben. Eine moderne Brücke ist um Arbeitsplätze herum gebaut: Navigation und Steuerung in der Mitte, Alarme an den Wänden, Funk und Sicherheit hinten und kleine Pulte draußen auf den Nocks zum Anlegen. Von hier aus kann ein Offizier allein das Schiff steuern, die Alarme überwachen und Hilfe rufen.
+cpp9bw	Hochseefrachtschiff
+1tiu5s8	Wache
+68g17u	Ein Offizier und ein Ausguck
+igop6o	Vorschriften
+6lpzqe	SOLAS Kapitel V
+nzmslw	Funk
+9eh816	Radar (ARPA)
+1ygyazi	Zeigt Schiffe, Küsten und Tonnen rund um das Schiff, bei jedem Wetter, Tag und Nacht. ARPA verfolgt jedes Ziel und berechnet, wie nah es vorbeikommen wird. Schiffe haben zwei Radargeräte: ein X-Band-Radar für Details und ein S-Band-Radar, das besser durch Regen sieht.
+x5zqlw	ECDIS (elektronische Seekarte)
+wsz9od	Amtliche Seekarten auf einem Bildschirm, mit der Position des Schiffes aus der Satellitennavigation darauf. Es prüft die geplante Route und warnt, wenn das Schiff auf flaches Wasser zuläuft. Mit zwei Geräten an Bord braucht man keine Papierkarten mehr.
+otq4kr	Conning-Anzeige
+ugna7y	Ein Bildschirm mit allem, was der Offizier auf einen Blick braucht: Kurs, Fahrt, Drehrate, Ruderwinkel, Maschinendrehzahl und Wind. Er steht in der Mitte der Brücke, wo der Offizier dem Rudergänger seine Befehle gibt.
+v7xjde	Steuerstand
+e5yphg	Das Ruder: ein kleines Steuerrad oder ein Hebel, der das Ruderblatt bewegt. In engen Gewässern und im Hafen steuert ein Rudergänger von Hand, auf See der Autopilot. Es gibt Ersatz-Steuerarten, damit ein einzelner Fehler das Schiff nicht steuerlos macht.
+ti83vy	Hält das Schiff auf einem eingestellten Kurs oder entlang der im ECDIS geplanten Route, indem er das Ruder selbst bewegt. Der Offizier ändert nur die Einstellung, und ein Alarm ertönt, wenn das Schiff vom Kurs abkommt.
+1bktilz	Maschinen- und Strahlruderbedienung
+11zmrwf	Hebel, die Maschinendrehzahl oder Propellersteigung und das Bugstrahlruder einstellen. Auf modernen Schiffen steuert die Brücke die Maschine direkt, ohne dass ein Ingenieur einen Befehl am Maschinentelegrafen beantworten muss.
+15yao9n	Magnetkompass
+w239u8	Ein Kompass, der keinen Strom braucht und deshalb auch dann noch funktioniert, wenn alles andere ausgefallen ist. Er steht auf dem Dach, weg von Stahl und Kabeln, und der Rudergänger liest ihn durch ein Rohr oder auf einem Bildschirm ab. Der Kreiselkompass, der nach geografisch Nord zeigt, ist der Hauptkompass.
+10t7ila	Satellitennavigationsempfänger
+tcfcw6	Empfänger für GPS und die anderen Satellitensysteme. Sie liefern Position, Geschwindigkeit und die genaue Uhrzeit an ECDIS, Radar, AIS und die Funkgeräte. Es gibt zwei, falls einer ausfällt.
+1wdgzqg	Echolot und Fahrtmessanlage
+14n0618	Das Echolot misst mit Schallimpulsen die Wassertiefe unter dem Kiel, die Fahrtmessanlage die Geschwindigkeit des Schiffes durchs Wasser. Beide sind am wichtigsten beim Einlaufen in flaches Wasser und in den Hafen.
+buqczs	Das automatische Identifikationssystem sendet alle paar Sekunden Namen, Position, Kurs und Geschwindigkeit des Schiffes per Funk und empfängt dasselbe von den Schiffen ringsum. Ihre Namen erscheinen dann auf Radar und ECDIS.
+pclw2z	Kartentisch
+p8efyj	Ein großer Tisch hinten auf der Brücke zur Reiseplanung, mit Schubladen voller Papierkarten und nautischer Veröffentlichungen. Nachts ist sein Licht gedimmt oder rot, damit es die Augen des Wachoffiziers nicht blendet.
+1xkutfq	Nockpult
+15kavgl	Ein kleines Pult draußen auf jeder offenen Nock, mit Bedienung für Maschine, Strahlruder und Ruder. Beim Anlegen steht der Offizier hier und kann direkt an der Bordwand hinunter auf die Pier sehen.
+1nhpiyg	Brückenalarmpult
+mj6e81	Das Brückenalarmmanagement sammelt die Alarme der Navigationsgeräte an einer Stelle, ordnet sie in Alarme, Warnungen und Hinweise und lässt den Offizier sie quittieren. Ohne es würde ein Dutzend Geräte jedes für sich piepen.
+1mhsiqk	Maschinenalarmpult
+mnryp5	Zeigt die Alarme aus dem Maschinenraum: eine hohe Temperatur, niedriger Öldruck, eine volllaufende Bilge. Nachts ist der Maschinenraum oft unbesetzt, deshalb gehen die Alarme zur Brücke und in die Kabine des diensthabenden Ingenieurs.
+p7h7dw	Feuer- und Sicherheitspult
+s6nbzc	Zeigt, wo ein Rauch- oder Wärmemelder ausgelöst hat, und hat die Schalter für den Generalalarm, die Brand- und wasserdichten Türen und die Lüfter. Von hier aus wird die Besatzung auf die Feuer- oder Verlassen-Schiff-Stationen gerufen.
+bdaeid	Wachalarm (BNWAS)
+18ugpya	Das Brückenwachalarmsystem prüft, ob der Wachoffizier wach ist. Alle paar Minuten leuchtet ein Licht auf, und der Offizier muss einen Knopf drücken; tut das niemand, ertönt es auf der Brücke und ruft dann den Kapitän und die anderen Offiziere.
+t8srce	Schiffsdatenschreiber
+geadpt	Die „Blackbox“ des Schiffes. Er zeichnet Position, Radarbild, Alarme, Funkgespräche und die Stimmen auf der Brücke auf. Eine geschützte Kapsel auf dem Dach bewahrt die Aufzeichnung, damit sie nach einem Unfall geborgen werden kann.
+1bdr5o	UKW-Funkgerät
+1290wrf	Das Kurzstreckenfunkgerät des Schiffes, um mit anderen Schiffen, Lotsen, Schleppern und der Hafenkontrolle in etwa 20 bis 30 Seemeilen Umkreis zu sprechen. Kanal 16 ist für Anrufe und Seenot, und die rote DSC-Taste sendet einen Notalarm mit der Position des Schiffes.
+grk8yq	GMDSS-Funkstation
+1vmsy4i	Das weltweite Seenot- und Sicherheitsfunksystem: Funkgeräte und Satellitenterminals, die von überall auf den Ozeanen einen Notalarm senden können, und NAVTEX, das Navigations- und Wetterwarnungen ausdruckt. Offiziere brauchen ein GMDSS-Zeugnis, um es zu bedienen.
+qb4zji	Telefone und Lautsprecheranlage
+kg3m90	Telefone zum Maschinenraum, zur Rudermaschine, zum Kapitän und zu den Festmacherstationen, dazu die Lautsprecheranlage für Durchsagen an das ganze Schiff. Manche Telefone brauchen keinen Strom und funktionieren deshalb auch bei einem Stromausfall.
+hd1o7s	Lichter und Signale
+bjy96g	Schaltet und überwacht die Lichterführung: Topplicht, Seitenlichter und Hecklicht, mit einem Alarm, wenn eine Lampe ausfällt. Die Knöpfe für das Typhon und die Signallampe sind auch hier.
+1vm84at	Frontfenster
+1r7u7xx	Große Fenster, die oben nach außen geneigt sind, damit sie nachts die Lichter drinnen nicht spiegeln. Manche haben rotierende Klarsichtscheiben oder Wischer und Heizung, damit die Sicht nach vorn bei Regen, Gischt und Schnee frei bleibt.

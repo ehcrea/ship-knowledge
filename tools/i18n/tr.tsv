@@ -2230,3 +2230,77 @@ dikzww	Birleştir
 1f1mqdy	Ambar kapakları yok
 lhm24c	Yan taraf kesik
 g5uhcq	Geminin tamamının 3B modeli. Döndürmek için sürükle; ne olduğunu öğrenmek için bir parça seç.
+odtlnn	KÖPRÜÜSTÜ PLANI
+1k353pq	ileri
+hmh7fd	iskele kanadı
+13sr51e	sancak kanadı
+1yzey7j	merdiven
+1reogbr	kesik çizgili: üstteki çatıda
+10qnu2l	Köprüüstü ve seyir
+m1owfm	Radar ve ARPA
+1rxqydr	Radar radyo darbeleri gönderir ve gemilerden, karadan ve şamandıralardan dönen yankıları gösterir. ARPA (otomatik radar plotlama yardımcısı) her yankıyı izler; rotasını, hızını ve ne kadar yakından geçeceğini hesaplar.
+17vyhy3	ECDIS
+1u4zvca	Elektronik harita gösterim ve bilgi sistemi: resmî haritalar ekranda, geminin mevkii üzerinde. Planlanan rota boyunca sığ sulara karşı uyarır. Çoğu gemi artık kâğıt haritasız seyrediyor.
+xmnzri	Cayro pusula
+1207ls	Hızla dönen bir çark üzerine kurulu pusula; çark kendini dünyanın eksenine göre hizalar, böylece manyetik kuzeyi değil gerçek kuzeyi gösterir. Otomatik pilotu, radarı ve ECDIS’i besler.
+3ib3kk	Otomatik pilot
+1fk92ym	Gemiyi belirli bir başta veya planlanan bir rota boyunca kendi kendine yönetir; dümeni küçük adımlarla hareket ettirir. Kalabalık veya dar sularda bir insan devralır.
+waxzhg	AIS
+rhxd0l	Otomatik tanımlama sistemi: her büyük gemide bulunan ve birkaç saniyede bir geminin adını, mevkiini, rotasını ve hızını yayınlayan bir telsiz. Diğer gemiler ve kıyı bunları ekranlarında görür.
+14osp2d	GMDSS
+6i5k5e	Küresel Deniz Tehlike ve Güvenlik Sistemi: başı dertte olan bir geminin her yerden alarm vermesini ve kurtarma ekiplerine ulaşmasını sağlayan telsizler, uydu bağlantıları ve kurallar.
+1pvxfla	BNWAS
+zrse1	Köprüüstü seyir vardiyası alarm sistemi: birkaç dakikada bir vardiya zabitinin uyanık olup olmadığını denetleyen ve kimse yanıt vermezse diğer zabitleri çağıran bir alarm.
+1le9ie1	Sefer veri kaydedici (VDR)
+1sz8e1u	Geminin “kara kutusu”: köprüüstündeki mevkii, radarı, alarmları, telsiz konuşmalarını ve sesleri kaydeder; böylece kaza araştırmacıları ne olduğunu anlayabilir.
+ym21sa	Köprüüstü
+g0n6jh	Köprüüstü: entegre bir köprüüstünün planı
+khfzd1	Yukarıdan görülen köprüüstü; baş yukarıda. Modern bir köprüüstü iş istasyonları etrafında kurulur: ortada seyir ve dümen, duvarlarda alarmlar, arkada telsiz ve güvenlik, kanatlarda ise yanaşma için küçük konsollar. Tek bir zabit buradan gemiyi yönetebilir, alarmları izleyebilir ve yardım çağırabilir.
+cpp9bw	Okyanus aşan yük gemisi
+1tiu5s8	Vardiya
+68g17u	Bir zabit ve bir gözcü
+igop6o	Kurallar
+6lpzqe	SOLAS bölüm V
+nzmslw	Telsiz
+9eh816	Radar (ARPA)
+1ygyazi	Her havada, gece gündüz geminin çevresindeki gemileri, kıyıları ve şamandıraları gösterir. ARPA her hedefi izler ve ne kadar yakından geçeceğini hesaplar. Gemilerde iki radar bulunur: ayrıntı için X-bant, yağmurda daha iyi gören S-bant.
+x5zqlw	ECDIS (elektronik harita)
+wsz9od	Ekranda resmî deniz haritaları; üzerinde uydu seyrinden gelen gemi mevkii. Planlanan rotayı denetler ve gemi sığ suya yöneldiğinde uyarır. Gemide iki tane olunca kâğıt haritaya artık gerek kalmaz.
+otq4kr	Kumanda göstergesi
+ugna7y	Zabitin bir bakışta görmesi gerekenleri gösteren tek ekran: baş, hız, dönüş hızı, dümen açısı, makine devri ve rüzgâr. Köprüüstünün ortasında, zabitin dümenciye emir verdiği yerde durur.
+v7xjde	Dümen konsolu
+e5yphg	Dümen: dümeni hareket ettiren küçük bir dümen dolabı veya kol. Dar sularda ve limanda dümenci elle yönetir; açık denizde otomatik pilot yönetir. Yedek dümen modları vardır, böylece tek bir arıza gemiyi dümensiz bırakmaz.
+ti83vy	Dümeni kendi kendine hareket ettirerek gemiyi belirlenen başta veya ECDIS’te planlanan rotada tutar. Zabit yalnızca ayarı değiştirir; gemi rotadan saparsa alarm çalar.
+1bktilz	Makine ve pervane (thruster) kumandaları
+11zmrwf	Makine devrini veya pervane hatvesini ve baş pervanesini ayarlayan kollar. Modern gemilerde köprüüstü makineyi doğrudan kumanda eder; bir makinistin telgraftaki emre yanıt vermesi gerekmez.
+15yao9n	Manyetik pusula
+w239u8	Enerji gerektirmeyen bir pusula; bu yüzden her şey arızalandığında bile çalışır. Çelikten ve kablolardan uzakta, çatıda durur; dümenci onu bir boru içinden veya bir ekranda okur. Gerçek kuzeyi gösteren cayro pusula ana pusuladır.
+10t7ila	Uydu seyir alıcıları
+tcfcw6	GPS ve diğer uydu sistemleri için alıcılar. Geminin mevkiini, hızını ve tam saati ECDIS’e, radara, AIS’e ve telsizlere verirler. Biri arızalanırsa diye iki tane bulunur.
+1wdgzqg	İskandil ve parakete
+14n0618	İskandil, ses darbeleriyle omurganın altındaki su derinliğini ölçer; parakete geminin suya göre hızını ölçer. İkisi de en çok sığ sulara ve limana girerken önemlidir.
+buqczs	Otomatik tanımlama sistemi, birkaç saniyede bir geminin adını, mevkiini, rotasını ve hızını telsizle yayınlar ve çevredeki gemilerden aynısını alır. Onların adları da radarda ve ECDIS’te görünür.
+pclw2z	Harita masası
+p8efyj	Köprüüstünün arkasında, seyir planlaması için büyük bir masa; çekmecelerinde kâğıt haritalar ve denizcilik yayınları bulunur. Işığı geceleri kısılır ya da kırmızıdır, böylece vardiya zabitinin gece görüşünü bozmaz.
+1xkutfq	Köprüüstü kanat konsolu
+15kavgl	Her açık kanatta makine, pervane ve dümen kumandalarını taşıyan küçük bir konsol. Yanaşırken zabit burada durur ve geminin bordası boyunca doğrudan rıhtıma bakabilir.
+1nhpiyg	Köprüüstü alarm paneli
+mj6e81	Köprüüstü alarm yönetim sistemi, seyir cihazlarının alarmlarını tek yerde toplar; alarm, uyarı ve ikaz olarak sıralar ve zabitin bunları onaylamasını sağlar. O olmasa bir düzine cihaz ayrı ayrı öterdi.
+1mhsiqk	Makine alarm paneli
+mnryp5	Makine dairesinden gelen alarmları gösterir: yüksek sıcaklık, düşük yağ basıncı, dolmaya başlayan bir sintine. Geceleri makine dairesi çoğu zaman insansızdır; bu yüzden alarmlar köprüüstüne ve nöbetçi makinistin kamarasına gider.
+p7h7dw	Yangın ve güvenlik paneli
+s6nbzc	Hangi duman veya ısı dedektörünün devreye girdiğini gösterir; genel alarm, yangın ve su geçirmez kapılar ile havalandırma fanlarının düğmeleri buradadır. Mürettebat buradan yangın veya gemiyi terk istasyonlarına çağrılır.
+bdaeid	Vardiya alarmı (BNWAS)
+18ugpya	Köprüüstü seyir vardiyası alarm sistemi, vardiya zabitinin uyanık olduğunu denetler. Birkaç dakikada bir bir ışık yanar ve zabit bir düğmeye basmalıdır; kimse basmazsa köprüüstünde öter, ardından kaptanı ve diğer zabitleri çağırır.
+t8srce	Sefer veri kaydedici
+geadpt	Geminin “kara kutusu”. Mevkii, radar görüntüsünü, alarmları, telsiz konuşmalarını ve köprüüstündeki sesleri kaydeder. Çatıdaki korumalı bir kapsül kaydı saklar; böylece bir kazadan sonra kurtarılabilir.
+1bdr5o	VHF telsiz
+1290wrf	Geminin kısa menzilli telsizi; yaklaşık 20 ila 30 deniz mili içindeki diğer gemiler, kılavuzlar, römorkörler ve liman kontrolüyle konuşmak için. Kanal 16 çağrı ve tehlike kanalıdır; kırmızı DSC düğmesi geminin mevkiiyle birlikte bir tehlike alarmı gönderir.
+grk8yq	GMDSS telsiz istasyonu
+1vmsy4i	Küresel Deniz Tehlike ve Güvenlik Sistemi: okyanusların her yerinden tehlike alarmı gönderebilen telsizler ve uydu terminalleri, ayrıca seyir ve hava uyarılarını yazdıran NAVTEX. Kullanmak için zabitlerin GMDSS sertifikası olmalıdır.
+qb4zji	Telefonlar ve anons sistemi
+kg3m90	Makine dairesine, dümen makinesine, kaptana ve palamar istasyonlarına giden telefonlar ile tüm gemiye anons yapmak için anons sistemi. Bazı telefonlar enerji gerektirmez; böylece elektrik kesildiğinde de çalışırlar.
+hd1o7s	Seyir fenerleri ve işaretler
+bjy96g	Seyir fenerlerini açar ve denetler: direk feneri, borda fenerleri ve pupa feneri; bir lamba arızalanırsa alarm verir. Gemi düdüğünün ve işaret lambasının düğmeleri de buradadır.
+1vm84at	Ön pencereler
+1r7u7xx	Üst kısmı dışa doğru eğimli büyük pencereler; böylece geceleri içerideki ışıkları yansıtmazlar. Bazılarında dönen açık görüş camları ya da silecekler ve ısıtma bulunur; yağmurda, serpintide ve karda ileri görüş açık kalır.

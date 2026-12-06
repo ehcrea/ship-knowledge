@@ -604,6 +604,12 @@ mk2cv9	MIDSHIP CROSS-SECTION
 11608iv	cargo
 1c7sa7s	hold
 ngmf2i	waterline
+odtlnn	BRIDGE PLAN
+1k353pq	ahead
+hmh7fd	port wing
+13sr51e	starboard wing
+1yzey7j	stairs
+1reogbr	dashed: on the roof above
 yufhe0	General cargo ships
 i4nbkz	Container ships
 yfjo5a	Ro-ro passenger ferries
@@ -716,6 +722,23 @@ bhzm8k	The anchor holds the ship in place on the sea bed. The windlass is the wi
 1xvvato	The unit of speed at sea: one nautical mile per hour, about 1.85 km/h. A ship doing 20 knots goes about 37 km/h.
 vaup49	Nautical mile
 8y9dx1	1,852 metres: the distance of one minute of latitude on the globe, which is why sea charts use it.
+10qnu2l	Bridge and navigation
+m1owfm	Radar and ARPA
+1rxqydr	Radar sends out radio pulses and shows their echoes from ships, land and buoys. ARPA (automatic radar plotting aid) follows each echo and works out its course, speed and how close it will pass.
+17vyhy3	ECDIS
+1u4zvca	Electronic chart display and information system: official charts on a screen with the ship's position on top. It warns of shallow water along the planned route. Most ships now sail without paper charts.
+xmnzri	Gyro compass
+1207ls	A compass built around a fast-spinning wheel that lines itself up with the earth's axis, so it points to true north, not to magnetic north. It feeds the autopilot, radar and ECDIS.
+3ib3kk	Autopilot
+1fk92ym	Steers the ship by itself on a set heading or along a planned track, moving the rudder in small steps. A person takes over in busy or narrow waters.
+waxzhg	AIS
+rhxd0l	Automatic identification system: a radio on every large ship that sends its name, position, course and speed every few seconds. Other ships and the coast see them on their screens.
+14osp2d	GMDSS
+6i5k5e	Global Maritime Distress and Safety System: the radios, satellite links and rules that let a ship in trouble raise the alarm from anywhere and reach the rescue services.
+1pvxfla	BNWAS
+zrse1	Bridge navigational watch alarm system: an alarm that checks every few minutes that the officer on watch is awake, and calls other officers if no one answers.
+1le9ie1	Voyage data recorder (VDR)
+1sz8e1u	The ship's “black box”: it records the position, radar, alarms, radio calls and voices on the bridge, so accident investigators can find out what happened.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”
@@ -1944,6 +1967,58 @@ in9uck	The steel lid on the hatch. It must be watertight; most bulk carriers hav
 ddlpf7	Side girder
 qgucac	A plate like the centre girder, further out in the double bottom. It divides the double bottom into separate tanks.
 1w51vj4	The rounded turn of the hull between the bottom and the side. Inside the ship, bilge also means the lowest part where water collects.
+# ship bridgeplan
+ym21sa	Ship's bridge
+g0n6jh	Ship's bridge: plan of an integrated bridge
+khfzd1	The bridge seen from above, with the bow at the top. A modern bridge is built around workstations: navigation and steering in the middle, alarms on the walls, radio and safety at the back, and small consoles out on the wings for berthing. From here one officer can steer the ship, watch the alarms and call for help.
+cpp9bw	Ocean-going cargo ship
+1tiu5s8	Watch
+68g17u	One officer and a lookout
+igop6o	Rules
+6lpzqe	SOLAS chapter V
+nzmslw	Radio
+9eh816	Radar (ARPA)
+1ygyazi	Shows ships, coastlines and buoys around the ship in any weather, day or night. ARPA tracks each target and works out how close it will pass. Ships carry two radars: an X-band radar for detail and an S-band radar that sees better through rain.
+x5zqlw	ECDIS (electronic chart)
+wsz9od	Official sea charts on a screen, with the ship's position from satellite navigation drawn on top. It checks the planned route and warns when the ship heads for shallow water. With two of them on board, paper charts are no longer needed.
+otq4kr	Conning display
+ugna7y	One screen with what the officer needs at a glance: heading, speed, rate of turn, rudder angle, engine speed and wind. It sits in the middle of the bridge, where the officer stands to give orders to the helmsman.
+v7xjde	Steering stand
+e5yphg	The helm: a small wheel or a lever that moves the rudder. A helmsman steers by hand in narrow waters and in port; at sea the autopilot steers. There are back-up steering modes, so one fault does not leave the ship without steering.
+ti83vy	Keeps the ship on a set heading, or along the route planned on the ECDIS, by moving the rudder by itself. The officer only changes the setting, and an alarm sounds if the ship wanders off course.
+1bktilz	Engine and thruster controls
+11zmrwf	Levers that set the engine speed or propeller pitch and the bow thruster. On modern ships the bridge controls the engine directly, without an engineer having to answer an order on the telegraph.
+15yao9n	Magnetic compass
+w239u8	A compass that needs no power, so it still works when everything else has failed. It stands on the roof, away from the steel and the cables, and the helmsman reads it through a tube or on a screen. The gyro compass, which points to true north, is the main compass.
+10t7ila	Satellite navigation receivers
+tcfcw6	Receivers for GPS and the other satellite systems. They give the ship's position, speed and the exact time to the ECDIS, radar, AIS and the radios. There are two, in case one fails.
+1wdgzqg	Echo sounder and speed log
+14n0618	The echo sounder measures the depth of water under the keel with pulses of sound; the speed log measures the ship's speed through the water. Both matter most when coming into shallow water and port.
+buqczs	The automatic identification system sends the ship's name, position, course and speed by radio every few seconds, and receives the same from the ships around. Their names then show on the radar and the ECDIS.
+pclw2z	Chart table
+p8efyj	A large table at the back of the bridge for planning the voyage, with drawers of paper charts and the nautical publications. Its light is dimmed or red at night, so it does not spoil the eyes of the officer on watch.
+1xkutfq	Bridge wing console
+15kavgl	A small console out on each open wing, with the engine, thruster and rudder controls. When berthing, the officer stands here and can look straight down the ship's side to the quay.
+1nhpiyg	Bridge alert panel
+mj6e81	The bridge alert management system gathers the alarms of the navigation equipment in one place, sorts them into alarms, warnings and cautions, and lets the officer acknowledge them. Without it, a dozen devices would each beep on their own.
+1mhsiqk	Machinery alarm panel
+mnryp5	Shows the alarms from the engine room: a high temperature, low oil pressure, a bilge filling up. At night the engine room is often unmanned, so the alarms go to the bridge and to the cabin of the engineer on duty.
+p7h7dw	Fire and safety panel
+s6nbzc	Shows where a smoke or heat detector has gone off, and holds the switches for the general alarm, the fire and watertight doors and the ventilation fans. From here the crew is called to the fire or the abandon ship stations.
+bdaeid	Watch alarm (BNWAS)
+18ugpya	The bridge navigational watch alarm system checks that the officer on watch is awake. Every few minutes a light comes on and the officer has to press a button; if no one does, it sounds on the bridge and then calls the captain and the other officers.
+t8srce	Voyage data recorder
+geadpt	The ship's “black box”. It records the position, radar picture, alarms, radio calls and the voices on the bridge. A protected capsule on the roof keeps the record, so it can be recovered after an accident.
+1bdr5o	VHF radio
+1290wrf	The ship's short-range radio, for talking to other ships, pilots, tugs and port control within about 20 to 30 nautical miles. Channel 16 is for calling and distress, and the red DSC button sends a distress alert with the ship's position.
+grk8yq	GMDSS radio station
+1vmsy4i	The Global Maritime Distress and Safety System: radios and satellite terminals that can send a distress alert from anywhere on the oceans, and NAVTEX, which prints navigation and weather warnings. Officers need a GMDSS certificate to use it.
+qb4zji	Phones and public address
+kg3m90	Telephones to the engine room, the steering gear, the captain and the mooring stations, and the public address system for announcements to the whole ship. Some phones need no power, so they still work in a blackout.
+hd1o7s	Navigation lights and signals
+bjy96g	Switches and checks the navigation lights: masthead, sidelights and stern light, with an alarm if a lamp fails. The buttons for the ship's whistle and the signal lamp are here too.
+1vm84at	Front windows
+1r7u7xx	Large windows that slope outwards at the top, so they do not reflect the lights inside at night. Some have spinning clear-view screens or wipers and heating, to keep the view ahead clear in rain, spray and snow.
 # ship psv
 hpreaw	Supply vessel
 lvaau1	Platform supply vessel (PSV)
