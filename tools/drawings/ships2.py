@@ -706,7 +706,7 @@ def seismic():
         hb = 100
         for i, y in enumerate(range(C - 150, C + 151, 30)):
             v.add(f'<path d="M222 {C + (y - C) * .45:.0f} Q120 {C + (y - C) * .85:.0f} 0 {y}" fill="none" stroke="#E2B13C" stroke-width="2"></path>')
-        v.spot(1, 0, C - 150, 150, 300, dot=[60, C + 130])
+        v.spot(1, 0, 66, 150, C + 150 - 66, dot=[60, C + 130])  # starts below the TOP VIEW label
         for y in (C - 30, C + 30):
             v.add(f'<path d="M222 {C} L180 {y}" stroke="#0B2233" stroke-width="1.2"></path>')
             v.rect(130, y - 7, 50, 14, tk.ORANGE, None, rx=7)
@@ -1085,7 +1085,7 @@ def floatingdock():
               f'<rect x="{CX-226}" y="62" width="52" height="10" fill="#4A5A66"></rect><rect x="{CX+174}" y="62" width="52" height="10" fill="#4A5A66"></rect>')
         for sgn in (-1, 1):
             x = CX + sgn * 200
-            v.add(f'<path d="M{x-24} 62 V24 H{x+24} V62" fill="none" stroke="#E2B13C" stroke-width="6"></path><path d="M{x} 24 L{x - sgn * 80} 10" stroke="#E2B13C" stroke-width="4"></path>')
+            v.add(f'<path d="M{x-24} 62 V34 H{x+24} V62" fill="none" stroke="#E2B13C" stroke-width="6"></path><path d="M{x} 34 L{x - sgn * 76} 26" stroke="#E2B13C" stroke-width="4"></path>')
         S_(v, (1, CX - 220, 250, 440, 50, [CX + 140, 276]), (2, CX - 212, 80, 24, 176, [CX - 200, 160]), (3, CX + 180, 70, 40, 180, [CX + 200, 110]),
            (4, CX - 110, 100, 220, 136, [CX + 70, 180]), (5, CX - 80, 236, 160, 14, [CX - 30, 243]), (6, CX - 230, 8, 60, 56, [CX - 200, 40]), (10, CX - 180, 184, 70, 16, [CX - 150, 200]))
         v.add(v.sides())
