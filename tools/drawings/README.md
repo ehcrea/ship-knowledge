@@ -18,6 +18,7 @@ The ship drawings in `design/project/Main.dc.html` are generated SVG. These scri
 | `jackup_lesson.py` | How it works: the jack-up rig lesson (drawing and CSS) |
 | `lessonkit.py`, `lesson_*.py` | How it works lessons: each script draws one lesson and installs it (`lesson_shipbuild`, `lesson_hogsag`, `lesson_materials` and `lesson_corrosion` are the hull structure lessons) |
 | `hull_section.py` | Ship structure: the midship cross-section of a bulk carrier (drawing, entry and its 19 parts) |
+| `hull3d.js`, `hull3d.py` | Ship structure: the 3D model of the midship section (plates in the 2D section's units, drawn with WebGL; drag to turn, pinch to zoom, tap to pick, peel away layers). `hull3d.py` puts `hull3d.js` into the page's script |
 | `gloss_structure.py` | The 18 glossary terms of Hull and structure |
 | `trucks.py` | Ferry vehicle deck |
 | `balloons.js` | Checks that number balloons are at least 30 units apart |
