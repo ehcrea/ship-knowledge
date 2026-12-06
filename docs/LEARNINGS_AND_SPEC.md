@@ -138,7 +138,7 @@ An SVG `<text>` is translated only if its exact text is listed in `SVGT`. `local
 
 ## 4. 3D models (`tools/drawings/hull3d.js`)
 
-The 3D models use plain WebGL in about 700 lines, with no library. `hull3d.py` inserts the file into the source between the `/*H3D*/` markers.
+The 3D models use plain WebGL in about 900 lines, with no library. `hull3d.py` inserts the file into the source between the `/*H3D*/` markers.
 
 - **Geometry:**
   - Every model is built from flat polygons: `builder(exOf)` returns `{polys, add}`.
