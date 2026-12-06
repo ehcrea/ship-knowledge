@@ -1,5 +1,6 @@
 // Ship structure in 3D, drawn with WebGL: hull() is a 15 m slice of the bulk carrier's midship section, built from flat
-// plates in the units of the 2D section (hull_section.py); bulk() is the whole bulk carrier, lofted from its midship section.
+// plates in the units of the 2D section (hull_section.py); bulk() is the whole bulk carrier, lofted from its midship section;
+// bridge() is the ship's bridge, in the units of its 2D plan (bridge_plan.py).
 // Drag turns a model, pinch or Ctrl + wheel zooms, a tap or click picks a part. Installed by hull3d.py.
 const H3D = (() => {
   const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
@@ -328,8 +329,117 @@ const H3D = (() => {
       narrow: { yaw: 0.62, pitch: 0.42, fw: 146, fh: 140 } };
   }
 
+  // ---------------- the bridge, in the units of the 2D plan (bridge_plan.py): x to starboard, y aft, h up (26 units ≈ 1 m)
+  function bridge() {
+    const W = (x, y, h) => [x - 500, h, y - 170];
+    const UP = (d) => [0, d, 0], OUT = (dx, dz) => [dx, 0, dz];
+    const EXB = { 7: UP(60), 22: OUT(0, -50) };
+    const { polys, add } = builder((o) => EXB[o.n] || [0, 0, 0]);
+    const A = (pts, o) => add(pts.map((p) => W(p[0], p[1], p[2])), Object.assign({}, o, { ref: o.ref ? W(o.ref[0], o.ref[1], o.ref[2]) : null }));
+    const N = '#0B2233', CON = '#5C6B75', DARK = '#3A4650', SCR = '#16324A', WALL = '#EEEBE3', WALLO = '#DCD8CE', FLOOR = '#CFC8B6', RH = 73;
+    function box(x0, x1, y0, y1, h0, h1, o, skip) {
+      const c = [(x0 + x1) / 2, (y0 + y1) / 2, (h0 + h1) / 2], f = {
+        '-x': [[x0, y0, h0], [x0, y1, h0], [x0, y1, h1], [x0, y0, h1]], '+x': [[x1, y0, h0], [x1, y1, h0], [x1, y1, h1], [x1, y0, h1]],
+        '-y': [[x0, y0, h0], [x1, y0, h0], [x1, y0, h1], [x0, y0, h1]], '+y': [[x0, y1, h0], [x1, y1, h0], [x1, y1, h1], [x0, y1, h1]],
+        '-h': [[x0, y0, h0], [x1, y0, h0], [x1, y1, h0], [x0, y1, h0]], '+h': [[x0, y0, h1], [x1, y0, h1], [x1, y1, h1], [x0, y1, h1]] };
+      for (const k in f) if (!(skip || '').includes(k)) A(f[k], Object.assign({ ref: c }, o));
+    }
+    // a flat face just off a surface: d is the side it faces ('-y' faces forward)
+    function face(x0, x1, y0, y1, h0, h1, d, o) {
+      const e = 0.6, p = d === '-y' ? [[x0, y0 - e, h0], [x1, y0 - e, h0], [x1, y0 - e, h1], [x0, y0 - e, h1]] : d === '+y' ? [[x0, y1 + e, h0], [x1, y1 + e, h0], [x1, y1 + e, h1], [x0, y1 + e, h1]]
+        : d === '-x' ? [[x0 - e, y0, h0], [x0 - e, y1, h0], [x0 - e, y1, h1], [x0 - e, y0, h1]] : d === '+x' ? [[x1 + e, y0, h0], [x1 + e, y1, h0], [x1 + e, y1, h1], [x1 + e, y0, h1]]
+        : [[x0, y0, h1 + e], [x1, y0, h1 + e], [x1, y1, h1 + e], [x0, y1, h1 + e]];
+      A(p, Object.assign({ nl: true }, o));
+    }
+    // floor of the wheelhouse and the wings
+    box(120, 880, 40, 300, -4, 0, { co: FLOOR }, '-h');
+    for (const [x0, x1] of [[14, 120], [880, 986]]) box(x0, x1, 40, 124, -4, 0, { co: '#B9C3C8' }, '-h');
+    // wing bulwarks
+    for (const [x0, x1, sg] of [[14, 120, -1], [880, 986, 1]]) {
+      const xo = sg < 0 ? x0 : x1, xi = sg < 0 ? x0 + 3 : x1 - 3;
+      box(Math.min(xo, xi), Math.max(xo, xi), 40, 124, 0, 29, { co: '#8C979D' });
+      box(x0, x1, 40, 43, 0, 29, { co: '#8C979D' }); box(x0, x1, 121, 124, 0, 29, { co: '#8C979D' });
+    }
+    // walls: front sill, sides with a door and windows aft, aft wall with the stairway; peeled away last
+    const wall = { co: WALLO, ci: WALL, tag: 2 };
+    box(120, 880, 36, 40, 0, 26, Object.assign({ ex: OUT(0, -50) }, wall));
+    for (const [x0, x1, sg] of [[116, 120, -1], [880, 884, 1]]) {
+      const o = Object.assign({ ex: OUT(sg * 50, 0) }, wall), wy = sg < 0 ? 222 : 210;
+      box(x0, x1, 40, 84, 0, RH, o); box(x0, x1, 84, 112, 62, RH, o); box(x0, x1, 112, wy, 0, RH, o);
+      box(x0, x1, wy, 300, 0, 30, o); box(x0, x1, wy, 300, 64, RH, o);
+      A([[x0 + 2, wy, 30], [x0 + 2, 300, 30], [x0 + 2, 300, 64], [x0 + 2, wy, 64]], { n: 22, co: '#9CC3D5', a: 0.35, cap: true, tag: 2, ex: OUT(sg * 50, 0) });
+    }
+    { const o = Object.assign({ ex: OUT(0, 50) }, wall); box(116, 590, 300, 304, 0, RH, o); box(630, 884, 300, 304, 0, RH, o); box(590, 630, 300, 304, 62, RH, o); }
+    // front windows, sloped outwards at the top, with their posts
+    const fy = (h) => 40 - (h - 26) * 0.27;
+    for (let x = 120; x < 880; x += 38) {
+      const x1 = Math.min(880, x + 38);
+      A([[x, fy(26), 26], [x1, fy(26), 26], [x1, fy(RH), RH], [x, fy(RH), RH]], { n: 22, co: '#9CC3D5', a: 0.35, cap: true, tag: 2 });
+      A([[x - 2, fy(26) - 1, 26], [x + 2, fy(26) - 1, 26], [x + 2, fy(RH) - 1, RH], [x - 2, fy(RH) - 1, RH]], { n: 22, co: N, ref: [x, 60, 50], tag: 2 });
+    }
+    A([[120, fy(26) - 1.5, 26], [880, fy(26) - 1.5, 26], [880, fy(26) - 1.5, 29], [120, fy(26) - 1.5, 29]], { n: 22, co: N, ref: [500, 60, 27], tag: 2 });
+    // roof, with what stands on it: satellite antennas and the capsule of the voyage data recorder
+    box(110, 890, fy(RH) - 6, 308, RH, RH + 5, { co: '#E2DED4', ci: '#C9C3B5', tag: 1, ex: UP(70) });
+    for (const x of [300, 700]) { box(x - 3, x + 3, 257, 263, RH + 5, RH + 17, { n: 8, co: '#8C979D', tag: 1, ex: UP(70) }); box(x - 8, x + 8, 252, 268, RH + 17, RH + 23, { n: 8, co: '#F3F0E8', tag: 1, ex: UP(70) }); }
+    box(300, 330, 120, 140, RH + 5, RH + 17, { n: 17, co: '#E07B2A', tag: 1, ex: UP(70) });
+
+    // forward console: port workstation, centre (conning), starboard workstation; screens face aft
+    const desk = (x0, x1, y0, y1) => box(x0, x1, y0, y1, 0, 28, { co: CON }, '-h');
+    desk(220, 410, 62, 118); desk(420, 590, 62, 122); desk(600, 790, 62, 118);
+    const screen = (x0, x1, n, col) => { box(x0, x1, 64, 70, 28, 58, { n, co: DARK }); face(x0 + 2, x1 - 2, 64, 70, 31, 56, '+y', { n, co: col }); };
+    screen(232, 292, 2, '#BFD9E6'); screen(300, 360, 0, '#123B2E'); screen(428, 476, 3, SCR); screen(612, 672, 1, '#123B2E'); screen(680, 740, 0, '#BFD9E6'); screen(748, 784, 9, '#1C3A2E');
+    box(368, 402, 72, 108, 28, 40, { n: 18, co: DARK }); box(374, 396, 78, 86, 40, 44, { n: 18, co: N });
+    face(377, 383, 96, 102, 28, 40, '+h', { n: 18, co: '#E0412A' });
+    box(482, 512, 72, 110, 28, 32, { n: 5, co: DARK }); box(492, 502, 84, 94, 32, 36, { n: 5, co: '#22323D' });
+    box(518, 556, 72, 112, 28, 31, { n: 6, co: DARK });
+    for (const [x, y] of [[528, 86], [544, 96]]) { box(x, x + 4, y, y + 4, 31, 44, { n: 6, co: N }); box(x - 3, x + 7, y - 2, y + 6, 44, 49, { n: 6, co: '#E07B2A' }); }
+    box(562, 586, 70, 76, 28, 56, { n: 13, co: DARK });
+    for (const [h, c] of [[50, '#E0412A'], [42, '#F2B33D'], [34, '#3FAF7A']]) face(568, 580, 70, 76, h - 3, h + 3, '+y', { n: 13, co: c });
+    // steering stand with its wheel, facing aft
+    box(484, 516, 130, 148, 0, 32, { n: 4, co: CON });
+    { const c = [500, 150, 40], ring = (r) => { const o = []; for (let i = 0; i <= 16; i++) { const a = i / 16 * 2 * Math.PI; o.push([c[0] + r * Math.cos(a), c[1], c[2] + r * Math.sin(a)]); } return o; };
+      const ro = ring(12), ri = ring(9); for (let i = 1; i < ro.length; i++) A([ri[i - 1], ro[i - 1], ro[i], ri[i]], { n: 4, co: N, nl: true });
+      box(498, 502, 148, 150, 30, 50, { n: 4, co: N }); box(490, 510, 148, 150, 38, 42, { n: 4, co: N }); }
+    // chairs
+    for (const cx of [315, 695]) { box(cx - 4, cx + 4, 146, 154, 0, 14, { co: '#22323D' }); box(cx - 15, cx + 15, 137, 165, 14, 22, { co: '#33505F' }); box(cx - 15, cx + 15, 161, 167, 22, 48, { co: '#33505F' }); }
+    // magnetic compass on the roof, with the tube that shows it to the helmsman below
+    box(490, 510, 200, 220, RH + 5, RH + 26, { n: 7, co: '#D8CFB8' }); box(487, 513, 197, 223, RH + 26, RH + 32, { n: 7, co: '#B08D57' });
+    box(497, 503, 207, 213, 44, RH + 5, { n: 7, co: '#8C979D' }); box(493, 507, 203, 217, 40, 46, { n: 7, co: '#5C6B75' });
+
+    // port wall: navigation lights and signals, watch alarm, voyage data recorder
+    box(128, 196, 70, 120, 0, 28, { n: 21, co: CON }); box(122, 132, 72, 118, 28, 60, { n: 21, co: DARK });
+    for (const [y, h, c] of [[80, 50, '#E0412A'], [92, 50, '#3FAF7A'], [104, 50, '#FFFFFF'], [80, 40, '#F2B33D'], [92, 40, '#FFFFFF']]) face(122, 132, y - 3, y + 3, h - 3, h + 3, '+x', { n: 21, co: c });
+    box(120, 128, 140, 166, 40, 60, { n: 16, co: DARK }); face(120, 128, 147, 159, 44, 56, '+x', { n: 16, co: '#F2B33D' });
+    box(124, 170, 182, 212, 0, 50, { n: 17, co: '#E07B2A' }); face(124, 170, 182, 212, 38, 42, '+x', { n: 17, co: '#22323D' });
+    // starboard wall: AIS and the machinery alarm cabinet
+    box(822, 872, 70, 112, 0, 28, { co: CON }, '-h'); box(858, 872, 74, 108, 28, 56, { n: 10, co: DARK }); face(858, 872, 78, 104, 31, 53, '-x', { n: 10, co: '#123B2E' });
+    box(840, 876, 128, 200, 0, 66, { n: 14, co: DARK });
+    for (let i = 0; i < 20; i++) face(840, 876, 134 + 14 * (i % 4) + 2, 134 + 14 * (i % 4) + 10, 56 - 8 * Math.floor(i / 4) - 3, 56 - 8 * Math.floor(i / 4) + 2, '-x', { n: 14, co: i === 3 || i === 9 ? '#E0412A' : '#3FAF7A' });
+    // aft: fire and safety panel, phones, chart table with the satellite receivers, GMDSS station
+    box(140, 290, 290, 298, 18, 66, { n: 15, co: DARK }); face(146, 284, 290, 298, 24, 60, '-y', { n: 15, co: '#DCE3E6' });
+    for (const [x, h, c] of [[180, 44, '#E0412A'], [222, 40, '#3FAF7A'], [254, 48, '#3FAF7A']]) A([[x - 3, 289, h - 3], [x + 3, 289, h - 3], [x + 3, 289, h + 3], [x - 3, 289, h + 3]], { n: 15, co: c, nl: true, ref: [x, 300, h] });
+    box(300, 356, 292, 298, 28, 62, { n: 20, co: DARK }); for (const x of [308, 334]) box(x, x + 14, 286, 292, 36, 56, { n: 20, co: N });
+    box(380, 560, 236, 296, 0, 26, { n: 11, co: '#C8B48A' }); face(430, 550, 242, 290, 0, 26, '+h', { n: 11, co: '#EEF3F5' });
+    for (const y of [244, 266]) { box(386, 420, y, y + 18, 26, 30, { n: 8, co: DARK }); box(386, 420, y + 12, y + 18, 30, 44, { n: 8, co: DARK }); face(389, 417, y + 12, y + 18, 32, 42, '-y', { n: 8, co: SCR }); }
+    box(640, 800, 236, 296, 0, 26, { n: 19, co: DARK });
+    for (const x of [648, 688, 728]) { box(x, x + 34, 280, 296, 26, 58, { n: 19, co: CON }); face(x + 3, x + 31, 280, 296, 30, 54, '-y', { n: 19, co: SCR }); }
+    box(768, 792, 268, 292, 26, 40, { n: 19, co: '#EEF3F5' });
+    // wing consoles
+    for (const x0 of [26, 914]) { box(x0, x0 + 60, 56, 96, 0, 30, { n: 12, co: CON }); for (const dx of [16, 34]) box(x0 + dx, x0 + dx + 4, 70, 74, 30, 42, { n: 12, co: N }); }
+
+    const ANCH = { 1: [642, 67, 60], 2: [262, 67, 60], 3: [452, 67, 60], 4: [500, 150, 54], 5: [497, 91, 36], 6: [537, 92, 50], 7: [500, 210, RH + 34],
+      8: [403, 262, 46], 9: [766, 67, 60], 10: [865, 91, 58], 11: [490, 266, 27], 12: [56, 76, 44], 13: [574, 73, 58], 14: [858, 164, 68], 15: [215, 289, 64],
+      16: [121, 153, 62], 17: [147, 197, 52], 18: [385, 90, 46], 19: [705, 288, 60], 20: [328, 291, 64], 21: [127, 95, 62], 22: [840, fy(50), 50] };
+    const anch = {}; for (const k in ANCH) anch[k] = [W(...ANCH[k]), EXB[k] || [0, 0, 0]];
+    const TAG = {}, open = {}, low = {};
+    for (const q of polys) { if (q.cap) continue; if (!q.tag) open[q.n0] = 1; else low[q.n0] = Math.min(low[q.n0] || 99, q.tag); }
+    for (const k in low) if (!open[k]) TAG[k] = low[k];
+    return { polys, anch, tag: TAG, maxPeel: 2, home: { yaw: 2.65, pitch: 0.4 }, T: [0, 30, 0], D: 2600, fw: 1020, fh: 560, sp: 0.15,
+      narrow: { yaw: 2.05, pitch: 0.7, fw: 720, fh: 760 } };
+  }
+
   // ---------------- drawing: WebGL with a depth buffer, numbers and the part name on a 2D canvas above it
-  const MODELS = { hull, bulk }, BUILT = {};
+  const MODELS = { hull, bulk, bridgeplan: bridge }, BUILT = {};
   const model = (id) => BUILT[id] || (BUILT[id] = MODELS[id]());
   const V = { yaw: -0.72, pitch: 0.4, zoom: 1, part: 0, hover: 0, numbers: true, peel: 0, spread: 0, spreadTo: 0, cv: null, ui: null, gl: null, M: null, dirty: false, dots: [], cw: 1000, ch: 560, name: String, pick: () => {} };
   const hidden = (n) => V.M.tag[n] && V.M.tag[n] <= V.peel;
@@ -451,7 +561,7 @@ const H3D = (() => {
     const C = cam(cv.width, cv.height), o = (V.at || M.T).map((v, i) => v + C.inv([0, 0, M.D])[i]), d = C.inv([(px - C.ox) / C.F, -(py - C.oy) / C.F, -1]);
     let best = null, bt = Infinity;
     for (const q of M.polys) {
-      if (q.tag && q.tag <= V.peel) continue;
+      if (q.cap || (q.tag && q.tag <= V.peel)) continue;
       const den = dot(q.n, d); if (Math.abs(den) < 1e-9) continue;
       const sh = q.ex.map((v) => v * V.spread), t = dot(q.n, sub([q.c[0] + sh[0], q.c[1] + sh[1], q.c[2] + sh[2]], o)) / den; if (t <= 0 || t >= bt) continue;
       const P = [o[0] + d[0] * t, o[1] + d[1] * t, o[2] + d[2] * t], ax = q.n.map(Math.abs), drop = ax[0] > ax[1] ? (ax[0] > ax[2] ? 0 : 2) : (ax[1] > ax[2] ? 1 : 2);
