@@ -205,7 +205,7 @@ The 3D models use plain WebGL in about 900 lines, with no library. `hull3d.py` i
 ## 6. Plan for an aircraft version
 
 ### 6.1 Reuse as is
-- `dc-runtime.js`, the build and its offline / SEO / sitemap output (change `SITE`, `LOCALE`, the titles and the cache prefix `sk-`).
+- `dc-runtime.js`, the build and its offline / SEO / sitemap output (change `SITE`, `LOCALE`, the titles and the cache prefix `sk-`; the prefix must differ, see the pitfalls).
 - The whole i18n folder.
 - The 3D renderer core (`builder`, camera, picking, peel, spread, the phone view).
 - The balloon checks, the generator pattern with markers, the quiz and glossary logic, and hash routing.
@@ -273,6 +273,7 @@ Before each commit:
 | A phone view picked while the canvas was still wide | The narrow view is chosen when the model opens. After resizing, press Reset view. |
 | Balloons crowded on busy drawings | `check()` in every generator, and `nudge.js` to suggest moves; use leader lines in top views. |
 | Re-running old drawing scripts overwrote hand fixes | Mark such scripts as stale in the README, and keep hand fixes in JSON (`viewfix.json`, `topfix.json`) that the scripts apply. |
+| Two sites on the same GitHub Pages origin (`ehcrea.github.io`) share browser cache storage, and the service worker deletes every cache with its prefix except its own | Give each site its own cache prefix: `sk-` for ships, `ak-` for aircraft (in `build.py`'s service worker). Otherwise one site wipes the other's offline copy. |
 | The scratch translation helper lived outside the repository | Now `tools/i18n/add.py` and `missing.py`. |
 | The README drifted (it still says 39 vessels and 8 lessons) | Regenerate the counts in the README from the data in `build.py`, or check them before each release. |
 
