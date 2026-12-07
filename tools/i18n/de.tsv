@@ -2529,64 +2529,21 @@ n0q0f5	Tiefgang innerhalb der Sommerfreibordmarke
 fh1l5v	Quellen und Vorschriften
 dxrzj	Die wichtigsten Vorschriften und Bücher hinter dieser Seite. Der Leitfaden vereinfacht sie: Für Studium oder Beruf lesen Sie die Quelle selbst.
 19qc1fk	Die Deckskante taucht bei etwa {d}° ein. Danach wird die Wasserlinienfläche schmaler, sodass GZ langsamer wächst und später abnimmt.
-itfrwp	Ein Massengutfrachter hat ein Leerschiffsgewicht von 9.000 t mit dem Schwerpunkt 10,5 m über Kiel. Er lädt 40.000 t Eisenerz mit dem Schwerpunkt bei 5,0 m und 3.000 t Ballast im Doppelboden bei 0,9 m. Berechnen Sie sein KG.
 vyhf6l	Bilden Sie Momente um den Kiel: jedes Gewicht mal seiner Höhe über Kiel.
-1ikueln	Leerschiff: 9.000 × 10,5 = 94.500 t·m. Erz: 40.000 × 5,0 = 200.000 t·m. Ballast: 3.000 × 0,9 = 2.700 t·m.
-svuckp	Gesamtgewicht: 9.000 + 40.000 + 3.000 = 52.000 t. Gesamtmoment: 94.500 + 200.000 + 2.700 = 297.200 t·m.
-1o8bhny	KG = Gesamtmoment ÷ Gesamtgewicht = 297.200 ÷ 52.000 = 5,72 m.
-vcc9xy	Ein Schiff mit 30.000 t Verdrängung hat KM 10,60 m und KG 8,20 m. Ein Ballasttank ist teilgefüllt, mit einem Moment der freien Oberfläche von 2.400 t·m. Berechnen Sie sein GM, korrigiert für freie Oberflächen.
-1wosm09	Die Korrektur für freie Oberflächen ist das Moment geteilt durch die Verdrängung: 2.400 ÷ 30.000 = 0,08 m.
-wh76ab	Sie wirkt wie ein Anheben von G: das korrigierte KG ist 8,20 + 0,08 = 8,28 m.
-r2j5uj	GM = KM − korrigiertes KG = 10,60 − 8,28 = 2,32 m.
-13glajj	Ein Schiff mit einem GM von 1,20 m krängt durch eine Bö um 10°. Berechnen Sie mit der Regel für kleine Winkel seinen aufrichtenden Hebel GZ.
 jgwyn7	Bei kleinen Winkeln, bis etwa 10° bis 15°, bleibt das Metazentrum M an seinem Ort, und GZ = GM × sin θ.
-1ks6fze	sin 10° = 0,1736.
-1lb3dr1	GZ = 1,20 × 0,1736 = 0,21 m.
-ptt8wu	Ein Schiff schwimmt an seiner Sommerfreibordmarke mit einer Verdrängung von 40.000 t. Sein TPC, die Tonnen, die es um einen Zentimeter absenken, ist 50. Berechnen Sie seinen Frischwasserzuschlag (FWA).
 r96e19	Der Frischwasserzuschlag gibt an, wie viel tiefer das Schiff in Süßwasser liegt als in Seewasser: FWA (mm) = Δ ÷ (4 × TPC).
-5eqqsb	FWA = 40.000 ÷ (4 × 50) = 40.000 ÷ 200 = 200 mm.
-1ghd1ev	In Süßwasser darf es also laden, bis die Sommermarke 200 mm unter Wasser liegt: das ist die F-Marke.
-1p8begt	Dasselbe Schiff mit einem FWA von 200 mm lädt in einem Hafenbecken, dessen Wasser eine Dichte von 1,010 t/m³ hat. Wie weit darf die Sommermarke am Ende der Beladung unter Wasser liegen?
 19mkyfi	Seewasser hat 1,025 t/m³ und Süßwasser 1,000 t/m³: ein Unterschied von 0,025.
-51v1aw	Der Hafenwasserzuschlag ist der Teil des FWA, der zu diesem Becken passt: DWA = FWA × (1,025 − 1,010) ÷ 0,025.
-lpprcz	DWA = 200 × 0,015 ÷ 0,025 = 120 mm.
-v9mgu0	Auf See hebt es sich um 120 mm, zurück auf seine Sommermarke.
-137ci4x	Die Tiefgangsmarken zeigen 7,80 m am Bug und 8,60 m am Heck. Berechnen Sie den mittleren Tiefgang.
-10tk7qk	Der Mittelwert der Tiefgänge vorn und achtern: (7,80 + 8,60) ÷ 2 = 8,20 m.
-enqlyc	Der Unterschied, 8,60 − 7,80 = 0,80 m, ist der Trimm. Das Heck liegt tiefer, also ist das Schiff achterlastig.
 ffjtzv	Für genaue Arbeit korrigieren die Offiziere auch die Rumpfbiegung (Aufbiegung oder Durchbiegung) mit den Marken mittschiffs.
-1qvhgek	Ein Schiff mit einem TPC von 30 t/cm lädt weitere 1.500 t. Um wie viele Zentimeter liegt es tiefer?
 wylnvt	TPC ist das Gewicht, das das Schiff bei seinem jetzigen Tiefgang um einen Zentimeter absenkt.
-f7nrxr	Einsinken = Gewicht ÷ TPC = 1.500 ÷ 30 = 50 cm.
-1rq0o25	Es liegt 50 cm oder 0,50 m tiefer. Das gilt für kleine Änderungen, bei denen die Bordwände fast senkrecht sind.
-1wsayqq	Ein Massengutfrachter liegt auf einem mittleren Tiefgang von 11,80 m. Sein Sommertiefgang ist 12,20 m und sein TPC 60 t/cm. Wie viel Ladung darf er noch laden?
-1943eji	Es darf noch 12,20 − 11,80 = 0,40 m = 40 cm einsinken.
-gk7402	Jeder Zentimeter sind 60 t: 40 × 60 = 2.400 t.
 1tjjzrh	Bevor sie diese laden, prüfen die Offiziere neben dem Tiefgang auch Trimm und Spannungen am Ladungsrechner.
-1h5xr3y	In der Aufbiegung trägt der Schiffsträger ein Biegemoment von 6.000 MN·m. Das Widerstandsmoment des Rumpfes am Deck ist 40 m³. Berechnen Sie die Biegespannung im Deck.
 ru997o	Ein Schiff biegt sich wie ein Balken: Spannung = Biegemoment ÷ Widerstandsmoment, σ = M ÷ Z.
-chsw42	σ = 6.000 MN·m ÷ 40 m³ = 150 MN/m², also 150 MPa.
 1udd0x6	In der Aufbiegung wird das Deck auseinandergezogen, also ist dies eine Zugspannung.
-1p88w4h	Die Vorschriften erlauben im Deck eine Biegespannung von 175 MPa. Welches Biegemoment darf der Rumpf bei einem Widerstandsmoment von 40 m³ tragen?
 1l69k7y	Stellen Sie σ = M ÷ Z um: M = σ × Z.
-6i8s9z	M = 175 MN/m² × 40 m³ = 7.000 MN·m.
 158lstw	Der Ladungsrechner hält das Glattwasser-Biegemoment unter dem zulässigen Wert und lässt so Reserve für den Seegang.
-13eip72	Ein Container steht auf Stellplatz 220486. In welcher Reihe steht er?
-1kqj9ge	Teilen Sie die Nummer in drei Paare: Bay 22, Reihe 04, Lage 86.
-12z2hif	Reihe 04: eine gerade Zahl, also an Backbord, die zweite Reihe von der Mittschiffslinie aus.
-j3g7ub	Lage 86 steht an Deck, die dritte Lage nach oben (82, 84, 86).
-1va9vfu	Ein Stapel auf einem Lukendeckel darf höchstens 120 t wiegen. Der Planer hat Container von 30, 28, 26, 22 und 20 t hineingestellt. Um wie viele Tonnen liegt der Stapel über der Grenze?
-yjk2fz	Addieren Sie den Stapel: 30 + 28 + 26 + 22 + 20 = 126 t.
-jydqrs	Über der Grenze: 126 − 120 = 6 t.
 jxw0zs	Tauschen Sie eine schwere Box gegen eine leichtere. Schwere Boxen gehören außerdem nach unten in den Stapel, für die Stabilität und die Laschung.
-1sulfia	Ein Tanker befördert 80.000 m³ Rohöl. Er hat drei Ladungspumpen, die je 3.000 m³ pro Stunde fördern. Wie viele Stunden dauert das Löschen?
-sms9ai	Zusammen fördern die Pumpen 3 × 3.000 = 9.000 m³ pro Stunde.
-c8d6f0	Zeit = 80.000 ÷ 9.000 = 8,9 Stunden.
 1jlz7cb	In der Praxis dauert es länger: Die Pumpen laufen am Anfang und beim Lenzen des letzten Öls aus jedem Tank langsamer.
 1trsxg7	h
-rf3hc4	Ein Tank enthält 30.000 m³ Öl mit einer Dichte von 0,85 t/m³. Wie groß ist die Masse des Öls?
 eoyyh9	Masse = Volumen × Dichte.
-2ss802	Masse = 30.000 × 0,85 = 25.500 t.
 1u14vud	Öl dehnt sich bei Erwärmung aus, daher wird eine echte Ladung mit einer Korrektur auf das Volumen bei 15 °C gemessen.
 jrhtko	Richtig: {a}.
 zj68st	Noch nicht. Prüfen Sie Ihre Schritte, oder öffnen Sie den Lösungsweg.
@@ -2597,5 +2554,51 @@ zj68st	Noch nicht. Prüfen Sie Ihre Schritte, oder öffnen Sie den Lösungsweg.
 ay8dss	Lösungsweg zeigen
 yk46mk	Antwort: {a}
 120f4v4	Rechenbeispiele
-1ales88	Prüfungsfragen zu dieser Lektion. Rechnen Sie jede zuerst auf Papier und prüfen Sie dann Ihre Antwort. Der Lösungsweg zeigt jeden Schritt.
 oqqg2v	Prüfen
+j1uye0	Ein Massengutfrachter hat ein Leerschiffsgewicht von {L} t mit dem Schwerpunkt {kL} m über Kiel. Er lädt {C} t Eisenerz mit dem Schwerpunkt bei {kC} m und {B} t Ballast im Doppelboden bei {kB} m. Berechnen Sie sein KG.
+3ujiwv	Leerschiff: {L} × {kL} = {mL} t·m. Erz: {C} × {kC} = {mC} t·m. Ballast: {B} × {kB} = {mB} t·m.
+7ogkdu	Gesamtgewicht: {L} + {C} + {B} = {W} t. Gesamtmoment: {mL} + {mC} + {mB} = {M} t·m.
+1219anp	KG = Gesamtmoment ÷ Gesamtgewicht = {M} ÷ {W} = {KG} m.
+sc3k1m	Ein Schiff mit {D} t Verdrängung hat KM {KM} m und KG {KG} m. Ein Ballasttank ist teilgefüllt, mit einem Moment der freien Oberfläche von {F} t·m. Berechnen Sie sein GM, korrigiert für freie Oberflächen.
+nz0e94	Die Korrektur für freie Oberflächen ist das Moment geteilt durch die Verdrängung: {F} ÷ {D} = {fsc} m.
+11t8twl	Sie wirkt wie ein Anheben von G: das korrigierte KG ist {KG} + {fsc} = {KGf} m.
+9i8in3	GM = KM − korrigiertes KG = {KM} − {KGf} = {GM} m.
+nj9bmr	Ein Schiff mit einem GM von {GM} m krängt durch eine Bö um {d}°. Berechnen Sie mit der Regel für kleine Winkel seinen aufrichtenden Hebel GZ.
+n3sql5	sin {d}° = {sn}.
+1h723le	GZ = {GM} × {sn} = {GZ} m.
+jhs9ax	Ein Schiff schwimmt an seiner Sommerfreibordmarke mit einer Verdrängung von {D} t. Sein TPC, die Tonnen, die es um einen Zentimeter absenken, ist {T}. Berechnen Sie seinen Frischwasserzuschlag (FWA).
+equonu	FWA = {D} ÷ (4 × {T}) = {D} ÷ {T4} = {FWA} mm.
+rl163l	In Süßwasser darf es also laden, bis die Sommermarke {FWA} mm unter Wasser liegt: das ist die F-Marke.
+1n67uqq	Ein Schiff mit einem FWA von {FWA} mm lädt in einem Hafenbecken, dessen Wasser eine Dichte von {rho} t/m³ hat. Wie weit darf die Sommermarke am Ende der Beladung unter Wasser liegen?
+1my9vkr	Der Hafenwasserzuschlag ist der Teil des FWA, der zu diesem Becken passt: DWA = FWA × (1,025 − {rho}) ÷ 0,025.
+yig0ot	DWA = {FWA} × {diff} ÷ 0,025 = {DWA} mm.
+1w4ia5l	Auf See hebt es sich um {DWA} mm, zurück auf seine Sommermarke.
+117p0or	Die Tiefgangsmarken zeigen {F} m am Bug und {A} m am Heck. Berechnen Sie den mittleren Tiefgang.
+1r690t5	Der Mittelwert der Tiefgänge vorn und achtern: ({F} + {A}) ÷ 2 = {m} m.
+lmdhbq	Der Unterschied, {A} − {F} = {tr} m, ist der Trimm. Das Heck liegt tiefer, also ist das Schiff achterlastig.
+phb0og	Ein Schiff mit einem TPC von {T} t/cm lädt weitere {W} t. Um wie viele Zentimeter liegt es tiefer?
+feap2j	Einsinken = Gewicht ÷ TPC = {W} ÷ {T} = {s} cm.
+rht3x2	Es liegt {s} cm oder {sm} m tiefer. Das gilt für kleine Änderungen, bei denen die Bordwände fast senkrecht sind.
+1y0zdzq	Ein Massengutfrachter liegt auf einem mittleren Tiefgang von {t} m. Sein Sommertiefgang ist {S} m und sein TPC {T} t/cm. Wie viel Ladung darf er noch laden?
+mrdkln	Es darf noch {S} − {t} = {dm} m = {cm} cm einsinken.
+1et6vt9	Jeder Zentimeter sind {T} t: {cm} × {T} = {W} t.
+nfx85n	In der Aufbiegung trägt der Schiffsträger ein Biegemoment von {M} MN·m. Das Widerstandsmoment des Rumpfes am Deck ist {Z} m³. Berechnen Sie die Biegespannung im Deck.
+12lgb0b	σ = {M} MN·m ÷ {Z} m³ = {s} MN/m², also {s} MPa.
+dv883p	Die Vorschriften erlauben im Deck eine Biegespannung von {s} MPa. Welches Biegemoment darf der Rumpf bei einem Widerstandsmoment von {Z} m³ tragen?
+1nwz36z	M = {s} MN/m² × {Z} m³ = {M} MN·m.
+y9ztsk	Ein Container steht auf Stellplatz {slot}. In welcher Reihe steht er?
+1x727sm	Teilen Sie die Nummer in drei Paare: Bay {b}, Reihe {r}, Lage {t}.
+1vipi8h	Reihe {r}: eine ungerade Zahl, also an Steuerbord der Mittschiffslinie.
+10xt0kj	Reihe {r}: eine gerade Zahl, also an Backbord der Mittschiffslinie.
+17wncux	Lage {t} steht an Deck: die Decklagen zählen 82, 84, 86 und aufwärts.
+1nouvns	Lage {t} steht im Laderaum: die Laderaumlagen zählen 02, 04, 06 und aufwärts.
+xjpvr3	Ein Stapel auf einem Lukendeckel darf höchstens {L} t wiegen. Der Planer hat Container von {a}, {b}, {c}, {d} und {e} t hineingestellt. Um wie viele Tonnen liegt der Stapel über der Grenze?
+16oxkz9	Addieren Sie den Stapel: {a} + {b} + {c} + {d} + {e} = {S} t.
+1h7cg3y	Über der Grenze: {S} − {L} = {o} t.
+1cqerqs	Ein Tanker befördert {V} m³ Rohöl. Er hat {n} Ladungspumpen, die je {q} m³ pro Stunde fördern. Wie viele Stunden dauert das Löschen?
+15dj65h	Zusammen fördern die Pumpen {n} × {q} = {Q} m³ pro Stunde.
+1sqqls3	Zeit = {V} ÷ {Q} = {h} Stunden.
+1hb22gq	Ein Tank enthält {V} m³ Öl mit einer Dichte von {r} t/m³. Wie groß ist die Masse des Öls?
+1sx7xqv	Masse = {V} × {r} = {m} t.
+14zo1qx	Prüfungsfragen zu dieser Lektion. Rechnen Sie jede zuerst auf Papier und prüfen Sie dann Ihre Antwort. Der Lösungsweg zeigt jeden Schritt. Neue Zahlen stellt dieselbe Frage mit anderen Werten.
+1hfi8eb	Neue Zahlen

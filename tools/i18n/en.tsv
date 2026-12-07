@@ -497,64 +497,66 @@ cl8h0r	SOLAS, Chapter V, Regulation 23
 mslh1n	Pilot transfer arrangements: pilot ladders and how they are rigged.
 1njkd1s	IMO Resolution MSC.215(82), PSPC
 1syd7sv	Performance standard for protective coatings in ballast tanks.
-itfrwp	A bulk carrier has a light ship of 9,000 t with its centre of gravity 10.5 m above the keel. She loads 40,000 t of iron ore with its centre of gravity at 5.0 m, and 3,000 t of ballast in the double bottom at 0.9 m. Find her KG.
+j1uye0	A bulk carrier has a light ship of {L} t with its centre of gravity {kL} m above the keel. She loads {C} t of iron ore with its centre of gravity at {kC} m, and {B} t of ballast in the double bottom at {kB} m. Find her KG.
 vyhf6l	Take moments about the keel: each weight times its height above the keel.
-1ikueln	Light ship: 9,000 × 10.5 = 94,500 t·m. Ore: 40,000 × 5.0 = 200,000 t·m. Ballast: 3,000 × 0.9 = 2,700 t·m.
-svuckp	Total weight: 9,000 + 40,000 + 3,000 = 52,000 t. Total moment: 94,500 + 200,000 + 2,700 = 297,200 t·m.
-1o8bhny	KG = total moment ÷ total weight = 297,200 ÷ 52,000 = 5.72 m.
-vcc9xy	A ship of 30,000 t displacement has KM 10.60 m and KG 8.20 m. One ballast tank is part full, with a free surface moment of 2,400 t·m. Find her GM, corrected for free surface.
-1wosm09	The free surface correction is the free surface moment divided by the displacement: 2,400 ÷ 30,000 = 0.08 m.
-wh76ab	It acts as a rise of G: the fluid KG is 8.20 + 0.08 = 8.28 m.
-r2j5uj	GM = KM − fluid KG = 10.60 − 8.28 = 2.32 m.
-13glajj	A ship with a GM of 1.20 m is heeled 10° by a gust of wind. Using the small-angle rule, find her righting lever GZ.
+3ujiwv	Light ship: {L} × {kL} = {mL} t·m. Ore: {C} × {kC} = {mC} t·m. Ballast: {B} × {kB} = {mB} t·m.
+7ogkdu	Total weight: {L} + {C} + {B} = {W} t. Total moment: {mL} + {mC} + {mB} = {M} t·m.
+1219anp	KG = total moment ÷ total weight = {M} ÷ {W} = {KG} m.
+sc3k1m	A ship of {D} t displacement has KM {KM} m and KG {KG} m. One ballast tank is part full, with a free surface moment of {F} t·m. Find her GM, corrected for free surface.
+nz0e94	The free surface correction is the free surface moment divided by the displacement: {F} ÷ {D} = {fsc} m.
+11t8twl	It acts as a rise of G: the fluid KG is {KG} + {fsc} = {KGf} m.
+9i8in3	GM = KM − fluid KG = {KM} − {KGf} = {GM} m.
+nj9bmr	A ship with a GM of {GM} m is heeled {d}° by a gust of wind. Using the small-angle rule, find her righting lever GZ.
 jgwyn7	At small angles, up to about 10° to 15°, the metacentre M stays put, and GZ = GM × sin θ.
-1ks6fze	sin 10° = 0.1736.
-1lb3dr1	GZ = 1.20 × 0.1736 = 0.21 m.
-ptt8wu	A ship floats at her summer load line with a displacement of 40,000 t. Her TPC, the tonnes needed to sink her one centimetre, is 50. Find her fresh water allowance (FWA).
+n3sql5	sin {d}° = {sn}.
+1h723le	GZ = {GM} × {sn} = {GZ} m.
+jhs9ax	A ship floats at her summer load line with a displacement of {D} t. Her TPC, the tonnes needed to sink her one centimetre, is {T}. Find her fresh water allowance (FWA).
 r96e19	The fresh water allowance is how much deeper the ship floats in fresh water than in sea water: FWA (mm) = Δ ÷ (4 × TPC).
-5eqqsb	FWA = 40,000 ÷ (4 × 50) = 40,000 ÷ 200 = 200 mm.
-1ghd1ev	So in fresh water she may load until the summer mark is 200 mm under water: that is the F mark.
-1p8begt	The same ship, with an FWA of 200 mm, loads in a dock where the water has a density of 1.010 t/m³. How far may the summer mark be under water when she finishes loading?
+equonu	FWA = {D} ÷ (4 × {T}) = {D} ÷ {T4} = {FWA} mm.
+rl163l	So in fresh water she may load until the summer mark is {FWA} mm under water: that is the F mark.
+1n67uqq	A ship with an FWA of {FWA} mm loads in a dock where the water has a density of {rho} t/m³. How far may the summer mark be under water when she finishes loading?
 19mkyfi	Sea water is 1.025 t/m³ and fresh water 1.000 t/m³: a difference of 0.025.
-51v1aw	The dock water allowance is the part of the FWA that matches this dock: DWA = FWA × (1.025 − 1.010) ÷ 0.025.
-lpprcz	DWA = 200 × 0.015 ÷ 0.025 = 120 mm.
-v9mgu0	At sea she will rise 120 mm, back to her summer mark.
-137ci4x	The draught marks read 7.80 m at the bow and 8.60 m at the stern. Find the mean draught.
-10tk7qk	The mean of the forward and aft draughts: (7.80 + 8.60) ÷ 2 = 8.20 m.
-enqlyc	The difference, 8.60 − 7.80 = 0.80 m, is the trim. The stern is deeper, so she trims by the stern.
+1my9vkr	The dock water allowance is the part of the FWA that matches this dock: DWA = FWA × (1.025 − {rho}) ÷ 0.025.
+yig0ot	DWA = {FWA} × {diff} ÷ 0.025 = {DWA} mm.
+1w4ia5l	At sea she will rise {DWA} mm, back to her summer mark.
+117p0or	The draught marks read {F} m at the bow and {A} m at the stern. Find the mean draught.
+1r690t5	The mean of the forward and aft draughts: ({F} + {A}) ÷ 2 = {m} m.
+lmdhbq	The difference, {A} − {F} = {tr} m, is the trim. The stern is deeper, so she trims by the stern.
 ffjtzv	For exact work the officers also correct for the hull bending (hogging or sagging), using the midship marks.
-1qvhgek	A ship with a TPC of 30 t/cm loads another 1,500 t. How many centimetres deeper does she float?
+phb0og	A ship with a TPC of {T} t/cm loads another {W} t. How many centimetres deeper does she float?
 wylnvt	TPC is the weight that sinks the ship one centimetre, at her present draught.
-f7nrxr	Sinkage = weight ÷ TPC = 1,500 ÷ 30 = 50 cm.
-1rq0o25	She floats 50 cm, or 0.50 m, deeper. This works for small changes, where the sides are nearly straight.
-1wsayqq	A bulk carrier floats at a mean draught of 11.80 m. Her summer draught is 12.20 m and her TPC is 60 t/cm. How much more cargo may she load?
-1943eji	She may sink 12.20 − 11.80 = 0.40 m = 40 cm more.
-gk7402	Each centimetre takes 60 t: 40 × 60 = 2,400 t.
+feap2j	Sinkage = weight ÷ TPC = {W} ÷ {T} = {s} cm.
+rht3x2	She floats {s} cm, or {sm} m, deeper. This works for small changes, where the sides are nearly straight.
+1y0zdzq	A bulk carrier floats at a mean draught of {t} m. Her summer draught is {S} m and her TPC is {T} t/cm. How much more cargo may she load?
+mrdkln	She may sink {S} − {t} = {dm} m = {cm} cm more.
+1et6vt9	Each centimetre takes {T} t: {cm} × {T} = {W} t.
 1tjjzrh	Before loading it, the officers check the trim and the stresses on the loading computer, as well as the draught.
-1h5xr3y	In a hogging condition the hull girder carries a bending moment of 6,000 MN·m. The section modulus of the hull at the deck is 40 m³. Find the bending stress in the deck.
+nfx85n	In a hogging condition the hull girder carries a bending moment of {M} MN·m. The section modulus of the hull at the deck is {Z} m³. Find the bending stress in the deck.
 ru997o	A ship bends like a beam: stress = bending moment ÷ section modulus, σ = M ÷ Z.
-chsw42	σ = 6,000 MN·m ÷ 40 m³ = 150 MN/m², which is 150 MPa.
+12lgb0b	σ = {M} MN·m ÷ {Z} m³ = {s} MN/m², which is {s} MPa.
 1udd0x6	In hogging the deck is pulled apart, so this is a tensile stress.
-1p88w4h	The rules allow a bending stress of 175 MPa in the deck. With a section modulus of 40 m³, what bending moment may the hull carry?
+dv883p	The rules allow a bending stress of {s} MPa in the deck. With a section modulus of {Z} m³, what bending moment may the hull carry?
 1l69k7y	Turn σ = M ÷ Z round: M = σ × Z.
-6i8s9z	M = 175 MN/m² × 40 m³ = 7,000 MN·m.
+1nwz36z	M = {s} MN/m² × {Z} m³ = {M} MN·m.
 158lstw	The loading computer keeps the still water bending moment below the allowed value, leaving room for the waves.
-13eip72	A container is stowed in slot 220486. Which row is it in?
-1kqj9ge	Split the number into three pairs: bay 22, row 04, tier 86.
-12z2hif	Row 04: an even number, so it is on the port side, the second row out from the centre line.
-j3g7ub	Tier 86 is on deck, the third tier up (82, 84, 86).
-1va9vfu	A stack on a hatch cover may weigh at most 120 t. The planner has put containers of 30, 28, 26, 22 and 20 t in it. By how many tonnes is the stack over its limit?
-yjk2fz	Add up the stack: 30 + 28 + 26 + 22 + 20 = 126 t.
-jydqrs	Over the limit: 126 − 120 = 6 t.
+y9ztsk	A container is stowed in slot {slot}. Which row is it in?
+1x727sm	Split the number into three pairs: bay {b}, row {r}, tier {t}.
+1vipi8h	Row {r}: an odd number, so it is on the starboard side of the centre line.
+10xt0kj	Row {r}: an even number, so it is on the port side of the centre line.
+17wncux	Tier {t} is on deck: the deck tiers count 82, 84, 86 and up.
+1nouvns	Tier {t} is in the hold: the hold tiers count 02, 04, 06 and up.
+xjpvr3	A stack on a hatch cover may weigh at most {L} t. The planner has put containers of {a}, {b}, {c}, {d} and {e} t in it. By how many tonnes is the stack over its limit?
+16oxkz9	Add up the stack: {a} + {b} + {c} + {d} + {e} = {S} t.
+1h7cg3y	Over the limit: {S} − {L} = {o} t.
 jxw0zs	Swap a heavy box for a lighter one. Heavy boxes also belong low in the stack, for stability and for the lashings.
-1sulfia	A tanker carries 80,000 m³ of crude oil. She has three cargo pumps, each pumping 3,000 m³ an hour. How long does it take to discharge her, in hours?
-sms9ai	Together the pumps move 3 × 3,000 = 9,000 m³ an hour.
-c8d6f0	Time = 80,000 ÷ 9,000 = 8.9 hours.
+1cqerqs	A tanker carries {V} m³ of crude oil. She has {n} cargo pumps, each pumping {q} m³ an hour. How long does it take to discharge her, in hours?
+15dj65h	Together the pumps move {n} × {q} = {Q} m³ an hour.
+1sqqls3	Time = {V} ÷ {Q} = {h} hours.
 1jlz7cb	In practice it takes longer: the pumps slow down at the start and when draining the last oil from each tank.
 1trsxg7	h
-rf3hc4	A tank holds 30,000 m³ of oil with a density of 0.85 t/m³. What is the mass of the oil?
+1hb22gq	A tank holds {V} m³ of oil with a density of {r} t/m³. What is the mass of the oil?
 eoyyh9	Mass = volume × density.
-2ss802	Mass = 30,000 × 0.85 = 25,500 t.
+1sx7xqv	Mass = {V} × {r} = {m} t.
 1u14vud	Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.
 jrhtko	Right: {a}.
 zj68st	Not yet. Check your steps, or open the worked solution.
@@ -565,8 +567,9 @@ zj68st	Not yet. Check your steps, or open the worked solution.
 ay8dss	Show the worked solution
 yk46mk	Answer: {a}
 120f4v4	Worked examples
-1ales88	Exam-style questions on this lesson. Work each one out on paper first, then check your answer. The worked solution shows every step.
+14zo1qx	Exam-style questions on this lesson. Work each one out on paper first, then check your answer. The worked solution shows every step. New numbers gives you the same question again with different values.
 oqqg2v	Check
+1hfi8eb	New numbers
 1s7afxq	Area under the GZ curve up to 30°
 19j0tn3	Area under the GZ curve up to 40°
 1ycmkhw	Area between 30° and 40°
