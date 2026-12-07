@@ -2602,3 +2602,42 @@ xjpvr3	Bir ambar kapağı üzerindeki bir yığın en fazla {L} t olabilir. Plan
 1sx7xqv	Kütle = {V} × {r} = {m} t.
 14zo1qx	Bu dersle ilgili sınav tarzı sorular. Her birini önce kâğıt üzerinde çözün, sonra cevabınızı kontrol edin. Çözüm her adımı gösterir. Yeni sayılar, aynı soruyu farklı değerlerle yeniden verir.
 1hfi8eb	Yeni sayılar
+4he95p	Gemi boyunca ağırlık ve kaldırma kuvveti (t/m)
+9gjvql	Kesme kuvveti (MN)
+xlupbs	Eğilme momenti (MN·m)
+b18qbn	izin verilen
+zw88s3	Kıçtan başa gemi boyunca ağırlık ve kaldırma kuvveti, kesme kuvveti ve eğilme momenti grafikleri
+1tciif2	eşit draft
+1k52eft	kıça trimli
+2bdgvf	başa trimli
+o8yln9	En büyük kesme kuvveti
+8blc9y	{v} MN (izin verilen değerin yüzde {p} kadarı)
+14uxogb	En büyük eğilme momenti, kamburlaşma
+1v3tmg0	En büyük eğilme momenti, sarkma
+1uma6m2	{v} MN·m (izin verilen değerin yüzde {p} kadarı)
+ei4fk	Tekne kamburlaşıyor: uçlar kaldırma kuvvetlerinden fazla ağırlık taşıyor ve sarkıyor, bu yüzden güverte çekiliyor, dip sıkışıyor.
+1yrbqfl	Tekne sarkıyor: orta kısım kaldırma kuvvetinden fazla ağırlık taşıyor ve çöküyor, bu yüzden güverte sıkışıyor, dip çekiliyor.
+1ujb0jk	Kesme kuvveti, geminin ağır bir kısmıyla hafif bir kısmı arasındaki perdede, yükün aniden değiştiği yerde en büyük değerine ulaşır. Yükü daha eşit dağıtın.
+rc4ndo	Geminin bir ucu sudan çıkardı: bu basit model orada artık doğru değildir.
+1dzz6qu	Baş draft sadece {t} m: karşıdan gelen denizde baş dalgalara çarpar (slamming). Başa daha fazla balast alın.
+10sil0l	Kıç draft sadece {t} m: pervane tamamen su altında olmayabilir.
+1pdr9kb	Büyük bir trim gemiyi idare etmeyi zorlaştırır ve bir draft markasını limanın sınırının dışına çıkarabilir. Ağırlığı yüksekteki uca doğru kaydırın.
+2su2y0	{n}. ambar
+defh5y	Baş pik tankı
+1m13zxj	Kıç pik tankı
+bzcap6	Tüm ambarlar eşit
+1ewf946	Ambarlar dönüşümlü, ağır cevher
+1kqmc8v	Ağır hava balastı, 4. ambar su dolu
+1udr822	Yük yalnızca ortadaki ambarlarda
+5qe140	Yük yalnızca uçtaki ambarlarda
+1g7itd9	Deneyin: tekne kirişini eğin
+2s2p82	Yedi ambara yük, balast tanklarına su koyun ve ağırlık ile kaldırma kuvvetinin gemi boyunca nasıl dağıldığını izleyin. Uyuşmadıkları yerde tekne kesilmeye ve eğilmeye zorlanır. Laboratuvar, yükleme bilgisayarının sefer öncesi yaptığı gibi en büyük kesme kuvveti ve eğilme momentini izin verilen değerlerle karşılaştırır.
+1il3a23	Gemi 180 m uzunluğunda ve 32 m genişliğinde, her biri 20 m olan yedi ambarlı bir kutudur. Boş ağırlığı 9.000 t'dur ve kıçta 1.500 t yakıt ve kumanya taşır. Laboratuvar sakin sudaki yükleri gösterir; denizde dalgalar bunlara eklenir, bu yüzden izin verilen değerler pay bırakır.
+1u9upig	Her ambardaki yük
+ki7ld1	Gemi yandan, baş sağda; kıçta {a} m, başta {f} m draftla yüzüyor
+gg1tqj	Kıç draft
+extlan	Baş draft
+1w6qynd	Trim
+1rlsfuv	Sakin suda tekne mukavemeti
+1t08tto	Bu yükleme tekneyi izin verilen mukavemet içinde tutuyor: gemi sefere çıkabilir.
+vzop4j	Bu yükleme tekneyi aşırı zorluyor ya da gemiyi fazla derin yüklüyor: gemi sefere çıkmadan önce değiştirin.

@@ -4,7 +4,8 @@
     python3 tools/drawings/study.py
 
 Also the worked examples (EX_JS): exam-style questions under the technical lessons, with an answer check and the worked
-solution. Puts the code (refsOf, exOf and exBlock, the stability model and stabLab) between /*STUDY*/ and /*end STUDY*/ before the 3D models,
+solution. Also the longitudinal strength lab under the hogging and sagging lesson. Puts the code (refsOf, exOf and exBlock,
+the stability model and stabLab, the strength model and strengthLab) between /*STUDY*/ and /*end STUDY*/ before the 3D models,
 the templates between <!--SRC:...--> markers, and a few one-line hooks into the Component (marked //STUDY), so
 running it again replaces them. Every text is a t('...') literal, so tools/i18n/extract.py finds it.
 """
@@ -255,6 +256,92 @@ function exBlock(comp, s) {
     checkLabel: t('Check'), freshLabel: t('New numbers'), items };
 }
 
+// ---------------- the longitudinal strength lab: a box-shaped bulk carrier with seven holds; weight, buoyancy, shear force and bending moment along her
+const LS = { L: 180, B: 32, RHO: 1.025, TS: 12.2, N: 360, G: 9.81 / 1000, SFLIM: 80, HOG: 1600, SAG: 2600, HMAX: 12000,
+  // fixed weights [t, from, to] in metres from the stern: hull steel, machinery, deckhouse, forecastle, fuel and stores
+  fixed: [[6000, 0, 180], [2000, 5, 25], [700, 3, 23], [300, 168, 180], [1500, 10, 25]],
+  hold: (k) => [165 - 20 * k, 185 - 20 * k], DB: [14000, 25, 165], FP: [2500, 168, 180], AP: [1000, 0, 6] };
+function lslCalc(v) {
+  const items = LS.fixed.slice();
+  v.h.forEach((w, i) => { const [a, b] = LS.hold(i + 1); items.push([w, a, b]); });
+  items.push([v.db, LS.DB[1], LS.DB[2]], [v.fp, LS.FP[1], LS.FP[2]], [v.ap, LS.AP[1], LS.AP[2]]);
+  const W = items.reduce((s, x) => s + x[0], 0), LCG = items.reduce((s, x) => s + x[0] * (x[1] + x[2]) / 2, 0) / W;
+  // a box floats with a straight waterline: the centre of buoyancy moves L/12 x trim / draught, so trim puts it under G
+  const Tm = W / (LS.RHO * LS.L * LS.B), d = 12 * Tm * (LCG - LS.L / 2) / LS.L, Ta = Tm - d / 2, Tf = Tm + d / 2;
+  const N = LS.N, dx = LS.L / N, sf = [0], bm = [0], wq = [], bq = [];
+  for (let i = 0; i < N; i++) { const x = (i + 0.5) * dx;
+    let w = 0; for (const [m, a, b] of items) if (x > a && x < b) w += m / (b - a);
+    const bb = LS.RHO * LS.B * (Ta + (Tf - Ta) * x / LS.L); wq.push(w); bq.push(bb);
+    sf.push(sf[i] + (bb - w) * dx); bm.push(bm[i] + (sf[i] + sf[i + 1]) / 2 * dx); }
+  // in MN and MN·m; the bending moment is counted positive when hogging
+  return { W, Tm, Ta, Tf, sf: sf.map((x) => x * LS.G), bm: bm.map((x) => -x * LS.G), wq, bq };
+}
+function strengthLab(comp, s) {
+  if (s.view !== 'learn' || s.lesson !== 'hogsag') return { on: false };
+  const v = s.lsl, r = lslCalc(v), loc = LANG === 'en' ? 'en' : LANG + '-' + LANG.toUpperCase();
+  const nf = (x, d) => (+x.toFixed(d)).toLocaleString(loc, { minimumFractionDigits: d, maximumFractionDigits: d });
+  const set = (f) => comp.setState((p) => ({ lsl: Object.assign({}, p.lsl, f(p.lsl)) }));
+  const btn = 'min-height:40px;padding:0 14px;border-radius:999px;font:inherit;font-size:14px;font-weight:600;border:1px solid #D6CFBF;background:#FFFDF8;color:#0B2233;';
+  const px = (x) => 40 + x / LS.L * 580, f1 = (x) => x.toFixed(1);
+  // the profile: deck at 18 m, 4 px a metre, keel at y 112
+  const Y = (h) => 112 - h * 4, holds = v.h.map((w, i) => { const [a, b] = LS.hold(i + 1), fr = w / LS.HMAX, top = Y(16.5), bot = Y(1.8);
+    return { x: f1(px(a) + 1.5), w: f1(px(b) - px(a) - 3), y: f1(top), h: f1(bot - top), fy: f1(bot - fr * (bot - top)), fh: f1(fr * (bot - top)), tx: f1((px(a) + px(b)) / 2), n: i + 1 }; });
+  const tank = (cap, val, a, b, h0, h1) => { const fr = val / cap; return { x: f1(px(a)), w: f1(px(b) - px(a)), y: f1(Y(h0) - fr * (Y(h0) - Y(h1))), h: f1(fr * (Y(h0) - Y(h1))) }; };
+  const prof = { holds, db: tank(LS.DB[0], v.db, 25, 165, 0, 1.8), fp: tank(LS.FP[0], v.fp, 168, 180, 0, 18), ap: tank(LS.AP[0], v.ap, 0, 6, 0, 18),
+    hull: f1(px(0)) + ',' + Y(18) + ' ' + f1(px(180)) + ',' + Y(18) + ' ' + f1(px(180)) + ',' + Y(0) + ' ' + f1(px(0)) + ',' + Y(0),
+    house: { x: f1(px(3)), w: f1(px(23) - px(3)) }, wl: 'M0 ' + f1(Y(r.Ta) - (Y(r.Tf) - Y(r.Ta)) * 40 / 580) + ' L640 ' + f1(Y(r.Tf) + (Y(r.Tf) - Y(r.Ta)) * 20 / 580) };
+  prof.sea = '0,' + prof.wl.split(' ')[1] + ' 640,' + prof.wl.split(' ')[3] + ' 640,150 0,150';
+  // the three charts share the x scale: weight and buoyancy (20..110), shear force around 205, bending moment around 355
+  const pts = (arr, yf, step) => { const o = []; for (let i = 0; i < arr.length; i += step) o.push(f1(px(i * LS.L / (arr.length - 1))) + ',' + f1(yf(arr[i]))); return o.join(' '); };
+  const wmax = Math.max(...r.wq, ...r.bq) * 1.05, yw = (q) => 110 - q / wmax * 88;
+  const wpts = []; r.wq.forEach((q, i) => { wpts.push(f1(px(i * 0.5)) + ',' + f1(yw(q)), f1(px(i * 0.5 + 0.5)) + ',' + f1(yw(q))); });
+  const sfAbs = r.sf.map(Math.abs), sfMax = Math.max(...sfAbs), sfAt = sfAbs.indexOf(sfMax), sfR = Math.max(LS.SFLIM * 1.25, sfMax * 1.1), ys = (q) => 205 - q * 50 / sfR;
+  const hog = Math.max(0, ...r.bm), sag = Math.max(0, ...r.bm.map((q) => -q)), bmR = Math.max(LS.SAG * 1.35, hog * 1.1, sag * 1.1), yb = (q) => 355 - q * 50 / bmR;
+  const hogP = hog / LS.HOG * 100, sagP = sag / LS.SAG * 100, isHog = hogP >= sagP, bmAt = r.bm.indexOf(isHog ? hog : -sag), sfP = sfMax / LS.SFLIM * 100;
+  const bh = [25, 45, 65, 85, 105, 125, 145, 165].map((x) => ({ x: f1(px(x)) }));
+  const chart = { wArea: f1(px(0)) + ',110 ' + wpts.join(' ') + ' ' + f1(px(180)) + ',110', bLine: pts(r.bq, yw, 4), sfLine: pts(r.sf, ys, 2), bmLine: pts(r.bm, yb, 2),
+    sfHi: f1(ys(LS.SFLIM)), sfLo: f1(ys(-LS.SFLIM)), hogY: f1(yb(LS.HOG)), sagY: f1(yb(-LS.SAG)),
+    sfDot: { x: f1(px(sfAt / 2)), y: f1(ys(r.sf[sfAt])), c: sfP > 100 ? '#B3261E' : '#E07B2A' }, bmDot: { x: f1(px(bmAt / 2)), y: f1(yb(r.bm[bmAt])), c: (isHog ? hogP : sagP) > 100 ? '#B3261E' : '#E07B2A' },
+    holdsX: holds.map((h) => ({ x: h.tx, n: h.n })), bh,
+    tW: t('Weight and buoyancy along the ship (t/m)'), tS: t('Shear force (MN)'), tB: t('Bending moment (MN·m)'), weight: t('Weight'), buoy: t('Buoyancy'), lim: t('allowed'),
+    hogL: t('Hogging'), sagL: t('Sagging'), aft: t('Stern'), fore: t('Bow'),
+    label: t('Charts of weight and buoyancy, shear force and bending moment along the ship, from the stern to the bow') };
+  const row = (label, ok, val, need) => ({ label, val, need, mark: ok ? '✓' : '✗', markLabel: ok ? t('meets it') : t('fails'), style: 'font-weight:800;color:' + (ok ? '#2E7D4F' : '#B3261E') });
+  const trim = r.Ta - r.Tf, trimTxt = Math.abs(trim) < 0.05 ? t('even keel') : nf(Math.abs(trim), 2) + ' m ' + (trim > 0 ? t('by the stern') : t('by the head'));
+  const crit = [
+    row(t('Largest shear force'), sfP <= 100, tf('{v} MN, {p}% of the allowed value', { v: nf(sfMax, 0), p: nf(sfP, 0) }), '≤ ' + nf(LS.SFLIM, 0) + ' MN'),
+    row(isHog ? t('Largest bending moment, hogging') : t('Largest bending moment, sagging'), (isHog ? hogP : sagP) <= 100,
+      tf('{v} MN·m, {p}% of the allowed value', { v: nf(isHog ? hog : sag, 0), p: nf(isHog ? hogP : sagP, 0) }), '≤ ' + nf(isHog ? LS.HOG : LS.SAG, 0) + ' MN·m'),
+    row(t('Draught within the summer load line'), r.Tm <= LS.TS, nf(r.Tm, 2) + ' m', '≤ ' + nf(LS.TS, 1) + ' m')];
+  const allOk = crit.every((c) => c.mark === '✓'), notes = [];
+  notes.push(isHog ? t('The hull is hogging: the ends carry more weight than their buoyancy and droop, so the deck is stretched and the bottom squeezed.')
+    : t('The hull is sagging: the middle carries more weight than its buoyancy and droops, so the deck is squeezed and the bottom stretched.'));
+  if (sfP > 100) notes.push(t('The shear force peaks at a bulkhead between a heavy part of the ship and a light one, where the load changes suddenly. Spread the cargo more evenly.'));
+  if (Math.min(r.Ta, r.Tf) < 0.3) notes.push(t('One end of the ship would lift out of the water: this simple model is no longer accurate there.'));
+  else { if (r.Tf < 4.5) notes.push(tf('The forward draught is only {t} m: in a head sea the bow would slam into the waves. Take more ballast forward.', { t: nf(r.Tf, 2) }));
+    if (r.Ta < 5.5) notes.push(tf('The aft draught is only {t} m: the propeller may not be fully under water.', { t: nf(r.Ta, 2) })); }
+  if (Math.abs(trim) > 2) notes.push(t('A large trim makes the ship hard to handle and can put a draught mark out of reach of the port. Move weight towards the higher end.'));
+  const holdSl = v.h.map((w, i) => ({ label: tf('Hold {n}', { n: i + 1 }), value: w, max: LS.HMAX, step: 250, show: nf(w, 0) + ' t',
+    on: (e) => { const x = +e.target.value; set((p) => ({ h: p.h.map((q, j) => (j === i ? x : q)) })); } }));
+  const tankSl = [['db', t('Ballast in the double bottom'), LS.DB[0]], ['fp', t('Fore peak tank'), LS.FP[0]], ['ap', t('Aft peak tank'), LS.AP[0]]].map(([k, label, max]) => ({ label, value: v[k], max, step: 100, show: nf(v[k], 0) + ' t',
+    on: (e) => { const x = +e.target.value; set(() => ({ [k]: x })); } }));
+  const Z = [0, 0, 0, 0, 0, 0, 0];
+  const presets = [[t('All holds alike'), { h: Z.map(() => 8000), db: 0, fp: 0, ap: 0 }], [t('Alternate holds, heavy ore'), { h: [12000, 0, 12000, 0, 12000, 0, 12000], db: 0, fp: 0, ap: 0 }],
+    [t('In ballast'), { h: Z.slice(), db: 14000, fp: 2500, ap: 1000 }], [t('Heavy weather ballast, hold 4 flooded'), { h: [0, 0, 0, 10500, 0, 0, 0], db: 14000, fp: 2500, ap: 1000 }], [t('Cargo in the middle holds only'), { h: [0, 0, 12000, 12000, 12000, 0, 0], db: 0, fp: 0, ap: 0 }],
+    [t('Cargo in the end holds only'), { h: [12000, 12000, 0, 0, 0, 12000, 12000], db: 0, fp: 0, ap: 0 }]].map(([label, o]) => ({ label, style: btn, pick: () => set(() => o) }));
+  return { on: true, h: t('Try it: bend the hull girder'),
+    intro: t('Put cargo in the seven holds and water in the ballast tanks, and watch how weight and buoyancy are spread along the ship. Where they do not match, the hull is sheared and bent. The lab checks the largest shear force and bending moment against the allowed values, as the loading computer does before the ship sails.'),
+    model: t('The ship is a box 180 m long and 32 m wide, with seven holds of 20 m. She weighs 9,000 t empty, and carries 1,500 t of fuel and stores aft. The lab shows the loads in still water; at sea the waves add to them, which is why the allowed values leave a margin.'),
+    presetsLabel: t('Start from:'), presets, holdsLabel: t('Cargo in each hold'), tanksLabel: t('Ballast'), holdSl, tankSl,
+    profLabel: tf('The ship from the side, bow to the right, floating at {a} m aft and {f} m forward', { a: nf(r.Ta, 2), f: nf(r.Tf, 2) }), prof, chart,
+    resultsLabel: t('Loading condition'),
+    results: [[t('Displacement'), nf(r.W, 0) + ' t'], [t('Draught aft'), nf(r.Ta, 2) + ' m'], [t('Draught forward'), nf(r.Tf, 2) + ' m'], [t('Mean draught'), nf(r.Tm, 2) + ' m'], [t('Trim'), trimTxt]].map(([k, val]) => ({ k, v: val })),
+    critLabel: t('Hull strength in still water'), crit, needLabel: t('needed'),
+    verdict: allOk ? t('This loading keeps the hull within its allowed strength: the ship may sail.') : t('This loading overstresses the hull or loads her too deep: change it before the ship sails.'),
+    verdictStyle: 'margin:0;padding:10px 14px;border-radius:10px;font-weight:700;' + (allOk ? 'background:#E3F1E8;color:#1F5C38' : 'background:#F9E3E1;color:#8C1D18'),
+    notes: notes.map((x) => ({ x })) };
+}
+
 // ---------------- the stability lab: a box-shaped bulk carrier, loaded with sliders; exact GZ by clipping the heeled section
 const LAB = { L: 180, B: 32, D: 18, TS: 12.2, RHO: 1.025, LS: [9000, 10.5], KG: { ore: 5.0, grain: 9.8 },
   DB: [9000, 0.9, 7380], TT: [6000, 15.5, 922], DK: [12000, 21] };
@@ -480,12 +567,115 @@ EX_TPL = """<!--SRC:ex--><sc-if value="{{ex.on}}" hint-placeholder-val="{{ false
 </section>
 </sc-if><!--end SRC:ex-->"""
 
+LSL_TPL = """<!--SRC:lsl--><sc-if value="{{lsl.on}}" hint-placeholder-val="{{ false }}">
+<section aria-label="{{lsl.h}}" style="background: #FFFDF8; border: 1px solid #D6CFBF; border-radius: 16px; padding: 18px 22px 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 22px; line-height: 1.2">{{lsl.h}}</h2>
+<p style="margin: 0; color: #33444F; max-width: 760px">{{lsl.intro}}</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<span style="font-size: 13px; color: #4A5A66">{{lsl.presetsLabel}}</span>
+<sc-for list="{{lsl.presets}}" as="pr" hint-placeholder-count="5">
+<button onClick="{{pr.pick}}" style="{{pr.style}}">{{pr.label}}</button>
+</sc-for>
+</div>
+<div role="region" style="overflow-x: auto; margin: 0 -4px; padding: 0 4px" tabindex="0" aria-label="{{lsl.chart.label}}">
+<svg viewBox="0 0 640 150" role="img" aria-label="{{lsl.profLabel}}" style="display: block; width: 100%; min-width: 540px; height: auto; background: #EEF3F5; border-radius: 10px">
+<polygon points="{{lsl.prof.sea}}" fill="#C8DBE4"></polygon>
+<rect x="{{lsl.prof.house.x}}" y="12" width="{{lsl.prof.house.w}}" height="28" fill="#F3F0E8" stroke="#0B2233" stroke-width="1.5"></rect>
+<polygon points="{{lsl.prof.hull}}" fill="#F3F0E8" fill-opacity=".9" stroke="#0B2233" stroke-width="2"></polygon>
+<rect x="{{lsl.prof.db.x}}" y="{{lsl.prof.db.y}}" width="{{lsl.prof.db.w}}" height="{{lsl.prof.db.h}}" fill="#4A7A8C"></rect>
+<rect x="{{lsl.prof.fp.x}}" y="{{lsl.prof.fp.y}}" width="{{lsl.prof.fp.w}}" height="{{lsl.prof.fp.h}}" fill="#4A7A8C"></rect>
+<rect x="{{lsl.prof.ap.x}}" y="{{lsl.prof.ap.y}}" width="{{lsl.prof.ap.w}}" height="{{lsl.prof.ap.h}}" fill="#4A7A8C"></rect>
+<sc-for list="{{lsl.prof.holds}}" as="hd" hint-placeholder-count="7">
+<rect x="{{hd.x}}" y="{{hd.y}}" width="{{hd.w}}" height="{{hd.h}}" fill="#FFFFFF" stroke="#8C979D"></rect>
+<rect x="{{hd.x}}" y="{{hd.fy}}" width="{{hd.w}}" height="{{hd.fh}}" fill="#B8441A" fill-opacity=".8"></rect>
+<text x="{{hd.tx}}" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#0B2233">{{hd.n}}</text>
+</sc-for>
+<path d="{{lsl.prof.wl}}" stroke="#2F5D7C" stroke-width="1.5"></path>
+<text x="40" y="146" font-size="11" fill="#33444F">← {{lsl.chart.aft}}</text><text x="620" y="146" text-anchor="end" font-size="11" fill="#33444F">{{lsl.chart.fore}} →</text>
+</svg>
+<svg viewBox="0 0 640 430" role="img" aria-label="{{lsl.chart.label}}" style="display: block; width: 100%; min-width: 540px; height: auto; margin-top: 12px">
+<rect x="40" y="18" width="580" height="92" fill="#FFFFFF" stroke="#D6CFBF"></rect>
+<rect x="40" y="150" width="580" height="110" fill="#FFFFFF" stroke="#D6CFBF"></rect>
+<rect x="40" y="300" width="580" height="110" fill="#FFFFFF" stroke="#D6CFBF"></rect>
+<sc-for list="{{lsl.chart.bh}}" as="b" hint-placeholder-count="8">
+<path d="M{{b.x}} 18 L{{b.x}} 110 M{{b.x}} 150 L{{b.x}} 260 M{{b.x}} 300 L{{b.x}} 410" stroke="#ECE6D8"></path>
+</sc-for>
+<text x="40" y="11" font-size="15" font-weight="700" fill="#0B2233">{{lsl.chart.tW}}</text>
+<polygon points="{{lsl.chart.wArea}}" fill="#B8441A" fill-opacity=".25" stroke="#B8441A" stroke-width="1.5"></polygon>
+<polyline points="{{lsl.chart.bLine}}" fill="none" stroke="#2F5D7C" stroke-width="2.5"></polyline>
+<text x="616" y="12" text-anchor="end" font-size="13" fill="#B8441A">■ {{lsl.chart.weight}} <tspan fill="#2F5D7C">— {{lsl.chart.buoy}}</tspan></text>
+<text x="40" y="144" font-size="15" font-weight="700" fill="#0B2233">{{lsl.chart.tS}}</text>
+<path d="M40 205 L620 205" stroke="#8C979D"></path>
+<path d="M40 {{lsl.chart.sfHi}} L620 {{lsl.chart.sfHi}} M40 {{lsl.chart.sfLo}} L620 {{lsl.chart.sfLo}}" stroke="#B3261E" stroke-width="1.2" stroke-dasharray="6 4"></path>
+<text x="616" y="{{lsl.chart.sfHi}}" dy="-3" text-anchor="end" font-size="12" fill="#B3261E">{{lsl.chart.lim}}</text>
+<polyline points="{{lsl.chart.sfLine}}" fill="none" stroke="#0B2233" stroke-width="2.2"></polyline>
+<circle cx="{{lsl.chart.sfDot.x}}" cy="{{lsl.chart.sfDot.y}}" r="5" fill="{{lsl.chart.sfDot.c}}" stroke="#FFFFFF" stroke-width="1.5"></circle>
+<text x="40" y="294" font-size="15" font-weight="700" fill="#0B2233">{{lsl.chart.tB}}</text>
+<path d="M40 355 L620 355" stroke="#8C979D"></path>
+<path d="M40 {{lsl.chart.hogY}} L620 {{lsl.chart.hogY}} M40 {{lsl.chart.sagY}} L620 {{lsl.chart.sagY}}" stroke="#B3261E" stroke-width="1.2" stroke-dasharray="6 4"></path>
+<text x="44" y="312" font-size="12" fill="#4A5A66">↑ {{lsl.chart.hogL}}</text><text x="44" y="405" font-size="12" fill="#4A5A66">↓ {{lsl.chart.sagL}}</text>
+<text x="616" y="{{lsl.chart.hogY}}" dy="-3" text-anchor="end" font-size="12" fill="#B3261E">{{lsl.chart.lim}}</text>
+<text x="616" y="{{lsl.chart.sagY}}" dy="-3" text-anchor="end" font-size="12" fill="#B3261E">{{lsl.chart.lim}}</text>
+<polyline points="{{lsl.chart.bmLine}}" fill="none" stroke="#0B2233" stroke-width="2.2"></polyline>
+<circle cx="{{lsl.chart.bmDot.x}}" cy="{{lsl.chart.bmDot.y}}" r="5" fill="{{lsl.chart.bmDot.c}}" stroke="#FFFFFF" stroke-width="1.5"></circle>
+<sc-for list="{{lsl.chart.holdsX}}" as="hx" hint-placeholder-count="7">
+<text x="{{hx.x}}" y="425" text-anchor="middle" font-size="13" font-weight="700" fill="#4A5A66">{{hx.n}}</text>
+</sc-for>
+<text x="40" y="425" font-size="12" fill="#4A5A66">← {{lsl.chart.aft}}</text><text x="620" y="425" text-anchor="end" font-size="12" fill="#4A5A66">{{lsl.chart.fore}} →</text>
+</svg>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px 28px; align-items: flex-start">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<span style="font-size: 13px; font-weight: 600; color: #0B2233">{{lsl.holdsLabel}}</span>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px 16px">
+<sc-for list="{{lsl.holdSl}}" as="sl" hint-placeholder-count="7">
+<label style="display: flex; flex-direction: column; gap: 2px; font-size: 13px; color: #0B2233">
+<span style="display: flex; justify-content: space-between; gap: 8px"><span style="font-weight: 600">{{sl.label}}</span><strong>{{sl.show}}</strong></span>
+<input type="range" min="0" max="{{sl.max}}" step="{{sl.step}}" value="{{sl.value}}" onChange="{{sl.on}}" style="width: 100%; accent-color: #B8441A">
+</label>
+</sc-for>
+</div>
+<span style="font-size: 13px; font-weight: 600; color: #0B2233">{{lsl.tanksLabel}}</span>
+<sc-for list="{{lsl.tankSl}}" as="sl" hint-placeholder-count="3">
+<label style="display: flex; flex-direction: column; gap: 2px; font-size: 13px; color: #0B2233">
+<span style="display: flex; justify-content: space-between; gap: 8px"><span style="font-weight: 600">{{sl.label}}</span><strong>{{sl.show}}</strong></span>
+<input type="range" min="0" max="{{sl.max}}" step="{{sl.step}}" value="{{sl.value}}" onChange="{{sl.on}}" style="width: 100%; accent-color: #4A7A8C">
+</label>
+</sc-for>
+</div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; min-width: 0">
+<dl style="margin: 0; display: flex; flex-direction: column">
+<p style="margin: 0 0 4px; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A66">{{lsl.resultsLabel}}</p>
+<sc-for list="{{lsl.results}}" as="rs" hint-placeholder-count="5">
+<div style="display: flex; justify-content: space-between; gap: 14px; padding: 6px 0; border-top: 1px solid #ECE6D8; font-size: 13px"><dt style="color: #4A5A66">{{rs.k}}</dt><dd style="margin: 0; font-weight: 700">{{rs.v}}</dd></div>
+</sc-for>
+</dl>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A66">{{lsl.critLabel}}</p>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{lsl.crit}}" as="cr" hint-placeholder-count="3">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 14px; padding: 7px 0; border-top: 1px solid #ECE6D8; font-size: 14px"><span><span style="{{cr.style}}" aria-label="{{cr.markLabel}}">{{cr.mark}}</span> {{cr.label}}</span><span><strong>{{cr.val}}</strong> <span style="color: #4A5A66">({{lsl.needLabel}} {{cr.need}})</span></span></div>
+</sc-for>
+</div>
+<p style="{{lsl.verdictStyle}}" aria-live="polite">{{lsl.verdict}}</p>
+<sc-for list="{{lsl.notes}}" as="nt" hint-placeholder-count="2">
+<p style="margin: 0; font-size: 14px; color: #33444F">• {{nt.x}}</p>
+</sc-for>
+<p style="margin: 4px 0 0; font-size: 12px; color: #4A5A66">{{lsl.model}}</p>
+</div>
+</section>
+</sc-if><!--end SRC:lsl-->"""
+
 # one-line hooks into the Component, each with a //STUDY tag and an anchor it goes after
 HOOKS = [
     ("wordsLabel: t('Words in this lesson:'),", " refs: refsOf(L.id), hasRefs: refsOf(L.id).length > 0, //STUDY"),
-    ("details: det, hasDetails: det.length > 0,", " refs: refsOf(S.id), hasRefs: refsOf(S.id).length > 0, lab: stabLab(this, s), ex: exBlock(this, s), //STUDY"),
+    ("details: det, hasDetails: det.length > 0,", " refs: refsOf(S.id), hasRefs: refsOf(S.id).length > 0, lab: stabLab(this, s), ex: exBlock(this, s), lsl: strengthLab(this, s), //STUDY"),
     ("details: t('Vessel details'), close: t('Close'),", " refs: t('Sources and rules'), refsNote: t('The main rules and books behind this page. The guide simplifies them: for study or work, read the source itself.'), //STUDY"),
-    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {} /*STUDY*/"),
+    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {}, lsl: { h: [8000, 8000, 8000, 8000, 8000, 8000, 8000], db: 0, fp: 0, ap: 0 } /*STUDY*/"),
 ]
 
 
@@ -497,7 +687,7 @@ if __name__ == '__main__':
     a = s.index('/*H3D*/')
     s = s[:a] + code + s[a:]
     # templates
-    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
+    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex|lsl)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
     det = '{{f.v}}</dd></div>\n</sc-for>\n</dl>\n'
     assert s.count(det) == 1
     s = s.replace(det, det + SRC_SHIP + '\n')
@@ -506,12 +696,12 @@ if __name__ == '__main__':
     s = s[:i] + SRC_LESSON + '\n' + s[i:]
     note = '<p style="margin: 0; font-size: 13px; color: #4A5A66">{{an.note}}</p>\n'
     assert s.count(note) == 1
-    s = s.replace(note, LAB_TPL + '\n' + EX_TPL + '\n' + note)
+    s = s.replace(note, LAB_TPL + '\n' + LSL_TPL + '\n' + EX_TPL + '\n' + note)
     # hooks
-    s = re.sub(r', lab: \{ type: [^}]*\}(, ex: \{\})? /\*STUDY\*/', '', s)
+    s = re.sub(r', lab: \{[^\n]*?/\*STUDY\*/', '', s)
     s = re.sub(r' refs: [^\n]*?//STUDY', '', s)
     for anchor, add in HOOKS:
         assert s.count(anchor) == 1, anchor
         s = s.replace(anchor, anchor + add)
     open(P, 'w', encoding='utf-8').write(s)
-    print('study layer written:', sum(len(v) for v in REFS.values()), 'references on', len(REFS), 'pages and lessons,', EX_COUNT, 'worked examples on', len(EX_LESSONS), 'lessons, and the stability lab')
+    print('study layer written:', sum(len(v) for v in REFS.values()), 'references on', len(REFS), 'pages and lessons,', EX_COUNT, 'worked examples on', len(EX_LESSONS), 'lessons, the stability lab and the strength lab')

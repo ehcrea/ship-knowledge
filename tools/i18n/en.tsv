@@ -570,14 +570,62 @@ yk46mk	Answer: {a}
 14zo1qx	Exam-style questions on this lesson. Work each one out on paper first, then check your answer. The worked solution shows every step. New numbers gives you the same question again with different values.
 oqqg2v	Check
 1hfi8eb	New numbers
+4he95p	Weight and buoyancy along the ship (t/m)
+9gjvql	Shear force (MN)
+xlupbs	Bending moment (MN·m)
+b18qbn	allowed
+zw88s3	Charts of weight and buoyancy, shear force and bending moment along the ship, from the stern to the bow
+1g5p7k8	meets it
+1owfnei	fails
+1tciif2	even keel
+1k52eft	by the stern
+2bdgvf	by the head
+o8yln9	Largest shear force
+8blc9y	{v} MN, {p}% of the allowed value
+14uxogb	Largest bending moment, hogging
+1v3tmg0	Largest bending moment, sagging
+1uma6m2	{v} MN·m, {p}% of the allowed value
+n0q0f5	Draught within the summer load line
+ei4fk	The hull is hogging: the ends carry more weight than their buoyancy and droop, so the deck is stretched and the bottom squeezed.
+1yrbqfl	The hull is sagging: the middle carries more weight than its buoyancy and droops, so the deck is squeezed and the bottom stretched.
+1ujb0jk	The shear force peaks at a bulkhead between a heavy part of the ship and a light one, where the load changes suddenly. Spread the cargo more evenly.
+rc4ndo	One end of the ship would lift out of the water: this simple model is no longer accurate there.
+1dzz6qu	The forward draught is only {t} m: in a head sea the bow would slam into the waves. Take more ballast forward.
+10sil0l	The aft draught is only {t} m: the propeller may not be fully under water.
+1pdr9kb	A large trim makes the ship hard to handle and can put a draught mark out of reach of the port. Move weight towards the higher end.
+2su2y0	Hold {n}
+cbsq18	Ballast in the double bottom
+defh5y	Fore peak tank
+1m13zxj	Aft peak tank
+bzcap6	All holds alike
+1ewf946	Alternate holds, heavy ore
+12xkb7d	In ballast
+1kqmc8v	Heavy weather ballast, hold 4 flooded
+1udr822	Cargo in the middle holds only
+5qe140	Cargo in the end holds only
+1g7itd9	Try it: bend the hull girder
+2s2p82	Put cargo in the seven holds and water in the ballast tanks, and watch how weight and buoyancy are spread along the ship. Where they do not match, the hull is sheared and bent. The lab checks the largest shear force and bending moment against the allowed values, as the loading computer does before the ship sails.
+1il3a23	The ship is a box 180 m long and 32 m wide, with seven holds of 20 m. She weighs 9,000 t empty, and carries 1,500 t of fuel and stores aft. The lab shows the loads in still water; at sea the waves add to them, which is why the allowed values leave a margin.
+vwvx7p	Start from:
+1u9upig	Cargo in each hold
+1crwbzk	Ballast
+ki7ld1	The ship from the side, bow to the right, floating at {a} m aft and {f} m forward
+1vin2vi	Loading condition
+1ooa8za	Displacement
+gg1tqj	Draught aft
+extlan	Draught forward
+14l1hpt	Mean draught
+1w6qynd	Trim
+1rlsfuv	Hull strength in still water
+14zxqno	needed
+1t08tto	This loading keeps the hull within its allowed strength: the ship may sail.
+vzop4j	This loading overstresses the hull or loads her too deep: change it before the ship sails.
 1s7afxq	Area under the GZ curve up to 30°
 19j0tn3	Area under the GZ curve up to 40°
 1ycmkhw	Area between 30° and 40°
 11tby7q	Largest GZ at 30° or more
 xbgkob	Angle of the largest GZ
 ur7tf0	Initial GM, free surface included
-1g5p7k8	meets it
-1owfnei	fails
 meyetx	The draught is {t} m: deeper than the summer load line at {s} m. Take some weight off.
 1at3pi	Part-full ballast tanks: the water sloshing to the low side raises G by {f} m (the free surface effect). Tanks are kept full or empty at sea.
 1hr4hhv	A very large GM makes the ship stiff: she snaps back upright quickly and rolls hard, which is hard on the crew and the cargo. Heavy ore cargoes do this; some ballast high up in the topside tanks eases it.
@@ -585,16 +633,13 @@ meyetx	The draught is {t} m: deeper than the summer load line at {s} m. Take som
 lgoy80	Iron ore, holds full
 bb85xz	Grain, holds full
 1q8k94y	Grain and logs on deck
-12xkb7d	In ballast
 17w0dk4	Too much on deck
 131tl16	Try it: load a bulk carrier
 l5a9u8	Load the ship with the sliders and watch the centre of gravity G, the metacentric height GM and the curve of righting levers GZ change. The lab checks the IS Code general criteria, as a ship's loading computer does before she sails.
 gm9uu6	The ship is a box 180 m long, 32 m wide and 18 m deep, with an empty weight of 9,000 t. A real ship has a shaped hull and her own stability booklet, but the physics is the same. Grain shift and wind are left out.
-vwvx7p	Start from:
 16lklbf	Cargo in the holds
 e3am85	Iron ore: heavy, a low heap
 mtpfbt	Grain: light, holds full
-cbsq18	Ballast in the double bottom
 159ekch	part full
 119vo8t	Ballast in the topside tanks
 52r4bn	Cargo on deck (logs or steel)
@@ -605,16 +650,11 @@ w4v568	Heel angle
 wqpksz	Heel angle (°)
 17i4kke	GZ (m)
 1shlu5n	slope of GM
-1vin2vi	Loading condition
-1ooa8za	Displacement
-14l1hpt	Mean draught
 gmx2ri	KG, centre of gravity above the keel
 1j1dik8	Free surface correction
 1h3vrga	KM, metacentre above the keel
 1710ykf	GM, metacentric height
 13435mx	IS Code 2008, general criteria
-14zxqno	needed
-n0q0f5	Draught within the summer load line
 1ajhj4i	This loading meets the criteria: the ship may sail.
 1y6osd7	This loading fails: change it before the ship sails.
 1omqhoh	{i} of {n}
@@ -912,7 +952,6 @@ y7w2pv	Deadweight
 1x94lr5	How much weight the ship can carry: cargo, fuel, fresh water, stores and crew together, in tonnes. Written DWT.
 37gfmz	Gross tonnage
 1543xba	A measure of how much space is enclosed inside the ship, not of its weight. Harbour fees and many rules are based on it.
-1crwbzk	Ballast
 cdx5vo	Sea water pumped into tanks to make an empty ship sit deeper and steadier, so the propeller stays under water. It is pumped out again when cargo comes on board.
 cqyh94	Hold
 1u98foh	A large cargo space inside the hull, below the main deck.

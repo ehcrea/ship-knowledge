@@ -2602,3 +2602,42 @@ xjpvr3	Een stapel op een luik mag ten hoogste {L} t wegen. De planner heeft er c
 1sx7xqv	Massa = {V} × {r} = {m} t.
 14zo1qx	Examenvragen bij deze les. Werk ze eerst op papier uit en controleer dan je antwoord. De uitwerking toont elke stap. Nieuwe getallen geeft je dezelfde vraag opnieuw met andere waarden.
 1hfi8eb	Nieuwe getallen
+4he95p	Gewicht en opwaartse kracht over de lengte van het schip (t/m)
+9gjvql	Dwarskracht (MN)
+xlupbs	Buigend moment (MN·m)
+b18qbn	toegestaan
+zw88s3	Grafieken van gewicht en opwaartse kracht, dwarskracht en buigend moment over het schip, van achtersteven tot boeg
+1tciif2	gelijklastig
+1k52eft	stuurlastig
+2bdgvf	koplastig
+o8yln9	Grootste dwarskracht
+8blc9y	{v} MN, {p}% van de toegestane waarde
+14uxogb	Grootste buigend moment, opbuigen
+1v3tmg0	Grootste buigend moment, doorbuigen
+1uma6m2	{v} MN·m, {p}% van de toegestane waarde
+ei4fk	De romp buigt op: de uiteinden dragen meer gewicht dan hun opwaartse kracht en zakken door, dus het dek wordt uitgerekt en de bodem samengedrukt.
+1yrbqfl	De romp buigt door: het midden draagt meer gewicht dan zijn opwaartse kracht en zakt door, dus het dek wordt samengedrukt en de bodem uitgerekt.
+1ujb0jk	De dwarskracht is het grootst bij een schot tussen een zwaar en een licht deel van het schip, waar de belasting plotseling verandert. Verdeel de lading gelijkmatiger.
+rc4ndo	Eén uiteinde van het schip zou boven water komen: dit eenvoudige model klopt daar niet meer.
+1dzz6qu	De diepgang voor is maar {t} m: in tegenzee zou de boeg op de golven slaan. Neem meer ballast voorin.
+10sil0l	De diepgang achter is maar {t} m: de schroef ligt misschien niet helemaal onder water.
+1pdr9kb	Een grote trim maakt het schip moeilijk te besturen en kan een diepgang buiten de grenzen van de haven brengen. Verplaats gewicht naar het hoge uiteinde.
+2su2y0	Ruim {n}
+defh5y	Voorpiektank
+1m13zxj	Achterpiektank
+bzcap6	Alle ruimen gelijk
+1ewf946	Om en om geladen, zwaar erts
+1kqmc8v	Zwaarweerballast, ruim 4 gevuld
+1udr822	Lading alleen in de middelste ruimen
+5qe140	Lading alleen in de buitenste ruimen
+1g7itd9	Probeer het: buig de rompbalk
+2s2p82	Zet lading in de zeven ruimen en water in de ballasttanks, en zie hoe gewicht en opwaartse kracht over het schip verdeeld zijn. Waar ze niet overeenkomen, wordt de romp op afschuiving en buiging belast. Het lab vergelijkt de grootste dwarskracht en het grootste buigend moment met de toegestane waarden, zoals de laadcomputer doet voor vertrek.
+1il3a23	Het schip is een doos van 180 m lang en 32 m breed, met zeven ruimen van 20 m. Het weegt leeg 9.000 t en heeft achterin 1.500 t brandstof en proviand. Het lab toont de belastingen in vlak water; op zee komen de golven erbij, daarom laten de toegestane waarden ruimte over.
+1u9upig	Lading in elk ruim
+ki7ld1	Het schip van opzij, boeg rechts, met {a} m diepgang achter en {f} m voor
+gg1tqj	Diepgang achter
+extlan	Diepgang voor
+1w6qynd	Trim
+1rlsfuv	Rompsterkte in vlak water
+1t08tto	Deze belading houdt de romp binnen de toegestane sterkte: het schip mag vertrekken.
+vzop4j	Deze belading overbelast de romp of laadt het schip te diep: pas haar aan voordat het schip vertrekt.

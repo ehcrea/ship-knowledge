@@ -2602,3 +2602,42 @@ xjpvr3	Ein Stapel auf einem Lukendeckel darf höchstens {L} t wiegen. Der Planer
 1sx7xqv	Masse = {V} × {r} = {m} t.
 14zo1qx	Prüfungsfragen zu dieser Lektion. Rechnen Sie jede zuerst auf Papier und prüfen Sie dann Ihre Antwort. Der Lösungsweg zeigt jeden Schritt. Neue Zahlen stellt dieselbe Frage mit anderen Werten.
 1hfi8eb	Neue Zahlen
+4he95p	Gewicht und Auftrieb über die Schiffslänge (t/m)
+9gjvql	Querkraft (MN)
+xlupbs	Biegemoment (MN·m)
+b18qbn	zulässig
+zw88s3	Diagramme von Gewicht und Auftrieb, Querkraft und Biegemoment über das Schiff, vom Heck bis zum Bug
+1tciif2	gleichlastig
+1k52eft	achterlastig
+2bdgvf	vorlastig
+o8yln9	Größte Querkraft
+8blc9y	{v} MN, {p} % des zulässigen Werts
+14uxogb	Größtes Biegemoment, Aufbiegung
+1v3tmg0	Größtes Biegemoment, Durchbiegung
+1uma6m2	{v} MN·m, {p} % des zulässigen Werts
+ei4fk	Der Rumpf biegt sich auf: Die Enden tragen mehr Gewicht als ihren Auftrieb und hängen durch, also wird das Deck gedehnt und der Boden gestaucht.
+1yrbqfl	Der Rumpf biegt sich durch: Die Mitte trägt mehr Gewicht als ihren Auftrieb und sackt durch, also wird das Deck gestaucht und der Boden gedehnt.
+1ujb0jk	Die Querkraft ist am größten an einem Schott zwischen einem schweren und einem leichten Teil des Schiffes, wo sich die Last plötzlich ändert. Verteilen Sie die Ladung gleichmäßiger.
+rc4ndo	Ein Ende des Schiffes würde aus dem Wasser kommen: Dieses einfache Modell stimmt dort nicht mehr.
+1dzz6qu	Der Tiefgang vorn beträgt nur {t} m: in Gegensee würde der Bug in die Wellen schlagen. Nehmen Sie mehr Ballast vorn.
+10sil0l	Der Tiefgang achtern beträgt nur {t} m: der Propeller ist vielleicht nicht ganz unter Wasser.
+1pdr9kb	Ein großer Trimm macht das Schiff schwer zu steuern und kann einen Tiefgang über die Grenze des Hafens bringen. Verlagern Sie Gewicht zum höheren Ende.
+2su2y0	Laderaum {n}
+defh5y	Vorpiektank
+1m13zxj	Achterpiektank
+bzcap6	Alle Laderäume gleich
+1ewf946	Abwechselnd beladen, schweres Erz
+1kqmc8v	Schlechtwetterballast, Laderaum 4 geflutet
+1udr822	Ladung nur in den mittleren Laderäumen
+5qe140	Ladung nur in den äußeren Laderäumen
+1g7itd9	Probieren Sie es: Biegen Sie den Schiffsträger
+2s2p82	Laden Sie die sieben Laderäume und füllen Sie die Ballasttanks, und sehen Sie, wie Gewicht und Auftrieb über das Schiff verteilt sind. Wo sie nicht übereinstimmen, wird der Rumpf auf Schub und Biegung belastet. Das Labor vergleicht die größte Querkraft und das größte Biegemoment mit den zulässigen Werten, wie es der Ladungsrechner vor dem Auslaufen tut.
+1il3a23	Das Schiff ist ein Kasten von 180 m Länge und 32 m Breite mit sieben Laderäumen von je 20 m. Es wiegt leer 9.000 t und hat achtern 1.500 t Brennstoff und Vorräte. Das Labor zeigt die Lasten im Glattwasser; auf See kommen die Wellen hinzu, deshalb lassen die zulässigen Werte eine Reserve.
+1u9upig	Ladung in jedem Laderaum
+ki7ld1	Das Schiff von der Seite, Bug rechts, mit {a} m Tiefgang achtern und {f} m vorn
+gg1tqj	Tiefgang achtern
+extlan	Tiefgang vorn
+1w6qynd	Trimm
+1rlsfuv	Rumpffestigkeit im Glattwasser
+1t08tto	Diese Beladung hält den Rumpf innerhalb der zulässigen Festigkeit: Das Schiff darf auslaufen.
+vzop4j	Diese Beladung überlastet den Rumpf oder lädt das Schiff zu tief: Ändern Sie sie vor dem Auslaufen.
