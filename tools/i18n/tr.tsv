@@ -2529,3 +2529,73 @@ n0q0f5	Draft yaz yükleme sınırı içinde
 fh1l5v	Kaynaklar ve kurallar
 dxrzj	Bu sayfanın dayandığı başlıca kurallar ve kitaplar. Rehber bunları sadeleştirir: ders ya da iş için kaynağın kendisini okuyun.
 19qc1fk	Güverte kenarı yaklaşık {d}°'de suya girer. Bundan sonra su hattı alanı daralır, bu yüzden GZ daha yavaş artar ve sonra azalır.
+itfrwp	Bir dökme yük gemisinin boş ağırlığı 9.000 t, ağırlık merkezi omurgadan 10,5 m yukarıdadır. Ağırlık merkezi 5,0 m'de olan 40.000 t demir cevheri ve çift dipte 0,9 m'de 3.000 t balast yükleniyor. Geminin KG'sini bulun.
+vyhf6l	Omurgaya göre moment alın: her ağırlık çarpı omurgadan yüksekliği.
+1ikueln	Boş gemi: 9.000 × 10,5 = 94.500 t·m. Cevher: 40.000 × 5,0 = 200.000 t·m. Balast: 3.000 × 0,9 = 2.700 t·m.
+svuckp	Toplam ağırlık: 9.000 + 40.000 + 3.000 = 52.000 t. Toplam moment: 94.500 + 200.000 + 2.700 = 297.200 t·m.
+1o8bhny	KG = toplam moment ÷ toplam ağırlık = 297.200 ÷ 52.000 = 5,72 m.
+vcc9xy	30.000 t deplasmanlı bir geminin KM'i 10,60 m, KG'si 8,20 m'dir. Bir balast tankı kısmen dolu ve serbest yüzey momenti 2.400 t·m. Serbest yüzey için düzeltilmiş GM'i bulun.
+1wosm09	Serbest yüzey düzeltmesi, serbest yüzey momentinin deplasmana bölümüdür: 2.400 ÷ 30.000 = 0,08 m.
+wh76ab	G'nin yükselmesi gibi etki eder: akışkan KG 8,20 + 0,08 = 8,28 m olur.
+r2j5uj	GM = KM − akışkan KG = 10,60 − 8,28 = 2,32 m.
+13glajj	GM'i 1,20 m olan bir gemi, bir rüzgâr hamlesiyle 10° meyil alıyor. Küçük açı kuralını kullanarak doğrultucu kol GZ'yi bulun.
+jgwyn7	Küçük açılarda, yaklaşık 10°–15°'ye kadar, metasantr M yerinde kalır ve GZ = GM × sin θ olur.
+1ks6fze	sin 10° = 0,1736.
+1lb3dr1	GZ = 1,20 × 0,1736 = 0,21 m.
+ptt8wu	Bir gemi yaz yükleme sınırında 40.000 t deplasmanla yüzüyor. TPC'si, yani onu bir santimetre batırmak için gereken ton, 50'dir. Tatlı su payını (FWA) bulun.
+r96e19	Tatlı su payı, geminin tatlı suda deniz suyuna göre ne kadar daha derin yüzdüğüdür: FWA (mm) = Δ ÷ (4 × TPC).
+5eqqsb	FWA = 40.000 ÷ (4 × 50) = 40.000 ÷ 200 = 200 mm.
+1ghd1ev	Yani tatlı suda yaz markası 200 mm su altında kalana kadar yükleyebilir: bu F markasıdır.
+1p8begt	FWA'sı 200 mm olan aynı gemi, suyun yoğunluğu 1,010 t/m³ olan bir havuzda yükleme yapıyor. Yükleme bittiğinde yaz markası ne kadar su altında olabilir?
+19mkyfi	Deniz suyu 1,025 t/m³, tatlı su 1,000 t/m³'tür: fark 0,025.
+51v1aw	Havuz suyu payı, FWA'nın bu havuza denk gelen kısmıdır: DWA = FWA × (1,025 − 1,010) ÷ 0,025.
+lpprcz	DWA = 200 × 0,015 ÷ 0,025 = 120 mm.
+v9mgu0	Denizde 120 mm yükselir ve yaz markasına geri döner.
+137ci4x	Draft markaları başta 7,80 m, kıçta 8,60 m gösteriyor. Ortalama draftı bulun.
+10tk7qk	Baş ve kıç draftlarının ortalaması: (7,80 + 8,60) ÷ 2 = 8,20 m.
+enqlyc	Fark, 8,60 − 7,80 = 0,80 m, trimdir. Kıç daha derinde, yani gemi kıça trimlidir.
+ffjtzv	Hassas hesapta zabitler, orta kesit markalarını kullanarak tekne eğilmesini (kamburlaşma veya sarkma) de düzeltir.
+1qvhgek	TPC'si 30 t/cm olan bir gemi 1.500 t daha yüklüyor. Kaç santimetre daha derin yüzer?
+wylnvt	TPC, gemiyi mevcut draftında bir santimetre batıran ağırlıktır.
+f7nrxr	Batma = ağırlık ÷ TPC = 1.500 ÷ 30 = 50 cm.
+1rq0o25	50 cm, yani 0,50 m daha derin yüzer. Bu, bordaların neredeyse düz olduğu küçük değişiklikler için geçerlidir.
+1wsayqq	Bir dökme yük gemisi 11,80 m ortalama draftta yüzüyor. Yaz draftı 12,20 m ve TPC'si 60 t/cm. Daha ne kadar yük alabilir?
+1943eji	12,20 − 11,80 = 0,40 m = 40 cm daha batabilir.
+gk7402	Her santimetre 60 t alır: 40 × 60 = 2.400 t.
+1tjjzrh	Bunu yüklemeden önce zabitler, drafta ek olarak trimi ve gerilmeleri de yükleme bilgisayarında kontrol eder.
+1h5xr3y	Kamburlaşma durumunda tekne kirişi 6.000 MN·m eğilme momenti taşıyor. Teknenin güverte kesit modülü 40 m³. Güvertedeki eğilme gerilmesini bulun.
+ru997o	Gemi bir kiriş gibi eğilir: gerilme = eğilme momenti ÷ kesit modülü, σ = M ÷ Z.
+chsw42	σ = 6.000 MN·m ÷ 40 m³ = 150 MN/m², yani 150 MPa.
+1udd0x6	Kamburlaşmada güverte çekilir, yani bu bir çekme gerilmesidir.
+1p88w4h	Kurallar güvertede 175 MPa eğilme gerilmesine izin veriyor. Kesit modülü 40 m³ ise tekne ne kadar eğilme momenti taşıyabilir?
+1l69k7y	σ = M ÷ Z bağıntısını ters çevirin: M = σ × Z.
+6i8s9z	M = 175 MN/m² × 40 m³ = 7.000 MN·m.
+158lstw	Yükleme bilgisayarı, dalgalara pay bırakarak sakin su eğilme momentini izin verilen değerin altında tutar.
+13eip72	Bir konteyner 220486 numaralı yuvaya istiflenmiş. Hangi sıradadır?
+1kqj9ge	Numarayı üç çifte ayırın: bay 22, sıra 04, kat 86.
+12z2hif	Sıra 04: çift sayı, yani iskele tarafında, merkez hattından dışarı doğru ikinci sıra.
+j3g7ub	Kat 86 güvertededir, yukarı doğru üçüncü kat (82, 84, 86).
+1va9vfu	Bir ambar kapağı üzerindeki bir yığın en fazla 120 t olabilir. Planlamacı içine 30, 28, 26, 22 ve 20 t'luk konteynerler koymuş. Yığın sınırı kaç ton aşıyor?
+yjk2fz	Yığını toplayın: 30 + 28 + 26 + 22 + 20 = 126 t.
+jydqrs	Sınırın üstünde: 126 − 120 = 6 t.
+jxw0zs	Ağır bir konteyneri daha hafif biriyle değiştirin. Ağır konteynerler, stabilite ve bağlama için yığının altına da konur.
+1sulfia	Bir tanker 80.000 m³ ham petrol taşıyor. Her biri saatte 3.000 m³ basan üç yük pompası var. Tahliye kaç saat sürer?
+sms9ai	Pompalar birlikte saatte 3 × 3.000 = 9.000 m³ basar.
+c8d6f0	Süre = 80.000 ÷ 9.000 = 8,9 saat.
+1jlz7cb	Uygulamada daha uzun sürer: pompalar başlangıçta ve her tanktaki son petrolü boşaltırken yavaşlar.
+1trsxg7	sa
+rf3hc4	Bir tankta yoğunluğu 0,85 t/m³ olan 30.000 m³ petrol var. Petrolün kütlesi nedir?
+eoyyh9	Kütle = hacim × yoğunluk.
+2ss802	Kütle = 30.000 × 0,85 = 25.500 t.
+1u14vud	Petrol ısındıkça genleşir, bu yüzden gerçek bir yük 15 °C'deki hacme düzeltilerek ölçülür.
+jrhtko	Doğru: {a}.
+zj68st	Henüz değil. Adımlarınızı kontrol edin ya da çözümlü örneği açın.
+1t84dga	Önce cevabınızı yazın.
+1bo4gh9	Örnek {n}
+1ohda1r	{n}. örneğe cevabınız
+1ssrp1x	Çözümü gizle
+ay8dss	Çözümü göster
+yk46mk	Cevap: {a}
+120f4v4	Çözümlü örnekler
+1ales88	Bu dersle ilgili sınav tarzı sorular. Her birini önce kâğıt üzerinde çözün, sonra cevabınızı kontrol edin. Çözüm her adımı gösterir.
+oqqg2v	Kontrol et

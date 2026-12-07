@@ -3,7 +3,8 @@
 
     python3 tools/drawings/study.py
 
-Puts the code (refsOf, the stability model and stabLab) between /*STUDY*/ and /*end STUDY*/ before the 3D models,
+Also the worked examples (EX): exam-style questions under the technical lessons, with an answer check and the worked
+solution. Puts the code (refsOf, exOf and exBlock, the stability model and stabLab) between /*STUDY*/ and /*end STUDY*/ before the 3D models,
 the templates between <!--SRC:...--> markers, and a few one-line hooks into the Component (marked //STUDY), so
 running it again replaces them. Every text is a t('...') literal, so tools/i18n/extract.py finds it.
 """
@@ -95,6 +96,81 @@ REFS = {
     ],
 }
 
+# worked examples, exam style: lesson id: [(question, [steps], answer, decimals, unit)]
+# the unit is SI and is not translated, except 'h', which goes through t()
+EX = {
+    'stability': [
+        ('A bulk carrier has a light ship of 9,000 t with its centre of gravity 10.5 m above the keel. She loads 40,000 t of iron ore with its centre of gravity at 5.0 m, and 3,000 t of ballast in the double bottom at 0.9 m. Find her KG.',
+         ['Take moments about the keel: each weight times its height above the keel.',
+          'Light ship: 9,000 × 10.5 = 94,500 t·m. Ore: 40,000 × 5.0 = 200,000 t·m. Ballast: 3,000 × 0.9 = 2,700 t·m.',
+          'Total weight: 9,000 + 40,000 + 3,000 = 52,000 t. Total moment: 94,500 + 200,000 + 2,700 = 297,200 t·m.',
+          'KG = total moment ÷ total weight = 297,200 ÷ 52,000 = 5.72 m.'], 5.72, 2, 'm'),
+        ('A ship of 30,000 t displacement has KM 10.60 m and KG 8.20 m. One ballast tank is part full, with a free surface moment of 2,400 t·m. Find her GM, corrected for free surface.',
+         ['The free surface correction is the free surface moment divided by the displacement: 2,400 ÷ 30,000 = 0.08 m.',
+          'It acts as a rise of G: the fluid KG is 8.20 + 0.08 = 8.28 m.',
+          'GM = KM − fluid KG = 10.60 − 8.28 = 2.32 m.'], 2.32, 2, 'm'),
+        ('A ship with a GM of 1.20 m is heeled 10° by a gust of wind. Using the small-angle rule, find her righting lever GZ.',
+         ['At small angles, up to about 10° to 15°, the metacentre M stays put, and GZ = GM × sin θ.',
+          'sin 10° = 0.1736.',
+          'GZ = 1.20 × 0.1736 = 0.21 m.'], 0.2083, 2, 'm'),
+    ],
+    'loadline': [
+        ('A ship floats at her summer load line with a displacement of 40,000 t. Her TPC, the tonnes needed to sink her one centimetre, is 50. Find her fresh water allowance (FWA).',
+         ['The fresh water allowance is how much deeper the ship floats in fresh water than in sea water: FWA (mm) = Δ ÷ (4 × TPC).',
+          'FWA = 40,000 ÷ (4 × 50) = 40,000 ÷ 200 = 200 mm.',
+          'So in fresh water she may load until the summer mark is 200 mm under water: that is the F mark.'], 200, 0, 'mm'),
+        ('The same ship, with an FWA of 200 mm, loads in a dock where the water has a density of 1.010 t/m³. How far may the summer mark be under water when she finishes loading?',
+         ['Sea water is 1.025 t/m³ and fresh water 1.000 t/m³: a difference of 0.025.',
+          'The dock water allowance is the part of the FWA that matches this dock: DWA = FWA × (1.025 − 1.010) ÷ 0.025.',
+          'DWA = 200 × 0.015 ÷ 0.025 = 120 mm.',
+          'At sea she will rise 120 mm, back to her summer mark.'], 120, 0, 'mm'),
+        ('The draught marks read 7.80 m at the bow and 8.60 m at the stern. Find the mean draught.',
+         ['The mean of the forward and aft draughts: (7.80 + 8.60) ÷ 2 = 8.20 m.',
+          'The difference, 8.60 − 7.80 = 0.80 m, is the trim. The stern is deeper, so she trims by the stern.',
+          'For exact work the officers also correct for the hull bending (hogging or sagging), using the midship marks.'], 8.20, 2, 'm'),
+    ],
+    'cargo': [
+        ('A ship with a TPC of 30 t/cm loads another 1,500 t. How many centimetres deeper does she float?',
+         ['TPC is the weight that sinks the ship one centimetre, at her present draught.',
+          'Sinkage = weight ÷ TPC = 1,500 ÷ 30 = 50 cm.',
+          'She floats 50 cm, or 0.50 m, deeper. This works for small changes, where the sides are nearly straight.'], 50, 0, 'cm'),
+        ('A bulk carrier floats at a mean draught of 11.80 m. Her summer draught is 12.20 m and her TPC is 60 t/cm. How much more cargo may she load?',
+         ['She may sink 12.20 − 11.80 = 0.40 m = 40 cm more.',
+          'Each centimetre takes 60 t: 40 × 60 = 2,400 t.',
+          'Before loading it, the officers check the trim and the stresses on the loading computer, as well as the draught.'], 2400, 0, 't'),
+    ],
+    'hogsag': [
+        ('In a hogging condition the hull girder carries a bending moment of 6,000 MN·m. The section modulus of the hull at the deck is 40 m³. Find the bending stress in the deck.',
+         ['A ship bends like a beam: stress = bending moment ÷ section modulus, σ = M ÷ Z.',
+          'σ = 6,000 MN·m ÷ 40 m³ = 150 MN/m², which is 150 MPa.',
+          'In hogging the deck is pulled apart, so this is a tensile stress.'], 150, 0, 'MPa'),
+        ('The rules allow a bending stress of 175 MPa in the deck. With a section modulus of 40 m³, what bending moment may the hull carry?',
+         ['Turn σ = M ÷ Z round: M = σ × Z.',
+          'M = 175 MN/m² × 40 m³ = 7,000 MN·m.',
+          'The loading computer keeps the still water bending moment below the allowed value, leaving room for the waves.'], 7000, 0, 'MN·m'),
+    ],
+    'stowage': [
+        ('A container is stowed in slot 220486. Which row is it in?',
+         ['Split the number into three pairs: bay 22, row 04, tier 86.',
+          'Row 04: an even number, so it is on the port side, the second row out from the centre line.',
+          'Tier 86 is on deck, the third tier up (82, 84, 86).'], 4, 0, ''),
+        ('A stack on a hatch cover may weigh at most 120 t. The planner has put containers of 30, 28, 26, 22 and 20 t in it. By how many tonnes is the stack over its limit?',
+         ['Add up the stack: 30 + 28 + 26 + 22 + 20 = 126 t.',
+          'Over the limit: 126 − 120 = 6 t.',
+          'Swap a heavy box for a lighter one. Heavy boxes also belong low in the stack, for stability and for the lashings.'], 6, 0, 't'),
+    ],
+    'tankcargo': [
+        ('A tanker carries 80,000 m³ of crude oil. She has three cargo pumps, each pumping 3,000 m³ an hour. How long does it take to discharge her, in hours?',
+         ['Together the pumps move 3 × 3,000 = 9,000 m³ an hour.',
+          'Time = 80,000 ÷ 9,000 = 8.9 hours.',
+          'In practice it takes longer: the pumps slow down at the start and when draining the last oil from each tank.'], 8.89, 1, 'h'),
+        ('A tank holds 30,000 m³ of oil with a density of 0.85 t/m³. What is the mass of the oil?',
+         ['Mass = volume × density.',
+          'Mass = 30,000 × 0.85 = 25,500 t.',
+          'Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.'], 25500, 0, 't'),
+    ],
+}
+
 
 def js(s):
     return "t('" + s.replace('\\', '\\\\').replace("'", "\\'") + "')"
@@ -107,7 +183,46 @@ def refs_js():
     return 'function refsOf(id) {\n  const R = {\n' + ',\n'.join(rows) + '\n  };\n  return (R[id] || []).map(([s, w]) => ({ s, w }));\n}\n'
 
 
+def ex_js():
+    rows = []
+    for k, v in EX.items():
+        items = []
+        for q, steps, ans, dec, unit in v:
+            u = "t('h')" if unit == 'h' else "'" + unit + "'"
+            items.append(f"[{js(q)}, [" + ', '.join(js(x) for x in steps) + f"], {ans}, {dec}, {u}]")
+        rows.append(f"    {k}: [\n      " + ',\n      '.join(items) + ']')
+    return 'function exOf(id) {\n  const E = {\n' + ',\n'.join(rows) + '\n  };\n  return E[id] || [];\n}\n'
+
+
 CODE = r"""
+// ---------------- worked examples under a lesson: type an answer and check it, or open the worked solution
+function exBlock(comp, s) {
+  const list = s.view === 'learn' ? exOf(s.lesson) : [];
+  if (!list.length) return { on: false };
+  const loc = LANG === 'en' ? 'en' : LANG + '-' + LANG.toUpperCase();
+  const nf = (x, d) => (+x.toFixed(d)).toLocaleString(loc, { minimumFractionDigits: d, maximumFractionDigits: d });
+  const st = (k) => (s.ex && s.ex[k]) || { v: '', r: '', open: false };
+  // handlers can outlive a render, so each change reads the live state: f(current) gives the fields to change
+  const set = (k, f) => comp.setState((p) => { const cur = Object.assign({ v: '', r: '', open: false }, (p.ex || {})[k]);
+    return { ex: Object.assign({}, p.ex, { [k]: Object.assign(cur, f(cur)) }) }; });
+  // read "5,72", "5.72", "25,500" or "25.500": accept the answer if any reading of the number is close enough
+  const near = (v, ans, dec) => { const x = String(v).replace(/[\s\u00a0]/g, ''); if (!/^-?[0-9.,]+$/.test(x)) return false;
+    const tol = Math.max(Math.abs(ans) * 0.01, 0.5 * Math.pow(10, -dec));
+    return [x.replace(/,/g, '.'), x.replace(/,/g, ''), x.replace(/\./g, '').replace(/,/g, '.')].some((c) => { const n = Number(c); return c !== '' && isFinite(n) && Math.abs(n - ans) <= tol; }); };
+  const items = list.map(([q, steps, ans, dec, unit], i) => {
+    const k = s.lesson + '-' + i, e = st(k), a = nf(ans, dec) + (unit ? ' ' + unit : '');
+    const res = e.r === 'ok' ? tf('Right: {a}.', { a }) : e.r === 'no' ? t('Not yet. Check your steps, or open the worked solution.') : e.r === 'empty' ? t('Type your answer first.') : '';
+    return { n: tf('Example {n}', { n: i + 1 }), q, unit, value: e.v, inputLabel: tf('Your answer to example {n}', { n: i + 1 }),
+      onInput: (ev) => { const v = ev.target.value; set(k, () => ({ v, r: '' })); },
+      check: () => set(k, (c) => ({ r: String(c.v).trim() === '' ? 'empty' : near(c.v, ans, dec) ? 'ok' : 'no' })),
+      res, hasRes: res !== '', resStyle: 'margin:0;font-size:14px;font-weight:700;color:' + (e.r === 'ok' ? '#2E7D4F' : e.r === 'no' ? '#B3261E' : '#4A5A66'),
+      open: e.open, openOn: e.open ? 'true' : 'false', toggle: () => set(k, (c) => ({ open: !c.open })), toggleLabel: e.open ? t('Hide the worked solution') : t('Show the worked solution'),
+      steps: steps.map((x, j) => ({ n: j + 1, x })), answer: tf('Answer: {a}', { a }) };
+  });
+  return { on: true, h: t('Worked examples'), intro: t('Exam-style questions on this lesson. Work each one out on paper first, then check your answer. The worked solution shows every step.'),
+    checkLabel: t('Check'), items };
+}
+
 // ---------------- the stability lab: a box-shaped bulk carrier, loaded with sliders; exact GZ by clipping the heeled section
 const LAB = { L: 180, B: 32, D: 18, TS: 12.2, RHO: 1.025, LS: [9000, 10.5], KG: { ore: 5.0, grain: 9.8 },
   DB: [9000, 0.9, 7380], TT: [6000, 15.5, 922], DK: [12000, 21] };
@@ -300,12 +415,44 @@ LAB_TPL = """<!--SRC:lab--><sc-if value="{{lab.on}}" hint-placeholder-val="{{ fa
 </section>
 </sc-if><!--end SRC:lab-->"""
 
+EX_TPL = """<!--SRC:ex--><sc-if value="{{ex.on}}" hint-placeholder-val="{{ false }}">
+<section aria-label="{{ex.h}}" style="background: #FFFDF8; border: 1px solid #D6CFBF; border-radius: 16px; padding: 18px 22px 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 22px; line-height: 1.2">{{ex.h}}</h2>
+<p style="margin: 0; color: #33444F; max-width: 760px">{{ex.intro}}</p>
+</div>
+<sc-for list="{{ex.items}}" as="it" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 14px; border-top: 1px solid #ECE6D8">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #B8441A; font-weight: 700">{{it.n}}</p>
+<p style="margin: 0; color: #0B2233; max-width: 760px">{{it.q}}</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<input type="text" inputmode="decimal" autocomplete="off" value="{{it.value}}" onChange="{{it.onInput}}" aria-label="{{it.inputLabel}}" style="width: 130px; height: 40px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #B9B09C; background: #FFFFFF; color: #0B2233; font: inherit; font-size: 15px">
+<span style="font-weight: 600; color: #33444F">{{it.unit}}</span>
+<button onClick="{{it.check}}" style="min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid #0B2233; background: #0B2233; color: #F3F0E8; font-weight: 600; font-size: 14px">{{ex.checkLabel}}</button>
+<button onClick="{{it.toggle}}" aria-expanded="{{it.openOn}}" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #D6CFBF; background: #FFFDF8; color: #0B2233; font-weight: 600; font-size: 14px">{{it.toggleLabel}}</button>
+</div>
+<p style="{{it.resStyle}}" aria-live="polite">{{it.res}}</p>
+<sc-if value="{{it.open}}" hint-placeholder-val="{{ false }}">
+<div style="background: #F3F0E8; border-radius: 10px; padding: 12px 16px; display: flex; flex-direction: column; gap: 6px">
+<ol style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; color: #33444F; font-size: 15px; line-height: 1.5">
+<sc-for list="{{it.steps}}" as="sp" hint-placeholder-count="3">
+<li>{{sp.x}}</li>
+</sc-for>
+</ol>
+<p style="margin: 0; font-weight: 800; color: #0B2233">{{it.answer}}</p>
+</div>
+</sc-if>
+</div>
+</sc-for>
+</section>
+</sc-if><!--end SRC:ex-->"""
+
 # one-line hooks into the Component, each with a //STUDY tag and an anchor it goes after
 HOOKS = [
     ("wordsLabel: t('Words in this lesson:'),", " refs: refsOf(L.id), hasRefs: refsOf(L.id).length > 0, //STUDY"),
-    ("details: det, hasDetails: det.length > 0,", " refs: refsOf(S.id), hasRefs: refsOf(S.id).length > 0, lab: stabLab(this, s), //STUDY"),
+    ("details: det, hasDetails: det.length > 0,", " refs: refsOf(S.id), hasRefs: refsOf(S.id).length > 0, lab: stabLab(this, s), ex: exBlock(this, s), //STUDY"),
     ("details: t('Vessel details'), close: t('Close'),", " refs: t('Sources and rules'), refsNote: t('The main rules and books behind this page. The guide simplifies them: for study or work, read the source itself.'), //STUDY"),
-    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 } /*STUDY*/"),
+    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {} /*STUDY*/"),
 ]
 
 
@@ -313,11 +460,11 @@ if __name__ == '__main__':
     s = open(P, encoding='utf-8').read()
     # code
     s = re.sub(r'/\*STUDY\*/\n.*?/\*end STUDY\*/\n', '', s, flags=re.S)
-    code = '/*STUDY*/\n' + refs_js() + CODE.strip() + '\n/*end STUDY*/\n'
+    code = '/*STUDY*/\n' + refs_js() + ex_js() + CODE.strip() + '\n/*end STUDY*/\n'
     a = s.index('/*H3D*/')
     s = s[:a] + code + s[a:]
     # templates
-    s = re.sub(r'<!--SRC:(ship|lesson|lab)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
+    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
     det = '{{f.v}}</dd></div>\n</sc-for>\n</dl>\n'
     assert s.count(det) == 1
     s = s.replace(det, det + SRC_SHIP + '\n')
@@ -326,12 +473,12 @@ if __name__ == '__main__':
     s = s[:i] + SRC_LESSON + '\n' + s[i:]
     note = '<p style="margin: 0; font-size: 13px; color: #4A5A66">{{an.note}}</p>\n'
     assert s.count(note) == 1
-    s = s.replace(note, LAB_TPL + '\n' + note)
+    s = s.replace(note, LAB_TPL + '\n' + EX_TPL + '\n' + note)
     # hooks
-    s = re.sub(r', lab: \{ type: [^}]*\} /\*STUDY\*/', '', s)
+    s = re.sub(r', lab: \{ type: [^}]*\}(, ex: \{\})? /\*STUDY\*/', '', s)
     s = re.sub(r' refs: [^\n]*?//STUDY', '', s)
     for anchor, add in HOOKS:
         assert s.count(anchor) == 1, anchor
         s = s.replace(anchor, anchor + add)
     open(P, 'w', encoding='utf-8').write(s)
-    print('study layer written:', sum(len(v) for v in REFS.values()), 'references on', len(REFS), 'pages and lessons, and the stability lab')
+    print('study layer written:', sum(len(v) for v in REFS.values()), 'references on', len(REFS), 'pages and lessons,', sum(len(v) for v in EX.values()), 'worked examples on', len(EX), 'lessons, and the stability lab')

@@ -2529,3 +2529,73 @@ n0q0f5	Diepgang binnen het zomermerk
 fh1l5v	Bronnen en regels
 dxrzj	De belangrijkste regels en boeken achter deze pagina. De gids vereenvoudigt ze: lees voor studie of werk de bron zelf.
 19qc1fk	De dekrand gaat bij ongeveer {d}° onder water. Daarna wordt het waterlijnvlak smaller, dus groeit GZ langzamer en neemt later af.
+itfrwp	Een bulkcarrier heeft een leeggewicht van 9.000 t met het zwaartepunt 10,5 m boven de kiel. Ze laadt 40.000 t ijzererts met het zwaartepunt op 5,0 m, en 3.000 t ballast in de dubbele bodem op 0,9 m. Bereken haar KG.
+vyhf6l	Neem momenten om de kiel: elk gewicht maal zijn hoogte boven de kiel.
+1ikueln	Leeg schip: 9.000 × 10,5 = 94.500 t·m. Erts: 40.000 × 5,0 = 200.000 t·m. Ballast: 3.000 × 0,9 = 2.700 t·m.
+svuckp	Totaal gewicht: 9.000 + 40.000 + 3.000 = 52.000 t. Totaal moment: 94.500 + 200.000 + 2.700 = 297.200 t·m.
+1o8bhny	KG = totaal moment ÷ totaal gewicht = 297.200 ÷ 52.000 = 5,72 m.
+vcc9xy	Een schip met een waterverplaatsing van 30.000 t heeft KM 10,60 m en KG 8,20 m. Eén ballasttank is halfvol, met een vrij-vloeistofoppervlaktemoment van 2.400 t·m. Bereken haar GM, gecorrigeerd voor vrij vloeistofoppervlak.
+1wosm09	De correctie voor vrij vloeistofoppervlak is het moment gedeeld door de waterverplaatsing: 2.400 ÷ 30.000 = 0,08 m.
+wh76ab	Ze werkt als een stijging van G: de vloeistof-KG is 8,20 + 0,08 = 8,28 m.
+r2j5uj	GM = KM − vloeistof-KG = 10,60 − 8,28 = 2,32 m.
+13glajj	Een schip met een GM van 1,20 m helt 10° door een windvlaag. Bereken met de regel voor kleine hoeken haar oprichtende arm GZ.
+jgwyn7	Bij kleine hoeken, tot ongeveer 10° à 15°, blijft het metacentrum M op zijn plaats, en GZ = GM × sin θ.
+1ks6fze	sin 10° = 0,1736.
+1lb3dr1	GZ = 1,20 × 0,1736 = 0,21 m.
+ptt8wu	Een schip ligt op haar zomermerk met een waterverplaatsing van 40.000 t. Haar TPC, de tonnen die nodig zijn om haar één centimeter te laten zakken, is 50. Bereken haar zoetwatertoeslag (FWA).
+r96e19	De zoetwatertoeslag is hoeveel dieper het schip in zoet water ligt dan in zeewater: FWA (mm) = Δ ÷ (4 × TPC).
+5eqqsb	FWA = 40.000 ÷ (4 × 50) = 40.000 ÷ 200 = 200 mm.
+1ghd1ev	In zoet water mag ze dus laden tot het zomermerk 200 mm onder water ligt: dat is het F-merk.
+1p8begt	Hetzelfde schip, met een FWA van 200 mm, laadt in een dok waar het water een dichtheid heeft van 1,010 t/m³. Hoe ver mag het zomermerk onder water liggen als ze klaar is met laden?
+19mkyfi	Zeewater is 1,025 t/m³ en zoet water 1,000 t/m³: een verschil van 0,025.
+51v1aw	De dokwatertoeslag is het deel van de FWA dat bij dit dok hoort: DWA = FWA × (1,025 − 1,010) ÷ 0,025.
+lpprcz	DWA = 200 × 0,015 ÷ 0,025 = 120 mm.
+v9mgu0	Op zee komt ze 120 mm omhoog, terug op haar zomermerk.
+137ci4x	De diepgangsmerken lezen 7,80 m voor en 8,60 m achter. Bereken de gemiddelde diepgang.
+10tk7qk	Het gemiddelde van de diepgang voor en achter: (7,80 + 8,60) ÷ 2 = 8,20 m.
+enqlyc	Het verschil, 8,60 − 7,80 = 0,80 m, is de trim. De achtersteven ligt dieper, dus ze is stuurlastig.
+ffjtzv	Voor nauwkeurig werk corrigeren de officieren ook voor het doorbuigen van de romp (opbuigen of doorbuigen), met de merken midscheeps.
+1qvhgek	Een schip met een TPC van 30 t/cm laadt nog 1.500 t. Hoeveel centimeter dieper ligt ze?
+wylnvt	TPC is het gewicht dat het schip bij haar huidige diepgang één centimeter laat zakken.
+f7nrxr	Inzinking = gewicht ÷ TPC = 1.500 ÷ 30 = 50 cm.
+1rq0o25	Ze ligt 50 cm, of 0,50 m, dieper. Dit geldt voor kleine veranderingen, waar de zijden bijna recht zijn.
+1wsayqq	Een bulkcarrier ligt op een gemiddelde diepgang van 11,80 m. Haar zomerdiepgang is 12,20 m en haar TPC 60 t/cm. Hoeveel lading mag ze nog laden?
+1943eji	Ze mag nog 12,20 − 11,80 = 0,40 m = 40 cm zakken.
+gk7402	Elke centimeter is 60 t: 40 × 60 = 2.400 t.
+1tjjzrh	Voordat ze die laden, controleren de officieren naast de diepgang ook de trim en de spanningen op de laadcomputer.
+1h5xr3y	Bij opbuigen draagt de rompbalk een buigend moment van 6.000 MN·m. Het weerstandsmoment van de romp bij het dek is 40 m³. Bereken de buigspanning in het dek.
+ru997o	Een schip buigt als een balk: spanning = buigend moment ÷ weerstandsmoment, σ = M ÷ Z.
+chsw42	σ = 6.000 MN·m ÷ 40 m³ = 150 MN/m², dat is 150 MPa.
+1udd0x6	Bij opbuigen wordt het dek uit elkaar getrokken, dus dit is een trekspanning.
+1p88w4h	De regels staan een buigspanning van 175 MPa in het dek toe. Welk buigend moment mag de romp dragen bij een weerstandsmoment van 40 m³?
+1l69k7y	Draai σ = M ÷ Z om: M = σ × Z.
+6i8s9z	M = 175 MN/m² × 40 m³ = 7.000 MN·m.
+158lstw	De laadcomputer houdt het buigend moment in vlak water onder de toegestane waarde, zodat er ruimte blijft voor de golven.
+13eip72	Een container staat in slot 220486. In welke rij staat hij?
+1kqj9ge	Splits het nummer in drie paren: bay 22, rij 04, laag 86.
+12z2hif	Rij 04: een even getal, dus aan bakboord, de tweede rij vanaf de middellijn.
+j3g7ub	Laag 86 staat aan dek, de derde laag omhoog (82, 84, 86).
+1va9vfu	Een stapel op een luik mag ten hoogste 120 t wegen. De planner heeft er containers van 30, 28, 26, 22 en 20 t in gezet. Hoeveel ton zit de stapel boven de grens?
+yjk2fz	Tel de stapel op: 30 + 28 + 26 + 22 + 20 = 126 t.
+jydqrs	Boven de grens: 126 − 120 = 6 t.
+jxw0zs	Wissel een zware box voor een lichtere. Zware boxen horen bovendien onder in de stapel, voor de stabiliteit en voor de sjorringen.
+1sulfia	Een tanker vervoert 80.000 m³ ruwe olie. Ze heeft drie ladingpompen die elk 3.000 m³ per uur pompen. Hoeveel uur duurt het lossen?
+sms9ai	Samen verpompen de pompen 3 × 3.000 = 9.000 m³ per uur.
+c8d6f0	Tijd = 80.000 ÷ 9.000 = 8,9 uur.
+1jlz7cb	In de praktijk duurt het langer: de pompen gaan trager bij het begin en bij het leegzuigen van de laatste olie uit elke tank.
+1trsxg7	u
+rf3hc4	Een tank bevat 30.000 m³ olie met een dichtheid van 0,85 t/m³. Wat is de massa van de olie?
+eoyyh9	Massa = volume × dichtheid.
+2ss802	Massa = 30.000 × 0,85 = 25.500 t.
+1u14vud	Olie zet uit als ze warmer wordt, dus een echte lading wordt gemeten met een correctie naar het volume bij 15 °C.
+jrhtko	Goed: {a}.
+zj68st	Nog niet. Controleer je stappen, of open de uitgewerkte oplossing.
+1t84dga	Typ eerst je antwoord.
+1bo4gh9	Voorbeeld {n}
+1ohda1r	Je antwoord op voorbeeld {n}
+1ssrp1x	Uitwerking verbergen
+ay8dss	Uitwerking tonen
+yk46mk	Antwoord: {a}
+120f4v4	Uitgewerkte voorbeelden
+1ales88	Examenvragen bij deze les. Werk ze eerst op papier uit en controleer dan je antwoord. De uitwerking toont elke stap.
+oqqg2v	Controleer
