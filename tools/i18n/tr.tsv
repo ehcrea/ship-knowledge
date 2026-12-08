@@ -2641,3 +2641,405 @@ extlan	Baş draft
 1rlsfuv	Sakin suda tekne mukavemeti
 1t08tto	Bu yükleme tekneyi izin verilen mukavemet içinde tutuyor: gemi sefere çıkabilir.
 vzop4j	Bu yükleme tekneyi aşırı zorluyor ya da gemiyi fazla derin yüklüyor: gemi sefere çıkmadan önce değiştirin.
+1du1zqr	Gemi rıhtıma yanaşırken usturmaçalar ne işe yarar?
+1yr958q	Gemiyi rıhtıma doğru çeker
+5nzzsr	Geminin ileri gitmesini durdurur
+ubk9gr	Çarpmayı karşılar ve gövdeyi rıhtımdan uzak tutar
+6er1iv	Usturmaçalar gövde ile rıhtım kenarı arasında durur, çarpmayı karşılar ve sacları birbirinden uzak tutar.
+1dpxstu	Hangi halatlar geminin rıhtım boyunca ileri ya da geri kaymasını önler?
+3fxx8v	Yalnızca baş ve kıç halatları
+ki7cmz	Spring halatları geminin bordası boyunca uzanır, bu yüzden onu ileri ya da geri gitmeye karşı tutar.
+4kc080	Mürettebat limanda halatları neden sürekli kontrol eder?
+oah58t	Halatlar ıslanınca kısalır
+1h4japd	Gemi gelgitle ve yüklemeyle iner ve kalkar
+yqejzz	Kanun her saat yeni halat ister
+d2isl0	Gemi inip kalktıkça halatlar boşalır ya da fazla gerilir, bu yüzden sürekli ayarlanmalıdır.
+1ashd56	Büyük bir gemi rıhtıma yanlamasına yanaşmak için neden yardıma ihtiyaç duyar?
+3vcswk	Makinesi tornistan yapamaz
+iebxaf	Dümeni onu yanlamasına itemez
+1ertv0v	Rıhtımlar onun için çok sığdır
+164srpq	Büyük bir gemi kendi dümeniyle yanlamasına gidemez, bu yüzden bir römorkör ve baş itici onu iter.
+4c9ut4	Baş itici nedir?
+xg93gy	Baştaki küçük bir demir
+6pt3d9	Başta, enine bir tünel içindeki pervane
+1y8jkk9	Başı içeri çeken bir halat
+i32r47	Suyu bir yana fırlatır, böylece baş öbür yana gider.
+clj28r	Römorkör ne zaman ayrılır?
+1mobypm	Gemi durur durmaz
+11i23ht	Gemi halatlarıyla tutulduğunda
+sox8i0	Gemi rıhtıma varmadan önce
+k2miqq	İlk halatlar karaya verilir ve gemi tutulunca römorkör ayrılır.
+1tj52a8	Gece başka bir geminin yalnızca kırmızı fenerini görüyorsunuz. Onun hangi tarafına bakıyorsunuz?
+2e2usm	İskele tarafına
+1pd5k5z	Sancak tarafına
+12issgq	Kıçına
+17l1cer	Kırmızı borda feneri iskele tarafında, yeşil olan sancak tarafındadır.
+g00chp	Makineyle yürüyen iki gemi karşı karşıya geliyor. İkisi de ne yapar?
+4hdt6e	Sancağa döner ve iskeleden iskeleye geçer
+hquqzx	İskeleye döner ve sancaktan sancağa geçer
+1szpb5a	İkisi de durur
+bnrf9o	İkisi de rotasını sancağa değiştirir, böylece iskele tarafları birbirine bakarak geçerler.
+1xe7zxn	İki gemi rotaları kesişerek ilerliyor. Hangisi yol verir?
+3j4h9c	Büyük olan
+1r4nqx9	Hızlı olan
+1r698lt	Diğerini kendi sancak tarafında gören
+l63juh	Diğer geminin kırmızı fenerini görür, sancağa döner ve onun kıçından geçer.
+1rz8qj6	Pervane suyu geriye ittiğinde gemi neden ileri gider?
+194dh7	Su gemiyi çeker
+4sp5hg	Su, pervaneyi eşit bir kuvvetle ileri iter
+1iq1fbc	Şaft deniz tabanına dayanır
+1h4m8x	Her itmenin eşit ve zıt bir karşı itmesi vardır: bu tepki itme kuvvetidir.
+131ms4w	İtme kuvvetini şafttan gövdeye hangi parça aktarır?
+1qgjzeu	Dümen
+9f9ujo	Kıç şaft yatağı
+7smivk	Baskı yatağı
+9fsu7j	Baskı yatağı şaftın itmesini alır ve gövdeye aktarır.
+1axfmwt	Dümen çok düşük hızda neden az etki eder?
+6pagv1	Çok küçüktür
+xkvsjq	Yanından az su akar
+bxvcla	Makine kapalıdır
+97fjpv	Dümen su akışını saptırarak çalışır; akış azsa kuvvet de azdır.
+11l4msj	Genellikle ne kadar zincir kaloma edilir?
+1qhwiym	Tam su derinliği kadar
+1h65w5o	Su derinliğinin birkaç katı
+b9lpc3	Su derinliğinin yarısı
+1s2m59d	Zincirin çoğu deniz tabanında yatmalıdır, bu yüzden derinliğin birkaç katı gerekir.
+134xe79	Deniz tabanında yatan zincir ne işe yarar?
+1t0hdwv	Geminin rüzgârla dönmesini önler
+ncmnaw	Demirdeki çekişi yatay tutar, böylece demir tabana gömülür
+1pr5lb6	Başı aşağıda tutar
+1ot3f47	Yatay çekiş demiri tabana gömer; yukarı doğru bir çekiş onu söker.
+pezm48	Gemi demirlerken başı hangi yöne bakar?
+dlnftp	Akıntıya ya da rüzgâra karşı
+1sjylvm	Akıntıya dik
+17jr7hn	Rüzgârı arkasına alarak
+1bpsvdo	Akıntıya ya da rüzgâra karşı giderek noktanın üstünde durabilir ve zinciri sermek için geriye sürüklenebilir.
+4y1y2v	Boş bir gemi neden balast suyu alır?
+197abgo	Daha derin ve dengeli oturmak ve pervaneyi su altında tutmak için
+vbw53v	Tanklarını temizlemek için
+xjokmu	Daha hızlı gitmek için
+1yoxdon	Boş bir gemi suyun üstünde yüksekte durur; balast onu aşağı indirir, böylece dengeli olur, pervane ve dümen çalışır.
+ujcbyd	Geminin ortasındaki fazla yük tekneyi büker. Buna ne denir?
+1nrbkxl	Meyil
+1nc68gb	Orta kısım aşağı iner: sarkma. Uçlarda fazla ağırlık kamburlaşmaya yol açar.
+5a639s	Başka bir limandan gelen balast suyu dışarı basılmadan önce neden arıtılır?
+rtklma	Daha hafif olsun diye
+eegm35	Deniz canlılarını yeni bir yere taşımasın diye
+140j00u	Pompalar daha uzun dayansın diye
+h79kmc	Bir denizden gelen hayvan ve bitkiler başka bir denizde zarar verebilir, bu yüzden balast suyu arıtılır.
+t68933	Geminin tüm ağırlığı hangi noktadan etki eder?
+1snnf0w	Sephiye merkezi, B
+1uuhk61	Metasantr, M
+1mphp6f	Ağırlık merkezi, G
+kxmysx	Gemideki tüm ağırlık G'den dosdoğru aşağı etki eder.
+194r89z	Gemi meyil yapınca sephiye merkezi B neden kayar?
+1dkqp35	Su altındaki biçim değişir
+yqmwui	Yük kayar
+20x7pb	Gemi ağırlaşır
+ftmj65	Alçak tarafta teknenin daha çok kısmı suya girer, bu yüzden B o tarafa kayar.
+1tx23n4	G, M'nin üstüne çıkarsa ne olabilir?
+17pm9rl	Gemi daha çok yatar ve alabora olabilir
+1o8k1nj	Gemi daha hızlı doğrulur
+13jaez	Hiçbir şey değişmez
+16ewdp9	G, M'nin üstündeyken ağırlık ve kaldırma kuvveti gemiyi geri değil, daha çok yatırır.
+fh41aj	Bir jack-up platformu yeni bir sondaj sahasına nasıl gider?
+cz40ku	Kendi makineleriyle seyreder
+p4f8ke	Ayakları üzerinde yürür
+120jnb3	Römorkörler onu çeker
+2hrigo	Uzağa gidecek makineleri yoktur, bu yüzden römorkörler onu bir mavna gibi çeker.
+w24b7h	Gövde kalkmadan önce neden balast alır?
+9mva5j	Gövdeyi hafifletmek için
+bxjugb	Ayakları temizlemek için
+142g97d	Ayakları deniz tabanına sıkıca bastırmak için
+p8anyu	Bu ek ağırlık, yani ön yükleme, gövde kaldırılmadan önce ayakları dener ve yerine oturtur.
+1sfu66v	Hava boşluğu nedir?
+pd3qyo	Dalgalarla gövde arasındaki açıklık
+1wbh26	Ayakların içindeki boşluk
+pabww1	İki platform arasındaki boşluk
+1qq56j5	Gövde, en büyük dalgalar altından geçebilecek kadar yükseğe kaldırılır.
+5wdu2k	Gemi yükselirken kilit havuzunu ne doldurur?
+16u0rxa	Büyük pompalar
+vjkim5	Yüksekteki kanaldan aşağı akan su
+3m703l	Yağmur ve nehirler
+1qbia39	Pompaya gerek yoktur: su tünellerden kendiliğinden aşağı akar.
+9q0q8p	Havuz dolmadan önce alt kapı neden kapatılır?
+w3gmrh	Su alçaktaki kanala akıp gitmesin diye
+dbnjwf	Başka gemiler girmesin diye
+hk1w8y	Gemiyi sabit tutmak için
+rpqjlf	İki yandan kapanınca havuz yüksek seviyeye kadar dolabilir.
+14i5tk9	Bir gemi kilitten nasıl aşağı iner?
+ku32zv	Gemi vinçlerle indirilir
+32kqe9	Havuz alçaktaki kanala boşaltılır
+1s76as8	Havuz pompalarla kurutulur
+1ixbj0h	Tersi olur: su alçaktaki kanala akar ve gemi yüzerek aşağı iner.
+zhzf5s	Birçok yüzer sondaj platformu neden sekiz ya da daha fazla demir kullanır?
+15y2fpt	Her yönde yerinde tutulmak için
+xk27ph	Tek bir demir çok ağır olduğu için
+tzluq4	Platformun batmasını önlemek için
+bxdy8c	Çevresine yayılmış demirler platformu her yönden gelen rüzgâra ve akıntıya karşı tutar.
+10y00u6	Demir elleçleme gemisi demiri nerede taşır?
+lor7lq	Başından sarkıtarak
+18d6w9v	Ambarının içinde
+1ohqkvx	Açık kıç güvertesinde
+1pev952	Platformun vinci demiri AHTS'nin açık kıç güvertesine indirir.
+1mxycrg	Sonunda demir hattı nasıl gerilir?
+1fptdw2	Römorkör daha güçlü çeker
+1s05g8k	Platformun vinci zinciri toplar
+pat7zo	Dalgıçlar onu gerer
+k8750v	Platform, demir tabana gömülüp hat gerilene kadar zinciri toplar.
+buljp8	Bir tankerin yük tanklarına neden inert gaz basılır?
+18ybzn0	Petrolü daha hızlı dışarı itmek için
+1o7ozyf	Petrolü sıcak tutmak için
+d97x2k	Havayla karışan petrol buharı patlayabilir
+lnn51m	İnert gazda çok az oksijen vardır, bu yüzden petrolün üstündeki buhar yanamaz.
+zmgm1x	Tanker tahliye ederken petrolü karaya kimin pompaları basar?
+1vq906y	Terminaldeki pompalar
+6ryzsn	Geminin kendi yük pompaları
+c83b63	Pompa yok: kendiliğinden akar
+pkjngz	Tahliyede geminin pompaları petrolü karaya basar; yüklemede karadaki pompalar onu gemiye basar.
+sh8ok3	Boş bir tanker bir sonraki sefer için neden balast alır?
+1itu4v7	Yük tanklarını temizlemek için
+1czxg0i	Bir sonraki limana su taşımak için
+1w9iybb	Boşken çok daha yüksekte yüzer
+1uqagrl	Balast onu sefer için güvenli bir draft'a indirir.
+1hzlgq8	Bir ro-ro gemisi ne taşır?
+91r1f2	Hücrelere istiflenmiş konteynerler
+1dhi8x3	Petrol ve gaz
+gwv5s4	Tekerlekli yük
+12waqvt	Ro-ro, "roll-on, roll-off" demektir: otomobiller, kamyonlar ve treylerler kendi tekerlekleriyle biner ve iner.
+1c8rlyb	Her araç neden güverteye bağlanır?
+w8ishs	Gemi yalpa yaptığında kaymasın diye
+1qfis1z	Çalınmasın diye
+1g4ossb	Temiz kalsın diye
+16uodao	Denizde kayan bir yük gemiye zarar verebilir ve onu yatırabilir.
+1ewhyea	Bazı güverteler neden yükseltilip alçaltılabilir?
+1yr20l2	Gemiyi hafifletmek için
+1wbhoqu	Yüksek kamyonlara ve makinelere yer açmak için
+1m4vort	Daha hızlı yüklemek için
+tp70df	Güverteleri oynatmak aralarındaki yüksekliği değiştirir.
+xphwj7	Dümen tam alana basılınca kıç önce hangi yöne savrulur?
+6qw64n	Dönüşün içine doğru
+17o0lmf	Dışarı, dönüşten uzağa
+1cxkeml	Hiç oynamaz
+qkr9lz	Dümene çarpan su kıçı yanlamasına, dönüşten uzağa iter.
+flmz4a	İleri giden bir gemi hangi nokta etrafında döner?
+1dr4gvm	Baştan boyunun yaklaşık üçte biri kadar gerideki bir nokta
+19fjfpd	Ortası
+1lwkudu	O nokta dönme noktasıdır: baş içeri savrulur, kıç geniş açılır.
+14akfs5	İlerleme (advance) nedir?
+lp11jb	Yanlamasına ne kadar kaydığı
+luu2z7	Dönüşteki en yüksek hızı
+13ray70	Rotası 90° değişene kadar ne kadar ileri gittiği
+1hdw392	Yanlamasına mesafe yanal kaymadır; 180°'den sonra ise taktik çaptır.
+6arvl5	Fribord nedir?
+2lnfxc	Geminin su altındaki derinliği
+16ez7kr	Güvertenin genişliği
+1807wm5	Güverte hattından suya kadar borda yüksekliği
+1pbnamm	Fribord, yedek olarak suyun üstünde tutulan teknedir.
+1r7ca1v	Bir gemi tatlı suda neden daha derin yüklenebilir?
+oef5tj	Tatlı suyun yoğunluğu daha azdır, bu yüzden denizde yeniden yükselir
+jkru6x	Nehirlerde dalga yoktur
+ub43v8	Tatlı su daha ağırdır
+13yu98q	Daha yoğun deniz suyunda daha yüksekte, deniz suyu markasına kadar yüzer.
+1mgidtm	Su, 8,40 m'yi gösteren draft rakamının alt kenarına tam değiyor. Draft nedir?
+14fu0oo	8,40 m
+171t2tr	8,30 m
+16glc7p	8,50 m
+1xhkqco	Su bir rakamın alt kenarına değdiği yerde draft o rakamdır. Rakamlar 10 cm yüksekliğinde ve 20 cm aralıklıdır.
+1nppvw8	Genel alarm nedir?
+1j0b07x	Bir uzun ses
+1gxrg4	Yedi veya daha fazla kısa ve bir uzun ses
+1hwc98g	Üç kısa ses
+1f2w6k7	Herkes sıcak giysiler ve can yeleği giyer ve toplanma istasyonuna gider.
+13xsskk	Serbest düşüşlü bir can filikasında herkes hangi yöne bakarak oturur?
+ttusnm	Öne bakarak
+17ovdtu	Yana bakarak
+1x86uiu	Kıça bakarak
+qom0cv	Kıça bakarak oturanlar, filika suya çarptığında koltuklarına bastırılır.
+4jpi51	Gemi, sal atılmadan önce batarsa salı ne serbest bırakır?
+o4aw1p	Kaptanın telsizi
+1dquo9h	Bir zamanlayıcı
+753xit	Hidrostatik bir serbest bırakma mekanizması
+15yuq1a	Birkaç metre su altında kabı serbest bırakır, sal yüzeye çıkar ve şişer.
+6exj03	Helikopter neden rüzgâra karşı iner?
+1m4duuf	Pilot daha iyi görür
+y37znn	Dönüşte daha az yakıt harcar
+677i60	Rotor, yere göre düşük hızda ek kaldırma kuvveti kazanır
+1678a9r	Rotorun üstünden akan hava kaldırma kuvveti verir, bu yüzden karşı rüzgâr düşük yer hızında yardımcı olur.
+zon0nv	Yolcular helikopterden nasıl ayrılmalıdır?
+1940o4o	Kuyruğun yanından
+1twc6r4	Öne doğru, pilotun onları görebileceği yerden
+1gu14v7	Hangi yol en kısaysa
+126u2at	Asla kuyruk rotoruna doğru yürümezler.
+1onzhu4	Pilota rüzgârın hangi yönden estiğini ne gösterir?
+nmr9ec	H harfi
+142w0w2	Rüzgâr çorabı
+1otx57t	Güvenlik ağı
+8v1eh1	Rüzgâr çorabı rüzgârın estiği yöne doğru uzanır.
+6ox2om	Gemi, kılavuz merdiveni rüzgâraltı tarafta kalacak şekilde neden döner?
+18sofkf	Köprüüstüne daha yakındır
+1txlzav	Rüzgârdan ve dalgalardan korunur
+1trf30e	Kılavuz botu baştan gelmek zorundadır
+2208fr	Rüzgâraltı tarafta su, kılavuz botu ve tırmanış için daha sakindir.
+qy6zb0	H flaması ne demektir?
+90z4mt	Kılavuz istiyorum
+1pqc6bw	Gemide kılavuz var
+14r8byk	Sancağa dönüyorum
+1pxpyg8	G flaması "Kılavuz istiyorum" demektir; H flaması ise kılavuzun gemide olduğunu bildirir.
+1bugeop	Kılavuz gemideyken gemiye kim komuta eder?
+11afxw2	Kılavuz
+hpqhyo	Kaptan
+h267ab	Liman başkanı
+1srb6ul	Kılavuz tavsiye verir; komuta kaptandadır.
+1e85mpt	Bir trol ağının ağzını ne açık tutar?
+4d9c5e	Çelik bir çerçeve
+1pf2mc3	Yalnızca teknenin hızı
+7ab71s	Açılı trol kapılarına bastıran su
+bo2g11	Su kapıları birbirinden ayırır; şamandıralar ağın üstünü kaldırır.
+1aeck0w	Bir trol teknesi ağını yaklaşık hangi hızla çeker?
+1hpr54h	15 ile 20 knot
+ffrmbs	1 knottan az
+fwp4is	3 ile 4 knot
+ndell3	Çekme yavaştır, bu yüzden ağ deniz tabanına yakın kalır.
+1xyv308	Av ağın neresinde toplanır?
+y3yx9j	Torbada
+amp3li	Trol kapılarında
+1uffgni	Alt halatta
+19hzips	Torba ağın dar ucudur.
+oiybdn	140384 numaralı yuvada 84 nedir?
+1awo5je	Güvertedeki kat (tier)
+qy4wf4	Bölme (bay)
+14iqdxs	Sıra (row)
+194t51t	Bay 14, sıra 03, kat 84: 82 ve üstü katlar güvertededir.
+1dt0vph	Ambardaki konteynerler neden bağlanmaz?
+hl9nau	Hücre kılavuzları istifleri tutar
+1ilsuve	Oynamayacak kadar ağırdırlar
+wpbcir	Ambar kapakları onları aşağı bastırır
+1d659jx	Dik çelik raylar ambarı, her istifi tutan hücrelere böler.
+1b789oh	İstif planında ağır konteynerler nereye konur?
+10dvwqa	Yukarıya
+5ovcun	Aşağıya
+1decxxz	Ambar kapaklarının üstüne
+w3esr	Ağır konteynerlerin aşağıda, hafiflerin yukarıda olması gemiyi dengeli tutar.
+99b7yc	Blok nedir?
+ptovl5	Omurganın altındaki ahşap bir destek
+10sqiwr	Tek bir çelik sac
+oaqyiv	Panellerden kaynaklanmış büyük bir tekne parçası
+4gi0wu	Paneller, boruları ve kabloları önceden takılmış kutu biçimli bloklar hâlinde kaynaklanır.
+1jb17x0	Omurga koyma nedir?
+23r2p3	Omurgayı boyamak
+volv06	İlk bloğu inşa havuzuna yerleştirmek
+x3hpuz	Geminin ilk seferi
+laa0ym	Çoğu zaman bir törenle ve bloğun altına konan bir madeni parayla kutlanır.
+627jdg	Havuzda inşa edilen bir gemi ilk kez nasıl yüzer?
+xcy9cj	Vinçler onu denize kaldırır
+1teg4di	Bir kızaktan aşağı itilir
+7ivfu2	Başka tersaneler eğimli bir kızakta inşa eder ve tekneyi suya kaydırır.
+11jgbvi	Bir dalga tepesi geminin ortasının altında, çukurlar iki uçta. Gemi nasıl bükülür?
+1tngzj9	Sarkma: orta aşağı
+59t9qq	Bükülmez
+1d1rdm9	Kamburlaşma: orta yukarı
+1owte3d	Uçlar desteğini kaybedip aşağı iner, bu yüzden orta yukarı bükülür.
+1jjfuk4	Gemi kamburlaşınca güverteye ne olur?
+1tfzm5c	Gerilerek açılır
+2z3xd4	Sıkışır
+cgn86i	Hiçbir şey
+17qm4fl	Güverte bükülmenin dış tarafındadır, bu yüzden gerilir; dip ise sıkışır.
+lhw3ha	Güverte ve dip neden en kalın sacları alır?
+m3hwtm	En çok onlar ıslanır
+5ry1oz	Bir I-kirişin başlıkları gibi bükülmenin çoğunu onlar taşır
+mjefcs	Üzerlerinde yürünür
+jrhvp9	Tekne uzun bir kutu kiriş gibi çalışır; ortadan en uzaktaki kısımlar bükülmenin çoğunu taşır.
+2w9zan	Hızlı feribotlarda neden sık sık alüminyum kullanılır?
+ls2cag	Aynı dayanım için çeliğin yaklaşık yarısı kadar ağırdır
+1w0wda0	Çelikten ucuzdur
+12hhw5i	Kaynağı daha kolaydır
+17o45q7	Daha az ağırlık daha çok hız demektir; alüminyum daha pahalıdır ve kaynağı daha zordur.
+1lfj4sa	Mayın avlama gemileri neden kompozitten yapılır?
+1xywdrb	En dayanıklı malzemedir
+d6fd0d	Yanmaz
+1wma059	Manyetik değildir
+1ym73qa	Çelik bir tekne manyetik mayınları patlatırdı.
+kk2xx4	Çelik ve alüminyum neden özel bir bağlantı şeridiyle birleştirilir?
+ujc3c1	Doğrudan kaynaklanamazlar ve deniz suyunda birbirine değince korozyona uğrarlar
+15wcu4k	Bağlantı düzgün görünsün diye
+1cjdc7b	Ağırlıktan tasarruf için
+or497f	Bağlantı şeridi, her metalin kendi türüne kaynaklanmasını sağlar.
+19ovym9	Çeliğin paslanması için ne gerekir?
+8f0a2r	Yalnızca ısı
+197agu3	Yalnızca güneş ışığı
+1d8cp0b	Su ve oksijen
+auuyr3	Tuzlu deniz suyu paslanmayı çok hızlandırır.
+nzcwdi	Kurban anot ne işe yarar?
+xclzas	Çeliğin yerine kendisi korozyona uğrar
+1f1ng1w	Boyanın yapışmasını sağlar
+umsmr4	Midyeleri uzak tutar
+1p30x2y	Çinko ya da alüminyum çelikten daha kolay korozyona uğrar, bu yüzden feda edilir.
+17td1ix	Kirlenmiş bir tekne neden pahalıya patlar?
+mwrnw4	Havuzda kaldırmak daha zordur
+f63mpw	Pürüzlüdür, bu yüzden gemi daha çok yakıt harcar
+1x2okr6	Geminin rengini değiştirir
+hqmqjh	Kirlenmiş bir tekne aynı hız için üçte bir daha fazla yakıt gerektirebilir.
+u9hdll	Momentler ve ağırlık merkezi
+r5gxdx	Bir dönme noktasından belli bir uzaklıkta etki eden kuvvet, döndürme etkisi yani moment oluşturur: kuvvet çarpı uzaklık. Doğrultucu moment, geminin ağırlığı çarpı GZ'dir. Tahterevalliyle aynı fikirdir.
+qrcjkj	Arşimet ilkesi
+ckje7h	Yüzen bir cisim kendi ağırlığı kadar suyun yerini değiştirir. 1.000 ton yük yükleyin; gemi 1.000 ton daha fazla suyun yerini değiştirene kadar batar.
+1q5zigr	Yoğunluk
+1u7u822	Yoğunluk, kütlenin hacme bölünmesidir. Deniz suyu (yaklaşık 1,025 t/m³) tatlı sudan (1,000 t/m³) daha yoğundur, bu yüzden aynı gemi tatlı suda daha fazla hacmin yerini değiştirmek zorundadır ve daha derin yüzer.
+1m4ygsg	Bir kirişe etki eden kuvvetler
+o8crd7	İki desteğin üstünde duran bir kalas ortadan aşağı bükülür: üstü sıkışır, altı gerilir. Tekne de aynı şekilde bükülür; destek sudur.
+5h7471	Newton'un üçüncü yasası
+9xjub3	Her kuvvetin eşit ve zıt bir karşı kuvveti vardır. Pervane suyu geriye iter, su da pervaneyi ve onunla birlikte gemiyi ileri iter.
+5hy00o	Su kendi seviyesini bulur
+1plf4bh	Birbirine bağlı su, iki seviye eşitlenene kadar yüksekten alçağa akar. Havuzun yüksek kanaldan pompasız dolmasının nedeni budur.
+676aun	Oksidasyon ve aktiflik sırası
+8p3jgj	Pas, demir oksijen ve suyla tepkimeye girince oluşur. Çinko aktiflik sırasında demirden yukarıdadır, bu yüzden önce o tepkimeye girer ve çeliği korur.
+x08joc	Kaldırma kuvveti
+zfy7vj	Bir rotor palası, üstünden akan havadan kaldırma kuvveti üretir. Kaldırma kuvveti bu havanın hızıyla artar, bu yüzden karşı rüzgâr yere göre aynı hızda daha çok kaldırma kuvveti verir.
+1261hxe	Dairesel hareket
+19lnzho	Bir cismin daire çizerek hareket etmesi için merkeze doğru bir kuvvet gerekir. Gemide bu kuvvet, dönüşte yana kayarken bordasına bastıran sudan gelir.
+n3u72p	Sürtünme ve kuvvetin yönü
+27wjlo	Deniz tabanı boyunca bir çekiş demiri gömer; yukarı doğru bir çekiş onu söker. Zincirin kendi ağırlığı çekişi alçak ve yatay tutar.
+1ftv2ek	Yangın üçgeni
+1v2r1r6	Yangın için yakıt, oksijen ve ısı gerekir. İnert gaz oksijeni ortadan kaldırır, bu yüzden tanktaki petrol buharı yanamaz.
+13qikkv	Malzemelerin özellikleri
+g9puu2	Dayanım, yoğunluk, rijitlik ve korozyon direnci hangi malzemenin hangi işe uygun olduğunu belirler. Hafif ve dayanıklı bir malzeme hızlı bir tekneye, ucuz ve kolay kaynaklanan bir malzeme büyük bir yük gemisine uyar.
+rp64xs	Tüm geminin ve içindeki her şeyin ton cinsinden ağırlığı. Yerini değiştirdiği suyun ağırlığına eşittir.
+bmunjr	KG
+f8fjjg	Ağırlık merkezi G'nin omurgadan yüksekliği. Yükseğe yüklenen yük onu yükseltir.
+rp1ckx	GM
+rgs94	Metasantr yüksekliği: metasantr M'nin G'nin ne kadar üstünde olduğu. Ne kadar büyükse gemi o kadar dik durur.
+weuldg	GZ
+1whxuqo	Doğrultucu moment kolu: gemi meyilliyken ağırlık ile kaldırma kuvveti arasındaki yatay uzaklık. Tahterevallinin kolu gibi, uzun olanı gemiyi daha güçlü doğrultur.
+7zi9eg	Serbest yüzey
+1dzk1m9	Yarı dolu bir tankta çalkalanan sıvı alçak tarafa kayar ve daha yüksek bir G gibi etki eder.
+11p7q0p	Gemi boyunca kaldırma kuvveti
+5tsrnl	Su, dibin her metresini yukarı iter. Geminin daha derin yüzdüğü yerde daha güçlü iter.
+ixw06h	Kesme kuvveti
+1xio3u9	Teknenin bir kısmını yanındakinin yanından kaydırmaya çalışan kuvvet, makas gibi. Ağır bir kısmın hafif bir kısımla buluştuğu yerde en büyüktür.
+xwzr7a	Eğilme momenti
+10kyok1	Tekneyi büken döndürme etkisi; iki kişinin omzunda taşınan bir kalasın ortasındaki yükle bükülmesi gibi.
+zmrp9r	İzin verilen değerler
+16pdsbs	Teknenin taşıyabileceği en büyük kesme kuvveti ve eğilme momenti; gemi tasarlanırken belirlenir. Yükleme bilgisayarı bunları kontrol eder.
+1ljffam	MN ve MN·m
+q0odtw	Meganewton ve meganewton metre. 1 MN yaklaşık 100 tonun ağırlığıdır.
+1lq50ix	Çalışma kâğıdı: {t}
+4el6o6	Ad
+ggjuyh	Tarih
+lxkov9	Oku
+qwhlr7	Okul fiziğiyle bağlantı
+cocq5o	Kendini dene
+131mvwk	Kendi sözlerinle
+l262dj	Bu dersin en önemli fikrini hiç gemiye binmemiş birine açıkla.
+9t8f10	Cevaplar: {t}
+1l5ooj1	Soru {n} / {m}
+1psklkh	Doğru.
+14oshoa	Tam değil: doğru cevap {a}.
+14ql3l3	Bu dersle ilgili üç kısa soru. Doğru olup olmadığını ve nedenini görmek için bir cevap seç.
+oz00e4	{m} sorudan {n} tanesini doğru bildin.
+ul7ubf	Aferin.
+1y9eubq	Dersin adımlarını yeniden gözden geçir, sonra bir kez daha dene.
+982hh6	Yeniden dene
+omflbj	Çalışma kâğıdı yazdır
+11qbvtd	Ders, sorular ve öğretmen için bir cevap sayfası.
+2w8uxz	Başlamadan önce: anahtar kelimeler

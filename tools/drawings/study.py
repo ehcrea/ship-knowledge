@@ -11,6 +11,10 @@ running it again replaces them. Every text is a t('...') literal, so tools/i18n/
 """
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from study_hs import CHK, PHYS, PREP, order  # noqa: E402
 
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'design', 'project', 'Main.dc.html')
 
@@ -217,6 +221,134 @@ EX_COUNT = 14
 
 def ex_js():
     return EX_JS.strip() + '\n'
+
+
+def hs_js():
+    """chkOf, physOf and prepOf: the high school data as t() literals, the options in their fixed shuffled order."""
+    rows = []
+    for k, qs in CHK.items():
+        items = []
+        for q, opts, why in qs:
+            at = order(q, len(opts))
+            shown = opts[1:at + 1] + [opts[0]] + opts[at + 1:]
+            items.append('[' + js(q) + ', [' + ', '.join(js(o) for o in shown) + '], ' + str(at) + ', ' + js(why) + ']')
+        rows.append(f'    {k}: [' + ', '.join(items) + ']')
+    out = 'function chkOf(id) {\n  const C = {\n' + ',\n'.join(rows) + '\n  };\n  return C[id] || [];\n}\n'
+    out += 'function physOf(id) {\n  const P = {\n' + ',\n'.join(f'    {k}: [{js(a)}, {js(b)}]' for k, (a, b) in PHYS.items()) + '\n  };\n  return P[id] || null;\n}\n'
+    out += 'function prepOf(id) {\n  const P = {\n' + ',\n'.join(f'    {k}: [' + ', '.join(f'[{js(a)}, {js(b)}]' for a, b in v) + ']' for k, v in PREP.items()) + '\n  };\n  return P[id] || [];\n}\n'
+    return out
+
+
+HS_CODE = r"""
+// ---------------- high school layer: check yourself under every lesson, the link to school physics, key words before a lab, and a worksheet to print
+function hsPrint(L, qs, phys) {
+  const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  let st = document.getElementById('sk-print-css');
+  if (!st) { st = document.createElement('style'); st.id = 'sk-print-css';
+    st.textContent = '#sk-print{display:none}@media print{body>*:not(#sk-print){display:none!important}#sk-print{display:block!important;font:11.5pt/1.45 Georgia,serif;color:#000;background:#fff}'
+      + '#sk-print h1{font:800 19pt Archivo,Arial,sans-serif;margin:0 0 6pt}#sk-print h2{font:700 13pt Archivo,Arial,sans-serif;margin:14pt 0 5pt}'
+      + '#sk-print .who{display:flex;gap:24pt;margin:0 0 10pt}#sk-print .who span{flex:1;border-bottom:1px solid #000;padding-bottom:2pt}'
+      + '#sk-print ol{margin:0;padding-left:18pt}#sk-print li{margin:0 0 7pt;break-inside:avoid}#sk-print .op{display:block;margin:2pt 0 0 4pt}'
+      + '#sk-print .box{border:1px solid #000;padding:6pt 9pt;margin:8pt 0}#sk-print .key{break-before:page}#sk-print .ln{border-bottom:1px solid #000;height:22pt}}';
+    document.head.appendChild(st); }
+  let el = document.getElementById('sk-print');
+  if (!el) { el = document.createElement('div'); el.id = 'sk-print'; document.body.appendChild(el); }
+  const ABC = 'ABCD';
+  let h = '<h1>' + esc(tf('Worksheet: {t}', { t: L.title })) + '</h1>'
+    + '<div class="who"><span>' + esc(t('Name')) + ':</span><span>' + esc(t('Date')) + ':</span></div>'
+    + '<h2>' + esc(t('Read')) + '</h2><ol>' + L.steps.map((x) => '<li><b>' + esc(x[0]) + '.</b> ' + esc(x[1]) + '</li>').join('') + '</ol>';
+  if (phys) h += '<div class="box"><b>' + esc(t('Link to school physics')) + ': ' + esc(phys[0]) + '.</b> ' + esc(phys[1]) + '</div>';
+  h += '<h2>' + esc(t('Check yourself')) + '</h2><ol>' + qs.map((q) => '<li>' + esc(q[0]) + q[1].map((o, j) => '<span class="op">☐ ' + ABC[j] + '. ' + esc(o) + '</span>').join('') + '</li>').join('') + '</ol>'
+    + '<h2>' + esc(t('In your own words')) + '</h2><p>' + esc(t('Explain the most important idea of this lesson to someone who has never been on a ship.')) + '</p>'
+    + '<div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div>'
+    + '<div class="key"><h2>' + esc(tf('Answers: {t}', { t: L.title })) + '</h2><ol>' + qs.map((q) => '<li><b>' + ABC[q[2]] + '. ' + esc(q[1][q[2]]) + '</b> ' + esc(q[3]) + '</li>').join('') + '</ol></div>';
+  el.innerHTML = h;
+  window.print();
+}
+function hsBlock(comp, s) {
+  if (s.view !== 'learn') return { on: false };
+  const LS = lessonsData(), L = LS.find((x) => x.id === s.lesson) || LS[0], qs = chkOf(L.id), phys = physOf(L.id), prep = prepOf(L.id);
+  const picks = ((s.chk || {})[L.id] || []).slice();
+  // handlers can outlive a render: each pick reads the live state, and an answered question stays answered
+  const pick = (qi, oi) => () => comp.setState((p) => { const all = Object.assign({}, p.chk), cur = (all[L.id] || []).slice();
+    if (cur[qi] !== undefined && cur[qi] !== null) return {}; cur[qi] = oi; all[L.id] = cur; return { chk: all }; });
+  const ABC = 'ABCD';
+  const items = qs.map(([q, opts, right, why], qi) => {
+    const got = picks[qi], done = got !== undefined && got !== null;
+    return { n: tf('Question {n} of {m}', { n: qi + 1, m: qs.length }), q,
+      opts: opts.map((o, oi) => { const isR = oi === right, isP = oi === got;
+        const look = !done ? 'border:1px solid #B9B09C;background:#FFFFFF;color:#0B2233;' : isR ? 'border:2px solid #2E7D4F;background:#E6F2EA;color:#0B2233;' : isP ? 'border:2px solid #B3261E;background:#FBE9E7;color:#0B2233;' : 'border:1px solid #E2DCCD;background:#FFFFFF;color:#6B7B86;';
+        return { label: ABC[oi] + '. ' + o, pick: pick(qi, oi), pressed: isP ? 'true' : 'false', disabled: done ? 'true' : 'false',
+          mark: done && isR ? '✓' : done && isP ? '✗' : '',
+          style: 'display:flex;align-items:center;gap:10px;justify-content:space-between;text-align:left;min-height:44px;padding:8px 14px;border-radius:10px;font:inherit;font-size:15px;line-height:1.35;' + look + (done ? 'cursor:default;' : '') }; }),
+      done, res: !done ? '' : got === right ? t('Right.') : tf('Not quite: the answer is {a}.', { a: ABC[right] }),
+      resStyle: 'margin:0;font-weight:700;color:' + (got === right ? '#2E7D4F' : '#B3261E'), why };
+  });
+  const nDone = items.filter((x) => x.done).length, nRight = qs.filter((q, i) => picks[i] === q[2]).length, all = qs.length > 0 && nDone === qs.length;
+  return { on: true,
+    phys: phys ? { on: true, label: t('Link to school physics'), h: phys[0], p: phys[1] } : { on: false },
+    chk: { on: qs.length > 0, h: t('Check yourself'), intro: t('Three quick questions on this lesson. Pick an answer to see whether it is right, and why.'), items,
+      all, score: tf('You got {n} of {m} right.', { n: nRight, m: qs.length }), scoreTip: nRight === qs.length ? t('Well done.') : t('Go through the steps of the lesson again, then try once more.'),
+      retry: () => comp.setState((p) => ({ chk: Object.assign({}, p.chk, { [L.id]: [] }) })), retryLabel: t('Try again'),
+      print: () => hsPrint(L, qs, phys), printLabel: t('Print a worksheet'), printTip: t('Lesson, questions and a page of answers for the teacher.') },
+    prepOn: prep.length > 0, prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
+}
+"""
+
+PHYS_TPL = """<!--SRC:phys--><sc-if value="{{hs.phys.on}}" hint-placeholder-val="{{ false }}">
+<aside aria-label="{{hs.phys.label}}" style="background: #EAF1F4; border: 1px solid #C5D6DE; border-radius: 16px; padding: 14px 20px; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #2D5466; font-weight: 700">{{hs.phys.label}}</p>
+<p style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 18px; color: #0B2233">{{hs.phys.h}}</p>
+<p style="margin: 0; color: #33444F; max-width: 760px">{{hs.phys.p}}</p>
+</aside>
+</sc-if><!--end SRC:phys-->"""
+
+CHK_TPL = """<!--SRC:chk--><sc-if value="{{hs.chk.on}}" hint-placeholder-val="{{ false }}">
+<section aria-label="{{hs.chk.h}}" style="background: #FFFDF8; border: 1px solid #D6CFBF; border-radius: 16px; padding: 18px 22px 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: flex-start; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 22px; line-height: 1.2">{{hs.chk.h}}</h2>
+<p style="margin: 0; color: #33444F; max-width: 760px">{{hs.chk.intro}}</p>
+</div>
+<button onClick="{{hs.chk.print}}" title="{{hs.chk.printTip}}" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #D6CFBF; background: #FFFDF8; color: #0B2233; font: inherit; font-size: 14px; font-weight: 600">⎙ {{hs.chk.printLabel}}</button>
+</div>
+<sc-for list="{{hs.chk.items}}" as="cq" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 14px; border-top: 1px solid #ECE6D8">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #B8441A; font-weight: 700">{{cq.n}}</p>
+<p style="margin: 0; color: #0B2233; font-weight: 600; max-width: 760px">{{cq.q}}</p>
+<div role="group" aria-label="{{cq.q}}" style="display: flex; flex-direction: column; gap: 6px; max-width: 640px">
+<sc-for list="{{cq.opts}}" as="op" hint-placeholder-count="3">
+<button onClick="{{op.pick}}" aria-pressed="{{op.pressed}}" aria-disabled="{{op.disabled}}" style="{{op.style}}"><span>{{op.label}}</span><span aria-hidden="true" style="font-weight: 800">{{op.mark}}</span></button>
+</sc-for>
+</div>
+<div aria-live="polite">
+<sc-if value="{{cq.done}}" hint-placeholder-val="{{ false }}">
+<p style="{{cq.resStyle}}">{{cq.res}}</p>
+<p style="margin: 2px 0 0; color: #33444F; max-width: 760px">{{cq.why}}</p>
+</sc-if>
+</div>
+</div>
+</sc-for>
+<sc-if value="{{hs.chk.all}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 12px 16px; background: #F3F0E8; border-radius: 10px">
+<p style="margin: 0; font-weight: 800; color: #0B2233">{{hs.chk.score}} <span style="font-weight: 400; color: #33444F">{{hs.chk.scoreTip}}</span></p>
+<button onClick="{{hs.chk.retry}}" style="min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid #0B2233; background: #0B2233; color: #F3F0E8; font: inherit; font-size: 14px; font-weight: 600">↻ {{hs.chk.retryLabel}}</button>
+</div>
+</sc-if>
+</section>
+</sc-if><!--end SRC:chk-->"""
+
+PREP_TPL = """<sc-if value="{{hs.prepOn}}" hint-placeholder-val="{{ false }}">
+<details style="background: #F3F0E8; border-radius: 10px; padding: 10px 16px">
+<summary style="cursor: pointer; font-weight: 700; color: #0B2233; min-height: 28px; display: list-item">{{hs.prepH}}</summary>
+<dl style="margin: 8px 0 0; display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{hs.prep}}" as="pw" hint-placeholder-count="4">
+<div><dt style="font-weight: 700; color: #0B2233">{{pw.w}}</dt><dd style="margin: 0; color: #33444F">{{pw.d}}</dd></div>
+</sc-for>
+</dl>
+</details>
+</sc-if>
+"""
 
 
 CODE = r"""
@@ -456,7 +588,7 @@ LAB_TPL = """<!--SRC:lab--><sc-if value="{{lab.on}}" hint-placeholder-val="{{ fa
 <h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 22px; line-height: 1.2">{{lab.h}}</h2>
 <p style="margin: 0; color: #33444F; max-width: 760px">{{lab.intro}}</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+""" + PREP_TPL + """<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="font-size: 13px; color: #4A5A66">{{lab.presetsLabel}}</span>
 <sc-for list="{{lab.presets}}" as="pr" hint-placeholder-count="5">
 <button onClick="{{pr.pick}}" style="{{pr.style}}">{{pr.label}}</button>
@@ -573,7 +705,7 @@ LSL_TPL = """<!--SRC:lsl--><sc-if value="{{lsl.on}}" hint-placeholder-val="{{ fa
 <h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 22px; line-height: 1.2">{{lsl.h}}</h2>
 <p style="margin: 0; color: #33444F; max-width: 760px">{{lsl.intro}}</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+""" + PREP_TPL + """<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
 <span style="font-size: 13px; color: #4A5A66">{{lsl.presetsLabel}}</span>
 <sc-for list="{{lsl.presets}}" as="pr" hint-placeholder-count="5">
 <button onClick="{{pr.pick}}" style="{{pr.style}}">{{pr.label}}</button>
@@ -673,9 +805,9 @@ LSL_TPL = """<!--SRC:lsl--><sc-if value="{{lsl.on}}" hint-placeholder-val="{{ fa
 # one-line hooks into the Component, each with a //STUDY tag and an anchor it goes after
 HOOKS = [
     ("wordsLabel: t('Words in this lesson:'),", " refs: refsOf(L.id), hasRefs: refsOf(L.id).length > 0, //STUDY"),
-    ("details: det, hasDetails: det.length > 0,", " refs: refsOf(S.id), hasRefs: refsOf(S.id).length > 0, lab: stabLab(this, s), ex: exBlock(this, s), lsl: strengthLab(this, s), //STUDY"),
+    ("details: det, hasDetails: det.length > 0,", " refs: refsOf(S.id), hasRefs: refsOf(S.id).length > 0, lab: stabLab(this, s), ex: exBlock(this, s), lsl: strengthLab(this, s), hs: hsBlock(this, s), //STUDY"),
     ("details: t('Vessel details'), close: t('Close'),", " refs: t('Sources and rules'), refsNote: t('The main rules and books behind this page. The guide simplifies them: for study or work, read the source itself.'), //STUDY"),
-    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {}, lsl: { h: [8000, 8000, 8000, 8000, 8000, 8000, 8000], db: 0, fp: 0, ap: 0 } /*STUDY*/"),
+    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {}, lsl: { h: [8000, 8000, 8000, 8000, 8000, 8000, 8000], db: 0, fp: 0, ap: 0 }, chk: {} /*STUDY*/"),
 ]
 
 
@@ -683,11 +815,11 @@ if __name__ == '__main__':
     s = open(P, encoding='utf-8').read()
     # code
     s = re.sub(r'/\*STUDY\*/\n.*?/\*end STUDY\*/\n', '', s, flags=re.S)
-    code = '/*STUDY*/\n' + refs_js() + ex_js() + CODE.strip() + '\n/*end STUDY*/\n'
+    code = '/*STUDY*/\n' + refs_js() + ex_js() + hs_js() + HS_CODE.strip() + '\n' + CODE.strip() + '\n/*end STUDY*/\n'
     a = s.index('/*H3D*/')
     s = s[:a] + code + s[a:]
     # templates
-    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex|lsl)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
+    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex|lsl|phys|chk)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
     det = '{{f.v}}</dd></div>\n</sc-for>\n</dl>\n'
     assert s.count(det) == 1
     s = s.replace(det, det + SRC_SHIP + '\n')
@@ -696,7 +828,7 @@ if __name__ == '__main__':
     s = s[:i] + SRC_LESSON + '\n' + s[i:]
     note = '<p style="margin: 0; font-size: 13px; color: #4A5A66">{{an.note}}</p>\n'
     assert s.count(note) == 1
-    s = s.replace(note, LAB_TPL + '\n' + LSL_TPL + '\n' + EX_TPL + '\n' + note)
+    s = s.replace(note, PHYS_TPL + '\n' + CHK_TPL + '\n' + LAB_TPL + '\n' + LSL_TPL + '\n' + EX_TPL + '\n' + note)
     # hooks
     s = re.sub(r', lab: \{[^\n]*?/\*STUDY\*/', '', s)
     s = re.sub(r' refs: [^\n]*?//STUDY', '', s)

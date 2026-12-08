@@ -1,0 +1,54 @@
+# Study plan: high school first, then bachelor level
+
+Written 8 December 2026. It starts from the rating of that day:
+
+| Audience | Score |
+| --- | --- |
+| Hobbyists | 9/10 |
+| High school | 8/10 |
+| Bachelor | 6/10 |
+
+The order is fixed: phase 1 closes the high school gaps, and phase 2 the bachelor gaps. Each item is built in `tools/drawings/study.py` (the study layer), translated into TR, NL and DE, tested on a phone, then committed, deployed and republished.
+
+## Phase 1: high school (target 9/10)
+
+The gaps:
+- Lessons end without the reader checking what they understood.
+- The labs use words like displacement and bending moment with no gentle lead-in.
+- Nothing ties a lesson to the physics students already learn at school.
+- A teacher has nothing to hand out.
+
+| # | Feature | What it is | Done when |
+| --- | --- | --- | --- |
+| 1.1 | **Check yourself** | Three multiple-choice questions at the end of each of the 23 lessons. A click on an answer says right or wrong and why, then shows a score ("2 of 3") and a "Try again" button. The questions come only from the lesson text. | 69 questions, every lesson |
+| 1.2 | **Links to school physics** | One box on each technical lesson that names the school topic behind it, such as Archimedes' principle, moments, density, Newton's third law, pressure or corrosion as chemistry, in one or two sentences. | About 12 lessons |
+| 1.3 | **Before you start** | A short lead-in above each lab that explains the key words with an everyday picture. For example: a seesaw for GZ, a plank on two people's shoulders for bending. | Both labs |
+| 1.4 | **Print a worksheet** | A button that prints the lesson steps, the check-yourself questions with answer lines, and the answers on a separate page for the teacher. | Every lesson |
+
+Phase 1 was built on 8 December 2026, in `tools/drawings/study_hs.py`. All four items are done: 69 questions, 12 physics links, key words for both labs, and the worksheet.
+
+## Phase 2: bachelor level (target 8/10)
+
+The gaps:
+- Theory is explained but not derived.
+- Whole subjects are missing.
+- There is too little practice and no exam-like test.
+
+| # | Feature | What it is |
+| --- | --- | --- |
+| 2.1 | **Formula sheet** | One page of every formula used on the site: hydrostatics, stability, free surface, load line and FWA, strength, stowage. Each formula comes with its symbols and units, a short derivation and a link to the lesson and examples that use it. |
+| 2.2 | **Exam mode** | A timed test of 10 questions drawn at random from all the worked example generators (and, from 2.3 on, the new ones), marked at the end, with the worked solution of every question. |
+| 2.3 | **30 more worked examples** | These cover: <ul><li>Inclining experiment.</li><li>Free surface correction from tank dimensions.</li><li>KG after loading and discharging several weights.</li><li>Heel from a transverse shift.</li><li>Trim with MCTC: change of trim and new draughts fore and aft.</li><li>Draught survey.</li><li>GZ from KN cross curves.</li><li>IMO intact stability criteria (areas under the GZ curve, GZ at 30°, angle of maximum GZ, GM).</li><li>Shear force and bending moment from a simple load case.</li><li>Section modulus and deck stress.</li></ul> |
+| 2.4 | **Hydrostatics lesson and lab** | A ship-shaped hull (not a box). Change the draught and see the displacement, TPC, KB, BM, KM, LCB and MCTC change, drawn as hydrostatic curves. Includes the derivation of BM = I/∇. |
+| 2.5 | **Resistance and propulsion lesson and lab** | Friction and wave resistance, the Froude number and the ITTC-57 friction line. Effective power against speed, and why power rises roughly with the cube of speed (slow steaming). |
+| 2.6 | **Damage stability basics** | A lesson on lost buoyancy against added weight, the permeability of a flooded compartment, and why the bulkheads are where they are. One worked example. |
+| 2.7 | **Progress tracking** | The device remembers which lessons, checks and examples are done, and shows a tick on each lesson card. Nothing is sent anywhere. |
+
+## Not planned
+
+- Seakeeping and ship motions: they need more than a box model to be honest.
+- Structural scantlings to class rules: the rules themselves are the source.
+
+## Before telling students about it
+
+Ask one maritime lecturer or deck officer to read the lessons, the labs and the worked examples, and fix what they find.
