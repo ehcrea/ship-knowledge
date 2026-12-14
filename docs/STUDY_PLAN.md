@@ -44,6 +44,8 @@ The gaps:
 | 2.6 | **Damage stability basics** | A lesson on lost buoyancy against added weight, the permeability of a flooded compartment, and why the bulkheads are where they are. One worked example. |
 | 2.7 | **Progress tracking** | The device remembers which lessons, checks and examples are done, and shows a tick on each lesson card. Nothing is sent anywhere. |
 
+Phase 2 so far: 2.1 (formula sheet) and 2.2 (exam mode) were built on 14 December 2026, as the Study tab, in `tools/drawings/study_bsc.py`. Exam mode draws from every worked example generator, so the examples of 2.3 join it as soon as they are added.
+
 ## Not planned
 
 - Seakeeping and ship motions: they need more than a box model to be honest.

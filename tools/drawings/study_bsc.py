@@ -1,0 +1,306 @@
+"""Bachelor layer of the study features, read by study.py: the Study tab, with the formula sheet and exam mode.
+
+SYMBOLS: (symbol, meaning and unit), shown once at the top of the formula sheet.
+SHEET: sections of (title, formulas); a formula is (name, [formula lines], where it comes from, lesson id).
+The formula lines are symbols only and are not translated; their decimal points follow the reader's language.
+"""
+
+SYMBOLS = [
+    ('Δ', 'displacement: the mass of the ship and everything on board (t)'),
+    ('∇', 'underwater volume (m³)'),
+    ('ρ', 'density of the water or of a liquid (t/m³); sea water 1.025, fresh water 1.000'),
+    ('L, B, T', 'length, breadth and draught (m)'),
+    ('T_F, T_A, T_m', 'draught forward, aft and mean (m)'),
+    ('A_w', 'waterplane area (m²)'),
+    ('TPC', 'tonnes per centimetre immersion (t/cm)'),
+    ('FWA, DWA', 'fresh water and dock water allowance (mm)'),
+    ('w, kg', 'a weight (t) and the height of its centre of gravity above the keel (m)'),
+    ('K, B, G, M', 'keel, centre of buoyancy, centre of gravity, metacentre'),
+    ('KB, BM, KM, KG, GM', 'heights and distances between those points (m)'),
+    ('I_T', 'second moment of area of the waterplane about the centreline (m⁴)'),
+    ('i', 'second moment of area of a tank\'s free surface (m⁴)'),
+    ('FSM', 'free surface moment (t·m)'),
+    ('φ', 'angle of heel'),
+    ('GZ', 'righting lever (m)'),
+    ('q, w(x), b(x)', 'load, weight and buoyancy per metre of length (t/m or kN/m)'),
+    ('F, M', 'shear force (MN) and bending moment (MN·m)'),
+    ('I, y, Z', 'second moment of area of the hull section (m⁴), distance from the neutral axis (m), section modulus (m³)'),
+    ('σ', 'bending stress (MPa)'),
+    ('V, m', 'volume (m³) and mass (t) of a cargo'),
+    ('n, Q', 'number of pumps and the rate of one pump (m³/h)'),
+]
+
+SHEET = [
+    ('Hydrostatics', [
+        ('Archimedes\' principle', ['Δ = ρ · ∇'],
+         'Water pressure grows with depth, ρ·g·depth. Added up over the hull, the upward push equals the weight of the water the hull pushes aside. A floating ship sinks until that push equals her weight, so her mass equals the mass of the water she displaces.',
+         'cargo'),
+        ('Tonnes per centimetre immersion', ['TPC = A_w · ρ / 100', 'sinkage (cm) = w / TPC'],
+         'Sinking 1 cm deeper adds a slice of A_w × 0.01 m³ under water. That slice of water has a mass of A_w · ρ / 100 tonnes, so that is the load that sinks the ship 1 cm. It holds while the sides are near upright over the draught range.',
+         'loadline'),
+        ('Mean draught', ['T_m = (T_F + T_A) / 2'],
+         'With the marks read at the bow and the stern, the draught midway along the ship is their average. Trim is T_A − T_F.',
+         'loadline'),
+        ('Box-shaped hull', ['∇ = L · B · T', 'KB = T / 2', 'A_w = L · B'],
+         'For a box the underwater part is a rectangular block: its volume is length times breadth times draught, and its centre, B, is halfway up the draught.',
+         'stability'),
+    ]),
+    ('Load lines', [
+        ('Fresh water allowance', ['FWA (mm) = Δ / (4 · TPC)'],
+         'In fresh water the ship must displace Δ/1.000 m³ instead of Δ/1.025 m³: 0.025·Δ/1.025 m³ more. A layer 1 cm thick holds TPC/1.025 m³, so the sinkage is 0.025·Δ/TPC cm, which is Δ/(40·TPC) cm or Δ/(4·TPC) mm.',
+         'loadline'),
+        ('Dock water allowance', ['DWA = FWA · (1.025 − ρ) / 0.025'],
+         'Water between fresh and salt makes the ship sink by the same fraction of the FWA as its density lies between 1.025 and 1.000.',
+         'loadline'),
+        ('Cargo still to load', ['w = (T_summer − T_m) · 100 · TPC'],
+         'The draught still available, in centimetres, times the tonnes that sink her one centimetre.',
+         'loadline'),
+    ]),
+    ('Transverse stability', [
+        ('Centre of gravity after loading', ['KG = Σ(w · kg) / Σw'],
+         'Take moments about the keel: each weight times its height. The total moment divided by the total weight is the height at which the whole weight acts.',
+         'stability'),
+        ('Metacentric height', ['KM = KB + BM', 'GM = KM − KG'],
+         'M lies BM above B, and B lies KB above the keel. G lies KG above the keel. GM is what remains between them: positive when M is above G.',
+         'stability'),
+        ('Metacentric radius', ['BM = I_T / ∇', 'box: I_T = L · B³ / 12, so BM = B² / (12 · T)'],
+         'Heeled by a small angle φ, a wedge of buoyancy moves from the high side to the low side. A strip of waterplane with half-breadth y moves a wedge of ½y²φ per metre a distance of 4y/3. Summed over the length this is φ·I_T, so B moves BB₁ = I_T·φ/∇ sideways. M is where the new line of buoyancy crosses the centreline, so BM = BB₁/φ = I_T/∇.',
+         'stability'),
+        ('Free surface', ['FSM = ρ_liquid · i', 'rectangular tank: i = l · b³ / 12', 'GM_fluid = GM − ΣFSM / Δ'],
+         'When the ship heels, the surface of a slack liquid stays level, so its centre moves to the low side, as a wedge of buoyancy does. The effect on the ship is the same as raising G by FSM/Δ. A long, narrow tank, or one split lengthwise, has a far smaller i, because breadth counts cubed.',
+         'stability'),
+        ('Righting lever at small angles', ['GZ ≈ GM · sin φ', 'righting moment = Δ · GZ (t·m)'],
+         'For small heel M stays put, so the line of buoyancy passes through M. GZ is the side of the right-angled triangle GZM opposite φ. Beyond about 10 to 15°, M moves and GZ must come from the cross curves: GZ = KN − KG · sin φ.',
+         'stability'),
+        ('IS Code general criteria (MSC.267(85))', ['area under GZ, 0°–30°: ≥ 0.055 m·rad', '0°–40°: ≥ 0.090 m·rad', '30°–40°: ≥ 0.030 m·rad', 'GZ ≥ 0.20 m at 30° or more', 'largest GZ at 25° or more', 'GM₀ ≥ 0.15 m'],
+         'The areas are energy: how much work wind and waves must do to heel the ship that far. The criteria come from statistics of ships that survived and ships that capsized. 40° is replaced by the angle at which water floods in, if that is smaller.',
+         'stability'),
+    ]),
+    ('Longitudinal strength', [
+        ('Load, shear force and bending moment', ['q(x) = b(x) − w(x)', 'F(x) = ∫₀ˣ q dx', 'M(x) = ∫₀ˣ F dx'],
+         'Cut the hull at x. The part aft of the cut is in balance only if the cut carries its net load: that is the shear force. The moment of that load about the cut is the bending moment. So F is the area under the load curve and M the area under the shear curve. Both are zero at the bow and the stern, and M is largest where F crosses zero.',
+         'hogsag'),
+        ('Bending stress', ['σ = M · y / I', 'Z = I / y', 'σ = M / Z'],
+         'In beam theory a plane section stays plane, so the strain, and the stress, grow in a straight line from the neutral axis. The deck and the bottom, furthest from it, carry the most. With M in MN·m and Z in m³, σ comes out in MPa.',
+         'hogsag'),
+    ]),
+    ('Cargo work', [
+        ('Mass of a liquid cargo', ['m = ρ · V'],
+         'Density is mass per unit of volume. Cargo volumes change with temperature, so the density used must be for the cargo\'s actual temperature.',
+         'tankcargo'),
+        ('Pumping time', ['time (h) = V / (n · Q)'],
+         'All pumps working together move n·Q m³ an hour. In practice the rate drops near the end, when the tanks are stripped.',
+         'tankcargo'),
+        ('Container slot and stack weight', ['slot = BB RR TT', 'Σ m (stack) ≤ allowed stack weight'],
+         'Bay along the ship, row across it from the centre line (odd to starboard, even to port), tier upwards (02, 04 … in the hold, 82 and up on deck). The hatch cover and the corner posts limit what a stack may weigh.',
+         'stowage'),
+    ]),
+]
+
+
+def bsc_js(js, ex_lessons):
+    """studyData(): the symbols and the formula sheet as t() literals, and the lessons that have worked examples."""
+    sym = ', '.join(f'[{js(a)}, {js(b)}]' for a, b in SYMBOLS)
+    secs = []
+    for title, fs in SHEET:
+        items = ', '.join('[' + js(n) + ', [' + ', '.join(js(x) for x in lines) + '], ' + js(d) + ", '" + l + "']" for n, lines, d, l in fs)
+        secs.append('[' + js(title) + ', [' + items + ']]')
+    return ('const EX_IDS = [' + ', '.join(f"'{x}'" for x in ex_lessons) + '];\n'
+            'function studyData() {\n  return { sym: [' + sym + '],\n    sheet: [\n      ' + ',\n      '.join(secs) + '] };\n}\n')
+
+
+BSC_CODE = r"""
+// ---------------- the Study tab: a formula sheet with where each formula comes from, and exam mode built from the worked example generators
+function skPrint(html) {
+  let st = document.getElementById('sk-print-css2');
+  if (!st) { st = document.createElement('style'); st.id = 'sk-print-css2';
+    st.textContent = '#sk-print2{display:none}@media print{body>*:not(#sk-print2){display:none!important}#sk-print2{display:block!important;font:10.5pt/1.4 Georgia,serif;color:#000;background:#fff}'
+      + '#sk-print2 h1{font:800 17pt Archivo,Arial,sans-serif;margin:0 0 6pt}#sk-print2 h2{font:700 12.5pt Archivo,Arial,sans-serif;margin:12pt 0 4pt;border-bottom:1px solid #000}'
+      + '#sk-print2 .f{break-inside:avoid;margin:0 0 7pt}#sk-print2 .eq{font:600 11pt "SF Mono",Menlo,Consolas,monospace;margin:2pt 0 2pt 10pt}#sk-print2 .d{margin:2pt 0 0 10pt;font-size:9.5pt}'
+      + '#sk-print2 table{border-collapse:collapse;font-size:9.5pt}#sk-print2 td{padding:1pt 8pt 1pt 0;vertical-align:top}}';
+    document.head.appendChild(st); }
+  let el = document.getElementById('sk-print2');
+  if (!el) { el = document.createElement('div'); el.id = 'sk-print2'; document.body.appendChild(el); }
+  el.innerHTML = html;
+  window.print();
+}
+function exNear(v, ans, dec) { const x = String(v).replace(/[\s ]/g, ''); if (!/^-?[0-9.,]+$/.test(x)) return false;
+  const tol = Math.max(Math.abs(ans) * 0.01, 0.5 * Math.pow(10, -dec));
+  return [x.replace(/,/g, '.'), x.replace(/,/g, ''), x.replace(/\./g, '').replace(/,/g, '.')].some((c) => { const n = Number(c); return c !== '' && isFinite(n) && Math.abs(n - ans) <= tol; }); }
+function exMake(gen, seed, nf) { const rnd = exRng(seed * 7919 + 17);
+  const R = (def, lo, hi, step) => { if (!seed) return def; const x = lo + Math.floor(rnd() * (Math.round((hi - lo) / step) + 1)) * step; return +x.toFixed(6); };
+  return gen(R, nf); }
+function studyBlock(comp, s) {
+  if (s.view !== 'study') return { on: false };
+  const loc = LANG === 'en' ? 'en' : LANG + '-' + LANG.toUpperCase();
+  const nf = (x, d) => (+x.toFixed(d)).toLocaleString(loc, { minimumFractionDigits: d, maximumFractionDigits: d });
+  const LS = lessonsData(), title = (id) => (LS.find((x) => x.id === id) || {}).title || '';
+  const go = (id) => () => comp.setState((p) => ({ view: 'learn', lesson: id, lstep: 0, lplay: true, lend: false, lnonce: p.lnonce + 1, query: '' }));
+  const tabSt = (on) => 'min-height:42px;padding:0 18px;border-radius:999px;font:inherit;font-weight:700;border:1px solid ' + (on ? '#0B2233;background:#0B2233;color:#F3F0E8;' : '#D6CFBF;background:#FFFDF8;color:#0B2233;');
+  const D = studyData(), isEx = s.sTab === 'exam';
+  const out = { on: true, isSheet: !isEx, isExam: isEx, tabsLabel: t('Study'),
+    tabs: [['formulas', t('Formula sheet')], ['exam', t('Exam mode')]].map(([id, label]) => ({ label, on: (id === 'exam') === isEx ? 'true' : 'false', style: tabSt((id === 'exam') === isEx),
+      pick: () => comp.setState({ sTab: id }) })) };
+  // the formula sheet
+  out.sheet = { h: t('Formula sheet'), intro: t('Every formula the lessons, labs and worked examples use, with its symbols and where it comes from. Open a lesson to see the idea at work, and its worked examples to practise it.'),
+    symH: t('Symbols and units'), sym: D.sym.map(([a, b]) => ({ a, b })), fromLabel: t('Where it comes from'),
+    secs: D.sheet.map(([h, fs]) => ({ h, fs: fs.map(([n, lines, d, l]) => ({ n, lines: lines.map((x) => ({ x })), d,
+      go: go(l), goLabel: (EX_IDS.includes(l) ? tf('Lesson and worked examples: {t}', { t: title(l) }) : tf('Lesson: {t}', { t: title(l) })) })) })),
+    printLabel: t('Print the formula sheet'),
+    print: () => { const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+      skPrint('<h1>' + esc(t('Ship Knowledge')) + ': ' + esc(t('Formula sheet')) + '</h1>'
+        + '<h2>' + esc(t('Symbols and units')) + '</h2><table>' + D.sym.map(([a, b]) => '<tr><td><b>' + esc(a) + '</b></td><td>' + esc(b) + '</td></tr>').join('') + '</table>'
+        + D.sheet.map(([h, fs]) => '<h2>' + esc(h) + '</h2>' + fs.map(([n, lines, d]) => '<div class="f"><b>' + esc(n) + '</b>' + lines.map((x) => '<div class="eq">' + esc(x) + '</div>').join('') + '<div class="d">' + esc(d) + '</div></div>').join('')).join('')); } };
+  // exam mode: questions drawn from every worked example generator, each with its own random numbers
+  const all = []; EX_IDS.forEach((id) => exOf(id).forEach((g, i) => all.push([id, i])));
+  const E = s.exam, setE = (f) => comp.setState((p) => (p.exam ? { exam: Object.assign({}, p.exam, f(p.exam)) } : {}));
+  const start = (n) => () => { const pool = all.slice(); for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+    const items = pool.slice(0, Math.min(n, pool.length)).map(([k, i]) => ({ k, i, seed: 1 + Math.floor(Math.random() * 1e9) }));
+    comp.setState({ exam: { items, v: items.map(() => ''), open: items.map(() => false), done: false, t0: Date.now(), t1: 0 } }); };
+  const ex = { h: t('Exam mode'), intro: tf('A test drawn at random from all {n} kinds of worked example, each with its own numbers. Work on paper, type your answers, then hand in to see your mark and every worked solution.', { n: all.length }),
+    started: !!E, notStarted: !E, done: !!(E && E.done), notDone: !!(E && !E.done),
+    starts: [[5, 15], [10, 30]].map(([n, m]) => ({ label: tf('{n} questions, about {m} minutes', { n, m }), pick: start(n) })),
+    ruleH: t('Exam rules'), rules: [t('Use a calculator, paper and the formula sheet, as in most exams.'), t('Give each answer in the unit shown, to the decimals the question asks for. A comma or a point both work.'), t('Answers within 1% count as right.')] };
+  if (E) {
+    let right = 0;
+    ex.items = E.items.map((it, qi) => {
+      const gen = exOf(it.k)[it.i], P = exMake(gen, it.seed, nf), ok = exNear(E.v[qi], P.ans, P.dec), a = nf(P.ans, P.dec) + (P.unit ? ' ' + P.unit : '');
+      if (ok) right++;
+      return { n: tf('Question {n} of {m}', { n: qi + 1, m: E.items.length }), topic: title(it.k), q: P.q, unit: P.unit, value: E.v[qi], done: E.done,
+        inputLabel: tf('Your answer to question {n}', { n: qi + 1 }),
+        onInput: (ev) => { const x = ev.target.value; setE((c) => ({ v: c.v.map((y, j) => (j === qi ? x : y)) })); },
+        res: !E.done ? '' : String(E.v[qi]).trim() === '' ? tf('No answer. The answer is {a}.', { a }) : ok ? tf('Right: {a}.', { a }) : tf('Wrong. The answer is {a}.', { a }),
+        resStyle: 'margin:0;font-weight:700;color:' + (ok ? '#2E7D4F' : '#B3261E'),
+        open: E.done && E.open[qi], openOn: E.open[qi] ? 'true' : 'false', toggle: () => setE((c) => ({ open: c.open.map((y, j) => (j === qi ? !y : y)) })),
+        toggleLabel: E.open[qi] ? t('Hide the worked solution') : t('Show the worked solution'),
+        steps: P.steps.map((x) => ({ x })) };
+    });
+    const blank = E.v.filter((x) => String(x).trim() === '').length, mins = Math.max(1, Math.round(((E.t1 || Date.now()) - E.t0) / 60000)), pct = Math.round(100 * right / E.items.length);
+    ex.handIn = () => setE((c) => (c.done ? {} : { done: true, t1: Date.now() }));
+    ex.handInLabel = t('Hand in');
+    ex.blankNote = blank === 1 ? t('One question has no answer yet.') : blank ? tf('{n} questions have no answer yet.', { n: blank }) : '';
+    ex.score = tf('Your mark: {r} of {n} right ({p}%). Time taken: {m} min.', { r: right, n: E.items.length, p: pct, m: mins });
+    ex.verdict = pct >= 80 ? t('Very good: you know this well.') : pct >= 50 ? t('A pass. Open the worked solutions of the ones you missed, then try a new exam.') : t('Not yet a pass. Go back to the lessons and their worked examples, then try again.');
+    ex.again = () => comp.setState({ exam: null }); ex.againLabel = t('New exam');
+    ex.quit = () => comp.setState({ exam: null }); ex.quitLabel = t('Stop this exam');
+  }
+  out.ex = ex;
+  return out;
+}
+"""
+
+STUDY_TPL = """<!--SRC:study--><sc-if value="{{isStudy}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div role="group" aria-label="{{st.tabsLabel}}" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{st.tabs}}" as="tb" hint-placeholder-count="2">
+<button onClick="{{tb.pick}}" aria-pressed="{{tb.on}}" style="{{tb.style}}">{{tb.label}}</button>
+</sc-for>
+</div>
+<sc-if value="{{st.isSheet}}" hint-placeholder-val="{{ true }}">
+<section aria-label="{{st.sheet.h}}" style="background: #FFFDF8; border: 1px solid #D6CFBF; border-radius: 16px; padding: 18px 22px 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: flex-start; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 300px">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 22px; line-height: 1.2">{{st.sheet.h}}</h2>
+<p style="margin: 0; color: #33444F; max-width: 760px">{{st.sheet.intro}}</p>
+</div>
+<button onClick="{{st.sheet.print}}" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #D6CFBF; background: #FFFDF8; color: #0B2233; font: inherit; font-size: 14px; font-weight: 600">⎙ {{st.sheet.printLabel}}</button>
+</div>
+<details style="background: #F3F0E8; border-radius: 10px; padding: 10px 16px">
+<summary style="cursor: pointer; font-weight: 700; color: #0B2233; min-height: 28px; display: list-item">{{st.sheet.symH}}</summary>
+<dl style="margin: 8px 0 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 14px">
+<sc-for list="{{st.sheet.sym}}" as="sy" hint-placeholder-count="4">
+<dt style="font-weight: 800; color: #0B2233; font-family: 'SF Mono', Menlo, Consolas, monospace; font-size: 14px">{{sy.a}}</dt><dd style="margin: 0; color: #33444F">{{sy.b}}</dd>
+</sc-for>
+</dl>
+</details>
+<sc-for list="{{st.sheet.secs}}" as="sc" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 12px; border-top: 2px solid #0B2233">
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 19px; color: #0B2233">{{sc.h}}</h3>
+<sc-for list="{{sc.fs}}" as="fo" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 12px 16px; border: 1px solid #ECE6D8; border-radius: 12px; background: #FFFFFF">
+<p style="margin: 0; font-weight: 700; color: #0B2233">{{fo.n}}</p>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 8px 12px; background: #EAF1F4; border-radius: 8px; overflow-x: auto">
+<sc-for list="{{fo.lines}}" as="ln" hint-placeholder-count="2">
+<code style="font-family: 'SF Mono', Menlo, Consolas, monospace; font-size: 15px; font-weight: 600; color: #0B2233; white-space: pre-wrap">{{ln.x}}</code>
+</sc-for>
+</div>
+<p style="margin: 0; color: #33444F; font-size: 15px; line-height: 1.5; max-width: 780px"><strong style="color: #2D5466">{{st.sheet.fromLabel}}:</strong> {{fo.d}}</p>
+<div><button onClick="{{fo.go}}" style="min-height: 36px; padding: 0 12px; border-radius: 999px; border: 1px solid #D6CFBF; background: #F3F0E8; color: #0B2233; font: inherit; font-size: 13px; font-weight: 600; text-align: left">→ {{fo.goLabel}}</button></div>
+</div>
+</sc-for>
+</div>
+</sc-for>
+</section>
+</sc-if>
+<sc-if value="{{st.isExam}}" hint-placeholder-val="{{ false }}">
+<section aria-label="{{st.ex.h}}" style="background: #FFFDF8; border: 1px solid #D6CFBF; border-radius: 16px; padding: 18px 22px 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 22px; line-height: 1.2">{{st.ex.h}}</h2>
+<p style="margin: 0; color: #33444F; max-width: 760px">{{st.ex.intro}}</p>
+</div>
+<sc-if value="{{st.ex.started}}" hint-placeholder-val="{{ false }}">
+<sc-for list="{{st.ex.items}}" as="eq" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 14px; border-top: 1px solid #ECE6D8">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #B8441A; font-weight: 700">{{eq.n}} · {{eq.topic}}</p>
+<p style="margin: 0; color: #0B2233; max-width: 760px">{{eq.q}}</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<input type="text" inputmode="decimal" autocomplete="off" value="{{eq.value}}" onChange="{{eq.onInput}}" aria-label="{{eq.inputLabel}}" style="width: 130px; height: 40px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #B9B09C; background: #FFFFFF; color: #0B2233; font: inherit; font-size: 15px">
+<span style="font-weight: 600; color: #33444F">{{eq.unit}}</span>
+<sc-if value="{{eq.done}}" hint-placeholder-val="{{ false }}">
+<button onClick="{{eq.toggle}}" aria-expanded="{{eq.openOn}}" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #D6CFBF; background: #FFFDF8; color: #0B2233; font: inherit; font-weight: 600; font-size: 14px">{{eq.toggleLabel}}</button>
+</sc-if>
+</div>
+<p style="{{eq.resStyle}}" aria-live="polite">{{eq.res}}</p>
+<sc-if value="{{eq.open}}" hint-placeholder-val="{{ false }}">
+<ol style="margin: 0; padding: 12px 16px 12px 36px; background: #F3F0E8; border-radius: 10px; display: flex; flex-direction: column; gap: 6px; color: #33444F; font-size: 15px; line-height: 1.5">
+<sc-for list="{{eq.steps}}" as="sp" hint-placeholder-count="3">
+<li>{{sp.x}}</li>
+</sc-for>
+</ol>
+</sc-if>
+</div>
+</sc-for>
+<sc-if value="{{st.ex.done}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 14px 16px; background: #F3F0E8; border-radius: 10px" aria-live="polite">
+<p style="margin: 0; flex: 1 1 280px"><strong style="color: #0B2233">{{st.ex.score}}</strong> <span style="color: #33444F">{{st.ex.verdict}}</span></p>
+<button onClick="{{st.ex.again}}" style="min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid #0B2233; background: #0B2233; color: #F3F0E8; font: inherit; font-size: 14px; font-weight: 600">↻ {{st.ex.againLabel}}</button>
+</div>
+</sc-if>
+<sc-if value="{{st.ex.notDone}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding-top: 14px; border-top: 1px solid #ECE6D8">
+<button onClick="{{st.ex.handIn}}" style="min-height: 44px; padding: 0 22px; border-radius: 999px; border: 1px solid #B8441A; background: #B8441A; color: #FFFDF8; font: inherit; font-size: 15px; font-weight: 700">{{st.ex.handInLabel}}</button>
+<span style="color: #4A5A66; font-size: 14px">{{st.ex.blankNote}}</span>
+<button onClick="{{st.ex.quit}}" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #D6CFBF; background: #FFFDF8; color: #0B2233; font: inherit; font-size: 14px; font-weight: 600; margin-left: auto">{{st.ex.quitLabel}}</button>
+</div>
+</sc-if>
+</sc-if>
+<sc-if value="{{st.ex.notStarted}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 12px 16px; background: #F3F0E8; border-radius: 10px">
+<p style="margin: 0; font-weight: 700; color: #0B2233">{{st.ex.ruleH}}</p>
+<ul style="margin: 0; padding-left: 20px; color: #33444F; display: flex; flex-direction: column; gap: 4px">
+<sc-for list="{{st.ex.rules}}" as="ru" hint-placeholder-count="3">
+<li>{{ru}}</li>
+</sc-for>
+</ul>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{st.ex.starts}}" as="sa" hint-placeholder-count="2">
+<button onClick="{{sa.pick}}" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid #0B2233; background: #0B2233; color: #F3F0E8; font: inherit; font-size: 15px; font-weight: 700">▶ {{sa.label}}</button>
+</sc-for>
+</div>
+</sc-if>
+</section>
+</sc-if>
+</div>
+</sc-if><!--end SRC:study-->"""
+
+# hooks for the Study tab: (anchor, text put right after it); each is wrapped in /*STAB*/ … /*end STAB*/ so a rerun replaces it
+S2_HOOKS = [
+    ("if (h[0] === 'about') return { view: 'about', query: '' };", " if (h[0] === 'study') return { view: 'study', sTab: h[1] === 'exam' ? 'exam' : 'formulas', query: '' };"),
+    ("function hashOf(s){", " if (s.view === 'study') return '#study' + (s.sTab === 'exam' ? '/exam' : '');"),
+    ("s.view === 'about' ? t('About') :", " s.view === 'study' ? t('Study') :"),
+    (": s.view === 'about' && !q ? t('What this site is, who made it, and where to find more.')", " : s.view === 'study' && !q ? t('A formula sheet with every formula behind the lessons and labs, and exam mode: a marked test drawn from all the worked examples.')"),
+    ("tab('quiz', t('Quiz')),", " tab('study', t('Study')),"),
+    ("['view', 'ship', 'face', 'part', 'gTerm', 'lesson', 'lstep', 'h3d'", ", 'sTab'"),
+    ("isAbout: s.view === 'about' && !q,", " isStudy: s.view === 'study' && !q, st: studyBlock(this, s),"),
+]

@@ -3043,3 +3043,148 @@ ul7ubf	Gut gemacht.
 omflbj	Arbeitsblatt drucken
 11qbvtd	Lektion, Fragen und eine Lösungsseite für die Lehrkraft.
 2w8uxz	Bevor du anfängst: Schlüsselwörter
+1f0o4dz	FWA, DWA
+1cos5e5	Verdrängung: die Masse des Schiffs und von allem an Bord (t)
+rcno15	Unterwasservolumen (m³)
+1i8a8gg	Dichte des Wassers oder einer Flüssigkeit (t/m³); Seewasser 1,025, Süßwasser 1,000
+6lw13f	Länge, Breite und Tiefgang (m)
+1k4ulkc	Tiefgang vorn, achtern und mittlerer Tiefgang (m)
+aves1v	Wasserlinienfläche (m²)
+5xaxz6	Tonnen je Zentimeter Eintauchung (t/cm)
+bh5tge	Frischwasserzuschlag und Hafenwasserzuschlag (mm)
+1bjbv2i	ein Gewicht (t) und die Höhe seines Schwerpunkts über dem Kiel (m)
+1e4hc6e	Kiel, Auftriebsschwerpunkt, Gewichtsschwerpunkt, Metazentrum
+y5e0qo	Höhen und Abstände zwischen diesen Punkten (m)
+14tjwuh	Flächenträgheitsmoment der Wasserlinienfläche um die Mittschiffsebene (m⁴)
+jidp4q	Flächenträgheitsmoment der freien Oberfläche eines Tanks (m⁴)
+5d348b	Moment der freien Oberfläche (t·m)
+1l7mn8t	Krängungswinkel
+1or4cnp	aufrichtender Hebelarm (m)
+17nq6ck	Last, Gewicht und Auftrieb je Meter Länge (t/m oder kN/m)
+1fyiepn	Querkraft (MN) und Biegemoment (MN·m)
+7x2kw4	Flächenträgheitsmoment des Rumpfquerschnitts (m⁴), Abstand von der neutralen Faser (m), Widerstandsmoment (m³)
+1nsrqr1	Biegespannung (MPa)
+lu7bk	Volumen (m³) und Masse (t) einer Ladung
+11xqj87	Anzahl der Pumpen und die Förderleistung einer Pumpe (m³/h)
+18o0vug	Hydrostatik
+1vi8b6z	Der Wasserdruck wächst mit der Tiefe: ρ·g·Tiefe. Über den Rumpf aufsummiert ist der Auftrieb gleich dem Gewicht des Wassers, das der Rumpf verdrängt. Ein schwimmendes Schiff sinkt ein, bis dieser Auftrieb seinem Gewicht gleicht; seine Masse ist also gleich der Masse des verdrängten Wassers.
+o64tn2	Tonnen je Zentimeter Eintauchung
+11fkp0i	Eintauchung (cm) = w / TPC
+zb4gtx	Einen Zentimeter tiefer einzutauchen fügt eine Scheibe von A_w × 0,01 m³ unter Wasser hinzu. Diese Wasserscheibe hat eine Masse von A_w · ρ / 100 Tonnen: Das ist die Last, die das Schiff 1 cm einsinken lässt. Das gilt, solange die Seiten im Tiefgangsbereich nahezu senkrecht sind.
+dfmbuf	Sind die Marken vorn und achtern abgelesen, ist der Tiefgang mittschiffs ihr Mittelwert. Der Trimm ist T_A − T_F.
+1eqf52x	Kastenförmiger Rumpf
+1cenukd	Bei einem Kasten ist der Unterwasserteil ein Quader: sein Volumen ist Länge mal Breite mal Tiefgang, und sein Mittelpunkt B liegt auf halbem Tiefgang.
+by0b92	Freibordmarken
+gqx3ze	Frischwasserzuschlag
+rut4gb	FWA (mm) = Δ / (4 · TPC)
+ksxs2j	Im Süßwasser muss das Schiff Δ/1,000 m³ statt Δ/1,025 m³ verdrängen: 0,025·Δ/1,025 m³ mehr. Eine 1 cm dicke Schicht fasst TPC/1,025 m³, also beträgt die Eintauchung 0,025·Δ/TPC cm, das heißt Δ/(40·TPC) cm oder Δ/(4·TPC) mm.
+bukh8n	Hafenwasserzuschlag
+g1malp	Wasser zwischen süß und salzig lässt das Schiff um denselben Bruchteil des FWA einsinken, wie seine Dichte zwischen 1,025 und 1,000 liegt.
+1t691ia	Noch ladbare Ladung
+1uf9muw	w = (T_Sommer − T_m) · 100 · TPC
+122ucot	Der noch verfügbare Tiefgang in Zentimetern mal die Tonnen, die das Schiff einen Zentimeter einsinken lassen.
+2j43nd	Querstabilität
+187hyij	Schwerpunkt nach dem Laden
+grgqs7	Nimm Momente um den Kiel: jedes Gewicht mal seine Höhe. Das Gesamtmoment geteilt durch das Gesamtgewicht ist die Höhe, in der das ganze Gewicht wirkt.
+16ui84f	Metazentrische Höhe
+1b10cvb	M liegt BM über B, und B liegt KB über dem Kiel. G liegt KG über dem Kiel. GM ist, was dazwischen bleibt: positiv, wenn M über G liegt.
+1d6qahu	Metazentrischer Radius
+1qb6l0r	Kasten: I_T = L · B³ / 12, also BM = B² / (12 · T)
+1h5xhaz	Bei kleiner Krängung φ wandert ein Auftriebskeil von der hohen zur tiefen Seite. Ein Wasserlinienstreifen mit halber Breite y verschiebt je Meter einen Keil von ½y²φ um 4y/3. Über die Länge summiert ergibt das φ·I_T, also wandert B um BB₁ = I_T·φ/∇ seitwärts. M ist der Schnittpunkt der neuen Auftriebswirkungslinie mit der Mittschiffsebene, also BM = BB₁/φ = I_T/∇.
+19opn9l	rechteckiger Tank: i = l · b³ / 12
+wfcfgq	Krängt das Schiff, bleibt die Oberfläche einer losen Flüssigkeit waagerecht, also wandert ihr Mittelpunkt wie ein Auftriebskeil zur tiefen Seite. Die Wirkung auf das Schiff ist dieselbe, als würde G um FSM/Δ angehoben. Ein langer, schmaler Tank oder einer mit Längsschott hat ein viel kleineres i, weil die Breite in der dritten Potenz zählt.
+bzh0d5	Aufrichtender Hebelarm bei kleinen Winkeln
+wmgbdv	aufrichtendes Moment = Δ · GZ (t·m)
+1i4bwjd	Bei kleiner Krängung bleibt M an seinem Platz, also geht die Auftriebswirkungslinie durch M. GZ ist die Seite des rechtwinkligen Dreiecks GZM gegenüber φ. Ab etwa 10 bis 15° wandert M, und GZ muss aus den Pantokarenen kommen: GZ = KN − KG · sin φ.
+qk1ybs	Allgemeine Kriterien des IS Code (MSC.267(85))
+acuyx5	Fläche unter GZ, 0°–30°: ≥ 0,055 m·rad
+1hinp3w	GZ ≥ 0,20 m bei 30° oder mehr
+1lxiv9w	größtes GZ bei 25° oder mehr
+upvtin	Die Flächen sind Energie: wie viel Arbeit Wind und Wellen leisten müssen, um das Schiff so weit zu krängen. Die Kriterien stammen aus Statistiken von Schiffen, die überlebten, und solchen, die kenterten. 40° wird durch den Flutwinkel ersetzt, wenn dieser kleiner ist.
+2w9yzy	Längsfestigkeit
+y5yqyb	Last, Querkraft und Biegemoment
+roppf8	Schneide den Rumpf bei x. Der Teil achtern vom Schnitt ist nur im Gleichgewicht, wenn der Schnitt seine Nettolast trägt: das ist die Querkraft. Das Moment dieser Last um den Schnitt ist das Biegemoment. F ist also die Fläche unter der Lastkurve und M die Fläche unter der Querkraftkurve. Beide sind an Bug und Heck null, und M ist dort am größten, wo F durch null geht.
+8xdve6	Biegespannung
+j4rn1q	In der Balkentheorie bleibt ein ebener Querschnitt eben, also wachsen Dehnung und Spannung linear von der neutralen Faser aus. Deck und Boden, am weitesten davon entfernt, tragen am meisten. Mit M in MN·m und Z in m³ ergibt sich σ in MPa.
+cxtl4w	Ladungsumschlag
+14o4uhv	Masse einer flüssigen Ladung
+1h7rl2a	Dichte ist Masse je Volumeneinheit. Ladungsvolumen ändern sich mit der Temperatur, also muss die Dichte bei der tatsächlichen Temperatur der Ladung verwendet werden.
+j1nifa	Pumpzeit
+105k0bc	Zeit (h) = V / (n · Q)
+102wunu	Alle Pumpen zusammen fördern n·Q m³ in der Stunde. In der Praxis sinkt die Leistung gegen Ende, wenn die Tanks gelenzt werden.
+1un2qvr	Containerstellplatz und Stapelgewicht
+rhehvy	Stellplatz = BB RR TT
+15d9spu	Σ m (Stapel) ≤ zulässiges Stapelgewicht
+1cd9i99	Bay längs des Schiffs, Reihe quer von der Mittschiffsebene (ungerade nach Steuerbord, gerade nach Backbord), Lage nach oben (02, 04 … im Laderaum, ab 82 an Deck). Lukendeckel und Eckpfosten begrenzen, wie schwer ein Stapel sein darf.
+152lspa	Lernen
+ple90q	Formelblatt
+6cvt25	Prüfungsmodus
+ulcpvo	Jede Formel, die die Lektionen, Labore und Rechenbeispiele verwenden, mit ihren Symbolen und ihrer Herkunft. Öffne eine Lektion, um die Idee in Aktion zu sehen, und ihre Rechenbeispiele zum Üben.
+15lh58w	Symbole und Einheiten
+1e5ooy8	Woher sie kommt
+151s2s5	Lektion und Rechenbeispiele: {t}
+f9jsr	Lektion: {t}
+1lnlsnq	Formelblatt drucken
+vbzhle	Eine Prüfung, zufällig aus allen {n} Arten von Rechenbeispielen gezogen, jede mit eigenen Zahlen. Rechne auf Papier, tippe deine Antworten ein und gib ab, um deine Note und jeden Lösungsweg zu sehen.
+8a2gkt	{n} Fragen, etwa {m} Minuten
+37sfdl	Prüfungsregeln
+1mgmxny	Nutze einen Taschenrechner, Papier und das Formelblatt, wie in den meisten Prüfungen.
+1dkjun2	Gib jede Antwort in der angezeigten Einheit an, mit so vielen Nachkommastellen, wie die Frage verlangt. Komma und Punkt gehen beide.
+1sr7cgo	Antworten innerhalb von 1 % gelten als richtig.
+qiv9mr	Deine Antwort auf Frage {n}
+1ome3a6	Keine Antwort. Die Antwort ist {a}.
+17vlsr8	Falsch. Die Antwort ist {a}.
+8zz9sv	Abgeben
+1ey77uy	Eine Frage hat noch keine Antwort.
+1mstf9	{n} Fragen haben noch keine Antwort.
+10xio5j	Deine Note: {r} von {n} richtig ({p} %). Benötigte Zeit: {m} Min.
+h51ulg	Sehr gut: Das kannst du.
+14cxoqd	Bestanden. Öffne die Lösungswege der Fragen, die du verpasst hast, und versuche dann eine neue Prüfung.
+1f6m9uc	Noch nicht bestanden. Geh zurück zu den Lektionen und ihren Rechenbeispielen und versuche es dann erneut.
+wnajuo	Neue Prüfung
+1vqq2d6	Diese Prüfung abbrechen
+1mrnhns	Ein Formelblatt mit jeder Formel hinter den Lektionen und Laboren, und ein Prüfungsmodus: eine benotete Prüfung aus allen Rechenbeispielen.
+148vp8j	Δ
+mjply	∇
+ivqato	ρ
+dtql4l	L, B, T
+1h9oowi	T_F, T_A, T_m
+143zf3u	A_w
+a38b6m	TPC
+1gbm4u4	w, kg
+1sofksk	K, B, G, M
+16bnss3	KB, BM, KM, KG, GM
+1x6pkf	I_T
+1thtbr8	i
+42p4rt	FSM
+ilqp4p	φ
+ahhrq5	q, w(x), b(x)
+gdrxn4	F, M
+9q3lz	I, y, Z
+jfpi7m	σ
+17sc7cw	V, m
+1kjb3r0	n, Q
+2uu5xz	Δ = ρ · ∇
+1razbwg	TPC = A_w · ρ / 100
+s48rek	T_m = (T_F + T_A) / 2
+qtkquv	∇ = L · B · T
+l4z1uc	KB = T / 2
+cfncn2	A_w = L · B
+1b4tt6l	DWA = FWA · (1,025 − ρ) / 0,025
+17eoked	KG = Σ(w · kg) / Σw
+19gabhb	KM = KB + BM
+k25qz6	GM = KM − KG
+1qfxriv	BM = I_T / ∇
+d3iwp0	FSM = ρ_liquid · i
+fbqj33	GM_fluid = GM − ΣFSM / Δ
+cpoamx	GZ ≈ GM · sin φ
+1f6vacb	0°–40°: ≥ 0,090 m·rad
+7354z0	30°–40°: ≥ 0,030 m·rad
+1sur7q7	GM₀ ≥ 0,15 m
+16lvo4l	q(x) = b(x) − w(x)
+1p6166o	F(x) = ∫₀ˣ q dx
+t8ppym	M(x) = ∫₀ˣ F dx
+1ey4phe	σ = M · y / I
+kvh3k7	Z = I / y
+1k3dpw9	σ = M / Z
+10v3rdb	m = ρ · V

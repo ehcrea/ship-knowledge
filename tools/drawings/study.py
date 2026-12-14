@@ -15,6 +15,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from study_hs import CHK, PHYS, PREP, order  # noqa: E402
+from study_bsc import bsc_js, BSC_CODE, STUDY_TPL, S2_HOOKS  # noqa: E402
 
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'design', 'project', 'Main.dc.html')
 
@@ -807,7 +808,7 @@ HOOKS = [
     ("wordsLabel: t('Words in this lesson:'),", " refs: refsOf(L.id), hasRefs: refsOf(L.id).length > 0, //STUDY"),
     ("details: det, hasDetails: det.length > 0,", " refs: refsOf(S.id), hasRefs: refsOf(S.id).length > 0, lab: stabLab(this, s), ex: exBlock(this, s), lsl: strengthLab(this, s), hs: hsBlock(this, s), //STUDY"),
     ("details: t('Vessel details'), close: t('Close'),", " refs: t('Sources and rules'), refsNote: t('The main rules and books behind this page. The guide simplifies them: for study or work, read the source itself.'), //STUDY"),
-    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {}, lsl: { h: [8000, 8000, 8000, 8000, 8000, 8000, 8000], db: 0, fp: 0, ap: 0 }, chk: {} /*STUDY*/"),
+    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {}, lsl: { h: [8000, 8000, 8000, 8000, 8000, 8000, 8000], db: 0, fp: 0, ap: 0 }, chk: {}, sTab: 'formulas', exam: null /*STUDY*/"),
 ]
 
 
@@ -815,11 +816,11 @@ if __name__ == '__main__':
     s = open(P, encoding='utf-8').read()
     # code
     s = re.sub(r'/\*STUDY\*/\n.*?/\*end STUDY\*/\n', '', s, flags=re.S)
-    code = '/*STUDY*/\n' + refs_js() + ex_js() + hs_js() + HS_CODE.strip() + '\n' + CODE.strip() + '\n/*end STUDY*/\n'
+    code = '/*STUDY*/\n' + refs_js() + ex_js() + hs_js() + bsc_js(js, EX_LESSONS) + HS_CODE.strip() + '\n' + BSC_CODE.strip() + '\n' + CODE.strip() + '\n/*end STUDY*/\n'
     a = s.index('/*H3D*/')
     s = s[:a] + code + s[a:]
     # templates
-    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex|lsl|phys|chk)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
+    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex|lsl|phys|chk|study)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
     det = '{{f.v}}</dd></div>\n</sc-for>\n</dl>\n'
     assert s.count(det) == 1
     s = s.replace(det, det + SRC_SHIP + '\n')
@@ -835,5 +836,13 @@ if __name__ == '__main__':
     for anchor, add in HOOKS:
         assert s.count(anchor) == 1, anchor
         s = s.replace(anchor, anchor + add)
+    # the Study tab
+    about = '<sc-if value="{{isAbout}}" hint-placeholder-val="{{ false }}">'
+    assert s.count(about) == 1
+    s = s.replace(about, STUDY_TPL + '\n' + about)
+    s = re.sub(r'/\*STAB\*/.*?/\*end STAB\*/', '', s)
+    for anchor, add in S2_HOOKS:
+        assert s.count(anchor) == 1, anchor
+        s = s.replace(anchor, anchor + '/*STAB*/' + add + '/*end STAB*/')
     open(P, 'w', encoding='utf-8').write(s)
     print('study layer written:', sum(len(v) for v in REFS.values()), 'references on', len(REFS), 'pages and lessons,', EX_COUNT, 'worked examples on', len(EX_LESSONS), 'lessons, the stability lab and the strength lab')

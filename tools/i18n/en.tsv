@@ -941,6 +941,124 @@ zmrp9r	Allowed values
 16pdsbs	The biggest shear force and bending moment the hull may take, set when the ship is designed. The loading computer checks them.
 1ljffam	MN and MN·m
 q0odtw	Meganewtons and meganewton metres. 1 MN is about the weight of 100 tonnes.
+148vp8j	Δ
+1cos5e5	displacement: the mass of the ship and everything on board (t)
+mjply	∇
+rcno15	underwater volume (m³)
+ivqato	ρ
+1i8a8gg	density of the water or of a liquid (t/m³); sea water 1.025, fresh water 1.000
+dtql4l	L, B, T
+6lw13f	length, breadth and draught (m)
+1h9oowi	T_F, T_A, T_m
+1k4ulkc	draught forward, aft and mean (m)
+143zf3u	A_w
+aves1v	waterplane area (m²)
+a38b6m	TPC
+5xaxz6	tonnes per centimetre immersion (t/cm)
+1f0o4dz	FWA, DWA
+bh5tge	fresh water and dock water allowance (mm)
+1gbm4u4	w, kg
+1bjbv2i	a weight (t) and the height of its centre of gravity above the keel (m)
+1sofksk	K, B, G, M
+1e4hc6e	keel, centre of buoyancy, centre of gravity, metacentre
+16bnss3	KB, BM, KM, KG, GM
+y5e0qo	heights and distances between those points (m)
+1x6pkf	I_T
+14tjwuh	second moment of area of the waterplane about the centreline (m⁴)
+1thtbr8	i
+jidp4q	second moment of area of a tank's free surface (m⁴)
+42p4rt	FSM
+5d348b	free surface moment (t·m)
+ilqp4p	φ
+1l7mn8t	angle of heel
+1or4cnp	righting lever (m)
+ahhrq5	q, w(x), b(x)
+17nq6ck	load, weight and buoyancy per metre of length (t/m or kN/m)
+gdrxn4	F, M
+1fyiepn	shear force (MN) and bending moment (MN·m)
+9q3lz	I, y, Z
+7x2kw4	second moment of area of the hull section (m⁴), distance from the neutral axis (m), section modulus (m³)
+jfpi7m	σ
+1nsrqr1	bending stress (MPa)
+17sc7cw	V, m
+lu7bk	volume (m³) and mass (t) of a cargo
+1kjb3r0	n, Q
+11xqj87	number of pumps and the rate of one pump (m³/h)
+18o0vug	Hydrostatics
+2uu5xz	Δ = ρ · ∇
+1vi8b6z	Water pressure grows with depth, ρ·g·depth. Added up over the hull, the upward push equals the weight of the water the hull pushes aside. A floating ship sinks until that push equals her weight, so her mass equals the mass of the water she displaces.
+o64tn2	Tonnes per centimetre immersion
+1razbwg	TPC = A_w · ρ / 100
+11fkp0i	sinkage (cm) = w / TPC
+zb4gtx	Sinking 1 cm deeper adds a slice of A_w × 0.01 m³ under water. That slice of water has a mass of A_w · ρ / 100 tonnes, so that is the load that sinks the ship 1 cm. It holds while the sides are near upright over the draught range.
+14l1hpt	Mean draught
+s48rek	T_m = (T_F + T_A) / 2
+dfmbuf	With the marks read at the bow and the stern, the draught midway along the ship is their average. Trim is T_A − T_F.
+1eqf52x	Box-shaped hull
+qtkquv	∇ = L · B · T
+l4z1uc	KB = T / 2
+cfncn2	A_w = L · B
+1cenukd	For a box the underwater part is a rectangular block: its volume is length times breadth times draught, and its centre, B, is halfway up the draught.
+by0b92	Load lines
+gqx3ze	Fresh water allowance
+rut4gb	FWA (mm) = Δ / (4 · TPC)
+ksxs2j	In fresh water the ship must displace Δ/1.000 m³ instead of Δ/1.025 m³: 0.025·Δ/1.025 m³ more. A layer 1 cm thick holds TPC/1.025 m³, so the sinkage is 0.025·Δ/TPC cm, which is Δ/(40·TPC) cm or Δ/(4·TPC) mm.
+bukh8n	Dock water allowance
+1b4tt6l	DWA = FWA · (1.025 − ρ) / 0.025
+g1malp	Water between fresh and salt makes the ship sink by the same fraction of the FWA as its density lies between 1.025 and 1.000.
+1t691ia	Cargo still to load
+1uf9muw	w = (T_summer − T_m) · 100 · TPC
+122ucot	The draught still available, in centimetres, times the tonnes that sink her one centimetre.
+2j43nd	Transverse stability
+187hyij	Centre of gravity after loading
+17eoked	KG = Σ(w · kg) / Σw
+grgqs7	Take moments about the keel: each weight times its height. The total moment divided by the total weight is the height at which the whole weight acts.
+16ui84f	Metacentric height
+19gabhb	KM = KB + BM
+k25qz6	GM = KM − KG
+1b10cvb	M lies BM above B, and B lies KB above the keel. G lies KG above the keel. GM is what remains between them: positive when M is above G.
+1d6qahu	Metacentric radius
+1qfxriv	BM = I_T / ∇
+1qb6l0r	box: I_T = L · B³ / 12, so BM = B² / (12 · T)
+1h5xhaz	Heeled by a small angle φ, a wedge of buoyancy moves from the high side to the low side. A strip of waterplane with half-breadth y moves a wedge of ½y²φ per metre a distance of 4y/3. Summed over the length this is φ·I_T, so B moves BB₁ = I_T·φ/∇ sideways. M is where the new line of buoyancy crosses the centreline, so BM = BB₁/φ = I_T/∇.
+d3iwp0	FSM = ρ_liquid · i
+19opn9l	rectangular tank: i = l · b³ / 12
+fbqj33	GM_fluid = GM − ΣFSM / Δ
+wfcfgq	When the ship heels, the surface of a slack liquid stays level, so its centre moves to the low side, as a wedge of buoyancy does. The effect on the ship is the same as raising G by FSM/Δ. A long, narrow tank, or one split lengthwise, has a far smaller i, because breadth counts cubed.
+bzh0d5	Righting lever at small angles
+cpoamx	GZ ≈ GM · sin φ
+wmgbdv	righting moment = Δ · GZ (t·m)
+1i4bwjd	For small heel M stays put, so the line of buoyancy passes through M. GZ is the side of the right-angled triangle GZM opposite φ. Beyond about 10 to 15°, M moves and GZ must come from the cross curves: GZ = KN − KG · sin φ.
+qk1ybs	IS Code general criteria (MSC.267(85))
+acuyx5	area under GZ, 0°–30°: ≥ 0.055 m·rad
+1f6vacb	0°–40°: ≥ 0.090 m·rad
+7354z0	30°–40°: ≥ 0.030 m·rad
+1hinp3w	GZ ≥ 0.20 m at 30° or more
+1lxiv9w	largest GZ at 25° or more
+1sur7q7	GM₀ ≥ 0.15 m
+upvtin	The areas are energy: how much work wind and waves must do to heel the ship that far. The criteria come from statistics of ships that survived and ships that capsized. 40° is replaced by the angle at which water floods in, if that is smaller.
+2w9yzy	Longitudinal strength
+y5yqyb	Load, shear force and bending moment
+16lvo4l	q(x) = b(x) − w(x)
+1p6166o	F(x) = ∫₀ˣ q dx
+t8ppym	M(x) = ∫₀ˣ F dx
+roppf8	Cut the hull at x. The part aft of the cut is in balance only if the cut carries its net load: that is the shear force. The moment of that load about the cut is the bending moment. So F is the area under the load curve and M the area under the shear curve. Both are zero at the bow and the stern, and M is largest where F crosses zero.
+8xdve6	Bending stress
+1ey4phe	σ = M · y / I
+kvh3k7	Z = I / y
+1k3dpw9	σ = M / Z
+j4rn1q	In beam theory a plane section stays plane, so the strain, and the stress, grow in a straight line from the neutral axis. The deck and the bottom, furthest from it, carry the most. With M in MN·m and Z in m³, σ comes out in MPa.
+cxtl4w	Cargo work
+14o4uhv	Mass of a liquid cargo
+10v3rdb	m = ρ · V
+1h7rl2a	Density is mass per unit of volume. Cargo volumes change with temperature, so the density used must be for the cargo's actual temperature.
+j1nifa	Pumping time
+105k0bc	time (h) = V / (n · Q)
+102wunu	All pumps working together move n·Q m³ an hour. In practice the rate drops near the end, when the tanks are stripped.
+1un2qvr	Container slot and stack weight
+rhehvy	slot = BB RR TT
+15d9spu	Σ m (stack) ≤ allowed stack weight
+1cd9i99	Bay along the ship, row across it from the centre line (odd to starboard, even to port), tier upwards (02, 04 … in the hold, 82 and up on deck). The hatch cover and the corner posts limit what a stack may weigh.
 1lq50ix	Worksheet: {t}
 4el6o6	Name
 ggjuyh	Date
@@ -961,13 +1079,41 @@ ul7ubf	Well done.
 omflbj	Print a worksheet
 11qbvtd	Lesson, questions and a page of answers for the teacher.
 2w8uxz	Before you start: key words
+152lspa	Study
+ple90q	Formula sheet
+6cvt25	Exam mode
+ulcpvo	Every formula the lessons, labs and worked examples use, with its symbols and where it comes from. Open a lesson to see the idea at work, and its worked examples to practise it.
+15lh58w	Symbols and units
+1e5ooy8	Where it comes from
+151s2s5	Lesson and worked examples: {t}
+f9jsr	Lesson: {t}
+1lnlsnq	Print the formula sheet
+1wdrmeb	Ship Knowledge
+vbzhle	A test drawn at random from all {n} kinds of worked example, each with its own numbers. Work on paper, type your answers, then hand in to see your mark and every worked solution.
+8a2gkt	{n} questions, about {m} minutes
+37sfdl	Exam rules
+1mgmxny	Use a calculator, paper and the formula sheet, as in most exams.
+1dkjun2	Give each answer in the unit shown, to the decimals the question asks for. A comma or a point both work.
+1sr7cgo	Answers within 1% count as right.
+qiv9mr	Your answer to question {n}
+1ome3a6	No answer. The answer is {a}.
 jrhtko	Right: {a}.
+17vlsr8	Wrong. The answer is {a}.
+1ssrp1x	Hide the worked solution
+ay8dss	Show the worked solution
+8zz9sv	Hand in
+1ey77uy	One question has no answer yet.
+1mstf9	{n} questions have no answer yet.
+10xio5j	Your mark: {r} of {n} right ({p}%). Time taken: {m} min.
+h51ulg	Very good: you know this well.
+14cxoqd	A pass. Open the worked solutions of the ones you missed, then try a new exam.
+1f6m9uc	Not yet a pass. Go back to the lessons and their worked examples, then try again.
+wnajuo	New exam
+1vqq2d6	Stop this exam
 zj68st	Not yet. Check your steps, or open the worked solution.
 1t84dga	Type your answer first.
 1bo4gh9	Example {n}
 1ohda1r	Your answer to example {n}
-1ssrp1x	Hide the worked solution
-ay8dss	Show the worked solution
 yk46mk	Answer: {a}
 120f4v4	Worked examples
 14zo1qx	Exam-style questions on this lesson. Work each one out on paper first, then check your answer. The worked solution shows every step. New numbers gives you the same question again with different values.
@@ -1016,7 +1162,6 @@ ki7ld1	The ship from the side, bow to the right, floating at {a} m aft and {f} m
 1vin2vi	Loading condition
 gg1tqj	Draught aft
 extlan	Draught forward
-14l1hpt	Mean draught
 1w6qynd	Trim
 1rlsfuv	Hull strength in still water
 14zxqno	needed
@@ -1109,6 +1254,7 @@ onrqou	About
 qz90lz	Explore ships
 1h1jj8i	Short animations of how ships moor, dock, pass through locks, keep clear of each other, move and turn, anchor, load cargo and stay upright, and how crews fish, take a pilot on board and leave a ship in an emergency. Let them play, or go step by step.
 1j9p8k1	What this site is, who made it, and where to find more.
+1mrnhns	A formula sheet with every formula behind the lessons and labs, and exam mode: a marked test drawn from all the worked examples.
 1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
 6iixxn	Name parts, find them on the drawing, recognise ships from their outline and from above, and tell the bow from the stern.
 1t6oozh	Scroll the menu back
@@ -1131,7 +1277,6 @@ r953rm	Zoom
 110wpq2	Zoom out
 1g8wpm7	Back to 100%
 1i847u7	Interactive guide
-1wdrmeb	Ship Knowledge
 16binjc	Search all parts
 1bm6j4r	e.g. rudder, ballast tank, winch
 13ulfuc	{n} results for “{q}”

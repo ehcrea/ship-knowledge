@@ -3043,3 +3043,148 @@ ul7ubf	Aferin.
 omflbj	Çalışma kâğıdı yazdır
 11qbvtd	Ders, sorular ve öğretmen için bir cevap sayfası.
 2w8uxz	Başlamadan önce: anahtar kelimeler
+1f0o4dz	FWA, DWA
+1cos5e5	deplasman: geminin ve içindeki her şeyin kütlesi (t)
+rcno15	su altındaki hacim (m³)
+1i8a8gg	suyun ya da bir sıvının yoğunluğu (t/m³); deniz suyu 1,025, tatlı su 1,000
+6lw13f	boy, genişlik ve draft (m)
+1k4ulkc	baş, kıç ve ortalama draft (m)
+aves1v	su hattı alanı (m²)
+5xaxz6	santimetre batma tonu (t/cm)
+bh5tge	tatlı su payı ve havuz suyu payı (mm)
+1bjbv2i	bir ağırlık (t) ve ağırlık merkezinin omurgadan yüksekliği (m)
+1e4hc6e	omurga, sephiye merkezi, ağırlık merkezi, metasantr
+y5e0qo	bu noktalar arasındaki yükseklikler ve uzaklıklar (m)
+14tjwuh	su hattı alanının merkez hattına göre alan atalet momenti (m⁴)
+jidp4q	bir tankın serbest yüzeyinin alan atalet momenti (m⁴)
+5d348b	serbest yüzey momenti (t·m)
+1l7mn8t	meyil açısı
+1or4cnp	doğrultucu moment kolu (m)
+17nq6ck	boyun metresi başına yük, ağırlık ve kaldırma kuvveti (t/m ya da kN/m)
+1fyiepn	kesme kuvveti (MN) ve eğilme momenti (MN·m)
+7x2kw4	tekne kesitinin alan atalet momenti (m⁴), tarafsız eksenden uzaklık (m), kesit modülü (m³)
+1nsrqr1	eğilme gerilmesi (MPa)
+lu7bk	bir yükün hacmi (m³) ve kütlesi (t)
+11xqj87	pompa sayısı ve bir pompanın debisi (m³/h)
+18o0vug	Hidrostatik
+1vi8b6z	Su basıncı derinlikle artar: ρ·g·derinlik. Tekne üzerinde toplandığında yukarı itme, teknenin yerini değiştirdiği suyun ağırlığına eşittir. Yüzen bir gemi bu itme ağırlığına eşit olana kadar batar; bu yüzden kütlesi, yerini değiştirdiği suyun kütlesine eşittir.
+o64tn2	Santimetre batma tonu
+11fkp0i	batma (cm) = w / TPC
+zb4gtx	1 cm daha batmak, su altına A_w × 0,01 m³'lük bir dilim ekler. Bu su diliminin kütlesi A_w · ρ / 100 tondur; gemiyi 1 cm batıran yük budur. Bordalar draft aralığında dike yakın olduğu sürece geçerlidir.
+dfmbuf	Baş ve kıçtaki markalar okunduğunda geminin ortasındaki draft bunların ortalamasıdır. Trim T_A − T_F'dir.
+1eqf52x	Kutu biçimli tekne
+1cenukd	Kutuda su altındaki kısım dikdörtgen bir bloktur: hacmi boy çarpı genişlik çarpı drafttır, merkezi B de draftın yarısındadır.
+by0b92	Yükleme hatları
+gqx3ze	Tatlı su payı
+rut4gb	FWA (mm) = Δ / (4 · TPC)
+ksxs2j	Tatlı suda gemi Δ/1,025 m³ yerine Δ/1,000 m³ suyun yerini değiştirmelidir: 0,025·Δ/1,025 m³ daha fazla. 1 cm kalınlığındaki bir katman TPC/1,025 m³ alır; bu yüzden batma 0,025·Δ/TPC cm, yani Δ/(40·TPC) cm ya da Δ/(4·TPC) mm'dir.
+bukh8n	Havuz suyu payı
+g1malp	Tatlı ile tuzlu arasındaki bir su, yoğunluğu 1,025 ile 1,000 arasında nerede duruyorsa gemiyi FWA'nın o oranı kadar batırır.
+1t691ia	Daha yüklenebilecek yük
+1uf9muw	w = (T_yaz − T_m) · 100 · TPC
+122ucot	Kalan draft, santimetre olarak, çarpı gemiyi bir santimetre batıran ton.
+2j43nd	Enine stabilite
+187hyij	Yüklemeden sonra ağırlık merkezi
+grgqs7	Omurgaya göre moment alın: her ağırlık çarpı yüksekliği. Toplam moment bölü toplam ağırlık, tüm ağırlığın etki ettiği yüksekliktir.
+16ui84f	Metasantr yüksekliği
+1b10cvb	M, B'nin BM kadar üstünde; B de omurganın KB kadar üstündedir. G omurganın KG kadar üstündedir. GM aralarında kalandır: M, G'nin üstündeyse pozitiftir.
+1d6qahu	Metasantr yarıçapı
+1qb6l0r	kutu: I_T = L · B³ / 12, yani BM = B² / (12 · T)
+1h5xhaz	Küçük bir φ açısıyla yatınca bir kaldırma kuvveti kaması yüksek taraftan alçak tarafa geçer. Yarı genişliği y olan bir su hattı şeridi, metre başına ½y²φ'lik bir kamayı 4y/3 uzaklığa taşır. Boy boyunca toplandığında bu φ·I_T eder; bu yüzden B yana doğru BB₁ = I_T·φ/∇ kadar kayar. M, yeni kaldırma kuvveti çizgisinin merkez hattını kestiği yerdir; bu yüzden BM = BB₁/φ = I_T/∇.
+19opn9l	dikdörtgen tank: i = l · b³ / 12
+wfcfgq	Gemi yatınca gevşek bir sıvının yüzeyi yatay kalır; bu yüzden merkezi, bir kaldırma kuvveti kaması gibi, alçak tarafa kayar. Gemi üzerindeki etkisi G'yi FSM/Δ kadar yükseltmekle aynıdır. Uzun ve dar bir tankın ya da boyuna bölünmüş bir tankın i'si çok daha küçüktür, çünkü genişlik küp olarak girer.
+bzh0d5	Küçük açılarda doğrultucu moment kolu
+wmgbdv	doğrultucu moment = Δ · GZ (t·m)
+1i4bwjd	Küçük meyilde M yerinde kalır, bu yüzden kaldırma kuvveti çizgisi M'den geçer. GZ, GZM dik üçgeninde φ'nin karşısındaki kenardır. Yaklaşık 10–15°'nin ötesinde M kayar ve GZ çapraz eğrilerden alınmalıdır: GZ = KN − KG · sin φ.
+qk1ybs	IS Code genel kriterleri (MSC.267(85))
+acuyx5	GZ eğrisi altındaki alan, 0°–30°: ≥ 0,055 m·rad
+1hinp3w	30° ya da üstünde GZ ≥ 0,20 m
+1lxiv9w	en büyük GZ 25° ya da üstünde
+upvtin	Alanlar enerjidir: rüzgârın ve dalgaların gemiyi o kadar yatırmak için ne kadar iş yapması gerektiği. Kriterler, ayakta kalan ve alabora olan gemilerin istatistiklerinden gelir. Su içeri dolmaya başladığı açı daha küçükse 40° yerine o açı alınır.
+2w9yzy	Boyuna mukavemet
+y5yqyb	Yük, kesme kuvveti ve eğilme momenti
+roppf8	Tekneyi x noktasında kesin. Kesimin kıç tarafındaki parça, ancak kesim onun net yükünü taşırsa dengededir: bu kesme kuvvetidir. O yükün kesime göre momenti eğilme momentidir. Yani F yük eğrisinin altındaki alan, M de kesme eğrisinin altındaki alandır. İkisi de başta ve kıçta sıfırdır ve M, F'nin sıfırı kestiği yerde en büyüktür.
+8xdve6	Eğilme gerilmesi
+j4rn1q	Kiriş teorisinde düzlem bir kesit düzlem kalır; bu yüzden şekil değiştirme ve gerilme tarafsız eksenden itibaren doğrusal olarak artar. Ondan en uzaktaki güverte ve dip en çok yükü taşır. M, MN·m ve Z, m³ cinsinden olunca σ MPa çıkar.
+cxtl4w	Yük işlemleri
+14o4uhv	Sıvı bir yükün kütlesi
+1h7rl2a	Yoğunluk, birim hacim başına kütledir. Yük hacimleri sıcaklıkla değişir; bu yüzden kullanılan yoğunluk, yükün gerçek sıcaklığındaki yoğunluk olmalıdır.
+j1nifa	Pompalama süresi
+105k0bc	süre (h) = V / (n · Q)
+102wunu	Birlikte çalışan tüm pompalar saatte n·Q m³ basar. Uygulamada tanklar sıyrılırken sona doğru debi düşer.
+1un2qvr	Konteyner yuvası ve istif ağırlığı
+rhehvy	yuva = BB RR TT
+15d9spu	Σ m (istif) ≤ izin verilen istif ağırlığı
+1cd9i99	Bay gemi boyunca, sıra merkez hattından enine (tekler sancağa, çiftler iskeleye), kat yukarı doğru (ambarda 02, 04 …, güvertede 82 ve üstü). Ambar kapağı ve köşe dikmeleri bir istifin ne kadar ağır olabileceğini sınırlar.
+152lspa	Çalışma
+ple90q	Formül sayfası
+6cvt25	Sınav modu
+ulcpvo	Derslerin, laboratuvarların ve çözümlü örneklerin kullandığı her formül, sembolleri ve nereden geldiğiyle. Fikri iş başında görmek için bir dersi, alıştırma yapmak için de çözümlü örneklerini aç.
+15lh58w	Semboller ve birimler
+1e5ooy8	Nereden geliyor
+151s2s5	Ders ve çözümlü örnekler: {t}
+f9jsr	Ders: {t}
+1lnlsnq	Formül sayfasını yazdır
+vbzhle	{n} çeşit çözümlü örneğin tümünden rastgele seçilen, her biri kendi sayılarıyla bir sınav. Kâğıt üzerinde çalış, cevaplarını yaz, sonra notunu ve tüm çözümleri görmek için teslim et.
+8a2gkt	{n} soru, yaklaşık {m} dakika
+37sfdl	Sınav kuralları
+1mgmxny	Çoğu sınavda olduğu gibi hesap makinesi, kâğıt ve formül sayfası kullan.
+1dkjun2	Her cevabı gösterilen birimde ve sorunun istediği ondalıkla ver. Virgül de nokta da olur.
+1sr7cgo	%1 içindeki cevaplar doğru sayılır.
+qiv9mr	{n}. soruya cevabın
+1ome3a6	Cevap yok. Doğru cevap {a}.
+17vlsr8	Yanlış. Doğru cevap {a}.
+8zz9sv	Teslim et
+1ey77uy	Bir sorunun henüz cevabı yok.
+1mstf9	{n} sorunun henüz cevabı yok.
+10xio5j	Notun: {n} sorudan {r} doğru (yüzde {p}). Geçen süre: {m} dk.
+h51ulg	Çok iyi: bu konuyu iyi biliyorsun.
+14cxoqd	Geçtin. Kaçırdıklarının çözümlerini aç, sonra yeni bir sınav dene.
+1f6m9uc	Henüz geçmedin. Derslere ve çözümlü örneklerine dön, sonra yeniden dene.
+wnajuo	Yeni sınav
+1vqq2d6	Bu sınavı bırak
+1mrnhns	Derslerin ve laboratuvarların ardındaki her formülü içeren bir formül sayfası ve sınav modu: tüm çözümlü örneklerden seçilen, notlandırılan bir sınav.
+148vp8j	Δ
+mjply	∇
+ivqato	ρ
+dtql4l	L, B, T
+1h9oowi	T_F, T_A, T_m
+143zf3u	A_w
+a38b6m	TPC
+1gbm4u4	w, kg
+1sofksk	K, B, G, M
+16bnss3	KB, BM, KM, KG, GM
+1x6pkf	I_T
+1thtbr8	i
+42p4rt	FSM
+ilqp4p	φ
+ahhrq5	q, w(x), b(x)
+gdrxn4	F, M
+9q3lz	I, y, Z
+jfpi7m	σ
+17sc7cw	V, m
+1kjb3r0	n, Q
+2uu5xz	Δ = ρ · ∇
+1razbwg	TPC = A_w · ρ / 100
+s48rek	T_m = (T_F + T_A) / 2
+qtkquv	∇ = L · B · T
+l4z1uc	KB = T / 2
+cfncn2	A_w = L · B
+1b4tt6l	DWA = FWA · (1,025 − ρ) / 0,025
+17eoked	KG = Σ(w · kg) / Σw
+19gabhb	KM = KB + BM
+k25qz6	GM = KM − KG
+1qfxriv	BM = I_T / ∇
+d3iwp0	FSM = ρ_liquid · i
+fbqj33	GM_fluid = GM − ΣFSM / Δ
+cpoamx	GZ ≈ GM · sin φ
+1f6vacb	0°–40°: ≥ 0,090 m·rad
+7354z0	30°–40°: ≥ 0,030 m·rad
+1sur7q7	GM₀ ≥ 0,15 m
+16lvo4l	q(x) = b(x) − w(x)
+1p6166o	F(x) = ∫₀ˣ q dx
+t8ppym	M(x) = ∫₀ˣ F dx
+1ey4phe	σ = M · y / I
+kvh3k7	Z = I / y
+1k3dpw9	σ = M / Z
+10v3rdb	m = ρ · V

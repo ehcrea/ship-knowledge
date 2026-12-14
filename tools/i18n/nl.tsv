@@ -3043,3 +3043,148 @@ ul7ubf	Goed gedaan.
 omflbj	Werkblad afdrukken
 11qbvtd	Les, vragen en een antwoordblad voor de leraar.
 2w8uxz	Voor je begint: kernwoorden
+1f0o4dz	FWA, DWA
+1cos5e5	waterverplaatsing: de massa van het schip en alles aan boord (t)
+rcno15	volume onder water (m³)
+1i8a8gg	dichtheid van het water of van een vloeistof (t/m³); zeewater 1,025, zoet water 1,000
+6lw13f	lengte, breedte en diepgang (m)
+1k4ulkc	diepgang voor, achter en gemiddeld (m)
+aves1v	waterlijnoppervlak (m²)
+5xaxz6	ton per centimeter inzinking (t/cm)
+bh5tge	zoetwatertoeslag en dokwatertoeslag (mm)
+1bjbv2i	een gewicht (t) en de hoogte van zijn zwaartepunt boven de kiel (m)
+1e4hc6e	kiel, drukkingspunt, zwaartepunt, metacentrum
+y5e0qo	hoogtes en afstanden tussen die punten (m)
+14tjwuh	traagheidsmoment van het waterlijnoppervlak om de middellijn (m⁴)
+jidp4q	traagheidsmoment van het vrije oppervlak van een tank (m⁴)
+5d348b	moment van het vrije vloeistofoppervlak (t·m)
+1l7mn8t	hellingshoek
+1or4cnp	oprichtende arm (m)
+17nq6ck	belasting, gewicht en opwaartse kracht per meter lengte (t/m of kN/m)
+1fyiepn	dwarskracht (MN) en buigend moment (MN·m)
+7x2kw4	traagheidsmoment van de rompdoorsnede (m⁴), afstand tot de neutrale lijn (m), weerstandsmoment (m³)
+1nsrqr1	buigspanning (MPa)
+lu7bk	volume (m³) en massa (t) van een lading
+11xqj87	aantal pompen en het debiet van één pomp (m³/h)
+18o0vug	Hydrostatica
+1vi8b6z	Waterdruk neemt toe met de diepte: ρ·g·diepte. Opgeteld over de romp is de opwaartse duw gelijk aan het gewicht van het water dat de romp verplaatst. Een drijvend schip zakt tot die duw gelijk is aan zijn gewicht, dus is zijn massa gelijk aan de massa van het verplaatste water.
+o64tn2	Ton per centimeter inzinking
+11fkp0i	inzinking (cm) = w / TPC
+zb4gtx	Een centimeter dieper zinken voegt een plak van A_w × 0,01 m³ onder water toe. Die plak water heeft een massa van A_w · ρ / 100 ton: dat is de last die het schip 1 cm laat zakken. Dat geldt zolang de zijden over het diepgangsbereik bijna verticaal staan.
+dfmbuf	Met de merken voor en achter afgelezen is de diepgang halverwege het schip hun gemiddelde. De trim is T_A − T_F.
+1eqf52x	Doosvormige romp
+1cenukd	Bij een doos is het onderwaterdeel een rechthoekig blok: het volume is lengte maal breedte maal diepgang, en het midden, B, ligt op halve diepgang.
+by0b92	Uitwateringsmerken
+gqx3ze	Zoetwatertoeslag
+rut4gb	FWA (mm) = Δ / (4 · TPC)
+ksxs2j	In zoet water moet het schip Δ/1,000 m³ verplaatsen in plaats van Δ/1,025 m³: 0,025·Δ/1,025 m³ meer. Een laag van 1 cm dik bevat TPC/1,025 m³, dus de inzinking is 0,025·Δ/TPC cm, oftewel Δ/(40·TPC) cm of Δ/(4·TPC) mm.
+bukh8n	Dokwatertoeslag
+g1malp	Water tussen zoet en zout laat het schip zakken met hetzelfde deel van de FWA als zijn dichtheid tussen 1,025 en 1,000 ligt.
+1t691ia	Lading die nog geladen mag worden
+1uf9muw	w = (T_zomer − T_m) · 100 · TPC
+122ucot	De diepgang die nog over is, in centimeters, maal de tonnen die het schip een centimeter laten zakken.
+2j43nd	Dwarsscheepse stabiliteit
+187hyij	Zwaartepunt na het laden
+grgqs7	Neem momenten om de kiel: elk gewicht maal zijn hoogte. Het totale moment gedeeld door het totale gewicht is de hoogte waarop het hele gewicht werkt.
+16ui84f	Metacentrische hoogte
+1b10cvb	M ligt BM boven B, en B ligt KB boven de kiel. G ligt KG boven de kiel. GM is wat ertussen overblijft: positief als M boven G ligt.
+1d6qahu	Metacentrische straal
+1qb6l0r	doos: I_T = L · B³ / 12, dus BM = B² / (12 · T)
+1h5xhaz	Bij een kleine hellingshoek φ verschuift een wig opwaartse kracht van de hoge naar de lage kant. Een strook waterlijn met halve breedte y verplaatst per meter een wig van ½y²φ over een afstand van 4y/3. Over de lengte opgeteld is dat φ·I_T, dus B verschuift BB₁ = I_T·φ/∇ zijwaarts. M is waar de nieuwe werklijn van de opwaartse kracht de middellijn snijdt, dus BM = BB₁/φ = I_T/∇.
+19opn9l	rechthoekige tank: i = l · b³ / 12
+wfcfgq	Als het schip helt, blijft het oppervlak van een slappe vloeistof waterpas, dus verschuift het midden ervan naar de lage kant, zoals een wig opwaartse kracht. Het effect op het schip is hetzelfde als G verhogen met FSM/Δ. Een lange, smalle tank, of een die in de lengte is gedeeld, heeft een veel kleinere i, omdat de breedte tot de derde macht telt.
+bzh0d5	Oprichtende arm bij kleine hoeken
+wmgbdv	oprichtend moment = Δ · GZ (t·m)
+1i4bwjd	Bij kleine helling blijft M op zijn plek, dus gaat de werklijn van de opwaartse kracht door M. GZ is de zijde van de rechthoekige driehoek GZM tegenover φ. Boven ongeveer 10 tot 15° verschuift M en moet GZ uit de pantokarenen komen: GZ = KN − KG · sin φ.
+qk1ybs	Algemene criteria van de IS Code (MSC.267(85))
+acuyx5	oppervlak onder GZ, 0°–30°: ≥ 0,055 m·rad
+1hinp3w	GZ ≥ 0,20 m bij 30° of meer
+1lxiv9w	grootste GZ bij 25° of meer
+upvtin	De oppervlakken zijn energie: hoeveel arbeid wind en golven moeten leveren om het schip zo ver te laten hellen. De criteria komen uit statistieken van schepen die het overleefden en schepen die kapseisden. 40° wordt vervangen door de hoek waarbij water binnenstroomt, als die kleiner is.
+2w9yzy	Langsscheepse sterkte
+y5yqyb	Belasting, dwarskracht en buigend moment
+roppf8	Snijd de romp door bij x. Het deel achter de snede is alleen in evenwicht als de snede zijn netto belasting draagt: dat is de dwarskracht. Het moment van die belasting om de snede is het buigend moment. F is dus het oppervlak onder de belastingskromme en M het oppervlak onder de dwarskrachtkromme. Beide zijn nul aan de boeg en de achtersteven, en M is het grootst waar F door nul gaat.
+8xdve6	Buigspanning
+j4rn1q	In de balktheorie blijft een vlakke doorsnede vlak, dus groeien de rek, en de spanning, lineair vanaf de neutrale lijn. Het dek en de bodem, het verst ervandaan, dragen het meest. Met M in MN·m en Z in m³ komt σ uit in MPa.
+cxtl4w	Ladingwerk
+14o4uhv	Massa van een vloeibare lading
+1h7rl2a	Dichtheid is massa per volume-eenheid. Ladingvolumes veranderen met de temperatuur, dus de gebruikte dichtheid moet die bij de werkelijke temperatuur van de lading zijn.
+j1nifa	Pomptijd
+105k0bc	tijd (h) = V / (n · Q)
+102wunu	Alle pompen samen verplaatsen n·Q m³ per uur. In de praktijk zakt het debiet aan het eind, als de tanks worden leeggestript.
+1un2qvr	Containerplaats en stapelgewicht
+rhehvy	plaats = BB RR TT
+15d9spu	Σ m (stapel) ≤ toegestaan stapelgewicht
+1cd9i99	Bay in de lengte van het schip, rij dwars vanaf de middellijn (oneven naar stuurboord, even naar bakboord), laag naar boven (02, 04 … in het ruim, 82 en hoger aan dek). Het luik en de hoekstijlen bepalen hoe zwaar een stapel mag zijn.
+152lspa	Studeren
+ple90q	Formuleblad
+6cvt25	Examenmodus
+ulcpvo	Elke formule die de lessen, labs en uitgewerkte voorbeelden gebruiken, met haar symbolen en waar ze vandaan komt. Open een les om het idee aan het werk te zien, en de uitgewerkte voorbeelden om te oefenen.
+15lh58w	Symbolen en eenheden
+1e5ooy8	Waar het vandaan komt
+151s2s5	Les en uitgewerkte voorbeelden: {t}
+f9jsr	Les: {t}
+1lnlsnq	Formuleblad afdrukken
+vbzhle	Een toets die willekeurig wordt getrokken uit alle {n} soorten uitgewerkte voorbeelden, elk met eigen getallen. Werk op papier, typ je antwoorden en lever in om je cijfer en elke uitwerking te zien.
+8a2gkt	{n} vragen, ongeveer {m} minuten
+37sfdl	Examenregels
+1mgmxny	Gebruik een rekenmachine, papier en het formuleblad, zoals bij de meeste examens.
+1dkjun2	Geef elk antwoord in de getoonde eenheid, met de decimalen die de vraag vraagt. Een komma en een punt werken allebei.
+1sr7cgo	Antwoorden binnen 1% tellen als goed.
+qiv9mr	Je antwoord op vraag {n}
+1ome3a6	Geen antwoord. Het antwoord is {a}.
+17vlsr8	Fout. Het antwoord is {a}.
+8zz9sv	Inleveren
+1ey77uy	Eén vraag heeft nog geen antwoord.
+1mstf9	{n} vragen hebben nog geen antwoord.
+10xio5j	Je cijfer: {r} van {n} goed ({p}%). Gebruikte tijd: {m} min.
+h51ulg	Heel goed: je kent dit goed.
+14cxoqd	Voldoende. Open de uitwerkingen van de vragen die je miste en probeer dan een nieuw examen.
+1f6m9uc	Nog niet voldoende. Ga terug naar de lessen en hun uitgewerkte voorbeelden en probeer het dan opnieuw.
+wnajuo	Nieuw examen
+1vqq2d6	Dit examen stoppen
+1mrnhns	Een formuleblad met elke formule achter de lessen en labs, en een examenmodus: een beoordeelde toets uit alle uitgewerkte voorbeelden.
+148vp8j	Δ
+mjply	∇
+ivqato	ρ
+dtql4l	L, B, T
+1h9oowi	T_F, T_A, T_m
+143zf3u	A_w
+a38b6m	TPC
+1gbm4u4	w, kg
+1sofksk	K, B, G, M
+16bnss3	KB, BM, KM, KG, GM
+1x6pkf	I_T
+1thtbr8	i
+42p4rt	FSM
+ilqp4p	φ
+ahhrq5	q, w(x), b(x)
+gdrxn4	F, M
+9q3lz	I, y, Z
+jfpi7m	σ
+17sc7cw	V, m
+1kjb3r0	n, Q
+2uu5xz	Δ = ρ · ∇
+1razbwg	TPC = A_w · ρ / 100
+s48rek	T_m = (T_F + T_A) / 2
+qtkquv	∇ = L · B · T
+l4z1uc	KB = T / 2
+cfncn2	A_w = L · B
+1b4tt6l	DWA = FWA · (1,025 − ρ) / 0,025
+17eoked	KG = Σ(w · kg) / Σw
+19gabhb	KM = KB + BM
+k25qz6	GM = KM − KG
+1qfxriv	BM = I_T / ∇
+d3iwp0	FSM = ρ_liquid · i
+fbqj33	GM_fluid = GM − ΣFSM / Δ
+cpoamx	GZ ≈ GM · sin φ
+1f6vacb	0°–40°: ≥ 0,090 m·rad
+7354z0	30°–40°: ≥ 0,030 m·rad
+1sur7q7	GM₀ ≥ 0,15 m
+16lvo4l	q(x) = b(x) − w(x)
+1p6166o	F(x) = ∫₀ˣ q dx
+t8ppym	M(x) = ∫₀ˣ F dx
+1ey4phe	σ = M · y / I
+kvh3k7	Z = I / y
+1k3dpw9	σ = M / Z
+10v3rdb	m = ρ · V
