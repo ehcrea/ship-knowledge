@@ -124,8 +124,8 @@ function skPrint(html) {
   el.innerHTML = html;
   window.print();
 }
-function exNear(v, ans, dec) { const x = String(v).replace(/[\s ]/g, ''); if (!/^-?[0-9.,]+$/.test(x)) return false;
-  const tol = Math.max(Math.abs(ans) * 0.01, 0.5 * Math.pow(10, -dec));
+function exNear(v, ans, dec, tl) { const x = String(v).replace(/[\s ]/g, ''); if (!/^-?[0-9.,]+$/.test(x)) return false;
+  const tol = tl != null ? tl : Math.max(Math.abs(ans) * 0.01, 0.5 * Math.pow(10, -dec));
   return [x.replace(/,/g, '.'), x.replace(/,/g, ''), x.replace(/\./g, '').replace(/,/g, '.')].some((c) => { const n = Number(c); return c !== '' && isFinite(n) && Math.abs(n - ans) <= tol; }); }
 function exMake(gen, seed, nf) { const rnd = exRng(seed * 7919 + 17);
   const R = (def, lo, hi, step) => { if (!seed) return def; const x = lo + Math.floor(rnd() * (Math.round((hi - lo) / step) + 1)) * step; return +x.toFixed(6); };
@@ -164,7 +164,7 @@ function studyBlock(comp, s) {
   if (E) {
     let right = 0;
     ex.items = E.items.map((it, qi) => {
-      const gen = exOf(it.k)[it.i], P = exMake(gen, it.seed, nf), ok = exNear(E.v[qi], P.ans, P.dec), a = nf(P.ans, P.dec) + (P.unit ? ' ' + P.unit : '');
+      const gen = exOf(it.k)[it.i], P = exMake(gen, it.seed, nf), ok = exNear(E.v[qi], P.ans, P.dec, P.tol), a = nf(P.ans, P.dec) + (P.unit ? ' ' + P.unit : '');
       if (ok) right++;
       return { n: tf('Question {n} of {m}', { n: qi + 1, m: E.items.length }), topic: title(it.k), q: P.q, unit: P.unit, value: E.v[qi], done: E.done,
         inputLabel: tf('Your answer to question {n}', { n: qi + 1 }),

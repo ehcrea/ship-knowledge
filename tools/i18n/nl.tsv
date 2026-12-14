@@ -3188,3 +3188,129 @@ t8ppym	M(x) = ∫₀ˣ F dx
 kvh3k7	Z = I / y
 1k3dpw9	σ = M / Z
 10v3rdb	m = ρ · V
+u15j1s	Bij een hellingproef wordt op een schip met een waterverplaatsing van {D} t een gewicht van {w} t {d} m dwarsscheeps over het dek verplaatst. Een slinger van {l} m slaat {a} m uit. Bereken de GM.
+1hx0s4v	De slinger geeft de hellingshoek: tan θ = uitslag ÷ lengte = {a} ÷ {l} = {tn}.
+17l4yyh	Het hellend moment is w × d = {w} × {d} = {wd} t·m.
+404a6n	Het schip komt tot rust waar het hellend moment w × d × cos θ gelijk is aan het oprichtend moment Δ × GM × sin θ. Dus GM = w × d ÷ (Δ × tan θ) = {wd} ÷ ({D} × {tn}) = {GM} m.
+ggrpct	Uit GM en de KM in de tabellen bepaalt de werf de KG van het lichtschip, waar elke latere stabiliteitsberekening mee begint.
+n4g6lh	Een schip van {D} t heeft een KG van {KG} m. Het laadt {w1} t op {k1} m boven de kiel en lost {w2} t van {k2} m. Bereken de nieuwe KG.
+13lhb0y	Momenten om de kiel. Schip: {D} × {KG} = {M0} t·m. Geladen: {w1} × {k1} = {m1} t·m. Gelost: {w2} × {k2} = {m2} t·m, dat wordt afgetrokken.
+1pjo1c	Nieuw gewicht: {D} + {w1} − {w2} = {W} t. Nieuw moment: {M0} + {m1} − {m2} = {M} t·m.
+j0tyg6	Nieuwe KG = {M} ÷ {W} = {KG1} m.
+k0d1ex	Een schip met een waterverplaatsing van {D} t tilt {w} t lading {d} m hoger, van het ruim naar het dek. Hoeveel stijgt het zwaartepunt?
+1ctmnsc	Als een gewicht aan boord verschuift, beweegt G evenwijdig daaraan: GG₁ = w × d ÷ Δ.
+1j4tf7e	De GM daalt met dezelfde {g} m.
+b5sc7q	Op een schip met een waterverplaatsing van {D} t en een GM van {GM} m verschuift {w} t lading {d} m dwarsscheeps. Bereken de slagzij.
+korex3	G verschuift zijwaarts: GG₁ = w × d ÷ Δ = {w} × {d} ÷ {D} = {g} m.
+17ylrup	Het schip helt tot G weer onder M ligt: tan θ = GG₁ ÷ GM = {g} ÷ {GM} = {tn}.
+1bc0a7c	Een gedeeltelijk gevulde tank van {l} m lang en {b} m breed bevat een vloeistof met een dichtheid van {r} t/m³. Het schip verplaatst {D} t. Bereken de schijnbare verhoging van G door het vrije oppervlak.
+kznol1	Het traagheidsmoment van het vrije oppervlak om zijn eigen hartlijn: i = l × b³ ÷ 12 = {l} × {b}³ ÷ 12 = {i} m⁴.
+1ttixkq	Moment van het vrije oppervlak = ρ × i = {r} × {i} = {F} t·m.
+1qvl734	Schijnbare verhoging van G = FSM ÷ Δ = {F} ÷ {D} = {g} m.
+1t14lbg	Een gedeeltelijk gevulde tank van {l} m lang en {b} m breed bevat vloeistof van {r} t/m³. Een langsschot op de hartlijn verdeelt hem in twee gelijke tanks. Bereken het moment van het vrije oppervlak van de twee tanks samen.
+4vxhbd	Onverdeeld: FSM = ρ × l × b³ ÷ 12 = {F} t·m.
+hf9ve3	Elke helft is {h} m breed: ρ × l × {h}³ ÷ 12 = {F1} t·m.
+1dhav6h	Samen 2 × {F1} = {F2} t·m: een kwart van de onverdeelde tank, omdat de breedte tot de derde macht telt. Daarom worden tanks in de lengte verdeeld.
+1u98ppx	Een bakvormige bak van {L} m lang en {B} m breed drijft gelijklastig op een diepgang van {T} m. Bereken de KM.
+1ix4ukw	Bij een bakvorm ligt B halverwege de diepgang: KB = T ÷ 2 = {KB} m.
+u6ekd9	BM = I ÷ ∇ = (L × B³ ÷ 12) ÷ (L × B × T) = B² ÷ (12 × T) = {B}² ÷ (12 × {T}) = {BM} m.
+t737br	Een bakvormige bak van {L} m lang en {B} m breed verplaatst {W} t in zeewater, met een KG van {KG} m. Bereken de GM.
+i53vlo	Diepgang: T = Δ ÷ (L × B × ρ) = {W} ÷ ({L} × {B} × {sw}) = {T} m.
+oppor8	KB = T ÷ 2 = {KB} m. BM = B² ÷ (12 × T) = {BM} m. Dus KM = {KM} m.
+1epdwlf	Volgens de pantokarenen is de KN van een schip bij {p}° helling {KN} m. De KG is {KG} m. Bereken de GZ bij {p}°.
+133jt6x	De pantokarenen geven KN, de oprichtende arm gemeten vanaf de kiel. Corrigeer die voor de werkelijke hoogte van G: GZ = KN − KG × sin φ.
+10ehavm	sin {p}° = {sn}, dus KG × sin φ = {KG} × {sn} = {KGs} m.
+1u14ynx	Een schip met een waterverplaatsing van {D} t en een GM van {GM} m helt {d}° over. Bereken het oprichtend moment.
+1ryu65m	Bij kleine hoeken is GZ = GM × sin θ = {GM} × {sn} = {GZ} m.
+1g5vy5r	Oprichtend moment = Δ × GZ = {D} × {GZ} = {RM} t·m.
+h4pv4u	Maal g = {g} is dat ongeveer {kN} kN·m.
+6d8ll9	De GZ-kromme van een schip geeft GZ = 0 bij 0°, {a} m bij 10°, {b} m bij 20° en {c} m bij 30°. Bereken met de tweede regel van Simpson het oppervlak onder de kromme tot 30°.
+x8mato	Het interval h is 10°, dat is {h} rad.
+1kiheug	Tweede regel van Simpson voor drie intervallen: oppervlak = 3h ÷ 8 × (y₀ + 3y₁ + 3y₂ + y₃).
+q6ttc7	Som: 0 + 3 × {a} + 3 × {b} + {c} = {S}.
+sp0chr	Oppervlak = 3 × {h} ÷ 8 × {S} = {A} m·rad.
+jqphmd	Dat voldoet aan het minimum van de IS Code van {min} m·rad tot 30°.
+1plf3f3	Dat ligt onder het minimum van de IS Code van {min} m·rad tot 30°: in deze toestand mag het schip niet uitvaren.
+vwzfq	Een schip van {D} t heeft een KG van {KG} m en een KM van {KM} m. Het moet een GM van minstens {G} m houden. Hoeveel deklading met het zwaartepunt op {kd} m boven de kiel kan het laden? Neem KM als onveranderd.
+1eufj40	De hoogst toegestane KG is KM − GM = {KM} − {G} = {KGx} m.
+s63juw	Met w ton aan dek: ({D} × {KG} + w × {kd}) ÷ ({D} + w) = {KGx}.
+2pndvs	Dus w = {D} × ({KGx} − {KG}) ÷ ({kd} − {KGx}) = {D} × {a} ÷ {b} = {w} t.
+zk696v	In de praktijk verandert KM een beetje als het schip dieper komt te liggen, dus de officieren controleren de uitkomst in de tabellen.
+bav68p	Een schip met een MCTC van {M} t·m verpompt {w} t brandstof {d} m naar achteren. Bereken de trimverandering.
+l632ap	MCTC is het moment dat nodig is om de trim één centimeter te veranderen.
+1mn2ahk	Trimmend moment = w × d = {w} × {d} = {m} t·m.
+fyyvlh	Trimverandering = {m} ÷ {M} = {tr} cm, stuurlastig.
+1cjac58	Een schip ligt op {Tf} m voor en {Ta} m achter. De TPC is {T} t/cm en de MCTC {M} t·m, met het zwaartepunt van de waterlijn midscheeps. Het laadt {w} t op {d} m voor het zwaartepunt van de waterlijn. Met hoeveel centimeter verandert de diepgang voor?
+u3e04s	Inzinking, aan beide einden gelijk: {w} ÷ {T} = {s} cm.
+37x5ra	Trimverandering: {w} × {d} ÷ {M} = {tr} cm, koplastig. Met het zwaartepunt van de waterlijn midscheeps gaat de helft naar elk einde: {h} cm.
+xgapr2	Voor: {s} + {h} = {c} cm dieper, dus {Tf1} m. Achter: {s} − {h} = {ca} cm dieper, dus {Ta1} m.
+13yxfvz	Voor: {s} + {h} = {c} cm dieper, dus {Tf1} m. Achter is de trim groter dan de inzinking: het schip komt {cu} cm omhoog, tot {Ta1} m.
+1rl7lg6	De hydrostatische tabel geeft een waterverplaatsing van {D0} t bij {T0} m diepgang, met een TPC van {P}. Het schip ligt op {T} m. Bereken de waterverplaatsing.
+1m2x8q8	Het schip ligt {c} cm dieper dan de regel in de tabel.
+gqo37p	Extra waterverplaatsing: {c} × {P} = {x} t.
+1r05c4l	Δ = {D0} + {x} = {D} t, in zeewater van {sw} t/m³.
+1cuyc60	De hydrostatische tabel, gemaakt voor zeewater van {sw} t/m³, geeft een waterverplaatsing van {Dt} t voor de diepgang die in een dok is afgelezen. Het dokwater heeft een dichtheid van {r} t/m³. Bereken de werkelijke waterverplaatsing.
+1oeuuux	Bij dezelfde diepgang is het volume onder water gelijk: ∇ = {Dt} ÷ {sw} = {V} m³.
+vmw8ef	Werkelijke waterverplaatsing = ∇ × ρ = {V} × {r} = {D} t.
+1w42sr9	Voor deze correctie meet een diepgangsmeting altijd de dichtheid van het dokwater, met een hydrometer.
+1p1ky14	Bij een diepgangsmeting lezen de merken {F} m voor, {M} m midscheeps (het gemiddelde van beide zijden) en {A} m achter. Bereken de kwartgemiddelde diepgang.
+g6hghj	Gemiddelde van voor en achter: ({F} + {A}) ÷ 2 = {fa} m. De aflezing midscheeps wijkt daarvan af omdat de romp doorgebogen is.
+1pll2oh	Kwartgemiddelde = (F + 6 × M + A) ÷ 8 = ({F} + 6 × {M} + {A}) ÷ 8 = {Q} m.
+v99ke5	Zo wordt rekening gehouden met het opbuigen of doorbuigen van de romp voordat de hydrostatische tabel wordt gebruikt.
+w2ewph	Een schip van {L} m lang en {B} m breed heeft op zijn laaddiepgang een waterlijncoëfficiënt van {C}. Bereken de TPC in zeewater.
+1x4sigf	Waterlijnoppervlak: A_w = L × B × C_w = {L} × {B} × {C} = {A} m².
+r3esrn	TPC = A_w × ρ ÷ 100 = {A} × {sw} ÷ 100 = {T} t/cm.
+1xeb4fe	Een schip heeft een zomerdiepgang van {S} m en een FWA van {W} mm. Het laadt in een dok waar het water een dichtheid van {r} t/m³ heeft. Tot welke diepgang mag het laden?
+12i2qhk	DWA = FWA × ({sw} − ρ) ÷ {k} = {W} × {diff} ÷ {k} = {DWA} mm.
+1mtilsd	Het schip mag {DWA} mm dieper laden dan zijn zomerdiepgang: {S} + {DWm} = {T} m.
+h69rdk	Op zee komt het schip omhoog tot zijn zomerdiepgang.
+1wfckcr	Een bulkcarrier laadt erts met {L} t per uur en pompt tegelijk {B} t ballast per uur uit. De TPC is {T}. Hoeveel centimeter per uur zakt het schip?
+aki1b1	Het gewicht neemt per uur toe met {L} − {B} = {N} t.
+1rlneho	Inzinking = {N} ÷ {T} = {s} cm per uur.
+e3c5r4	De officieren houden diepgang en trim in de gaten tijdens het laden, en stemmen het ballasten af op het laden.
+1d0wqmi	cm/u
+1hxtb0z	Een bakvormige bak van {L} m lang en {B} m breed weegt met lading {W} t. Bereken de diepgang in zeewater.
+10y048n	Hij drijft als hij zijn eigen gewicht aan water verplaatst: ∇ = Δ ÷ ρ = {W} ÷ {sw} = {V} m³.
+l9at4x	Diepgang = ∇ ÷ (L × B) = {V} ÷ ({L} × {B}) = {T} m.
+gs16dd	Een bakvormige bak ligt op {T} m in zeewater van {sw} t/m³. Hoe diep ligt hij in zoet water van {fw} t/m³?
+djyd91	Het gewicht verandert niet, dus hij moet dezelfde massa verplaatsen: het volume groeit als de dichtheid daalt.
+atmnx2	Bij een bakvorm is de diepgang evenredig met het volume: T₂ = T₁ × ρ₁ ÷ ρ₂ = {T} × {sw} ÷ {fw} = {T2} m.
+zuygz9	Hij zakt {c} cm in. Voor een schip op zijn zomerdiepgang is deze inzinking de FWA.
+1ncjnwo	Een bakvormige bak van {L} m lang heeft zijn eigen gewicht van {W0} t gelijkmatig over de lengte verdeeld. Hij draagt {w} t lading, gelijkmatig verdeeld over het middelste derde van de lengte. Bereken de grootste dwarskracht, in ton.
+a9sn9x	Opwaartse kracht per meter: ({W0} + {w}) ÷ {L} = {b} t/m. Rompgewicht per meter: {W0} ÷ {L} = {h} t/m.
+k71zkp	In de buitenste derden is de netto belasting {b} − {h} = {q} t/m omhoog, dus de dwarskracht groeit tot {q} × {L3} = {F} t waar de lading begint.
+hrdyj1	In het middelste derde daalt hij weer tot nul midscheeps. De grootste dwarskracht is {F} t: een derde van de lading.
+ikqgvm	Een bakvormige bak van {L} m lang heeft zijn eigen gewicht van {W0} t gelijkmatig verdeeld, en {w} t lading gelijkmatig over het middelste derde. Bereken het grootste buigend moment, in t·m.
+plpwzp	De dwarskracht stijgt tot w ÷ 3 = {F} t op een derde van de lengte, en daalt weer tot nul midscheeps.
+e57bb4	Het buigend moment midscheeps is het oppervlak onder de dwarskrachtlijn tot daar: ½ × {L3} × {F} + ½ × {L6} × {F} = {M} t·m.
+1tfxhpk	Dat is w × L ÷ 12. Het midden draagt meer gewicht dan opwaartse kracht, dus de romp buigt door. Het gelijkmatige eigen gewicht van de romp voegt niets toe, omdat de opwaartse kracht eronder net zo gelijkmatig is.
+1j8vdww	Een rompdoorsnede heeft een traagheidsmoment van {I} m⁴. De neutrale lijn ligt {y} m onder het dek. Bereken bij een opbuigend moment van {M} MN·m de spanning in het dek.
+1rfj2m7	Weerstandsmoment bij het dek: Z = I ÷ y = {I} ÷ {y} = {Z} m³.
+1k8t78m	Bij opbuigen staat het dek onder trek.
+18dwqxj	Een schip van {D} m hol heeft de neutrale lijn {yb} m boven de kiel, en de rompdoorsnede heeft I = {I} m⁴. Bij doorbuigen draagt de romp {M} MN·m. Bereken de spanning in de bodembeplating.
+19ry9gk	σ = M × y ÷ I, met y gemeten vanaf de neutrale lijn.
+sm8cwe	Bodem: σ = {M} × {yb} ÷ {I} = {sb} MPa, trek bij doorbuigen.
+bwhoou	Het dek ligt {yd} m boven de neutrale lijn: {M} × {yd} ÷ {I} = {sd} MPa, druk. Het ligt verder weg en wordt dus zwaarder belast.
+1crqqmk	Een tanker moet {m} t ruwe olie laden met een dichtheid bij 15 °C van {r} t/m³. Bij de laadtemperatuur is de volumecorrectiefactor {k}. Welk volume moeten de tanks aangeven?
+1cq2h01	Volume bij 15 °C = massa ÷ dichtheid bij 15 °C = {m} ÷ {r} = {V} m³.
+1lv7fzl	De olie is warmer en neemt dus meer ruimte in: waargenomen volume = {V} ÷ {k} = {Vo} m³.
+1iqlzfg	De tankmeters meten dat waargenomen volume, via de ullage.
+10w5r71	Een ladingtank heeft een inhoud van {C} m³. Tanks worden tot hoogstens 98% gevuld, zodat de olie ruimte heeft om uit te zetten. Hoeveel ton olie met een dichtheid van {r} t/m³ kan hij bevatten?
+1kmuft6	Bruikbaar volume: {C} × {p} = {V} m³.
+6vbeib	Vier containers staan in een stapel aan dek, de onderste op een luikdeksel {h} m boven de kiel. Elke container is {H} m hoog, met het zwaartepunt op halve hoogte. Van onder naar boven wegen ze {a}, {b}, {c} en {d} t. Bereken de hoogte van het zwaartepunt van de stapel boven de kiel.
+1ieqx1n	Hoogten van de vier zwaartepunten: {k1}, {k2}, {k3} en {k4} m.
+15i6591	Momenten: {a} × {k1} + {b} × {k2} + {c} × {k3} + {d} × {k4} = {M} t·m, voor {W} t.
+1a0adiv	KG van de stapel = {M} ÷ {W} = {K} m. Zware containers onderaan houden hem laag.
+1f84szp	Een containerschip van {D} t heeft een KG van {KG} m en een KM van {KM} m. Het laadt {w} t containers aan dek, {kg} m boven de kiel en {d} m aan bakboord van de hartlijn. Neem KM als onveranderd. Bereken de slagzij.
+1qnfsyr	Nieuwe KG: ({D} × {KG} + {w} × {kg}) ÷ {W} = {KG1} m, dus GM = {KM} − {KG1} = {GM} m.
+1gu2rjy	G verschuift zijwaarts: {w} × {d} ÷ {W} = {g} m.
+1bnjo45	tan θ = {g} ÷ {GM} = {tn}, dus het schip krijgt {th}° slagzij naar bakboord.
+119onp3	De planner verdeelt elke bay gelijk over beide zijden, zodat het schip rechtop vaart.
+1dtkazo	Minder voorbeelden tonen
+1qxhfpw	Alle {n} uitgewerkte voorbeelden tonen
+z2c05m	θ = {th}°.
+5qvk8	GG₁ = {w} × {d} ÷ {D} = {wd} ÷ {D} = {g} m.
+19qxisx	KM = KB + BM = {KB} + {BM} = {KM} m.
+rjrtst	GM = KM − KG = {KM} − {KG} = {GM} m.
+19vkr2m	GZ = {KN} − {KGs} = {GZ} m.
+1gdl9y8	σ = M ÷ Z = {M} ÷ {Z} = {s} MPa.

@@ -3188,3 +3188,129 @@ t8ppym	M(x) = ∫₀ˣ F dx
 kvh3k7	Z = I / y
 1k3dpw9	σ = M / Z
 10v3rdb	m = ρ · V
+u15j1s	Bei einem Krängungsversuch wird auf einem Schiff mit {D} t Verdrängung ein Gewicht von {w} t um {d} m quer über das Deck verschoben. Ein {l} m langes Pendel schlägt {a} m seitlich aus. Bestimmen Sie die GM.
+1hx0s4v	Das Pendel liefert den Krängungswinkel: tan θ = Ausschlag ÷ Länge = {a} ÷ {l} = {tn}.
+17l4yyh	Das krängende Moment ist w × d = {w} × {d} = {wd} t·m.
+404a6n	Das Schiff kommt zur Ruhe, wo das krängende Moment w × d × cos θ gleich dem aufrichtenden Moment Δ × GM × sin θ ist. Also GM = w × d ÷ (Δ × tan θ) = {wd} ÷ ({D} × {tn}) = {GM} m.
+ggrpct	Aus GM und dem KM aus den Tabellen ermittelt die Werft den KG des Leerschiffs, mit dem jede spätere Stabilitätsrechnung beginnt.
+n4g6lh	Ein Schiff von {D} t hat einen KG von {KG} m. Es lädt {w1} t in {k1} m Höhe über dem Kiel und löscht {w2} t aus {k2} m Höhe. Bestimmen Sie den neuen KG.
+13lhb0y	Momente um den Kiel. Schiff: {D} × {KG} = {M0} t·m. Geladen: {w1} × {k1} = {m1} t·m. Gelöscht: {w2} × {k2} = {m2} t·m, das wird abgezogen.
+1pjo1c	Neues Gewicht: {D} + {w1} − {w2} = {W} t. Neues Moment: {M0} + {m1} − {m2} = {M} t·m.
+j0tyg6	Neuer KG = {M} ÷ {W} = {KG1} m.
+k0d1ex	Ein Schiff mit {D} t Verdrängung hebt {w} t Ladung {d} m höher, aus dem Laderaum an Deck. Um wie viel steigt der Gewichtsschwerpunkt?
+1ctmnsc	Wird ein Gewicht an Bord verschoben, wandert G parallel dazu: GG₁ = w × d ÷ Δ.
+1j4tf7e	Die GM sinkt um dieselben {g} m.
+b5sc7q	Auf einem Schiff mit {D} t Verdrängung und einer GM von {GM} m verschieben sich {w} t Ladung um {d} m querschiffs. Bestimmen Sie die Schlagseite.
+korex3	G wandert seitlich: GG₁ = w × d ÷ Δ = {w} × {d} ÷ {D} = {g} m.
+17ylrup	Das Schiff neigt sich, bis G wieder unter M liegt: tan θ = GG₁ ÷ GM = {g} ÷ {GM} = {tn}.
+1bc0a7c	Ein teilgefüllter Tank von {l} m Länge und {b} m Breite enthält eine Flüssigkeit mit einer Dichte von {r} t/m³. Das Schiff verdrängt {D} t. Bestimmen Sie die scheinbare Erhöhung von G durch die freie Oberfläche.
+kznol1	Das Flächenträgheitsmoment der freien Oberfläche um ihre eigene Mittellinie: i = l × b³ ÷ 12 = {l} × {b}³ ÷ 12 = {i} m⁴.
+1ttixkq	Moment der freien Oberfläche = ρ × i = {r} × {i} = {F} t·m.
+1qvl734	Scheinbare Erhöhung von G = FSM ÷ Δ = {F} ÷ {D} = {g} m.
+1t14lbg	Ein teilgefüllter Tank von {l} m Länge und {b} m Breite enthält Flüssigkeit von {r} t/m³. Ein Längsschott auf der Mittellinie teilt ihn in zwei gleiche Tanks. Bestimmen Sie das Moment der freien Oberfläche beider Tanks zusammen.
+4vxhbd	Ungeteilt: FSM = ρ × l × b³ ÷ 12 = {F} t·m.
+hf9ve3	Jede Hälfte ist {h} m breit: ρ × l × {h}³ ÷ 12 = {F1} t·m.
+1dhav6h	Zusammen 2 × {F1} = {F2} t·m: ein Viertel des ungeteilten Tanks, weil die Breite in der dritten Potenz eingeht. Deshalb werden Tanks längs unterteilt.
+1u98ppx	Ein kastenförmiger Ponton von {L} m Länge und {B} m Breite schwimmt auf ebenem Kiel mit {T} m Tiefgang. Bestimmen Sie den KM.
+1ix4ukw	Bei einem Kasten liegt B auf halbem Tiefgang: KB = T ÷ 2 = {KB} m.
+u6ekd9	BM = I ÷ ∇ = (L × B³ ÷ 12) ÷ (L × B × T) = B² ÷ (12 × T) = {B}² ÷ (12 × {T}) = {BM} m.
+t737br	Ein kastenförmiger Ponton von {L} m Länge und {B} m Breite verdrängt {W} t in Seewasser, bei einem KG von {KG} m. Bestimmen Sie die GM.
+i53vlo	Tiefgang: T = Δ ÷ (L × B × ρ) = {W} ÷ ({L} × {B} × {sw}) = {T} m.
+oppor8	KB = T ÷ 2 = {KB} m. BM = B² ÷ (12 × T) = {BM} m. Also KM = {KM} m.
+1epdwlf	Laut den Pantokarenen beträgt der KN eines Schiffs bei {p}° Krängung {KN} m. Sein KG ist {KG} m. Bestimmen Sie GZ bei {p}°.
+133jt6x	Die Pantokarenen liefern KN, den aufrichtenden Hebel, gemessen vom Kiel. Korrigieren Sie ihn um die wirkliche Höhe von G: GZ = KN − KG × sin φ.
+10ehavm	sin {p}° = {sn}, also KG × sin φ = {KG} × {sn} = {KGs} m.
+1u14ynx	Ein Schiff mit {D} t Verdrängung und einer GM von {GM} m krängt um {d}°. Bestimmen Sie das aufrichtende Moment.
+1ryu65m	Bei kleinen Winkeln ist GZ = GM × sin θ = {GM} × {sn} = {GZ} m.
+1g5vy5r	Aufrichtendes Moment = Δ × GZ = {D} × {GZ} = {RM} t·m.
+h4pv4u	Mal g = {g} sind das etwa {kN} kN·m.
+6d8ll9	Die GZ-Kurve eines Schiffs ergibt GZ = 0 bei 0°, {a} m bei 10°, {b} m bei 20° und {c} m bei 30°. Bestimmen Sie mit der zweiten Simpsonschen Regel die Fläche unter der Kurve bis 30°.
+x8mato	Das Intervall h beträgt 10°, also {h} rad.
+1kiheug	Zweite Simpsonsche Regel für drei Intervalle: Fläche = 3h ÷ 8 × (y₀ + 3y₁ + 3y₂ + y₃).
+q6ttc7	Summe: 0 + 3 × {a} + 3 × {b} + {c} = {S}.
+sp0chr	Fläche = 3 × {h} ÷ 8 × {S} = {A} m·rad.
+jqphmd	Das erfüllt das Minimum des IS Code von {min} m·rad bis 30°.
+1plf3f3	Das liegt unter dem Minimum des IS Code von {min} m·rad bis 30°: In diesem Zustand darf das Schiff nicht auslaufen.
+vwzfq	Ein Schiff von {D} t hat einen KG von {KG} m und einen KM von {KM} m. Es muss eine GM von mindestens {G} m behalten. Wie viel Decksladung mit dem Schwerpunkt {kd} m über dem Kiel kann es laden? Nehmen Sie KM als unverändert an.
+1eufj40	Der höchstzulässige KG ist KM − GM = {KM} − {G} = {KGx} m.
+s63juw	Mit w Tonnen an Deck: ({D} × {KG} + w × {kd}) ÷ ({D} + w) = {KGx}.
+2pndvs	Also w = {D} × ({KGx} − {KG}) ÷ ({kd} − {KGx}) = {D} × {a} ÷ {b} = {w} t.
+zk696v	In der Praxis ändert sich KM etwas, wenn das Schiff tiefer eintaucht, deshalb prüfen die Offiziere das Ergebnis in den Tabellen.
+bav68p	Ein Schiff mit einem MCTC von {M} t·m pumpt {w} t Brennstoff {d} m nach achtern. Bestimmen Sie die Trimmänderung.
+l632ap	MCTC ist das Moment, das nötig ist, um den Trimm um einen Zentimeter zu ändern.
+1mn2ahk	Trimmmoment = w × d = {w} × {d} = {m} t·m.
+fyyvlh	Trimmänderung = {m} ÷ {M} = {tr} cm, achterlastig.
+1cjac58	Ein Schiff schwimmt mit {Tf} m vorn und {Ta} m achtern. Sein TPC beträgt {T} t/cm und sein MCTC {M} t·m, mit dem Wasserlinienschwerpunkt mittschiffs. Es lädt {w} t {d} m vor dem Wasserlinienschwerpunkt. Um wie viele Zentimeter ändert sich der Tiefgang vorn?
+u3e04s	Einsinken, an beiden Enden gleich: {w} ÷ {T} = {s} cm.
+37x5ra	Trimmänderung: {w} × {d} ÷ {M} = {tr} cm, buglastig. Mit dem Wasserlinienschwerpunkt mittschiffs geht die Hälfte an jedes Ende: {h} cm.
+xgapr2	Vorn: {s} + {h} = {c} cm tiefer, also {Tf1} m. Achtern: {s} − {h} = {ca} cm tiefer, also {Ta1} m.
+13yxfvz	Vorn: {s} + {h} = {c} cm tiefer, also {Tf1} m. Achtern überwiegt der Trimm das Einsinken: Das Schiff hebt sich um {cu} cm, auf {Ta1} m.
+1rl7lg6	Die hydrostatische Tabelle gibt bei {T0} m Tiefgang eine Verdrängung von {D0} t an, mit einem TPC von {P}. Das Schiff schwimmt auf {T} m. Bestimmen Sie die Verdrängung.
+1m2x8q8	Das Schiff liegt {c} cm tiefer als die Tabellenzeile.
+gqo37p	Zusätzliche Verdrängung: {c} × {P} = {x} t.
+1r05c4l	Δ = {D0} + {x} = {D} t, in Seewasser von {sw} t/m³.
+1cuyc60	Die hydrostatische Tabelle, erstellt für Seewasser von {sw} t/m³, gibt für den in einem Hafenbecken abgelesenen Tiefgang eine Verdrängung von {Dt} t an. Das Hafenwasser hat eine Dichte von {r} t/m³. Bestimmen Sie die wahre Verdrängung.
+1oeuuux	Beim selben Tiefgang ist das Unterwasservolumen gleich: ∇ = {Dt} ÷ {sw} = {V} m³.
+vmw8ef	Wahre Verdrängung = ∇ × ρ = {V} × {r} = {D} t.
+1w42sr9	Für diese Korrektur wird beim Draft Survey immer die Dichte des Hafenwassers mit einem Aräometer gemessen.
+1p1ky14	Bei einem Draft Survey zeigen die Tiefgangsmarken {F} m vorn, {M} m mittschiffs (Mittel beider Seiten) und {A} m achtern. Bestimmen Sie den Viertel-Mitteltiefgang.
+g6hghj	Mittel aus vorn und achtern: ({F} + {A}) ÷ 2 = {fa} m. Die Ablesung mittschiffs weicht davon ab, weil der Rumpf gebogen ist.
+1pll2oh	Viertelmittel = (F + 6 × M + A) ÷ 8 = ({F} + 6 × {M} + {A}) ÷ 8 = {Q} m.
+v99ke5	Damit wird das Hogging oder Sagging des Rumpfes berücksichtigt, bevor man in die hydrostatische Tabelle geht.
+w2ewph	Ein Schiff von {L} m Länge und {B} m Breite hat auf seinem Ladetiefgang eine Wasserlinienvölligkeit von {C}. Bestimmen Sie den TPC in Seewasser.
+1x4sigf	Wasserlinienfläche: A_w = L × B × C_w = {L} × {B} × {C} = {A} m².
+r3esrn	TPC = A_w × ρ ÷ 100 = {A} × {sw} ÷ 100 = {T} t/cm.
+1xeb4fe	Ein Schiff hat einen Sommertiefgang von {S} m und einen FWA von {W} mm. Es lädt in einem Hafenbecken mit Wasser von {r} t/m³. Bis zu welchem Tiefgang darf es laden?
+12i2qhk	DWA = FWA × ({sw} − ρ) ÷ {k} = {W} × {diff} ÷ {k} = {DWA} mm.
+1mtilsd	Das Schiff darf {DWA} mm tiefer laden als sein Sommertiefgang: {S} + {DWm} = {T} m.
+h69rdk	Auf See hebt es sich auf seinen Sommertiefgang.
+1wfckcr	Ein Massengutfrachter lädt Erz mit {L} t pro Stunde und pumpt dabei {B} t Ballast pro Stunde aus. Sein TPC ist {T}. Um wie viele Zentimeter pro Stunde sinkt es ein?
+aki1b1	Das Gewicht wächst pro Stunde um {L} − {B} = {N} t.
+1rlneho	Einsinken = {N} ÷ {T} = {s} cm pro Stunde.
+e3c5r4	Die Offiziere beobachten beim Laden Tiefgang und Trimm und stimmen das Ballastlenzen auf das Laden ab.
+1d0wqmi	cm/h
+1hxtb0z	Ein kastenförmiger Ponton von {L} m Länge und {B} m Breite wiegt mit Ladung {W} t. Bestimmen Sie seinen Tiefgang in Seewasser.
+10y048n	Er schwimmt, wenn er sein eigenes Gewicht an Wasser verdrängt: ∇ = Δ ÷ ρ = {W} ÷ {sw} = {V} m³.
+l9at4x	Tiefgang = ∇ ÷ (L × B) = {V} ÷ ({L} × {B}) = {T} m.
+gs16dd	Ein kastenförmiger Ponton schwimmt mit {T} m Tiefgang in Seewasser von {sw} t/m³. Wie tief liegt er in Süßwasser von {fw} t/m³?
+djyd91	Sein Gewicht ändert sich nicht, also muss er dieselbe Masse verdrängen: Das Volumen wächst, wenn die Dichte sinkt.
+atmnx2	Bei einem Kasten ist der Tiefgang proportional zum Volumen: T₂ = T₁ × ρ₁ ÷ ρ₂ = {T} × {sw} ÷ {fw} = {T2} m.
+zuygz9	Er sinkt um {c} cm ein. Bei einem Schiff auf seinem Sommertiefgang ist dieses Einsinken der FWA.
+1ncjnwo	Ein kastenförmiger Ponton von {L} m Länge hat sein Eigengewicht von {W0} t gleichmäßig über die Länge verteilt. Er trägt {w} t Ladung, gleichmäßig verteilt über das mittlere Drittel seiner Länge. Bestimmen Sie die größte Querkraft in Tonnen.
+a9sn9x	Auftrieb pro Meter: ({W0} + {w}) ÷ {L} = {b} t/m. Rumpfgewicht pro Meter: {W0} ÷ {L} = {h} t/m.
+k71zkp	In den äußeren Dritteln wirkt netto {b} − {h} = {q} t/m nach oben, also wächst die Querkraft bis zum Beginn der Ladung auf {q} × {L3} = {F} t.
+hrdyj1	Im mittleren Drittel fällt sie mittschiffs wieder auf null. Die größte Querkraft beträgt {F} t: ein Drittel der Ladung.
+ikqgvm	Ein kastenförmiger Ponton von {L} m Länge hat sein Eigengewicht von {W0} t gleichmäßig verteilt und {w} t Ladung gleichmäßig über das mittlere Drittel. Bestimmen Sie das größte Biegemoment in t·m.
+plpwzp	Die Querkraft steigt bei einem Drittel der Länge auf w ÷ 3 = {F} t und fällt mittschiffs wieder auf null.
+e57bb4	Das Biegemoment mittschiffs ist die Fläche unter der Querkraftkurve bis dorthin: ½ × {L3} × {F} + ½ × {L6} × {F} = {M} t·m.
+1tfxhpk	Das ist w × L ÷ 12. Die Mitte trägt mehr Gewicht als Auftrieb, also tritt Sagging auf. Das gleichmäßige Eigengewicht des Rumpfes trägt nichts bei, weil der Auftrieb darunter ebenso gleichmäßig ist.
+1j8vdww	Ein Rumpfquerschnitt hat ein Flächenträgheitsmoment von {I} m⁴. Seine neutrale Faser liegt {y} m unter Deck. Bestimmen Sie bei einem Hogging-Biegemoment von {M} MN·m die Spannung im Deck.
+1rfj2m7	Widerstandsmoment am Deck: Z = I ÷ y = {I} ÷ {y} = {Z} m³.
+1k8t78m	Beim Hogging steht das Deck unter Zug.
+18dwqxj	Ein Schiff mit {D} m Seitenhöhe hat seine neutrale Faser {yb} m über dem Kiel, und der Rumpfquerschnitt hat I = {I} m⁴. Beim Sagging trägt der Rumpf {M} MN·m. Bestimmen Sie die Spannung in der Bodenbeplattung.
+19ry9gk	σ = M × y ÷ I, mit y gemessen von der neutralen Faser.
+sm8cwe	Boden: σ = {M} × {yb} ÷ {I} = {sb} MPa, Zug beim Sagging.
+bwhoou	Das Deck liegt {yd} m über der neutralen Faser: {M} × {yd} ÷ {I} = {sd} MPa, Druck. Es liegt weiter entfernt und wird daher stärker beansprucht.
+1crqqmk	Ein Tanker soll {m} t Rohöl mit einer Dichte bei 15 °C von {r} t/m³ laden. Bei der Ladetemperatur beträgt der Volumenkorrekturfaktor {k}. Welches Volumen sollen die Tanks anzeigen?
+1cq2h01	Volumen bei 15 °C = Masse ÷ Dichte bei 15 °C = {m} ÷ {r} = {V} m³.
+1lv7fzl	Das Öl ist wärmer und braucht daher mehr Platz: beobachtetes Volumen = {V} ÷ {k} = {Vo} m³.
+1iqlzfg	Die Tankpegel messen dieses beobachtete Volumen über die Leerhöhe (Ullage).
+10w5r71	Ein Ladetank fasst {C} m³. Tanks werden höchstens zu 98 % gefüllt, damit das Öl Platz zum Ausdehnen hat. Wie viele Tonnen Öl mit einer Dichte von {r} t/m³ kann er aufnehmen?
+1kmuft6	Nutzbares Volumen: {C} × {p} = {V} m³.
+6vbeib	Vier Container stehen in einem Stapel an Deck, der unterste auf einem Lukendeckel {h} m über dem Kiel. Jeder Container ist {H} m hoch, mit dem Schwerpunkt auf halber Höhe. Von unten nach oben wiegen sie {a}, {b}, {c} und {d} t. Bestimmen Sie die Höhe des Stapelschwerpunkts über dem Kiel.
+1ieqx1n	Höhen der vier Schwerpunkte: {k1}, {k2}, {k3} und {k4} m.
+15i6591	Momente: {a} × {k1} + {b} × {k2} + {c} × {k3} + {d} × {k4} = {M} t·m, für {W} t.
+1a0adiv	KG des Stapels = {M} ÷ {W} = {K} m. Schwere Container unten halten ihn niedrig.
+1f84szp	Ein Containerschiff von {D} t hat einen KG von {KG} m und einen KM von {KM} m. Es lädt {w} t Container an Deck, {kg} m über dem Kiel und {d} m an Backbord der Mittellinie. Nehmen Sie KM als unverändert an. Bestimmen Sie die Schlagseite.
+1qnfsyr	Neuer KG: ({D} × {KG} + {w} × {kg}) ÷ {W} = {KG1} m, also GM = {KM} − {KG1} = {GM} m.
+1gu2rjy	G wandert seitlich: {w} × {d} ÷ {W} = {g} m.
+1bnjo45	tan θ = {g} ÷ {GM} = {tn}, also bekommt das Schiff {th}° Schlagseite nach Backbord.
+119onp3	Der Planer gleicht jede Bay querschiffs aus, damit das Schiff aufrecht fährt.
+1dtkazo	Weniger Beispiele zeigen
+1qxhfpw	Alle {n} Rechenbeispiele zeigen
+z2c05m	θ = {th}°.
+5qvk8	GG₁ = {w} × {d} ÷ {D} = {wd} ÷ {D} = {g} m.
+19qxisx	KM = KB + BM = {KB} + {BM} = {KM} m.
+rjrtst	GM = KM − KG = {KM} − {KG} = {GM} m.
+19vkr2m	GZ = {KN} − {KGs} = {GZ} m.
+1gdl9y8	σ = M ÷ Z = {M} ÷ {Z} = {s} MPa.

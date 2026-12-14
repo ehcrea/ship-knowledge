@@ -46,6 +46,8 @@ The gaps:
 
 Phase 2 so far: 2.1 (formula sheet) and 2.2 (exam mode) were built on 14 December 2026, as the Study tab, in `tools/drawings/study_bsc.py`. Exam mode draws from every worked example generator, so the examples of 2.3 join it as soon as they are added.
 
+2.3 was built on 14 December 2026, in `tools/drawings/study_ex2.py`: 30 new examples, so 44 in all (15 on stability, 10 on load lines, 5 on cargo, 6 on hogging and sagging, 4 on stowage and 4 on tank cargo). They cover every topic in the list above except the angle of maximum GZ, which needs a whole GZ curve and fits better in the hydrostatics lab of 2.4. A lesson shows its first four examples, with a button for the rest. Draught answers are checked to within 2 mm (or 1 cm for the barge), not to 1%, which would let a wrong draught through.
+
 ## Not planned
 
 - Seakeeping and ship motions: they need more than a box model to be honest.

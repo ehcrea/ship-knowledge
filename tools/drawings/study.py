@@ -15,6 +15,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from study_hs import CHK, PHYS, PREP, order  # noqa: E402
+from study_ex2 import EX_MORE, EX_MORE_COUNT  # noqa: E402
 from study_bsc import bsc_js, BSC_CODE, STUDY_TPL, S2_HOOKS  # noqa: E402
 
 P = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'design', 'project', 'Main.dc.html')
@@ -212,16 +213,16 @@ function exOf(id) {
             t('Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.')], ans: m, dec: 0, unit: 't' }; }
     ]
   };
-  return E[id] || [];
+  return (E[id] || []).concat(exMore(id));
 }
 """
 
 EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo']
-EX_COUNT = 14
+EX_COUNT = 14 + EX_MORE_COUNT
 
 
 def ex_js():
-    return EX_JS.strip() + '\n'
+    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n'
 
 
 def hs_js():
@@ -366,8 +367,8 @@ function exBlock(comp, s) {
   const set = (k, f) => comp.setState((p) => { const cur = Object.assign({}, blank, (p.ex || {})[k]);
     return { ex: Object.assign({}, p.ex, { [k]: Object.assign(cur, f(cur)) }) }; });
   // read "5,72", "5.72", "25,500" or "25.500": accept the answer if any reading of the number is close enough
-  const near = (v, ans, dec) => { const x = String(v).replace(/[\s ]/g, ''); if (!/^-?[0-9.,]+$/.test(x)) return false;
-    const tol = Math.max(Math.abs(ans) * 0.01, 0.5 * Math.pow(10, -dec));
+  const near = (v, ans, dec, tl) => { const x = String(v).replace(/[\s ]/g, ''); if (!/^-?[0-9.,]+$/.test(x)) return false;
+    const tol = tl != null ? tl : Math.max(Math.abs(ans) * 0.01, 0.5 * Math.pow(10, -dec));
     return [x.replace(/,/g, '.'), x.replace(/,/g, ''), x.replace(/\./g, '').replace(/,/g, '.')].some((c) => { const n = Number(c); return c !== '' && isFinite(n) && Math.abs(n - ans) <= tol; }); };
   // the problem for a seed: seed 0 gives the textbook numbers, any other seed a random set
   const make = (gen, seed) => { const rnd = exRng(seed * 7919 + 17);
@@ -379,14 +380,18 @@ function exBlock(comp, s) {
     return { n: tf('Example {n}', { n: i + 1 }), q: P.q, unit: P.unit, value: e.v, inputLabel: tf('Your answer to example {n}', { n: i + 1 }),
       onInput: (ev) => { const v = ev.target.value; set(k, () => ({ v, r: '' })); },
       // the answer is worked out again from the live seed, so a click right after "New numbers" checks the new problem
-      check: () => set(k, (c) => { const Q = make(gen, c.seed); return { r: String(c.v).trim() === '' ? 'empty' : near(c.v, Q.ans, Q.dec) ? 'ok' : 'no' }; }),
+      check: () => set(k, (c) => { const Q = make(gen, c.seed); return { r: String(c.v).trim() === '' ? 'empty' : near(c.v, Q.ans, Q.dec, Q.tol) ? 'ok' : 'no' }; }),
       fresh: () => set(k, (c) => { let n = 0; while (!n || n === c.seed) n = 1 + Math.floor(Math.random() * 1e9); return { seed: n, v: '', r: '', open: false }; }),
       res, resStyle: 'margin:0;font-size:14px;font-weight:700;color:' + (e.r === 'ok' ? '#2E7D4F' : e.r === 'no' ? '#B3261E' : '#4A5A66'),
       open: e.open, openOn: e.open ? 'true' : 'false', toggle: () => set(k, (c) => ({ open: !c.open })), toggleLabel: e.open ? t('Hide the worked solution') : t('Show the worked solution'),
       steps: P.steps.map((x, j) => ({ n: j + 1, x })), answer: tf('Answer: {a}', { a }) };
   });
+  // a lesson with many examples shows the first four, and the rest on request
+  const ak = 'all-' + s.lesson, all = !!(s.ex || {})[ak];
   return { on: true, h: t('Worked examples'), intro: t('Exam-style questions on this lesson. Work each one out on paper first, then check your answer. The worked solution shows every step. New numbers gives you the same question again with different values.'),
-    checkLabel: t('Check'), freshLabel: t('New numbers'), items };
+    checkLabel: t('Check'), freshLabel: t('New numbers'), items: all ? items : items.slice(0, 4),
+    more: { on: items.length > 4, label: all ? t('Show fewer examples') : tf('Show all {n} worked examples', { n: items.length }), open: all ? 'true' : 'false',
+      pick: () => comp.setState((p) => ({ ex: Object.assign({}, p.ex, { [ak]: !(p.ex || {})[ak] }) })) } };
 }
 
 // ---------------- the longitudinal strength lab: a box-shaped bulk carrier with seven holds; weight, buoyancy, shear force and bending moment along her
@@ -697,6 +702,9 @@ EX_TPL = """<!--SRC:ex--><sc-if value="{{ex.on}}" hint-placeholder-val="{{ false
 </sc-if>
 </div>
 </sc-for>
+<sc-if value="{{ex.more.on}}" hint-placeholder-val="{{ false }}">
+<div style="padding-top: 14px; border-top: 1px solid #ECE6D8"><button onClick="{{ex.more.pick}}" aria-expanded="{{ex.more.open}}" style="min-height: 42px; padding: 0 18px; border-radius: 999px; border: 1px solid #0B2233; background: #FFFDF8; color: #0B2233; font: inherit; font-size: 14px; font-weight: 700">{{ex.more.label}}</button></div>
+</sc-if>
 </section>
 </sc-if><!--end SRC:ex-->"""
 

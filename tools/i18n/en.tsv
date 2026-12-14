@@ -558,6 +558,130 @@ jxw0zs	Swap a heavy box for a lighter one. Heavy boxes also belong low in the st
 eoyyh9	Mass = volume × density.
 1sx7xqv	Mass = {V} × {r} = {m} t.
 1u14vud	Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.
+u15j1s	During an inclining experiment a ship of {D} t displacement has a weight of {w} t moved {d} m across the deck. A pendulum {l} m long swings {a} m sideways. Find her GM.
+1hx0s4v	The pendulum gives the angle of heel: tan θ = deflection ÷ length = {a} ÷ {l} = {tn}.
+17l4yyh	The heeling moment is w × d = {w} × {d} = {wd} t·m.
+404a6n	She comes to rest where the heeling moment w × d × cos θ equals the righting moment Δ × GM × sin θ. So GM = w × d ÷ (Δ × tan θ) = {wd} ÷ ({D} × {tn}) = {GM} m.
+ggrpct	From GM and the KM in the tables the yard finds the light ship KG, which every later stability calculation starts from.
+n4g6lh	A ship of {D} t has KG {KG} m. She loads {w1} t at {k1} m above the keel and discharges {w2} t from {k2} m. Find her new KG.
+13lhb0y	Moments about the keel. Ship: {D} × {KG} = {M0} t·m. Loaded: {w1} × {k1} = {m1} t·m. Discharged: {w2} × {k2} = {m2} t·m, which is taken away.
+1pjo1c	New weight: {D} + {w1} − {w2} = {W} t. New moment: {M0} + {m1} − {m2} = {M} t·m.
+j0tyg6	New KG = {M} ÷ {W} = {KG1} m.
+k0d1ex	A ship of {D} t displacement lifts {w} t of cargo {d} m higher, from the hold onto the deck. How far does her centre of gravity rise?
+1ctmnsc	When a weight on board moves, G moves parallel to it: GG₁ = w × d ÷ Δ.
+5qvk8	GG₁ = {w} × {d} ÷ {D} = {wd} ÷ {D} = {g} m.
+1j4tf7e	Her GM falls by the same {g} m.
+b5sc7q	A ship of {D} t displacement and GM {GM} m shifts {w} t of cargo {d} m across the ship. Find the angle of list.
+korex3	G moves sideways: GG₁ = w × d ÷ Δ = {w} × {d} ÷ {D} = {g} m.
+17ylrup	The ship lists until G is under M again: tan θ = GG₁ ÷ GM = {g} ÷ {GM} = {tn}.
+z2c05m	θ = {th}°.
+1bc0a7c	A slack tank {l} m long and {b} m wide holds liquid with a density of {r} t/m³. The ship displaces {D} t. Find the virtual rise of G caused by the free surface.
+kznol1	The second moment of the free surface about its own centre line: i = l × b³ ÷ 12 = {l} × {b}³ ÷ 12 = {i} m⁴.
+1ttixkq	Free surface moment = ρ × i = {r} × {i} = {F} t·m.
+1qvl734	Virtual rise of G = FSM ÷ Δ = {F} ÷ {D} = {g} m.
+1t14lbg	A slack tank {l} m long and {b} m wide holds liquid of {r} t/m³. A longitudinal bulkhead on the centre line divides it into two equal tanks. Find the free surface moment of the two tanks together.
+4vxhbd	Undivided: FSM = ρ × l × b³ ÷ 12 = {F} t·m.
+hf9ve3	Each half is {h} m wide: ρ × l × {h}³ ÷ 12 = {F1} t·m.
+1dhav6h	Together 2 × {F1} = {F2} t·m: a quarter of the undivided tank, because breadth counts cubed. That is why tanks are divided lengthwise.
+1u98ppx	A box-shaped barge {L} m long and {B} m wide floats at an even keel draught of {T} m. Find her KM.
+1ix4ukw	For a box, B is halfway down the draught: KB = T ÷ 2 = {KB} m.
+u6ekd9	BM = I ÷ ∇ = (L × B³ ÷ 12) ÷ (L × B × T) = B² ÷ (12 × T) = {B}² ÷ (12 × {T}) = {BM} m.
+19qxisx	KM = KB + BM = {KB} + {BM} = {KM} m.
+t737br	A box-shaped barge {L} m long and {B} m wide displaces {W} t in sea water, with KG {KG} m. Find her GM.
+i53vlo	Draught: T = Δ ÷ (L × B × ρ) = {W} ÷ ({L} × {B} × {sw}) = {T} m.
+oppor8	KB = T ÷ 2 = {KB} m. BM = B² ÷ (12 × T) = {BM} m. So KM = {KM} m.
+rjrtst	GM = KM − KG = {KM} − {KG} = {GM} m.
+1epdwlf	From the cross curves, a ship's KN at {p}° of heel is {KN} m. Her KG is {KG} m. Find GZ at {p}°.
+133jt6x	The cross curves give KN, the righting lever measured from the keel. Correct it for the real height of G: GZ = KN − KG × sin φ.
+10ehavm	sin {p}° = {sn}, so KG × sin φ = {KG} × {sn} = {KGs} m.
+19vkr2m	GZ = {KN} − {KGs} = {GZ} m.
+1u14ynx	A ship of {D} t displacement and GM {GM} m is heeled {d}°. Find her righting moment.
+1ryu65m	At small angles GZ = GM × sin θ = {GM} × {sn} = {GZ} m.
+1g5vy5r	Righting moment = Δ × GZ = {D} × {GZ} = {RM} t·m.
+h4pv4u	Times g = {g} that is about {kN} kN·m.
+6d8ll9	A ship's GZ curve gives GZ = 0 at 0°, {a} m at 10°, {b} m at 20° and {c} m at 30°. Using Simpson's second rule, find the area under the curve up to 30°.
+x8mato	The interval h is 10°, which is {h} rad.
+1kiheug	Simpson's second rule for three intervals: area = 3h ÷ 8 × (y₀ + 3y₁ + 3y₂ + y₃).
+q6ttc7	Sum: 0 + 3 × {a} + 3 × {b} + {c} = {S}.
+sp0chr	Area = 3 × {h} ÷ 8 × {S} = {A} m·rad.
+jqphmd	That meets the IS Code minimum of {min} m·rad up to 30°.
+1plf3f3	That is below the IS Code minimum of {min} m·rad up to 30°: she may not sail in this condition.
+vwzfq	A ship of {D} t has KG {KG} m and KM {KM} m. She must keep a GM of at least {G} m. How much deck cargo can she load with its centre of gravity {kd} m above the keel? Take KM as unchanged.
+1eufj40	The highest KG allowed is KM − GM = {KM} − {G} = {KGx} m.
+s63juw	With w tonnes on deck: ({D} × {KG} + w × {kd}) ÷ ({D} + w) = {KGx}.
+2pndvs	So w = {D} × ({KGx} − {KG}) ÷ ({kd} − {KGx}) = {D} × {a} ÷ {b} = {w} t.
+zk696v	In practice KM changes a little as she sinks deeper, so the officers check the result in the tables.
+bav68p	A ship with an MCTC of {M} t·m moves {w} t of fuel {d} m aft. Find the change of trim.
+l632ap	MCTC is the moment needed to change the trim by one centimetre.
+1mn2ahk	Trimming moment = w × d = {w} × {d} = {m} t·m.
+fyyvlh	Change of trim = {m} ÷ {M} = {tr} cm, by the stern.
+1cjac58	A ship floats at {Tf} m forward and {Ta} m aft. Her TPC is {T} t/cm and MCTC {M} t·m, with the centre of flotation amidships. She loads {w} t at {d} m forward of the centre of flotation. By how many centimetres does her forward draught change?
+u3e04s	Sinkage, the same at both ends: {w} ÷ {T} = {s} cm.
+37x5ra	Change of trim: {w} × {d} ÷ {M} = {tr} cm, by the head. With the centre of flotation amidships, half goes to each end: {h} cm.
+xgapr2	Forward: {s} + {h} = {c} cm deeper, so {Tf1} m. Aft: {s} − {h} = {ca} cm deeper, so {Ta1} m.
+13yxfvz	Forward: {s} + {h} = {c} cm deeper, so {Tf1} m. Aft the trim outweighs the sinkage: she rises {cu} cm, to {Ta1} m.
+1rl7lg6	The hydrostatic table gives a displacement of {D0} t at {T0} m draught, with a TPC of {P}. The ship floats at {T} m. Find her displacement.
+1m2x8q8	She floats {c} cm deeper than the table line.
+gqo37p	Extra displacement: {c} × {P} = {x} t.
+1r05c4l	Δ = {D0} + {x} = {D} t, in sea water of {sw} t/m³.
+1cuyc60	The hydrostatic table, made for sea water of {sw} t/m³, gives a displacement of {Dt} t for the draught read in a dock. The dock water has a density of {r} t/m³. Find the true displacement.
+1oeuuux	At the same draught the underwater volume is the same: ∇ = {Dt} ÷ {sw} = {V} m³.
+vmw8ef	True displacement = ∇ × ρ = {V} × {r} = {D} t.
+1w42sr9	A draught survey always measures the dock water density, with a hydrometer, for this correction.
+1p1ky14	For a draught survey the marks read {F} m forward, {M} m amidships (the mean of both sides) and {A} m aft. Find the quarter mean draught.
+g6hghj	Mean of forward and aft: ({F} + {A}) ÷ 2 = {fa} m. The midship reading differs from it because the hull is bent.
+1pll2oh	Quarter mean = (F + 6 × M + A) ÷ 8 = ({F} + 6 × {M} + {A}) ÷ 8 = {Q} m.
+v99ke5	This allows for the hogging or sagging of the hull before the hydrostatic table is entered.
+w2ewph	A ship {L} m long and {B} m wide has a waterplane area coefficient of {C} at her load draught. Find her TPC in sea water.
+1x4sigf	Waterplane area: A_w = L × B × C_w = {L} × {B} × {C} = {A} m².
+r3esrn	TPC = A_w × ρ ÷ 100 = {A} × {sw} ÷ 100 = {T} t/cm.
+1xeb4fe	A ship has a summer draught of {S} m and an FWA of {W} mm. She loads in a dock where the water has a density of {r} t/m³. To what draught may she load?
+12i2qhk	DWA = FWA × ({sw} − ρ) ÷ {k} = {W} × {diff} ÷ {k} = {DWA} mm.
+1mtilsd	She may load {DWA} mm deeper than her summer draught: {S} + {DWm} = {T} m.
+h69rdk	When she reaches the sea she rises to her summer draught.
+1wfckcr	A bulk carrier loads ore at {L} t an hour while pumping out ballast at {B} t an hour. Her TPC is {T}. How many centimetres an hour does she sink?
+aki1b1	Her weight grows by {L} − {B} = {N} t an hour.
+1rlneho	Sinkage = {N} ÷ {T} = {s} cm an hour.
+e3c5r4	The officers watch the draught and trim as she loads, and pace the ballast to the loading.
+1d0wqmi	cm/h
+1hxtb0z	A box-shaped barge {L} m long and {B} m wide weighs {W} t with her cargo. Find her draught in sea water.
+10y048n	She floats when she displaces her own weight: ∇ = Δ ÷ ρ = {W} ÷ {sw} = {V} m³.
+l9at4x	Draught = ∇ ÷ (L × B) = {V} ÷ ({L} × {B}) = {T} m.
+gs16dd	A box-shaped barge floats at {T} m in sea water of {sw} t/m³. How deep does she float in fresh water of {fw} t/m³?
+djyd91	Her weight does not change, so she must displace the same mass: the volume grows as the density falls.
+atmnx2	For a box the draught is in proportion to the volume: T₂ = T₁ × ρ₁ ÷ ρ₂ = {T} × {sw} ÷ {fw} = {T2} m.
+zuygz9	She sinks {c} cm. For a ship at her summer draught this sinkage is the FWA.
+1ncjnwo	A box-shaped barge {L} m long has her own weight of {W0} t spread evenly along her. She carries {w} t of cargo spread evenly over the middle third of her length. Find the largest shear force, in tonnes.
+a9sn9x	Buoyancy per metre: ({W0} + {w}) ÷ {L} = {b} t/m. Hull weight per metre: {W0} ÷ {L} = {h} t/m.
+k71zkp	In the end thirds the net load is {b} − {h} = {q} t/m upwards, so the shear force grows to {q} × {L3} = {F} t where the cargo starts.
+hrdyj1	In the middle third it falls back to zero at midships. The largest shear force is {F} t: a third of the cargo.
+ikqgvm	A box-shaped barge {L} m long has her own weight of {W0} t spread evenly along her, and {w} t of cargo spread evenly over the middle third. Find the largest bending moment, in t·m.
+plpwzp	The shear force rises to w ÷ 3 = {F} t at a third of the length, and falls back to zero at midships.
+e57bb4	The bending moment at midships is the area under the shear curve up to there: ½ × {L3} × {F} + ½ × {L6} × {F} = {M} t·m.
+1tfxhpk	That is w × L ÷ 12. The middle carries more weight than its buoyancy, so she sags. The hull's own even weight adds nothing, because the buoyancy under it is just as even.
+1j8vdww	A hull section has a second moment of area of {I} m⁴. Its neutral axis is {y} m below the deck. With a hogging bending moment of {M} MN·m, find the stress in the deck.
+1rfj2m7	Section modulus at the deck: Z = I ÷ y = {I} ÷ {y} = {Z} m³.
+1gdl9y8	σ = M ÷ Z = {M} ÷ {Z} = {s} MPa.
+1k8t78m	In hogging the deck is in tension.
+18dwqxj	A ship {D} m deep has her neutral axis {yb} m above the keel, and the hull section has I = {I} m⁴. In sagging the hull carries {M} MN·m. Find the stress in the bottom plating.
+19ry9gk	σ = M × y ÷ I, with y measured from the neutral axis.
+sm8cwe	Bottom: σ = {M} × {yb} ÷ {I} = {sb} MPa, in tension when sagging.
+bwhoou	The deck is {yd} m above the neutral axis: {M} × {yd} ÷ {I} = {sd} MPa, in compression. It lies further away, so it is stressed more.
+1crqqmk	A tanker must load {m} t of crude oil with a density at 15 °C of {r} t/m³. At the loading temperature the volume correction factor is {k}. What volume should the tanks show?
+1cq2h01	Volume at 15 °C = mass ÷ density at 15 °C = {m} ÷ {r} = {V} m³.
+1lv7fzl	The oil is warmer, so it takes up more room: observed volume = {V} ÷ {k} = {Vo} m³.
+1iqlzfg	The tank gauges measure that observed volume, from the ullage.
+10w5r71	A cargo tank holds {C} m³. Tanks are filled to no more than 98% to leave room for the oil to expand. How many tonnes of oil with a density of {r} t/m³ can it take?
+1kmuft6	Usable volume: {C} × {p} = {V} m³.
+6vbeib	Four containers stand in a stack on deck, the lowest on a hatch cover {h} m above the keel. Each box is {H} m high, with its centre of gravity at half its height. From the bottom up they weigh {a}, {b}, {c} and {d} t. Find the height of the stack's centre of gravity above the keel.
+1ieqx1n	Heights of the four centres: {k1}, {k2}, {k3} and {k4} m.
+15i6591	Moments: {a} × {k1} + {b} × {k2} + {c} × {k3} + {d} × {k4} = {M} t·m, for {W} t.
+1a0adiv	KG of the stack = {M} ÷ {W} = {K} m. Heavy boxes at the bottom keep it low.
+1f84szp	A container ship of {D} t has KG {KG} m and KM {KM} m. She loads {w} t of containers on deck, {kg} m above the keel and {d} m to port of the centre line. Take KM as unchanged. Find the list.
+1qnfsyr	New KG: ({D} × {KG} + {w} × {kg}) ÷ {W} = {KG1} m, so GM = {KM} − {KG1} = {GM} m.
+1gu2rjy	G moves sideways: {w} × {d} ÷ {W} = {g} m.
+1bnjo45	tan θ = {g} ÷ {GM} = {tn}, so she lists {th}° to port.
+119onp3	The planner balances each bay across the ship, so that the ship sails upright.
 1du1zqr	What do fenders do when a ship comes alongside?
 1yr958q	Pull the ship towards the quay
 5nzzsr	Stop the ship moving ahead
@@ -1119,6 +1243,8 @@ yk46mk	Answer: {a}
 14zo1qx	Exam-style questions on this lesson. Work each one out on paper first, then check your answer. The worked solution shows every step. New numbers gives you the same question again with different values.
 oqqg2v	Check
 1hfi8eb	New numbers
+1dtkazo	Show fewer examples
+1qxhfpw	Show all {n} worked examples
 4he95p	Weight and buoyancy along the ship (t/m)
 9gjvql	Shear force (MN)
 xlupbs	Bending moment (MN·m)

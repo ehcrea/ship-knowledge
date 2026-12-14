@@ -3188,3 +3188,129 @@ t8ppym	M(x) = ∫₀ˣ F dx
 kvh3k7	Z = I / y
 1k3dpw9	σ = M / Z
 10v3rdb	m = ρ · V
+u15j1s	Bir meyil deneyinde deplasmanı {D} t olan bir gemide {w} t ağırlık güverte boyunca {d} m kaydırılıyor. {l} m uzunluğundaki bir sarkaç {a} m yana sapıyor. Geminin GM değerini bulun.
+1hx0s4v	Sarkaç meyil açısını verir: tan θ = sapma ÷ uzunluk = {a} ÷ {l} = {tn}.
+17l4yyh	Meyil momenti w × d = {w} × {d} = {wd} t·m.
+404a6n	Gemi, meyil momenti w × d × cos θ doğrultucu moment Δ × GM × sin θ değerine eşit olduğunda dengeye gelir. Buradan GM = w × d ÷ (Δ × tan θ) = {wd} ÷ ({D} × {tn}) = {GM} m.
+ggrpct	Tersane, GM ve tablolardaki KM değerinden boş geminin KG değerini bulur; sonraki bütün stabilite hesapları bundan başlar.
+n4g6lh	{D} t ağırlığındaki bir geminin KG değeri {KG} m. Gemi omurgadan {k1} m yükseğe {w1} t yükleniyor ve {k2} m yükseklikten {w2} t boşaltıyor. Yeni KG değerini bulun.
+13lhb0y	Omurgaya göre momentler. Gemi: {D} × {KG} = {M0} t·m. Yüklenen: {w1} × {k1} = {m1} t·m. Boşaltılan: {w2} × {k2} = {m2} t·m; bu çıkarılır.
+1pjo1c	Yeni ağırlık: {D} + {w1} − {w2} = {W} t. Yeni moment: {M0} + {m1} − {m2} = {M} t·m.
+j0tyg6	Yeni KG = {M} ÷ {W} = {KG1} m.
+k0d1ex	Deplasmanı {D} t olan bir gemi {w} t yükü ambardan güverteye, {d} m yukarı kaldırıyor. Ağırlık merkezi ne kadar yükselir?
+1ctmnsc	Gemideki bir ağırlık yer değiştirdiğinde G ona paralel hareket eder: GG₁ = w × d ÷ Δ.
+1j4tf7e	GM de aynı miktarda, {g} m azalır.
+b5sc7q	Deplasmanı {D} t ve GM değeri {GM} m olan bir gemide {w} t yük {d} m enine kayıyor. Meyil açısını bulun.
+korex3	G yana kayar: GG₁ = w × d ÷ Δ = {w} × {d} ÷ {D} = {g} m.
+17ylrup	Gemi, G yeniden M'nin altına gelene kadar yatar: tan θ = GG₁ ÷ GM = {g} ÷ {GM} = {tn}.
+1bc0a7c	Boyu {l} m, eni {b} m olan yarım dolu bir tankta yoğunluğu {r} t/m³ olan bir sıvı var. Geminin deplasmanı {D} t. Serbest yüzeyin yol açtığı G'nin sanal yükselmesini bulun.
+kznol1	Serbest yüzeyin kendi merkez hattına göre atalet momenti: i = l × b³ ÷ 12 = {l} × {b}³ ÷ 12 = {i} m⁴.
+1ttixkq	Serbest yüzey momenti = ρ × i = {r} × {i} = {F} t·m.
+1qvl734	G'nin sanal yükselmesi = FSM ÷ Δ = {F} ÷ {D} = {g} m.
+1t14lbg	Boyu {l} m, eni {b} m olan yarım dolu bir tankta {r} t/m³ yoğunlukta sıvı var. Merkez hattındaki boyuna bir perde tankı iki eşit tanka bölüyor. İki tankın birlikte serbest yüzey momentini bulun.
+4vxhbd	Bölünmemiş: FSM = ρ × l × b³ ÷ 12 = {F} t·m.
+hf9ve3	Her yarının eni {h} m: ρ × l × {h}³ ÷ 12 = {F1} t·m.
+1dhav6h	Birlikte 2 × {F1} = {F2} t·m: bölünmemiş tankın dörtte biri, çünkü en küp olarak etkiler. Tanklar bu yüzden boyuna bölünür.
+1u98ppx	Boyu {L} m, eni {B} m olan kutu biçimli bir duba {T} m düz draftla yüzüyor. KM değerini bulun.
+1ix4ukw	Kutu biçiminde B, draftın yarısındadır: KB = T ÷ 2 = {KB} m.
+u6ekd9	BM = I ÷ ∇ = (L × B³ ÷ 12) ÷ (L × B × T) = B² ÷ (12 × T) = {B}² ÷ (12 × {T}) = {BM} m.
+t737br	Boyu {L} m, eni {B} m olan kutu biçimli bir duba deniz suyunda {W} t deplasman yapıyor; KG değeri {KG} m. GM değerini bulun.
+i53vlo	Draft: T = Δ ÷ (L × B × ρ) = {W} ÷ ({L} × {B} × {sw}) = {T} m.
+oppor8	KB = T ÷ 2 = {KB} m. BM = B² ÷ (12 × T) = {BM} m. Yani KM = {KM} m.
+1epdwlf	Pantokarin eğrilerine göre bir geminin {p}° meyildeki KN değeri {KN} m. KG değeri {KG} m. {p}° için GZ değerini bulun.
+133jt6x	Pantokarin eğrileri, omurgadan ölçülen doğrultucu kol KN'yi verir. Bunu G'nin gerçek yüksekliğine göre düzeltin: GZ = KN − KG × sin φ.
+10ehavm	sin {p}° = {sn}, buradan KG × sin φ = {KG} × {sn} = {KGs} m.
+1u14ynx	Deplasmanı {D} t ve GM değeri {GM} m olan bir gemi {d}° yatmış. Doğrultucu momentini bulun.
+1ryu65m	Küçük açılarda GZ = GM × sin θ = {GM} × {sn} = {GZ} m.
+1g5vy5r	Doğrultucu moment = Δ × GZ = {D} × {GZ} = {RM} t·m.
+h4pv4u	g = {g} ile çarpınca yaklaşık {kN} kN·m eder.
+6d8ll9	Bir geminin GZ eğrisi 0°'de GZ = 0, 10°'de {a} m, 20°'de {b} m ve 30°'de {c} m veriyor. Simpson'un ikinci kuralıyla eğrinin 30°'ye kadar altında kalan alanı bulun.
+x8mato	Aralık h 10°, yani {h} rad.
+1kiheug	Üç aralık için Simpson'un ikinci kuralı: alan = 3h ÷ 8 × (y₀ + 3y₁ + 3y₂ + y₃).
+q6ttc7	Toplam: 0 + 3 × {a} + 3 × {b} + {c} = {S}.
+sp0chr	Alan = 3 × {h} ÷ 8 × {S} = {A} m·rad.
+jqphmd	Bu, IS Code'un 30°'ye kadar istediği en az {min} m·rad değerini karşılıyor.
+1plf3f3	Bu, IS Code'un 30°'ye kadar istediği en az {min} m·rad değerinin altında: gemi bu durumda sefere çıkamaz.
+vwzfq	{D} t ağırlığındaki bir geminin KG değeri {KG} m, KM değeri {KM} m. GM en az {G} m kalmalı. Ağırlık merkezi omurgadan {kd} m yüksekte olan ne kadar güverte yükü alabilir? KM değişmiyor kabul edin.
+1eufj40	İzin verilen en yüksek KG = KM − GM = {KM} − {G} = {KGx} m.
+s63juw	Güvertede w ton ile: ({D} × {KG} + w × {kd}) ÷ ({D} + w) = {KGx}.
+2pndvs	Buradan w = {D} × ({KGx} − {KG}) ÷ ({kd} − {KGx}) = {D} × {a} ÷ {b} = {w} t.
+zk696v	Uygulamada gemi battıkça KM biraz değişir; bu yüzden zabitler sonucu tablolardan kontrol eder.
+bav68p	MCTC değeri {M} t·m olan bir gemi {w} t yakıtı {d} m kıça aktarıyor. Trim değişimini bulun.
+l632ap	MCTC, trimi bir santimetre değiştirmek için gereken momenttir.
+1mn2ahk	Trim momenti = w × d = {w} × {d} = {m} t·m.
+fyyvlh	Trim değişimi = {m} ÷ {M} = {tr} cm, kıça doğru.
+1cjac58	Bir gemi başta {Tf} m, kıçta {Ta} m draftla yüzüyor. TPC değeri {T} t/cm, MCTC değeri {M} t·m ve yüzme merkezi gemi ortasında. Yüzme merkezinin {d} m önüne {w} t yükleniyor. Baş draftı kaç santimetre değişir?
+u3e04s	Batma, iki uçta da aynı: {w} ÷ {T} = {s} cm.
+37x5ra	Trim değişimi: {w} × {d} ÷ {M} = {tr} cm, başa doğru. Yüzme merkezi gemi ortasında olduğundan yarısı her uca gider: {h} cm.
+xgapr2	Baş: {s} + {h} = {c} cm daha derin, yani {Tf1} m. Kıç: {s} − {h} = {ca} cm daha derin, yani {Ta1} m.
+13yxfvz	Baş: {s} + {h} = {c} cm daha derin, yani {Tf1} m. Kıçta trim batmadan büyük: gemi {cu} cm yükselir ve {Ta1} m olur.
+1rl7lg6	Hidrostatik tablo {T0} m draftta {D0} t deplasman ve {P} TPC veriyor. Gemi {T} m draftla yüzüyor. Deplasmanını bulun.
+1m2x8q8	Gemi tablodaki satırdan {c} cm daha derinde yüzüyor.
+gqo37p	Ek deplasman: {c} × {P} = {x} t.
+1r05c4l	Δ = {D0} + {x} = {D} t, {sw} t/m³ yoğunluktaki deniz suyunda.
+1cuyc60	{sw} t/m³ yoğunluktaki deniz suyu için hazırlanan hidrostatik tablo, bir havuzda okunan draft için {Dt} t deplasman veriyor. Havuz suyunun yoğunluğu {r} t/m³. Gerçek deplasmanı bulun.
+1oeuuux	Aynı draftta su altındaki hacim aynıdır: ∇ = {Dt} ÷ {sw} = {V} m³.
+vmw8ef	Gerçek deplasman = ∇ × ρ = {V} × {r} = {D} t.
+1w42sr9	Bu düzeltme için draft sörveyinde havuz suyunun yoğunluğu her zaman hidrometreyle ölçülür.
+1p1ky14	Bir draft sörveyinde marklar başta {F} m, ortada {M} m (iki bordanın ortalaması) ve kıçta {A} m okunuyor. Çeyrek ortalama draftı bulun.
+g6hghj	Baş ve kıçın ortalaması: ({F} + {A}) ÷ 2 = {fa} m. Gövde eğildiği için ortadaki okuma bundan farklıdır.
+1pll2oh	Çeyrek ortalama = (F + 6 × M + A) ÷ 8 = ({F} + 6 × {M} + {A}) ÷ 8 = {Q} m.
+v99ke5	Böylece hidrostatik tabloya girmeden önce gövdenin kamburlaşması ya da sarkması hesaba katılır.
+w2ewph	Boyu {L} m, eni {B} m olan bir geminin yükleme draftındaki su hattı alan katsayısı {C}. Deniz suyundaki TPC değerini bulun.
+1x4sigf	Su hattı alanı: A_w = L × B × C_w = {L} × {B} × {C} = {A} m².
+r3esrn	TPC = A_w × ρ ÷ 100 = {A} × {sw} ÷ 100 = {T} t/cm.
+1xeb4fe	Bir geminin yaz draftı {S} m, FWA değeri {W} mm. Suyun yoğunluğu {r} t/m³ olan bir havuzda yükleme yapıyor. Hangi drafta kadar yükleyebilir?
+12i2qhk	DWA = FWA × ({sw} − ρ) ÷ {k} = {W} × {diff} ÷ {k} = {DWA} mm.
+1mtilsd	Gemi yaz draftından {DWA} mm daha derine yükleyebilir: {S} + {DWm} = {T} m.
+h69rdk	Denize çıktığında yaz draftına yükselir.
+1wfckcr	Bir dökme yük gemisi saatte {L} t cevher yüklerken saatte {B} t balast boşaltıyor. TPC değeri {T}. Saatte kaç santimetre batar?
+aki1b1	Ağırlığı saatte {L} − {B} = {N} t artıyor.
+1rlneho	Batma = {N} ÷ {T} = saatte {s} cm.
+e3c5r4	Zabitler yükleme sırasında draftı ve trimi izler ve balastı yüklemeye göre ayarlar.
+1d0wqmi	cm/sa
+1hxtb0z	Boyu {L} m, eni {B} m olan kutu biçimli bir duba yüküyle birlikte {W} t ağırlığında. Deniz suyundaki draftını bulun.
+10y048n	Duba kendi ağırlığı kadar su taşırdığında yüzer: ∇ = Δ ÷ ρ = {W} ÷ {sw} = {V} m³.
+l9at4x	Draft = ∇ ÷ (L × B) = {V} ÷ ({L} × {B}) = {T} m.
+gs16dd	Kutu biçimli bir duba {sw} t/m³ yoğunluktaki deniz suyunda {T} m draftla yüzüyor. {fw} t/m³ yoğunluktaki tatlı suda ne kadar derinde yüzer?
+djyd91	Ağırlığı değişmez, bu yüzden aynı kütlede su taşırmalıdır: yoğunluk azaldıkça hacim büyür.
+atmnx2	Kutu biçiminde draft hacimle orantılıdır: T₂ = T₁ × ρ₁ ÷ ρ₂ = {T} × {sw} ÷ {fw} = {T2} m.
+zuygz9	Duba {c} cm batar. Yaz draftındaki bir gemi için bu batma FWA değeridir.
+1ncjnwo	Boyu {L} m olan kutu biçimli bir dubanın {W0} t olan kendi ağırlığı boyunca eşit dağılmış. Boyunun orta üçte birine eşit dağılmış {w} t yük taşıyor. En büyük kesme kuvvetini ton olarak bulun.
+a9sn9x	Metre başına kaldırma: ({W0} + {w}) ÷ {L} = {b} t/m. Metre başına gövde ağırlığı: {W0} ÷ {L} = {h} t/m.
+k71zkp	Uçtaki üçte birlerde net yük yukarı doğru {b} − {h} = {q} t/m; böylece kesme kuvveti yükün başladığı yerde {q} × {L3} = {F} t olur.
+hrdyj1	Orta üçte birde gemi ortasında yeniden sıfıra düşer. En büyük kesme kuvveti {F} t: yükün üçte biri.
+ikqgvm	Boyu {L} m olan kutu biçimli bir dubanın {W0} t olan kendi ağırlığı boyunca eşit dağılmış; orta üçte birine eşit dağılmış {w} t yük var. En büyük eğilme momentini t·m olarak bulun.
+plpwzp	Kesme kuvveti boyun üçte birinde w ÷ 3 = {F} t değerine çıkar ve gemi ortasında yeniden sıfıra düşer.
+e57bb4	Gemi ortasındaki eğilme momenti, oraya kadar kesme kuvveti eğrisinin altındaki alandır: ½ × {L3} × {F} + ½ × {L6} × {F} = {M} t·m.
+1tfxhpk	Bu w × L ÷ 12 eder. Orta kısım kaldırma kuvvetinden fazla ağırlık taşıdığı için gövde sarkar. Gövdenin eşit dağılmış kendi ağırlığı bir şey eklemez, çünkü altındaki kaldırma da aynı ölçüde eşittir.
+1j8vdww	Bir gövde kesitinin atalet momenti {I} m⁴. Tarafsız ekseni güvertenin {y} m altında. Kamburlaşma eğilme momenti {M} MN·m iken güvertedeki gerilmeyi bulun.
+1rfj2m7	Güvertedeki kesit modülü: Z = I ÷ y = {I} ÷ {y} = {Z} m³.
+1k8t78m	Kamburlaşmada güverte çekme altındadır.
+18dwqxj	Derinliği {D} m olan bir geminin tarafsız ekseni omurgadan {yb} m yukarıda ve gövde kesitinin I değeri {I} m⁴. Sarkmada gövde {M} MN·m taşıyor. Dip saclarındaki gerilmeyi bulun.
+19ry9gk	σ = M × y ÷ I; y tarafsız eksenden ölçülür.
+sm8cwe	Dip: σ = {M} × {yb} ÷ {I} = {sb} MPa; sarkmada çekme.
+bwhoou	Güverte tarafsız eksenin {yd} m üstünde: {M} × {yd} ÷ {I} = {sd} MPa, basma. Daha uzakta olduğu için daha çok zorlanır.
+1crqqmk	Bir tanker, 15 °C'deki yoğunluğu {r} t/m³ olan {m} t ham petrol yüklemeli. Yükleme sıcaklığında hacim düzeltme faktörü {k}. Tanklar hangi hacmi göstermeli?
+1cq2h01	15 °C'deki hacim = kütle ÷ 15 °C'deki yoğunluk = {m} ÷ {r} = {V} m³.
+1lv7fzl	Petrol daha sıcak, bu yüzden daha çok yer kaplar: gözlenen hacim = {V} ÷ {k} = {Vo} m³.
+1iqlzfg	Tank göstergeleri bu gözlenen hacmi ullage (boşluk) ölçüsünden bulur.
+10w5r71	Bir yük tankı {C} m³ alıyor. Petrolün genleşmesine yer kalsın diye tanklar en çok yüzde 98 doldurulur. Yoğunluğu {r} t/m³ olan petrolden kaç ton alabilir?
+1kmuft6	Kullanılabilir hacim: {C} × {p} = {V} m³.
+6vbeib	Güvertede dört konteyner üst üste duruyor; en alttaki omurgadan {h} m yükseklikteki bir ambar kapağının üzerinde. Her kutu {H} m yüksekliğinde ve ağırlık merkezi yüksekliğinin yarısında. Alttan yukarı ağırlıkları {a}, {b}, {c} ve {d} t. Yığının ağırlık merkezinin omurgadan yüksekliğini bulun.
+1ieqx1n	Dört merkezin yükseklikleri: {k1}, {k2}, {k3} ve {k4} m.
+15i6591	Momentler: {a} × {k1} + {b} × {k2} + {c} × {k3} + {d} × {k4} = {M} t·m, toplam {W} t için.
+1a0adiv	Yığının KG değeri = {M} ÷ {W} = {K} m. Ağır kutuların altta olması onu aşağıda tutar.
+1f84szp	{D} t ağırlığındaki bir konteyner gemisinin KG değeri {KG} m, KM değeri {KM} m. Güverteye, omurgadan {kg} m yükseğe ve merkez hattının {d} m iskelesine {w} t konteyner yükleniyor. KM değişmiyor kabul edin. Meyil açısını bulun.
+1qnfsyr	Yeni KG: ({D} × {KG} + {w} × {kg}) ÷ {W} = {KG1} m, yani GM = {KM} − {KG1} = {GM} m.
+1gu2rjy	G yana kayar: {w} × {d} ÷ {W} = {g} m.
+1bnjo45	tan θ = {g} ÷ {GM} = {tn}; gemi iskeleye {th}° meyil yapar.
+119onp3	Planlamacı her bay'i enine dengeler, böylece gemi dik seyreder.
+1dtkazo	Daha az örnek göster
+1qxhfpw	{n} çözümlü örneğin hepsini göster
+z2c05m	θ = {th}°.
+5qvk8	GG₁ = {w} × {d} ÷ {D} = {wd} ÷ {D} = {g} m.
+19qxisx	KM = KB + BM = {KB} + {BM} = {KM} m.
+rjrtst	GM = KM − KG = {KM} − {KG} = {GM} m.
+19vkr2m	GZ = {KN} − {KGs} = {GZ} m.
+1gdl9y8	σ = M ÷ Z = {M} ÷ {Z} = {s} MPa.
