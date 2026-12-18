@@ -435,6 +435,11 @@ b80m4p	The keel has touched the ground and the yacht is stuck. Lower the sails a
 1h2uskw	That was a hard knock. In a harbour, go no faster than a person walks. You can start again.
 1wx4ewo	The water is getting shallow. This yacht needs 2.3 m: turn towards darker water.
 1adm7v5	You are leaving the bay. Turn round to sail back.
+17jnyfq	At anchor. The chain lies on the ground and keeps the pull on the anchor flat. Press K or the anchor button to bring it up.
+srchn	The anchor drags over the ground. Let out more chain.
+12si32n	Too fast to anchor. Stop the yacht first.
+1faz6nl	To tie up, lie still beside the pontoon, about a boat's width away.
+1gvmyf	You have control.
 vvx5xe	The wind is almost straight behind. Turn further and the boom swings across: a gybe.
 1tp2ffn	Running: the wind comes from behind, so it feels weak on board.
 1dgo27t	Reaching: with the wind from the side she sails fastest.
@@ -482,8 +487,38 @@ cxalnk	Too much wind
 1k9c6ui	Take in two reefs.
 qqiq9k	Hold your course and compare.
 168ccej	Before, she heeled {a}° at {b} knots; with two reefs {c}° at {d} knots. A reef makes the sails smaller and lower, so she stands up straighter and loses little speed. Reef early, before you need to.
+yjjtus	Drop the anchor
+1frmbcq	Motor slowly into the wind to the ring on the map, behind the islet, and stop there.
+148cyta	Let go the anchor.
+ogr640	Let out more chain while she drifts back: about 5 times the depth.
+5xw4zv	Run the engine astern at about half power and see that the anchor holds.
+ey3zkj	{a} m of chain lie out, {b} times the height from the ground to her bow. The anchor holds because much of the chain lies on the ground and pulls it along the bottom, not up. On short chain it is lifted and drags.
+b3kfgr	Who gives way?
+kz31vv	The yacht on your right has the wind on her starboard side, you have it on your port side. Give way: pass behind her stern.
+1n2ptgo	Well done. Turn back to a heading of 320° and hold it.
+imz785	A motor boat comes from the right. Under sail you have right of way: hold your course and speed, and watch her.
+1h8exc	When two yachts sail on different tacks, the one with the wind on her port side gives way. A boat under engine usually gives way to one under sail. But whoever overtakes keeps clear, and in a narrow channel a yacht must not hinder large ships. The one with right of way holds her course and speed, so that the other can plan. If the other can no longer avoid a collision alone, you must act too.
+1vqaurs	Back alongside
+14xrik2	Go in slowly under engine towards the free side of the first pontoon, at walking pace.
+e3jlom	Come parallel to the pontoon and stop with a short burst astern.
+s1vwqr	Make the lines fast.
+1ksu3e5	Slow is safe: at walking pace the yacht still steers, and a short burst astern stops her. Without speed the rudder does nothing, so line her up early. The lines along her side, the springs, keep her from moving ahead and astern.
+1ihxsp9	Night entry
+139mnp1	Steer for the white light that is on for 2 seconds and off for 2. It marks safe water.
+17wm71j	Enter the channel: green flashes on your right, red ones on your left.
+1nn5u6x	Follow the pairs of lights to the harbour.
+3i5d1h	Go in between the steady red and the steady green light.
+fzyw60	At night you know a buoy by the colour and rhythm of its light, and the chart tells you what they mean. Two white flashes close together mark a danger. Your own lights show others where you are heading: red on the port side, green on the starboard side, white astern, and one more white light ahead when the engine drives her.
+4qnh1n	You crossed ahead of her, so she had to look out for you. Turn away early and clearly, and pass behind her stern.
+64u3pi	That was too close. Turn away earlier, so that the other crew can see what you do.
+1j9pk8t	You have right of way here, so hold your course: if you turn, the other boat cannot tell what you will do.
+6vpdb	That is how it is done
 13cn9g1	Done
+8c2x8	Demonstration
 ntlf0f	Distance: {n} m
+r2pvor	Chain: {n} m, {x} times the depth
+xd8vv6	Start the exercise again
+1p7lcgc	Now you
 1padbm0	Next
 qf8mgo	Exercises
 a23t45	Sail on
@@ -517,12 +552,18 @@ khu223	Lower the sails
 vlizn8	Take in a reef
 1povdhk	Shake out a reef
 57y49r	Sail help
+19nap8c	Bring up the anchor
+5aj1yc	Let go the anchor
+1bgea4	Let go the lines
+zskltr	Make the lines fast
+3ywr4q	Show me
 1k05n39	Pull in
 9udzfm	Astern
 13eb9te	Let out
 1ovbg4b	Engine
+2h4cja	Chain
 l3t29	Sheets
-1akke0o	Change between sheets and engine
+806v5p	Change what the slider works
 1iia1j	The 3D picture cannot be shown: this browser or device has no WebGL.
 ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
 1xz14fp	Heading
@@ -542,14 +583,18 @@ y8hfud	Map of the bay, north up
 1bicsne	off
 143qms3	What you learned
 1vl3lhq	Open the lesson
-xd8vv6	Start the exercise again
 1yfqacl	Sails
 ky4lc5	Stop
+d99kfm	Anchor and lines
+6qqtkh	Less chain
+1xzzxbd	More chain
 voycnp	In the bay
+zh5o6x	At anchor
 1kot296	In the harbour
 1viasx7	Picture and sound
 1gyx4pf	Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.
-1rgm6zs	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, V shows wind and forces, X speeds up the time, F is full screen, O is sound, E shows the exercises, P pauses, Backspace starts again. Click the picture first.
+1cxn031	Controller: the left stick steers, the triggers pull the sheets in and let them out, up and down on the D-pad run the engine, left hoists or lowers the sails, the shoulder buttons reef.
+q1r238	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, V shows wind and forces, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, K drops and lifts the anchor, M makes the lines fast, P pauses, Backspace starts again. Click the picture first.
 1a0ysht	The sailing is simplified but true to the lessons, and does not replace training. Nothing about the exercises is stored.
 1f8dewm	IACS Common Structural Rules for Bulk Carriers and Oil Tankers (CSR BC & OT)
 15cqk7u	The classification societies' rules for the hull structure of bulk carriers and tankers: plate thicknesses, stiffeners and strength.

@@ -199,29 +199,46 @@ for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
   const head=(S,C,h)=>{const e=T(h-S.hdg);C.rud=Math.max(-1,Math.min(1,e*2-S.r*3));};
   const wind=(S,C,a)=>head(S,C,W-a / D); // a: true wind angle, + starboard
   const sheet=(S,C,to)=>{C.sheet=Math.abs(S.sm-to)<.02?0:Math.sign(to-S.sm);};
-  const PILOT={
-   berth(X,S,C){C.eng=.5;const aim=S.p[0]>1330?[1250,-165]:S.p[0]>1200?[1150,-192]:[680,-192];head(S,C,Math.atan2(aim[0]-S.p[0],-(aim[1]-S.p[2])));if(S.moored)C.rud=0;},
-   sails(X,S,C){if(X.i<2)wind(S,C,0);if(X.i>=1)C.sails=true;if(X.i>=2)wind(S,C,60);if(X.i===3)C.eng=0;},
-   trim(X,S,C){wind(S,C,X.i<2?75:105);C.sheet=X.i===0?1:0;if(X.i===1)C.sheet=S.flapM>.05?-1:0;if(X.i===2){const h=F.trimHint(S)[0];C.sheet=h==='tight'?1:h==='good'&&S.flapM<.1?0:-1;}},
-   points(X,S,C){wind(S,C,[47,90,168][X.i]);},
-   tack(X,S,C){if(X.i===0)wind(S,C,50);else wind(S,C,-50);},
-   gybe(X,S,C){if(X.i===0){wind(S,C,145);sheet(S,C,X.sloppy||.1);if(X.sloppy)C.sheet=0;}else{C.sheet=0;wind(S,C,-145);if(X.i===2)sheet(S,C,.85);}},
-   upwind(X,S,C){const m=[-800,290],dx=m[0]-S.p[0],dz=m[1]-S.p[2],b=T(W-Math.atan2(dx,-dz)),d=Math.hypot(dx,dz);X.tk=X.tk||1;if(X.tk>0?b<-48 / D:b>48 / D)X.tk=-X.tk;if(X.i===0)X.tk=1;wind(S,C,48*X.tk);if(d<60)wind(S,C,48*X.tk);},
-   reef(X,S,C){wind(S,C,70);if(X.i>=1)C.reef=2;},
-  };
-  const play = (id, set, max = 900) => { const [S, C, X] = F.exBegin(id), at = []; let t = 0; while (!X.done && t < max) { if (set) set(X, S, C); PILOT[id](X, S, C); for (let i = 0; i < 4; i++) F.step(S, C); t += 1 / 30; if (F.exLook(X, S, C, 1 / 30)) at.push(t); } return { S, C, X, at, t, m: X.m }; };
+  const PILOT = F.PILOT; // the same sailor that "Show me" uses
+  const play = (id, set, max = 900, hz = 30) => { const [S, C, X] = F.exBegin(id), at = []; let t = 0; while (!X.done && !X.fail && t < max) { if (set) set(X, S, C); PILOT[id](X, S, C); for (let i = 0; i < 120 / hz; i++) F.step(S, C); t += 1 / hz; if (F.exLook(X, S, C, 1 / hz)) at.push(t); } return { S, C, X, at, t, m: X.m }; };
   const words = SAIL.exWords(null); for (const { id, steps, lesson } of F.EX) {
-    const q = play(id); ok(q.X.done, `${id}: done, stopped at step ${q.X.i}`); ok(q.at.length === steps.length, id + ': one tick for each step'); ok(q.S.hitV === 0 && q.S.pen <= 0, id + ': nothing touched'); within(q.t, 5, 400, id + ': seconds'); ok(words[id][1].length === steps.length && words[id][2], id + ': a text for every step'); ok(!/\{\w\}/.test(SAIL.exWords(q.X)[id][2]), id + ': every number is filled in'); if (lesson) ok(['propulsion', 'stability'].includes(lesson), 'a lesson that exists');
+    const q = play(id); ok(q.X.done, `${id}: done, stopped at step ${q.X.i}`); ok(q.at.length === steps.length, id + ': one tick for each step'); ok(q.S.hitV === 0 && q.S.pen <= 0, id + ': nothing touched'); within(q.t, 5, 400, id + ': seconds'); ok(words[id][1].length === steps.length && words[id][2], id + ': a text for every step'); ok(!/\{\w\}/.test(SAIL.exWords(q.X)[id][2]), id + ': every number is filled in'); if (lesson) ok(['propulsion', 'stability', 'anchoring', 'lights', 'docking'].includes(lesson), 'a lesson that exists');
+    for (const hz of [15, 120]) ok(play(id, null, 900, hz).X.done, `${id}: "Show me" also works at ${hz} steps a second`);
     // hands off, no exercise finishes by itself
     const [S, C, X] = F.exBegin(id); for (let i = 0; i < 120 * 30; i++) { for (let k = 0; k < 4; k++) F.step(S, C); F.exLook(X, S, C, 1 / 30); } ok(!X.done, id + ': not done by itself');
   }
   { const m = play('points').m; ok(m.b > m.a && m.b > m.c, 'the beam reach is the fastest, as the text says'); } { const m = play('reef').m; ok(m.c < m.a - 5 && m.d > m.b * 0.85, 'two reefs: much less heel, little speed lost'); } { const m = play('upwind').m; within(m.way, 600, 1000, 'metres sailed to a buoy 480 m to windward'); }
   // a gybe with the boom in is gentle, with the boom far out it is hard, and the text says which
   { const a = play('gybe'), b = play('gybe', (X, S) => { if (X.i === 1 && !X.out) { X.out = 1; S.sm = 0.9; } }); ok(a.m.out < 0.3 && b.m.out > 0.7, `sheet as the boom crossed: ${a.m.out} and ${b.m.out}`); ok(/gently/.test(SAIL.exWords(a.X).gybe[2]) && /hard/.test(SAIL.exWords(b.X).gybe[2]), 'and the text fits'); }
+  // giving way: whoever holds on, or turns for the motor boat, is told so; an exercise that went wrong does not tick on
+  { const hold = (a) => { const [S, C, X] = F.exBegin('giveway'); for (let i = 0; i < 30 * 200 && !X.fail; i++) { a(X, S, C); for (let k = 0; k < 4; k++) F.step(S, C); F.exLook(X, S, C, 1 / 30); } return X; };
+    const A = hold(() => {}); ok(A.fail && A.i === 0, 'holding on past the first yacht: ' + A.fail); const B2 = hold((X, S, C) => { if (X.i < 2) PILOT.giveway(X, S, C); else C.rud = 1; }); ok(B2.fail === 'course' && B2.i === 2, 'turning away with right of way: ' + B2.fail); }
+  { const q = play('giveway'); ok(q.S.others.every((o) => o.min > 50), 'everyone keeps 50 m apart'); }
   // sail help cannot do the trimming exercises, and an accidental gybe does not tick a step
   { const [S, C, X] = F.exBegin('trim'); C.help = true; run(S, C, 60, () => F.exLook(X, S, C, 1 / 120)); ok(X.i === 0, 'trim with the help on'); }
 }
 
+// The anchor: holds on long chain, drags on short chain in strong wind, comes up again, and adds no motion in a calm
+{
+  const lie = (kt, chain, o = {}) => { const [S, C] = F.begin('anchor', kt > 15 ? 'fresh' : 'moderate', { v: kt * F.KT, from: 250 * Math.PI / 180, gust: 0.1, shift: 0.05 }); Object.assign(S, { p: [-396, 0, 640], an: null }); Object.assign(C, { chain, ...o }); for (let i = 0; i < 120 * 200; i++) F.step(S, C); const a = [S.an.x, S.an.z]; for (let i = 0; i < 120 * 60; i++) F.step(S, C); return { S, C, moved: Math.hypot(S.an.x - a[0], S.an.z - a[1]) }; };
+  for (const kt of [10, 20]) { const q = lie(kt, 43); within(F.scope(q.S), 4.5, 6, 'times the depth'); near(q.moved, 0, 0.05, `the anchor holds in ${kt} knots`); ok(Math.hypot(q.S.u, q.S.v) < 0.3, 'and she lies still'); const A = F.apparent(q.S, 0); ok(Math.abs(A.twa) < 0.35, 'with her bow to the wind'); }
+  ok(lie(20, 14).moved > 5, 'twice the depth is not enough in 20 knots'); ok(lie(10, 14).moved < 1, 'but it is in light wind');
+  { const { S, C } = lie(10, 30); C.anchor = false; let t = 0; while (S.an && t < 120) { F.step(S, C); t += 1 / 120; } ok(!S.an && t < 90, 'weighed in seconds: ' + t); }
+  { const { S } = lie(0, 43); ok(Math.hypot(S.u, S.v) < 0.02, 'no wind, no motion'); }
+  { const [S, C] = F.begin('bay', 'moderate'); C.anchor = true; C.chain = 30; F.step(S, C); ok(!S.an && !C.anchor, 'it does not go down at speed'); }
+}
+// The lines: only beside the pontoon and nearly stopped
+{
+  const [S, C] = F.begin('berth', 'moderate'); ok(S.moored && F.lines(S, C) && !S.moored, 'let go'); ok(F.lines(S, C) && S.moored, 'and made fast again'); const [S2, C2] = F.begin('bay', 'moderate'); ok(!F.lines(S2, C2) && !S2.moored, 'not in open water'); const [S3, C3] = F.begin('berth', 'moderate'); F.lines(S3, C3); S3.u = 1.5; ok(!F.lines(S3, C3), 'not at speed');
+}
+// The lights of a boat: one side each, white astern, and from dead ahead both sides
+{
+  const s = (brg, hdg) => F.shown([Math.sin(brg * Math.PI / 180) * 100, 2, -Math.cos(brg * Math.PI / 180) * 100], [0, 2, 0], hdg * Math.PI / 180).map(Number).join('');
+  ok(s(0, 0) === '1101', 'ahead: red, green, masthead'); ok(s(60, 0) === '0101', 'from starboard: green'); ok(s(-60, 0) === '1001', 'from port: red'); ok(s(180, 0) === '0010', 'astern: white'); ok(s(60, 90) === '1001', 'it turns with her');
+  const [S, C] = F.exBegin('night'), V = F.between(S), A = F.axes(V), O = new Float32Array(F.LAMPS), n = F.lamps(V, A, [0, 7, 20], 1.6, O); ok(n > 600 && n * 10 <= F.LAMPS && O.every(Number.isFinite), 'lights fit: ' + n);
+  for (const w of ['berth', 'anchor']) { const [S] = F.begin(w, 'moderate'), V = F.between(S), G = new Float32Array(F.GEAR), k = F.gear(V, F.axes(V), G); ok(k > 60 && k * F.NF < F.GEAR && G.every(Number.isFinite), w + ': chain and lines fit: ' + k); }
+  for (const k of ['sail', 'motor']) ok(F.craftMesh(k).every(Number.isFinite), k);
+}
 // Automatic quality: steps down when slow, climbs back at a steady 16.7 ms, and undoes steps that bring nothing
 {
   const go = (A, ft, secs) => { for (let i = 0; i < secs * 60; i++) { A.ft = typeof ft === 'function' ? ft(A) : ft; SAIL.autoQ(A, 1 / 60); } return A; };

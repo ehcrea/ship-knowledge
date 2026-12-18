@@ -335,3 +335,20 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
 - **Links:** `#sail/tack` and so on open an exercise. Which ones are done is kept only until the page is closed.
 - **Lessons:** there is no `sailing` lesson yet (session 8). Only exercises 1 (`propulsion`) and 8 (`stability`) link to a lesson; add the others with `lesson:` when it exists.
 - **Region B** is mentioned at the end of exercise 1. Check it and the right-of-way texts against the IALA system and the COLREGs before exercise 10.
+
+### Session 6 (18 December 2026): exercises 9 to 12, "Show me" and the controller
+
+- **New exercises:** anchor, who gives way, back alongside, night entry. They link to the lessons `anchoring`, `lights` and `docking`.
+- **Anchor:** it holds by the chain that is out against the height from the ground to the bow: badly below 2 times, fully at 5 times. With the
+  sails down the sheet controls (↑ ↓, the slider, the buttons) work the chain. K drops and lifts it. The seabed behind the islet is now flat, 7.4 m,
+  so that the depth on the screen and the length of chain agree.
+- **Lines:** M, or the button near the pontoon, when she lies nearly still within about a boat's width.
+- **Other boats** exist only in exercise 10: a yacht on starboard tack and a motor boat that gives way. Passing ahead, coming too close or turning away
+  with right of way stops the exercise with the reason and a button to start again.
+- **Night:** one number (`S.night`, 0 or 1) darkens sky, sea, land and boats. Buoys flash with their own rhythm, the lights on the moles are steady, houses have
+  lit windows, and boats show red, green and white only to the side where they belong. Only exercise 12 uses it; session 7 can offer it as a time of day.
+- **"Show me"** (G) sails every exercise from its start with the player's own controls. Any control the player moves takes over. What was shown gets no tick.
+  The same sailor (`PILOT`) drives the tests, also at 15 and 120 steps a second.
+- **Controller:** left stick, triggers, D-pad, shoulder buttons. Tested with a simulated one only.
+- **Not tested:** a real phone, a real controller, and whether beginners find exercise 10 clear.
+- **Rules checked** against Wikipedia's summaries of COLREG rules 9, 12, 13, 17 and 18 and the IALA marks; the official rule text could not be opened. The light rules for a yacht under engine were not checked against a source.
