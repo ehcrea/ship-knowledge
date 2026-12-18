@@ -3364,7 +3364,6 @@ ugqrbw	15 m’den fazla
 16t0irr	Yeniden başla
 voycnp	Koyda
 1kot296	Limanda
-10kij1d	Yelkencilik basitleştirildi ama derslere uygundur; eğitimin yerini tutmaz. Alıştırmalar daha sonra gelecek.
 5t2l46	yaprak ediyor
 180e37p	çok gergin
 1046e7b	çok boş
@@ -3387,4 +3386,57 @@ rg26bb	Salma kuvveti
 5tl0e3	Rüzgâr göstergesi: yat ortada, pruvası yukarıda. Dolu ok gerçek rüzgârı, boş ok güvertedeki rüzgârı gösterir. Taralı bölümde hiçbir yat yelkenle gidemez.
 y8hfud	Koyun haritası, kuzey yukarıda
 1viasx7	Görüntü ve ses
-bztkjr	Tuşlar: ← ve → dümen tutar, ↑ ve ↓ iskotaları alır ve boşlar, Shift ve N motoru ileri ve geri çalıştırır, 0 durdurur, H yelkenleri basar ya da indirir, R ve T camadan vurur ve çözer, L yelken yardımıdır, C görünümü değiştirir, V rüzgârı ve kuvvetleri gösterir, X zamanı hızlandırır, F tam ekrandır, O sestir, P duraklatır, Backspace yeniden başlatır. Önce görüntüye tıkla.
+5azw98	Limandan çıkış
+8xm8tw	Motoru ileri çalıştır. Halatlar çözülür.
+d27how	Motorla yavaşça batıya git ve iki fenerin arasından çık.
+1tt6enk	Son çifti geçene kadar kırmızı ve yeşil şamandıraların arasındaki kanalı izle.
+5we6hz	Dümen ancak yanından su akarken etki eder; bu yüzden yatın dönebilmesi için biraz hız gerekir. Denize çıkarken kırmızı şamandıralar sağında, yeşiller solundaydı; eve dönerken tam tersidir. Amerika kıtasında, Japonya’da, Güney Kore’de ve Filipinler’de iki renk yer değiştirir.
+1ap07tu	Yelkenleri aç
+sj7jsf	Motor çalışırken pruvayı rüzgâra çevir: rüzgâr göstergesindeki oklara doğru.
+lpcgdt	Yelkenleri bas.
+12o2ea1	İki yelken de dolana kadar rüzgârdan uzaklaş.
+16p0saj	Motoru durdur ve yelkenle devam et.
+hok5q0	Baş rüzgâra dönükken yelkenler yalnızca yapraklar, bu yüzden kolay basılır. Yat rüzgârdan uzaklaşınca dolarlar ve yat motorsuz yol alır.
+3xk7mf	Yelken ayarını bul
+1fdih71	Yelken yardımı kapalı. Ana yelken yapraklamaya başlayana kadar iskotaları boşla.
+l6v27z	İskotaları yalnızca yapraklama durana kadar al.
+16jt0ra	Rüzgârdan yaklaşık 30° daha uzaklaş ve yelkenleri yeniden ayarla.
+1kewxg5	Bir yelken en iyi, yapraklamadan gidebildiği kadar boşlandığında çeker. Fazla alınırsa yatı daha çok yana iter. Rotanı her değiştirdiğinde ya da rüzgâr her döndüğünde yeniden ayarla.
+n7fkq8	Yelken seyirleri
+1lus6yo	Orsa seyri: yelkenler doluyken rüzgâra olabildiğince yakın git ve rotanı koru.
+1ucerps	Apaz seyri: gerçek rüzgâr tam yandan gelene kadar dön ve rotanı koru.
+rxrb1v	Pupa seyri: rüzgâr arkadan gelene kadar dön ve rotanı koru.
+sx81eu	Orsada {a}, apazda {b}, pupada {c} knot hızla gittin. Burada en hızlısı apaz seyridir. Pupada yat rüzgârla aynı yöne gider; bu yüzden teknedeki rüzgâr zayıflar ve daha az çeker.
+15u2cfw	Tramola
+1ds0u7h	Yat 5 knot hıza ulaşana kadar orsa seyret.
+ja254w	Pruvayı tek ve düzgün bir dönüşle rüzgârdan geçir: rüzgâr göstergesindeki oklara doğru dön.
+ebkja7	Yelkenler öbür tarafta dolunca dümeni düzelt ve hızlan.
+b7kl3a	Tramolada pruva rüzgârdan geçer ve yelkenler taraf değiştirir. Yat rüzgâra dönükken yelkenler onu itmez; bu yüzden geçebilmek için hız gerekir. Yarıda durursa dümeni bir yana çevir ve baş rüzgârdan ayrılana kadar geriye sürüklenmesini bekle.
+1fmgy8x	Dikkatli kavança
+1dk3mix	Yelken yardımı kapalı. Bumba ortaya yaklaşana kadar iskotaları al.
+1lp7b91	Bumba karşı tarafa geçene kadar kıçı yavaşça rüzgârdan geçir.
+v6ap7y	Öbür tarafta iskotaları yeniden boşla.
+1h3rway	Bu kez bumba sert geçti. Dönmeden önce onu daha çok içeri al.
+wezm18	Bumba yumuşak geçti, çünkü yolu kısaydı.
+1w49f5s	Kavançada kıç rüzgârdan geçer. Çok açık duran bir bumba büyük bir kuvvetle savrulur; insanları yaralayabilir ve armayı kırabilir. Bu yüzden önce onu içeri al.
+1md3x6v	Rüzgâr üstüne çık
+1l8fqm4	Sarı şamandıra tam rüzgâr yönünde; rüzgâr göstergesindeki turuncu nokta yerini gösterir. Orsa seyret.
+1ueqkji	Şamandıra iyice yanda kalınca tramola at.
+1gzgf8y	Şamandıraya yaklaşana kadar gerektikçe yeniden tramola at. Motoru kullanma.
+12grwmg	Hiçbir yat yelkenle doğrudan rüzgâra karşı gidemez; bu yüzden zikzak çizersin. Buna orsalayarak yükselmek denir. {b} m uzaktaki bir şamandıraya ulaşmak için {a} m yol yaptın.
+cxalnk	Fazla rüzgâr
+1vzdgf3	Rüzgâr kuvvetli. Seyre devam et ve yatın ne kadar yattığına bak.
+1k9c6ui	İki camadan vur.
+qqiq9k	Rotanı koru ve karşılaştır.
+168ccej	Önce {b} knot hızda {a}° yatıyordu; iki camadanla {d} knot hızda {c}° yatıyor. Camadan yelkenleri küçültür ve alçaltır; böylece yat daha dik durur ve az hız kaybeder. Camadanı gerekmeden, erken vur.
+13cn9g1	Tamam
+ntlf0f	Uzaklık: {n} m
+1padbm0	Sonraki
+qf8mgo	Alıştırmalar
+a23t45	Seyre devam
+1qj6uc9	Serbest seyir
+143qms3	Ne öğrendin?
+1vl3lhq	Dersi aç
+xd8vv6	Alıştırmayı yeniden başlat
+1a0ysht	Yelkencilik basitleştirildi ama derslere uygundur; eğitimin yerini tutmaz. Alıştırmalarla ilgili hiçbir şey kaydedilmez.
+1rgm6zs	Tuşlar: ← ve → dümen tutar, ↑ ve ↓ iskotaları alır ve boşlar, Shift ve N motoru ileri ve geri çalıştırır, 0 durdurur, H yelkenleri basar ya da indirir, R ve T camadan vurur ve çözer, L yelken yardımıdır, C görünümü değiştirir, V rüzgârı ve kuvvetleri gösterir, X zamanı hızlandırır, F tam ekrandır, O sestir, E alıştırmaları gösterir, P duraklatır, Backspace yeniden başlatır. Önce görüntüye tıkla.

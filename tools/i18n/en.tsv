@@ -439,6 +439,56 @@ vvx5xe	The wind is almost straight behind. Turn further and the boom swings acro
 1tp2ffn	Running: the wind comes from behind, so it feels weak on board.
 1dgo27t	Reaching: with the wind from the side she sails fastest.
 o0t0zx	Close-hauled: the keel turns the sideways pull of the sails into forward motion.
+5azw98	Leave the harbour
+8xm8tw	Start the engine ahead. The lines are let go.
+d27how	Motor slowly to the west and out between the two lights.
+1tt6enk	Follow the channel between the red and the green buoys until you pass the last pair.
+5we6hz	A rudder only steers when water flows past it, so a yacht needs a little speed before she turns. Going out to sea you had the red buoys on your right and the green ones on your left; coming home it is the other way round. In the Americas, Japan, South Korea and the Philippines the two colours are swapped.
+1ap07tu	Set the sails
+sj7jsf	With the engine running, turn the bow into the wind: towards the arrows on the wind dial.
+lpcgdt	Hoist the sails.
+12o2ea1	Turn away from the wind until both sails fill.
+16p0saj	Stop the engine and sail on.
+hok5q0	Head to wind the sails only flap, so they are easy to hoist. Once she turns away from the wind they fill, and she sails on without the engine.
+3xk7mf	Find the trim
+1fdih71	Sail help is off. Let the sheets out until the mainsail begins to flap.
+l6v27z	Pull the sheets in, only until the flapping stops.
+16jt0ra	Turn about 30° further away from the wind and trim again.
+1kewxg5	A sail pulls best when it is let out as far as it will go without flapping. Pulled in too far it mostly pushes her sideways. Each time you change course or the wind turns, trim again.
+n7fkq8	Points of sail
+1lus6yo	Close-hauled: sail as close to the wind as you can with full sails, and hold your course.
+1ucerps	Beam reach: turn until the true wind comes straight from the side, and hold your course.
+rxrb1v	Running: turn until the wind comes from behind, and hold your course.
+sx81eu	Close-hauled you sailed {a} knots, on a beam reach {b} and running {c}. The beam reach is the fastest here. Running, she sails away from the wind, so the wind on board is weaker and pulls less.
+15u2cfw	Tack
+1ds0u7h	Sail close-hauled until she makes 5 knots.
+ja254w	Turn the bow through the wind in one steady turn, towards the arrows on the wind dial.
+ebkja7	Straighten up when the sails fill on the other side, and gather speed.
+b7kl3a	In a tack the bow turns through the wind and the sails change sides. She has no drive while she points into the wind, so she needs speed to get through. If she stops halfway, let her drift back with the wheel turned to one side until the bow turns away.
+1fmgy8x	Gybe with care
+1dk3mix	Sail help is off. Pull the sheets in until the boom is near the middle.
+1lp7b91	Turn the stern slowly through the wind until the boom swings across.
+v6ap7y	Let the sheets out again on the other side.
+1h3rway	This time the boom came across hard. Pull it in further before you turn.
+wezm18	The boom came across gently, because it had only a short way to go.
+1w49f5s	In a gybe the stern turns through the wind. A boom that is far out swings across with great force and can hurt people and break the rig, so pull it in first.
+1md3x6v	Sail to windward
+1l8fqm4	The yellow buoy lies straight upwind; the orange dot on the wind dial shows where. Sail close-hauled.
+1ueqkji	Tack when the buoy lies well to the side.
+1gzgf8y	Tack again when you need to, until you are close to the buoy. Do not use the engine.
+12grwmg	No boat can sail straight into the wind, so you zigzag: this is called beating to windward. You sailed {a} m to a buoy that was {b} m away.
+cxalnk	Too much wind
+1vzdgf3	The wind is strong. Sail on and watch how far she heels.
+1k9c6ui	Take in two reefs.
+qqiq9k	Hold your course and compare.
+168ccej	Before, she heeled {a}° at {b} knots; with two reefs {c}° at {d} knots. A reef makes the sails smaller and lower, so she stands up straighter and loses little speed. Reef early, before you need to.
+13cn9g1	Done
+ntlf0f	Distance: {n} m
+1padbm0	Next
+qf8mgo	Exercises
+a23t45	Sail on
+1qj6uc9	Sail freely
+1l0xxoj	Close
 1ern8e8	{n} knots
 5t2l46	flapping
 180e37p	too tight
@@ -490,14 +540,17 @@ y8hfud	Map of the bay, north up
 1l75yap	ahead {n}%
 1ihe2sl	astern {n}%
 1bicsne	off
+143qms3	What you learned
+1vl3lhq	Open the lesson
+xd8vv6	Start the exercise again
 1yfqacl	Sails
 ky4lc5	Stop
 voycnp	In the bay
 1kot296	In the harbour
 1viasx7	Picture and sound
 1gyx4pf	Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.
-bztkjr	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, V shows wind and forces, X speeds up the time, F is full screen, O is sound, P pauses, Backspace starts again. Click the picture first.
-10kij1d	The sailing is simplified but true to the lessons, and does not replace training. The exercises are still to come.
+1rgm6zs	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, V shows wind and forces, X speeds up the time, F is full screen, O is sound, E shows the exercises, P pauses, Backspace starts again. Click the picture first.
+1a0ysht	The sailing is simplified but true to the lessons, and does not replace training. Nothing about the exercises is stored.
 1f8dewm	IACS Common Structural Rules for Bulk Carriers and Oil Tankers (CSR BC & OT)
 15cqk7u	The classification societies' rules for the hull structure of bulk carriers and tankers: plate thicknesses, stiffeners and strength.
 7ifgvp	SOLAS, Chapter II-1, Regulation 9
@@ -1471,7 +1524,6 @@ tskuhk	A sailing yacht of 15 m on the open water, in 3D. Nothing is scored: take
 9le630	Hide the ship list
 1my67ih	Ship list
 13g48mx	Vessel details
-1l0xxoj	Close
 fh1l5v	Sources and rules
 dxrzj	The main rules and books behind this page. The guide simplifies them: for study or work, read the source itself.
 1f6ps99	Previous part
