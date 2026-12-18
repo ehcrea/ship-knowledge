@@ -1,5 +1,5 @@
 // Set sail!: a 3D sailing game. Plain WebGL, no library. Installed into the page by sail.py; edit this file, not that block.
-// Sessions 1 and 2 of docs/PLAN_SET_SAIL.md: the sea, a simple yacht that floats on it, and the physics of sailing.
+// Sessions 1 to 3 of docs/PLAN_SET_SAIL.md: the sea, the yacht, the physics of sailing, and the bay with its harbour.
 // The physics is simplified but true to the lessons; its numbers are those of a typical cruising yacht, not of a real one.
 //
 // World: x east, y up, z south, in metres. Boat: x forward, y up, z to starboard, with the origin amidships on the waterline.
@@ -24,14 +24,64 @@ const SAIL = ((t) => {
     .map(([L, a, d, ph]) => ({ L, a, d: d * RAD, ph, k: TAU / L, w: Math.sqrt(G * TAU / L) }));
   const SEAS = { calm: 0.3, moderate: 1, fresh: 2 }, SEA_IDS = Object.keys(SEAS);
   // wind from `from` (radians, clockwise from north): the waves run the other way
-  const mkSea = (id, from) => ({ id, amp: SEAS[id], from, W: WAVES.map((o) => { const b = from + Math.PI + o.d; return { kx: Math.sin(b) * o.k, kz: -Math.cos(b) * o.k, a: o.a, w: o.w, ph: o.ph, L: o.L }; }) });
+  const mkSea = (id, from, lee) => ({ id, lee: !!lee, amp: SEAS[id], from, W: WAVES.map((o) => { const b = from + Math.PI + o.d; return { kx: Math.sin(b) * o.k, kz: -Math.cos(b) * o.k, a: o.a, w: o.w, ph: o.ph, L: o.L }; }) });
   // The phase of each wave at a point, brought back to one turn. The shader adds only the small distance from there.
   const phase = (o, x, z, time) => { const p = (o.kx * x + o.kz * z - o.w * time + o.ph) % TAU; return p < 0 ? p + TAU : p; };
   // Far from the boat the grid is too coarse for the short waves, so they fade out there. Anything that floats far off uses
   // the same fade (dist: metres from the boat), to sit on the water that is seen.
   const fadeFrom = (L) => L * 5, fadeTo = (L) => L * 10;
   const sstep = (a, b, x) => { const k = clamp((x - a) / (b - a), 0, 1); return k * k * (3 - 2 * k); };
-  function height(sea, x, z, time, dist) { let h = 0; for (let i = 0; i < NV; i++) { const o = sea.W[i]; h += o.a * (dist ? 1 - sstep(fadeFrom(o.L), fadeTo(o.L), dist) : 1) * Math.sin(phase(o, x, z, time)); } return h * sea.amp; }
+  function height(sea, x, z, time, dist) { let h = 0; for (let i = 0; i < NV; i++) { const o = sea.W[i]; h += o.a * (dist ? 1 - sstep(fadeFrom(o.L), fadeTo(o.L), dist) : 1) * Math.sin(phase(o, x, z, time)); } return h * sea.amp * (sea.lee ? shelter(x, z) : 1); }
+
+  // ---------------- the bay: about 3 km across, open to the sea in the west, with the harbour on its east side
+  // One function gives the height of the ground above the water everywhere (below zero: the depth), for the picture, the
+  // colour of the water and the boat alike, so a shoal that is seen is the shoal that is felt.
+  const HB = { x0: 1165, x1: 1400, z0: -314, z1: -86, gate: [-225, -160], deep: 4.5, quay: 2 }; // the basin, its entrance in the west mole
+  const ISLE = [-520, 640], SHOAL = [-330, -640], LIGHTHOUSE = [-905, -1325], SPAN = 3000;
+  function shelter(x, z) { const q = Math.max(Math.abs(x - (HB.x0 + HB.x1) / 2) - (HB.x1 - HB.x0) / 2, Math.abs(z - (HB.z0 + HB.z1) / 2) - (HB.z1 - HB.z0) / 2); return 0.12 + 0.88 * sstep(-12, 25, q); }
+  // metres inland from the shore (below zero: off it)
+  function inland(x, z) {
+    const a = Math.atan2(z, x), d = Math.hypot(x, z) - (1480 + 120 * Math.sin(3 * a + 1.1) + 70 * Math.sin(5 * a + 2.4) + 35 * Math.sin(9 * a + 0.7) + 5000 * sstep(2.3, 2.8, Math.abs(a)));
+    return d + (x - HB.x1 - d) * (1 - sstep(280, 650, Math.hypot(x - HB.x1, z + 200)));
+  }
+  function ground(x, z) {
+    const d = inland(x, z), hill = 46 + 24 * Math.sin(x * 0.0031 + 1) * Math.sin(z * 0.0027 + 0.5) + 11 * Math.sin(x * 0.0083 + z * 0.006) + 5 * Math.sin(x * 0.021 - z * 0.017);
+    let g = d < 0 ? -16 * (1 - Math.exp(d / 230)) : 1.8 * (1 - Math.exp(-d / 14)) + hill * sstep(18, 620, d);
+    g = Math.max(g, 30 * Math.exp(-(((x - ISLE[0]) ** 2 + (z - ISLE[1]) ** 2) / 12100)) - 16, 14.6 * Math.exp(-(((x - SHOAL[0]) ** 2 + (z - SHOAL[1]) ** 2) / 4900)) - 16);
+    const k = sstep(2450, 2900, Math.max(Math.abs(x), Math.abs(z))); g = g * (1 - k) - 16 * k; // the hills end in the sea all round, behind what can be seen from the bay
+    if (z > HB.z0 && z < HB.z1) { if (x > HB.x0 && x < HB.x1) return Math.min(g, -HB.deep); if (x >= HB.x1 && x < HB.x1 + 120) return Math.max(g, HB.quay); }
+    return g;
+  }
+  // Buoys by the IALA system, region A (Europe, Africa, most of Asia): coming in from the sea, red cans to port and green cones to starboard. Coming in here means heading east, so red lies to the north.
+  const BUOYS = [...[1085, 900, 700].flatMap((x) => [['port', x, -230], ['stbd', x, -155]]), ['safe', 380, -192], ['danger', SHOAL[0], SHOAL[1]], ['special', -800, 290]].map(([kind, x, z]) => ({ kind, x, z }));
+  const PONTOONS = [[1322, 1400, -150], [1322, 1400, -240]], MOORED = []; // [from x, to x, z], 3 m wide
+  for (const [z, side, list] of [[-150, 1, [0, 1, 3, 4, 5, 7, 8]], [-240, -1, [0, 2, 3, 4, 6, 7]], [-240, 1, [1, 2, 4, 5, 6, 8]]]) for (const i of list) { const k = 0.66 + 0.1 * ((i * 7 + (z < -200 ? 3 : 0) + side + 5) % 3); MOORED.push({ x: 1333 + i * 7, z: z + side * (2 + 7.5 * k), k, hdg: ((i + (side > 0 ? 1 : 0)) % 3 ? 0 : Math.PI), c: (i * 5 + (z < -200 ? 2 : 0) + side) % 4 }); }
+  const BERTH = { x: 1352, z: -150 - 1.5 - 2.2 - 0.25, hdg: -Math.PI / 2 };
+  // What stops the hull: boxes [x0, x1, z0, z1], and round buoys
+  const WALLS = [[HB.x1 - 0.8, HB.x1 + 60, HB.z0 - 10, HB.z1 + 10], [HB.x0 - 7, HB.x1, HB.z1 - 3, HB.z1 + 12], [HB.x0 - 7, HB.x1, HB.z0 - 12, HB.z0 + 3], [HB.x0 - 7, HB.x0 + 7, HB.gate[1], HB.z1], [HB.x0 - 7, HB.x0 + 7, HB.z0, HB.gate[0]],
+    ...PONTOONS.map(([a, b, z]) => [a, b, z - 1.5, z + 1.5]), ...MOORED.map((m) => [m.x - 2.1 * m.k, m.x + 2.1 * m.k, m.z - 7.4 * m.k, m.z + 7.4 * m.k])];
+  const HULL = []; for (let i = 0; i <= 14; i++) { const x = -7.4 + i * 14.8 / 14, b = 2.2 * (x < -0.8 ? 0.76 + 0.24 * Math.sin((x + 7.5) / 6.75 * Math.PI / 2) : Math.pow(Math.max(0, Math.cos((x + 0.75) / 8.25 * Math.PI / 2)), 0.8)); HULL.push([x, b], [x, -b]); }
+  // The hull against walls and buoys, and the keel against the ground. Both only take speed away or turn it aside.
+  function touch(S, dt) {
+    const sh = Math.sin(S.hdg), ch = Math.cos(S.hdg); S.hitT = Math.max(0, S.hitT - dt);
+    const push = (px, pz, nx, nz, pen) => { // n: out of the wall; px, pz: the place of contact, from the boat's middle
+      const n = [nx * sh - nz * ch, nx * ch + nz * sh], q = [px * sh - pz * ch, px * ch + pz * sh], arm = q[0] * n[1] - q[1] * n[0], vn = (S.u - S.r * q[1]) * n[0] + (S.v + S.r * q[0]) * n[1];
+      if (vn < 0) { const j = -1.15 * vn / (1 / P.my + arm * arm / P.iz); S.u += j * n[0] / P.my; S.v += j * n[1] / P.my; S.r += j * arm / P.iz; S.u *= 0.995; if (vn < -0.25) { S.hitT = 5; S.hitV = Math.max(S.hitV, -vn); } }
+      S.p = [S.p[0] + nx * pen, S.p[1], S.p[2] + nz * pen];
+    };
+    if (S.p[0] > HB.x0 - 30 && S.p[2] > HB.z0 - 40 && S.p[2] < HB.z1 + 40) for (const [x0, x1, z0, z1] of WALLS) {
+      if (S.p[0] < x0 - 9 || S.p[0] > x1 + 9 || S.p[2] < z0 - 9 || S.p[2] > z1 + 9) continue; let best = null;
+      for (const [a, b] of HULL) { const px = a * sh + b * ch, pz = -a * ch + b * sh, x = S.p[0] + px, z = S.p[2] + pz; if (x <= x0 || x >= x1 || z <= z0 || z >= z1) continue; const e = [x - x0, x1 - x, z - z0, z1 - z], i = e.indexOf(Math.min(...e)); if (!best || e[i] > best[4]) best = [px, pz, [-1, 1, 0, 0][i], [0, 0, -1, 1][i], e[i]]; }
+      if (best) push(...best);
+    }
+    for (const b of BUOYS) { const dx = S.p[0] - b.x, dz = S.p[2] - b.z; if (dx * dx + dz * dz > 81) continue; const a = clamp(-dx * sh + dz * ch, -7, 7), px = a * sh, pz = -a * ch, ex = S.p[0] + px - b.x, ez = S.p[2] + pz - b.z, d = Math.hypot(ex, ez) || 1, R = 0.8 + halfB(a); if (d < R) { push(px - ex / d * halfB(a), pz - ez / d * halfB(a), ex / d, ez / d, (R - d) * 0.5); S.hitV = Math.min(S.hitV, 0.9); } }
+    S.depth = -ground(S.p[0], S.p[2]); let pen = 0; for (const [x, dr] of [[0.2, B.draught], [-5.9, 1.7], [6, 0.6]]) pen = Math.max(pen, dr * Math.max(0.5, Math.cos(S.heel)) + ground(S.p[0] + x * sh, S.p[2] - x * ch) - Math.min(0.1, S.p[1]));
+    S.pen = pen; if (pen > 0) {
+      const vx = sh * S.u + ch * S.v, vz = -ch * S.u + sh * S.v, up = ground(S.p[0] + vx * 0.5, S.p[2] + vz * 0.5) - ground(S.p[0] - vx * 0.5, S.p[2] - vz * 0.5) > 0, V = Math.hypot(S.u, S.v), hold = Math.min(1, pen / 0.25) * 0.5 * G * (up ? 1 : 0.004) * dt, k = V > hold ? 1 - hold / V : 0; // hard on going up, easy to slide back
+      S.u *= k; S.v *= k; S.r *= 1 - Math.min(1, pen / 0.25) * dt * 3; if (V < 0.35) S.ground = 3;
+    }
+    S.ground = Math.max(0, S.ground - dt);
+  }
 
   // ---------------- the boat
   const B = { loa: 15, lwl: 13, beam: 4.4, draught: 2.3, m: 14000, gm: 1.3, main: 52, genoa: 58 };
@@ -50,7 +100,7 @@ const SAIL = ((t) => {
   const M = { heave: [2.6, 0.45], pitch: [2.9, 0.4], heel: [Math.sqrt(G * B.gm) / (0.4 * B.beam), 0.16] };
   function newState(sea, o) {
     const S = Object.assign({ t: 0, acc: 0, p: [0, 0, 0], hdg: 340 * RAD, pitch: 0, heel: 0, u: 0, v: 0, r: 0, vy: 0, vp: 0, vh: 0, sea: sea || mkSea('moderate', 250 * RAD),
-      wind: null, up: 1, reef: 0, eng: 0, rud: 0, sm: 0.5, sj: 0.5, boom: 0, jib: 0, vb: 0, vj: 0, flapM: 0, flapJ: 0, bM: 0, bJ: 0, keepTo: null, helm: 0, awaS: null, bang: 0 }, o);
+      wind: null, up: 1, reef: 0, eng: 0, rud: 0, sm: 0.5, sj: 0.5, boom: 0, jib: 0, vb: 0, vj: 0, flapM: 0, flapJ: 0, bM: 0, bJ: 0, keepTo: null, helm: 0, awaS: null, bang: 0, spin: 0, land: false, moored: false, depth: 99, pen: 0, ground: 0, hitT: 0, hitV: 0 }, o);
     if (!S.wind) S.wind = { v: 12 * KT, from: S.sea.from, gust: 0.12, shift: 3 * RAD };
     const w = under(S.sea, S, 0); S.p[1] = w.h; S.pitch = Math.atan(w.al); S.heel = -Math.atan(w.ac); S.w0 = w; keep(S); return S;
   }
@@ -162,7 +212,9 @@ const SAIL = ((t) => {
     // heel: the sails push her over; her weight, hanging off to windward of the buoyancy, pushes back
     const ix = B.m * (0.4 * B.beam) ** 2, [wn, z] = M.heel, wh = -Math.atan(w.ac), wo = -Math.atan(o.ac);
     S.vh += (F.heelM - B.m * G * GZ(S.heel - wh)) / ix * dt - 2 * z * wn * (S.vh - (wh - wo) / dt) * dt; S.heel += S.vh * dt;
-    S.F = F;
+    S.F = F; S.spin = (S.spin + S.eng * 14 * dt) % TAU;
+    if (S.moored) { if (Math.abs(S.eng) > 0.05 || S.up > 0.3) S.moored = false; else { S.u = S.v = S.r = 0; S.p = [S.tie[0], S.p[1], S.tie[1]]; S.hdg = S.tie[2]; S.keepTo = null; } } // the lines hold her until the engine or the sails pull
+    if (S.land) touch(S, dt);
   }
 
   // ---------------- the helping hands: a crew that trims and steadies. They only move the wheel and the sheets; the forces never know.
@@ -188,17 +240,22 @@ const SAIL = ((t) => {
   }
   // What is happening now, as one word; the page puts it into a sentence.
   function telling(S) {
-    const A = apparent(S, 0), twa = Math.abs(A.twa) / DEG, kt = S.u / KT; if (S.up < 0.5) return S.eng ? 'motor' : 'bare'; if (A.tws < 0.6) return 'calm';
+    const A = apparent(S, 0), twa = Math.abs(A.twa) / DEG, kt = S.u / KT;
+    if (S.land) { if (S.moored) return 'moored'; if (S.ground > 0) return 'aground'; if (S.hitT > 0) return S.hitV > 1 ? 'hard' : 'bump'; if (S.depth < 3.6) return 'shoal'; if (Math.hypot(S.p[0], S.p[2]) > 2600) return 'far'; }
+    if (S.up < 0.5) return S.eng ? 'motor' : 'bare'; if (A.tws < 0.6) return 'calm';
     if (twa < 36) return kt < 1 ? 'irons' : 'close'; if (Math.abs(S.heel) / DEG > 27) return 'heel'; if (S.flapM > 0.5 || S.flapJ > 0.5) return 'flap';
     if (bestTrim(S, A)[0] - S.sm > 0.18) return 'tight'; return twa > 168 ? 'gybe' : twa > 135 ? 'run' : twa > 58 ? 'reach' : 'haul';
   }
+  // Where a sail begins: under way in the bay, or tied up to the pontoon with the sails down
+  const START = { bay: () => [{ p: [0, 0, 0], hdg: 340 * RAD, u: 3 }, {}], berth: () => [{ p: [BERTH.x, 0, BERTH.z], hdg: BERTH.hdg, up: 0, moored: true, tie: [BERTH.x, BERTH.z, BERTH.hdg] }, { sails: false }] };
+  function begin(where, sea, wind) { const [o, c] = START[where](); return [newState(mkSea(sea, 250 * RAD, true), { land: true, ...o, ...(wind ? { wind } : {}) }), { ...CREW(), ...c }]; }
   const CREW = () => ({ rud: 0, sheet: 0, eng: 0, sails: true, reef: 0, help: true, hold: true });
   function advance(S, C, dt) { S.acc += Math.min(dt, 0.25); while (S.acc >= STEP - 1e-12) { keep(S); step(S, C); S.acc -= STEP; } return S; }
   // What to draw: the boat moves in steps of 1/120 s and a frame falls somewhere between two of them. The picture shows the
   // boat, and the sea, where they are at that moment, so the motion is even at any frame rate.
   function between(S) {
     const u = clamp(S.acc / STEP, 0, 1), o = S.o, f = (a, b) => a + (b - a) * u;
-    return { t: f(o.t, S.t), p: [f(o.p[0], S.p[0]), f(o.p[1], S.p[1]), f(o.p[2], S.p[2])], hdg: o.hdg + turn(S.hdg - o.hdg) * u, pitch: f(o.pitch, S.pitch), heel: f(o.heel, S.heel), boom: f(o.boom, S.boom), jib: f(o.jib, S.jib), rud: f(o.rud, S.rud), flapM: f(o.flapM, S.flapM), flapJ: f(o.flapJ, S.flapJ), bM: f(o.bM, S.bM), bJ: f(o.bJ, S.bJ), up: S.up, reef: S.reef, u: S.u, sea: S.sea, wind: S.wind };
+    return { t: f(o.t, S.t), p: [f(o.p[0], S.p[0]), f(o.p[1], S.p[1]), f(o.p[2], S.p[2])], hdg: o.hdg + turn(S.hdg - o.hdg) * u, pitch: f(o.pitch, S.pitch), heel: f(o.heel, S.heel), boom: f(o.boom, S.boom), jib: f(o.jib, S.jib), rud: f(o.rud, S.rud), flapM: f(o.flapM, S.flapM), flapJ: f(o.flapJ, S.flapJ), bM: f(o.bM, S.bM), bJ: f(o.bJ, S.bJ), up: S.up, reef: S.reef, u: S.u, spin: S.spin, land: S.land, sea: S.sea, wind: S.wind };
   }
   // The boat's own axes in the world: forward, up, starboard. Bow up and heel to starboard are positive.
   function axes(V) {
@@ -214,12 +271,16 @@ const SAIL = ((t) => {
   const deckY = (x) => 1.05 + 0.45 * ((x + 7.5) / 15) ** 2;
   const halfB = (x) => { const u = (x + 7.5) / 15; return Math.max(0.03, 2.2 * (u < 0.45 ? 0.76 + 0.24 * Math.sin(u / 0.45 * Math.PI / 2) : Math.pow(Math.max(0, Math.cos((u - 0.45) / 0.55 * Math.PI / 2)), 0.8))); };
   const botY = (x) => x > 6.3 ? (deckY(x) - 0.04) * Math.pow((x - 6.3) / 1.2, 1.2) : x < -6.7 ? (-6.7 - x) / 0.8 * 0.4 : -0.75 * Math.pow(Math.max(0, 1 - ((x + 0.2) / 6.5) ** 2), 0.8);
-  function boatMesh() {
-    const T = [], IN = [], tri = (O, a, b, c, col, n, k) => { const N = n || (() => { const m = norm(cross(sub(b, a), sub(c, a))); return [m, m, m]; })(); [a, b, c].forEach((p, i) => O.push(...p, ...N[i], ...col, k || 0)); };
-    const quad = (O, a, b, c, d, col, n, k) => { tri(O, a, b, c, col, n && [n[0], n[1], n[2]], k); tri(O, a, c, d, col, n && [n[0], n[2], n[3]], k); };
-    const box = (O, x0, x1, y0, y1, z0, z1, col) => { const P = (i) => [i & 1 ? x1 : x0, i & 2 ? y1 : y0, i & 4 ? z1 : z0]; for (const f of [[0, 2, 3, 1], [4, 5, 7, 6], [0, 4, 6, 2], [1, 3, 7, 5], [2, 6, 7, 3], [0, 1, 5, 4]]) quad(O, ...f.map(P), col); };
-    const XS = []; for (let x = -7.5; x < 7.49; x += 0.3) XS.push(+x.toFixed(3)); XS.push(7.5); for (const c of [CK.x0, CK.x1]) if (!XS.includes(c)) XS.push(c); XS.sort((a, b) => a - b);
-    const NVV = 14, at = (x, v, sd) => { const a = v * Math.PI / 2, b = halfB(x), y0 = botY(x), y1 = deckY(x); return [x, y0 + (y1 - y0) * (1 - Math.pow(Math.sin(a), 1.1)), sd * b * Math.pow(Math.max(0, Math.cos(a)), 0.75)]; };
+  const tri = (O, a, b, c, col, n, k) => { const N = n || (() => { const m = norm(cross(sub(b, a), sub(c, a))); return [m, m, m]; })(); [a, b, c].forEach((p, i) => O.push(...p, ...N[i], ...col, k || 0)); };
+  const quad = (O, a, b, c, d, col, n, k) => { tri(O, a, b, c, col, n && [n[0], n[1], n[2]], k); tri(O, a, c, d, col, n && [n[0], n[2], n[3]], k); };
+  const box = (O, x0, x1, y0, y1, z0, z1, col) => { const P = (i) => [i & 1 ? x1 : x0, i & 2 ? y1 : y0, i & 4 ? z1 : z0]; for (const f of [[0, 2, 3, 1], [4, 5, 7, 6], [0, 4, 6, 2], [1, 3, 7, 5], [2, 6, 7, 3], [0, 1, 5, 4]]) quad(O, ...f.map(P), col); };
+  // a thin rod, and a round post whose radius goes from r0 to r1
+  const rod = (O, a, b, w, col) => { const d = norm(sub(b, a)), p = norm(cross(d, Math.abs(d[1]) > 0.9 ? [1, 0, 0] : [0, 1, 0])), q = cross(d, p), c = (o, i, j) => add(o, add(mul(p, i * w), mul(q, j * w))); [[1, 1, 1, -1], [1, -1, -1, -1], [-1, -1, -1, 1], [-1, 1, 1, 1]].forEach(([i, j, k, l]) => quad(O, c(a, i, j), c(b, i, j), c(b, k, l), c(a, k, l), col)); };
+  const post = (O, x, z, y0, y1, r0, r1, col, n, cap) => { n = n || 10; for (let i = 0; i < n; i++) { const a = i / n * TAU, b = (i + 1) / n * TAU, ca = Math.cos(a), sa = Math.sin(a), cb = Math.cos(b), sb = Math.sin(b), A = [ca, 0, sa], E = [cb, 0, sb]; quad(O, [x + r0 * ca, y0, z + r0 * sa], [x + r0 * cb, y0, z + r0 * sb], [x + r1 * cb, y1, z + r1 * sb], [x + r1 * ca, y1, z + r1 * sa], col, [A, E, E, A]); if (cap && r1 > 0) tri(O, [x, y1, z], [x + r1 * ca, y1, z + r1 * sa], [x + r1 * cb, y1, z + r1 * sb], col, [[0, 1, 0], [0, 1, 0], [0, 1, 0]]); } };
+  function boatMesh(coarse) {
+    const T = [], IN = [];
+    const XS = []; for (let x = -7.5; x < 7.49; x += coarse ? 1.2 : 0.3) XS.push(+x.toFixed(3)); XS.push(7.5); for (const c of [CK.x0, CK.x1]) if (!XS.includes(c)) XS.push(c); XS.sort((a, b) => a - b);
+    const NVV = coarse ? 6 : 14, at = (x, v, sd) => { const a = v * Math.PI / 2, b = halfB(x), y0 = botY(x), y1 = deckY(x); return [x, y0 + (y1 - y0) * (1 - Math.pow(Math.sin(a), 1.1)), sd * b * Math.pow(Math.max(0, Math.cos(a)), 0.75)]; };
     const nAt = (x, v, sd) => { const e = 0.02, X0 = Math.max(-7.5, x - e), X1 = Math.min(7.5, x + e), v0 = Math.max(0, v - 0.02), v1 = Math.min(1, v + 0.02); const n = norm(cross(sub(at(X1, v, sd), at(X0, v, sd)), sub(at(x, v1, sd), at(x, v0, sd)))); return n[2] * sd < -0.001 || (Math.abs(n[2]) <= 0.001 && n[1] > 0) ? mul(n, -1) : n; };
     const NAVY = rgb('#1C3A4F'), DECK = rgb('#E9E4D6'), TEAK = rgb('#B98F5C'), WHITE = rgb('#F4F2EC'), GLASS = rgb('#22384A'), METAL = rgb('#A9B4BA'), LEAD = rgb('#4A5A66');
     for (const sd of [-1, 1]) for (let i = 0; i + 1 < XS.length; i++) for (let j = 0; j < NVV; j++) {
@@ -245,14 +306,30 @@ const SAIL = ((t) => {
     // the deckhouse, the mast with its stays, the keel with its bulb, and the post of the wheel
     box(T, -2.2, 1.9, 1.1, 1.75, -1.15, 1.15, WHITE); for (const s of [-1, 1]) box(T, -1.8, 1.4, 1.35, 1.6, s * 1.16 - 0.01, s * 1.16 + 0.01, GLASS);
     box(T, 1.05, 1.25, 1.2, 20, -0.08, 0.08, METAL); box(T, 0.95, 1.25, 11.4, 11.48, -1.1, 1.1, METAL);
-    const rod = (a, b, w) => { const d = norm(sub(b, a)), p = norm(cross(d, Math.abs(d[1]) > 0.9 ? [1, 0, 0] : [0, 1, 0])), q = cross(d, p), c = (o, i, j) => add(o, add(mul(p, i * w), mul(q, j * w))); [[1, 1, 1, -1], [1, -1, -1, -1], [-1, -1, -1, 1], [-1, 1, 1, 1]].forEach(([i, j, k, l]) => quad(T, c(a, i, j), c(b, i, j), c(b, k, l), c(a, k, l), LEAD)); };
-    rod(RIG.tack, RIG.head, 0.016); rod([-7.3, deckY(-7.3), 0], [1.1, 19.9, 0], 0.012); for (const s of [-1, 1]) { rod([0.9, deckY(1), s * 2.0], [1.1, 11.44, s * 1.1], 0.012); rod([1.1, 11.44, s * 1.1], [1.15, 19.2, s * 0.05], 0.012); }
+    rod(T, RIG.tack, RIG.head, 0.016, LEAD); rod(T, [-7.3, deckY(-7.3), 0], [1.1, 19.9, 0], 0.012, LEAD); for (const s of [-1, 1]) { rod(T, [0.9, deckY(1), s * 2.0], [1.1, 11.44, s * 1.1], 0.012, LEAD); rod(T, [1.1, 11.44, s * 1.1], [1.15, 19.2, s * 0.05], 0.012, LEAD); }
     box(T, WHEEL.x + 0.06, WHEEL.x + 0.34, CK.floor, WHEEL.y + 0.1, -0.13, 0.13, WHITE);
-    box(T, -0.9, 1.1, -2.1, -0.6, -0.1, 0.1, LEAD); box(T, -1.4, 1.5, -2.3, -2.0, -0.24, 0.24, LEAD);
+    const plain = [...T, ...IN]; box(plain, -4.6, 1.0, 2.95, 3.35, -0.14, 0.14, rgb('#3E5C6E')); // her sail is stowed on the boom under a cover
+    // the keel: a wing under water, thick in front and thin behind, with the ballast in a bulb at its foot
+    const wing = (O, x0, x1, y0, X0, X1, y1, t, col) => { const c = [[0, 0], [0.12, 0.8], [0.35, 1], [0.7, 0.55], [1, 0.04]], P = (i, sd, up) => { const a = up ? x1 : X1, b = up ? x0 : X0, q = c[i]; return [a + (b - a) * q[0], up ? y1 : y0, sd * t * q[1] * (up ? 1.15 : 1)]; }; for (const sd of [-1, 1]) for (let i = 0; i < 4; i++) quad(O, P(i, sd, 0), P(i + 1, sd, 0), P(i + 1, sd, 1), P(i, sd, 1), col); };
+    wing(T, -0.9, 1.35, -2.1, -0.75, 1.0, -0.55, 0.14, LEAD);
+    { const C = [[1.75, 0.02], [1.5, 0.15], [1.0, 0.24], [0, 0.26], [-0.9, 0.19], [-1.7, 0.03]], at = (i, a) => [C[i][0], -2.04 + C[i][1] * Math.cos(a), C[i][1] * Math.sin(a)]; for (let i = 0; i < 5; i++) for (let j = 0; j < 10; j++) { const a = j / 10 * TAU, b = (j + 1) / 10 * TAU, n = (q) => [0, Math.cos(q), Math.sin(q)]; quad(T, at(i, a), at(i + 1, a), at(i + 1, b), at(i, b), LEAD, [n(a), n(a), n(b), n(b)]); } }
+    // the strut that carries the propeller shaft
+    box(T, -4.15, -3.95, -0.98, -0.35, -0.04, 0.04, LEAD); rod(T, [-4.5, -0.95, 0], [-2.6, -0.62, 0], 0.03, METAL);
+    // on deck: hatches, winches, handrails, anchor, guard rails round the edge, the pulpit, and the raised rim of the deck
+    const onDeck = (x, z, y) => [x, deckY(x) + y, z], DK = (x) => halfB(x) - 0.1;
+    box(T, 3.1, 3.8, deckY(3.4), deckY(3.4) + 0.12, -0.35, 0.35, GLASS); box(T, 0.1, 0.8, 1.75, 1.84, -0.35, 0.35, GLASS); box(T, -2.15, -1.5, 1.75, 1.82, -0.42, 0.42, TEAK);
+    for (const sd of [-1, 1]) {
+      post(T, -2.9, sd * 1.5, deckY(-3), deckY(-3) + 0.3, 0.12, 0.09, METAL, 8, 1); post(T, -4.7, sd * 1.5, deckY(-4.7), deckY(-4.7) + 0.24, 0.1, 0.08, METAL, 8, 1); rod(T, [-1.7, 1.87, sd * 0.85], [1.4, 1.87, sd * 0.85], 0.02, TEAK);
+      const P = [-7.0, -5.2, -3.4, -1.6, 0.2, 2, 3.8, 5.4, 6.6]; for (let i = 0; i < P.length; i++) { const a = P[i], z = sd * DK(a); rod(T, onDeck(a, z, 0), onDeck(a, z, 0.62), 0.014, METAL); if (i) { const b = P[i - 1]; for (const h of [0.32, 0.61]) rod(T, onDeck(b, sd * DK(b), h), onDeck(a, z, h), 0.007, METAL); } }
+      rod(T, onDeck(6.6, sd * DK(6.6), 0.62), onDeck(7.4, sd * 0.06, 0.72), 0.016, METAL); rod(T, onDeck(7.2, sd * 0.1, 0), onDeck(7.4, sd * 0.06, 0.72), 0.014, METAL);
+      for (let i = 0; i + 1 < XS.length; i++) { const a = XS[i], b = XS[i + 1]; if (b < 7.2) quad(T, onDeck(a, sd * (halfB(a) - 0.02), 0), onDeck(b, sd * (halfB(b) - 0.02), 0), onDeck(b, sd * (halfB(b) - 0.04), 0.07), onDeck(a, sd * (halfB(a) - 0.04), 0.07), TEAK); }
+    }
+    rod(T, onDeck(-7.2, -DK(-7), 0.6), onDeck(-7.2, DK(-7), 0.6), 0.016, METAL);
+    rod(T, [6.9, 1.55, 0.14], [7.46, 1.42, 0.14], 0.04, METAL); rod(T, [7.44, 1.42, -0.08], [7.44, 1.42, 0.36], 0.035, METAL); rod(T, [7.44, 1.42, -0.08], [7.25, 1.3, -0.12], 0.03, METAL); rod(T, [7.44, 1.42, 0.36], [7.25, 1.3, 0.4], 0.03, METAL); // the anchor on its roller
     // The lid: a sheet over the cockpit that is never seen. It is drawn into the depth buffer only, after the boat and before
     // the sea, so water that lies lower than the coaming cannot show inside the boat, however she heels or pitches.
     const lid = [[x0, top, -z], [x1, top, -z], [x1, top, z], [x0, top, -z], [x1, top, z], [x0, top, z]].flatMap((p) => [...p, 0, 1, 0, 1, 1, 1, 0]);
-    return { out: T, inside: IN, lid };
+    return { out: T, inside: IN, lid, plain };
   }
   // ---------------- the parts that move: sails, boom, wheel and rudder, worked out anew for every frame (about 1100 triangles)
   const RIG = { x: 1.0, y: 3.12, boom: 5.6, luff: 15.8, tack: [7.2, 1.72, 0], head: [1.35, 18.8, 0], foot: 7.3 }, WHEEL = { x: -5.15, y: 1.22, r: 0.56 };
@@ -267,7 +344,7 @@ const SAIL = ((t) => {
     return [o[0] - c * s * ca - sa * out, o[1], c * s * sa - ca * out];
   }
   const CLOTH = rgb('#F6F3EA'), ALU = rgb('#B6C0C5'), DARK = rgb('#3A4A56'), NS = 9, NH = 13;
-  function moving(V, O) {
+  function moving(V, O, under) {
     let n = 0; const put = (p, m, c, k) => { O[n++] = p[0]; O[n++] = p[1]; O[n++] = p[2]; O[n++] = m[0]; O[n++] = m[1]; O[n++] = m[2]; O[n++] = c[0]; O[n++] = c[1]; O[n++] = c[2]; O[n++] = k; };
     const four = (a, b, c, d, col) => { const m = norm(cross(sub(b, a), sub(d, a))); for (const p of [a, b, c, a, c, d]) put(p, m, col, 0); };
     for (const jib of [0, 1]) {
@@ -275,6 +352,12 @@ const SAIL = ((t) => {
       for (let i = 0; i <= NS; i++) for (let j = 0; j <= NH; j++) N[i].push(norm(cross(sub(Q[Math.min(NS, i + 1)][j], Q[Math.max(0, i - 1)][j]), sub(Q[i][Math.min(NH, j + 1)], Q[i][Math.max(0, j - 1)]))));
       for (let i = 0; i < NS; i++) for (let j = 0; j < NH; j++) for (const [x, y] of [[i, j], [i + 1, j], [i + 1, j + 1], [i, j], [i + 1, j + 1], [i, j + 1]]) put(Q[x][y], N[x][y], CLOTH, 2 + y / NH * 0.9);
     }
+    // telltales: wool threads on both sides of the genoa. They stream back while the air flows along the cloth and dance when it does not.
+    if (V.up > 0.9) for (const v of [0.18, 0.36, 0.54]) for (const sd of [-1, 1]) { const a = sailPoint(V, 1, 0.16, v), b = sailPoint(V, 1, 0.3, v), d = norm(sub(b, a)), m = norm(cross(d, [0, 1, 0])), f = V.flapJ, w = (q) => add(add(a, mul(m, sd * 0.05)), add(mul(d, 0.55 * q), [0, q * f * (STILL ? -0.3 : 0.28 * Math.sin(V.t * 19 + v * 30 + sd)), 0])), e = [0, 0.022, 0]; four(sub(w(0), e), sub(w(1), e), add(w(1), e), add(w(0), e), sd < 0 ? rgb('#C43A2A') : rgb('#1E7F56')); }
+    // the propeller
+    for (let i = 0; i < 3; i++) { const a = i / 3 * TAU + (V.spin || 0), c = Math.cos(a), q = Math.sin(a), P = (k, w, x) => [-4.55 + x, -0.96 + k * c - w * q, k * q + w * c]; four(P(0.03, -0.04, 0), P(0.3, -0.09, 0.05), P(0.3, 0.09, -0.05), P(0.03, 0.04, 0), rgb('#B98A3C')); }
+    // under water: specks that hang still, so the boat's way past them can be seen
+    if (under) { const A = axes(V), w = 22, m = (v) => v - w * Math.floor(v / w); for (let i = 0; i < 90; i++) { const q = [m(i * 7.31 - V.p[0]) - w / 2, -0.8 - (i * 3.7) % 7 - V.p[1], m(i * 12.17 - V.p[2]) - w / 2]; if (n + 60 > O.length) break; const l = [dot(q, A.f), dot(q, A.u), dot(q, A.s)]; if (Math.abs(l[0]) < 7.5 && Math.abs(l[2]) < 2.3 && l[1] > -2.4 || Math.hypot(l[0] + 6.5, l[2] - 8.5) < 4) continue; const e = 0.02 + 0.012 * (i % 3); four([l[0] - e, l[1] - e, l[2]], [l[0] + e, l[1] - e, l[2]], [l[0] + e, l[1] + e, l[2]], [l[0] - e, l[1] + e, l[2]], rgb('#E8F2EC')); } }
     // the boom
     const ca = Math.cos(V.boom), sa = Math.sin(V.boom), bm = (d, y, w) => [RIG.x - d * ca - w * sa, RIG.y + y, d * sa - w * ca], w = 0.08, E = [[w, 0], [w, -0.2], [-w, -0.2], [-w, 0]], L = RIG.boom + 0.15;
     for (let i = 0; i < 4; i++) { const [a, b] = E[i], [c, d] = E[(i + 1) % 4]; four(bm(0, b, a), bm(L, b, a), bm(L, d, c), bm(0, d, c), ALU); } four(...E.map(([a, b]) => bm(L, b, a)), ALU);
@@ -288,7 +371,75 @@ const SAIL = ((t) => {
     const cr = Math.cos(V.rud), sr = Math.sin(V.rud), rp = (d, y, z) => [-5.8 - d * cr - z * sr, y, d * sr - z * cr]; for (const z of [-0.05, 0.05]) four(rp(-0.15, 0.05, z), rp(0.5, 0.05, z), rp(0.42, -1.7, z), rp(-0.1, -1.7, z), LEADC); four(rp(0.5, 0.05, -0.05), rp(0.5, 0.05, 0.05), rp(0.42, -1.7, 0.05), rp(0.42, -1.7, -0.05), LEADC); four(rp(-0.1, -1.7, -0.05), rp(0.42, -1.7, -0.05), rp(0.42, -1.7, 0.05), rp(-0.1, -1.7, 0.05), LEADC);
     return n / NF;
   }
-  const LEADC = rgb('#4A5A66'), MOVE = 20000; // numbers kept ready for the moving parts
+  const WAKE = 6 * 6 * 3 * 64, LEADC = rgb('#4A5A66'), MOVE = 32000; // numbers kept ready for the moving parts
+  // ---------------- the land: the ground with its woods, the harbour, the village and the lighthouse, all made once
+  const rnd = (i) => { const v = Math.sin(i * 127.1 + 11.7) * 43758.5453; return v - Math.floor(v); };
+  function worldMesh() {
+    const L = [], H = [], W = [], SANDY = rgb('#D8C79C'), GRASS = rgb('#7E9A58'), FIELD = rgb('#A7AC68'), WOOD = rgb('#4C6B44'), ROCK = rgb('#8D8A80'), STONE = rgb('#9C9A92'), CONC = rgb('#B9B6AB'), PLANK = rgb('#A58A63'), WHITE = rgb('#F2EFE7'), DARK = rgb('#3C464C'), RED = rgb('#B8392B'), GREEN = rgb('#1F7A50');
+    const mixc = (a, b, k) => a.map((v, i) => v + (b[i] - v) * clamp(k, 0, 1)), wood = (x, z) => Math.sin(x * 0.011 + 2) * Math.sin(z * 0.013 + 1) + 0.6 * Math.sin(x * 0.027 + z * 0.019);
+    // the ground on a grid of 40 m, finer along the shore near the harbour, with the quay's edges cut sharp
+    const cut = (list, lo, hi, extra) => { const o = []; for (let v = -SPAN; v <= SPAN; v += v >= lo && v < hi ? 15 : 45) o.push(v); for (const e of extra) o.push(e - 0.4, e + 0.4); return o.sort((a, b) => a - b); };
+    const X = cut([], 1080, 1600, [HB.x1]), Z = cut([], -520, 120, [HB.z0, HB.z1]), G = X.map((x) => Z.map((z) => ground(x, z)));
+    const nrm = (x, z) => { const e = 6; return norm([ground(x - e, z) - ground(x + e, z), 2 * e, ground(x, z - e) - ground(x, z + e)]); };
+    const paint = (x, z, y, n) => { let c = y < 1.5 ? SANDY : mixc(GRASS, FIELD, 0.5 + 0.8 * Math.sin(x * 0.017) * Math.sin(z * 0.014)); if (y >= 1.5) c = mixc(c, WOOD, (wood(x, z) - 0.15) * 3); c = mixc(c, ROCK, (0.93 - n[1]) * 9); if (y < 0) c = mixc(SANDY, rgb('#5E7468'), -y / 8); return mixc(c, y < 4 && y > 1.5 ? SANDY : c, (4 - y) / 4); };
+    const N = [], C = []; X.forEach((x, i) => { N.push([]); C.push([]); Z.forEach((z, j) => { const hb = x > HB.x0 - 20 && x < HB.x1 + 125 && z > HB.z0 - 8 && z < HB.z1 + 8, n = hb ? [0, 1, 0] : nrm(x, z); N[i].push(n); C[i].push(hb && G[i][j] > 1 ? CONC : paint(x, z, G[i][j], n)); }); });
+    const put = (i, j) => L.push(X[i], G[i][j], Z[j], ...N[i][j], ...C[i][j], 0);
+    for (let i = 0; i + 1 < X.length; i++) for (let j = 0; j + 1 < Z.length; j++) { if (Math.max(G[i][j], G[i + 1][j], G[i][j + 1], G[i + 1][j + 1]) < -13.5) continue; put(i, j); put(i + 1, j); put(i + 1, j + 1); put(i, j); put(i + 1, j + 1); put(i, j + 1); }
+    // woods: a cone of leaves on a short trunk; round ones among the pointed
+    let left = 1500; for (let i = 0; i < 26000 && left; i++) {
+      const x = (rnd(i) - 0.5) * 2 * 2300, z = (rnd(i + 0.37) - 0.5) * 2 * 2300, y = ground(x, z); if (y < 4 || inland(x, z) > 520 || wood(x, z) < 0.15 || (Math.abs(x - 1500) < 130 && Math.abs(z + 200) < 190)) continue; left--;
+      const h = 8 + 7 * rnd(i + 0.71), w = h * (0.24 + 0.1 * rnd(i + 0.9)), c = mixc(rgb('#3E6340'), rgb('#6E8A4A'), rnd(i + 0.53)), tip = rnd(i + 0.2) > 0.5; post(W, x, z, y - 1, y + h * 0.3, 0.3, 0.25, rgb('#5B4A38'), 3); post(W, x, z, y + h * 0.22, y + h * (tip ? 1 : 0.62), tip ? w : w * 0.75, tip ? 0 : w, c, 6); if (!tip) post(W, x, z, y + h * 0.62, y + h * 0.95, w, 0.15 * w, c, 6, 1);
+    }
+    // a house: walls, a pitched roof, a door and windows; sx is its length along the ridge
+    const ROOF = [rgb('#A3523B'), rgb('#8A4A38'), rgb('#5C5F63'), rgb('#B0664A')], WALL = [rgb('#F1EADB'), rgb('#E6D9BE'), rgb('#EFE6E0'), rgb('#D9C7B2')];
+    const house = (x, z, a, sx, sz, h, k, y) => {
+      y = y == null ? Math.min(ground(x, z), ground(x + 5, z), ground(x - 5, z), ground(x, z + 5), ground(x, z - 5)) - 0.2 : y; const ca = Math.cos(a), sa = Math.sin(a), P = (u, v, w) => [x + u * ca - w * sa, y + v, z + u * sa + w * ca], wl = WALL[k % 4], rf = ROOF[(k * 3 + 1) % 4], top = h + sz * 0.42;
+      for (const s of [-1, 1]) { quad(H, P(-sx, 0, s * sz), P(sx, 0, s * sz), P(sx, h, s * sz), P(-sx, h, s * sz), wl); quad(H, P(s * sx, 0, -sz), P(s * sx, 0, sz), P(s * sx, h, sz), P(s * sx, h, -sz), wl); tri(H, P(s * sx, h, -sz), P(s * sx, h, sz), P(s * sx, top, 0), wl); quad(H, P(-sx - 0.4, h - 0.25, s * (sz + 0.5)), P(sx + 0.4, h - 0.25, s * (sz + 0.5)), P(sx + 0.4, top + 0.12, 0), P(-sx - 0.4, top + 0.12, 0), rf);
+        for (let f = 0; f * 2.8 + 2.2 < h; f++) for (let u = -sx + 1.4; u < sx - 0.6; u += 2.4) quad(H, P(u, f * 2.8 + 1, s * (sz + 0.03)), P(u + 1, f * 2.8 + 1, s * (sz + 0.03)), P(u + 1, f * 2.8 + 2.2, s * (sz + 0.03)), P(u, f * 2.8 + 2.2, s * (sz + 0.03)), DARK); }
+    };
+    for (let i = 0; i < 9; i++) house(HB.x1 + 34 + (i % 2) * 3, HB.z0 + 14 + i * 24, Math.PI / 2, 6 + 3 * rnd(i), 4.2, i % 3 ? 5.8 : 8.6, i, HB.quay);
+    for (let i = 0, n = 0; i < 400 && n < 46; i++) { const x = 1480 + rnd(i + 0.11) * 330, z = -560 + rnd(i + 0.77) * 640; if (x < 1525 && z > HB.z0 - 20 && z < HB.z1 + 20) continue; n++; house(x, z, Math.round(rnd(i) * 4) * 0.4, 4.5 + 2.5 * rnd(i + 0.4), 3.6 + rnd(i + 0.6), 3.4 + 2.8 * (i % 2), i); }
+    // the church, a landmark from the bay
+    { const x = 1590, z = -215, y = ground(x, z); house(x + 14, z, 0, 12, 5, 8, 0); box(H, x - 3, x + 3, y - 1, y + 17, z - 3, z + 3, WALL[0]); for (const [a, b] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) tri(H, [x + a * 3.3, y + 17, z + b * 3.3], [x + (a === b ? -a : a) * 3.3, y + 17, z + (a === b ? b : -b) * 3.3], [x, y + 30, z], ROOF[2]); }
+    // the lighthouse on the northern point: white, with one dark band
+    { const [x, z] = LIGHTHOUSE, y = ground(x, z) - 1; post(H, x, z, y, y + 2.4, 6, 6, STONE, 16, 1); for (const [a, b, c] of [[2, 12, WHITE], [12, 16, RED], [16, 25, WHITE]]) post(H, x, z, y + a, y + b, 3.4 - a * 0.05, 3.4 - b * 0.05, c, 16); post(H, x, z, y + 25, y + 25.6, 3.1, 3.1, DARK, 16, 1); post(H, x, z, y + 25.6, y + 28.4, 1.6, 1.6, rgb('#CFE0E4'), 12); post(H, x, z, y + 28.4, y + 30.2, 2, 0.1, DARK, 12); house(x + 17, z + 3, 0.3, 6, 3.6, 3.6, 0); }
+    // the harbour: quay, two moles of heavy stone with a light on each head (red to port, green to starboard when coming in), pontoons
+    box(H, HB.x1 - 0.8, HB.x1 + 6, -6, HB.quay + 0.12, HB.z0 - 4, HB.z1 + 4, CONC); box(H, HB.x1 - 0.95, HB.x1 - 0.6, HB.quay - 0.2, HB.quay + 0.3, HB.z0, HB.z1, DARK);
+    for (let z = HB.z0 + 12; z < HB.z1; z += 18) { post(H, HB.x1 + 1.2, z, HB.quay, HB.quay + 0.7, 0.25, 0.32, DARK, 8, 1); post(H, HB.x1 + 4.5, z + 7, HB.quay, HB.quay + 5.5, 0.09, 0.07, DARK, 6); box(H, HB.x1 + 4.0, HB.x1 + 4.9, HB.quay + 5.4, HB.quay + 5.6, z + 6.85, z + 7.15, DARK); }
+    const mole = (x0, z0, x1, z1) => { const d = norm([x1 - x0, 0, z1 - z0]), q = [-d[2], 0, d[0]], len = Math.hypot(x1 - x0, z1 - z0), P = (a, o, y) => [x0 + d[0] * a + q[0] * o, y, z0 + d[2] * a + q[2] * o]; quad(H, P(0, -2, 2.7), P(len, -2, 2.7), P(len, 2, 2.7), P(0, 2, 2.7), CONC);
+      for (const s of [-1, 1]) for (let a = 0, i = 0; a < len; a += 3.2, i++) for (let j = 0; j < 4; j++) { const k = rnd(i * 4.1 + j + x0 + z1 + s), o = 2 + j * 2.1, y = 2.6 - j * 1.75, c = mixc(STONE, rgb('#6F6E69'), k), e = 1.5 + k * 0.5, m = P(a + 1.6 + k, s * (o + 1), y - 1.1 + k * 0.5); box(H, m[0] - e, m[0] + e, m[1] - 2.2, m[1] + 0.9, m[2] - e, m[2] + e, c); } };
+    mole(HB.x1 + 8, HB.z1 + 4, HB.x0 - 2, HB.z1 + 4); mole(HB.x0, HB.z1 + 6, HB.x0, HB.gate[1] + 3); mole(HB.x1 + 8, HB.z0 - 4, HB.x0 - 2, HB.z0 - 4); mole(HB.x0, HB.z0 - 6, HB.x0, HB.gate[0] - 3);
+    for (const [z, c] of [[HB.gate[0] - 5, RED], [HB.gate[1] + 5, GREEN]]) { post(H, HB.x0, z, 2.2, 3.2, 1.6, 1.6, CONC, 12, 1); post(H, HB.x0, z, 3.2, 9, 0.9, 0.7, c, 12, 1); post(H, HB.x0, z, 9, 9.9, 0.45, 0.45, rgb('#DCE6E8'), 10, 1); post(H, HB.x0, z, 9.9, 10.4, 0.6, 0.05, c, 10); }
+    for (const [a, b, z] of PONTOONS) { for (let x = a; x < b; x += 6) box(H, x, Math.min(b, x + 5.9), -0.35, 0.5, z - 1.5, z + 1.5, PLANK); for (let x = a + 1; x < b; x += 19) post(H, x, z - 1.75, -5, 2.6, 0.2, 0.2, DARK, 8, 1); for (let x = a + 4; x < b; x += 7) box(H, x - 0.12, x + 0.12, 0.5, 1.4, z - 0.12, z + 0.12, WHITE); box(H, b - 1, b + 0.5, 0.4, HB.quay + 0.1, z - 0.8, z + 0.8, CONC); }
+    // the boats in their berths are the yacht again, smaller and in other colours
+    const M = boatMesh(true).plain, HULLS = [rgb('#F1EEE6'), rgb('#2F5D7C'), rgb('#7A2E2A'), rgb('#E3E0D6')], NAVY = rgb('#1C3A4F');
+    for (const m of MOORED) { const c = Math.cos(m.hdg), q = Math.sin(m.hdg); for (let i = 0; i < M.length; i += NF) { const t = (a, b) => [a * q + b * c, -a * c + b * q], o = t(M[i], M[i + 2]), n = t(M[i + 3], M[i + 5]), hull = M[i + 9] === 1; H.push(m.x + o[0] * m.k, M[i + 1] * m.k, m.z + o[1] * m.k, n[0], M[i + 4], n[1], ...(hull ? HULLS[m.c] : [M[i + 6], M[i + 7], M[i + 8]]), hull ? 1 : 0); } }
+    return { land: L, built: H, trees: W };
+  }
+  // Each buoy stands upright on the water; the topmark and the bands say what it is.
+  function buoyMesh(kind) {
+    const O = [], RED = rgb('#C6281E'), GREEN = rgb('#17995A'), BLACK = rgb('#22262A'), YELLOW = rgb('#E8B71C'), WHITE = rgb('#F5F2EA'), ball = (y, r, c) => { for (let i = 0; i < 4; i++) { const a = i / 4 * Math.PI, b = (i + 1) / 4 * Math.PI; post(O, 0, 0, y - r * Math.cos(a), y - r * Math.cos(b), Math.max(0.001, r * Math.sin(a)), Math.max(0.001, r * Math.sin(b)), c, 10); } };
+    if (kind === 'port') { post(O, 0, 0, -0.8, 1.5, 1, 1, RED, 16, 1); post(O, 0, 0, 1.5, 3.3, 0.16, 0.12, RED, 6); post(O, 0, 0, 3.3, 4.1, 0.38, 0.38, RED, 12, 1); } // a can, with a can on top
+    if (kind === 'stbd') { post(O, 0, 0, -0.8, 0.4, 1, 1, GREEN, 16); post(O, 0, 0, 0.4, 2.6, 1, 0.1, GREEN, 16, 1); post(O, 0, 0, 2.6, 3.3, 0.1, 0.1, GREEN, 6); post(O, 0, 0, 3.3, 4.2, 0.45, 0.01, GREEN, 12); } // a cone, with a cone on top
+    if (kind === 'safe') { for (let i = 0; i < 12; i++) { const a = i / 12 * TAU, b = (i + 1) / 12 * TAU, c = i % 4 < 2 ? RED : WHITE, P = (q, y, r) => [r * Math.cos(q), y, r * Math.sin(q)]; quad(O, P(a, -0.8, 1), P(b, -0.8, 1), P(b, 0.9, 1), P(a, 0.9, 1), c); quad(O, P(a, 0.9, 1), P(b, 0.9, 1), P(b, 3.4, 0.3), P(a, 3.4, 0.3), c); } ball(3.95, 0.45, RED); } // red and white upright stripes, one red ball
+    if (kind === 'danger') { post(O, 0, 0, -0.8, 1.0, 1, 0.75, BLACK, 16); post(O, 0, 0, 1.0, 2.1, 0.75, 0.5, RED, 16); post(O, 0, 0, 2.1, 3.2, 0.5, 0.25, BLACK, 16, 1); ball(3.6, 0.36, BLACK); ball(4.5, 0.36, BLACK); } // black with a red band, two black balls
+    if (kind === 'special') { post(O, 0, 0, -0.8, 0.4, 1, 1, YELLOW, 16); post(O, 0, 0, 0.4, 2.8, 1, 0.18, YELLOW, 16, 1); rod(O, [-0.45, 3.0, 0], [0.45, 3.9, 0], 0.09, YELLOW); rod(O, [0.45, 3.0, 0], [-0.45, 3.9, 0], 0.09, YELLOW); } // yellow, with a cross
+    return O;
+  }
+  // ---------------- the wake: foam behind the boat, and the two waves that spread about 19° to each side from the bow
+  function wakeMesh(V, trail, O) {
+    const P = [[V.p[0], V.p[2]], ...trail.slice().reverse().map((q) => [q[0], q[1], q[2]])], sh = Math.sin(V.hdg), ch = Math.cos(V.hdg), sp = clamp(V.u / 3.6, 0, 1.2) ** 1.5; let n = 0; if (sp < 0.02 && !trail.length) return 0;
+    const D = [0]; for (let i = 1; i < P.length; i++) D.push(D[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1])); const len = D[D.length - 1];
+    const R = []; let j = 0; for (let s = 0; s <= 96; s += s < 16 ? 1.5 : 3) { // s: metres behind the bow
+      const a = s - 7.2; if (a > len) break; let x, z, dx = sh, dz = -ch, st = sp; if (a <= 0) { x = V.p[0] - sh * a; z = V.p[2] + ch * a; } else { while (j + 2 < D.length && D[j + 1] < a) j++; const k = (a - D[j]) / Math.max(0.01, D[j + 1] - D[j]), l = Math.max(0.01, D[j + 1] - D[j]); x = P[j][0] + (P[j + 1][0] - P[j][0]) * k; z = P[j][1] + (P[j + 1][1] - P[j][1]) * k; dx = (P[j][0] - P[j + 1][0]) / l; dz = (P[j][1] - P[j + 1][1]) / l; st = P[j + 1][2]; }
+      R.push({ x, z, dx, dz, s, st });
+    }
+    const pt = (q, off, al, u) => { const x = q.x - q.dz * off, z = q.z + q.dx * off, rx = x - V.p[0], rz = z - V.p[2]; O[n++] = rx; O[n++] = height(V.sea, x, z, V.t, Math.hypot(rx, rz)) - V.p[1] + 0.035; O[n++] = rz; O[n++] = al; O[n++] = u; O[n++] = q.s; };
+    const strip = (off, wid, al) => { for (let i = 0; i + 1 < R.length; i++) { const a = R[i], b = R[i + 1], A = al(a), E = al(b); if (A < 0.01 && E < 0.01) continue; const oa = off(a), ob = off(b), wa = wid(a), wb = wid(b); for (const [q, o, l, u] of [[a, oa - wa, A, -1], [b, ob - wb, E, -1], [b, ob + wb, E, 1], [a, oa - wa, A, -1], [b, ob + wb, E, 1], [a, oa + wa, A, 1]]) pt(q, o, l, u); } };
+    for (const sd of [-1, 1]) strip((q) => sd * (q.s < 13 ? Math.max(halfB(7.2 - q.s) * 1.0, 0.1) + q.s * 0.1 : 2.2 + 1.3 + (q.s - 13) * 0.33), (q) => 0.35 + q.s * 0.018, (q) => q.st * Math.exp(-q.s / 34) * 0.9);
+    strip(() => 0, (q) => 1.0 + 0.9 * (1 - Math.exp(-Math.max(0, q.s - 14) / 6)) + Math.max(0, q.s - 14) * 0.03, (q) => (q.s < 14 ? 0 : q.st * 0.85 * Math.min(1, (q.s - 13) / 5) * Math.exp(-(q.s - 14) / 30)));
+    return n / 6;
+  }
   // The sea's grid: rings around the boat, fine near her and ever wider towards the horizon.
   function grid(seg) {
     const R = [0]; let r = 0.4; while (r < 13000) { R.push(r); r *= r < 220 ? 1 + 10.2 / seg : 1 + 30 / seg; }
@@ -304,27 +455,38 @@ const SAIL = ((t) => {
   const SKY = 'const vec3 sun=vec3(' + num(SUN) + ');vec3 sky(vec3 d){float u=max(d.y,0.);vec3 c=mix(vec3(.80,.87,.90),vec3(.27,.49,.72),pow(u,.5));float s=max(dot(d,sun),0.);return c+vec3(1.,.9,.7)*(.10*pow(s,8.)+.16*pow(s,64.));}'
     + 'float dith(){return (fract(52.9829*fract(dot(gl_FragCoord.xy,vec2(.06711,.00584))))-.5)/255.;}';
   const BVS = 'attribute vec3 p,n,c;attribute float k;uniform mat4 VP,Mo;varying vec3 vn,vc,vw;varying vec2 vk;void main(){vec4 w=Mo*vec4(p,1.);vw=w.xyz;vn=mat3(Mo[0].xyz,Mo[1].xyz,Mo[2].xyz)*n;vc=c;vk=vec2(k,p.y);gl_Position=VP*w;}';
-  const BFS = SKY + 'uniform vec3 eye;uniform vec4 flat_;varying vec3 vn,vc,vw;varying vec2 vk;void main(){if(flat_.a>0.){gl_FragColor=vec4(flat_.rgb,1.);return;}vec3 v=normalize(eye-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;'
+  // uw: the colour of the water when the eye is below the surface (its fourth number then says so)
+  const FAR = 'uniform vec4 uw;vec3 deep(vec3 d){return uw.rgb*(.95+.55*d.y);}vec3 far(vec3 o,vec3 v,float D){if(uw.a>0.)return mix(deep(-v),o*vec3(1.0,1.4,1.45)+vec3(.02,.07,.08),exp(-D/26.));return mix(o,sky(normalize(vec3(-v.x,0.,-v.z))),1.-exp(-D*D/(5200.*5200.)));}';
+  const BFS = SKY + FAR + 'uniform vec3 eye;uniform vec4 flat_;varying vec3 vn,vc,vw;varying vec2 vk;void main(){if(flat_.a>0.){gl_FragColor=vec4(flat_.rgb,1.);return;}vec3 v=normalize(eye-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;'
     + 'float hu=step(.5,vk.x)*step(vk.x,1.5),cl=step(1.5,vk.x);vec3 c=vc;if(hu>.5)c=vk.y<.06?vec3(.48,.18,.12):vk.y<.17?vec3(.95,.94,.91):vc;'
-    + 'vec3 l=vec3(.52,.58,.64)*(.8+.2*n.y)+vec3(.74,.69,.60)*max(dot(n,sun),0.);if(cl>.5){l+=vec3(.46,.42,.34)*max(-dot(n,sun),0.);c*=1.-.10*smoothstep(.03,.0,abs(fract((vk.x-2.)*7.)-.5));}float f=pow(1.-max(dot(n,v),0.),4.);vec3 o=c*l;o=mix(o,sky(reflect(-v,n)),hu*f*.35);o+=hu*vec3(.35)*pow(max(dot(reflect(-sun,n),v),0.),40.);gl_FragColor=vec4(o+dith(),1.);}';
+    + 'vec3 l=vec3(.52,.58,.64)*(.8+.2*n.y)+vec3(.74,.69,.60)*max(dot(n,sun),0.);if(cl>.5){l+=vec3(.46,.42,.34)*max(-dot(n,sun),0.);c*=1.-.10*smoothstep(.03,.0,abs(fract((vk.x-2.)*7.)-.5));}float f=pow(1.-max(dot(n,v),0.),4.);vec3 o=c*l;o=mix(o,sky(reflect(-v,n)),hu*f*.35);o+=hu*vec3(.35)*pow(max(dot(reflect(-sun,n),v),0.),40.);gl_FragColor=vec4(far(o,v,length(eye-vw))+dith(),1.);}';
+  const NOISE = 'float hs(PR vec2 c){PR vec3 q=fract(vec3(c.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}float ns(PR vec2 x,float m){PR vec2 i=floor(x),f=x-i;f=f*f*(3.-2.*f);PR vec2 a=mod(i,m),b=mod(i+1.,m);return mix(mix(hs(a),hs(vec2(b.x,a.y)),f.x),mix(hs(vec2(a.x,b.y)),hs(b),f.x),f.y);}';
   // The same waves as height() above: W holds each wave's direction and size, height, and phase at the boat; L its length.
-  const WVS = 'attribute vec2 a;uniform mat4 VP;uniform PR vec4 W[' + NW + '];uniform PR float L[' + NW + '];uniform float lift;varying PR vec3 vw;void main(){float r=length(a),h=0.;'
-    + 'for(int i=0;i<' + NV + ';i++)h+=W[i].z*(1.-smoothstep(L[i]*5.,L[i]*10.,r))*sin(dot(W[i].xy,a)+W[i].w);vw=vec3(a.x,h-lift,a.y);gl_Position=VP*vec4(vw,1.);}';
-  const WFS = SKY + 'uniform PR vec4 W[' + NW + '];uniform PR float L[' + NW + '];uniform vec3 eye;uniform vec4 flat_;uniform float amp,lift;uniform PR vec2 org;uniform PR vec4 GU[3];varying PR vec3 vw;'
+  const WVS = 'attribute vec2 a;uniform mat4 VP;uniform PR vec4 W[' + NW + '];uniform PR float L[' + NW + '];uniform float lift;uniform PR vec4 HB;varying PR vec3 vw;varying float vl;void main(){float r=length(a),h=0.;'
+    + 'for(int i=0;i<' + NV + ';i++)h+=W[i].z*(1.-smoothstep(L[i]*5.,L[i]*10.,r))*sin(dot(W[i].xy,a)+W[i].w);PR vec2 hq=abs(a-HB.xy)-HB.zw;vl=HB.z>0.?.12+.88*smoothstep(-12.,25.,max(hq.x,hq.y)):1.;h*=vl;vw=vec3(a.x,h-lift,a.y);gl_Position=VP*vec4(vw,1.);}';
+  const WFS = SKY + FAR + 'uniform PR vec4 W[' + NW + '];uniform PR float L[' + NW + '];uniform vec3 eye;uniform vec4 flat_;uniform float amp,lift;uniform PR vec2 org;uniform PR vec4 GU[3];uniform PR vec3 pos;uniform sampler2D dm;varying PR vec3 vw;varying float vl;'
     // patchy noise that repeats every 64 m, fixed to the water: org is the boat's place within those 64 m
-    + 'float hs(PR vec2 c){PR vec3 q=fract(vec3(c.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}float ns(PR vec2 x,float m){PR vec2 i=floor(x),f=x-i;f=f*f*(3.-2.*f);PR vec2 a=mod(i,m),b=mod(i+1.,m);return mix(mix(hs(a),hs(vec2(b.x,a.y)),f.x),mix(hs(vec2(a.x,b.y)),hs(b),f.x),f.y);}'
+    + NOISE
     + 'void main(){if(flat_.a>0.){gl_FragColor=vec4(flat_.rgb,1.);return;}'
     + 'PR vec3 e=eye-vw;PR float d=length(e);vec3 v=e/d;vec2 s=vec2(0.);float lost=0.;'
     + 'for(int i=0;i<' + NW + ';i++){PR float q=dot(W[i].xy,vw.xz)+W[i].w;float f=1.-smoothstep(L[i]*18.,L[i]*75.,d),g=W[i].z*length(W[i].xy);s+=W[i].xy*W[i].z*cos(q)*f;lost+=g*g*(1.-f);}'
     // far away the single waves are too small to see: what is left of them is a rougher, duller mirror
-    + 'vec3 n=normalize(vec3(-s.x,1.,-s.y));float nv=max(dot(n,v),.02),ro=sqrt(lost);float F=.02+.98*pow(1.-nv,5.)/(1.+9.*ro);'
+    + 's*=vl;lost*=vl*vl;vec3 n=normalize(vec3(-s.x,1.,-s.y));'
+    + 'if(uw.a>0.){float q=abs(dot(n,v));vec3 c=mix(deep(-v)*1.15,vec3(.62,.88,.90),smoothstep(.50,.86,q));c+=vec3(.5,.5,.4)*pow(max(dot(-v,sun),0.),24.);gl_FragColor=vec4(far(c,v,d)+dith(),1.);return;}'
+    + 'float nv=max(dot(n,v),.02),ro=sqrt(lost);float F=.02+.98*pow(1.-nv,5.)/(1.+9.*ro);'
     + 'vec3 r=reflect(-v,n);r.y=abs(r.y)+ro*.5;r=normalize(r);float h=vw.y+lift;'
     + 'vec3 body=mix(vec3(.03,.16,.21),vec3(.09,.38,.39),clamp(.4+h*1.2+(s.x*sun.x+s.y*sun.z)*-.9,0.,1.)*(.45+.55*nv));'
+    // over the shallows the ground shines through; pos.z says whether there is a bay at all
+    + 'PR vec2 wp=vw.xz+pos.xy;float dep=pos.z>0.?16.*texture2D(dm,wp/(2.*pos.z)+.5).r:16.;body=mix(body,vec3(.17,.50,.47),.8*(1.-smoothstep(1.,7.5,dep)));body=mix(body,vec3(.60,.62,.46),.75*(1.-smoothstep(.1,1.6,dep)));'
     + 'PR float gs=0.;for(int i=0;i<3;i++)gs+=sin(dot(GU[i].xy,vw.xz)+GU[i].z);float gu=GU[0].w*smoothstep(.6,2.2,gs)*smoothstep(8.,40.,d);vec3 c=mix(body,sky(r),F*(1.-.45*gu))*(1.-.22*gu);float w=220./(1.+60.*ro);c+=vec3(1.,.93,.78)*pow(max(dot(r,sun),0.),w)*(.9/(1.+40.*ro));'
     + 'float cr=smoothstep(.62,1.,h/(.2*amp+.02))*smoothstep(1.3,2.,amp)*(1.-smoothstep(40.,160.,d));if(cr>0.){PR vec2 o=vw.xz+org;float nz=.45*ns(o,64.)+.33*ns(o*3.,192.)+.22*ns(o*8.,512.);c=mix(c,vec3(.88,.92,.92),smoothstep(.95-cr*.6,1.15-cr*.6,nz+.15)*.8);}'
+    + 'if(dep<.9&&pos.z>0.){PR vec2 o=vw.xz+org;c=mix(c,vec3(.93,.95,.94),smoothstep(.45,.7,ns(o*1.5,96.)*.6+.5*(1.-dep/.9)+h*.5)*.75*(1.-smoothstep(300.,900.,d)));}'
     + 'vec3 hz=sky(normalize(vec3(-v.x,.0,-v.z)));c=mix(c,hz,1.-exp(-d*d/(5200.*5200.)));gl_FragColor=vec4(c+dith(),1.);}';
+  // the wake: a strip that fades to both edges, broken up by noise that stays with the water
+  const KVS = 'attribute vec3 p;attribute vec3 k;uniform mat4 VP;varying PR vec3 vw;varying vec3 vk;void main(){vw=p;vk=k;gl_Position=VP*vec4(p,1.);}';
+  const KFS = 'uniform PR vec2 org;varying PR vec3 vw;varying vec3 vk;' + NOISE + 'void main(){PR vec2 o=vw.xz+org;float e=1.-vk.y*vk.y,n=.55*ns(o*1.,64.)+.45*ns(o*4.,256.);gl_FragColor=vec4(.93,.96,.96,clamp(vk.x*e*smoothstep(.45-vk.x*.5,1.15-vk.x*.35,n+.2),0.,.9));}';
   const SVS = 'attribute vec2 a;uniform vec3 R,U,F;varying vec3 d;void main(){gl_Position=vec4(a,1.,1.);d=F+a.x*R+a.y*U;}';
-  const SFS = SKY + 'varying vec3 d;void main(){vec3 v=normalize(d);vec3 c=sky(v);c+=vec3(1.,.95,.85)*smoothstep(.9996,.9999,dot(v,sun));gl_FragColor=vec4(c+dith(),1.);}';
+  const SFS = SKY + FAR + 'varying vec3 d;void main(){vec3 v=normalize(d);if(uw.a>0.){gl_FragColor=vec4(deep(v)+dith(),1.);return;}vec3 c=sky(v);c+=vec3(1.,.95,.85)*smoothstep(.9996,.9999,dot(v,sun));gl_FragColor=vec4(c+dith(),1.);}';
 
   const persp = (fov, asp, n, f) => { const k = 1 / Math.tan(fov / 2); return [k / asp, 0, 0, 0, 0, k, 0, 0, 0, 0, (f + n) / (n - f), -1, 0, 0, 2 * f * n / (n - f), 0]; };
   const look = (e, c, u) => { const z = norm(sub(e, c)), x = norm(cross(u, z)), y = cross(z, x); return [x[0], y[0], z[0], 0, x[1], y[1], z[1], 0, x[2], y[2], z[2], 0, -dot(x, e), -dot(y, e), -dot(z, e), 1]; };
@@ -356,20 +518,25 @@ const SAIL = ((t) => {
   const STILL = !!(has && matchMedia('(prefers-reduced-motion: reduce)').matches), COARSE = !!(has && matchMedia('(pointer: coarse)').matches);
   // ?sailwebgl1 in the address forces the older WebGL 1, and ?saildebug shows the frame time (both for testing)
   const QS = typeof location !== 'undefined' && typeof location.search === 'string' ? location.search : '';
-  const G0 = { host: null, box: null, cv: null, R: null, S: null, C: CREW(), keys: {}, pulse: 0, gone: 0, msg: '', msgT: 0, drag: null, cam: 0, eye: null, want: null, run: false, paused: false, t0: 0, off: false, A: { lvl: COARSE ? 1 : 2, low: 1, ft: 0 }, n: 0, cpu: 0 };
+  const G0 = { host: null, box: null, cv: null, R: null, S: null, C: CREW(), keys: {}, trail: [], pulse: 0, gone: 0, msg: '', msgT: 0, drag: null, cam: 0, eye: null, want: null, run: false, paused: false, t0: 0, off: false, A: { lvl: COARSE ? 1 : 2, low: 1, ft: 0 }, n: 0, cpu: 0 };
   const WINDS = { light: [7, 0.1, 'calm'], moderate: [12, 0.12, 'moderate'], strong: [20, 0.15, 'fresh'] }; // knots, gusts, sea
-  const VIEWS = ['behind', 'wheel', 'above'];
+  const VIEWS = ['behind', 'wheel', 'above', 'under'];
   function setup(cv) {
     const opt = { alpha: false, antialias: true, powerPreference: 'high-performance' };
     let gl = !/sailwebgl1/.test(QS) && cv.getContext('webgl2', opt); const two = !!gl; if (!gl) gl = cv.getContext('webgl', opt); if (!gl) return null;
     const hp = gl.getShaderPrecisionFormat(gl.FRAGMENT_SHADER, gl.HIGH_FLOAT), P = hp && hp.precision > 0 ? 'highp' : 'mediump';
     const sh = (ty, src) => { const s = gl.createShader(ty); gl.shaderSource(s, '#define PR ' + P + '\nprecision ' + (ty === gl.VERTEX_SHADER ? 'highp' : P) + ' float;\n' + src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS) && !gl.isContextLost()) console.warn('Set sail! shader:', gl.getShaderInfoLog(s)); return s; };
     const prog = (vs, fs, at, un) => { const p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, fs)); at.forEach((a, i) => gl.bindAttribLocation(p, i, a)); gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) return null; const u = {}; for (const k of un) u[k] = gl.getUniformLocation(p, k); return { p, u, n: at.length }; };
-    const boat = prog(BVS, BFS, ['p', 'n', 'c', 'k'], ['VP', 'Mo', 'eye', 'flat_']), sea = prog(WVS, WFS, ['a'], ['VP', 'W', 'L', 'eye', 'flat_', 'amp', 'lift', 'org', 'GU']), sky = prog(SVS, SFS, ['a'], ['R', 'U', 'F']);
-    if (!boat || !sea || !sky) return null;
+    const boat = prog(BVS, BFS, ['p', 'n', 'c', 'k'], ['VP', 'Mo', 'eye', 'flat_', 'uw']), sea = prog(WVS, WFS, ['a'], ['VP', 'W', 'L', 'eye', 'flat_', 'amp', 'lift', 'org', 'GU', 'uw', 'HB', 'pos', 'dm']), sky = prog(SVS, SFS, ['a'], ['R', 'U', 'F', 'uw']), wake = prog(KVS, KFS, ['p', 'k'], ['VP', 'org']);
+    if (!boat || !sea || !sky || !wake) return null;
     const mk = (a) => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(a), gl.STATIC_DRAW); return { b, n: a.length / NF }; };
     const m = boatMesh(), mv = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, mv); gl.bufferData(gl.ARRAY_BUFFER, MOVE * 4, gl.DYNAMIC_DRAW);
-    return { gl, two, boat, sea, sky, out: mk(m.out), inside: mk(m.inside), lid: mk(m.lid), move: { b: mv, n: 0, a: new Float32Array(MOVE) }, full: mk([-1, -1, 3, -1, -1, 3]), grids: {}, on: 0 };
+    const w = worldMesh(), buoys = {}; for (const { kind } of BUOYS) if (!buoys[kind]) buoys[kind] = mk(buoyMesh(kind));
+    // the depths as a small picture, for the colour of the water: 0 to 16 m in each point
+    const DN = 320, px = new Uint8Array(DN * DN); for (let j = 0; j < DN; j++) for (let i = 0; i < DN; i++) px[j * DN + i] = Math.round(clamp(-ground(((i + 0.5) / DN - 0.5) * 2 * SPAN, ((j + 0.5) / DN - 0.5) * 2 * SPAN) / 16, 0, 1) * 255);
+    const dm = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, dm); gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1); gl.texImage2D(gl.TEXTURE_2D, 0, gl.LUMINANCE, DN, DN, 0, gl.LUMINANCE, gl.UNSIGNED_BYTE, px); for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
+    const kb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, kb); gl.bufferData(gl.ARRAY_BUFFER, WAKE * 4, gl.DYNAMIC_DRAW);
+    return { gl, two, boat, sea, sky, wake, land: mk(w.land), built: mk(w.built), trees: mk(w.trees), buoys, dm, foam: { b: kb, a: new Float32Array(WAKE) }, out: mk(m.out), inside: mk(m.inside), lid: mk(m.lid), move: { b: mv, n: 0, a: new Float32Array(MOVE) }, full: mk([-1, -1, 3, -1, -1, 3]), grids: {}, on: 0 };
   }
   function gridOf(R, seg) {
     if (R.grids[seg]) return R.grids[seg]; const { gl } = R, g = grid(seg), v = gl.createBuffer(), i = gl.createBuffer();
@@ -380,40 +547,53 @@ const SAIL = ((t) => {
 
   // The eye, what it looks at and what is up, all relative to the boat.
   function camera(V, A, dt) {
+    if (G0.look) return { eye: sub(G0.look[0], V.p), at: sub(G0.look[1], V.p), up: [0, 1, 0], fov: 0.95, under: G0.look[0][1] < -0.5 }; // for tests: a fixed eye in the world
     const fh = [Math.sin(V.hdg), 0, -Math.cos(V.hdg)];
     if (G0.cam === 1) { G0.eye = null; const eye = place(A, [-6.0, 2.05, 0]); return { eye, at: STILL ? add(eye, add(mul(fh, 10), [0, -1.1, 0])) : add(eye, place(A, [10, -1.1, 0])), up: STILL ? [0, 1, 0] : A.u, fov: 1.15 }; }
+    if (G0.cam === 3) { // below the surface beside the boat, level, deep enough to stay under in the troughs but off the ground
+      G0.eye = null; const sd = [Math.cos(V.hdg), 0, Math.sin(V.hdg)], e = add(V.p, add(mul(fh, -6.5), mul(sd, 8.5))), y = Math.min(-2.6, -1.2 - V.sea.amp * 0.4), g = V.land ? ground(e[0], e[2]) + 0.7 : -99; e[1] = Math.min(Math.max(y, g), -0.9);
+      return { eye: sub(e, V.p), at: [0, -1.25 - V.p[1], 0], up: [0, 1, 0], fov: 0.95, under: true };
+    }
     const high = G0.cam === 2, want = add(V.p, add(mul(fh, high ? -15 : -27), [0, high ? 33 : 7.5, 0])); want[1] -= V.p[1]; // the eye does not bob with the boat
     // It trails the point it wants by the exact solution for a point that moves evenly during the frame, so the distance to
     // the boat is the same at any frame rate, also when frames take unequal time.
     const k = STILL ? 1.6 : 3, w0 = G0.want && G0.wcam === G0.cam ? G0.want : want; G0.want = want; G0.wcam = G0.cam;
     if (!G0.eye) G0.eye = want; else if (dt > 0) { const lag = mul(sub(want, w0), 1 / (dt * k)); G0.eye = add(sub(want, lag), mul(add(sub(G0.eye, w0), lag), Math.exp(-dt * k))); }
-    const e = G0.eye.slice(); e[1] = Math.max(e[1], height(V.sea, e[0], e[2], V.t) + 0.8);
+    const e = G0.eye.slice(); e[1] = Math.max(e[1], height(V.sea, e[0], e[2], V.t) + 0.8, V.land ? ground(e[0], e[2]) + 2 : -99);
     return { eye: sub(e, V.p), at: add(mul(fh, high ? 1 : 3.5), [0, (high ? 1 : 6.6) - V.p[1], 0]), up: [0, 1, 0], fov: 0.95 };
   }
   // mode: for tests only. 'mark' paints the sea magenta and the inside of the cockpit cyan; 'nolid' does so without the lid; 'nosea' leaves the sea out
   function paint(R, V, cam, w, h, seg, mode) {
-    const { gl } = R, A = axes(V), VP = mm(persp(Math.max(cam.fov, w < h ? 1.15 : 0), w / h, 0.25, 16000), look(cam.eye, cam.at, cam.up));
+    const { gl } = R, A = axes(V), VP = mm(persp(Math.max(cam.fov, w < h ? 1.15 : 0), w / h, G0.cam === 1 ? 0.25 : 0.5, 16000), look(cam.eye, cam.at, cam.up)), uw = cam.under ? [0.06, 0.38, 0.42, 1] : [0, 0, 0, 0], id = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0];
     gl.viewport(0, 0, w, h); gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL); gl.depthMask(true); gl.colorMask(true, true, true, true); gl.clearColor(0.8, 0.87, 0.9, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-    use(R, R.boat); const b = R.boat.u; gl.uniformMatrix4fv(b.VP, false, VP); gl.uniformMatrix4fv(b.Mo, false, [...A.f, 0, ...A.u, 0, ...A.s, 0, 0, 0, 0, 1]); gl.uniform3fv(b.eye, cam.eye);
+    use(R, R.boat); const b = R.boat.u; gl.uniformMatrix4fv(b.VP, false, VP); gl.uniformMatrix4fv(b.Mo, false, [...A.f, 0, ...A.u, 0, ...A.s, 0, 0, 0, 0, 1]); gl.uniform3fv(b.eye, cam.eye); gl.uniform4fv(b.uw, uw);
     const part = (m, fl) => { gl.uniform4fv(b.flat_, fl || [0, 0, 0, 0]); gl.bindBuffer(gl.ARRAY_BUFFER, m.b); [[0, 3, 0], [1, 3, 12], [2, 3, 24], [3, 1, 36]].forEach(([i, n, o]) => gl.vertexAttribPointer(i, n, gl.FLOAT, false, NF * 4, o)); gl.drawArrays(gl.TRIANGLES, 0, m.n); };
-    if (V.boom != null) { R.move.n = moving(V, R.move.a); gl.bindBuffer(gl.ARRAY_BUFFER, R.move.b); gl.bufferSubData(gl.ARRAY_BUFFER, 0, R.move.a.subarray(0, R.move.n * NF)); part(R.move); }
+    if (V.boom != null) { R.move.n = moving(V, R.move.a, cam.under); gl.bindBuffer(gl.ARRAY_BUFFER, R.move.b); gl.bufferSubData(gl.ARRAY_BUFFER, 0, R.move.a.subarray(0, R.move.n * NF)); part(R.move); }
     part(R.out); part(R.inside, mode && [0, 1, 1, 1]);
     if (mode !== 'nolid') { gl.colorMask(false, false, false, false); part(R.lid); gl.colorMask(true, true, true, true); }
+    if (V.land && !mode) { // the land stands still in the world, so it moves the other way past the boat
+      gl.uniformMatrix4fv(b.Mo, false, [...id, -V.p[0], -V.p[1], -V.p[2], 1]); part(R.land); part(R.built); if (!cam.under) part(R.trees);
+      for (const q of BUOYS) { const dx = q.x - V.p[0], dz = q.z - V.p[2], d = Math.hypot(dx, dz); if (d > 2600) continue; const h = height(V.sea, q.x, q.z, V.t, d), tx = (height(V.sea, q.x + 1, q.z, V.t, d) - h) * 0.7, tz = (height(V.sea, q.x, q.z + 1, V.t, d) - h) * 0.7, U = norm([-tx, 1, -tz]), F = norm(cross(U, [0, 0, 1])), N = cross(F, U); gl.uniformMatrix4fv(b.Mo, false, [...F, 0, ...U, 0, ...N, 0, dx, h - V.p[1], dz, 1]); part(R.buoys[q.kind]); }
+    }
     if (mode !== 'nosea') {
       use(R, R.sea); const s = R.sea.u, g = gridOf(R, seg); gl.uniformMatrix4fv(s.VP, false, VP); gl.uniform3fv(s.eye, cam.eye); gl.uniform4fv(s.flat_, mode ? [1, 0, 1, 1] : [0, 0, 0, 0]);
-      gl.uniform4fv(s.W, V.sea.W.flatMap((o) => [o.kx, o.kz, o.a * V.sea.amp, phase(o, V.p[0], V.p[2], V.t)])); gl.uniform1fv(s.L, V.sea.W.map((o) => o.L)); gl.uniform1f(s.amp, V.sea.amp); gl.uniform1f(s.lift, V.p[1]); gl.uniform4fv(s.GU, V.wind ? gustWaves(V.wind, V.p, V.t) : new Array(12).fill(0)); gl.uniform2f(s.org, V.p[0] - 64 * Math.floor(V.p[0] / 64), V.p[2] - 64 * Math.floor(V.p[2] / 64));
+      gl.uniform4fv(s.W, V.sea.W.flatMap((o) => [o.kx, o.kz, o.a * V.sea.amp, phase(o, V.p[0], V.p[2], V.t)])); gl.uniform1fv(s.L, V.sea.W.map((o) => o.L)); gl.uniform1f(s.amp, V.sea.amp); gl.uniform1f(s.lift, V.p[1]); gl.uniform4fv(s.uw, uw); gl.uniform4fv(s.HB, V.sea.lee ? [(HB.x0 + HB.x1) / 2 - V.p[0], (HB.z0 + HB.z1) / 2 - V.p[2], (HB.x1 - HB.x0) / 2, (HB.z1 - HB.z0) / 2] : [0, 0, 0, 0]); gl.uniform3f(s.pos, V.p[0], V.p[2], V.land ? SPAN : 0); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, R.dm); gl.uniform1i(s.dm, 0); gl.uniform4fv(s.GU, V.wind ? gustWaves(V.wind, V.p, V.t) : new Array(12).fill(0)); gl.uniform2f(s.org, V.p[0] - 64 * Math.floor(V.p[0] / 64), V.p[2] - 64 * Math.floor(V.p[2] / 64));
       gl.bindBuffer(gl.ARRAY_BUFFER, g.v); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, g.i); gl.drawElements(gl.TRIANGLES, g.n, gl.UNSIGNED_SHORT, 0);
+    }
+    const kn = mode || cam.under || !V.trail ? 0 : wakeMesh(V, V.trail, R.foam.a); if (kn) {
+      use(R, R.wake); gl.uniformMatrix4fv(R.wake.u.VP, false, VP); gl.uniform2f(R.wake.u.org, V.p[0] - 64 * Math.floor(V.p[0] / 64), V.p[2] - 64 * Math.floor(V.p[2] / 64)); gl.bindBuffer(gl.ARRAY_BUFFER, R.foam.b); gl.bufferSubData(gl.ARRAY_BUFFER, 0, R.foam.a.subarray(0, kn * 6)); gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 24, 0); gl.vertexAttribPointer(1, 3, gl.FLOAT, false, 24, 12);
+      gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false); gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(-1, -4); gl.drawArrays(gl.TRIANGLES, 0, kn); gl.disable(gl.POLYGON_OFFSET_FILL); gl.disable(gl.BLEND);
     }
     // the sky last, only where nothing else stands
     gl.depthMask(false); use(R, R.sky); const F = norm(sub(cam.at, cam.eye)), X = norm(cross(F, cam.up)), Y = cross(X, F), ty = 1 / VP_y(cam, w, h), tx = ty * w / h;
-    gl.uniform3fv(R.sky.u.R, mul(X, tx)); gl.uniform3fv(R.sky.u.U, mul(Y, ty)); gl.uniform3fv(R.sky.u.F, F); gl.bindBuffer(gl.ARRAY_BUFFER, R.full.b); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.drawArrays(gl.TRIANGLES, 0, 3); gl.depthMask(true);
+    gl.uniform3fv(R.sky.u.R, mul(X, tx)); gl.uniform3fv(R.sky.u.U, mul(Y, ty)); gl.uniform3fv(R.sky.u.F, F); gl.uniform4fv(R.sky.u.uw, uw); gl.bindBuffer(gl.ARRAY_BUFFER, R.full.b); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.drawArrays(gl.TRIANGLES, 0, 3); gl.depthMask(true);
   }
   const VP_y = (cam, w, h) => 1 / Math.tan(Math.max(cam.fov, w < h ? 1.15 : 0) / 2);
   function size() {
     const cv = G0.cv, q = LEVELS[G0.A.lvl], r = Math.min((typeof devicePixelRatio !== 'undefined' && devicePixelRatio) || 1, q.res) * G0.A.low, w = Math.max(1, Math.round(cv.clientWidth * r)), h = Math.max(1, Math.round(cv.clientHeight * r));
     if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } return [w, h, q.seg];
   }
-  function draw(dt) { const R = G0.R; if (!R || R.gl.isContextLost()) return; const V = between(G0.S), [w, h, seg] = size(); paint(R, V, camera(V, axes(V), dt), w, h, seg); }
+  function draw(dt) { const R = G0.R; if (!R || R.gl.isContextLost()) return; const V = between(G0.S), [w, h, seg] = size(), T = G0.trail, e = T[T.length - 1]; if (!e || Math.hypot(V.p[0] - e[0], V.p[2] - e[1]) > 2) { if (e && Math.hypot(V.p[0] - e[0], V.p[2] - e[1]) > 60) T.length = 0; T.push([V.p[0], V.p[2], clamp(V.u / 3.6, 0, 1.2) ** 1.5]); if (T.length > 52) T.shift(); } V.trail = T; paint(R, V, camera(V, axes(V), dt), w, h, seg); }
 
   function controls(dt) {
     const K = G0.keys, C = G0.C, want = G0.drag ? G0.drag.v : (K.right ? 1 : 0) - (K.left ? 1 : 0), k = want ? 1.6 : 2.6;
@@ -428,12 +608,14 @@ const SAIL = ((t) => {
     motor: t('Under engine. The rudder works best with water flowing past it.'), bare: t('The sails are down. Hoist them or start the engine.'), calm: t('No wind: the sails hang. Use the engine.'),
     irons: t('Head to wind: the yacht has stopped. Let her drift back with the wheel turned to one side, and the bow will turn away.'), close: t('Too close to the wind: the sails flap and she slows down. Turn away from the wind.'),
     heel: t('She heels a lot. Let the sheets out or take in a reef.'), flap: t('The sails flap. Pull the sheets in or turn away from the wind.'), tight: t('The sheets are too tight. Let them out until the sails begin to flap, then pull in a little.'),
+    moored: t('Tied up at the pontoon. Start the engine ahead and the lines are let go. The way out is to the west, between the two lights.'), aground: t('The keel has touched the ground and the yacht is stuck. Lower the sails and go astern, or start again.'), bump: t('She has touched something. Stop the engine, look around and push off slowly.'),
+    hard: t('That was a hard knock. In a harbour, go no faster than a person walks. You can start again.'), shoal: t('The water is getting shallow. This yacht needs 2.3 m: turn towards darker water.'), far: t('You are leaving the bay. Turn round to sail back.'),
     gybe: t('The wind is almost straight behind. Turn further and the boom swings across: a gybe.'), run: t('Running: the wind comes from behind, so it feels weak on board.'), reach: t('Reaching: with the wind from the side she sails fastest.'), haul: t('Close-hauled: the keel turns the sideways pull of the sails into forward motion.'),
   });
   function readout(dt) {
     const S = G0.S, A = apparent(S, 0), n = (v, d) => { const x = v.toFixed(d); return ((+x === 0 ? (0).toFixed(d) : x)).replace('.', document.documentElement.lang === 'en' ? '.' : ','); }, side = (a, d) => d < 8 ? t('from ahead') : d > 172 ? t('from behind') : a > 0 ? t('from starboard') : t('from port');
     const deg = (a) => Math.round(Math.abs(a) / RAD), w = (v, a) => t('{n} knots').replace('{n}', n(v / KT, 0)) + (v > 0.3 ? ', ' + deg(a) + '° ' + side(a, deg(a)) : '');
-    const rows = [t('{n} knots').replace('{n}', n(S.u / KT, 1)), w(A.tws, A.twa), w(A.v, A.awa), deg(S.heel) + '°']; G0.hud.forEach((e, i) => { if (e.textContent !== rows[i]) e.textContent = rows[i]; });
+    const rows = [t('{n} knots').replace('{n}', n(S.u / KT, 1)), w(A.tws, A.twa), w(A.v, A.awa), deg(S.heel) + '°', S.depth > 15.5 ? t('over 15 m') : t('{n} m').replace('{n}', n(Math.max(0, S.depth), 1))]; G0.hud.forEach((e, i) => { if (e.textContent !== rows[i]) e.textContent = rows[i]; });
     const m = telling(S); if (m === G0.next) G0.msgT += dt; else { G0.next = m; G0.msgT = 0; } if (m !== G0.msg && (G0.msgT > 0.8 || !G0.msg)) { G0.msg = m; G0.say.textContent = G0.MSG[m]; }
   }
   function frame(now) {
@@ -459,9 +641,9 @@ const SAIL = ((t) => {
     cv.tabIndex = 0; cv.setAttribute('role', 'img'); cv.style.cssText = 'display:block;width:100%;height:100%;touch-action:pan-y;outline-offset:-4px;cursor:ew-resize'; box.appendChild(cv);
     if (/saildebug/.test(QS)) { G0.dbg = document.createElement('div'); G0.dbg.style.cssText = 'position:absolute;left:10px;bottom:10px;padding:4px 8px;border-radius:6px;background:rgba(11,34,51,.7);color:#FFFDF8;font:12px/1.4 ui-monospace,monospace;pointer-events:none'; box.appendChild(G0.dbg); }
     const bar = document.createElement('div'); bar.style.cssText = 'position:absolute;left:10px;right:10px;top:10px;display:flex;flex-wrap:wrap;gap:6px;pointer-events:none;font:600 13px/1.35 system-ui,sans-serif;color:#FFFDF8';
-    G0.heads = []; G0.hud = [0, 1, 2, 3].map(() => { const d = document.createElement('div'), h = document.createElement('span'), v = document.createElement('span'); d.style.cssText = 'padding:5px 10px;border-radius:8px;background:rgba(11,34,51,.72)'; h.style.cssText = 'font-weight:400;opacity:.85;margin-right:6px'; v.style.fontVariantNumeric = 'tabular-nums'; d.append(h, v); bar.appendChild(d); G0.heads.push(h); return v; });
+    G0.heads = []; G0.hud = [0, 1, 2, 3, 4].map(() => { const d = document.createElement('div'), h = document.createElement('span'), v = document.createElement('span'); d.style.cssText = 'padding:5px 10px;border-radius:8px;background:rgba(11,34,51,.72)'; h.style.cssText = 'font-weight:400;opacity:.85;margin-right:6px'; v.style.fontVariantNumeric = 'tabular-nums'; d.append(h, v); bar.appendChild(d); G0.heads.push(h); return v; });
     G0.say = document.createElement('div'); G0.say.setAttribute('role', 'status'); G0.say.style.cssText = 'position:absolute;left:10px;right:10px;bottom:' + (/saildebug/.test(QS) ? 44 : 10) + 'px;margin:0 auto;width:fit-content;max-width:600px;box-sizing:border-box;padding:8px 14px;border-radius:10px;background:rgba(11,34,51,.78);color:#FFFDF8;font:500 14px/1.4 system-ui,sans-serif;pointer-events:none;text-align:center'; box.append(bar, G0.say);
-    G0.S = newState(); G0.S.u = 3; G0.R = setup(cv);
+    API.start('bay'); G0.R = setup(cv);
     if (!G0.R) { const p = document.createElement('p'); p.textContent = t('The 3D picture cannot be shown: this browser or device has no WebGL.'); p.style.cssText = 'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:24px;text-align:center'; box.appendChild(p); cv.style.display = bar.style.display = G0.say.style.display = 'none'; }
     cv.addEventListener('webglcontextlost', (e) => e.preventDefault()); cv.addEventListener('webglcontextrestored', () => { G0.R = setup(cv); });
     cv.addEventListener('keydown', (e) => onKey(e, true)); cv.addEventListener('keyup', (e) => onKey(e, false)); cv.addEventListener('blur', () => { G0.keys = {}; G0.drag = null; });
@@ -472,14 +654,14 @@ const SAIL = ((t) => {
     if (typeof IntersectionObserver !== 'undefined') new IntersectionObserver((es) => { G0.off = !es[es.length - 1].isIntersecting; go(); }).observe(cv);
   }
   const API = {
-    sim: { WAVES, NV, SEAS, SEA_IDS, mkSea, phase, height, under, fadeFrom, B, STEP, newState, step, advance, forces, apparent, windAt, gustAt, sailCoef, bestTrim, telling, reefed, sailPoint, moving, MOVE, RIG, NF, limM, limJ, areas, GZ, CREW, P, between, axes, place, deckY, halfB, CK, KT }, grid, boatMesh, autoQ, RUNGS, WVS, // for tests
+    sim: { ground, inland, shelter, HB, BUOYS, WALLS, MOORED, PONTOONS, BERTH, ISLE, SHOAL, LIGHTHOUSE, SPAN, begin, WAVES, NV, SEAS, SEA_IDS, mkSea, phase, height, under, fadeFrom, B, STEP, newState, step, advance, forces, apparent, windAt, gustAt, sailCoef, bestTrim, telling, reefed, sailPoint, moving, MOVE, wakeMesh, worldMesh, buoyMesh, WAKE, RIG, NF, limM, limJ, areas, GZ, CREW, P, between, axes, place, deckY, halfB, CK, KT }, grid, boatMesh, autoQ, RUNGS, WVS, // for tests
     // After each render of the page. The page's renderer reuses elements by their place and strips attributes it did not write,
     // which would wipe a canvas. So the page only holds an element of its own kind, <sail-view>, and the canvas lives in that
     // element's shadow root, where the renderer never looks.
     sync() {
       if (!has) return; const host = document.querySelector('sail-view'); if (!host) { G0.host = null; G0.keys = {}; return; }
       if (!G0.box) build(); if (host !== G0.host) { (host.shadowRoot || host.attachShadow({ mode: 'open' })).appendChild(G0.box); G0.host = host; G0.eye = null; }
-      const L = t('A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.'); if (L !== G0.label) { G0.label = L; G0.MSG = says(); G0.msg = ''; G0.cv.setAttribute('aria-label', L); } [t('Speed'), t('True wind'), t('Wind on board'), t('Heel')].forEach((x, i) => { if (G0.heads[i].textContent !== x) G0.heads[i].textContent = x; }); go();
+      const L = t('A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.'); if (L !== G0.label) { G0.label = L; G0.MSG = says(); G0.msg = ''; G0.cv.setAttribute('aria-label', L); } [t('Speed'), t('True wind'), t('Wind on board'), t('Heel'), t('Water depth')].forEach((x, i) => { if (G0.heads[i].textContent !== x) G0.heads[i].textContent = x; }); go();
     },
     focus() { if (G0.cv) G0.cv.focus({ preventScroll: true }); },
     camera() { G0.cam = (G0.cam + 1) % VIEWS.length; G0.eye = null; tellPage(); }, view: () => VIEWS[G0.cam],
@@ -488,6 +670,8 @@ const SAIL = ((t) => {
     wind(id) { if (!WINDS[id] || !G0.S) return; G0.wind = id; G0.S.windTo = { v: WINDS[id][0] * KT, gust: WINDS[id][1] }; G0.S.sea.id = WINDS[id][2]; G0.S.seaTo = SEAS[WINDS[id][2]]; tellPage(); }, windNow: () => G0.wind || 'moderate',
     help(on) { G0.C.help = on == null ? !G0.C.help : !!on; tellPage(); }, sheet(d) { G0.pulse = d * 0.4; }, sails() { G0.C.sails = !G0.C.sails; tellPage(); },
     reef(d) { G0.C.reef = clamp(G0.C.reef + d, 0, 2); tellPage(); }, engine(v) { G0.C.eng = clamp(v, -1, 1); tellPage(); }, crew: () => G0.C,
+    // start again, in the bay or at the pontoon; wind, sea and view stay as they are
+    start(where) { const S = G0.S; [G0.S, G0.C] = begin(where, 'moderate', S && { ...S.wind }); if (S) { G0.S.sea = S.sea; G0.S.seaTo = S.seaTo; G0.S.windTo = S.windTo; } G0.eye = null; G0.trail = []; G0.msg = ''; tellPage(); },
     onChange(fn) { G0.onChange = fn; },
     get raw() { return G0; },
     // For tests. bench: milliseconds to draw one frame, waiting for the graphics card, so it also works in a hidden window.

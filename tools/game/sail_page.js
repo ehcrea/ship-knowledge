@@ -11,10 +11,11 @@ function sailBlock() {
       { h: t('Sheets'), picks: [pick(t('Sail help'), C.help, () => SAIL.help())], btns: [btn(t('Pull in'), () => SAIL.sheet(-1)), btn(t('Let out'), () => SAIL.sheet(1))] },
       { h: t('Sails'), picks: [], btns: [btn(C.sails ? t('Lower the sails') : t('Hoist the sails'), () => SAIL.sails()), btn(t('Take in a reef'), () => SAIL.reef(1), C.reef > 1), btn(t('Shake out a reef'), () => SAIL.reef(-1), C.reef < 1)] },
       { h: t('Engine') + ': ' + power, picks: [], btns: [btn(t('Astern'), () => SAIL.engine(C.eng > 0 ? 0 : C.eng - 0.5), C.eng <= -1), btn(t('Stop'), () => SAIL.engine(0), !eng), btn(t('Ahead'), () => SAIL.engine(C.eng < 0 ? 0 : C.eng + 0.5), C.eng >= 1)] },
+      { h: t('Start again'), picks: [], btns: [btn(t('In the bay'), () => SAIL.start('bay')), btn(t('In the harbour'), () => SAIL.start('berth'))] },
       { h: t('Picture'), picks: [], btns: [btn(t('Change the view'), () => SAIL.camera()), btn(SAIL.isPaused() ? t('Go on') : t('Pause'), () => SAIL.pause())] },
     ],
     tip: t('Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.'),
     keys: TOUCH ? '' : t('Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, P pauses. Click the picture first.'),
-    note: t('The sailing is simplified but true to the lessons. This is the second trial: the harbour, the coast and the exercises are still to come.'),
+    note: t('The sailing is simplified but true to the lessons, and does not replace training. The exercises are still to come.'),
   };
 }

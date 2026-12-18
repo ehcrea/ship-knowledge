@@ -429,6 +429,12 @@ zdec26	Too close to the wind: the sails flap and she slows down. Turn away from 
 34uetm	She heels a lot. Let the sheets out or take in a reef.
 dasil1	The sails flap. Pull the sheets in or turn away from the wind.
 16j8lj7	The sheets are too tight. Let them out until the sails begin to flap, then pull in a little.
+sw7tsa	Tied up at the pontoon. Start the engine ahead and the lines are let go. The way out is to the west, between the two lights.
+b80m4p	The keel has touched the ground and the yacht is stuck. Lower the sails and go astern, or start again.
+63cqum	She has touched something. Stop the engine, look around and push off slowly.
+1h2uskw	That was a hard knock. In a harbour, go no faster than a person walks. You can start again.
+1wx4ewo	The water is getting shallow. This yacht needs 2.3 m: turn towards darker water.
+1adm7v5	You are leaving the bay. Turn round to sail back.
 vvx5xe	The wind is almost straight behind. Turn further and the boom swings across: a gybe.
 1tp2ffn	Running: the wind comes from behind, so it feels weak on board.
 1dgo27t	Reaching: with the wind from the side she sails fastest.
@@ -438,12 +444,15 @@ eb86ys	from ahead
 1uao0w9	from starboard
 15bp9js	from port
 1ern8e8	{n} knots
+ugqrbw	over 15 m
+9erw0c	{n} m
 1iia1j	The 3D picture cannot be shown: this browser or device has no WebGL.
 ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
 2w2xwg	Speed
 16kq6y1	True wind
 w2227k	Wind on board
 16vqs3j	Heel
+1jzo905	Water depth
 1l75yap	ahead {n}%
 1ihe2sl	astern {n}%
 1bicsne	off
@@ -462,13 +471,16 @@ vlizn8	Take in a reef
 1ovbg4b	Engine
 9udzfm	Astern
 ky4lc5	Stop
+16t0irr	Start again
+voycnp	In the bay
+1kot296	In the harbour
 qdvq5l	Picture
 foszvb	Change the view
 1engc7w	Go on
 j4z771	Pause
 1gyx4pf	Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.
 191l3b8	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, P pauses. Click the picture first.
-vmrwtn	The sailing is simplified but true to the lessons. This is the second trial: the harbour, the coast and the exercises are still to come.
+10kij1d	The sailing is simplified but true to the lessons, and does not replace training. The exercises are still to come.
 1f8dewm	IACS Common Structural Rules for Bulk Carriers and Oil Tankers (CSR BC & OT)
 15cqk7u	The classification societies' rules for the hull structure of bulk carriers and tankers: plate thicknesses, stiffeners and strength.
 7ifgvp	SOLAS, Chapter II-1, Regulation 9
@@ -2059,7 +2071,6 @@ hon216	Radar antenna on mast
 kgp5ri	Jack-up rig
 6pphl	Jack-up drilling rig
 1d5k1zt	A drilling rig that stands on the seabed. It is towed to location as a floating barge, lowers its legs to the bottom and jacks its hull up clear of the waves. Used in water depths from about 10 to 150 metres.
-1jzo905	Water depth
 e8ajre	10–150 m
 16l0jzg	Legs
 ksnn4l	3 drilling · 4 construction
