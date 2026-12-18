@@ -1,4 +1,4 @@
-// Checks the Set sail! game without a browser: the sea, the floating hull and the drawing between two steps.
+// Checks the Set sail! game without a browser: the sea, the floating hull, the physics of sailing and the drawing between two steps.
 // Run: node tools/tests/sail.test.mjs
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -10,7 +10,12 @@ const near = (a, b, tol, what) => { n++; assert.ok(Math.abs(a - b) <= tol, `${wh
 const within = (a, lo, hi, what) => { n++; assert.ok(a >= lo && a <= hi, `${what}: got ${a}, want ${lo} to ${hi}`); };
 const ok = (v, what) => { n++; assert.ok(v, what); };
 const sea = (id, from = 250) => F.mkSea(id, from / D);
-const run = (S, C, secs) => { for (let i = 0; i < Math.round(secs * 120); i++) F.step(S, C); return S; };
+const run = (S, C, secs, each) => { for (let i = 0; i < Math.round(secs * 120); i++) { F.step(S, C); if (each) each(S); } return S; };
+const flat = () => { const s = sea('calm', 0); s.amp = 0; return s; }, CALM = { v: 0, from: 0, gust: 0, shift: 0 }, KT = F.KT;
+const crew = (C) => ({ ...F.CREW(), ...C });
+// A yacht on flat water with a steady north wind of kt knots, heading twa degrees off it (positive: wind from starboard), already moving
+const boat = (twa, kt, o) => { const S = F.newState(flat(), { wind: { v: kt * KT, from: 0, gust: 0, shift: 0 }, hdg: -twa / D, u: 3 * KT, ...o }); S.keepTo = S.hdg; return S; };
+const speed = (S) => S.u / KT, upwind = (S) => (S.u * Math.cos(S.hdg) - S.v * Math.sin(S.hdg)) / KT; // knots made good towards the north
 
 // Waves: the deep-water speed c = 1.25 √λ, running away from where the wind comes from
 for (const w of F.WAVES) near(w.w / w.k, 1.25 * Math.sqrt(w.L), 0.01 * Math.sqrt(w.L), `speed of the ${w.L} m wave`);
@@ -32,14 +37,14 @@ for (const w of F.WAVES) near(w.w / w.k, 1.25 * Math.sqrt(w.L), 0.01 * Math.sqrt
 ok(F.fadeFrom(F.WAVES[F.NV - 1].L) > F.B.loa, 'no wave fades out where the hull is');
 
 // On flat water she lies still, level and on her marks
-{ const s = sea('calm'); s.amp = 0; const S = run(F.newState(s), { thr: 0, rud: 0 }, 60); near(Math.abs(S.p[1]) + Math.abs(S.pitch) + Math.abs(S.heel) + Math.abs(S.u), 0, 1e-9, 'movement on flat water'); }
+{ const S = run(F.newState(flat(), { wind: CALM }), crew(), 60); near(Math.abs(S.p[1]) + Math.abs(S.pitch) + Math.abs(S.heel) + Math.abs(S.u), 0, 1e-9, 'movement on flat water'); }
 // Pushed down, she comes back and settles
-{ const s = sea('calm'); s.amp = 0; const S = F.newState(s); S.p[1] = -0.4; S.heel = 0.3; S.pitch = 0.1; run(S, { thr: 0, rud: 0 }, 40); near(Math.abs(S.p[1]) + Math.abs(S.pitch) + Math.abs(S.heel), 0, 1e-3, 'left after 40 s'); }
+{ const S = F.newState(flat(), { wind: CALM }); S.p[1] = -0.4; S.heel = 0.3; S.pitch = 0.1; run(S, crew(), 40); near(Math.abs(S.p[1]) + Math.abs(S.pitch) + Math.abs(S.heel), 0, 1e-3, 'left after 40 s'); }
 
-// Ten minutes in every sea, at three speeds: she follows the water, and the motion neither grows nor breaks
+// Ten minutes in every sea under engine, at three speeds: she follows the water, and the motion neither grows nor breaks
 for (const id of F.SEA_IDS) for (const thr of [0, 0.5, 1]) {
-  const S = F.newState(sea(id)); let gap = 0, heel = 0, pitch = 0;
-  for (let i = 0; i < 600 * 120; i++) { F.step(S, { thr, rud: thr * 0.4 }); const w = F.under(S.sea, S, S.t); gap = Math.max(gap, Math.abs(S.p[1] - w.h)); heel = Math.max(heel, Math.abs(S.heel)); pitch = Math.max(pitch, Math.abs(S.pitch)); }
+  const S = F.newState(sea(id), { wind: { ...CALM }, up: 0 }); let gap = 0, heel = 0, pitch = 0;
+  for (let i = 0; i < 600 * 120; i++) { F.step(S, crew({ sails: false, eng: thr, rud: thr * 0.4 })); const w = F.under(S.sea, S, S.t); gap = Math.max(gap, Math.abs(S.p[1] - w.h)); heel = Math.max(heel, Math.abs(S.heel)); pitch = Math.max(pitch, Math.abs(S.pitch)); }
   ok([...S.p, S.heel, S.pitch, S.hdg].every(Number.isFinite), 'numbers stay sound');
   within(gap, 0, 0.5, `${id}, ${thr}: the hull leaves the water by, m`); within(heel * D, 0, 30, `${id}, ${thr}: heel, °`); within(pitch * D, 0, 12, `${id}, ${thr}: pitch, °`);
 }
@@ -51,23 +56,87 @@ for (const id of F.SEA_IDS) for (const thr of [0, 0.5, 1]) {
   const E = F.axes({ hdg: 90 / D, pitch: 0, heel: 0 }); near(E.f[0], 1, 1e-12, 'heading 090 points east'); near(E.s[2], 1, 1e-12, 'then starboard is south');
   ok(F.axes({ hdg: 0, pitch: 0, heel: 0.2 }).s[1] < 0, 'heel to starboard puts the starboard side down'); ok(F.axes({ hdg: 0, pitch: 0.1, heel: 0 }).f[1] > 0, 'pitch raises the bow');
 }
-// The stand-in drive: right turns right, and a turn at speed takes 2–3 boat lengths of radius
-{ const S = run(F.newState(sea('calm')), { thr: 1, rud: 1 }, 6); ok(S.r > 0, 'right turns to starboard'); run(S, { thr: 1, rud: 1 }, 20); within(S.u / S.r / F.B.loa, 2, 3, 'turning radius, boat lengths'); }
+
+// ---------------- the physics of sailing. The ranges are the targets of docs/PLAN_SET_SAIL.md, set before the boat was tuned.
+// The wheel: right turns right, and a tight turn under engine takes 2–3 boat lengths across
+{
+  const S = run(F.newState(flat(), { wind: CALM, up: 0 }), crew({ sails: false, eng: 0.6 }), 60), C = crew({ sails: false, eng: 0.6, rud: 1 }); run(S, C, 30); ok(S.r > 0, 'right turns to starboard');
+  const lo = [1e9, 1e9], hi = [-1e9, -1e9]; run(S, C, 90, () => { [S.p[0], S.p[2]].forEach((q, i) => { lo[i] = Math.min(lo[i], q); hi[i] = Math.max(hi[i], q); }); }); within((hi[0] - lo[0]) / F.B.loa, 2, 3, 'turning circle, boat lengths');
+}
+// Engine: 7–8 kt, and stopping from 6 kt in a few boat lengths
+{
+  const S = run(F.newState(flat(), { wind: CALM, up: 0 }), crew({ sails: false, eng: 1 }), 120); within(speed(S), 7, 8, 'full power, kt');
+  S.u = 6 * KT; const p = S.p.slice(); let way = 0; run(S, crew({ sails: false, eng: -1 }), 40, () => { if (S.u > 0) way = Math.hypot(S.p[0] - p[0], S.p[2] - p[2]); }); within(way / F.B.loa, 1, 4, 'stopping distance, boat lengths'); ok(S.u < 0, 'and then she backs');
+}
+// Speeds and heel in 12 kt of wind
+{
+  const at = (twa, kt = 12, C) => run(boat(twa, kt), crew(C), 150), close = at(45);
+  within(speed(close), 6, 7, 'close-hauled, kt'); within(-close.heel * D, 14, 20, 'close-hauled, heel to leeward, °'); within(-close.F.lee * D, 3, 5, 'leeway, °');
+  within(speed(at(90)), 7.5, 8.5, 'beam reach, kt'); within(speed(at(178)), 5.5, 7, 'running, kt');
+  // progress against the wind: best at 42–48°, and dying away quickly closer to it
+  const V = {}; for (let a = 24; a <= 60; a += 2) V[a] = upwind(at(a)); const best = +Object.keys(V).reduce((a, b) => (V[a] > V[b] ? a : b)); within(best, 42, 48, 'best angle to the true wind, °');
+  ok(V[34] < 0.8 * V[best] && V[30] < 0.5 * V[best] && V[26] < 0.25 * V[best], 'pinching does not pay: ' + JSON.stringify(V));
+  for (let a = 0; a <= 20; a += 5) ok(upwind(at(a)) < 0.2, `no progress at ${a}° to the wind`);
+  // in 20 kt she heels too far, and reefing helps
+  const hard = run(boat(45, 20, { sm: 0, sj: 0 }), crew({ help: false }), 150), full = at(45, 20), one = at(45, 20, { reef: 1 }), two = at(45, 20, { reef: 2 });
+  within(-hard.heel * D, 27, 40, '20 kt, full sail, sheets in: heel, °'); ok(hard.heel < full.heel && full.heel < one.heel && one.heel < two.heel, 'each reef heels her less'); within(-two.heel * D, 12, 22, 'second reef, heel °'); ok(speed(two) > 0.85 * speed(full), 'and costs little speed');
+  // the sails drive the boat, never past what the wind can give: no speed above the true wind in light air, none from nothing
+  ok(speed(at(90, 6)) < 6, 'slower than a light wind'); ok(Math.abs(speed(run(F.newState(flat(), { wind: CALM, u: 3 }), crew(), 900))) < 0.02, 'without wind or engine she comes to rest');
+}
+// Trim on a beam reach: sheets out, the sails flap and she slows; too tight, she is slower than well trimmed
+{
+  const good = run(boat(90, 12), crew(), 150), T = (v) => run(boat(90, 12, { sm: v, sj: v }), crew({ help: false }), 150), out = T(1), tight = T(0);
+  ok(out.flapM > 0.8 && out.flapJ > 0.8, 'sheets out: both sails flap'); within(speed(out), 0, 3, 'sheets out, kt'); within(speed(tight), 2, 0.8 * speed(good), 'sheets too tight, kt'); ok(good.flapM < 0.2 && good.flapJ < 0.2, 'well trimmed sails are full');
+}
+// Port and starboard tack are mirror images
+for (const twa of [45, 90, 150]) {
+  const a = run(boat(twa, 14), crew({ rud: 0.1 }), 40), b = run(boat(-twa, 14), crew({ rud: -0.1 }), 40);
+  near(a.u, b.u, 1e-9, 'mirror: speed'); near(a.heel, -b.heel, 1e-9, 'mirror: heel'); near(a.boom, -b.boom, 1e-9, 'mirror: boom'); near(a.p[0], -b.p[0], 1e-6, 'mirror: place');
+}
+// Tacking: from 6 kt she carries through the wind; from 1–2 kt she stops head to wind
+{
+  const tack = (kt) => { const S = boat(45, 12, { u: kt * KT }); let through = 0; run(S, crew({ rud: 1 }), 25, () => { if (!through && S.hdg > 45 / D) through = S.t; }); return through; };
+  within(tack(6), 6, 18, 'a tack from 6 kt, s'); for (const kt of [1, 1.5, 2]) near(tack(kt), 0, 0, `a tack from ${kt} kt fails`);
+  const S = boat(45, 12); run(S, crew(), 60); ok(S.boom < 0, 'wind from starboard holds the boom to port'); run(S, crew({ rud: 1 }), 14); run(S, crew(), 60); ok(S.boom > 0 && S.jib > 0 && S.heel > 0 && speed(S) > 5, 'on the new tack everything has changed side and she sails on');
+}
+// In irons, and out again: she lies head to wind and drifts back. Going astern the wheel works the other way; the bow falls off and she sails again.
+for (const side of [-1, 1]) {
+  const S = boat(0, 12, { u: 0 }); run(S, crew(), 30); ok(S.u < 0 && Math.abs(S.hdg * D) < 8, 'in irons she drifts backwards');
+  let secs = 0; while (Math.abs(S.hdg * D) < 48 && secs < 120) { run(S, crew({ rud: side }), 1); secs++; } ok(secs < 60 && S.hdg * side < 0, 'wheel over while drifting back turns the bow away: ' + secs + ' s'); run(S, crew(), 40); ok(speed(S) > 3, 'and then she sails: ' + speed(S));
+}
+// A gybe: turning the stern through the wind brings the boom across, harder when the sheet is left out
+{
+  const G = (C, o) => { const S = boat(160, 14, o); run(S, crew(), 60); if (C.help === false) S.sm = S.sj = 1; S.bang = 0; run(S, crew({ rud: -1, ...C }), 16); return S; }, S = G({}), W = G({ help: false });
+  ok(S.boom > 0 && W.boom > 0, 'the boom has come across'); S.keepTo = null; run(S, crew(), 20); near(S.sm, F.bestTrim(S, F.apparent(S, 0))[0], 0.05, 'and the crew eases the main again'); ok(W.bang > 1.2 * Math.max(S.bang, 1), `the uncontrolled gybe is the hard one: ${W.bang} against ${S.bang}`);
+}
+// No steering without water past the rudder
+{ const S = run(F.newState(flat(), { wind: CALM, up: 0 }), crew({ sails: false, rud: 1 }), 60); near(S.hdg * D, 340 - 360, 1e-9, 'no speed, no steering'); }
+// The wheel let go, she keeps her course on every point of sailing; without that help she turns up into the wind (weather helm)
+for (const twa of [45, 70, 90, 120, 150]) { const S = boat(twa, 14); run(S, crew(), 90); near(turnTo(S.hdg - S.keepTo) * D, 0, 1, `course kept at ${twa}°`); }
+function turnTo(a) { return Math.atan2(Math.sin(a), Math.cos(a)); }
+{ const S = run(boat(60, 18), crew(), 60), was = S.hdg; run(S, crew({ hold: false }), 6); ok(S.hdg > was, 'hands off and heeled, she turns towards the wind'); }
+// Hands off in every wind, sea and direction: no capsize, no wild swings, no broken numbers
+for (const [kt, id] of [[0, 'calm'], [6, 'calm'], [14, 'moderate'], [25, 'fresh']]) for (let a = 0; a < 360; a += 30) for (const C of [{}, { hold: false }, { help: false, hold: false }, { sails: false }]) {
+  const S = F.newState(sea(id, 0), { wind: { v: kt * KT, from: 0, gust: 0.25, shift: 5 / D }, hdg: turnTo(a / D), u: 2 }); let heel = 0, r = 0; run(S, crew(C), 90, () => { heel = Math.max(heel, Math.abs(S.heel)); r = Math.max(r, Math.abs(S.r)); });
+  if (![...S.p, S.heel, S.pitch, S.hdg, S.u, S.v, S.r, S.boom, S.jib].every(Number.isFinite)) assert.fail('broken numbers'); within(heel * D, 0, 60, `${kt} kt, ${a}°, ${JSON.stringify(C)}: heel`); within(r * D, 0, 25, `${kt} kt, ${a}°: turning, °/s`); within(Math.abs(speed(S)), 0, 12, 'speed, kt');
+}
+// The wind: gusts stay within their strength, shifts within a few degrees
+{ const S = F.newState(flat(), { wind: { v: 8, from: 1, gust: 0.2, shift: 5 / D } }); let lo = 99, hi = 0, off = 0; for (S.t = 0; S.t < 3000; S.t += 0.5) { const w = F.windAt(S); lo = Math.min(lo, w.v); hi = Math.max(hi, w.v); off = Math.max(off, Math.abs(w.from - 1) * D); } near(lo, 8, 1e-9, 'lightest'); within(hi, 9, 9.6, 'strongest'); within(off, 3, 8, 'shift, °'); }
 
 // The same sail at 30, 60, 120 and 144 frames a second ends in the same place
 {
-  const at = (fps) => { const S = F.newState(sea('fresh')); for (let i = 0; i < 20 * fps; i++) F.advance(S, { thr: 0.8, rud: 0.3 }, 1 / fps); return F.between(S); }, a = at(120);
+  const at = (fps) => { const S = F.newState(sea('fresh')), C = crew({ rud: 0.3 }); for (let i = 0; i < 20 * fps; i++) F.advance(S, C, 1 / fps); return F.between(S); }, a = at(120);
   for (const fps of [30, 60, 144]) { const b = at(fps); near(Math.hypot(a.p[0] - b.p[0], a.p[1] - b.p[1], a.p[2] - b.p[2]), 0, 1e-3, `${fps} frames a second, m`); near(a.heel, b.heel, 1e-4, `${fps} frames a second, heel`); }
 }
 // What is drawn moves evenly: at a steady speed every frame covers the same distance, at any frame rate; the raw steps do not
 for (const fps of [50, 59.94, 75, 90, 144, 165]) {
-  const s = sea('calm'); s.amp = 0; const S = F.newState(s); for (let i = 0; i < 60 * 120; i++) F.advance(S, { thr: 1, rud: 0 }, F.STEP);
-  const C = { thr: 1, rud: 0 }, want = S.u / fps; let was = null, rawWas = null, worst = 0, raw = 0;
+  const C = crew({ sails: false, eng: 1 }), S = F.newState(flat(), { wind: CALM, up: 0 }); for (let i = 0; i < 120 * 120; i++) F.advance(S, C, F.STEP);
+  const want = S.u / fps; let was = null, rawWas = null, worst = 0, raw = 0;
   for (let i = 0; i < 1500; i++) { F.advance(S, C, 1 / fps); const p = F.between(S).p, q = S.p; if (was) { worst = Math.max(worst, Math.abs(Math.hypot(p[0] - was[0], p[2] - was[2]) - want)); raw = Math.max(raw, Math.abs(Math.hypot(q[0] - rawWas[0], q[2] - rawWas[2]) - want)); } was = p; rawWas = q; }
   within(worst / want, 0, 0.001, `${fps} Hz: unevenness of the drawn motion`); ok(raw / want > 0.1, `${fps} Hz: the raw steps would be uneven`);
 }
 // Turning through 180° does not spin the picture the long way round
-{ const S = F.newState(sea('calm')); S.hdg = 179.99 / D; S.r = 0.2; S.u = 3; F.advance(S, { thr: 1, rud: 1 }, 1 / 100); near(Math.cos(F.between(S).hdg), -1, 1e-3, 'heading while crossing south'); }
+{ const S = F.newState(sea('calm')); S.hdg = 179.99 / D; S.r = 0.2; S.u = 3; F.advance(S, crew({ rud: 1 }), 1 / 100); near(Math.cos(F.between(S).hdg), -1, 1e-3, 'heading while crossing south'); }
 
 // The meshes are whole: no broken numbers, unit normals, small enough for 16-bit indices, and the lid covers the opening
 {
@@ -76,6 +145,18 @@ for (const fps of [50, 59.94, 75, 90, 144, 165]) {
   near(hi[0] - lo[0], F.B.loa, 0.02, 'length, m'); near(hi[2] - lo[2], F.B.beam, 0.05, 'beam, m'); near(-lo[1], F.B.draught, 0.01, 'draught, m');
   const X = [], Z = []; for (let i = 0; i < m.lid.length; i += 10) { X.push(m.lid[i]); Z.push(m.lid[i + 2]); } ok(Math.min(...X) <= F.CK.x0 && Math.max(...X) >= F.CK.x1 && Math.max(...Z) >= F.CK.z, 'the lid covers the cockpit');
   for (const seg of [128, 192, 240]) { const g = SAIL.grid(seg); ok(g.P.length / 2 < 65536 && Math.max(...new Set(g.I)) < g.P.length / 2, 'grid indices'); ok(Math.hypot(g.P.at(-2), g.P.at(-1)) > 10000, 'the sea reaches the horizon'); }
+}
+
+// The line that says what is happening fits what happens
+{
+  const say = (twa, kt, C, o, secs = 60) => F.telling(run(boat(twa, kt, o), crew(C), secs)), same = (a, b) => ok(a === b, `told "${a}", want "${b}"`);
+  same(say(48, 12), 'haul'); same(say(90, 12), 'reach'); same(say(150, 12), 'run'); same(say(175, 12), 'gybe'); same(say(20, 12, {}, {}, 10), 'close'); same(say(0, 12, {}, { u: 0 }, 5), 'irons');
+  same(say(90, 12, { help: false }, { sm: 1, sj: 1 }), 'flap'); same(say(100, 12, { help: false }, { sm: 0, sj: 0 }), 'tight'); same(say(50, 22, { help: false }, { sm: 0, sj: 0 }), 'heel'); same(say(90, 12, { sails: false }), 'bare'); same(say(90, 12, { sails: false, eng: 1 }), 'motor'); same(say(90, 0), 'calm');
+}
+// The moving parts: whole, small enough for their buffer, and the sails stand to leeward and shrink with each reef
+for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
+  const S = boat(twa, 12); run(S, crew({ reef }), 40); F.advance(S, crew({ reef }), 0.01); const V = F.between(S), O = new Float32Array(F.MOVE), n = F.moving(V, O); ok(n * F.NF <= F.MOVE && O.subarray(0, n * F.NF).every(Number.isFinite), 'moving mesh: ' + n);
+  for (const jib of [0, 1]) { if (twa < 170) ok(F.sailPoint(V, jib, 0.6, 0.4)[2] * twa < 0, 'the sail stands to leeward'); let A = 0; for (let j = 0; j < 40; j++) { const a = F.sailPoint(V, jib, 0, j / 40), b = F.sailPoint(V, jib, 1, j / 40), c = F.sailPoint(V, jib, 0, (j + 1) / 40); A += Math.hypot(a[0] - b[0], a[2] - b[2]) * (c[1] - a[1]); } near(A / F.areas(S)[jib], 1, 0.25, `${jib ? 'genoa' : 'main'}, reef ${reef}: area drawn against area felt`); }
 }
 
 // Automatic quality: steps down when slow, climbs back at a steady 16.7 ms, and undoes steps that bring nothing

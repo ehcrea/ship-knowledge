@@ -3318,12 +3318,45 @@ rjrtst	GM = KM − KG = {KM} − {KG} = {GM} m.
 ew6wgt	Denizde bir yelkenli yatın 3D görüntüsü. Üzerine tıkla, sonra ok tuşlarıyla dümen tut.
 foszvb	Görünümü değiştir
 1engc7w	Devam et
-7omf58	Deniz
-e6l5x2	Sakin
 2xnnkw	Orta
-1t4aaxa	Dalgalı
-1paeedo	Dümen tutmak için görüntünün üzerinde yana sürükle.
-1ismlbv	Görüntüye tıkla, sonra ← ve → ile dümen tut, ↑ ve ↓ ile hızı ayarla. C görünümü değiştirir, P duraklatır. Dümen tutmak için görüntünün üzerinde yana da sürükleyebilirsin.
-bdmns7	Bu, denizin ve teknenin ilk denemesi. Yelkenler, liman ve alıştırmalar daha sonra gelecek.
 ztvcxf	Yelken açalım!
 tskuhk	Açık suda 15 m’lik bir yelkenli yat, 3D olarak. Puan yok: dümene geç ve nasıl davrandığını gör.
+10kbwoc	Motorla gidiyor. Dümen en iyi, yanından su akarken çalışır.
+1swi031	Yelkenler inik. Yelkenleri bas ya da motoru çalıştır.
+1yz98np	Rüzgâr yok: yelkenler sarkıyor. Motoru kullan.
+1fgg9pm	Baş rüzgâra dönük: yat durdu. Dümeni bir yana çevir ve yatın geriye sürüklenmesini bekle; baş rüzgârdan ayrılır.
+zdec26	Rüzgâra fazla yakın: yelkenler yapraklıyor ve yat yavaşlıyor. Rüzgârdan uzaklaş.
+34uetm	Yat çok yatıyor. İskotaları boşla ya da camadan vur.
+dasil1	Yelkenler yapraklıyor. İskotaları al ya da rüzgârdan uzaklaş.
+16j8lj7	İskotalar fazla gergin. Yelkenler yapraklamaya başlayana kadar boşla, sonra biraz al.
+vvx5xe	Rüzgâr neredeyse tam arkadan geliyor. Biraz daha dönersen bumba karşı tarafa savrulur: kavança.
+1tp2ffn	Pupa seyri: rüzgâr arkadan geldiği için teknede zayıf hissedilir.
+1dgo27t	Apaz seyri: yat en hızlı, rüzgâr yandan gelirken gider.
+o0t0zx	Orsa seyri: salma, yelkenlerin yana çekişini ileri harekete çevirir.
+eb86ys	baştan
+1sh6qlv	arkadan
+1uao0w9	sancaktan
+15bp9js	iskeleden
+1ern8e8	{n} knot
+16kq6y1	Gerçek rüzgâr
+w2227k	Teknedeki rüzgâr
+16vqs3j	Meyil
+1l75yap	ileri yüzde {n}
+1ihe2sl	geri yüzde {n}
+1bicsne	kapalı
+12iob7z	Hafif
+3sm2ze	Kuvvetli
+l3t29	İskotalar
+57y49r	Yelken yardımı
+1k05n39	Al
+13eb9te	Boşla
+khu223	Yelkenleri indir
+5ctccl	Yelkenleri bas
+vlizn8	Camadan vur
+1povdhk	Camadan çöz
+9udzfm	Geri
+ky4lc5	Durdur
+qdvq5l	Görüntü
+1gyx4pf	Dümen tutmak için görüntünün üzerinde yana sürükle. Bırakınca yat rotasını korur. Yelken yardımı açıkken iskotaları mürettebat ayarlar; bir iskotaya kendin dokunursan iş sana geçer.
+191l3b8	Tuşlar: ← ve → dümen tutar, ↑ ve ↓ iskotaları alır ve boşlar, Shift ve N motoru ileri ve geri çalıştırır, 0 durdurur, H yelkenleri basar ya da indirir, R ve T camadan vurur ve çözer, L yelken yardımıdır, C görünümü değiştirir, P duraklatır. Önce görüntüye tıkla.
+vmrwtn	Yelkencilik basitleştirildi ama derslere uygundur. Bu ikinci deneme: liman, kıyı ve alıştırmalar daha sonra gelecek.

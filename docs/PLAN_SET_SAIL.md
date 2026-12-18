@@ -291,3 +291,13 @@ Where the plan did not match the code, and what was done:
 - None of the glossary words of section 3 exist yet, so session 8 adds them all.
 
 The drive and the steering are stand-ins until session 2. `?saildebug` shows the frame time; `?sailwebgl1` forces WebGL 1.
+
+### Session 2 (18 December 2026): the boat sails
+
+- **Measured on flat water in 12 kt:** about 6.4 kt at 45°, 7.9 kt on a beam reach, 5.5 kt running; best progress to windward at 46°. Run `node tools/tests/sail.test.mjs` for the checked ranges.
+- **Pointing:** progress dies away smoothly closer to the wind (about half at 30°, almost none at 26°) instead of stopping at 40°. A hard limit would be false to the physics; the message "Too close to the wind" comes at 36°.
+- **Crew:** sail help and hold course are in `crewSheets` and `crewRudder`. They only move the sheets and the wheel. Sail help also hauls the main in before a gybe.
+- **Gusts** are drawn as darker patches from the same formula the boat feels (`gustAt`, `gustWaves`).
+- **Moved forward:** simple moving sails, boom, wheel and rudder, a small readout and the message line, because the physics cannot be judged without them. Session 4 replaces the readout with the wind dial.
+- **Sea buttons became wind buttons:** the sea follows the wind.
+- **Left for later:** prop walk, depth, anchor, trimming main and genoa separately (the keys move both).

@@ -421,18 +421,54 @@ iumml1	This vessel
 1i84mn4	Person
 1cf15s3	Length overall of this ship.
 1fpxt5y	Typical length overall for this type of vessel. The drawings are not to scale.
+10kbwoc	Under engine. The rudder works best with water flowing past it.
+1swi031	The sails are down. Hoist them or start the engine.
+1yz98np	No wind: the sails hang. Use the engine.
+1fgg9pm	Head to wind: the yacht has stopped. Let her drift back with the wheel turned to one side, and the bow will turn away.
+zdec26	Too close to the wind: the sails flap and she slows down. Turn away from the wind.
+34uetm	She heels a lot. Let the sheets out or take in a reef.
+dasil1	The sails flap. Pull the sheets in or turn away from the wind.
+16j8lj7	The sheets are too tight. Let them out until the sails begin to flap, then pull in a little.
+vvx5xe	The wind is almost straight behind. Turn further and the boom swings across: a gybe.
+1tp2ffn	Running: the wind comes from behind, so it feels weak on board.
+1dgo27t	Reaching: with the wind from the side she sails fastest.
+o0t0zx	Close-hauled: the keel turns the sideways pull of the sails into forward motion.
+eb86ys	from ahead
+1sh6qlv	from behind
+1uao0w9	from starboard
+15bp9js	from port
+1ern8e8	{n} knots
 1iia1j	The 3D picture cannot be shown: this browser or device has no WebGL.
 ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
+2w2xwg	Speed
+16kq6y1	True wind
+w2227k	Wind on board
+16vqs3j	Heel
+1l75yap	ahead {n}%
+1ihe2sl	astern {n}%
+1bicsne	off
+12iob7z	Light
+2xnnkw	Moderate
+3sm2ze	Strong
+l3t29	Sheets
+57y49r	Sail help
+1k05n39	Pull in
+13eb9te	Let out
+1yfqacl	Sails
+khu223	Lower the sails
+5ctccl	Hoist the sails
+vlizn8	Take in a reef
+1povdhk	Shake out a reef
+1ovbg4b	Engine
+9udzfm	Astern
+ky4lc5	Stop
+qdvq5l	Picture
 foszvb	Change the view
 1engc7w	Go on
 j4z771	Pause
-7omf58	Sea
-e6l5x2	Calm
-2xnnkw	Moderate
-1t4aaxa	Rough
-1paeedo	Drag sideways on the picture to steer.
-1ismlbv	Click the picture, then steer with ← and → and set the speed with ↑ and ↓. C changes the view, P pauses. You can also drag sideways on the picture to steer.
-bdmns7	This is the first trial of the sea and the hull. The sails, the harbour and the exercises are still to come.
+1gyx4pf	Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.
+191l3b8	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, P pauses. Click the picture first.
+vmrwtn	The sailing is simplified but true to the lessons. This is the second trial: the harbour, the coast and the exercises are still to come.
 1f8dewm	IACS Common Structural Rules for Bulk Carriers and Oil Tankers (CSR BC & OT)
 15cqk7u	The classification societies' rules for the hull structure of bulk carriers and tankers: plate thicknesses, stiffeners and strength.
 7ifgvp	SOLAS, Chapter II-1, Regulation 9
@@ -1778,9 +1814,7 @@ x0jipu	Container ship
 serueh	Capacity
 oc4062	3604 TEU
 yokw26	48,508
-2w2xwg	Speed
 7hyl0g	23.5 knots
-1ovbg4b	Engine
 xvhrif	41,615 hp Sulzer
 4d40nv	Steers the ship. Turned by the steering engine, it deflects the water flowing from the propeller and swings the stern to one side.
 g7sfjs	Stem
@@ -3140,7 +3174,6 @@ fvg2eg	Tall ship
 qczm7z	Sailing ships
 10cn739	A big square-rigged sailing ship, used today to train young sailors and cadets. On a barque the front two masts carry square sails on yards and the back mast carries fore-and-aft sails. The trainees climb the rigging to set and take in the sails.
 1y9dksk	about 60 to 110 m
-1yfqacl	Sails
 btiayz	over 20 sails, about 2,000 to 3,000 m²
 46atp7	a small permanent crew plus up to about 100 trainees
 14abnaa	Foremast
