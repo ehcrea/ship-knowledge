@@ -421,6 +421,18 @@ iumml1	This vessel
 1i84mn4	Person
 1cf15s3	Length overall of this ship.
 1fpxt5y	Typical length overall for this type of vessel. The drawings are not to scale.
+1iia1j	The 3D picture cannot be shown: this browser or device has no WebGL.
+ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
+foszvb	Change the view
+1engc7w	Go on
+j4z771	Pause
+7omf58	Sea
+e6l5x2	Calm
+2xnnkw	Moderate
+1t4aaxa	Rough
+1paeedo	Drag sideways on the picture to steer.
+1ismlbv	Click the picture, then steer with ← and → and set the speed with ↑ and ↓. C changes the view, P pauses. You can also drag sideways on the picture to steer.
+bdmns7	This is the first trial of the sea and the hull. The sails, the harbour and the exercises are still to come.
 1f8dewm	IACS Common Structural Rules for Bulk Carriers and Oil Tankers (CSR BC & OT)
 15cqk7u	The classification societies' rules for the hull structure of bulk carriers and tankers: plate thicknesses, stiffeners and strength.
 7ifgvp	SOLAS, Chapter II-1, Regulation 9
@@ -1374,11 +1386,13 @@ uqq9so	{n} ships and boats drawn from the side, from above, and from the front a
 ns0r9l	{n} ships and boats drawn from the side, from above, and from the front and rear. Hover over any part to see what it is and what it does, then test yourself in the quiz.
 1kpdcfp	Length
 1j0itop	Search
+ztvcxf	Set sail!
 onrqou	About
 1lrzbkg	How it works
 1m6nthw	Quiz
 qz90lz	Explore ships
 1h1jj8i	Short animations of how ships moor, dock, pass through locks, keep clear of each other, move and turn, anchor, load cargo and stay upright, and how crews fish, take a pilot on board and leave a ship in an emergency. Let them play, or go step by step.
+tskuhk	A sailing yacht of 15 m on the open water, in 3D. Nothing is scored: take the wheel and see what she does.
 1j9p8k1	What this site is, who made it, and where to find more.
 1mrnhns	A formula sheet with every formula behind the lessons and labs, and exam mode: a marked test drawn from all the worked examples.
 1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
@@ -1440,7 +1454,6 @@ nf59k0	The animations are simplified to show the idea. They are not to scale, an
 1mot8sa	Previous step
 1bhqoze	Next step
 1ywsgdu	Replay
-j4z771	Pause
 bk85tv	Play
 popbel	About this site
 15hxgmu	Author

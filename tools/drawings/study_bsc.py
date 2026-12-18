@@ -300,7 +300,7 @@ S2_HOOKS = [
     ("function hashOf(s){", " if (s.view === 'study') return '#study' + (s.sTab === 'exam' ? '/exam' : '');"),
     ("s.view === 'about' ? t('About') :", " s.view === 'study' ? t('Study') :"),
     (": s.view === 'about' && !q ? t('What this site is, who made it, and where to find more.')", " : s.view === 'study' && !q ? t('A formula sheet with every formula behind the lessons and labs, and exam mode: a marked test drawn from all the worked examples.')"),
-    ("tab('quiz', t('Quiz')),", " tab('study', t('Study')),"),
+    ("tab('sail', t('Set sail!')),", " tab('study', t('Study')),"),
     ("['view', 'ship', 'face', 'part', 'gTerm', 'lesson', 'lstep', 'h3d'", ", 'sTab'"),
     ("isAbout: s.view === 'about' && !q,", " isStudy: s.view === 'study' && !q, st: studyBlock(this, s),"),
 ]

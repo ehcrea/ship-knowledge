@@ -1,0 +1,293 @@
+# Plan: "Set sail!", a 3D sailing game for Ship Knowledge
+
+**Prompt for the first message:** Save this plan as `docs/PLAN_SET_SAIL.md`. Read it, `docs/LEARNINGS_AND_SPEC.md` and the
+sister game `../Aircraft Knowledge/tools/game/fly.js` (read only, never change that repository). Check the plan against
+the code as it is now, tell me what does not fit and ask me the questions in section 2. Then start session 1. Stop at
+the end of each session, show me the result, and commit or push only when I say "Ship it".
+
+---
+
+## 1. The idea
+
+You stand behind the wheel of a 15 m sailing yacht in a small bay. You leave the berth under engine, hoist the sails,
+find the wind, tack, gybe, reef, anchor and come home again, at your own pace. Short guided exercises explain each move
+while you try it and link to the matching lesson. Nothing is scored.
+
+It teaches the one thing the site's 23 lessons do not cover yet: **how a boat sails**. The yacht is the site's own (ship
+id `yacht`: 15 m, mast, mainsail, genoa, boom, stays, deckhouse, cockpit, ballast keel, rudder, engine, propeller), so
+every part the player uses already has a name and a description on the site.
+
+### Rules that hold throughout
+
+- No scores, stars, timers or lives. Feedback is what the boat does, plus one calm sentence saying why.
+- Original work only: no real yacht type, brand, sail logo, harbour or company colours.
+- Everything is built in code: no 3D library, downloaded models, textures or sound files.
+- Nothing new is stored. The About page promises that only the language is remembered, so settings last for the visit.
+- No disaster drama. Running aground or hitting the quay hard stops the boat, says what happened and offers "Try again".
+- Every text exists in EN, TR, NL and DE, in the same form of address as the rest of the site.
+- It works with keyboard, mouse and touch, and respects the system's reduced motion setting.
+
+## 2. Questions for me, with the default you use if I don't mind
+
+| Question | Default |
+|---|---|
+| Name in the menu | "Set sail!" · TR "Yelken açalım!" · NL "Zeilen maar!" · DE "Segel setzen!" |
+| Which vessel? | Only the 15 m yacht first. A motor ship (coaster with bow thruster) is an optional later session |
+| Who trims the sails at the start? | "Sail help" is on and trims them; the trimming exercise switches it off |
+| Is sailing too slow to be fun? | Short distances (a bay about 3 km across) and a "Time ×1 / ×4" button |
+| Other boats? | None at first; one or two slow ones in the right-of-way exercise |
+
+## 3. Where it sits on the site
+
+- A new tab after Quiz: `view: 'sail'`, address `#sail`, and `#sail/tack` for an exercise. Extend `hashOf` and the hash
+  parser. Check that the menu still fits on a phone: this is the seventh tab.
+- A **"Sail it"** button on the yacht's anatomy page, and a link on the training barque's page.
+- "Try it in Set sail!" links in the lessons that match: `stability`, `propulsion`, `turning`, `docking`, `mooring`,
+  `anchoring` and `lights`.
+- **One new lesson, "How a yacht sails"** (id `sailing`), in the site's lesson format: the wind and the no-go zone, the
+  sail as a wing, why the keel stops the boat sliding sideways, tacking and gybing, heeling and reefing. Include
+  "Check yourself" questions and the school physics box, like the other lessons.
+- New glossary words where missing: tack, gybe, luff, sheet, halyard, reef, leeway, heel, apparent wind, close-hauled,
+  beam reach, broad reach, running, windward and leeward.
+
+## 4. How it is built
+
+- `tools/game/sail.js`: the whole game (physics, drawing, input, exercises) in one IIFE that exposes `SAIL`.
+- `tools/game/sail.py`: installs it in `design/project/Main.dc.html` between `/*sail*/` and `/*end sail*/`. Edit
+  `sail.js`, never that block.
+- The page's buttons and text live in the template; the canvas and the instruments belong to the game.
+- `tools/tests/sail.test.mjs`: the physics and the exercises tested in Node, without a browser.
+- Keep the physics free of the page (`SAIL.sim`), so the tests and the autopilot can run it.
+
+### What to take from the flying game
+
+`fly.js` solved most of the hard parts. Copy and adapt these, and leave its flight physics out:
+
+| Part | What to look for in `fly.js` |
+|---|---|
+| Even motion at any frame rate | `advance`, `between`, `camera` |
+| Automatic picture quality | `LEVELS`, `RUNGS`, `autoQ`, `target` |
+| Sky, clouds, weather, time of day, final colour pass | `drawSky2`, `driftClouds`, `WX`, `finish` |
+| Trees drawn in large numbers | `seeTrees`, `instAt` |
+| Touch controls and icon layout | `touchUi`, `wireTouch`, `qmBottom` |
+| Full screen, also on an iPhone | `fullscreen`, `canFull`, `fsEl` |
+| Map, step box, warnings | `drawMap`, `hud`, `panel`, `freeAt`, `showAt` |
+| Exercises and the "Show me" autopilot | `exNew`, `pilot`, `showMe`, `mine` |
+| Controller and sound | `pad`, `audioOn`, `sound` |
+
+`tools/drawings/hull3d.js` (`H3D`) can lend its maths and loft ideas, but it is a turntable viewer. The game gets its own
+renderer, and there is no 3D yacht yet: build one for the game, in metres, from the yacht's 2D drawings. Consider
+offering that model as the yacht's 3D view on the anatomy page later.
+
+## 5. The physics
+
+A fixed step of 1/120 s. Motion forward, sideways and turning (surge, sway, yaw) plus heel comes from forces; pitch and
+heave follow the waves with damping. State that it is simplified but true to the lessons.
+
+### The boat (about values; make them agree with the anatomy page)
+
+| | |
+|---|---|
+| Length overall / at the waterline | 15 m / about 13 m |
+| Beam, draught | about 4.4 m, about 2.3 m |
+| Displacement | about 14 t |
+| Sail area, main and genoa | about 110 m² |
+| Engine | about 55 kW |
+| Metacentric height GM | about 1.3 m |
+
+### The forces
+
+- **Apparent wind** = true wind minus the boat's velocity. Every sail force uses it. Show both on the screen.
+- **Sails:** lift and drag from the angle between the sail and the apparent wind. Lift rises to a maximum at about 20°,
+  then the sail stalls; below about 5° it flaps and gives almost nothing. The main and the genoa each have their own
+  sheet, and the genoa loses power behind the main when running.
+- **The boom** can only be held in by its sheet. The wind swings it out to the limit the sheet allows, and across in a
+  tack or a gybe.
+- **Keel and rudder** are wings under water. The keel needs a small leeway angle (about 3–5°) to balance the sails'
+  side force, so it works badly at very low speed. The rudder needs water flowing past it: no speed, no steering. The
+  propeller's wash gives some steering when motoring ahead.
+- **Hull resistance:** friction that grows with the square of the speed, plus wave resistance that climbs steeply near
+  the hull speed, V ≈ 0.4 √(g · L_WL), about 8.8 kt here.
+- **Heel:** the sails' side force times its height above the keel's force, against m · g · GM · sin(heel) for small
+  angles and a smooth GZ curve beyond them. Heel spills wind and pulls the bow towards the wind (weather helm).
+- **Engine:** thrust ahead and astern, with prop walk as a small optional effect that is explained when it appears.
+- **Water under the keel:** a depth map; the boat takes the ground when depth is less than draught.
+- **Anchor:** holds when enough chain is out (about 4–5 times the depth) and the boat has dragged it in; it drags if not.
+- **Wind** shifts slowly and has soft gusts, visible as darker patches on the water. No gusts in the first exercises.
+
+### Help for beginners, in the control layer and never inside the physics
+
+- **Sail help** trims the sheets for the present wind angle.
+- **Hold course:** with the wheel let go, the boat keeps its heading instead of wandering. It fades out as the player
+  steers, and is off in the exercise about weather helm.
+- Keys start gently and build up while held; the wheel returns to the middle by itself.
+
+### Tests (`sail.test.mjs`)
+
+Set the expected range first, tune the boat to reach it, and keep the test. These are targets for a typical cruising
+yacht of this size, not data from a real one:
+
+- In 12 kt of true wind: about 6–7 kt close-hauled, about 7.5–8.5 kt on a beam reach, about 5.5–7 kt running.
+- No progress to windward closer than about 40° to the true wind; best progress at about 42–48°.
+- Heel of about 15–20° close-hauled in 12 kt of wind; well over 25° in 20 kt with full sail, and less after reefing.
+- Sheets fully out on a beam reach: the sails flap and the boat slows. Sheets too tight: slower than well trimmed.
+- A tack from 6 kt carries through the wind; one started at 1–2 kt stalls head to wind ("in irons"), with a way out.
+- Engine: about 7–8 kt at full power; stopping from 6 kt in a few boat lengths; a tight turn of about 2–3 boat lengths.
+- With no wind and no engine the boat comes to rest and stays there. No force creates motion from nothing.
+- Same result at 30, 60, 120 and 144 frames a second. Port and starboard tack are mirror images.
+- Hands off for 60 s in every wind: no wild swings, no capsize, no broken numbers.
+
+## 6. The picture
+
+- **The sea is the heart of it.** A grid that moves with the camera, fine near the boat and coarse far away, shaped by
+  4–6 sine waves with real deep-water speeds (c ≈ 1.25 √λ). The same wave function runs in JavaScript, so the boat
+  floats on the waves that are seen. Keep the phases small on the processor side: phones lose precision on large numbers.
+- **Colour of the water** worked out in the shader: sky colour at flat angles, deep green-blue when looking down, sun
+  glitter, a lighter tone over shallows, foam on steep crests from about 12 kt of wind. No second drawing of the scene
+  for reflections.
+- **Keep water out of the boat:** the sea must not show inside the cockpit when the boat heels or pitches. Mask the hull
+  opening with the stencil or the depth buffer. Prove this in session 1, because it is easy to find too late.
+- **Wake and bow wave:** a foam trail and a V of about 19° each side, growing with speed.
+- **The yacht:** hull, deck, cockpit, wheel that turns, rudder, keel, mast, boom, stays. Sails are curved meshes that
+  fill, change side, flap and shrink when reefed, with telltales. The propeller is visible in the underwater view.
+- **The bay:** hills, woods, a village, a harbour with a quay, pontoons and moored boats, a lighthouse, a beach, an
+  islet, an anchorage, and buoys. Use the IALA region A colours (red to port when entering) and say that region B is
+  the other way round. Draw sheets of shallow water where the ground rises.
+- **Weather:** light wind, moderate, fresh, rain, fog. **Time of day:** dawn, midday, dusk, night with correct
+  navigation lights, the lighthouse and lit harbour lights. Match the `lights` lesson.
+- **Views:** behind the boat, at the wheel, from above, and **under water** to see the keel and rudder at work.
+- **Wind made visible:** a switch that draws thin wind streaks, plus small arrows for sail force, keel force and drive.
+
+### Speed, built in from the first session
+
+The flying game had to be repaired for this after it was finished. Start here with:
+
+1. **Draw between two physics steps**, for position, rotation, boom and sails. Otherwise the boat shakes against the
+   camera on 60 and 120 Hz screens.
+2. **A camera that follows by an exact formula over the frame's time**, not by a fixed fraction per frame.
+3. **Quality that adapts in small steps:** lower the resolution a little before removing detail, undo a step that does
+   not help, ignore the first seconds, and be able to climb back on a 60 Hz screen.
+4. Draw the sky after the solid things. Only send trees and houses that are in view.
+5. Redraw the 2D instruments at 30 times a second, not every frame.
+6. Stop completely when the tab is hidden or the section is left.
+
+Target: 60 frames a second on a phone of the last few years at Medium. Measure on a visible page: a hidden browser pane
+slows the animation and gives meaningless numbers.
+
+## 7. Controls
+
+| Move | Keyboard | Touch |
+|---|---|---|
+| Steer | ← → or A D | Drag on the left half of the picture |
+| Sheets in / out (both) | ↑ ↓ or W S | Slider on the right, "Sheets" |
+| Engine ahead / astern | Shift / N, 0 for neutral | The same slider when "Engine" is chosen |
+| Hoist or lower the sails | H | Button |
+| Reef, and shake it out | R, T | Button |
+| Anchor down / up | K | Button, shown when the boat is slow |
+| Mooring lines | M | Button, shown near the quay |
+| View | C | Icon |
+| Pause | P or Esc | Icon |
+| Start again | Backspace | Icon |
+
+- Steering right turns the bow right. Explain once that a tiller works the other way; the yacht has a wheel.
+- The game takes keys only while the picture has the focus. Browser shortcuts with Ctrl, Cmd or Alt pass through.
+- A controller: left stick steers, triggers work the sheets. Use a stick only after it has been seen at rest.
+- Touch targets are at least 44 px. Buttons are real HTML buttons with labels.
+
+## 8. On the screen
+
+- **Top left icons:** time of day, weather, view, exercises. **Top right icons:** full screen, start again, pause,
+  sound. Where the picture is short, the right-hand icons stand two by two. Icons are see-through with an outline.
+- **Instruments:** speed in knots and km/h, heading, depth, heel, and the main one: a **wind dial** with the boat in the
+  middle, the true and apparent wind, and the no-go zone shaded.
+- **A trim hint** for each sail: "flapping", "good", "too tight". Use words, not colour alone.
+- **A map** in full screen: north up, depths, buoys, the boat's track and the wind.
+- **The "what is happening" line**, for example: "The sail flaps: pull the sheet in or turn away from the wind." ·
+  "Close-hauled: the keel turns the side force into forward motion." · "Head to wind: the boat has stopped. Push the
+  boom out to one side and wait for the bow to turn."
+- Messages must stay between the icons on a 375 px wide phone, also in German and Turkish.
+- Sound starts off: wind, water along the hull, flapping sails, engine, creaking ropes, a distant gull.
+
+## 9. The exercises
+
+Each one sets the scene, shows two to four short steps, ticks them, and ends with "What you learned" and a lesson link.
+Each has a **"Show me"** button: an autopilot sails it while the wheel and sheets are seen to move.
+
+| # | Exercise | What the player does | Lesson |
+|---|---|---|---|
+| 1 | Leave the berth | Let go the lines, motor out between the buoys | `mooring`, `propulsion` |
+| 2 | Set the sails | Turn into the wind, hoist, bear away and stop the engine | `sailing` |
+| 3 | Find the trim | Sail help off: let the sheet out until it flaps, then pull in until it just stops | `sailing` |
+| 4 | Points of sail | Close-hauled, beam reach, running; compare the speeds | `sailing` |
+| 5 | Tack | Turn the bow through the wind; what to do when the boat stops halfway | `sailing` |
+| 6 | Gybe with care | Pull the boom in first, turn the stern through the wind, let it out | `sailing` |
+| 7 | Sail to windward | Reach a buoy straight upwind by tacking | `sailing` |
+| 8 | Too much wind | Feel the heel and the heavy wheel, then reef | `stability` |
+| 9 | Drop anchor | Stop head to wind in the right depth, let out enough chain, check that it holds | `anchoring` |
+| 10 | Who gives way? | Meet another sailing boat and a motor boat | `lights` |
+| 11 | Back alongside | Motor in slowly, use astern, make the lines fast | `docking`, `mooring` |
+| 12 | Night entry | Follow the lit buoys and the lighthouse home | `lights` |
+
+Free sailing is always available, from the berth, in the bay, or at anchor.
+
+Check the right-of-way and buoyage texts against the COLREGs and the IALA system before shipping, and keep the note that
+the game does not replace training.
+
+## 10. Sessions
+
+Each session is one branch and one pull request. It ends with tests, a check on desktop and phone sizes, a short report
+of what is not verified, and a stop for my "Ship it".
+
+1. **Proof of the hard parts.** The new tab; a test sea with waves; a simple hull floating on it with no water inside;
+   drawing between physics steps; a measured frame time. Check that the page's own redraws leave the canvas alone.
+2. **The boat sails.** The full physics with its tests, steering, sheets, engine, sail help and hold course. Simple looks.
+3. **The yacht and the bay.** The detailed yacht, moving sails, harbour, coast, buoys, depth, wake, the four views.
+4. **Controls and instruments.** Wind dial, trim hints, messages, touch controls, icons, full screen, map, pause, sound.
+5. **Exercises 1–8** with their steps, texts and tests.
+6. **Exercises 9–12 and "Show me"** for all twelve; controller support.
+7. **Weather, time of day, lights, sounds** and automatic quality, with before and after measurements.
+8. **The lesson "How a yacht sails"**, glossary words, links from the other pages, README counts, spec update and a final
+   review in all four languages.
+
+**Optional session 9:** a coaster with a bow thruster, to feel how slowly a heavy ship stops and turns.
+
+## 11. Done means
+
+- `sail.test.mjs` passes, including the autopilot finishing every exercise in every wind it is offered in.
+- `embed.py` reports every string translated and none unused, in TR, NL and DE.
+- `node tools/seo_content.mjs design/project/Main.dc.html >/dev/null` and `python3 tools/build.py` run clean.
+- Checked at 1440 × 900, 375 × 812 and 844 × 390, in full screen, in German and Turkish, with reduced motion, and with
+  the older WebGL 1. The browser console shows no errors.
+- The anatomy pages, the 3D structure models and the Study tab still work. Opening the page without visiting the game
+  starts no WebGL for it.
+- Report what was measured and what was not tried, such as a real iPhone, a real controller or the sound by ear.
+- After shipping: the Pages build reports success, the live files match the local ones, and the artifact is republished
+  from its live version, as the spec describes.
+
+## 12. Traps the flying game fell into
+
+| Trap | Do this |
+|---|---|
+| Drawing the raw physics steps | Draw between two steps (section 6) |
+| Long slow swings after the player lets go | Add the help layer and test the boat hands off for 60 s |
+| Automatic quality that could only go down | Test that it climbs back at a steady 16.7 ms a frame |
+| The iPhone has no full screen for a canvas | Fall back to a fixed layer that fills the window, with the safe areas |
+| Icons, map, messages and buttons overlapping on phones | Let one function place them all, from measured sizes |
+| The page's redraw resets styles the game has set | Compare and set them again every frame, or keep them out of the template |
+| An old version in the local preview | Remove the service worker and clear the caches before testing |
+| A faulty device reported as a controller took over | Ignore a stick until it has been seen at rest |
+| "Stopped" judged by speed through the air or water | Use speed over the ground |
+
+## 13. Notes from the sessions
+
+### Session 1 (18 December 2026): the sea, a simple hull, the loop
+
+Where the plan did not match the code, and what was done:
+
+- **The yacht's 2D drawing is not to scale.** Its length is about 50 units a metre, but the mast then stands under 4 m above the deck and the keel 1.4 m deep. The shapes and part names come from the drawing; the sizes come from the table in section 5.
+- **The page's renderer reuses elements by position and strips attributes it did not write**, so a redraw would reset a canvas. The page therefore holds only `<sail-view>`, and the game's canvas lives in its shadow root. It is made once and kept for the whole visit: one WebGL context.
+- **Water in the boat:** solved with the depth buffer, without a stencil. An unseen lid over the cockpit is drawn between the boat and the sea. When the rim itself goes under (about 35° of heel with the bow well up or down), water shows there, as it should.
+- **Generators:** run `sail.py` in any order with `study.py` and `hull3d.py`; they leave each other's blocks in place.
+- None of the glossary words of section 3 exist yet, so session 8 adds them all.
+
+The drive and the steering are stand-ins until session 2. `?saildebug` shows the frame time; `?sailwebgl1` forces WebGL 1.
