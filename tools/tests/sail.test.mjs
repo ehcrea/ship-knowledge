@@ -182,6 +182,17 @@ for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
   { const V = { ...F.between(F.begin('bay', 'fresh')[0]), u: 4 }, T = []; for (let i = 52; i; i--) T.push([i * 2 * -Math.sin(V.hdg), i * 2 * Math.cos(V.hdg), 1]); const O = new Float32Array(F.WAKE), k = F.wakeMesh(V, T, O); ok(k > 200 && k * 6 <= F.WAKE && O.subarray(0, k * 6).every(Number.isFinite), 'wake: ' + k); ok(F.wakeMesh({ ...V, u: 0 }, [], O) === 0, 'no way, no wake'); }
 }
 
+// ---------------- the instruments and the aids
+{
+  const set = (o) => Object.assign(boat(70, 12), o), [m, j] = F.bestTrim(boat(70, 12), F.apparent(boat(70, 12), 0)), hint = (o) => F.trimHint(set({ sm: m, sj: j, ...o }));
+  ok(hint({}).join() === 'good,good', 'trimmed well: ' + hint({})); ok(hint({ sm: m - 0.3, sj: j - 0.3 }).join() === 'tight,tight', 'sheets too tight'); ok(hint({ sm: m + 0.3, sj: j + 0.3 }).join() === 'loose,loose', 'sheets too loose'); ok(hint({ flapM: 1, flapJ: 1 }).join() === 'flap,flap', 'flapping'); ok(hint({ up: 0 }).join() === 'down,down', 'sails down'); { const S = boat(180, 12), b = F.bestTrim(S, F.apparent(S, 0)); Object.assign(S, { sm: b[0], sj: b[1], flapM: 0, flapJ: 0 }); ok(F.trimHint(S)[1] === 'hidden', 'dead downwind the mainsail shades the genoa'); }
+  // what the sail help sets is what the hint calls good, on every point of sail
+  for (const a of [50, 70, 90, 120, 140]) { const S = boat(a, 12); run(S, crew({ help: true }), 60); ok(F.trimHint(S).every((h) => h === 'good'), `sail help at ${a}: ${F.trimHint(S)}`); }
+  for (const [S, w] of [[boat(90, 0), 'still'], [boat(90, 12), 'sailing'], [boat(90, 40), 'storm']]) { const h = F.hear(S); for (const k of ['wind', 'water', 'flap', 'eng', 'creak']) within(h[k], 0, 1, w + ' sound ' + k); ok(Number.isFinite(h.whistle + h.rpm), 'pitches'); } ok(F.hear(boat(90, 20)).wind > F.hear(boat(90, 7)).wind, 'more wind is louder');
+  // arrows and streaks: whole triangles, finite, within the buffer, and the arrows point the right way
+  for (const a of [60, 90, 150]) { const S = boat(a, 12); run(S, crew({ help: true }), 60); const V = F.between(S), O = new Float32Array(F.AIDS), [s, k] = F.aids(V, [12, 6, 12], O); ok(k % 3 === 0 && s % 3 === 0 && k > s && k * F.NF <= F.AIDS && O.subarray(0, k * F.NF).every(Number.isFinite), 'aids: ' + [s, k]); ok(V.fs[0] > 0, 'the sails drive forward at ' + a); ok(V.fs[1] * V.fs[2] < 0, 'the keel pushes against the sails at ' + a); }
+}
+
 // Automatic quality: steps down when slow, climbs back at a steady 16.7 ms, and undoes steps that bring nothing
 {
   const go = (A, ft, secs) => { for (let i = 0; i < secs * 60; i++) { A.ft = typeof ft === 'function' ? ft(A) : ft; SAIL.autoQ(A, 1 / 60); } return A; };

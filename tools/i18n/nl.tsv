@@ -3333,10 +3333,6 @@ vvx5xe	De wind komt bijna recht van achteren. Draai je verder, dan zwaait de gie
 1tp2ffn	Voor de wind: de wind komt van achteren en voelt aan boord dus zwak.
 1dgo27t	Halve wind: met de wind van opzij zeilt het jacht het snelst.
 o0t0zx	Aan de wind: de kiel zet de zijwaartse trekkracht van de zeilen om in voorwaartse beweging.
-eb86ys	van voren
-1sh6qlv	van achteren
-1uao0w9	van stuurboord
-15bp9js	van bakboord
 1ern8e8	{n} knopen
 16kq6y1	Ware wind
 w2227k	Wind aan boord
@@ -3356,9 +3352,7 @@ vlizn8	Rif steken
 1povdhk	Rif uithalen
 9udzfm	Achteruit
 ky4lc5	Stop
-qdvq5l	Beeld
 1gyx4pf	Sleep zijwaarts over het beeld om te sturen. Laat je los, dan houdt het jacht koers. Met zeilhulp aan stelt de bemanning de schoten voor je af; trek je zelf aan een schoot, dan neem jij het over.
-191l3b8	Toetsen: ← en → sturen, ↑ en ↓ trekken de schoten aan en vieren ze, Shift en N laten de motor vooruit en achteruit draaien, 0 stopt hem, H hijst of strijkt de zeilen, R en T steken een rif en halen het uit, L is zeilhulp, C wisselt van aanzicht, P pauzeert. Klik eerst op het beeld.
 sw7tsa	Het jacht ligt vast aan de steiger. Zet de motor vooruit en de lijnen gaan los. De uitgang is in het westen, tussen de twee lichten.
 b80m4p	De kiel heeft de bodem geraakt en het jacht zit vast. Strijk de zeilen en vaar achteruit, of begin opnieuw.
 63cqum	Het jacht heeft iets geraakt. Stop de motor, kijk om je heen en duw langzaam af.
@@ -3371,3 +3365,26 @@ ugqrbw	meer dan 15 m
 voycnp	In de baai
 1kot296	In de haven
 10kij1d	Het zeilen is vereenvoudigd, maar klopt met de lessen. Het vervangt geen opleiding. De oefeningen komen nog.
+5t2l46	klappert
+180e37p	te strak
+1046e7b	te los
+1xgxm1k	goed
+h4k3yt	gestreken
+ihgmv8	geen wind
+nlclkm	achter het grootzeil
+1kc6fv5	N
+jteckl	Toon wind en krachten
+1q4eyv8	Tijd
+1dvvwok	Geluid
+1t128ur	Volledig scherm verlaten
+lvozxc	Volledig scherm
+1akke0o	Wissel tussen schoten en motor
+1xz14fp	Koers
+eitpb1	Genua
+70iyi7	Zeilkracht
+1ea5zwn	Deel vooruit
+rg26bb	Kielkracht
+5tl0e3	Windwijzer: de boot in het midden met de boeg omhoog. De volle pijl is de ware wind, de open pijl de wind aan boord. In het gekleurde deel kan geen boot zeilen.
+y8hfud	Kaart van de baai, noorden boven
+1viasx7	Beeld en geluid
+bztkjr	Toetsen: ← en → sturen, ↑ en ↓ trekken de schoten aan en vieren ze, Shift en N laten de motor vooruit en achteruit draaien, 0 stopt hem, H hijst of strijkt de zeilen, R en T steken een rif en halen het uit, L is zeilhulp, C wisselt van aanzicht, V toont wind en krachten, X versnelt de tijd, F is volledig scherm, O is geluid, P pauzeert, Backspace begint opnieuw. Klik eerst op het beeld.

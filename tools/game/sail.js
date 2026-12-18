@@ -1,5 +1,5 @@
 // Set sail!: a 3D sailing game. Plain WebGL, no library. Installed into the page by sail.py; edit this file, not that block.
-// Sessions 1 to 3 of docs/PLAN_SET_SAIL.md: the sea, the yacht, the physics of sailing, and the bay with its harbour.
+// Sessions 1 to 4 of docs/PLAN_SET_SAIL.md: the sea, the yacht, the physics of sailing, the bay, and the instruments and controls.
 // The physics is simplified but true to the lessons; its numbers are those of a typical cruising yacht, not of a real one.
 //
 // World: x east, y up, z south, in metres. Boat: x forward, y up, z to starboard, with the origin amidships on the waterline.
@@ -100,11 +100,11 @@ const SAIL = ((t) => {
   const M = { heave: [2.6, 0.45], pitch: [2.9, 0.4], heel: [Math.sqrt(G * B.gm) / (0.4 * B.beam), 0.16] };
   function newState(sea, o) {
     const S = Object.assign({ t: 0, acc: 0, p: [0, 0, 0], hdg: 340 * RAD, pitch: 0, heel: 0, u: 0, v: 0, r: 0, vy: 0, vp: 0, vh: 0, sea: sea || mkSea('moderate', 250 * RAD),
-      wind: null, up: 1, reef: 0, eng: 0, rud: 0, sm: 0.5, sj: 0.5, boom: 0, jib: 0, vb: 0, vj: 0, flapM: 0, flapJ: 0, bM: 0, bJ: 0, keepTo: null, helm: 0, awaS: null, bang: 0, spin: 0, land: false, moored: false, depth: 99, pen: 0, ground: 0, hitT: 0, hitV: 0 }, o);
+      wind: null, up: 1, reef: 0, eng: 0, rud: 0, sm: 0.5, sj: 0.5, boom: 0, jib: 0, vb: 0, vj: 0, flapM: 0, flapJ: 0, bM: 0, bJ: 0, keepTo: null, helm: 0, awaS: null, bang: 0, spin: 0, air: [0, 0], fs: [0, 0, 0], land: false, moored: false, depth: 99, pen: 0, ground: 0, hitT: 0, hitV: 0 }, o);
     if (!S.wind) S.wind = { v: 12 * KT, from: S.sea.from, gust: 0.12, shift: 3 * RAD };
     const w = under(S.sea, S, 0); S.p[1] = w.h; S.pitch = Math.atan(w.al); S.heel = -Math.atan(w.ac); S.w0 = w; keep(S); return S;
   }
-  const keep = (S) => { S.o = { p: S.p, hdg: S.hdg, pitch: S.pitch, heel: S.heel, t: S.t, boom: S.boom, jib: S.jib, rud: S.rud, flapM: S.flapM, flapJ: S.flapJ, bM: S.bM, bJ: S.bJ }; };
+  const keep = (S) => { S.o = { p: S.p, hdg: S.hdg, pitch: S.pitch, heel: S.heel, t: S.t, boom: S.boom, jib: S.jib, rud: S.rud, flapM: S.flapM, flapJ: S.flapJ, bM: S.bM, bJ: S.bJ, air: S.air }; };
 
   // ---------------- the wind
   // It comes from S.wind.from (radians, clockwise from north) at S.wind.v m/s, shifts slowly by a few degrees, and has soft
@@ -212,7 +212,7 @@ const SAIL = ((t) => {
     // heel: the sails push her over; her weight, hanging off to windward of the buoyancy, pushes back
     const ix = B.m * (0.4 * B.beam) ** 2, [wn, z] = M.heel, wh = -Math.atan(w.ac), wo = -Math.atan(o.ac);
     S.vh += (F.heelM - B.m * G * GZ(S.heel - wh)) / ix * dt - 2 * z * wn * (S.vh - (wh - wo) / dt) * dt; S.heel += S.vh * dt;
-    S.F = F; S.spin = (S.spin + S.eng * 14 * dt) % TAU;
+    S.F = F; { const w = windAt(S), k = dt * 4, f = S.fs; S.air = [S.air[0] + w.x * dt, S.air[1] + w.z * dt]; S.fs = [f[0] + (F.FM.x + F.FJ.x - f[0]) * k, f[1] + (F.FM.y + F.FJ.y - f[1]) * k, f[2] + (F.KY - f[2]) * k]; } S.spin = (S.spin + S.eng * 14 * dt) % TAU;
     if (S.moored) { if (Math.abs(S.eng) > 0.05 || S.up > 0.3) S.moored = false; else { S.u = S.v = S.r = 0; S.p = [S.tie[0], S.p[1], S.tie[1]]; S.hdg = S.tie[2]; S.keepTo = null; } } // the lines hold her until the engine or the sails pull
     if (S.land) touch(S, dt);
   }
@@ -246,6 +246,16 @@ const SAIL = ((t) => {
     if (twa < 36) return kt < 1 ? 'irons' : 'close'; if (Math.abs(S.heel) / DEG > 27) return 'heel'; if (S.flapM > 0.5 || S.flapJ > 0.5) return 'flap';
     if (bestTrim(S, A)[0] - S.sm > 0.18) return 'tight'; return twa > 168 ? 'gybe' : twa > 135 ? 'run' : twa > 58 ? 'reach' : 'haul';
   }
+  // How each sail stands, in one word for each: [main, genoa]
+  function trimHint(S) {
+    if (S.up < 0.9) return ['down', 'down']; const A = apparent(S, 0); if (A.v < 1) return ['calm', 'calm']; const b = bestTrim(S, A), dead = Math.abs(A.awa) / DEG > 150;
+    return [[S.flapM, b[0] - S.sm, S.sm - b[0]], [S.flapJ, b[1] - S.sj, S.sj - b[1]]].map(([f, tight, loose], i) => f > 0.4 ? 'flap' : tight > 0.14 ? 'tight' : loose > 0.14 ? 'loose' : i && dead ? 'hidden' : 'good');
+  }
+  // What there is to hear, each from 0 to 1 (pitch in Hz)
+  function hear(S) {
+    const A = apparent(S, 0), v = A.v, way = Math.abs(S.u);
+    return { wind: clamp((v - 1.5) / 14, 0, 1) ** 1.4, whistle: 350 + 55 * v, water: clamp(way / 4.5, 0, 1) ** 1.6, flap: S.up * Math.max(S.flapM, S.flapJ) * clamp(v / 9, 0, 1), eng: S.eng ? 0.35 + 0.65 * Math.abs(S.eng) : 0, rpm: 24 + 26 * Math.abs(S.eng), creak: clamp(Math.abs(S.vh) * 6 + Math.abs(S.heel) * 0.8, 0, 1) * S.up };
+  }
   // Where a sail begins: under way in the bay, or tied up to the pontoon with the sails down
   const START = { bay: () => [{ p: [0, 0, 0], hdg: 340 * RAD, u: 3 }, {}], berth: () => [{ p: [BERTH.x, 0, BERTH.z], hdg: BERTH.hdg, up: 0, moored: true, tie: [BERTH.x, BERTH.z, BERTH.hdg] }, { sails: false }] };
   function begin(where, sea, wind) { const [o, c] = START[where](); return [newState(mkSea(sea, 250 * RAD, true), { land: true, ...o, ...(wind ? { wind } : {}) }), { ...CREW(), ...c }]; }
@@ -255,7 +265,7 @@ const SAIL = ((t) => {
   // boat, and the sea, where they are at that moment, so the motion is even at any frame rate.
   function between(S) {
     const u = clamp(S.acc / STEP, 0, 1), o = S.o, f = (a, b) => a + (b - a) * u;
-    return { t: f(o.t, S.t), p: [f(o.p[0], S.p[0]), f(o.p[1], S.p[1]), f(o.p[2], S.p[2])], hdg: o.hdg + turn(S.hdg - o.hdg) * u, pitch: f(o.pitch, S.pitch), heel: f(o.heel, S.heel), boom: f(o.boom, S.boom), jib: f(o.jib, S.jib), rud: f(o.rud, S.rud), flapM: f(o.flapM, S.flapM), flapJ: f(o.flapJ, S.flapJ), bM: f(o.bM, S.bM), bJ: f(o.bJ, S.bJ), up: S.up, reef: S.reef, u: S.u, spin: S.spin, land: S.land, sea: S.sea, wind: S.wind };
+    return { t: f(o.t, S.t), p: [f(o.p[0], S.p[0]), f(o.p[1], S.p[1]), f(o.p[2], S.p[2])], hdg: o.hdg + turn(S.hdg - o.hdg) * u, pitch: f(o.pitch, S.pitch), heel: f(o.heel, S.heel), boom: f(o.boom, S.boom), jib: f(o.jib, S.jib), rud: f(o.rud, S.rud), flapM: f(o.flapM, S.flapM), flapJ: f(o.flapJ, S.flapJ), bM: f(o.bM, S.bM), bJ: f(o.bJ, S.bJ), up: S.up, reef: S.reef, u: S.u, spin: S.spin, air: [f(o.air[0], S.air[0]), f(o.air[1], S.air[1])], fs: S.fs, land: S.land, sea: S.sea, wind: S.wind };
   }
   // The boat's own axes in the world: forward, up, starboard. Bow up and heel to starboard are positive.
   function axes(V) {
@@ -371,7 +381,21 @@ const SAIL = ((t) => {
     const cr = Math.cos(V.rud), sr = Math.sin(V.rud), rp = (d, y, z) => [-5.8 - d * cr - z * sr, y, d * sr - z * cr]; for (const z of [-0.05, 0.05]) four(rp(-0.15, 0.05, z), rp(0.5, 0.05, z), rp(0.42, -1.7, z), rp(-0.1, -1.7, z), LEADC); four(rp(0.5, 0.05, -0.05), rp(0.5, 0.05, 0.05), rp(0.42, -1.7, 0.05), rp(0.42, -1.7, -0.05), LEADC); four(rp(-0.1, -1.7, -0.05), rp(0.42, -1.7, -0.05), rp(0.42, -1.7, 0.05), rp(-0.1, -1.7, 0.05), LEADC);
     return n / NF;
   }
-  const WAKE = 6 * 6 * 3 * 64, LEADC = rgb('#4A5A66'), MOVE = 32000; // numbers kept ready for the moving parts
+  // ---------------- the aids, when they are switched on: streaks that drift with the true wind, and arrows for the forces
+  const AIDS = 12000, ORANGE = rgb('#F08A24'), BLUE = rgb('#4FB3E8'), LIME = rgb('#7BC950');
+  function aids(V, eye, O) {
+    let n = 0; const A = axes(V), put = (p, c) => { O[n++] = p[0]; O[n++] = p[1]; O[n++] = p[2]; O[n++] = 0; O[n++] = 1; O[n++] = 0; O[n++] = c[0]; O[n++] = c[1]; O[n++] = c[2]; O[n++] = 3; };
+    // a flat strip from a to b that turns its broad side to the eye; w: half its width at each end
+    const strip = (a, b, wa, wb, c) => { const d = sub(b, a), q = norm(cross(d, sub(eye, a))); for (const [p, w] of [[a, -wa], [b, -wb], [b, wb], [a, -wa], [b, wb], [a, wa]]) put(add(p, mul(q, w)), c); };
+    const W = windAt({ wind: V.wind, p: V.p, t: V.t }), d = [W.x / (W.v || 1), 0, W.z / (W.v || 1)], w = 64, m = (v) => v - w * Math.floor(v / w), len = clamp(W.v * 0.45, 0.4, 4.5);
+    if (W.v > 0.4) for (let i = 0; i < 70; i++) { const p = [m(i * 23.71 + V.air[0] - V.p[0]) - w / 2, 1.2 + (i * 5.3) % 15 - V.p[1], m(i * 41.17 + V.air[1] - V.p[2]) - w / 2], far = Math.hypot(...sub(p, eye)); if (far < 5 || Math.abs(p[0]) > w / 2 - 2 || Math.abs(p[2]) > w / 2 - 2) continue; const t = 0.0011 * far + 0.006; strip(p, add(p, mul(d, len)), t * 0.2, t, [0.97, 0.99, 1]); }
+    const streaks = n / NF, arrow = (from, v, c) => { const l = Math.hypot(...v); if (l < 0.5) return; const e = add(from, v), h = Math.min(1.2, l * 0.4), b = sub(e, mul(v, h / l)); strip(from, b, 0.13, 0.13, c); strip(b, e, 0.5, 0.001, c); };
+    // 1 m for each 1000 newton, no longer than 10 m
+    const size = (x) => Math.sign(x) * Math.min(10, Math.abs(x) / 1000), fx = V.fs[0], fy = V.fs[1], k = Math.max(1, Math.hypot(fx, fy) / 10000), at = place(A, [0.4, 7.5, 0]);
+    arrow(at, add(mul(A.f, fx / 1000 / k), mul(A.s, fy / 1000 / k)), ORANGE); arrow(add(at, mul(A.u, -0.4)), mul(A.f, fx / 1000 / k), LIME); arrow(place(A, [0.35, -1.1, 0]), mul(A.s, size(V.fs[2])), BLUE);
+    return [streaks, n / NF];
+  }
+  const WAKE = 6 * 6 * 6 * 70, LEADC = rgb('#4A5A66'), MOVE = 32000; // numbers kept ready for the moving parts
   // ---------------- the land: the ground with its woods, the harbour, the village and the lighthouse, all made once
   const rnd = (i) => { const v = Math.sin(i * 127.1 + 11.7) * 43758.5453; return v - Math.floor(v); };
   function worldMesh() {
@@ -430,14 +454,14 @@ const SAIL = ((t) => {
   function wakeMesh(V, trail, O) {
     const P = [[V.p[0], V.p[2]], ...trail.slice().reverse().map((q) => [q[0], q[1], q[2]])], sh = Math.sin(V.hdg), ch = Math.cos(V.hdg), sp = clamp(V.u / 3.6, 0, 1.2) ** 1.5; let n = 0; if (sp < 0.02 && !trail.length) return 0;
     const D = [0]; for (let i = 1; i < P.length; i++) D.push(D[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1])); const len = D[D.length - 1];
-    const R = []; let j = 0; for (let s = 0; s <= 96; s += s < 16 ? 1.5 : 3) { // s: metres behind the bow
+    const R = []; let j = 0; for (let s = 0; s <= 96; s += s < 45 ? 1 : 3) { // s: metres behind the bow
       const a = s - 7.2; if (a > len) break; let x, z, dx = sh, dz = -ch, st = sp; if (a <= 0) { x = V.p[0] - sh * a; z = V.p[2] + ch * a; } else { while (j + 2 < D.length && D[j + 1] < a) j++; const k = (a - D[j]) / Math.max(0.01, D[j + 1] - D[j]), l = Math.max(0.01, D[j + 1] - D[j]); x = P[j][0] + (P[j + 1][0] - P[j][0]) * k; z = P[j][1] + (P[j + 1][1] - P[j][1]) * k; dx = (P[j][0] - P[j + 1][0]) / l; dz = (P[j][1] - P[j + 1][1]) / l; st = P[j + 1][2]; }
-      R.push({ x, z, dx, dz, s, st });
+      R.push({ x, z, dx, dz, s, st: st * clamp((len + 7.2 - s) / 8, 0, 1) }); // a young wake fades out at its end
     }
     const pt = (q, off, al, u) => { const x = q.x - q.dz * off, z = q.z + q.dx * off, rx = x - V.p[0], rz = z - V.p[2]; O[n++] = rx; O[n++] = height(V.sea, x, z, V.t, Math.hypot(rx, rz)) - V.p[1] + 0.035; O[n++] = rz; O[n++] = al; O[n++] = u; O[n++] = q.s; };
-    const strip = (off, wid, al) => { for (let i = 0; i + 1 < R.length; i++) { const a = R[i], b = R[i + 1], A = al(a), E = al(b); if (A < 0.01 && E < 0.01) continue; const oa = off(a), ob = off(b), wa = wid(a), wb = wid(b); for (const [q, o, l, u] of [[a, oa - wa, A, -1], [b, ob - wb, E, -1], [b, ob + wb, E, 1], [a, oa - wa, A, -1], [b, ob + wb, E, 1], [a, oa + wa, A, 1]]) pt(q, o, l, u); } };
+    const strip = (off, wid, al, parts = 1) => { for (let i = 0; i + 1 < R.length; i++) { const a = R[i], b = R[i + 1], A = al(a), E = al(b); if (A < 0.01 && E < 0.01) continue; const oa = off(a), ob = off(b), wa = wid(a), wb = wid(b); for (let k = 0; k < parts; k++) { const u = -1 + 2 * k / parts, w = -1 + 2 * (k + 1) / parts; for (const [q, o, l, v] of [[a, oa + wa * u, A, u], [b, ob + wb * u, E, u], [b, ob + wb * w, E, w], [a, oa + wa * u, A, u], [b, ob + wb * w, E, w], [a, oa + wa * w, A, w]]) pt(q, o, l, v); } } };
     for (const sd of [-1, 1]) strip((q) => sd * (q.s < 13 ? Math.max(halfB(7.2 - q.s) * 1.0, 0.1) + q.s * 0.1 : 2.2 + 1.3 + (q.s - 13) * 0.33), (q) => 0.35 + q.s * 0.018, (q) => q.st * Math.exp(-q.s / 34) * 0.9);
-    strip(() => 0, (q) => 1.0 + 0.9 * (1 - Math.exp(-Math.max(0, q.s - 14) / 6)) + Math.max(0, q.s - 14) * 0.03, (q) => (q.s < 14 ? 0 : q.st * 0.85 * Math.min(1, (q.s - 13) / 5) * Math.exp(-(q.s - 14) / 30)));
+    strip(() => 0, (q) => 1.0 + 0.9 * (1 - Math.exp(-Math.max(0, q.s - 14) / 6)) + Math.max(0, q.s - 14) * 0.03, (q) => (q.s < 14 ? 0 : q.st * 0.85 * Math.min(1, (q.s - 13) / 5) * Math.exp(-(q.s - 14) / 30)), 4);
     return n / 6;
   }
   // The sea's grid: rings around the boat, fine near her and ever wider towards the horizon.
@@ -457,7 +481,7 @@ const SAIL = ((t) => {
   const BVS = 'attribute vec3 p,n,c;attribute float k;uniform mat4 VP,Mo;varying vec3 vn,vc,vw;varying vec2 vk;void main(){vec4 w=Mo*vec4(p,1.);vw=w.xyz;vn=mat3(Mo[0].xyz,Mo[1].xyz,Mo[2].xyz)*n;vc=c;vk=vec2(k,p.y);gl_Position=VP*w;}';
   // uw: the colour of the water when the eye is below the surface (its fourth number then says so)
   const FAR = 'uniform vec4 uw;vec3 deep(vec3 d){return uw.rgb*(.95+.55*d.y);}vec3 far(vec3 o,vec3 v,float D){if(uw.a>0.)return mix(deep(-v),o*vec3(1.0,1.4,1.45)+vec3(.02,.07,.08),exp(-D/26.));return mix(o,sky(normalize(vec3(-v.x,0.,-v.z))),1.-exp(-D*D/(5200.*5200.)));}';
-  const BFS = SKY + FAR + 'uniform vec3 eye;uniform vec4 flat_;varying vec3 vn,vc,vw;varying vec2 vk;void main(){if(flat_.a>0.){gl_FragColor=vec4(flat_.rgb,1.);return;}vec3 v=normalize(eye-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;'
+  const BFS = SKY + FAR + 'uniform vec3 eye;uniform vec4 flat_;varying vec3 vn,vc,vw;varying vec2 vk;void main(){if(flat_.a>0.){gl_FragColor=vec4(flat_.rgb,1.);return;}if(vk.x>2.95){gl_FragColor=vec4(vc,1.);return;}vec3 v=normalize(eye-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;'
     + 'float hu=step(.5,vk.x)*step(vk.x,1.5),cl=step(1.5,vk.x);vec3 c=vc;if(hu>.5)c=vk.y<.06?vec3(.48,.18,.12):vk.y<.17?vec3(.95,.94,.91):vc;'
     + 'vec3 l=vec3(.52,.58,.64)*(.8+.2*n.y)+vec3(.74,.69,.60)*max(dot(n,sun),0.);if(cl>.5){l+=vec3(.46,.42,.34)*max(-dot(n,sun),0.);c*=1.-.10*smoothstep(.03,.0,abs(fract((vk.x-2.)*7.)-.5));}float f=pow(1.-max(dot(n,v),0.),4.);vec3 o=c*l;o=mix(o,sky(reflect(-v,n)),hu*f*.35);o+=hu*vec3(.35)*pow(max(dot(reflect(-sun,n),v),0.),40.);gl_FragColor=vec4(far(o,v,length(eye-vw))+dith(),1.);}';
   const NOISE = 'float hs(PR vec2 c){PR vec3 q=fract(vec3(c.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}float ns(PR vec2 x,float m){PR vec2 i=floor(x),f=x-i;f=f*f*(3.-2.*f);PR vec2 a=mod(i,m),b=mod(i+1.,m);return mix(mix(hs(a),hs(vec2(b.x,a.y)),f.x),mix(hs(vec2(a.x,b.y)),hs(b),f.x),f.y);}';
@@ -483,7 +507,7 @@ const SAIL = ((t) => {
     + 'if(dep<.9&&pos.z>0.){PR vec2 o=vw.xz+org;c=mix(c,vec3(.93,.95,.94),smoothstep(.45,.7,ns(o*1.5,96.)*.6+.5*(1.-dep/.9)+h*.5)*.75*(1.-smoothstep(300.,900.,d)));}'
     + 'vec3 hz=sky(normalize(vec3(-v.x,.0,-v.z)));c=mix(c,hz,1.-exp(-d*d/(5200.*5200.)));gl_FragColor=vec4(c+dith(),1.);}';
   // the wake: a strip that fades to both edges, broken up by noise that stays with the water
-  const KVS = 'attribute vec3 p;attribute vec3 k;uniform mat4 VP;varying PR vec3 vw;varying vec3 vk;void main(){vw=p;vk=k;gl_Position=VP*vec4(p,1.);}';
+  const KVS = 'attribute vec3 p;attribute vec3 k;uniform mat4 VP;varying PR vec3 vw;varying vec3 vk;void main(){vw=p;vk=k;vec4 g=VP*vec4(p,1.);g.z=g.w+(g.z-g.w)*g.w/max(g.w-.6,.3);gl_Position=g;}'; // judged 0.6 m nearer than it lies, or small crests cut holes in it
   const KFS = 'uniform PR vec2 org;varying PR vec3 vw;varying vec3 vk;' + NOISE + 'void main(){PR vec2 o=vw.xz+org;float e=1.-vk.y*vk.y,n=.55*ns(o*1.,64.)+.45*ns(o*4.,256.);gl_FragColor=vec4(.93,.96,.96,clamp(vk.x*e*smoothstep(.45-vk.x*.5,1.15-vk.x*.35,n+.2),0.,.9));}';
   const SVS = 'attribute vec2 a;uniform vec3 R,U,F;varying vec3 d;void main(){gl_Position=vec4(a,1.,1.);d=F+a.x*R+a.y*U;}';
   const SFS = SKY + FAR + 'varying vec3 d;void main(){vec3 v=normalize(d);if(uw.a>0.){gl_FragColor=vec4(deep(v)+dith(),1.);return;}vec3 c=sky(v);c+=vec3(1.,.95,.85)*smoothstep(.9996,.9999,dot(v,sun));gl_FragColor=vec4(c+dith(),1.);}';
@@ -518,7 +542,7 @@ const SAIL = ((t) => {
   const STILL = !!(has && matchMedia('(prefers-reduced-motion: reduce)').matches), COARSE = !!(has && matchMedia('(pointer: coarse)').matches);
   // ?sailwebgl1 in the address forces the older WebGL 1, and ?saildebug shows the frame time (both for testing)
   const QS = typeof location !== 'undefined' && typeof location.search === 'string' ? location.search : '';
-  const G0 = { host: null, box: null, cv: null, R: null, S: null, C: CREW(), keys: {}, trail: [], pulse: 0, gone: 0, msg: '', msgT: 0, drag: null, cam: 0, eye: null, want: null, run: false, paused: false, t0: 0, off: false, A: { lvl: COARSE ? 1 : 2, low: 1, ft: 0 }, n: 0, cpu: 0 };
+  const G0 = { host: null, box: null, cv: null, R: null, S: null, C: CREW(), keys: {}, trail: [], pulse: 0, gone: 0, msg: '', msgT: 0, fast: false, mapN: 0, aids: false, sound: false, mode: 'sheets', track: [], where: 'bay', touch: COARSE, drag: null, cam: 0, eye: null, want: null, run: false, paused: false, t0: 0, off: false, A: { lvl: COARSE ? 1 : 2, low: 1, ft: 0 }, n: 0, cpu: 0 };
   const WINDS = { light: [7, 0.1, 'calm'], moderate: [12, 0.12, 'moderate'], strong: [20, 0.15, 'fresh'] }; // knots, gusts, sea
   const VIEWS = ['behind', 'wheel', 'above', 'under'];
   function setup(cv) {
@@ -536,7 +560,7 @@ const SAIL = ((t) => {
     const DN = 320, px = new Uint8Array(DN * DN); for (let j = 0; j < DN; j++) for (let i = 0; i < DN; i++) px[j * DN + i] = Math.round(clamp(-ground(((i + 0.5) / DN - 0.5) * 2 * SPAN, ((j + 0.5) / DN - 0.5) * 2 * SPAN) / 16, 0, 1) * 255);
     const dm = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, dm); gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1); gl.texImage2D(gl.TEXTURE_2D, 0, gl.LUMINANCE, DN, DN, 0, gl.LUMINANCE, gl.UNSIGNED_BYTE, px); for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
     const kb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, kb); gl.bufferData(gl.ARRAY_BUFFER, WAKE * 4, gl.DYNAMIC_DRAW);
-    return { gl, two, boat, sea, sky, wake, land: mk(w.land), built: mk(w.built), trees: mk(w.trees), buoys, dm, foam: { b: kb, a: new Float32Array(WAKE) }, out: mk(m.out), inside: mk(m.inside), lid: mk(m.lid), move: { b: mv, n: 0, a: new Float32Array(MOVE) }, full: mk([-1, -1, 3, -1, -1, 3]), grids: {}, on: 0 };
+    return { gl, two, boat, sea, sky, wake, land: mk(w.land), built: mk(w.built), trees: mk(w.trees), buoys, dm, foam: { b: kb, a: new Float32Array(WAKE) }, aid: { b: (() => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, AIDS * 4, gl.DYNAMIC_DRAW); return b; })(), a: new Float32Array(AIDS) }, out: mk(m.out), inside: mk(m.inside), lid: mk(m.lid), move: { b: mv, n: 0, a: new Float32Array(MOVE) }, full: mk([-1, -1, 3, -1, -1, 3]), grids: {}, on: 0 };
   }
   function gridOf(R, seg) {
     if (R.grids[seg]) return R.grids[seg]; const { gl } = R, g = grid(seg), v = gl.createBuffer(), i = gl.createBuffer();
@@ -587,6 +611,10 @@ const SAIL = ((t) => {
     // the sky last, only where nothing else stands
     gl.depthMask(false); use(R, R.sky); const F = norm(sub(cam.at, cam.eye)), X = norm(cross(F, cam.up)), Y = cross(X, F), ty = 1 / VP_y(cam, w, h), tx = ty * w / h;
     gl.uniform3fv(R.sky.u.R, mul(X, tx)); gl.uniform3fv(R.sky.u.U, mul(Y, ty)); gl.uniform3fv(R.sky.u.F, F); gl.uniform4fv(R.sky.u.uw, uw); gl.bindBuffer(gl.ARRAY_BUFFER, R.full.b); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.drawArrays(gl.TRIANGLES, 0, 3); gl.depthMask(true);
+    if (G0.aids && !mode && V.fs) { // the streaks hide behind things, the arrows show through them: half of them is under water
+      const [a, n] = aids(V, cam.eye, R.aid.a); use(R, R.boat); gl.uniformMatrix4fv(b.Mo, false, [...id, 0, 0, 0, 1]); gl.uniform4fv(b.flat_, [0, 0, 0, 0]); gl.bindBuffer(gl.ARRAY_BUFFER, R.aid.b); gl.bufferSubData(gl.ARRAY_BUFFER, 0, R.aid.a.subarray(0, n * NF)); [[0, 3, 0], [1, 3, 12], [2, 3, 24], [3, 1, 36]].forEach(([i, k, o]) => gl.vertexAttribPointer(i, k, gl.FLOAT, false, NF * 4, o));
+      if (!cam.under) gl.drawArrays(gl.TRIANGLES, 0, a); gl.disable(gl.DEPTH_TEST); gl.drawArrays(gl.TRIANGLES, a, n - a); gl.enable(gl.DEPTH_TEST);
+    }
   }
   const VP_y = (cam, w, h) => 1 / Math.tan(Math.max(cam.fov, w < h ? 1.15 : 0) / 2);
   function size() {
@@ -599,11 +627,12 @@ const SAIL = ((t) => {
     const K = G0.keys, C = G0.C, want = G0.drag ? G0.drag.v : (K.right ? 1 : 0) - (K.left ? 1 : 0), k = want ? 1.6 : 2.6;
     C.rud += clamp(want - C.rud, -k * dt, k * dt);
     let sh = (K.out ? 1 : 0) - (K.in ? 1 : 0); if (!sh && G0.pulse) { sh = Math.sign(G0.pulse); G0.pulse = Math.abs(G0.pulse) <= dt ? 0 : G0.pulse - sh * dt; }
+    if (G0.sheetTo != null) { const d = G0.sheetTo - G0.S.sm; if (Math.abs(d) < 0.01) { G0.sheetTo = null; G0.S.sj = G0.S.sm; } else sh = clamp(d * 12, -1, 1); }
     if (sh && C.help) { C.help = false; tellPage(); } C.sheet = sh; // whoever takes the sheets in hand trims alone from then on
     const e = (K.ahead ? 1 : 0) - (K.astern ? 1 : 0); if (e) C.eng = clamp(C.eng + e * dt * 0.7, -1, 1);
   }
-  const tellPage = () => { if (G0.onChange) G0.onChange(); };
-  // ---------------- the small readout over the picture, and the line that says what is happening
+  const tellPage = () => { if (G0.onChange) G0.onChange(); buttons(); };
+  // ---------------- the line that says what is happening, and the instruments
   const says = () => ({ // asked again after every change of language
     motor: t('Under engine. The rudder works best with water flowing past it.'), bare: t('The sails are down. Hoist them or start the engine.'), calm: t('No wind: the sails hang. Use the engine.'),
     irons: t('Head to wind: the yacht has stopped. Let her drift back with the wheel turned to one side, and the bow will turn away.'), close: t('Too close to the wind: the sails flap and she slows down. Turn away from the wind.'),
@@ -612,27 +641,136 @@ const SAIL = ((t) => {
     hard: t('That was a hard knock. In a harbour, go no faster than a person walks. You can start again.'), shoal: t('The water is getting shallow. This yacht needs 2.3 m: turn towards darker water.'), far: t('You are leaving the bay. Turn round to sail back.'),
     gybe: t('The wind is almost straight behind. Turn further and the boom swings across: a gybe.'), run: t('Running: the wind comes from behind, so it feels weak on board.'), reach: t('Reaching: with the wind from the side she sails fastest.'), haul: t('Close-hauled: the keel turns the sideways pull of the sails into forward motion.'),
   });
+  const num1 = (v, d) => { const x = v.toFixed(d); return (+x === 0 ? (0).toFixed(d) : x).replace('.', document.documentElement.lang === 'en' ? '.' : ','); }, kn = (v, d) => t('{n} knots').replace('{n}', num1(v / KT, d));
+  const HINTS = () => ({ flap: t('flapping'), tight: t('too tight'), loose: t('too loose'), good: t('good'), down: t('down'), calm: t('no wind'), hidden: t('behind the mainsail') });
   function readout(dt) {
-    const S = G0.S, A = apparent(S, 0), n = (v, d) => { const x = v.toFixed(d); return ((+x === 0 ? (0).toFixed(d) : x)).replace('.', document.documentElement.lang === 'en' ? '.' : ','); }, side = (a, d) => d < 8 ? t('from ahead') : d > 172 ? t('from behind') : a > 0 ? t('from starboard') : t('from port');
-    const deg = (a) => Math.round(Math.abs(a) / RAD), w = (v, a) => t('{n} knots').replace('{n}', n(v / KT, 0)) + (v > 0.3 ? ', ' + deg(a) + '° ' + side(a, deg(a)) : '');
-    const rows = [t('{n} knots').replace('{n}', n(S.u / KT, 1)), w(A.tws, A.twa), w(A.v, A.awa), deg(S.heel) + '°', S.depth > 15.5 ? t('over 15 m') : t('{n} m').replace('{n}', n(Math.max(0, S.depth), 1))]; G0.hud.forEach((e, i) => { if (e.textContent !== rows[i]) e.textContent = rows[i]; });
-    const m = telling(S); if (m === G0.next) G0.msgT += dt; else { G0.next = m; G0.msgT = 0; } if (m !== G0.msg && (G0.msgT > 0.8 || !G0.msg)) { G0.msg = m; G0.say.textContent = G0.MSG[m]; }
+    const S = G0.S, A = apparent(S, 0), deg = (a) => Math.round(Math.abs(a) / RAD) + '°', h = trimHint(S), H = G0.HINTS, put = (k, v) => { const e = G0.val[k]; if (e.textContent !== v) e.textContent = v; };
+    put('speed', kn(S.u, 1)); put('kmh', num1(S.u * 3.6, 1) + ' km/h'); put('head', String((Math.round(S.hdg / RAD) + 360) % 360).padStart(3, '0') + '°'); put('depth', S.depth > 15.5 ? t('over 15 m') : t('{n} m').replace('{n}', num1(Math.max(0, S.depth), 1))); put('heel', deg(S.heel)); put('tw', kn(A.tws, 0)); put('aw', kn(A.v, 0)); put('main', H[h[0]]); put('genoa', H[h[1]]);
+    for (const k of ['main', 'genoa']) { const on = ['flap', 'tight', 'loose'].includes(h[k === 'main' ? 0 : 1]) ? 'v warn' : 'v'; if (G0.val[k].className !== on) G0.val[k].className = on; }
+    const m = telling(S); if (m === G0.next) G0.msgT += dt; else { G0.next = m; G0.msgT = 0; } if (m !== G0.msg && (G0.msgT > 0.8 || !G0.msg)) { G0.msg = m; G0.say.textContent = G0.MSG[m]; layout(); }
+    const T = G0.track, e = T[T.length - 1]; if (!e || Math.hypot(S.p[0] - e[0], S.p[2] - e[1]) > 15) { T.push([S.p[0], S.p[2]]); if (T.length > 500) T.shift(); }
+    slide();
   }
+  // A canvas for an instrument, sharp on any screen: s is its size on the page
+  function pen(cv, s) { const r = Math.min(3, (typeof devicePixelRatio !== 'undefined' && devicePixelRatio) || 1), n = Math.round(s * r); if (cv.width !== n) { cv.width = cv.height = n; } const c = cv.getContext('2d'); c.setTransform(n / s, 0, 0, n / s, 0, 0); c.clearRect(0, 0, s, s); return c; }
+  // The wind dial: the boat seen from above with her bow up, her boom, genoa and rudder as they stand, and around her the
+  // true wind (full arrow), the wind on board (open arrow) and, shaded, the angles at which no boat can sail.
+  function dial() {
+    const cv = G0.dial, s = cv.clientWidth; if (!s) return; const c = pen(cv, s), S = G0.S, A = apparent(S, 0), R = s / 2 - 1, at = (a, r) => [Math.sin(a) * r, -Math.cos(a) * r], line = (...p) => { c.beginPath(); p.forEach((q, i) => (i ? c.lineTo(q[0], q[1]) : c.moveTo(q[0], q[1]))); };
+    c.translate(s / 2, s / 2); c.beginPath(); c.arc(0, 0, R, 0, TAU); c.fillStyle = 'rgba(11,34,51,.74)'; c.fill(); c.lineCap = c.lineJoin = 'round';
+    if (A.tws > 0.6) { const w = A.twa - Math.PI / 2, z = 40 * RAD; c.beginPath(); c.moveTo(0, 0); c.arc(0, 0, R - 2, w - z, w + z); c.closePath(); c.fillStyle = 'rgba(232,96,64,.34)'; c.fill(); c.strokeStyle = 'rgba(255,170,140,.8)'; c.lineWidth = 1; c.stroke(); }
+    c.strokeStyle = 'rgba(255,253,248,.75)'; for (let i = 0; i < 24; i++) { const a = i * 15 * RAD; c.lineWidth = i % 6 ? 1 : 2; line(at(a, R - 2), at(a, R - (i % 2 ? 4 : i % 6 ? 6 : 9))); c.stroke(); }
+    const L = R * 0.5, b = L * 0.3; c.beginPath(); c.moveTo(0, -L); c.bezierCurveTo(b * 1.1, -L * 0.35, b * 1.15, L * 0.2, b * 0.75, L * 0.85); c.lineTo(-b * 0.75, L * 0.85); c.bezierCurveTo(-b * 1.15, L * 0.2, -b * 1.1, -L * 0.35, 0, -L); c.fillStyle = 'rgba(255,253,248,.92)'; c.fill();
+    const aft = (p, a, l) => [p[0] + Math.sin(a) * l, p[1] + Math.cos(a) * l]; c.lineWidth = Math.max(2, s * 0.018);
+    c.strokeStyle = '#0B2233'; const st = [0, L * 0.82]; line(st, aft(st, S.rud, L * 0.3)); c.stroke(); line(st, aft(st, S.rud, L * 0.3)); c.strokeStyle = '#FFFDF8'; c.lineWidth *= 0.6; c.stroke(); c.lineWidth /= 0.6;
+    if (S.up > 0.3) { const sail = (p, a, l, f, side, col) => { const e = aft(p, a, l), k = f > 0.4 ? 0 : side * l * 0.16, m = [(p[0] + e[0]) / 2 - Math.cos(a) * k, (p[1] + e[1]) / 2 + Math.sin(a) * k]; c.beginPath(); c.moveTo(p[0], p[1]); c.quadraticCurveTo(m[0], m[1], e[0], e[1]); c.strokeStyle = col; c.setLineDash(f > 0.4 ? [3, 4] : []); c.stroke(); c.setLineDash([]); }; sail([0, -L * 0.95], S.jib, L * 0.95, S.flapJ, S.bJ, '#2F7FB0'); sail([0, -L * 0.14], S.boom, L * 0.78, S.flapM, S.bM, '#B8441A'); }
+    const wind = (a, full) => { const p = at(a, R * 0.62), q = at(a - 0.2, R * 0.95), o = at(a + 0.2, R * 0.95); line(p, q, at(a, R * 0.86), o, p); c.closePath(); c.lineWidth = 2; c.strokeStyle = '#FFFDF8'; if (full) { c.fillStyle = '#FFFDF8'; c.fill(); } else { c.fillStyle = '#0B2233'; c.fill(); } c.stroke(); };
+    if (A.tws > 0.6) wind(A.twa, true); if (A.v > 0.6) wind(A.awa, false);
+  }
+  // The map, north up: land, depths, buoys, the harbour, the way she came and the wind
+  const REACH = 1750;
+  function chart() {
+    const cv = G0.map, s = cv.clientWidth; if (!s || !G0.full) return; const c = pen(cv, s), S = G0.S, k = s / (2 * REACH), X = (x, z) => [s / 2 + x * k, s / 2 + z * k];
+    if (!G0.paper) { const n = 180, q = G0.paper = document.createElement('canvas'); q.width = q.height = n; const g = q.getContext('2d'), im = g.createImageData(n, n); for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const y = ground(((i + 0.5) / n - 0.5) * 2 * REACH, ((j + 0.5) / n - 0.5) * 2 * REACH), col = y > 0 ? [226, 205, 150] : y > -2.3 ? [120, 180, 170] : y > -5 ? [150, 203, 222] : y > -10 ? [190, 224, 236] : [232, 243, 247]; im.data.set([...col, 255], (j * n + i) * 4); } g.putImageData(im, 0, 0); }
+    c.save(); c.beginPath(); c.roundRect ? c.roundRect(0, 0, s, s, 10) : c.rect(0, 0, s, s); c.clip(); c.drawImage(G0.paper, 0, 0, s, s);
+    c.fillStyle = '#5A5F63'; for (const w of WALLS.slice(1, 7)) { const [a, b] = X(w[0], w[2]), [d, e] = X(w[1], w[3]); c.fillRect(a, b, Math.max(1.2, d - a), Math.max(1.2, e - b)); }
+    { const [a, b] = X(...LIGHTHOUSE); c.fillStyle = '#7A2E8A'; c.beginPath(); c.moveTo(a, b - 5); c.lineTo(a + 3.5, b + 3); c.lineTo(a - 3.5, b + 3); c.fill(); }
+    const COL = { port: '#C6281E', stbd: '#0F7A46', safe: '#C6281E', danger: '#111', special: '#C79400' }; for (const q of BUOYS) { const [a, b] = X(q.x, q.z); c.fillStyle = COL[q.kind]; c.beginPath(); if (q.kind === 'port') c.rect(a - 2, b - 2, 4, 4); else if (q.kind === 'stbd') { c.moveTo(a, b - 2.8); c.lineTo(a + 2.6, b + 2); c.lineTo(a - 2.6, b + 2); } else c.arc(a, b, 2.3, 0, TAU); c.fill(); }
+    c.beginPath(); G0.track.forEach((q, i) => { const [a, b] = X(q[0], q[1]); i ? c.lineTo(a, b) : c.moveTo(a, b); }); c.strokeStyle = 'rgba(184,68,26,.8)'; c.lineWidth = 1.4; c.stroke();
+    const [a, b] = X(S.p[0], S.p[2]).map((v) => clamp(v, 7, s - 7)); c.save(); c.translate(a, b); c.rotate(S.hdg); c.beginPath(); c.moveTo(0, -8); c.lineTo(4.5, 6); c.lineTo(0, 3.5); c.lineTo(-4.5, 6); c.closePath(); c.fillStyle = '#0B2233'; c.fill(); c.strokeStyle = '#FFFDF8'; c.lineWidth = 1.2; c.stroke(); c.restore();
+    // north, the wind as an arrow that flies with it, and a scale of 1 km
+    c.fillStyle = '#0B2233'; c.strokeStyle = '#0B2233'; c.font = '700 11px system-ui,sans-serif'; c.textAlign = 'center'; c.fillText(t('N'), s - 12, 22); c.beginPath(); c.moveTo(s - 12, 4); c.lineTo(s - 8.5, 11); c.lineTo(s - 15.5, 11); c.fill();
+    const w = windAt(S); if (w.v > 0.6) { c.save(); c.translate(17, 18); c.rotate(w.from + Math.PI); c.lineWidth = 1.8; c.beginPath(); c.moveTo(0, 10); c.lineTo(0, -9); c.moveTo(-4, -4); c.lineTo(0, -10); c.lineTo(4, -4); c.stroke(); c.restore(); }
+    c.lineWidth = 2; c.beginPath(); c.moveTo(8, s - 8); c.lineTo(8 + 1000 * k, s - 8); c.stroke(); c.textAlign = 'left'; c.font = '600 10px system-ui,sans-serif'; c.fillText('1 km', 8, s - 12); c.restore();
+  }
+  // ---------------- buttons over the picture
+  const svg = (d) => '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
+  const PIC = {
+    view: svg('<path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.7"/>'), wind: svg('<path d="M3 9h11a3 3 0 1 0-3-3M3 13h15a3 3 0 1 1-3 3M3 17h7"/>'),
+    aids: svg('<path d="M4 20L18 6M11 5.5h7.5V13M4 20h9M10.5 17.5L13 20l-2.500 2.500"/>'), time: '<b class="tm"></b>', sound: svg('<path d="M4 9.500h3.500L12 5.500v13L7.500 14.500H4z"/><path class="on" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="no" d="M16 9.500l5 5M21 9.500l-5 5"/>'),
+    pause: svg('<path class="no" d="M8.500 5.500v13M15.500 5.500v13"/><path class="on" d="M8 5l11 7-11 7z"/>'), again: svg('<path d="M4.500 12a7.500 7.500 0 1 0 2.400-5.500M4 4v5h5"/>'), full: svg('<path class="no" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><path class="on" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/>'),
+    sails: svg('<path d="M11 3v15H4.500C8 14 10.500 9 11 3zM13.500 7c3 3 4.800 7 5 11h-5zM3 21h18"/>'), reef: svg('<path d="M12 3v11M12 3c4 4 6 7.500 6.500 11H12M5 18h14"/><path d="M9 21.500h6"/>'), unreef: svg('<path d="M12 3v15M12 3c4.500 5 6.500 10 7 15h-7M8 10V4M5.500 6.500L8 4l2.500 2.500"/>'), help: svg('<circle cx="12" cy="8" r="3.500"/><path d="M5 20c.5-4 3.300-6 7-6s6.500 2 7 6"/>'),
+  };
+  const CSS = `.ui{position:absolute;inset:10px;pointer-events:none;font:500 13px/1.3 system-ui,-apple-system,sans-serif;color:#FFFDF8;user-select:none;-webkit-user-select:none}
+    .full .ui{inset:max(10px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left))}
+    .ui button{pointer-events:auto;box-sizing:border-box;width:44px;height:44px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:12px;border:1.5px solid rgba(255,253,248,.75);background:rgba(11,34,51,.42);color:#FFFDF8;font:700 15px system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
+    .ui button:hover{background:rgba(11,34,51,.7)}.ui button[aria-pressed=true]{background:#FFFDF8;color:#0B2233}.ui button[aria-disabled=true]{opacity:.45}.ui button:focus-visible,.tr:focus-visible{outline:3px solid #F0A35E;outline-offset:2px}
+    button .on{display:none}button[aria-pressed=true] .on{display:inline}button[aria-pressed=true] .no{display:none}
+    .tl,.tp{position:absolute;top:0;display:flex;gap:6px}.tl{left:0}.tp{right:0}.narrow .tl,.narrow .tp{flex-wrap:wrap;width:94px}.narrow .tp{justify-content:flex-end}
+    .say{position:absolute;box-sizing:border-box;padding:8px 14px;border-radius:10px;background:rgba(11,34,51,.78);font-size:14px;line-height:1.4;text-align:center}
+    .ins{position:absolute;left:0;bottom:0;display:flex;gap:8px;align-items:flex-end}.narrow .ins{flex-direction:column-reverse;align-items:flex-start;gap:6px}.dial{width:132px;height:132px;display:block;flex:none}.narrow .dial{width:112px;height:112px}
+    .vals{display:grid;grid-template-columns:auto auto;gap:1px 8px;margin:0;padding:7px 10px;border-radius:10px;background:rgba(11,34,51,.74);font-variant-numeric:tabular-nums}.vals dt{opacity:.85;font-size:12px;align-self:center}.vals dd{margin:0;font-weight:700;font-size:13px}.vals .big{grid-column:1/3;display:flex;gap:8px;align-items:baseline}.big .v{font-size:18px}.big .k{font-weight:500;font-size:12px;opacity:.9}.warn{color:#FFC59E}
+    .tiny:not(.full) .ins{flex-direction:row;align-items:flex-end}.tiny .dial{width:88px;height:88px}.tiny .vals dt,.tiny .vals>.v{display:none}.tiny .vals .big{display:block}.tiny .vals .k{display:none}
+    .act{position:absolute;right:0;bottom:0;display:none;gap:8px;align-items:flex-end}.touch:not(.tiny) .act,.full .act{display:flex}.act .col{display:flex;flex-direction:column;gap:6px}
+    .sl{display:flex;flex-direction:column;align-items:center;gap:4px;width:72px}.sl span{font-size:11px;text-align:center;line-height:1.15;text-shadow:0 1px 2px #0B2233}.tr{pointer-events:auto;position:relative;width:52px;height:120px;border-radius:14px;border:1.5px solid rgba(255,253,248,.75);background:rgba(11,34,51,.5);touch-action:none;cursor:ns-resize}.tr:before{content:"";position:absolute;left:24px;top:12px;bottom:12px;width:2px;background:rgba(255,253,248,.6)}.mid:after{content:"";position:absolute;left:14px;right:14px;top:59px;height:2px;background:rgba(255,253,248,.8)}.kn{position:absolute;left:5px;right:5px;height:24px;margin-top:-12px;border-radius:8px;background:#FFFDF8;border:1px solid #0B2233;box-sizing:border-box}
+    .ui .sl button{width:72px;font-size:11px;font-weight:600;line-height:1.1}
+    .map{position:absolute;display:none;border-radius:10px;box-shadow:0 0 0 1.5px rgba(255,253,248,.75)}.full .map{display:block}
+    .key{position:absolute;display:none;margin:0;padding:6px 10px;border-radius:10px;background:rgba(11,34,51,.74);font-size:12px;line-height:1.5;list-style:none;white-space:nowrap}.aids .key{display:block}.key i{display:inline-block;width:16px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}`;
+  function buttons() { // names and states, after every change and every change of language
+    const B = G0.btn; if (!B) return; const C = G0.C, set = (k, label, on, off) => { const b = B[k]; if (b.title !== label) { b.title = label; b.setAttribute('aria-label', label); } if (on != null) b.setAttribute('aria-pressed', String(!!on)); if (off != null) b.setAttribute('aria-disabled', String(!!off)); };
+    const W = { light: t('Light'), moderate: t('Moderate'), strong: t('Strong') }; set('view', t('Change the view')); set('wind', t('Wind') + ': ' + W[API.windNow()]); set('aids', t('Show wind and forces'), G0.aids); set('time', t('Time') + ' ×' + (G0.fast ? 4 : 1), G0.fast); const tm = B.time.querySelector('.tm'), x = '×' + (G0.fast ? 4 : 1); if (tm.textContent !== x) tm.textContent = x;
+    set('sound', t('Sound'), G0.sound); set('pause', G0.paused ? t('Go on') : t('Pause'), G0.paused); set('again', t('Start again')); set('full', G0.full ? t('Leave full screen') : t('Full screen'), G0.full); set('sails', C.sails ? t('Lower the sails') : t('Hoist the sails'), C.sails); set('reef', t('Take in a reef'), null, C.reef > 1); set('unreef', t('Shake out a reef'), null, C.reef < 1); set('help', t('Sail help'), C.help);
+    const eng = G0.mode === 'engine', tx = (e, v) => { if (e.textContent !== v) e.textContent = v; }; tx(G0.top, eng ? t('Ahead') : t('Pull in')); tx(G0.low, eng ? t('Astern') : t('Let out')); tx(B.mode, eng ? t('Engine') : t('Sheets')); B.mode.title = t('Change between sheets and engine'); G0.tr.className = eng ? 'tr mid' : 'tr'; G0.tr.setAttribute('aria-label', eng ? t('Engine') : t('Sheets')); G0.box.classList.toggle('aids', G0.aids); slide();
+  }
+  const share = () => (G0.mode === 'engine' ? (1 - G0.C.eng) / 2 : G0.sheetTo != null ? G0.sheetTo : G0.S.sm); // 0: top of the slider, 1: foot
+  function slide() { const v = share(), top = (12 + v * 96).toFixed(1) + 'px'; if (G0.knob.style.top !== top) { G0.knob.style.top = top; G0.tr.setAttribute('aria-valuenow', String(Math.round(G0.mode === 'engine' ? G0.C.eng * 100 : (1 - v) * 100))); } }
+  function slideTo(v) { v = clamp(v, 0, 1); if (G0.mode === 'engine') { const e = 1 - 2 * v; G0.C.eng = Math.abs(e) < 0.12 ? 0 : e; } else { G0.sheetTo = v; if (G0.C.help) { G0.C.help = false; } } slide(); }
+  // One place decides where everything goes, from the measured sizes, so nothing covers anything else.
+  function layout() {
+    const box = G0.box, w = box.clientWidth, h = box.clientHeight; if (!w || !G0.ui) return; const full = !!G0.full, cl = (k, on) => box.classList.toggle(k, on); cl('narrow', w < 620); cl('tiny', w < 350 || (w < 620 && h < 420)); // tiny: the dial and the speed only
+    cl('touch', G0.touch); cl('full', full);
+    const U = G0.ui.getBoundingClientRect(), q = (e) => { const b = e.getBoundingClientRect(); return { l: b.left - U.left, r: b.right - U.left, t: b.top - U.top, b: b.bottom - U.top, w: b.width, h: b.height }; }, L = q(G0.tl), R = q(G0.tp), narrow = w < 620, say = G0.say, st = say.style;
+    const gap = R.l - L.r - 16, mid = !narrow && gap > 300; st.width = 'max-content'; st.maxWidth = Math.min(560, mid ? gap : U.width) + 'px'; const sw = Math.min(say.offsetWidth + 1, U.width); st.left = (mid ? clamp(U.width / 2 - sw / 2, L.r + 8, R.l - 8 - sw) : (U.width - sw) / 2) + 'px'; st.top = (mid ? 0 : Math.max(L.b, R.b) + 8) + 'px';
+    const M = G0.map, I = q(G0.ins), A = q(G0.act), S2 = q(say); let free = 0;
+    if (full) { // above the instruments on a narrow screen, beside them on a wide one
+      const size = narrow ? clamp(Math.min(U.width - 120, I.t - S2.b - 20), 0, 170) : clamp(Math.min(A.l - I.r - 24, U.height * 0.42), 0, 260); M.style.width = M.style.height = size + 'px'; M.style.visibility = size < 90 ? 'hidden' : ''; M.style.left = (narrow ? 0 : A.l - 12 - size) + 'px'; M.style.top = (narrow ? I.t - 8 - size : U.height - size) + 'px'; free = size;
+    }
+    const K = G0.key; if (G0.aids) { const k = K.offsetHeight, wide = K.offsetWidth; if (narrow) { K.style.left = U.width - wide + 'px'; K.style.top = (A.h ? S2.b + 8 : U.height - k) + 'px'; K.style.visibility = (A.h && S2.b + k + 12 > A.t) || (!A.h && I.r + 8 > U.width - wide) ? 'hidden' : ''; } // no room: the message matters more
+      else { const y = Math.max(L.b, S2.l < wide + 8 ? S2.b : 0) + 8, beside = y + k + 8 > I.t; K.style.visibility = ''; K.style.left = (beside ? I.r + 8 : 0) + 'px'; K.style.top = (beside ? U.height - k : I.t - k - 8) + 'px'; if (beside && I.r + 16 + wide > (full && free ? A.l - 12 - free : A.h ? A.l : U.width)) K.style.visibility = 'hidden'; } if (narrow && full && free && U.width - wide < free + 8) { M.style.top = Math.max(S2.b + k + 16, I.t - 8 - free) + 'px'; } }
+  }
+  // ---------------- full screen: the real one where there is one, or a layer that fills the window (iPhone)
+  const fsEl = () => { const r = G0.box && G0.box.getRootNode(); return (r && r.fullscreenElement) || document.fullscreenElement || document.webkitFullscreenElement || null; };
+  function window_(on) { G0.winFull = on; const b = G0.box.style; b.position = on ? 'fixed' : 'absolute'; b.zIndex = on ? '2147483000' : ''; document.documentElement.style.overflow = on ? 'hidden' : ''; if (G0.host) { G0.host.style.overflow = on ? 'visible' : 'hidden'; G0.host.style.zIndex = on ? '2147483000' : ''; } changed(); }
+  function changed() { if (fsEl() && G0.winFull) return window_(false); G0.full = !!(G0.winFull || fsEl()); G0.cv.style.touchAction = G0.full ? 'none' : 'pan-y'; layout(); tellPage(); layout(); }
+  function fullscreen(on) {
+    const b = G0.box; if (!b) return; if (on == null) on = !G0.full; const ask = !/sailnofs/.test(QS) && (b.requestFullscreen || b.webkitRequestFullscreen);
+    if (!on) { if (G0.winFull) window_(false); else if (fsEl()) (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+    if (!ask) return window_(true); setTimeout(() => { if (!fsEl() && !G0.winFull) window_(true); }, 900); // some built-in browsers never answer
+    Promise.resolve(ask.call(b, { navigationUI: 'hide' })).then(() => { if (G0.touch && typeof screen !== 'undefined' && screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(() => {}); }).catch(() => { if (!G0.winFull) window_(true); });
+  }
+  // ---------------- sound, made from noise and two oscillators. It starts off.
+  function audio() {
+    const AC = typeof window !== 'undefined' && (window.AudioContext || window.webkitAudioContext); if (!AC) return null; const ctx = new AC(), gain = (v, to) => { const g = ctx.createGain(); g.gain.value = v; g.connect(to); return g; }, filt = (type, f, q, to) => { const b = ctx.createBiquadFilter(); b.type = type; b.frequency.value = f; b.Q.value = q; b.connect(to); return b; };
+    const len = ctx.sampleRate * 3, buf = ctx.createBuffer(1, len, ctx.sampleRate), d = buf.getChannelData(0); let a = 0, b = 0, c = 0; for (let i = 0; i < len; i++) { const w = Math.random() * 2 - 1; a = 0.997 * a + w * 0.03; b = 0.96 * b + w * 0.1; c = 0.6 * c + w * 0.25; d[i] = (a * 2 + b + c) * 0.4; } for (let i = 0; i < 2000; i++) d[i] = d[i] * (i / 2000) + d[len - 2000 + i] * (1 - i / 2000); // the end runs into the start
+    const loop = (at, rate, to) => { const n = ctx.createBufferSource(); n.buffer = buf; n.loop = true; n.loopEnd = 3 - 2000 / ctx.sampleRate; n.playbackRate.value = rate; n.connect(to); n.start(0, at); }, osc = (type, f, to) => { const o = ctx.createOscillator(); o.type = type; o.frequency.value = f; o.connect(to); o.start(); return o; };
+    const cmp = ctx.createDynamicsCompressor(); cmp.threshold.value = -14; cmp.connect(ctx.destination); const out = gain(0, cmp), wg = gain(0, out), wl = filt('lowpass', 420, 0.5, wg), wb = filt('bandpass', 700, 3, gain(0.5, wg)), sg = gain(0, out), sb = filt('bandpass', 900, 0.5, sg), fg = gain(0, out), fm = gain(0.5, fg), fb = filt('bandpass', 260, 0.8, fm), eg = gain(0, out), el = filt('lowpass', 240, 0.8, eg);
+    loop(0, 1, wl); loop(1.1, 1, wb); loop(0.6, 1.4, sb); loop(1.9, 1.2, fb); osc('square', 7.3, gain(0.5, fm.gain)); const e1 = osc('sawtooth', 30, el), e2 = osc('triangle', 60, el); return { ctx, out, wg, wb, sg, sb, fg, eg, e1, e2, gain, filt, loop, buf, next: 4, gull: 9, bang: 0, hit: 0 };
+  }
+  function sounds(dt, on) {
+    const A = G0.au; if (!A) return; const S = G0.S, now = A.ctx.currentTime, to = (p, v, k) => p.setTargetAtTime(v, now, k); on = on && G0.sound && !G0.paused; to(A.out.gain, on ? 0.9 : 0, 0.08); if (!on) return; const h = hear(S);
+    to(A.wg.gain, h.wind * 0.9, 0.3); to(A.wb.frequency, h.whistle, 0.4); to(A.sg.gain, h.water * 0.5, 0.2); to(A.sb.frequency, 500 + 900 * h.water, 0.3); to(A.fg.gain, h.flap * 1.3, 0.12); to(A.eg.gain, h.eng * 0.28, 0.15); to(A.e1.frequency, h.rpm, 0.2); to(A.e2.frequency, h.rpm * 2, 0.2);
+    const ping = (type, f0, f1, secs, vol) => { const o = A.ctx.createOscillator(), g = A.gain(0, A.out); o.type = type; o.frequency.setValueAtTime(f0, now); o.frequency.exponentialRampToValueAtTime(f1, now + secs); g.gain.setValueAtTime(0.0001, now); g.gain.exponentialRampToValueAtTime(vol, now + secs * 0.2); g.gain.exponentialRampToValueAtTime(0.0001, now + secs); o.connect(g); o.start(now); o.stop(now + secs + 0.05); };
+    if ((A.next -= dt) < 0) { A.next = 2 + Math.random() * 5; if (h.creak > 0.12) ping('sawtooth', 95 + Math.random() * 40, 140 + Math.random() * 60, 0.3, 0.025 * h.creak); } // a rope
+    if ((A.gull -= dt) < 0) { A.gull = 14 + Math.random() * 25; for (let i = 0; i < 3; i++) setTimeout(() => { if (G0.sound && G0.run && !G0.paused) { const n = A.ctx.currentTime, o = A.ctx.createOscillator(), g = A.gain(0, A.out); o.type = 'triangle'; o.frequency.setValueAtTime(1250, n); o.frequency.linearRampToValueAtTime(1650, n + 0.08); o.frequency.linearRampToValueAtTime(980, n + 0.34); g.gain.setValueAtTime(0.0001, n); g.gain.linearRampToValueAtTime(0.022, n + 0.07); g.gain.linearRampToValueAtTime(0.0001, n + 0.36); o.connect(g); o.start(n); o.stop(n + 0.4); } }, i * 420); }
+    if (S.bang > A.bang + 0.01) ping('sine', 130, 45, 0.35, Math.min(0.6, S.bang * 0.25)); A.bang = S.bang = Math.max(0, S.bang - dt * 2); if (S.hitT > A.hit + 0.5) ping('sine', 90, 35, 0.5, Math.min(0.7, 0.2 + S.hitV * 0.3)); A.hit = S.hitT; // the boom, and a knock
+  }
+  function sound(on) { G0.sound = on == null ? !G0.sound : !!on; if (G0.sound && !G0.au) G0.au = audio(); if (!G0.au) G0.sound = false; else if (G0.sound) G0.au.ctx.resume(); else G0.au.ctx.suspend(); tellPage(); }
   function frame(now) {
-    if (!G0.host || !G0.cv.isConnected || document.hidden || G0.off) { G0.run = false; return; }
+    if (!G0.host || !G0.cv.isConnected || document.hidden || G0.off) { G0.run = false; if (G0.au) G0.au.ctx.suspend(); return; }
     const raw = Math.max(0, (now - G0.t0) / 1000), dt = Math.min(0.1, raw); G0.t0 = now; const c0 = performance.now();
-    if (!G0.paused) { controls(dt); advance(G0.S, G0.C, dt); }
+    const dts = dt * (G0.fast ? 4 : 1); if (!G0.paused) { controls(dts); advance(G0.S, G0.C, dts); } sounds(dt, true);
     draw(G0.paused ? 0 : dt); if (now - G0.hudT > 120 || !G0.hudT) { readout(G0.hudT ? (now - G0.hudT) / 1000 : 0); G0.hudT = now; }
+    if (!(now - G0.penT < 30)) { G0.penT = now; dial(); if (G0.full && ++G0.mapN % 6 === 0) chart(); } // the instruments 30 times a second, the map 5 times
     if (raw < 0.25) { const A = G0.A; A.ft = A.ft ? A.ft + (raw - A.ft) * 0.05 : raw; autoQ(A, raw); } G0.cpu += (performance.now() - c0 - G0.cpu) * 0.05;
     if (G0.dbg && ++G0.n % 20 === 0) G0.dbg.textContent = (G0.A.ft * 1000).toFixed(1) + ' ms a frame, ' + G0.cpu.toFixed(1) + ' ms in the script · ' + G0.cv.width + '×' + G0.cv.height + ' · WebGL ' + (G0.R && G0.R.two ? 2 : 1) + ' · ' + (G0.S.u / KT).toFixed(1) + ' kt';
     requestAnimationFrame(frame);
   }
-  function go() { if (!G0.run && G0.host && !document.hidden && !G0.off) { G0.run = true; G0.t0 = performance.now(); requestAnimationFrame(frame); } }
+  function go() { if (!G0.run && G0.host && !document.hidden && !G0.off) { G0.run = true; G0.t0 = performance.now(); if (G0.au && G0.sound) G0.au.ctx.resume(); requestAnimationFrame(frame); } }
   const KEYS = { ArrowLeft: 'left', KeyA: 'left', ArrowRight: 'right', KeyD: 'right', ArrowUp: 'in', KeyW: 'in', ArrowDown: 'out', KeyS: 'out', ShiftLeft: 'ahead', ShiftRight: 'ahead', KeyN: 'astern' };
-  const ONCE = { KeyC: () => API.camera(), KeyP: () => API.pause(), Escape: () => API.pause(), KeyH: () => API.sails(), KeyR: () => API.reef(1), KeyT: () => API.reef(-1), KeyL: () => API.help(), Digit0: () => API.engine(0), Numpad0: () => API.engine(0) };
+  const ONCE = { KeyC: () => API.camera(), KeyP: () => API.pause(), Escape: () => (G0.winFull ? fullscreen(false) : G0.full ? 0 : API.pause()), KeyF: () => fullscreen(), KeyV: () => API.aids(), KeyX: () => API.fast(), KeyO: () => sound(), Backspace: () => API.start(), KeyH: () => API.sails(), KeyR: () => API.reef(1), KeyT: () => API.reef(-1), KeyL: () => API.help(), Digit0: () => API.engine(0), Numpad0: () => API.engine(0) };
   function onKey(e, down) {
     if (e.ctrlKey || e.metaKey || e.altKey) return; const k = KEYS[e.code];
-    if (k) { G0.keys[k] = down; if (!down && (k === 'ahead' || k === 'astern')) tellPage(); } else if (ONCE[e.code]) { if (down && !e.repeat) ONCE[e.code](); } else return;
+    if (k) { if (down) G0.sheetTo = null; G0.keys[k] = down; if (!down && (k === 'ahead' || k === 'astern')) tellPage(); } else if (ONCE[e.code]) { if (down && !e.repeat) ONCE[e.code](); } else return;
     e.preventDefault(); e.stopPropagation();
   }
   // The game's own canvas is made once and kept for the whole visit, so only one WebGL context is ever used.
@@ -640,38 +778,50 @@ const SAIL = ((t) => {
     const box = G0.box = document.createElement('div'), cv = G0.cv = document.createElement('canvas'); box.style.cssText = 'position:absolute;inset:0';
     cv.tabIndex = 0; cv.setAttribute('role', 'img'); cv.style.cssText = 'display:block;width:100%;height:100%;touch-action:pan-y;outline-offset:-4px;cursor:ew-resize'; box.appendChild(cv);
     if (/saildebug/.test(QS)) { G0.dbg = document.createElement('div'); G0.dbg.style.cssText = 'position:absolute;left:10px;bottom:10px;padding:4px 8px;border-radius:6px;background:rgba(11,34,51,.7);color:#FFFDF8;font:12px/1.4 ui-monospace,monospace;pointer-events:none'; box.appendChild(G0.dbg); }
-    const bar = document.createElement('div'); bar.style.cssText = 'position:absolute;left:10px;right:10px;top:10px;display:flex;flex-wrap:wrap;gap:6px;pointer-events:none;font:600 13px/1.35 system-ui,sans-serif;color:#FFFDF8';
-    G0.heads = []; G0.hud = [0, 1, 2, 3, 4].map(() => { const d = document.createElement('div'), h = document.createElement('span'), v = document.createElement('span'); d.style.cssText = 'padding:5px 10px;border-radius:8px;background:rgba(11,34,51,.72)'; h.style.cssText = 'font-weight:400;opacity:.85;margin-right:6px'; v.style.fontVariantNumeric = 'tabular-nums'; d.append(h, v); bar.appendChild(d); G0.heads.push(h); return v; });
-    G0.say = document.createElement('div'); G0.say.setAttribute('role', 'status'); G0.say.style.cssText = 'position:absolute;left:10px;right:10px;bottom:' + (/saildebug/.test(QS) ? 44 : 10) + 'px;margin:0 auto;width:fit-content;max-width:600px;box-sizing:border-box;padding:8px 14px;border-radius:10px;background:rgba(11,34,51,.78);color:#FFFDF8;font:500 14px/1.4 system-ui,sans-serif;pointer-events:none;text-align:center'; box.append(bar, G0.say);
+    const el = (tag, cls, to, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; if (to) to.appendChild(e); return e; }, css = el('style', '', box); css.textContent = CSS;
+    const ui = G0.ui = el('div', 'ui', box), B = {}, btn = (k, to, fn) => { const b = B[k] = el('button', '', to, PIC[k]); b.type = 'button'; b.addEventListener('click', () => { fn(); if (!G0.touch) API.focus(); }); return b; };
+    G0.tl = el('div', 'tl', ui); btn('view', G0.tl, () => API.camera()); btn('wind', G0.tl, () => { const k = Object.keys(WINDS); API.wind(k[(k.indexOf(API.windNow()) + 1) % k.length]); }); btn('aids', G0.tl, () => API.aids()); btn('time', G0.tl, () => API.fast());
+    G0.tp = el('div', 'tp', ui); btn('sound', G0.tp, () => sound()); btn('pause', G0.tp, () => API.pause()); btn('again', G0.tp, () => API.start()); btn('full', G0.tp, () => fullscreen());
+    G0.say = el('div', 'say', ui); G0.say.setAttribute('role', 'status'); G0.key = el('ul', 'key', ui, '<li><i style="background:#F08A24"></i><span></span></li><li><i style="background:#7BC950"></i><span></span></li><li><i style="background:#4FB3E8"></i><span></span></li><li><i style="background:#FFFDF8"></i><span></span></li>');
+    G0.ins = el('div', 'ins', ui); G0.dial = el('canvas', 'dial', G0.ins); G0.dial.setAttribute('role', 'img'); const dl = el('dl', 'vals', G0.ins); G0.val = {}; G0.heads = {}; { const b = el('div', 'big', dl); G0.val.speed = el('span', 'v', b); G0.val.kmh = el('span', 'k', b); } for (const k of ['head', 'depth', 'heel', 'tw', 'aw', 'main', 'genoa']) { G0.heads[k] = el('dt', '', dl); G0.val[k] = el('dd', 'v', dl); }
+    G0.map = el('canvas', 'map', ui); G0.map.setAttribute('role', 'img'); G0.act = el('div', 'act', ui); const c1 = el('div', 'col', G0.act); btn('help', c1, () => API.help()); btn('unreef', c1, () => API.reef(-1)); btn('reef', c1, () => API.reef(1)); btn('sails', c1, () => API.sails());
+    const sl = el('div', 'sl', G0.act); G0.top = el('span', '', sl); const tr = G0.tr = el('div', 'tr', sl); G0.knob = el('div', 'kn', tr); G0.low = el('span', '', sl); B.mode = el('button', '', sl); B.mode.type = 'button'; B.mode.addEventListener('click', () => { G0.mode = G0.mode === 'engine' ? 'sheets' : 'engine'; buttons(); });
+    tr.tabIndex = 0; tr.setAttribute('role', 'slider'); tr.setAttribute('aria-orientation', 'vertical'); tr.setAttribute('aria-valuemin', '-100'); tr.setAttribute('aria-valuemax', '100'); const drag = (e) => { const b = tr.getBoundingClientRect(); slideTo((e.clientY - b.top - 12) / (b.height - 24)); }; let held = false;
+    tr.addEventListener('pointerdown', (e) => { held = true; tr.setPointerCapture(e.pointerId); drag(e); e.preventDefault(); }); tr.addEventListener('pointermove', (e) => { if (held) drag(e); }); for (const ev of ['pointerup', 'pointercancel']) tr.addEventListener(ev, () => { if (held) { held = false; tellPage(); } });
+    tr.addEventListener('keydown', (e) => { const d = { ArrowUp: -0.1, ArrowDown: 0.1 }[e.key]; if (d) { slideTo(share() + d * (G0.mode === 'engine' ? 1.3 : 1)); tellPage(); e.preventDefault(); e.stopPropagation(); } }); ui.addEventListener('keydown', (e) => { if (e.key === 'Escape') onKey(e, true); });
+    G0.btn = B; if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => layout()).observe(box); for (const ev of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(ev, changed);
     API.start('bay'); G0.R = setup(cv);
-    if (!G0.R) { const p = document.createElement('p'); p.textContent = t('The 3D picture cannot be shown: this browser or device has no WebGL.'); p.style.cssText = 'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:24px;text-align:center'; box.appendChild(p); cv.style.display = bar.style.display = G0.say.style.display = 'none'; }
+    if (!G0.R) { const p = document.createElement('p'); p.textContent = t('The 3D picture cannot be shown: this browser or device has no WebGL.'); p.style.cssText = 'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:24px;text-align:center'; box.appendChild(p); cv.style.display = ui.style.display = 'none'; }
     cv.addEventListener('webglcontextlost', (e) => e.preventDefault()); cv.addEventListener('webglcontextrestored', () => { G0.R = setup(cv); });
     cv.addEventListener('keydown', (e) => onKey(e, true)); cv.addEventListener('keyup', (e) => onKey(e, false)); cv.addEventListener('blur', () => { G0.keys = {}; G0.drag = null; });
-    cv.addEventListener('pointerdown', (e) => { cv.focus({ preventScroll: true }); G0.drag = { id: e.pointerId, x: e.clientX, v: 0 }; cv.setPointerCapture(e.pointerId); });
+    cv.addEventListener('pointerdown', (e) => { if (e.pointerType === 'touch' && !G0.touch) { G0.touch = true; layout(); } cv.focus({ preventScroll: true }); G0.drag = { id: e.pointerId, x: e.clientX, v: 0 }; cv.setPointerCapture(e.pointerId); });
     cv.addEventListener('pointermove', (e) => { if (G0.drag && G0.drag.id === e.pointerId) G0.drag.v = clamp((e.clientX - G0.drag.x) / 110, -1, 1); });
     for (const ev of ['pointerup', 'pointercancel']) cv.addEventListener(ev, () => { G0.drag = null; });
-    document.addEventListener('visibilitychange', go);
+    document.addEventListener('visibilitychange', () => { if (document.hidden && G0.au) G0.au.ctx.suspend(); go(); }); // no frames come while the page is hidden
     if (typeof IntersectionObserver !== 'undefined') new IntersectionObserver((es) => { G0.off = !es[es.length - 1].isIntersecting; go(); }).observe(cv);
   }
   const API = {
-    sim: { ground, inland, shelter, HB, BUOYS, WALLS, MOORED, PONTOONS, BERTH, ISLE, SHOAL, LIGHTHOUSE, SPAN, begin, WAVES, NV, SEAS, SEA_IDS, mkSea, phase, height, under, fadeFrom, B, STEP, newState, step, advance, forces, apparent, windAt, gustAt, sailCoef, bestTrim, telling, reefed, sailPoint, moving, MOVE, wakeMesh, worldMesh, buoyMesh, WAKE, RIG, NF, limM, limJ, areas, GZ, CREW, P, between, axes, place, deckY, halfB, CK, KT }, grid, boatMesh, autoQ, RUNGS, WVS, // for tests
+    sim: { ground, inland, shelter, HB, BUOYS, WALLS, MOORED, PONTOONS, BERTH, ISLE, SHOAL, LIGHTHOUSE, SPAN, begin, WAVES, NV, SEAS, SEA_IDS, mkSea, phase, height, under, fadeFrom, B, STEP, newState, step, advance, forces, apparent, windAt, gustAt, sailCoef, bestTrim, telling, trimHint, hear, aids, AIDS, reefed, sailPoint, moving, MOVE, wakeMesh, worldMesh, buoyMesh, WAKE, RIG, NF, limM, limJ, areas, GZ, CREW, P, between, axes, place, deckY, halfB, CK, KT }, grid, boatMesh, autoQ, RUNGS, WVS, // for tests
     // After each render of the page. The page's renderer reuses elements by their place and strips attributes it did not write,
     // which would wipe a canvas. So the page only holds an element of its own kind, <sail-view>, and the canvas lives in that
     // element's shadow root, where the renderer never looks.
     sync() {
-      if (!has) return; const host = document.querySelector('sail-view'); if (!host) { G0.host = null; G0.keys = {}; return; }
+      if (!has) return; const host = document.querySelector('sail-view'); if (!host) { if (G0.winFull) window_(false); if (G0.au) G0.au.ctx.suspend(); G0.host = null; G0.keys = {}; return; }
       if (!G0.box) build(); if (host !== G0.host) { (host.shadowRoot || host.attachShadow({ mode: 'open' })).appendChild(G0.box); G0.host = host; G0.eye = null; }
-      const L = t('A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.'); if (L !== G0.label) { G0.label = L; G0.MSG = says(); G0.msg = ''; G0.cv.setAttribute('aria-label', L); } [t('Speed'), t('True wind'), t('Wind on board'), t('Heel'), t('Water depth')].forEach((x, i) => { if (G0.heads[i].textContent !== x) G0.heads[i].textContent = x; }); go();
+      const L = t('A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.'); if (L !== G0.label) { G0.label = L; G0.MSG = says(); G0.msg = ''; G0.cv.setAttribute('aria-label', L); }
+      const H = { head: t('Heading'), depth: t('Water depth'), heel: t('Heel'), tw: '▲ ' + t('True wind'), aw: '△ ' + t('Wind on board'), main: t('Mainsail'), genoa: t('Genoa') }; for (const k in H) if (G0.heads[k].textContent !== H[k]) G0.heads[k].textContent = H[k]; G0.HINTS = HINTS();
+      [t('Sail force'), t('Forward part'), t('Keel force'), t('Wind')].forEach((x, i) => { G0.key.querySelectorAll('span')[i].textContent = x; }); G0.dial.setAttribute('aria-label', t('Wind dial: the boat in the middle with her bow up. The full arrow is the true wind, the open arrow the wind on board. No boat can sail in the shaded part.')); G0.map.setAttribute('aria-label', t('Map of the bay, north up')); buttons(); layout(); go();
     },
     focus() { if (G0.cv) G0.cv.focus({ preventScroll: true }); },
     camera() { G0.cam = (G0.cam + 1) % VIEWS.length; G0.eye = null; tellPage(); }, view: () => VIEWS[G0.cam],
+    aids(on) { G0.aids = on == null ? !G0.aids : !!on; tellPage(); layout(); }, fast(on) { G0.fast = on == null ? !G0.fast : !!on; tellPage(); }, sound, fullscreen, now: () => ({ aids: G0.aids, fast: G0.fast, sound: G0.sound, full: !!G0.full }),
     pause(on) { G0.paused = on == null ? !G0.paused : !!on; tellPage(); }, isPaused: () => G0.paused,
     // the wind, and after a while the sea that goes with it
     wind(id) { if (!WINDS[id] || !G0.S) return; G0.wind = id; G0.S.windTo = { v: WINDS[id][0] * KT, gust: WINDS[id][1] }; G0.S.sea.id = WINDS[id][2]; G0.S.seaTo = SEAS[WINDS[id][2]]; tellPage(); }, windNow: () => G0.wind || 'moderate',
-    help(on) { G0.C.help = on == null ? !G0.C.help : !!on; tellPage(); }, sheet(d) { G0.pulse = d * 0.4; }, sails() { G0.C.sails = !G0.C.sails; tellPage(); },
+    help(on) { G0.C.help = on == null ? !G0.C.help : !!on; tellPage(); }, sheet(d) { G0.sheetTo = null; G0.pulse = d * 0.4; }, sails() { G0.C.sails = !G0.C.sails; tellPage(); },
     reef(d) { G0.C.reef = clamp(G0.C.reef + d, 0, 2); tellPage(); }, engine(v) { G0.C.eng = clamp(v, -1, 1); tellPage(); }, crew: () => G0.C,
     // start again, in the bay or at the pontoon; wind, sea and view stay as they are
-    start(where) { const S = G0.S; [G0.S, G0.C] = begin(where, 'moderate', S && { ...S.wind }); if (S) { G0.S.sea = S.sea; G0.S.seaTo = S.seaTo; G0.S.windTo = S.windTo; } G0.eye = null; G0.trail = []; G0.msg = ''; tellPage(); },
+    start(where) { const S = G0.S; where = G0.where = where || G0.where; G0.fast = false; G0.track = []; G0.sheetTo = null; [G0.S, G0.C] = begin(where, 'moderate', S && { ...S.wind }); if (S) { G0.S.sea = S.sea; G0.S.seaTo = S.seaTo; G0.S.windTo = S.windTo; } G0.eye = null; G0.trail = []; G0.msg = ''; tellPage(); },
     onChange(fn) { G0.onChange = fn; },
     get raw() { return G0; },
     // For tests. bench: milliseconds to draw one frame, waiting for the graphics card, so it also works in a hidden window.

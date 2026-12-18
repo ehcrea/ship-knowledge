@@ -3333,10 +3333,6 @@ vvx5xe	Der Wind kommt fast genau von hinten. Drehst du weiter, schlägt der Baum
 1tp2ffn	Vor dem Wind: Der Wind kommt von hinten und fühlt sich an Bord deshalb schwach an.
 1dgo27t	Halber Wind: Mit Wind von der Seite segelt die Yacht am schnellsten.
 o0t0zx	Am Wind: Der Kiel macht aus dem seitlichen Zug der Segel Vorwärtsfahrt.
-eb86ys	von vorn
-1sh6qlv	von hinten
-1uao0w9	von Steuerbord
-15bp9js	von Backbord
 1ern8e8	{n} Knoten
 16kq6y1	Wahrer Wind
 w2227k	Wind an Bord
@@ -3356,9 +3352,7 @@ vlizn8	Reff einstecken
 1povdhk	Reff ausschütten
 9udzfm	Zurück
 ky4lc5	Stopp
-qdvq5l	Bild
 1gyx4pf	Ziehe zum Steuern seitlich über das Bild. Lässt du los, hält die Yacht ihren Kurs. Mit Segelhilfe trimmt die Crew die Schoten für dich; ziehst du selbst an einer Schot, übernimmst du.
-191l3b8	Tasten: ← und → steuern, ↑ und ↓ holen die Schoten dicht und fieren sie, Umschalt und N lassen den Motor voraus und zurück laufen, 0 stoppt ihn, H setzt oder birgt die Segel, R und T reffen ein und aus, L ist die Segelhilfe, C wechselt die Ansicht, P macht Pause. Klicke zuerst auf das Bild.
 sw7tsa	Die Yacht liegt fest am Steg. Gib mit dem Motor voraus, dann werden die Leinen losgeworfen. Die Ausfahrt liegt im Westen, zwischen den beiden Feuern.
 b80m4p	Der Kiel hat den Grund berührt und die Yacht sitzt fest. Birg die Segel und fahre zurück, oder beginne neu.
 63cqum	Die Yacht hat etwas berührt. Stoppe den Motor, sieh dich um und lege langsam ab.
@@ -3371,3 +3365,26 @@ ugqrbw	über 15 m
 voycnp	In der Bucht
 1kot296	Im Hafen
 10kij1d	Das Segeln ist vereinfacht, stimmt aber mit den Lektionen überein. Es ersetzt keine Ausbildung. Die Übungen folgen noch.
+5t2l46	killt
+180e37p	zu dicht
+1046e7b	zu lose
+1xgxm1k	gut
+h4k3yt	geborgen
+ihgmv8	kein Wind
+nlclkm	hinter dem Großsegel
+1kc6fv5	N
+jteckl	Wind und Kräfte zeigen
+1q4eyv8	Zeit
+1dvvwok	Ton
+1t128ur	Vollbild verlassen
+lvozxc	Vollbild
+1akke0o	Zwischen Schoten und Motor wechseln
+1xz14fp	Kurs
+eitpb1	Genua
+70iyi7	Segelkraft
+1ea5zwn	Teil nach vorn
+rg26bb	Kielkraft
+5tl0e3	Windanzeige: das Boot in der Mitte, der Bug oben. Der volle Pfeil ist der wahre Wind, der offene Pfeil der Wind an Bord. Im getönten Teil kann kein Boot segeln.
+y8hfud	Karte der Bucht, Norden oben
+1viasx7	Bild und Ton
+bztkjr	Tasten: ← und → steuern, ↑ und ↓ holen die Schoten dicht und fieren sie, Umschalt und N lassen den Motor voraus und zurück laufen, 0 stoppt ihn, H setzt oder birgt die Segel, R und T reffen ein und aus, L ist die Segelhilfe, C wechselt die Ansicht, V zeigt Wind und Kräfte, X beschleunigt die Zeit, F ist Vollbild, O ist der Ton, P macht Pause, die Rücktaste beginnt neu. Klicke zuerst auf das Bild.

@@ -439,47 +439,64 @@ vvx5xe	The wind is almost straight behind. Turn further and the boom swings acro
 1tp2ffn	Running: the wind comes from behind, so it feels weak on board.
 1dgo27t	Reaching: with the wind from the side she sails fastest.
 o0t0zx	Close-hauled: the keel turns the sideways pull of the sails into forward motion.
-eb86ys	from ahead
-1sh6qlv	from behind
-1uao0w9	from starboard
-15bp9js	from port
 1ern8e8	{n} knots
+5t2l46	flapping
+180e37p	too tight
+1046e7b	too loose
+1xgxm1k	good
+h4k3yt	down
+ihgmv8	no wind
+nlclkm	behind the mainsail
 ugqrbw	over 15 m
 9erw0c	{n} m
-1iia1j	The 3D picture cannot be shown: this browser or device has no WebGL.
-ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
-2w2xwg	Speed
-16kq6y1	True wind
-w2227k	Wind on board
-16vqs3j	Heel
-1jzo905	Water depth
-1l75yap	ahead {n}%
-1ihe2sl	astern {n}%
-1bicsne	off
+1kc6fv5	N
 12iob7z	Light
 2xnnkw	Moderate
 3sm2ze	Strong
-l3t29	Sheets
-57y49r	Sail help
-1k05n39	Pull in
-13eb9te	Let out
-1yfqacl	Sails
+foszvb	Change the view
+jteckl	Show wind and forces
+1q4eyv8	Time
+1dvvwok	Sound
+1engc7w	Go on
+j4z771	Pause
+16t0irr	Start again
+1t128ur	Leave full screen
+lvozxc	Full screen
 khu223	Lower the sails
 5ctccl	Hoist the sails
 vlizn8	Take in a reef
 1povdhk	Shake out a reef
-1ovbg4b	Engine
+57y49r	Sail help
+1k05n39	Pull in
 9udzfm	Astern
+13eb9te	Let out
+1ovbg4b	Engine
+l3t29	Sheets
+1akke0o	Change between sheets and engine
+1iia1j	The 3D picture cannot be shown: this browser or device has no WebGL.
+ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
+1xz14fp	Heading
+1jzo905	Water depth
+16vqs3j	Heel
+16kq6y1	True wind
+w2227k	Wind on board
+x4lfid	Mainsail
+eitpb1	Genoa
+70iyi7	Sail force
+1ea5zwn	Forward part
+rg26bb	Keel force
+5tl0e3	Wind dial: the boat in the middle with her bow up. The full arrow is the true wind, the open arrow the wind on board. No boat can sail in the shaded part.
+y8hfud	Map of the bay, north up
+1l75yap	ahead {n}%
+1ihe2sl	astern {n}%
+1bicsne	off
+1yfqacl	Sails
 ky4lc5	Stop
-16t0irr	Start again
 voycnp	In the bay
 1kot296	In the harbour
-qdvq5l	Picture
-foszvb	Change the view
-1engc7w	Go on
-j4z771	Pause
+1viasx7	Picture and sound
 1gyx4pf	Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.
-191l3b8	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, P pauses. Click the picture first.
+bztkjr	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, V shows wind and forces, X speeds up the time, F is full screen, O is sound, P pauses, Backspace starts again. Click the picture first.
 10kij1d	The sailing is simplified but true to the lessons, and does not replace training. The exercises are still to come.
 1f8dewm	IACS Common Structural Rules for Bulk Carriers and Oil Tankers (CSR BC & OT)
 15cqk7u	The classification societies' rules for the hull structure of bulk carriers and tankers: plate thicknesses, stiffeners and strength.
@@ -1826,6 +1843,7 @@ x0jipu	Container ship
 serueh	Capacity
 oc4062	3604 TEU
 yokw26	48,508
+2w2xwg	Speed
 7hyl0g	23.5 knots
 xvhrif	41,615 hp Sulzer
 4d40nv	Steers the ship. Turned by the steering engine, it deflects the water flowing from the propeller and swings the stern to one side.
@@ -2401,7 +2419,6 @@ lzt0ve	Mega-yachts
 kuq1pc	Driven by
 cwtdw5	sails, plus an auxiliary motor
 w42ycr	The tall spar that carries the sails, held up by the stays and shrouds.
-x4lfid	Mainsail
 nqlkyo	The sail behind the mast, set between the mast and the boom.
 17mb8wl	Genoa (headsail)
 1x97yos	A large headsail set on the forestay, overlapping the mast.

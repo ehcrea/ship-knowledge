@@ -312,3 +312,15 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
 - **Trees** are part of one fixed mesh instead of being chosen each frame: about 331,000 points in all draw in well under 3 ms on this Mac, so nothing more was needed. Check this on a real phone first if speed is a problem.
 - **Not done:** arrows for the sail, keel and drive forces, and the wind streaks (the switch in section 6). They fit session 4, with the instruments.
 - `SAIL.raw.look = [eye, at]` fixes the camera at a place in the bay, for tests.
+
+### Session 4 (18 December 2026): instruments and controls
+
+- **One place for the layout:** `layout()` measures every block over the picture and places the message, the map and the key of the arrows from those sizes. A new block goes in there, then run the overlap check at 320, 375, 844 and 1280 px with every message in German and Dutch.
+- **Blocks:** icons top left (view, wind, forces, time) and top right (sound, pause, start again, full screen); wind dial and values bottom left; map, sail buttons and slider bottom right. The slider and sail buttons show on touch screens and in full screen, the map only in full screen.
+- **One slider, two uses:** sheets or engine, changed with the button under it. Touching the sheets switches sail help off, as before.
+- **`trimHint(S)`** gives one word for each sail and uses the same `bestTrim` as the sail help, so the two never disagree. The exercises can use it.
+- **`hear(S)`** gives the sound levels without any page, so they are tested. Sound is off at the start.
+- **Arrows:** 1 m for each 1000 N, 10 m at most, eased over a quarter of a second. They answer "why does she sail forwards": the sails pull sideways and forwards, the keel holds the sideways part.
+- **Full screen:** the real one, or a layer that fills the window where there is none (iPhone) or where the browser never answers. `?sailnofs` forces the layer.
+- **Wake:** repaired after session 3. It was too coarse and wave crests cut holes in it.
+- **Not done:** the list of exercises opens from this screen in session 5.
