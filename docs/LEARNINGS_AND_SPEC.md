@@ -73,6 +73,7 @@ Scripts write generated content into the source between comment markers. Running
 | Glossary block | `/*G:name*/ … /*end G:name*/` |
 | Lesson | `/*L:id*/ … ` |
 | 3D renderer | `/*H3D*/ … /*end H3D*/` |
+| Set sail! game (`tools/game/sail.py`) | `/*sail*/ … /*end sail*/` |
 | Translations | `/*i18n*/ … /*endi18n*/` |
 
 Rule: **edit the generator, not the generated block.** The exception is the old vessel drawings, which were hand-tuned after they were generated (see `tools/drawings/README.md`).

@@ -421,6 +421,83 @@ iumml1	This vessel
 1i84mn4	Person
 1cf15s3	Length overall of this ship.
 1fpxt5y	Typical length overall for this type of vessel. The drawings are not to scale.
+10kbwoc	Under engine. The rudder works best with water flowing past it.
+1swi031	The sails are down. Hoist them or start the engine.
+1yz98np	No wind: the sails hang. Use the engine.
+1fgg9pm	Head to wind: the yacht has stopped. Let her drift back with the wheel turned to one side, and the bow will turn away.
+zdec26	Too close to the wind: the sails flap and she slows down. Turn away from the wind.
+34uetm	She heels a lot. Let the sheets out or take in a reef.
+dasil1	The sails flap. Pull the sheets in or turn away from the wind.
+16j8lj7	The sheets are too tight. Let them out until the sails begin to flap, then pull in a little.
+sw7tsa	Tied up at the pontoon. Start the engine ahead and the lines are let go. The way out is to the west, between the two lights.
+b80m4p	The keel has touched the ground and the yacht is stuck. Lower the sails and go astern, or start again.
+63cqum	She has touched something. Stop the engine, look around and push off slowly.
+1h2uskw	That was a hard knock. In a harbour, go no faster than a person walks. You can start again.
+1wx4ewo	The water is getting shallow. This yacht needs 2.3 m: turn towards darker water.
+1adm7v5	You are leaving the bay. Turn round to sail back.
+vvx5xe	The wind is almost straight behind. Turn further and the boom swings across: a gybe.
+1tp2ffn	Running: the wind comes from behind, so it feels weak on board.
+1dgo27t	Reaching: with the wind from the side she sails fastest.
+o0t0zx	Close-hauled: the keel turns the sideways pull of the sails into forward motion.
+1ern8e8	{n} knots
+5t2l46	flapping
+180e37p	too tight
+1046e7b	too loose
+1xgxm1k	good
+h4k3yt	down
+ihgmv8	no wind
+nlclkm	behind the mainsail
+ugqrbw	over 15 m
+9erw0c	{n} m
+1kc6fv5	N
+12iob7z	Light
+2xnnkw	Moderate
+3sm2ze	Strong
+foszvb	Change the view
+jteckl	Show wind and forces
+1q4eyv8	Time
+1dvvwok	Sound
+1engc7w	Go on
+j4z771	Pause
+16t0irr	Start again
+1t128ur	Leave full screen
+lvozxc	Full screen
+khu223	Lower the sails
+5ctccl	Hoist the sails
+vlizn8	Take in a reef
+1povdhk	Shake out a reef
+57y49r	Sail help
+1k05n39	Pull in
+9udzfm	Astern
+13eb9te	Let out
+1ovbg4b	Engine
+l3t29	Sheets
+1akke0o	Change between sheets and engine
+1iia1j	The 3D picture cannot be shown: this browser or device has no WebGL.
+ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
+1xz14fp	Heading
+1jzo905	Water depth
+16vqs3j	Heel
+16kq6y1	True wind
+w2227k	Wind on board
+x4lfid	Mainsail
+eitpb1	Genoa
+70iyi7	Sail force
+1ea5zwn	Forward part
+rg26bb	Keel force
+5tl0e3	Wind dial: the boat in the middle with her bow up. The full arrow is the true wind, the open arrow the wind on board. No boat can sail in the shaded part.
+y8hfud	Map of the bay, north up
+1l75yap	ahead {n}%
+1ihe2sl	astern {n}%
+1bicsne	off
+1yfqacl	Sails
+ky4lc5	Stop
+voycnp	In the bay
+1kot296	In the harbour
+1viasx7	Picture and sound
+1gyx4pf	Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.
+bztkjr	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, V shows wind and forces, X speeds up the time, F is full screen, O is sound, P pauses, Backspace starts again. Click the picture first.
+10kij1d	The sailing is simplified but true to the lessons, and does not replace training. The exercises are still to come.
 1f8dewm	IACS Common Structural Rules for Bulk Carriers and Oil Tankers (CSR BC & OT)
 15cqk7u	The classification societies' rules for the hull structure of bulk carriers and tankers: plate thicknesses, stiffeners and strength.
 7ifgvp	SOLAS, Chapter II-1, Regulation 9
@@ -1374,11 +1451,13 @@ uqq9so	{n} ships and boats drawn from the side, from above, and from the front a
 ns0r9l	{n} ships and boats drawn from the side, from above, and from the front and rear. Hover over any part to see what it is and what it does, then test yourself in the quiz.
 1kpdcfp	Length
 1j0itop	Search
+ztvcxf	Set sail!
 onrqou	About
 1lrzbkg	How it works
 1m6nthw	Quiz
 qz90lz	Explore ships
 1h1jj8i	Short animations of how ships moor, dock, pass through locks, keep clear of each other, move and turn, anchor, load cargo and stay upright, and how crews fish, take a pilot on board and leave a ship in an emergency. Let them play, or go step by step.
+tskuhk	A sailing yacht of 15 m on the open water, in 3D. Nothing is scored: take the wheel and see what she does.
 1j9p8k1	What this site is, who made it, and where to find more.
 1mrnhns	A formula sheet with every formula behind the lessons and labs, and exam mode: a marked test drawn from all the worked examples.
 1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
@@ -1440,7 +1519,6 @@ nf59k0	The animations are simplified to show the idea. They are not to scale, an
 1mot8sa	Previous step
 1bhqoze	Next step
 1ywsgdu	Replay
-j4z771	Pause
 bk85tv	Play
 popbel	About this site
 15hxgmu	Author
@@ -1767,7 +1845,6 @@ oc4062	3604 TEU
 yokw26	48,508
 2w2xwg	Speed
 7hyl0g	23.5 knots
-1ovbg4b	Engine
 xvhrif	41,615 hp Sulzer
 4d40nv	Steers the ship. Turned by the steering engine, it deflects the water flowing from the propeller and swings the stern to one side.
 g7sfjs	Stem
@@ -2012,7 +2089,6 @@ hon216	Radar antenna on mast
 kgp5ri	Jack-up rig
 6pphl	Jack-up drilling rig
 1d5k1zt	A drilling rig that stands on the seabed. It is towed to location as a floating barge, lowers its legs to the bottom and jacks its hull up clear of the waves. Used in water depths from about 10 to 150 metres.
-1jzo905	Water depth
 e8ajre	10–150 m
 16l0jzg	Legs
 ksnn4l	3 drilling · 4 construction
@@ -2343,7 +2419,6 @@ lzt0ve	Mega-yachts
 kuq1pc	Driven by
 cwtdw5	sails, plus an auxiliary motor
 w42ycr	The tall spar that carries the sails, held up by the stays and shrouds.
-x4lfid	Mainsail
 nqlkyo	The sail behind the mast, set between the mast and the boom.
 17mb8wl	Genoa (headsail)
 1x97yos	A large headsail set on the forestay, overlapping the mast.
@@ -3127,7 +3202,6 @@ fvg2eg	Tall ship
 qczm7z	Sailing ships
 10cn739	A big square-rigged sailing ship, used today to train young sailors and cadets. On a barque the front two masts carry square sails on yards and the back mast carries fore-and-aft sails. The trainees climb the rigging to set and take in the sails.
 1y9dksk	about 60 to 110 m
-1yfqacl	Sails
 btiayz	over 20 sails, about 2,000 to 3,000 m²
 46atp7	a small permanent crew plus up to about 100 trainees
 14abnaa	Foremast

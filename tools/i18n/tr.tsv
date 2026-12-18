@@ -3314,3 +3314,77 @@ z2c05m	θ = {th}°.
 rjrtst	GM = KM − KG = {KM} − {KG} = {GM} m.
 19vkr2m	GZ = {KN} − {KGs} = {GZ} m.
 1gdl9y8	σ = M ÷ Z = {M} ÷ {Z} = {s} MPa.
+1iia1j	3D görüntü gösterilemiyor: bu tarayıcıda ya da cihazda WebGL yok.
+ew6wgt	Denizde bir yelkenli yatın 3D görüntüsü. Üzerine tıkla, sonra ok tuşlarıyla dümen tut.
+foszvb	Görünümü değiştir
+1engc7w	Devam et
+2xnnkw	Orta
+ztvcxf	Yelken açalım!
+tskuhk	Açık suda 15 m’lik bir yelkenli yat, 3D olarak. Puan yok: dümene geç ve nasıl davrandığını gör.
+10kbwoc	Motorla gidiyor. Dümen en iyi, yanından su akarken çalışır.
+1swi031	Yelkenler inik. Yelkenleri bas ya da motoru çalıştır.
+1yz98np	Rüzgâr yok: yelkenler sarkıyor. Motoru kullan.
+1fgg9pm	Baş rüzgâra dönük: yat durdu. Dümeni bir yana çevir ve yatın geriye sürüklenmesini bekle; baş rüzgârdan ayrılır.
+zdec26	Rüzgâra fazla yakın: yelkenler yapraklıyor ve yat yavaşlıyor. Rüzgârdan uzaklaş.
+34uetm	Yat çok yatıyor. İskotaları boşla ya da camadan vur.
+dasil1	Yelkenler yapraklıyor. İskotaları al ya da rüzgârdan uzaklaş.
+16j8lj7	İskotalar fazla gergin. Yelkenler yapraklamaya başlayana kadar boşla, sonra biraz al.
+vvx5xe	Rüzgâr neredeyse tam arkadan geliyor. Biraz daha dönersen bumba karşı tarafa savrulur: kavança.
+1tp2ffn	Pupa seyri: rüzgâr arkadan geldiği için teknede zayıf hissedilir.
+1dgo27t	Apaz seyri: yat en hızlı, rüzgâr yandan gelirken gider.
+o0t0zx	Orsa seyri: salma, yelkenlerin yana çekişini ileri harekete çevirir.
+1ern8e8	{n} knot
+16kq6y1	Gerçek rüzgâr
+w2227k	Teknedeki rüzgâr
+16vqs3j	Meyil
+1l75yap	ileri yüzde {n}
+1ihe2sl	geri yüzde {n}
+1bicsne	kapalı
+12iob7z	Hafif
+3sm2ze	Kuvvetli
+l3t29	İskotalar
+57y49r	Yelken yardımı
+1k05n39	Al
+13eb9te	Boşla
+khu223	Yelkenleri indir
+5ctccl	Yelkenleri bas
+vlizn8	Camadan vur
+1povdhk	Camadan çöz
+9udzfm	Geri
+ky4lc5	Durdur
+1gyx4pf	Dümen tutmak için görüntünün üzerinde yana sürükle. Bırakınca yat rotasını korur. Yelken yardımı açıkken iskotaları mürettebat ayarlar; bir iskotaya kendin dokunursan iş sana geçer.
+sw7tsa	Yat iskeleye bağlı. Motoru ileri çalıştırınca halatlar çözülür. Çıkış batıda, iki fenerin arasında.
+b80m4p	Salma dibe değdi ve yat oturdu. Yelkenleri indirip geri git ya da yeniden başla.
+63cqum	Yat bir şeye dokundu. Motoru durdur, çevrene bak ve yavaşça uzaklaş.
+1h2uskw	Bu sert bir çarpmaydı. Limanda yürüme hızından hızlı gitme. Yeniden başlayabilirsin.
+1wx4ewo	Su sığlaşıyor. Bu yata 2,3 m su gerekir: daha koyu renkli suya dön.
+1adm7v5	Koydan çıkıyorsun. Geri dönmek için yatı çevir.
+ugqrbw	15 m’den fazla
+9erw0c	{n} m
+16t0irr	Yeniden başla
+voycnp	Koyda
+1kot296	Limanda
+10kij1d	Yelkencilik basitleştirildi ama derslere uygundur; eğitimin yerini tutmaz. Alıştırmalar daha sonra gelecek.
+5t2l46	yaprak ediyor
+180e37p	çok gergin
+1046e7b	çok boş
+1xgxm1k	iyi
+h4k3yt	indirildi
+ihgmv8	rüzgâr yok
+nlclkm	ana yelkenin ardında
+1kc6fv5	K
+jteckl	Rüzgârı ve kuvvetleri göster
+1q4eyv8	Zaman
+1dvvwok	Ses
+1t128ur	Tam ekrandan çık
+lvozxc	Tam ekran
+1akke0o	İskota ile motor arasında geçiş yap
+1xz14fp	Pruva yönü
+eitpb1	Cenova
+70iyi7	Yelken kuvveti
+1ea5zwn	İleri iten bölüm
+rg26bb	Salma kuvveti
+5tl0e3	Rüzgâr göstergesi: yat ortada, pruvası yukarıda. Dolu ok gerçek rüzgârı, boş ok güvertedeki rüzgârı gösterir. Taralı bölümde hiçbir yat yelkenle gidemez.
+y8hfud	Koyun haritası, kuzey yukarıda
+1viasx7	Görüntü ve ses
+bztkjr	Tuşlar: ← ve → dümen tutar, ↑ ve ↓ iskotaları alır ve boşlar, Shift ve N motoru ileri ve geri çalıştırır, 0 durdurur, H yelkenleri basar ya da indirir, R ve T camadan vurur ve çözer, L yelken yardımıdır, C görünümü değiştirir, V rüzgârı ve kuvvetleri gösterir, X zamanı hızlandırır, F tam ekrandır, O sestir, P duraklatır, Backspace yeniden başlatır. Önce görüntüye tıkla.
