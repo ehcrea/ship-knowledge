@@ -10,6 +10,7 @@ Reads design/project/Main.dc.html (the Claude design-canvas artboard) and writes
                                structured data, and the ships, lessons and glossary as plain
                                HTML for search engines (the app replaces it when it starts)
   sw.js                        service worker: the guide works offline after one visit
+  robots.txt                   tells search engines where the sitemap is
   sitemap.xml                  for search engines (submit it in Google Search Console and Bing Webmaster Tools)
 
 The plain-HTML text comes from tools/seo_content.mjs, which runs the page logic in Node.
@@ -24,7 +25,7 @@ import subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "design" / "project" / "Main.dc.html"
-SITE = "https://ehcrea.github.io/ship-knowledge/"
+SITE = "https://ship.ehcrea.com/"
 OG_IMAGE = SITE + "icons/og-image.png"
 LOCALE = {"en": "en_GB", "tr": "tr_TR", "nl": "nl_NL", "de": "de_DE"}
 
@@ -46,6 +47,13 @@ ver = hashlib.sha1(app.encode("utf-8")).hexdigest()[:10]
 data = json.loads(subprocess.run(["node", str(ROOT / "tools" / "seo_content.mjs"), str(SRC)],
                                  capture_output=True, text=True, check=True).stdout)
 langs = list(data)
+
+# The README names these counts; say so when they no longer match the site.
+_readme = (ROOT / "README.md").read_text(encoding="utf-8")
+for _n, _what in ((len(data["en"]["lessons"]), "animated lessons"), (len(data["en"]["gloss"]), "maritime terms"),
+                  (int(re.search(r"\d+", data["en"]["seo"]["desc"]).group()), "vessels")):
+    if f"{_n} {_what}" not in _readme:
+        print(f"README.md: the site now has {_n} {_what}")
 
 
 def url(lang):
@@ -248,4 +256,5 @@ links = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(l)}"/>' 
 (ROOT / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
     + "".join(f'<url><loc>{url(l)}</loc><lastmod>{today}</lastmod>{links}</url>\n' for l in langs) + '</urlset>\n', encoding="utf-8")
-print("wrote sitemap.xml (robots.txt only counts at the domain root, so submit the sitemap in Search Console)")
+(ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
+print("wrote sitemap.xml and robots.txt (submit the sitemap in Search Console)")

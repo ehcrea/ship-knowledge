@@ -211,6 +211,17 @@ j06t4h	Sacrificial anodes
 1rzrq3y	Where the paint is damaged, the steel would still corrode. Blocks of zinc or aluminium, the anodes, are fixed to the hull, the rudder and near the propeller. In sea water they corrode instead of the steel: they are sacrificed. Big ships may use a small electric current instead.
 19lozse	In dry dock
 nhfn17	Every few years the ship goes into dry dock. The water is pumped out and the ship settles on keel blocks. The hull is cleaned and repainted, worn anodes are replaced, and the propeller, rudder and valves are checked.
+nv4eqv	How a yacht sails
+16jzujy	The wind and the no-go zone
+sy6psc	A sailing boat cannot sail straight into the wind. Within about 40° to 45° of it, on either side, the sails only flap: that is the no-go zone. Close-hauled, she sails as close to the wind as she can. With the wind from the side she is usually fastest. Running, she has it behind her.
+y3nwj3	The sail is a wing
+1xgxw3q	Except when running, a sail works like an aeroplane wing standing on end. It bends the wind, and the wind pushes back on the sail. To trim it, let the sheet out until the front edge, the luff, begins to flap, then pull in until it just stops.
+18k2n4v	Why she does not slide sideways
+f27lqf	Close to the wind, the sail pulls much more sideways than forwards. The keel is a wing too, under water: it holds against the sideways pull, and the forward part that is left drives the yacht. She still slips a few degrees sideways, away from the wind: the leeway.
+1hjo8ut	Tacking and gybing
+sm9kq	To reach a place upwind she sails a zigzag. Each time she turns her bow through the wind, she tacks, and the sails change sides. Turning the stern through the wind is a gybe: the boom can sweep across fast and hard, so the sheet is pulled in first and everyone keeps their head down.
+1f1mtzi	Heeling and reefing
+1nej6en	The wind pushes high up in the sails and the keel holds low in the water, so the yacht leans over: she heels. The heavy bulb under the keel pulls her upright again. In a strong wind the crew takes in a reef, which makes the sail smaller. She then sails more upright, is easier to steer and loses little speed.
 1n1e26d	Quay
 1uc1qei	Berth
 l336em	Fenders
@@ -308,14 +319,6 @@ pl59x6	Inert gas fills the tanks
 e6ljs8	Internal ramp
 l6qz5z	Lashed to the deck
 1koij2r	Ramp raised
-1k4cbny	Rudder hard over
-jfdvlx	The stern swings out
-kw5o81	Pivot point
-10tjrq5	Advance
-2drbmu	Transfer
-5bvlr3	Tactical diameter
-1nd6i8a	Turning circle
-znv1if	The ship slows down in the turn
 1hpef5s	Touchdown circle
 11rcc15	Perimeter lights
 18e95eg	Safety net
@@ -401,6 +404,14 @@ ml8zf4	Burns, hard to recycle
 1xi2t4w	Joined by a bonded strip
 1nrhkvd	Cruise ships and warships
 8savmy	Hull weight
+1k4cbny	Rudder hard over
+jfdvlx	The stern swings out
+kw5o81	Pivot point
+10tjrq5	Advance
+2drbmu	Transfer
+5bvlr3	Tactical diameter
+1nd6i8a	Turning circle
+znv1if	The ship slows down in the turn
 sesiy9	Bare steel rusts
 1luwpbw	Primer and coats of paint
 1nrnies	Rust needs water and oxygen
@@ -411,6 +422,25 @@ iz0ls9	Zinc anodes
 jrpso1	In dry dock every few years
 1455b98	Cleaned and repainted
 bwkfw3	New anodes
+1d1rhjf	No-go zone
+1rqi0v9	Close-hauled
+12t8yb9	Beam reach
+lwtal0	Broad reach
+j6ts6k	Running
+ac36rr	Force on the sail
+1sl4zbs	Faster air, lower pressure
+1q2mp4n	Slower air, higher pressure
+vpdyt2	Luff
+16qvmrx	Pull of the sail
+p3ejjv	Hold of the keel
+12331su	What is left: forwards
+1e0y8sy	Tack: bow through the wind
+1ct9gjk	Gybe: stern through the wind
+15sdt3q	Goal
+4acy3p	Full sail: she heels far over
+1wlwij0	Reefed: more upright
+1d396ih	Push of the wind
+leyhus	The heavy bulb pulls her upright
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -683,6 +713,8 @@ cl8h0r	SOLAS, Chapter V, Regulation 23
 mslh1n	Pilot transfer arrangements: pilot ladders and how they are rigged.
 1njkd1s	IMO Resolution MSC.215(82), PSPC
 1syd7sv	Performance standard for protective coatings in ballast tanks.
+792lpk	C. A. Marchaj, Aero-Hydrodynamics of Sailing (Adlard Coles)
+1xibxrg	Textbook: the forces on sails, keel and hull.
 j1uye0	A bulk carrier has a light ship of {L} t with its centre of gravity {kL} m above the keel. She loads {C} t of iron ore with its centre of gravity at {kC} m, and {B} t of ballast in the double bottom at {kB} m. Find her KG.
 vyhf6l	Take moments about the keel: each weight times its height above the keel.
 3ujiwv	Light ship: {L} × {kL} = {mL} t·m. Ore: {C} × {kC} = {mC} t·m. Ballast: {B} × {kB} = {mB} t·m.
@@ -1207,6 +1239,25 @@ mwrnw4	It is heavier to lift in dock
 f63mpw	It is rough, so the ship needs more fuel
 1x2okr6	It changes the ship's colour
 hqmqjh	A fouled hull may need a third more fuel for the same speed.
+co9goj	Where can a sailing boat not sail?
+1bg19xu	With the wind from the side
+nt7hro	With the wind from behind
+147rzpi	Straight into the wind
+nm53s0	Within about 40° to 45° of the wind the sails only flap, so she sails a zigzag instead.
+1mbdslc	What stops the yacht sliding sideways?
+tem3rh	The rudder alone
+1xr42i9	The keel
+vja9zz	The boom
+hy3u8	The keel works like a wing in the water and holds against the sideways pull of the sails.
+lzjbg6	The front edge of the sail flaps. What does the crew do?
+i6amoo	Let the sheet out further
+tjjdjd	Pull the sheet in until it just stops
+k8ns1l	A flapping luff means the sail is too far out for this course.
+1xqxwx7	Why can a gybe be dangerous?
+1b77eq4	The yacht stops dead
+19jk72l	The keel comes out of the water
+10t7b2u	The boom can sweep across fast and hard
+1k63jx9	That is why the sheet is pulled in first and everyone keeps their head down.
 u9hdll	Moments and centre of gravity
 r5gxdx	A force that acts at a distance from a pivot makes a turning effect, a moment: force times distance. The righting moment is the weight of the ship times GZ. It is the same idea as a seesaw.
 qrcjkj	Archimedes' principle
@@ -1231,6 +1282,8 @@ n3u72p	Friction and the direction of a force
 1v2r1r6	A fire needs fuel, oxygen and heat. Inert gas takes away the oxygen, so the oil vapour in the tank cannot burn.
 13qikkv	Properties of materials
 g9puu2	Strength, density, stiffness and resistance to corrosion decide which material suits which job. A light, strong material suits a fast boat, a cheap, easy-to-weld one a big cargo ship.
+1pq9a3h	Splitting a force into parts
+1rp8qzo	One slanting force can be split into two at right angles. The pull of the sail has a large sideways part and a small forward part. The keel balances the first, so only the second is left to move the yacht.
 1ooa8za	Displacement
 rp64xs	The weight of the whole ship and everything on board, in tonnes. It equals the weight of the water she pushes aside.
 bmunjr	KG
@@ -1618,6 +1671,7 @@ e9bumu	Drawings are simplified schematics, not to scale.
 16us7mj	Language
 ig9vv2	Ship anatomy
 1vqtjrz	Step {n} of {m}
+g2buxe	Try it in Set sail!
 84odjq	Lessons
 1e75gtp	Show earlier lessons
 19b81dc	Show more lessons
@@ -1646,6 +1700,7 @@ xl4dw2	Disclaimer
 forc12	The drawings are simplified schematics made for learning. They show where the main parts are and what they do, not the exact design of a particular ship. Do not use this site for navigation, design or safety decisions.
 pckhfd	See it on the {ship}
 1k72qkl	See it on the {ship} ({view})
+h9zs5d	Sail it
 foo2qb	Link copied
 867cs4	Copy link to this part
 4ls90e	Ship structure
@@ -1795,6 +1850,28 @@ oo7opc	A rounded bulb sticking out under water at the bow. It makes a wave of it
 1ms1bz8	Turning blades that push water backwards so the ship moves forwards. Sailors also call it the screw.
 p0g66o	Thruster
 1odfcbs	A propeller in a tunnel across the bow or stern. It pushes the ship sideways, so it can berth without tugs.
+1ivo8n8	Sailing
+4inogs	Windward and leeward
+1cyggfa	Windward is the side the wind comes from, leeward the side it blows to. The windward side of a yacht is the high side when she heels.
+s6dqnu	Apparent wind
+12unh4b	The wind you feel on board: the true wind and the wind made by your own movement, added together. The sails work with this wind, and it comes from further ahead than the true wind.
+2jnqq8	Sailing as close to the wind as the boat can, about 45° from it, with the sails pulled in tight.
+1abzela	Sailing with the wind from the side, with the sails about half out. Most yachts are fastest near this course.
+1sn6373	Sailing with the wind from the side and behind, with the sails well out.
+r5cvh1	Sailing with the wind from behind and the sails all the way out. Here the wind simply pushes the sails along.
+1nozkb2	To turn the bow through the wind, so that the sails change sides. The word also names the side the wind comes from: on starboard tack it comes over the starboard side.
+1x6en0o	Gybe
+1f2abot	To turn the stern through the wind, so that the sails change sides. The boom can sweep across hard, so it is pulled in first. Spelled “jibe” in American English.
+1bq4xu0	Sheet
+1oij93l	A rope that pulls a sail in or lets it out. It is named after its sail, such as the mainsheet.
+1mijfvy	Halyard
+1f04txe	A rope that hoists a sail up the mast and holds it there.
+1lc5im9	The front edge of a sail. When it flaps, the sail is said to be luffing: pull the sheet in or turn away from the wind.
+ptty6j	Reef
+j4fcfm	To make a sail smaller in strong wind, by lowering it a little and tying the loose part to the boom. Also the name of that part of the sail.
+1ae5ca1	To lean over to one side because something pushes from outside, such as the wind. A list, in contrast, comes from weight that is not balanced on board.
+172c4rg	Leeway
+dkrc1l	How far a boat is pushed sideways by the wind, away from the course she steers. A keel keeps it small.
 1pgmu0b	Size and weight
 130kv90	Length overall
 dt6sel	The length of the ship from the tip of the bow to the end of the stern, often written LOA. The size strip under each drawing compares it with things you know.

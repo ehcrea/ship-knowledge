@@ -4,6 +4,8 @@ Use this as a blueprint for a sister site, such as **Aircraft Knowledge**. It de
 
 Written 6 December 2026, when the site had 49 vessels, 4 ship-structure pages (3 of them with a 3D model), 23 animated lessons, about 70 glossary terms, a quiz and 4 languages. Commands assume the repository root as the working folder.
 
+Updated 18 December 2026: a 3D sailing game (Set sail!), a 24th lesson (How a yacht sails), 84 glossary terms and a Study tab.
+
 ---
 
 ## 1. What the site is
@@ -19,8 +21,10 @@ An interactive, illustrated guide for curious beginners and students: pick a ves
 | **Glossary** | Plain-language terms grouped by topic, each with a button to the drawing where you can see it. |
 | **How it works** | Animated SVG lessons in 4 or 5 captioned steps (mooring, docking, stability, locks and so on). They play on their own or can be stepped through. |
 | **Quiz** | Name it, find it, which ship, from above, front or rear. Missed questions come back two questions later. There is an easy mode, a streak and a best streak. |
+| **Set sail!** | A 3D sailing game with the yacht from the Anatomy tab: twelve exercises, "Show me", weather and time of day. No scores. See `docs/PLAN_SET_SAIL.md`. |
+| **Study** | Formula sheet, exam mode, worked examples, labs, and questions under every lesson. |
 | **Search** | Searches part names, descriptions and the glossary. |
-| **Links** | The address follows the state (`#ferry/12`, `#tanker/front/3`, `#hull/3d/5`, `#learn/mooring/3`, `#glossary/ballast`, `#quiz`), so anything can be shared. |
+| **Links** | The address follows the state (`#ferry/12`, `#tanker/front/3`, `#hull/3d/5`, `#learn/mooring/3`, `#glossary/ballast`, `#quiz`, `#sail/tack`, `#study`), so anything can be shared. |
 | **Languages** | EN, TR, NL, DE. The language choice is remembered; `?lang=tr` opens a language directly. Words inside the drawings are translated too. |
 | **Offline** | A service worker saves everything after one visit. |
 | **Search engines** | One static HTML page per language, with the full text, structured data, link previews and a sitemap. |
@@ -61,6 +65,7 @@ dc-runtime.js   ← tiny renderer (~6 KB) that runs the design template in any b
   - GitHub Pages, legacy mode, serving `main` from `/`. A push deploys it.
   - Check the deploy with `gh run list -L1 --json status,conclusion,headSha`.
   - `.nojekyll` is in the root.
+  - The site's own domain is `ship.ehcrea.com` (file `CNAME`, HTTPS enforced). The old address, `ehcrea.github.io/ship-knowledge`, redirects to it. The address is set once, as `SITE` in `tools/build.py`.
 
 ### Generated-content markers
 
@@ -71,7 +76,7 @@ Scripts write generated content into the source between comment markers. Running
 | Drawing | `<!--H:id--> … <!--end H:id-->` |
 | SHIPS entry | `/*H:id*/, … /*end H:id*/` |
 | Glossary block | `/*G:name*/ … /*end G:name*/` |
-| Lesson | `/*L:id*/ … ` |
+| Lesson | `/*L:id*/ … /*end L:id*/` |
 | 3D renderer | `/*H3D*/ … /*end H3D*/` |
 | Set sail! game (`tools/game/sail.py`) | `/*sail*/ … /*end sail*/` |
 | Translations | `/*i18n*/ … /*endi18n*/` |
@@ -130,6 +135,9 @@ Rule: **edit the generator, not the generated block.** The exception is the old 
 - `lessonsData()` builds the lesson list (id, CSS class, step time in ms, glossary words, title, steps). `LESSON_N` gives each lesson's number of steps.
 - Each lesson is one SVG whose CSS animations are driven by a step class.
 - The tools are `lessonkit.py` and `lesson_*.py`. Each script draws one lesson and installs it.
+- The questions and the school physics box live in `study_hs.py`, the sources in `study.py`; run `study.py` after changing them.
+- `TRY_SAIL` (in the design file) says which exercises of the sailing game a lesson offers; `lesson:` in `tools/game/sail.js` links the other way. `sail.test.mjs` checks both.
+- A lesson with a different picture for each step (`lesson_sailing.py`) draws each as a group that shows only while its step is current.
 
 ### 3.4 Words inside drawings
 
@@ -276,7 +284,9 @@ Before each commit:
 | Re-running old drawing scripts overwrote hand fixes | Mark such scripts as stale in the README, and keep hand fixes in JSON (`viewfix.json`, `topfix.json`) that the scripts apply. |
 | Two sites on the same GitHub Pages origin (`ehcrea.github.io`) share browser cache storage, and the service worker deletes every cache with its prefix except its own | Give each site its own cache prefix: `sk-` for ships, `ak-` for aircraft (in `build.py`'s service worker). Otherwise one site wipes the other's offline copy. |
 | The scratch translation helper lived outside the repository | Now `tools/i18n/add.py` and `missing.py`. |
-| The README drifted (it still says 39 vessels and 8 lessons) | Regenerate the counts in the README from the data in `build.py`, or check them before each release. |
+| The README drifted (it said 39 vessels and 8 lessons for a long time) | Fixed in December 2026: `build.py` prints a line when the README's counts of vessels, lessons or glossary terms no longer match. |
+| Canvas inside the page's renderer: a redraw resets attributes it did not write | The page holds one custom element, and the game keeps its canvas and buttons in that element's shadow root. |
+| A hook of one generator was broken by a later hand edit of the same line, and nobody noticed until the next run | Run every generator once at the end of a piece of work; a rerun must leave the file unchanged. |
 
 ### Design and writing rules worth keeping
 - Explain **what a part does and why**, not just what it is: "The slope makes the cargo slide to the middle, under the hatch, where the grabs can reach it."

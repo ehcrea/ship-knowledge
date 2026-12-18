@@ -2,22 +2,23 @@
 
 An interactive guide to ships, boats and offshore units.
 
-**Live page:** https://ehcrea.github.io/ship-knowledge/
+**Live page:** https://ship.ehcrea.com/
 
 ## What's inside
 
-- **Ship anatomy:** 39 vessels, each drawn four ways (side, top, front and rear) with numbered parts. The top view lines up with the side view, and parts below deck or under water are shown dashed. Switch with the Side / Top / Front / Rear buttons, or swipe past either end of the drawing on a phone. They are grouped as:
+- **Ship anatomy:** 49 vessels, each drawn four ways (side, top, front and rear) with numbered parts. The top view lines up with the side view, and parts below deck or under water are shown dashed. Switch with the Side / Top / Front / Rear buttons, or swipe past either end of the drawing on a phone. They are grouped as:
   - Ships: multi-purpose ship, container ship, car & passenger ferry, chemical tanker, anchor handling tug supplier, fishing vessel.
-  - Cargo ships: bulk carrier (with a midship cross-section of its ballast tanks), crude oil tanker, LNG carrier, reefer, ro-ro carrier, heavy-lift ship, cattle ship, car carrier, LPG carrier.
-  - Passenger ships: cruise ship, sailing yacht, fast ferry.
-  - Service and navy vessels: tug, icebreaker, trailing suction hopper dredger, cable-laying ship, frigate, submarine, cutter suction dredger, aircraft carrier, research vessel.
-  - Offshore units: jack-up rig, drill ship, semi-submersible, crane vessel, FPSO, pipelay vessel, wind turbine installation vessel.
-  - Small craft: pilot boat, rescue lifeboat, motor yacht, harbour fireboat, push boat.
+  - Cargo ships: bulk carrier (with a midship cross-section of its ballast tanks), crude oil tanker, LNG carrier, reefer, ro-ro carrier, heavy-lift ship, cattle ship, car carrier, LPG carrier, coaster.
+  - Passenger ships: cruise ship, sailing yacht, fast ferry, tall ship.
+  - Service and navy vessels: tug, icebreaker, trailing suction hopper dredger, cable-laying ship, frigate, submarine, cutter suction dredger, aircraft carrier, research vessel, minehunter, seismic survey vessel, split hopper barge, floating dock.
+  - Offshore units: jack-up rig, drill ship, semi-submersible, crane vessel, FPSO, pipelay vessel, wind turbine installation vessel, supply vessel, diving support vessel, standby rescue vessel.
+  - Small craft: pilot boat, rescue lifeboat, motor yacht, harbour fireboat, push boat, crew transfer vessel.
+  - Ship structure: a hull section, a bridge, an engine room and a cargo hold, each as a drawing and a 3D model.
 
   Pick a ship from the list on the left (on a phone, from the "Choose a ship" button); the « button hides the list to give the drawing more room. Hover over a part (or tap it on a phone) to see its name and what it does. Click it to pin it in the card below the drawing, then step through the parts with the ‹ › buttons or the left and right arrow keys. Next to it, "Vessel details" gives the main figures. To look closer, pinch the drawing on a phone or trackpad, or use the − / + buttons (up to 400%); a new ship or view starts at 100% again. Two folds under the cards open a size comparison with a person, a city bus and a football pitch, and the full parts list; clicking a part there shows it on the drawing. Propellers, radars, flags, sails and water jets move gently; in the top views the cranes slew, radars turn, navigation and helideck lights glow and blink, and the waves and wake drift; in the front and rear views the clouds drift, funnels smoke, crane hooks sway and the navigation lights glow. The motion stops when the system asks for reduced motion.
 - **Words to know:** under a selected part, chips pick out the maritime words in its description. Clicking one opens its definition right in the card, with a link to the full glossary.
-- **Glossary:** 34 maritime terms in plain language (bow and stern, port and starboard, draught, ballast, bulkhead and more), grouped by topic. Where a word can be seen on a drawing, a button takes you there.
-- **Quiz:** four kinds of question, alone or mixed:
+- **Glossary:** 84 maritime terms in plain language (bow and stern, port and starboard, draught, ballast, bulkhead and more), grouped by topic. Where a word can be seen on a drawing, a button takes you there.
+- **Quiz:** five kinds of question, alone or mixed:
   - "Name it": pick the name of the highlighted part.
   - "Find it": click the named part on the drawing.
   - "Which ship?": name the vessel from its silhouette.
@@ -25,7 +26,16 @@ An interactive guide to ships, boats and offshore units.
   - "Front or rear?": say which end of the ship you are looking at.
 
   A question you miss comes back two questions later, marked "Second try", until you get it right; the score card shows how many are waiting. Easy mode gives two answers to choose from instead of four. The score keeps your streak and best streak. Quiz one vessel or all of them.
-- **How it works:** eight animated lessons, each in steps with a caption: mooring lines (head, stern, spring and breast lines), docking with a tug and bow thruster, navigation lights and the rules for meeting, crossing and overtaking, propulsion and steering (engine, shaft, propeller, thrust, rudder), anchoring, and cargo and ballast (loading and deballasting, sagging and hogging, the load line), stability (G, B, the metacentre and the righting lever), and how a jack-up drilling rig works (towed out, legs down, preload and jack up, drilling from the cantilever). They play on their own, or step through them with the buttons or the arrow keys. With reduced motion switched on in the system, each step shows its end state.
+- **How it works:** 24 animated lessons, each in steps with a caption:
+  - Handling a ship: mooring lines, docking, lights and rules of the road, propulsion and steering, anchoring, turning, locks, pilot boarding.
+  - Cargo and stability: cargo and ballast, stability and the metacentre, load lines, tanker cargo, ro-ro loading, container stowage.
+  - Building and upkeep: how a ship is built, hogging and sagging, hull materials, rust and paint.
+  - Work at sea: the jack-up rig, anchor handling, trawl fishing, helicopter landing, lifeboats and liferafts.
+  - Sailing: how a yacht sails.
+
+  They play on their own, or step through them with the buttons or the arrow keys. With reduced motion switched on in the system, each step shows its end state. Under each lesson are questions to check yourself; some lessons add a link to school physics, worked examples or a lab.
+- **Set sail!:** a 3D game with the site's own sailing yacht in a made-up bay. Twelve short exercises cover sailing, anchoring, rules of the road, mooring and a night entry, and "Show me" sails each one for you. You choose the wind, the weather and the time of day. It works with a keyboard, mouse, touch screen or controller. Nothing is scored or stored, and it does not replace training.
+- **Study:** a formula sheet with derivations, and exam mode with the worked examples.
 - **Search:** across all part names and descriptions, and the glossary.
 - **About:** what the site is, the author (E. Tozlu · ehcrea.com), links to ehcrea.studio on Instagram and Facebook, the other tools at tools.ehcrea.com, the license and the source on GitHub, and a disclaimer.
 - **Languages:** English, Turkish, Dutch and German, switched with the EN / TR / NL / DE buttons at the top. The choice is remembered; `?lang=tr` in the address opens a language directly. The words in the drawings and the flags on the ships follow the language.
@@ -34,7 +44,9 @@ An interactive guide to ships, boats and offshore units.
   - `#tanker/front/3`: the chemical tanker, front view, part 3.
   - `#quiz`: start the quiz.
   - `#glossary/ballast`: the glossary, at "ballast".
-  - `#learn/mooring/3`: the mooring lesson, step 3 (also `docking`, `lights`, `propulsion`, `anchoring`, `cargo`, `stability`).
+  - `#learn/mooring/3`: the mooring lesson, step 3 (also `docking`, `lights`, `stability`, `sailing` and the others).
+  - `#sail`: the sailing game; `#sail/tack` opens one exercise.
+  - `#study`: the Study tab.
   - `#about`: the About page.
 
   The "Copy link to this part" button copies the current one.
@@ -45,7 +57,8 @@ An interactive guide to ships, boats and offshore units.
 |---|---|
 | `index.html`, `tr/`, `nl/`, `de/` | The web pages served by GitHub Pages, one per language, with the page text as plain HTML for search engines (generated, do not edit by hand) |
 | `app.js` | The drawings and page logic shared by those pages (generated) |
-| `sitemap.xml` | The four pages for search engines (generated) |
+| `sitemap.xml`, `robots.txt` | The four pages for search engines (generated) |
+| `CNAME` | The site's own domain for GitHub Pages, `ship.ehcrea.com`; keep it |
 | `sw.js` | Service worker: after one visit the whole guide, fonts included, works without a connection. Pages are fetched fresh when online (after 3 s it falls back to the saved copy); a new build replaces the saved copy (generated) |
 | `dc-runtime.js` | Small renderer that runs the design template in any browser |
 | `design/project/Main.dc.html` | The source design (Claude design-canvas artboard): markup, drawings and data |
@@ -53,8 +66,11 @@ An interactive guide to ships, boats and offshore units.
 | `tools/build.py` | Builds the pages, `app.js` and `sitemap.xml` from the design file (needs Node) |
 | `tools/seo_content.mjs` | Reads the ships, lessons and glossary out of the design file in each language, for `build.py` |
 | `tools/drawings/` | Scripts that generate the ship drawings in the design file; see its README |
+| `tools/game/` | The sailing game (`sail.js`, `sail_page.js`) and `sail.py`, which installs it in the design file |
+| `tools/tests/` | `sail.test.mjs`: tests of the game's physics, exercises and links, run with Node |
 | `tools/i18n/` | Translations (`tr.tsv`, `nl.tsv`, `de.tsv`) and the scripts that extract, list (`missing.py`), add (`add.py`) and embed them |
 | `docs/LEARNINGS_AND_SPEC.md` | How the site is built, its content rules, what we learned, and a plan for a sister site (aircraft) |
+| `docs/PLAN_SET_SAIL.md` | The plan of the sailing game and notes on how it was built |
 | `icons/` | Favicon and app icons (`icon.svg` is the source), and `og-image.png`, the picture shown in link previews |
 | `tools/make_icons.py` | Renders the PNG and ICO icons from `icons/icon.svg` (needs `pymupdf` and `pillow`) |
 | `site.webmanifest` | App name, colours and icons for "Add to Home Screen" |

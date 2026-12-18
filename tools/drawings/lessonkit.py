@@ -73,6 +73,7 @@ def install(lid, after, svg, css, entry, labels_js, n):
     assert m, after
     s = s[:m.end()] + f'\n<sc-if value="{{{{an.is.{lid}}}}}" hint-placeholder-val="{{{{ false }}}}">\n' + svg + '\n</sc-if>' + s[m.end():]
     # CSS
+    s = re.sub(r'\n    /\*L:%s\*/.*?/\*end L:%s\*/' % (lid, lid), '', s, flags=re.S)   # the data entry and labels, with their line
     s = re.sub(r'/\*L:%s\*/.*?/\*end L:%s\*/' % (lid, lid), '', s, flags=re.S)
     i = s.index('<style id="sklearn">')
     j = s.index('</style>', i)

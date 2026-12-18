@@ -353,7 +353,7 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
 - **Not tested:** a real phone, a real controller, and whether beginners find exercise 10 clear.
 - **Rules checked** against Wikipedia's summaries of COLREG rules 9, 12, 13, 17 and 18 and the IALA marks; the official rule text could not be opened. The light rules for a yacht under engine were not checked against a source.
 
-**Session 7** (weather, time of day, lights, sounds, speed)
+### Session 7 (18 December 2026): weather, time of day, lights, sounds, speed
 
 - `TIMES` (dawn, midday, dusk, night) and `SKIES` (clear, cloudy, rain, fog) are tables. `lightOf(time, weather)` makes the colours
   of the moment from them, without the page, and `pack` puts them in one array of nine vectors, `Q`, that every shader
@@ -378,3 +378,14 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
   | Fog, new | 2.5 ms | 1.3 ms | 0.4 ms | 0 |
 
   The sky with clouds costs about what the cut-up land saves. A phone was not measured.
+
+### Session 8 (18 December 2026): the lesson, glossary, links and documents
+
+- **Lesson `sailing`** (`tools/drawings/lesson_sailing.py`): five steps, one picture each. Four questions, the school physics box
+  "Splitting a force into parts" and one textbook. The forces in step 3 are drawn to one scale: the pull of the sail is the hold of the keel plus the forward part.
+- **Glossary:** 14 sailing words in a new topic (`gloss_sailing.py`). `kw` is kept narrow, so that "sheet" of steel or "running" engines do not turn into sailing words.
+- **Links:** "Try it" under eight lessons (`TRY_SAIL`), "Sail it" on the yacht's page, "How a yacht sails" on the tall ship's page, and the lesson link after exercises 2 to 7.
+- **Address:** the About page, the labs and the worked examples still said "Sie" and "siniz"; they now say "du" and "sen" like the rest. Turkish "iskota" is now spelled "ıskota".
+- **Reduced motion:** the labels of most lessons were missing when the system asks for reduced motion, because they fade in with an animation. One rule now shows them.
+- **First exercise link:** the first link from a lesson to an exercise opened free sailing, because building the game started a new boat. It now keeps the exercise.
+- **Domain:** the site moved to `ship.ehcrea.com`. `build.py` now also writes `robots.txt`, which counts there.

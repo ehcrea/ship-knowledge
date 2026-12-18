@@ -190,6 +190,16 @@ CHK = {
         ('Why does a fouled hull cost money?', ['It is rough, so the ship needs more fuel', 'It is heavier to lift in dock', 'It changes the ship\'s colour'],
          'A fouled hull may need a third more fuel for the same speed.'),
     ],
+    'sailing': [
+        ('Where can a sailing boat not sail?', ['Straight into the wind', 'With the wind from the side', 'With the wind from behind'],
+         'Within about 40° to 45° of the wind the sails only flap, so she sails a zigzag instead.'),
+        ('What stops the yacht sliding sideways?', ['The keel', 'The rudder alone', 'The boom'],
+         'The keel works like a wing in the water and holds against the sideways pull of the sails.'),
+        ('The front edge of the sail flaps. What does the crew do?', ['Pull the sheet in until it just stops', 'Let the sheet out further', 'Take in a reef'],
+         'A flapping luff means the sail is too far out for this course.'),
+        ('Why can a gybe be dangerous?', ['The boom can sweep across fast and hard', 'The yacht stops dead', 'The keel comes out of the water'],
+         'That is why the sheet is pulled in first and everyone keeps their head down.'),
+    ],
 }
 
 # one short box per technical lesson: the school topic behind it
@@ -206,6 +216,7 @@ PHYS = {
     'anchoring': ('Friction and the direction of a force', 'A pull along the seabed makes the anchor dig in; a pull upward lifts it out. The chain\'s own weight keeps the pull low and flat.'),
     'tankcargo': ('The fire triangle', 'A fire needs fuel, oxygen and heat. Inert gas takes away the oxygen, so the oil vapour in the tank cannot burn.'),
     'materials': ('Properties of materials', 'Strength, density, stiffness and resistance to corrosion decide which material suits which job. A light, strong material suits a fast boat, a cheap, easy-to-weld one a big cargo ship.'),
+    'sailing': ('Splitting a force into parts', 'One slanting force can be split into two at right angles. The pull of the sail has a large sideways part and a small forward part. The keel balances the first, so only the second is left to move the yacht.'),
 }
 
 # key words before each lab: (word, plain explanation)

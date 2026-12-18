@@ -101,6 +101,9 @@ REFS = {
     'corrosion': [
         ('IMO Resolution MSC.215(82), PSPC', 'Performance standard for protective coatings in ballast tanks.'),
     ],
+    'sailing': [
+        ('C. A. Marchaj, Aero-Hydrodynamics of Sailing (Adlard Coles)', 'Textbook: the forces on sails, keel and hull.'),
+    ],
 }
 
 def js(s):
