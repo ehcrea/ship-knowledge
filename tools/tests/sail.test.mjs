@@ -159,6 +159,29 @@ for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
   for (const jib of [0, 1]) { if (twa < 170) ok(F.sailPoint(V, jib, 0.6, 0.4)[2] * twa < 0, 'the sail stands to leeward'); let A = 0; for (let j = 0; j < 40; j++) { const a = F.sailPoint(V, jib, 0, j / 40), b = F.sailPoint(V, jib, 1, j / 40), c = F.sailPoint(V, jib, 0, (j + 1) / 40); A += Math.hypot(a[0] - b[0], a[2] - b[2]) * (c[1] - a[1]); } near(A / F.areas(S)[jib], 1, 0.25, `${jib ? 'genoa' : 'main'}, reef ${reef}: area drawn against area felt`); }
 }
 
+// ---------------- the bay
+{
+  const Gd = F.ground, deep = (x, z) => -Gd(x, z), motor = (C) => crew({ sails: false, ...C });
+  // the way in: deep all the way from the open sea to the berth, between red on the north side and green on the south
+  for (let x = -2400; x <= 1120; x += 20) ok(deep(x, -192) > 4, `the fairway is deep at ${x}`); for (let x = 1120; x < 1395; x += 5) ok(deep(x, -192) >= 4.4, `the harbour is deep at ${x}`);
+  for (const b of F.BUOYS) { ok(b.kind === 'danger' ? deep(b.x, b.z) < F.B.draught : deep(b.x, b.z) > 4, b.kind + ' buoy stands where it should'); if (b.kind === 'port') ok(b.z < -192, 'red to the north, so to port when coming in eastwards'); if (b.kind === 'stbd') ok(b.z > -192, 'green to the south'); }
+  ok(Gd(F.LIGHTHOUSE[0], F.LIGHTHOUSE[1]) > 1.5 && Gd(F.ISLE[0], F.ISLE[1]) > 10 && Gd(1450, -200) >= F.HB.quay, 'lighthouse, islet and quay stand on land'); for (let a = -2.2; a <= 2.2; a += 0.02) { let land = false; for (let d = 1200; d < 2300; d += 20) land = land || Gd(Math.cos(a) * d, Math.sin(a) * d) > 5; ok(land, 'the bay is closed at ' + a); }
+  const box = (x, z) => F.WALLS.some(([a, b, c, d]) => x > a && x < b && z > c && z < d); for (let x = -7.4; x < 7.5; x += 0.5) for (const z of [-2.25, 0, 2.25]) ok(!box(F.BERTH.x + x, F.BERTH.z + z), 'the berth is free'); ok(!box(F.HB.x0, -192), 'and so is the entrance');
+  // tied up she stays put in a strong wind; with the engine ahead she is free and motors out through the entrance
+  const [S, C] = F.begin('berth', 'moderate', { v: 11, from: 250 / D, gust: 0.1, shift: 0.05 }), at = S.p.slice(); run(S, C, 60); near(Math.hypot(S.p[0] - at[0], S.p[2] - at[2]), 0, 1e-9, 'tied up'); ok(F.telling(S) === 'moored', 'and says so');
+  C.eng = 0.5; for (let i = 0; i < 4000 && S.p[0] > 900; i++) { const aim = S.p[0] > 1330 ? [1250, -165] : S.p[0] > 1200 ? [1150, -192] : [880, -192], e = turnTo(Math.atan2(aim[0] - S.p[0], -(aim[1] - S.p[2])) - S.hdg); C.rud = Math.max(-1, Math.min(1, e * 2 - S.r * 3)); run(S, C, 0.1); }
+  ok(S.p[0] <= 900 && S.hitV === 0, 'out of the harbour without touching anything: ' + S.p + ' ' + S.hitV);
+  // the water is calm inside
+  const s = F.mkSea('fresh', 250 / D, true); let i0 = 0, o0 = 0; for (let i = 0; i < 300; i++) { i0 = Math.max(i0, Math.abs(F.height(s, 1300, -192, i))); o0 = Math.max(o0, Math.abs(F.height(s, 900, -192, i))); } ok(i0 < 0.2 * o0, 'calm in the harbour');
+  // aground on the beach and on the shoal: she stops, says so, and comes off astern
+  for (const [x, z, hdg] of [[1000, 600, 90], [0, 1100, 180], [-330, -420, 0]]) { const [A, K] = F.begin('bay', 'calm', { ...CALM }); A.p = [x, 0, z]; A.hdg = hdg / D; A.keepTo = null; Object.assign(K, motor({ eng: 0.6 })); let secs = 0; while (!A.ground && secs < 400) { run(A, K, 1); secs++; } ok(F.telling(A) === 'aground' && A.depth > 1 && A.depth < 2.4, `aground at ${[x, z]}: ${A.depth}`); run(A, K, 30); ok(Math.abs(A.u) < 0.1, 'and stays'); K.eng = -1; run(A, K, 60); ok(A.pen <= 0 && A.u < -0.5, 'astern brings her off'); }
+  // against the quay, the moles and a buoy: the hull does not go through, and nothing gains speed
+  for (const [x, z, hdg, u] of [[1340, -192, 90, 3], [1250, -192, 180, 3], [1250, -192, 5, 2], [1120, -290, 80, 3], [1060, -229, 90, 3]]) { const [A, K] = F.begin('bay', 'calm', { ...CALM }); A.p = [x, 0, z]; A.hdg = hdg / D; A.u = u; A.up = 0; Object.assign(K, motor({ eng: 0.5 })); let deepest = 0, fast = 0; run(A, K, 60, () => { const sh = Math.sin(A.hdg), ch = Math.cos(A.hdg); for (const a of [-7, -3, 0, 3, 7]) { const X = A.p[0] + a * sh, Z = A.p[2] - a * ch; for (const w of F.WALLS) if (X > w[0] && X < w[1] && Z > w[2] && Z < w[3]) deepest = Math.max(deepest, Math.min(X - w[0], w[1] - X, Z - w[2], w[3] - Z)); } fast = Math.max(fast, Math.hypot(A.u, A.v)); }); within(deepest, 0, 0.6, `${[x, z]}: into the wall, m`); within(fast, 0, 4.2, 'speed while touching'); ok(A.hitV > 0, 'the touch is noticed'); }
+  // what is drawn
+  const w = F.worldMesh(); for (const k of ['land', 'built', 'trees']) { let sound = w[k].length % F.NF === 0; for (const v of w[k]) if (!Number.isFinite(v)) sound = false; ok(sound && w[k].length / F.NF < 160000, `${k}: ${w[k].length / F.NF} points`); } for (const { kind } of F.BUOYS) ok(F.buoyMesh(kind).every(Number.isFinite), kind + ' buoy');
+  { const V = { ...F.between(F.begin('bay', 'fresh')[0]), u: 4 }, T = []; for (let i = 52; i; i--) T.push([i * 2 * -Math.sin(V.hdg), i * 2 * Math.cos(V.hdg), 1]); const O = new Float32Array(F.WAKE), k = F.wakeMesh(V, T, O); ok(k > 200 && k * 6 <= F.WAKE && O.subarray(0, k * 6).every(Number.isFinite), 'wake: ' + k); ok(F.wakeMesh({ ...V, u: 0 }, [], O) === 0, 'no way, no wake'); }
+}
+
 // Automatic quality: steps down when slow, climbs back at a steady 16.7 ms, and undoes steps that bring nothing
 {
   const go = (A, ft, secs) => { for (let i = 0; i < secs * 60; i++) { A.ft = typeof ft === 'function' ? ft(A) : ft; SAIL.autoQ(A, 1 / 60); } return A; };

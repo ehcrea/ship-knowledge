@@ -301,3 +301,14 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
 - **Moved forward:** simple moving sails, boom, wheel and rudder, a small readout and the message line, because the physics cannot be judged without them. Session 4 replaces the readout with the wind dial.
 - **Sea buttons became wind buttons:** the sea follows the wind.
 - **Left for later:** prop walk, depth, anchor, trimming main and genoa separately (the keys move both).
+
+### Session 3 (18 December 2026): the yacht and the bay
+
+- **One ground, three uses:** `ground(x, z)` gives the height of land and the depth of water for the physics, the coast and the colour of the sea. Change the bay there.
+- **Where things are:** x is east, z is south. The bay opens to the west, the harbour (`HB`) lies in the east, the lighthouse on the northern point, the islet in the south-west, the shoal in the north-west, the yellow special buoy straight upwind of the bay start (for exercise 7).
+- **Buoys:** IALA region A. Coming in means heading east, so red cans stand on the north side and green cones on the south side. Also a safe water mark, an isolated danger mark on the shoal and a special mark. The region B remark still has to be written with the exercises.
+- **Touching:** hull points against boxes (`WALLS`) and round buoys; the keel slides off a slope easily and holds going up it. The messages offer "Start again" instead of a separate "Try again".
+- **Tied up** is a state without visible lines; exercise 1 and 11 need real mooring lines. The anchor is drawn but does not work yet.
+- **Trees** are part of one fixed mesh instead of being chosen each frame: about 331,000 points in all draw in well under 3 ms on this Mac, so nothing more was needed. Check this on a real phone first if speed is a problem.
+- **Not done:** arrows for the sail, keel and drive forces, and the wind streaks (the switch in section 6). They fit session 4, with the instruments.
+- `SAIL.raw.look = [eye, at]` fixes the camera at a place in the bay, for tests.
