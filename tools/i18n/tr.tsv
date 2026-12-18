@@ -3377,7 +3377,6 @@ jteckl	Rüzgârı ve kuvvetleri göster
 1dvvwok	Ses
 1t128ur	Tam ekrandan çık
 lvozxc	Tam ekran
-1akke0o	İskota ile motor arasında geçiş yap
 1xz14fp	Pruva yönü
 eitpb1	Cenova
 70iyi7	Yelken kuvveti
@@ -3439,4 +3438,50 @@ a23t45	Seyre devam
 1vl3lhq	Dersi aç
 xd8vv6	Alıştırmayı yeniden başlat
 1a0ysht	Yelkencilik basitleştirildi ama derslere uygundur; eğitimin yerini tutmaz. Alıştırmalarla ilgili hiçbir şey kaydedilmez.
-1rgm6zs	Tuşlar: ← ve → dümen tutar, ↑ ve ↓ iskotaları alır ve boşlar, Shift ve N motoru ileri ve geri çalıştırır, 0 durdurur, H yelkenleri basar ya da indirir, R ve T camadan vurur ve çözer, L yelken yardımıdır, C görünümü değiştirir, V rüzgârı ve kuvvetleri gösterir, X zamanı hızlandırır, F tam ekrandır, O sestir, E alıştırmaları gösterir, P duraklatır, Backspace yeniden başlatır. Önce görüntüye tıkla.
+17jnyfq	Demirdesin. Zincir dipte yatar ve demiri yatay çeker. Demiri kaldırmak için K tuşuna ya da demir düğmesine bas.
+srchn	Demir dipte sürükleniyor. Daha fazla zincir ver.
+12si32n	Demir atmak için fazla hızlı. Önce yatı durdur.
+1faz6nl	Bağlanmak için iskelenin yanında, yaklaşık bir tekne genişliği uzakta hareketsiz dur.
+1gvmyf	Kumanda sende.
+yjjtus	Demir at
+1frmbcq	Motorla yavaşça rüzgâra karşı ilerle, adacığın arkasında, haritadaki halkaya git ve orada dur.
+148cyta	Demiri funda et.
+ogr640	Yat geri sürüklenirken daha fazla zincir ver: derinliğin yaklaşık 5 katı.
+5xw4zv	Motoru yaklaşık yarım güçle geri çalıştır ve demirin tuttuğunu gör.
+ey3zkj	{a} m zincir dışarıda: dipten pruvaya olan yüksekliğin {b} katı. Demir tutar, çünkü zincirin büyük bölümü dipte yatar ve demiri yukarı değil, dip boyunca çeker. Kısa zincirde demir kalkar ve sürüklenir.
+b3kfgr	Kim yol verir?
+kz31vv	Sağındaki yat rüzgârı sancaktan, sen iskeleden alıyorsun. Yol ver: kıçının arkasından geç.
+1n2ptgo	Güzel. 320° rotasına dön ve rotanı koru.
+imz785	Sağdan bir motorbot geliyor. Yelkenle giderken yol hakkı senin: rotanı ve hızını koru, onu izle.
+1vqaurs	İskeleye dönüş
+14xrik2	Motorla, yürüme hızında, ilk iskelenin boş tarafına doğru yavaşça gir.
+e3jlom	İskeleye paralel gel ve kısa bir tornistanla dur.
+s1vwqr	Halatları bağla.
+1ksu3e5	Yavaş güvenlidir: yat yürüme hızında hâlâ dümen dinler ve kısa bir tornistan onu durdurur. Hız olmadan dümen işe yaramaz; bu yüzden yatı erken hizala. Yan boyunca uzanan spring halatları ileri geri hareketi önler.
+1ihxsp9	Gece girişi
+139mnp1	2 saniye yanıp 2 saniye sönen beyaz ışığa dümen tut. Emniyetli suyu gösterir.
+17wm71j	Kanala gir: yeşil çakarlar sağında, kırmızılar solunda kalsın.
+1nn5u6x	Işık çiftlerini limana kadar izle.
+3i5d1h	Sabit kırmızı ile sabit yeşil ışığın arasından içeri gir.
+fzyw60	Gece bir şamandırayı ışığının renginden ve ritminden tanırsın; anlamlarını harita söyler. Art arda iki beyaz çakış bir tehlikeyi gösterir. Senin fenerlerin de başkalarına nereye gittiğini gösterir: iskelede kırmızı, sancakta yeşil, kıçta beyaz ve motorla giderken önde bir beyaz daha.
+4qnh1n	Önünden geçtin, bu yüzden o sana dikkat etmek zorunda kaldı. Erken ve belirgin biçimde dön, kıçının arkasından geç.
+64u3pi	Bu çok yakındı. Daha erken dön ki öbür ekip ne yaptığını görebilsin.
+1j9pk8t	Burada yol hakkı senin, rotanı koru: dönersen öbür tekne ne yapacağını anlayamaz.
+6vpdb	Böyle yapılır
+r2pvor	Zincir: {n} m, derinliğin {x} katı
+1p7lcgc	Şimdi sen
+19nap8c	Demiri kaldır
+5aj1yc	Demiri funda et
+1bgea4	Halatları çöz
+zskltr	Halatları bağla
+3ywr4q	Bana göster
+2h4cja	Zincir
+806v5p	Kaydırıcının neyi çalıştırdığını değiştir
+d99kfm	Demir ve halatlar
+6qqtkh	Daha az zincir
+1xzzxbd	Daha fazla zincir
+zh5o6x	Demirde
+1cxn031	Oyun kumandası: sol çubuk dümen tutar, tetikler iskotaları alır ve boşlar, yön tuşlarında yukarı ve aşağı motoru çalıştırır, sol yelkenleri basar ya da indirir, omuz düğmeleri camadan vurur ve çözer.
+q1r238	Tuşlar: ← ve → dümen tutar, ↑ ve ↓ iskotaları alır ve boşlar, Shift ve N motoru ileri ve geri çalıştırır, 0 durdurur, H yelkenleri basar ya da indirir, R ve T camadan vurur ve çözer, L yelken yardımıdır, C görünümü değiştirir, V rüzgârı ve kuvvetleri gösterir, X zamanı hızlandırır, F tam ekrandır, O sestir, E alıştırmaları gösterir, G bir alıştırmanın nasıl yapıldığını gösterir, K demiri atar ve kaldırır, M halatları bağlar, P duraklatır, Backspace yeniden başlatır. Önce görüntüye tıkla.
+8c2x8	Gösterim
+1h8exc	İki yat farklı kontralarda yelken yapıyorsa, rüzgârı iskeleden alan yol verir. Motorla giden tekne genellikle yelkenle gidene yol verir. Ama öbürünü geçen her zaman uzak durur ve dar kanalda yat büyük gemilere engel olmamalıdır. Yol hakkı olan rotasını ve hızını korur ki öbürü plan yapabilsin. Öbürü çarpışmayı artık tek başına önleyemiyorsa sen de harekete geçmelisin.
