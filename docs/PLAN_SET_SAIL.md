@@ -352,3 +352,29 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
 - **Controller:** left stick, triggers, D-pad, shoulder buttons. Tested with a simulated one only.
 - **Not tested:** a real phone, a real controller, and whether beginners find exercise 10 clear.
 - **Rules checked** against Wikipedia's summaries of COLREG rules 9, 12, 13, 17 and 18 and the IALA marks; the official rule text could not be opened. The light rules for a yacht under engine were not checked against a source.
+
+**Session 7** (weather, time of day, lights, sounds, speed)
+
+- `TIMES` (dawn, midday, dusk, night) and `SKIES` (clear, cloudy, rain, fog) are tables. `lightOf(time, weather)` makes the colours
+  of the moment from them, without the page, and `pack` puts them in one array of nine vectors, `Q`, that every shader
+  reads. A new time or weather is one new row.
+- The light changes over two seconds; a new start, an exercise and reduced motion change it at once. With reduced motion
+  the falling rain is not drawn; the grey sky and the shorter view remain.
+- Weather does not change the wind: the wind has its own button. The night exercise sets `S.night`; choosing a time of
+  day takes over from it. Navigation and harbour lights are lit at dawn, dusk and night, and also in rain and fog, and fade with the
+  same distance as the haze, only later.
+- The safe-water buoy carries a bell that can be heard within about 900 m, which is of use in fog. Sound signals of
+  ships in fog are not in the game.
+- Speed: the land is cut into squares of 500 m and only those in view are drawn. Per frame on an Apple M3, drawing time
+  measured with `SAIL.bench(40, w, h, level, true)`, before and after:
+
+  | Scene | 2880×1800 High | 1170×2532 Medium | 844×390 Low | Land triangles sent |
+  |---|---|---|---|---|
+  | Bay | 3.0 → 3.1 ms | 1.6 → 1.6 ms | 0.6 → 0.5 ms | 110 k → 18–22 k |
+  | Harbour | 3.0 → 3.0 ms | 1.6 → 1.6 ms | 0.7 → 0.6 ms | 110 k → 54–66 k |
+  | Give way | 3.1 → 3.2 ms | 1.8 → 1.9 ms | 0.9 → 0.8 ms | 110 k → 15–21 k |
+  | Night | 3.0 → 3.2 ms | 1.7 → 1.8 ms | 0.7 → 0.6 ms | 110 k → 63–72 k |
+  | Rain, new | 3.0 ms | 1.6 ms | 0.5 ms | 18–22 k |
+  | Fog, new | 2.5 ms | 1.3 ms | 0.4 ms | 0 |
+
+  The sky with clouds costs about what the cut-up land saves. A phone was not measured.

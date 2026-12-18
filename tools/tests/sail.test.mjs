@@ -235,9 +235,27 @@ for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
 {
   const s = (brg, hdg) => F.shown([Math.sin(brg * Math.PI / 180) * 100, 2, -Math.cos(brg * Math.PI / 180) * 100], [0, 2, 0], hdg * Math.PI / 180).map(Number).join('');
   ok(s(0, 0) === '1101', 'ahead: red, green, masthead'); ok(s(60, 0) === '0101', 'from starboard: green'); ok(s(-60, 0) === '1001', 'from port: red'); ok(s(180, 0) === '0010', 'astern: white'); ok(s(60, 90) === '1001', 'it turns with her');
-  const [S, C] = F.exBegin('night'), V = F.between(S), A = F.axes(V), O = new Float32Array(F.LAMPS), n = F.lamps(V, A, [0, 7, 20], 1.6, O); ok(n > 600 && n * 10 <= F.LAMPS && O.every(Number.isFinite), 'lights fit: ' + n);
+  const [S, C] = F.exBegin('night'), V = Object.assign(F.between(S), { light: F.lightOf('night', 'clear') }), A = F.axes(V), O = new Float32Array(F.LAMPS), n = F.lamps(V, A, [0, 7, 20], 1.6, O); ok(n > 600 && n * 10 <= F.LAMPS && O.every(Number.isFinite), 'lights fit: ' + n);
   for (const w of ['berth', 'anchor']) { const [S] = F.begin(w, 'moderate'), V = F.between(S), G = new Float32Array(F.GEAR), k = F.gear(V, F.axes(V), G); ok(k > 60 && k * F.NF < F.GEAR && G.every(Number.isFinite), w + ': chain and lines fit: ' + k); }
   for (const k of ['sail', 'motor']) ok(F.craftMesh(k).every(Number.isFinite), k);
+}
+// Time of day and weather: every pair gives sensible colours, blending ends where it should, fog hides the land but not the lights
+{
+  const lum = (c) => c[0] * 0.3 + c[1] * 0.5 + c[2] * 0.2; for (const t of F.TIME_IDS) for (const w of F.SKY_IDS) { const L = F.lightOf(t, w), id = t + ' ' + w; for (const k of ['hz', 'zn', 'am', 'sl', 'gc', 'gw']) ok(L[k].every((v) => v >= 0 && v <= 1.05), id + ' ' + k); near(Math.hypot(...L.sun), 1, 1e-9, id + ' sun'); ok(L.sun[1] > 0.05, id + ': the sun is up'); within(L.fog, 200, 5200, id + ' sight'); ok(F.pack(L, 12).Q.length === 27 && L.Q.every(Number.isFinite), id + ' packed'); ok(lum(L.hz) >= lum(L.zn) * 0.95, id + ': not darker at the horizon'); }
+  const a = F.lightOf('day', 'clear'), b = F.lightOf('night', 'fog'), e = F.blend(a, b, 1); near(e.fog, b.fog, 1e-6, 'fog after blending'); near(e.hz[0], b.hz[0], 1e-9, 'colour after blending'); within(F.blend(a, b, 0.5).fog, 1000, 1200, 'half way'); ok(lum(F.lightOf('dusk', 'clear').hz) < lum(a.hz) && lum(b.hz) < 0.3, 'it gets darker');
+  ok(a.lamps === 0 && F.lightOf('day', 'fog').lamps > 0.5 && F.lightOf('dusk', 'clear').lamps === 1, 'lights are lit in the dark and in fog');
+  const [S] = F.begin('bay', 'moderate'), V = Object.assign(F.between(S), { light: F.lightOf('day', 'rain'), t: 500 }), O = new Float32Array(F.DROPS * 2 * F.NF), eye = [0, 7, 20], n = F.rainMesh(V, eye, O, F.DROPS); ok(n === F.DROPS * 2 && O.every(Number.isFinite), 'drops'); let far = 0; for (let i = 0; i < n; i++) far = Math.max(far, Math.abs(O[i * F.NF] - eye[0]), Math.abs(O[i * F.NF + 2] - eye[2])); ok(far < 9, 'they fall round the eye');
+}
+// The land in blocks: no triangle is lost, and what is behind the eye is left out
+{
+  const W = F.worldMesh(); for (const k of ['land', 'built', 'trees']) { const m = F.blocked(W[k]); let sum = 0; for (const c of m.cells) sum += c.n; ok(sum * F.NF === W[k].length && m.a.length === W[k].length, k + ': all there'); near(m.a.reduce((x, v) => x + v, 0) / W[k].reduce((x, v) => x + v, 0), 1, 1e-4, k + ': the same'); ok(m.cells.length > 2 && m.cells.length < 300, k + ' blocks: ' + m.cells.length); for (const c of m.cells) for (let i = c.at; i < c.at + c.n; i += 97) ok(Math.hypot(...[0, 1, 2].map((q) => m.a[i * F.NF + q] - c.c[q])) <= c.r + 0.01, 'inside its ball'); }
+  const f = [0, 0, -1]; ok(F.inView([0, 0, -500], 10, f, 0.6, 1e4) && !F.inView([0, 0, 500], 10, f, 0.6, 1e4) && F.inView([0, 0, 50], 60, f, 0.6, 1e4) && F.inView([400, 0, -500], 60, f, 0.6, 1e4) && !F.inView([0, 0, -5000], 10, f, 0.6, 600), 'what is in view');
+}
+// The sounds of the weather, the chain and the bell on the buoy
+{
+  const L = (t, w) => F.lightOf(t, w), [S, C] = F.begin('bay', 'moderate'); ok(F.hear(S, L('day', 'rain'), C).rain === 1 && F.hear(S, L('day', 'clear'), C).rain === 0, 'rain is heard'); ok(F.hear(S, L('day', 'clear'), C).gull === 1 && F.hear(S, L('night', 'clear'), C).gull === 0 && F.hear(S, L('day', 'rain'), C).gull === 0, 'gulls sleep at night');
+  const b = F.BUOYS.find((q) => q.kind === 'safe'), at = (d) => F.hear({ ...S, p: [b.x + d, 0, b.z] }, L('day', 'fog'), C).bell; ok(at(10) > 0.9 && at(300) < at(100) && at(1000) === 0, 'the bell fades with the distance');
+  const [Q, K] = F.begin('anchor', 'moderate'); ok(F.hear(Q, null, K).chain === 0, 'a chain at rest is silent'); K.chain = 50; ok(F.hear(Q, null, K).chain === 1, 'a running chain is not');
 }
 // Automatic quality: steps down when slow, climbs back at a steady 16.7 ms, and undoes steps that bring nothing
 {

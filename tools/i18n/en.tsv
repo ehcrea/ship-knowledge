@@ -440,6 +440,7 @@ srchn	The anchor drags over the ground. Let out more chain.
 12si32n	Too fast to anchor. Stop the yacht first.
 1faz6nl	To tie up, lie still beside the pontoon, about a boat's width away.
 1gvmyf	You have control.
+1wj8zuf	Fog: go slowly and keep a good lookout. Near the red and white buoy you can hear its bell.
 vvx5xe	The wind is almost straight behind. Turn further and the boom swings across: a gybe.
 1tp2ffn	Running: the wind comes from behind, so it feels weak on board.
 1dgo27t	Reaching: with the wind from the side she sails fastest.
@@ -535,10 +536,20 @@ nlclkm	behind the mainsail
 ugqrbw	over 15 m
 9erw0c	{n} m
 1kc6fv5	N
+1aeugy	Clear
+w4v2n9	Cloudy
+2q0iyb	Rain
+18vf1b	Fog
+ra17if	Dawn
+1c4imrh	Midday
+iz6qh4	Dusk
+130fke9	Night
 12iob7z	Light
 2xnnkw	Moderate
 3sm2ze	Strong
 foszvb	Change the view
+sk09wz	Weather
+v92qmr	Time of day
 jteckl	Show wind and forces
 1q4eyv8	Time
 1dvvwok	Sound
@@ -594,7 +605,7 @@ zh5o6x	At anchor
 1viasx7	Picture and sound
 1gyx4pf	Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.
 1cxn031	Controller: the left stick steers, the triggers pull the sheets in and let them out, up and down on the D-pad run the engine, left hoists or lowers the sails, the shoulder buttons reef.
-q1r238	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, V shows wind and forces, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, K drops and lifts the anchor, M makes the lines fast, P pauses, Backspace starts again. Click the picture first.
+7mv4q2	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, U changes the weather, J the time of day, V shows wind and forces, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, K drops and lifts the anchor, M makes the lines fast, P pauses, Backspace starts again. Click the picture first.
 1a0ysht	The sailing is simplified but true to the lessons, and does not replace training. Nothing about the exercises is stored.
 1f8dewm	IACS Common Structural Rules for Bulk Carriers and Oil Tankers (CSR BC & OT)
 15cqk7u	The classification societies' rules for the hull structure of bulk carriers and tankers: plate thicknesses, stiffeners and strength.
