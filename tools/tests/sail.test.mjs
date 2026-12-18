@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 
 const src = fs.readFileSync(new URL('../game/sail.js', import.meta.url), 'utf8');
+const PAGE = fs.readFileSync(new URL('../../design/project/Main.dc.html', import.meta.url), 'utf8');
 const SAIL = new Function('t', src + '; return SAIL;')((x) => x), F = SAIL.sim, D = 180 / Math.PI;
 let n = 0;
 const near = (a, b, tol, what) => { n++; assert.ok(Math.abs(a - b) <= tol, `${what}: got ${a}, want ${b} ± ${tol}`); };
@@ -202,7 +203,7 @@ for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
   const PILOT = F.PILOT; // the same sailor that "Show me" uses
   const play = (id, set, max = 900, hz = 30) => { const [S, C, X] = F.exBegin(id), at = []; let t = 0; while (!X.done && !X.fail && t < max) { if (set) set(X, S, C); PILOT[id](X, S, C); for (let i = 0; i < 120 / hz; i++) F.step(S, C); t += 1 / hz; if (F.exLook(X, S, C, 1 / hz)) at.push(t); } return { S, C, X, at, t, m: X.m }; };
   const words = SAIL.exWords(null); for (const { id, steps, lesson } of F.EX) {
-    const q = play(id); ok(q.X.done, `${id}: done, stopped at step ${q.X.i}`); ok(q.at.length === steps.length, id + ': one tick for each step'); ok(q.S.hitV === 0 && q.S.pen <= 0, id + ': nothing touched'); within(q.t, 5, 400, id + ': seconds'); ok(words[id][1].length === steps.length && words[id][2], id + ': a text for every step'); ok(!/\{\w\}/.test(SAIL.exWords(q.X)[id][2]), id + ': every number is filled in'); if (lesson) ok(['propulsion', 'stability', 'anchoring', 'lights', 'docking'].includes(lesson), 'a lesson that exists');
+    const q = play(id); ok(q.X.done, `${id}: done, stopped at step ${q.X.i}`); ok(q.at.length === steps.length, id + ': one tick for each step'); ok(q.S.hitV === 0 && q.S.pen <= 0, id + ': nothing touched'); within(q.t, 5, 400, id + ': seconds'); ok(words[id][1].length === steps.length && words[id][2], id + ': a text for every step'); ok(!/\{\w\}/.test(SAIL.exWords(q.X)[id][2]), id + ': every number is filled in'); ok(/^[a-z]+(\/\d)?$/.test(lesson) && new RegExp('LESSON_N = \\{[^}]*\\b' + lesson.split('/')[0] + ': [4-9]').test(PAGE), id + ': a lesson that exists');
     for (const hz of [15, 120]) ok(play(id, null, 900, hz).X.done, `${id}: "Show me" also works at ${hz} steps a second`);
     // hands off, no exercise finishes by itself
     const [S, C, X] = F.exBegin(id); for (let i = 0; i < 120 * 30; i++) { for (let k = 0; k < 4; k++) F.step(S, C); F.exLook(X, S, C, 1 / 30); } ok(!X.done, id + ': not done by itself');
@@ -257,6 +258,8 @@ for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
   const b = F.BUOYS.find((q) => q.kind === 'safe'), at = (d) => F.hear({ ...S, p: [b.x + d, 0, b.z] }, L('day', 'fog'), C).bell; ok(at(10) > 0.9 && at(300) < at(100) && at(1000) === 0, 'the bell fades with the distance');
   const [Q, K] = F.begin('anchor', 'moderate'); ok(F.hear(Q, null, K).chain === 0, 'a chain at rest is silent'); K.chain = 50; ok(F.hear(Q, null, K).chain === 1, 'a running chain is not');
 }
+// Every lesson that offers exercises, and every exercise it offers, exists
+{ const T = PAGE.match(/const TRY_SAIL = (\{.*?\});/)[1]; for (const [l, ids] of Object.entries(eval('(' + T + ')'))) { ok(new RegExp('LESSON_N = \\{[^}]*\\b' + l + ': \\d').test(PAGE), l + ' exists'); for (const id of ids) ok(SAIL.exIds().includes(id), id + ' exists'); } }
 // Automatic quality: steps down when slow, climbs back at a steady 16.7 ms, and undoes steps that bring nothing
 {
   const go = (A, ft, secs) => { for (let i = 0; i < secs * 60; i++) { A.ft = typeof ft === 'function' ? ft(A) : ft; SAIL.autoQ(A, 1 / 60); } return A; };
