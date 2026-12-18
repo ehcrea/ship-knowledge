@@ -324,3 +324,14 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
 - **Full screen:** the real one, or a layer that fills the window where there is none (iPhone) or where the browser never answers. `?sailnofs` forces the layer.
 - **Wake:** repaired after session 3. It was too coarse and wave crests cut holes in it.
 - **Not done:** the list of exercises opens from this screen in session 5.
+
+### Session 5 (18 December 2026): exercises 1 to 8
+
+- **An exercise** is an entry in `EX`: a start, the wind, and one function for each step that says when it is done. The words are apart in `exWords`, so a test can check that every step has a text and every number is filled in. `exLook` runs after the physics and never changes the boat.
+- **The scripted sailor** (`PILOT` in `sail.test.mjs`) does every exercise with only the wheel, sheets, sails, reefs and engine. Session 6 can move it into the game for "Show me". The tests also check that no exercise finishes with hands off.
+- **Order:** the trimming and gybing exercises need sail help off; it starts off there, and trimming steps do not count with it on.
+- **The gybe text** judges how far out the sheet was when the boom crossed, not the speed of the boom, because that also depends on the wind.
+- **On the picture** the step stands in the same card as the messages. During an exercise only urgent messages come in beside it (stuck head to wind, aground, knocks, shallow water). The orange dot on the dial and the ring on the map show where to go.
+- **Links:** `#sail/tack` and so on open an exercise. Which ones are done is kept only until the page is closed.
+- **Lessons:** there is no `sailing` lesson yet (session 8). Only exercises 1 (`propulsion`) and 8 (`stability`) link to a lesson; add the others with `lesson:` when it exists.
+- **Region B** is mentioned at the end of exercise 1. Check it and the right-of-way texts against the IALA system and the COLREGs before exercise 10.
