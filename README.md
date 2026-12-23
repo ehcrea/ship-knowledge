@@ -71,7 +71,7 @@ An interactive guide to ships, boats and offshore units.
 | `tools/pictures.py` | Makes `pics/` (needs Google Chrome and Pillow); run it after changing a drawing, then `build.py` |
 | `tools/drawings/` | Scripts that generate the ship drawings in the design file; see its README |
 | `tools/game/` | The sailing game (`sail.js`, `sail_page.js`) and `sail.py`, which installs it in the design file |
-| `tools/tests/` | `sail.test.mjs`: tests of the game's physics, exercises and links; `hydro.test.mjs`: the sums of the hydrostatics lab against exact answers for a box; `resist.test.mjs`: the speed and power lab against a published example ship. Run with Node |
+| `tools/tests/` | `sail.test.mjs`: tests of the game's physics, exercises and links; `hydro.test.mjs`: the sums of the hydrostatics lab against exact answers for a box; `resist.test.mjs`: the speed and power lab against a published example ship; `models.test.mjs`: the plates, numbers and size limits of the 3D models. Run with Node |
 | `tools/i18n/` | Translations (`tr.tsv`, `nl.tsv`, `de.tsv`) and the scripts that extract, list (`missing.py`), add (`add.py`) and embed them |
 | `docs/LEARNINGS_AND_SPEC.md` | How the site is built, its content rules, what we learned, and a plan for a sister site (aircraft) |
 | `docs/PLAN_SET_SAIL.md` | The plan of the sailing game and notes on how it was built |
