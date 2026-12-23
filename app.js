@@ -3677,6 +3677,68 @@ function speedLab(comp, s) {
     model: t('The resistance follows the method of Holtrop and Mennen (1982), which naval architects use for a first estimate. The three ships are typical sizes, not real ships. Calm, deep sea water, no wind and no current; at sea an engine needs a margin of about 15% more. The lab takes 170 g of fuel per kWh and a fixed propeller efficiency, and counts only the main engine.') };
 }
 /*end STUDY*/
+/*HOME*/
+const picOf = (kind, id) => (typeof window !== 'undefined' && window.SK_BASE || '') + 'pics/' + kind + '/' + id + '.webp';
+const LESSON_TOPICS = [
+  ['Handling a ship', ['mooring', 'docking', 'propulsion', 'resist', 'turning', 'anchoring', 'lights', 'locks', 'pilot']],
+  ['Cargo and stability', ['cargo', 'stability', 'hydro', 'loadline', 'stowage', 'tankcargo', 'roro']],
+  ['Building and upkeep', ['shipbuild', 'hogsag', 'materials', 'corrosion']],
+  ['Work and safety at sea', ['jackup', 'anchorhandling', 'trawl', 'helideck', 'lifeboats']],
+  ['Sailing', ['sailing']]];
+const topicName = (n) => [t('Handling a ship'), t('Cargo and stability'), t('Building and upkeep'), t('Work and safety at sea'), t('Sailing')][n];
+const topicOf = (id) => LESSON_TOPICS.findIndex((x) => x[1].includes(id));
+const LESSON_ORDER = LESSON_TOPICS.flatMap((x) => x[1]);
+// Length overall in metres, from the size table or from the vessel details.
+function lengthOf(sh){
+  if (LEN[sh.id]) return LEN[sh.id][0];
+  for (const [k, v] of sh.facts || []) if (/^length/i.test(k)) { const m = /(\d+(?:\.\d+)?)/.exec(v.replace(/,/g, '')); if (m) return +m[1]; }
+  return null;
+}
+function shipCard(sh){
+  const m = lengthOf(sh), loc = LANG === 'en' ? 'en' : LANG + '-' + LANG.toUpperCase();
+  return { id: sh.id, m: m || 0, group: groupOf(sh), name: t(sh.label), href: '#' + sh.id, pic: picOf('ships', sh.id), info: m ? tf('about {m} m long', { m: Math.round(m).toLocaleString(loc) }) : t('Drawing and 3D model'), bar: m ? 'width:' + Math.max(3, m / 3.3).toFixed(1) + '%' : 'display:none' };
+}
+const lessonCard = (L) => ({ id: L.id, name: L.title, href: '#learn/' + L.id, pic: picOf('lessons', L.id), info: tf('{n} steps', { n: L.steps.length }) });
+function whyList(){
+  return [
+    [t('Why does a ship made of steel float?'), t('Because most of it is air. A ship sinks into the water until it has pushed aside its own weight in water. Then the push from below equals the weight, and it stops sinking.'), 'learn/cargo', t('Cargo and ballast')],
+    [t('Why do big ships have a bulb under the bow?'), t('The bulb makes a wave of its own, just ahead of the wave of the bow. The two partly cancel each other. The ship pushes up less water, and burns less fuel.'), 'bulk', t('Bulk carrier')],
+    [t('Why is the bottom of a ship often red?'), t('The paint under water keeps weed and barnacles away. For a long time that paint was made with red-brown copper compounds. Other colours exist now, but red has stayed common.'), 'learn/corrosion', t('Rust, paint and anodes')],
+    [t('How does a ship stop without brakes?'), t('It turns its propeller the other way, or turns the blades. Even then a big loaded ship can need a few kilometres to stop, so the crew must think far ahead.'), 'learn/propulsion', t('Propulsion and steering')],
+    [t('Is it the anchor or the chain that holds a ship?'), t('Both. A long part of the chain lies on the seabed, so it pulls the anchor flat along the bottom. That is how the anchor digs in. With too little chain, it breaks out.'), 'learn/anchoring', t('Anchoring')],
+    [t('Can a yacht sail against the wind?'), t('Not straight into it. But it can sail at about 45° to the wind, first on one side and then on the other. In a zigzag it gets there.'), 'learn/sailing/4', t('How a yacht sails')],
+    [t('What is the circle with a line on the side of a ship?'), t('It is the load line mark. It shows how deep the ship may lie in the water. Anyone on the quay can see whether too much has been loaded.'), 'learn/loadline', t('Load lines and draught marks')],
+    [t('Why does an empty ship carry water?'), t('An empty ship floats too high: its propeller comes near the surface, and the wind catches it. Sea water in the ballast tanks brings it down and keeps it steady.'), 'glossary/ballast', t('Ballast')]];
+}
+function homeBlock(me, s){
+  const by = (id) => SHIPS.find((x) => x.id === id), LS = lessonsData(), les = (id) => LS.find((x) => x.id === id), C = by('container'), part = (n) => t(C.list[n - 1]);
+  const L = (href, label) => ({ href: '#' + href, label });
+  return { kick: t('Free, in your browser, no account'), h1: t('See how ships work'), lede: tf('Open up {n} ships and boats, watch short animations, and take the wheel yourself.', { n: VESSELS }),
+    explore: t('Explore the ships'), surpriseLabel: t('Surprise me'), surprise: () => { let i; do i = Math.floor(Math.random() * SHIPS.length); while (SHIPS[i].group === 'struct' || i === s.ship); me.setState({ view: 'ship', ship: i, part: SHIPS[i].spots[0][0], face: 'side', hover: null, query: '' }); },
+    sceneLabel: t('A container ship, cut open to show the holds, off a coast with a lighthouse.'), p1: part(1), p8: part(8), p22: part(22),
+    startH: t('Where do you want to start?'), paths: [
+      { pic: picOf('ships', 'tallship'), h: t('Just curious'), p: t('Look around, guess and play.'), links: [L('ships', t('All ships in pictures')), L('sail', t('Sail a yacht in 3D')), L('quiz', t('Test yourself in the quiz'))] },
+      { pic: picOf('lessons', 'stowage'), h: t('At school'), p: t('Short lessons with questions, and a worksheet to print.'), links: [L('learn/stability', les('stability').title), L('learn/sailing', les('sailing').title), L('learn', t('All lessons'))] },
+      { pic: picOf('ships', 'engineroom'), h: t('Studying or working at sea'), p: t('Formulas, worked examples and the machinery itself.'), links: [L('study', t('Formula sheet')), L('study/exam', t('Exam mode')), L('engineroom/3d', t('An engine room in 3D'))] }],
+    whyH: t('Why is that?'), whyP: t('Guess first, then open the answer.'),
+    whys: whyList().map(([q, a, href, more], i) => { const on = s.why === i; return { q, a, href: '#' + href, more, open: on, on: on ? 'true' : 'false', sign: on ? '−' : '+', cls: on ? 'hm-why on' : 'hm-why', pick: () => me.setState({ why: on ? null : i }) }; }),
+    shipsH: t('Look inside a ship'), allShips: tf('All {n} ships', { n: VESSELS }), ships: ['cruise', 'submarine', 'icebreaker', 'carrier', 'tug', 'fireboat', 'jackup', 'lng'].map((id) => shipCard(by(id))),
+    lessonsH: t('Watch how it works'), allLessons: tf('All {n} lessons', { n: LS.length }), lessons: ['mooring', 'locks', 'pilot', 'shipbuild'].map((id) => lessonCard(les(id))) };
+}
+function fleetBlock(me, s, groups){
+  const g = s.fGroup || 'all', all = SHIPS.map(shipCard), items = all.filter((c) => g === 'all' || c.group === g), by = (a, b) => b.m - a.m;
+  const names = groups;
+  return { typeLabel: t('Type of ship'), types: [['all', t('All ships')]].concat(names).map(([id, label]) => ({ label, on: g === id ? 'true' : 'false', pick: () => me.setState({ fGroup: id }) })),
+    byLen: s.fLen ? 'true' : 'false', sortLabel: t('Longest first'), sort: () => me.setState({ fLen: !s.fLen }),
+    groups: s.fLen ? [{ name: t('Longest first'), n: items.filter((c) => c.m).length, items: items.filter((c) => c.m).sort(by) }]
+      : names.map(([id, name]) => ({ name, items: items.filter((c) => c.group === id) })).filter((x) => x.items.length).map((x) => ({ ...x, n: x.items.length })),
+    note: t('The drawings are all the same width. The orange bar shows the real length: a full bar is an aircraft carrier of 330 m.') };
+}
+function lessonsBlock(){
+  const LS = lessonsData();
+  return { groups: LESSON_TOPICS.map(([, ids], n) => ({ name: topicName(n), items: ids.map((id) => lessonCard(LS.find((x) => x.id === id))) })) };
+}
+/*end HOME*/
 /*H3D*/
 // Ship structure in 3D, drawn with WebGL: hull() is a 15 m slice of the bulk carrier's midship section, built from flat
 // plates in the units of the 2D section (hull_section.py); bulk() is the whole bulk carrier, lofted from its midship section;
@@ -3693,21 +3755,113 @@ const H3D = (() => {
   // Plates of one model. add(pts, o) takes a flat polygon in world units. o: n (part), co (colour on the side away from
   // ref), ci (colour towards ref), tag (peel level that hides it), a (opacity), hw (holes: [centre, ring] in world units),
   // ref (a point on the inner side; without it the winding sets the outer side), ex (how far it moves when spread apart),
-  // nl (no edge lines), cap (a see-through cut face).
+  // nl (no edge lines), cap (a see-through cut face), sm (smooth group: corners shared inside a group are shaded as one curve
+  // unless the plates meet at more than 35°), vn (the normals of the corners, when the shape knows them), mt (material: MATS).
+  const PAINT = 0, METAL = 1, GLASS = 2, MATTE = 3;
+  const MATS = { '#22323D': GLASS, '#16324A': GLASS, '#123B2E': GLASS, '#1C3A2E': GLASS, '#BFD9E6': GLASS, '#9CC3D5': GLASS, '#A9B4BA': METAL, '#B4C8D3': METAL, '#B08D57': METAL, '#A07F4C': METAL,
+    '#8A6E4B': MATTE, '#7A5F3F': MATTE, '#D8B46A': MATTE, '#CFC8B6': MATTE, '#33505F': MATTE, '#C8B48A': MATTE };
   function builder(exOf) {
     const polys = [];
     function add(pts, o) {
-      pts = pts.filter((p, i) => { const q = pts[(i + pts.length - 1) % pts.length]; return Math.abs(p[0] - q[0]) + Math.abs(p[1] - q[1]) + Math.abs(p[2] - q[2]) > 1e-6; });
+      const all = pts, keep = (p, i) => { const q = all[(i + all.length - 1) % all.length]; return Math.abs(p[0] - q[0]) + Math.abs(p[1] - q[1]) + Math.abs(p[2] - q[2]) > 1e-6; };
+      pts = all.filter(keep); const vn = o.vn && o.vn.filter((v, i) => keep(all[i], i));
       if (pts.length < 3) return;
       const c = pts.reduce((s, p) => [s[0] + p[0], s[1] + p[1], s[2] + p[2]], [0, 0, 0]).map((v) => v / pts.length);
       const raw = [0, 0, 0];
       for (let i = 0; i < pts.length; i++) { const a = pts[i], b = pts[(i + 1) % pts.length]; raw[0] += (a[1] - b[1]) * (a[2] + b[2]); raw[1] += (a[2] - b[2]) * (a[0] + b[0]); raw[2] += (a[0] - b[0]) * (a[1] + b[1]); }
       if (Math.hypot(raw[0], raw[1], raw[2]) < 1e-9) return;
       let n = norm(raw);
-      if (o.ref && dot(n, sub(c, o.ref)) < 0) n = n.map((v) => -v);
-      polys.push({ ex: o.ex || exOf(o, c), p: pts, c, n, flip: dot(raw, n) < 0, n0: o.n || 0, co: hex(o.co), ci: hex(o.ci || o.co), tag: o.tag || 0, a: o.a || 1, hw: o.hw, cap: !!o.cap, nl: !!o.nl, cut: !!o.cut });
+      if (vn ? dot(n, vn.reduce((a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]])) < 0 : o.ref && dot(n, sub(c, o.ref)) < 0) n = n.map((v) => -v);
+      polys.push({ ex: o.ex || exOf(o, c), p: pts, c, n, flip: dot(raw, n) < 0, n0: o.n || 0, co: hex(o.co), ci: hex(o.ci || o.co), tag: o.tag || 0, a: o.a || 1, hw: o.hw, cap: !!o.cap, nl: !!o.nl, cut: !!o.cut,
+        sm: o.sm || '', vn, mt: o.mt == null ? MATS[o.co] || PAINT : o.mt, r: Math.max(...pts.map((p) => Math.hypot(p[0] - c[0], p[1] - c[1], p[2] - c[2]))) });
     }
     return { polys, add };
+  }
+
+  // Round things, for every model. A(pts, o) adds a plate in the model's own axes; W turns a point of those axes into world units.
+  // turned: a profile [[along, radius], ...] turned about axis k (0, 1 or 2) through c; rbox: a box with rounded edges;
+  // tube: a pipe along a path; loft: a skin over rows of points, with a smooth curve drawn through the rows.
+  let group = 0;
+  function shapes(A, W) {
+    const dir = (p, n) => sub(W(p[0] + n[0], p[1] + n[1], p[2] + n[2]), W(p[0], p[1], p[2]));
+    function turned(c, k, prof, o, sg) {
+      sg = sg || 28; const i1 = (k + 1) % 3, i2 = (k + 2) % 3, sm = 't' + ++group;
+      const at = (a, r, q) => { const p = [0, 0, 0]; p[k] = a; p[i1] = c[i1] + r * Math.cos(q); p[i2] = c[i2] + r * Math.sin(q); return p; }, an = (j) => j / sg * 2 * Math.PI;
+      const ring = (a, r) => Array.from({ length: sg }, (_, j) => at(a, r, an(j)));
+      for (let i = 1; i < prof.length; i++) {
+        const [a0, r0] = prof[i - 1], [a1, r1] = prof[i], R0 = ring(a0, r0), R1 = ring(a1, r1);
+        for (let j = 0; j < sg; j++) { const m = (j + 1) % sg; A([R0[j], R0[m], R1[m], R1[j]], Object.assign({ sm, nl: true }, o, { ref: at((a0 + a1) / 2 + (r1 - r0), (r0 + r1) / 2 - (a1 - a0), an(j + 0.5)) })); }
+      }
+      const e = prof[prof.length - 1], b = prof[0], sg0 = Math.sign(e[0] - b[0]);
+      if (b[1] > 1e-6) A(ring(b[0], b[1]), Object.assign({}, o, { ref: at(b[0] + sg0, 0, 0) }));
+      if (e[1] > 1e-6) A(ring(e[0], e[1]), Object.assign({}, o, { ref: at(e[0] - sg0, 0, 0) }));
+    }
+    const rod = (c, k, a0, a1, r, o, sg) => { const h = Math.min(r * 0.12, (a1 - a0) * 0.2); turned(c, k, [[a0, r - h], [a0 + h, r], [a1 - h, r], [a1, r - h]], o, sg); };
+    // skip lists faces left out, as '0-' (the low side of axis 0); the box runs straight down to such a side. map moves the finished box.
+    function rbox(lo, hi, r, o, skip, seg, map) {
+      [lo, hi] = [lo.map((v, k) => Math.min(v, hi[k])), hi.map((v, k) => Math.max(v, lo[k]))]; skip = skip || ''; seg = seg || 1; map = map || ((p) => p);
+      r = Math.min(r, ...[0, 1, 2].map((k) => (hi[k] - lo[k]) * 0.49));
+      const il = lo.map((v, k) => (skip.includes(k + '-') ? v : v + r)), ih = hi.map((v, k) => (skip.includes(k + '+') ? v : v - r));
+      const st = [0, 1, 2].map((k) => { const d = []; for (let j = seg; j >= 0; j--) d.push(r * Math.tan(Math.PI / 4 * j / seg)); return (il[k] > lo[k] ? d.map((v) => il[k] - v) : [lo[k]]).concat(ih[k] < hi[k] ? d.map((v) => ih[k] + v).reverse() : [hi[k]]); });
+      const pt = (p) => { const q = p.map((v, k) => Math.max(il[k], Math.min(ih[k], v))), n = norm(sub(p, q)); return [q.map((v, k) => v + n[k] * r), n]; };
+      for (let k = 0; k < 3; k++) for (const s of ['-', '+']) {
+        if (skip.includes(k + s)) continue;
+        const u = (k + 1) % 3, v = (k + 2) % 3, a = st[u], b = st[v], P = (i, j) => { const p = [0, 0, 0]; p[k] = s === '-' ? lo[k] : hi[k]; p[u] = a[i]; p[v] = b[j]; return pt(p); };
+        for (let i = 1; i < a.length; i++) for (let j = 1; j < b.length; j++) {
+          const q = [P(i - 1, j - 1), P(i, j - 1), P(i, j), P(i - 1, j)], w = q.map(([p]) => map(p));
+          A(w, Object.assign({ nl: true }, o, { ref: null, vn: q.map(([p, n], m) => { const e = map([p[0] + n[0], p[1] + n[1], p[2] + n[2]]); return dir(w[m], sub(e, w[m])); }) }));
+        }
+      }
+    }
+    // a Catmull-Rom curve through the rows, k steps between two of them
+    function fair(rows, k) {
+      const out = [rows[0]], n = rows.length;
+      for (let i = 1; i < n; i++) for (let j = 1; j <= k; j++) {
+        const t = j / k, a = rows[Math.max(0, i - 2)], b = rows[i - 1], c = rows[i], d = rows[Math.min(n - 1, i + 1)];
+        out.push(b.map((p, m) => p.map((v, x) => 0.5 * (2 * v + (c[m][x] - a[m][x]) * t + (2 * a[m][x] - 5 * v + 4 * c[m][x] - d[m][x]) * t * t + (3 * v - a[m][x] - 3 * c[m][x] + d[m][x]) * t * t * t))));
+      }
+      return out;
+    }
+    function loft(rows, o, k) {
+      const R = fair(rows, k || 1), sm = o.sm || 'l' + ++group;
+      for (let i = 1; i < R.length; i++) for (let j = 1; j < R[i].length; j++) A([R[i - 1][j - 1], R[i][j - 1], R[i][j], R[i - 1][j]], Object.assign({ nl: true }, o, { sm }));
+    }
+    function tube(path, r, o, sg, k) {
+      sg = sg || 14; const P = fair(path.map((p) => [p]), k || 4).map((q) => q[0]); let up = null; const rows = P.map((p, i) => {
+        const d = norm(sub(P[Math.min(P.length - 1, i + 1)], P[Math.max(0, i - 1)])); up = norm(cross(cross(d, up || (Math.abs(d[2]) > 0.9 ? [1, 0, 0] : [0, 0, 1])), d)); const s = cross(d, up);
+        return Array.from({ length: sg + 1 }, (_, j) => { const a = j / sg * 2 * Math.PI, n = [0, 1, 2].map((m) => up[m] * Math.cos(a) + s[m] * Math.sin(a)); return [p.map((v, m) => v + n[m] * r), n]; });
+      });
+      for (let i = 1; i < rows.length; i++) for (let j = 1; j <= sg; j++) { const q = [rows[i - 1][j - 1], rows[i][j - 1], rows[i][j], rows[i - 1][j]]; A(q.map((x) => x[0]), Object.assign({ nl: true }, o, { ref: null, vn: q.map((x) => dir(x[0], x[1])) })); }
+    }
+    return { turned, rod, rbox, loft, tube };
+  }
+
+  // Shade shared corners as one curve, and find the edges to outline: not between plates that run on into each other. An edge that
+  // only shows when its neighbour is peeled away gets that neighbour's peel level, negative.
+  function finish(M) {
+    const key = (p) => Math.round(p[0] * 500) + ',' + Math.round(p[1] * 500) + ',' + Math.round(p[2] * 500), at = new Map(), edges = new Map(), LIM = Math.cos(35 * Math.PI / 180);
+    const into = (m, k, v) => { const l = m.get(k); if (l) l.push(v); else m.set(k, [v]); };
+    for (const q of M.polys) {
+      q.k = q.p.map(key);
+      if (q.sm && !q.vn) for (const k of q.k) into(at, q.sm + '|' + k, q.n);
+      if (q.a === 1) q.k.forEach((k, i) => { const l = q.k[(i + 1) % q.k.length]; into(edges, k < l ? k + '|' + l : l + '|' + k, q); });
+    }
+    const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9]; M.bb = [lo, hi, lo.slice(), hi.slice()];
+    for (const q of M.polys) {
+      if (q.sm && !q.vn) q.vn = q.k.map((k) => norm(at.get(q.sm + '|' + k).reduce((s, n) => (dot(n, q.n) > LIM ? [s[0] + n[0], s[1] + n[1], s[2] + n[2]] : s), [0, 0, 0])));
+      if (!q.nl) q.free = q.k.map((k, i) => { const l = q.k[(i + 1) % q.k.length]; return (edges.get(k < l ? k + '|' + l : l + '|' + k) || []).length < 2; });
+      if (!q.nl) q.ln = q.k.map((k, i) => {
+        const l = q.k[(i + 1) % q.k.length]; let v = q.tag;
+        for (const o of edges.get(k < l ? k + '|' + l : l + '|' + k) || []) {
+          if (o === q || !(o.sm && o.sm === q.sm ? dot(o.n, q.n) > LIM : o.n0 === q.n0 && Math.abs(dot(o.n, q.n)) > 0.995) || String(o.co) !== String(q.co)) continue;
+          if (o.tag <= q.tag) return null; v = -o.tag;
+        }
+        return v;
+      });
+      for (const p of q.p) for (let i = 0; i < 3; i++) { lo[i] = Math.min(lo[i], p[i]); hi[i] = Math.max(hi[i], p[i]); M.bb[2][i] = Math.min(M.bb[2][i], p[i] + q.ex[i]); M.bb[3][i] = Math.max(M.bb[3][i], p[i] + q.ex[i]); }
+      delete q.k;
+    }
+    return M;
   }
 
   // ---------------- the midship slice, in the units of the 2D section: x to starboard, y down, z along the ship
@@ -3725,7 +3879,7 @@ const H3D = (() => {
     // One flat polygon; holes are [x, y, rx, ry] in the section, on the plate's z.
     function add(pts, o) {
       const z = pts[0][2];
-      const hw = o.holes && o.holes.map(([hx, hy, rx, ry]) => { const r = []; for (let a = 0; a <= 360; a += 30) r.push(W(hx + rx * Math.cos(a * Math.PI / 180), hy + ry * Math.sin(a * Math.PI / 180), z)); return [W(hx, hy, z), r]; });
+      const hw = o.holes && o.holes.map(([hx, hy, rx, ry]) => { const r = []; for (let a = 0; a <= 360; a += 10) r.push(W(hx + rx * Math.cos(a * Math.PI / 180), hy + ry * Math.sin(a * Math.PI / 180), z)); return [W(hx, hy, z), r]; });
       add0(pts, Object.assign({}, o, { hw }));
     }
     // A plate along the ship: a section line swept from z0 to z1, cut at the web frames so far-first sorting holds.
@@ -3740,7 +3894,7 @@ const H3D = (() => {
       }
     }
     const flat = (line, z, o) => add(line.map(([x, y]) => W(x, y, z)), o);
-    const arc = (cx, cy, r, a0, a1) => { const o = []; for (let a = a0; a1 > a0 ? a <= a1 : a >= a1; a += a1 > a0 ? 15 : -15) o.push([cx + r * Math.cos(a * Math.PI / 180), cy + r * Math.sin(a * Math.PI / 180)]); return o; };
+    const arc = (cx, cy, r, a0, a1) => { const o = []; for (let a = a0; a1 > a0 ? a <= a1 : a >= a1; a += a1 > a0 ? 5 : -5) o.push([cx + r * Math.cos(a * Math.PI / 180), cy + r * Math.sin(a * Math.PI / 180)]); return o; };
     const quad = (p0, p1, p2, n) => { const o = []; for (let i = 0; i <= n; i++) { const t = i / n, u = 1 - t; o.push([u * u * p0[0] + 2 * u * t * p1[0] + t * t * p2[0], u * u * p0[1] + 2 * u * t * p1[1] + t * t * p2[1]]); } return o; };
     // Longitudinal flat bars along a plate, as in the 2D drawing.
     function longis(x1, y1, x2, y2, n, side, tag, host) {
@@ -3753,11 +3907,11 @@ const H3D = (() => {
       const m = R ? (p) => p : mir, s = R ? 1 : -1, X = (x) => (R ? x : 2 * CX - x);
       const inner = [500, 180];
       // shell: sheer strake, side above and below the waterline, bilge, bottom
-      sweep(m([[750, 50], [750, 84]]), -LZ, LZ, { n: 12, co: '#14303F', ci: IN }, inner);
-      sweep(m([[750, 84], [750, 141]]), -LZ, LZ, { n: 9, co: '#1C3A4F', ci: IN }, inner);
-      sweep(m([[750, 141], [750, 296]]), -LZ, LZ, { n: 9, co: '#7A2E1F', ci: IN }, inner);
-      sweep(m(arc(724, 296, 26, 0, 90)), -LZ, LZ, { n: 19, co: '#7A2E1F', ci: IN }, inner);
-      sweep(m([[724, 322], [612, 322], [530, 322]]), -LZ, LZ, { n: 2, co: '#7A2E1F', ci: IN }, inner);
+      sweep(m([[750, 50], [750, 84]]), -LZ, LZ, { n: 12, co: '#14303F', ci: IN, sm: 'shell' }, inner);
+      sweep(m([[750, 84], [750, 141]]), -LZ, LZ, { n: 9, co: '#1C3A4F', ci: IN, sm: 'shell' }, inner);
+      sweep(m([[750, 141], [750, 296]]), -LZ, LZ, { n: 9, co: '#7A2E1F', ci: IN, sm: 'shell' }, inner);
+      sweep(m(arc(724, 296, 26, 0, 90)), -LZ, LZ, { n: 19, co: '#7A2E1F', ci: IN, sm: 'shell' }, inner);
+      sweep(m([[724, 322], [612, 322], [530, 322]]), -LZ, LZ, { n: 2, co: '#7A2E1F', ci: IN, sm: 'shell' }, inner);
       // deck between the side and the hatch coaming
       sweep(m([[640, 54], [750, 50]]), -LZ, LZ, { n: 13, co: '#8C979D', ci: IN, tag: 2 }, [700, 120]);
       // hatch coaming along the side of the hatch
@@ -3799,12 +3953,12 @@ const H3D = (() => {
     for (const [z0, z1] of [[HZ, LZ], [-LZ, -HZ]]) add([W(360, 54, z0), W(640, 54, z0), W(640, 54, z1), W(360, 54, z1)], { n: 13, co: '#8C979D', ci: IN, tag: 2, ref: W(500, 120, 0) });
     for (const z of [HZ, -HZ]) flat([[360, 54], [640, 54], [640, 24], [360, 24]], z, { n: 14, co: '#5C6B75', tag: 2 });
     // hatch cover: cambered top and its end plates
-    const cover = quad([354, 24], [500, 4], [646, 24], 8);
-    sweep(cover, -HZ - 4, HZ + 4, { n: 15, co: '#4A5A66', ci: '#3A4650', tag: 1 }, [500, 40]);
+    const cover = quad([354, 24], [500, 4], [646, 24], 20);
+    sweep(cover, -HZ - 4, HZ + 4, { n: 15, co: '#4A5A66', ci: '#3A4650', tag: 1, sm: 'cover' }, [500, 40]);
     for (const z of [HZ + 4, -HZ - 4]) flat(cover, z, { n: 15, co: '#3F4C56', tag: 1 });
     // cargo: a heap of ore on the tank top
-    const heap = quad([330, 292], [440, 226], [500, 228], 5).concat(quad([500, 228], [560, 226], [670, 292], 5).slice(1));
-    sweep(heap, -80, 80, { n: 16, co: '#8A6E4B', tag: 3 }, [500, 300]);
+    const heap = quad([330, 292], [440, 226], [500, 228], 12).concat(quad([500, 228], [560, 226], [670, 292], 12).slice(1));
+    sweep(heap, -80, 80, { n: 16, co: '#8A6E4B', tag: 3, sm: 'heap' }, [500, 300]);
     for (const z of [80, -80]) flat(heap, z, { n: 16, co: '#7A5F3F', tag: 3 });
 
     // Balloons: where each part's number sits, in section units and z.
@@ -3826,6 +3980,7 @@ const H3D = (() => {
     const exOf = (o) => { const d = EXB[o.host || o.n] || [0, 0, 0]; return [d[1], d[2], d[0]]; };
     const { polys, add } = builder(exOf);
     const A = (pts, o) => add(pts.map((p) => W(p[0], p[1], p[2])), Object.assign({}, o, { ref: o.ref ? W(o.ref[0], o.ref[1], o.ref[2]) : null }));
+    const { rbox, rod, loft } = shapes(A, W);
     const IN = '#B9C3C8', TANKC = '#C9D9E2', HOLDC = '#D9D2C1', DECK = '#8C979D', WHITE = '#ECEAE3', GLASS = '#22323D';
     // a box; skip lists faces to leave out ('-z' is the bottom)
     function box(x0, x1, y0, y1, z0, z1, o, skip) {
@@ -3835,14 +3990,12 @@ const H3D = (() => {
         '-z': [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0]], '+z': [[x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]] };
       for (const k in f) if (!(skip || '').includes(k)) A(f[k], Object.assign({ ref: c }, o));
     }
-    // a box turned about the athwartships axis by th (radians), centred on c
-    function tbox(c, L, B, H, th, o) {
-      const p = (lx, ly, lz) => [c[0] + lx * Math.cos(th) - lz * Math.sin(th), c[1] + ly, c[2] + lx * Math.sin(th) + lz * Math.cos(th)];
-      const v = []; for (const lx of [-L / 2, L / 2]) for (const ly of [-B / 2, B / 2]) for (const lz of [-H / 2, H / 2]) v.push(p(lx, ly, lz));
-      for (const f of [[0, 1, 3, 2], [4, 5, 7, 6], [0, 1, 5, 4], [2, 3, 7, 6], [0, 2, 6, 4], [1, 3, 7, 5]]) A(f.map((i) => v[i]), Object.assign({ ref: c }, o));
-    }
+    // a rounded box turned about the athwartships axis by th (radians), centred on c
+    const tbox = (c, L, B, H, th, r, o) => rbox([-L / 2, -B / 2, -H / 2], [L / 2, B / 2, H / 2], r, o, '', r > 0.4 ? 4 : 1,
+      (p) => [c[0] + p[0] * Math.cos(th) - p[2] * Math.sin(th), c[1] + p[1], c[2] + p[0] * Math.sin(th) + p[2] * Math.cos(th)]);
     // the midship section, starboard half, keel to deck edge; the waterline is at BASE[WL]
-    const BASE = [[0, 0], [5, 0], [10, 0], [12.5, 0], [13.75, 0.335], [14.665, 1.25], [15, 2.5], [15, 6], [15, 11], [15, 14], [15, 16.5]], WL = 8;
+    const BASE = [[0, 0], [5, 0], [10, 0]]; for (let i = 0; i <= 8; i++) { const a = i / 8 * Math.PI / 2; BASE.push([12.5 + 2.5 * Math.sin(a), 2.5 - 2.5 * Math.cos(a)]); }
+    BASE.push([15, 6], [15, 11], [15, 14], [15, 16.5]); const WL = BASE.findIndex((q) => q[1] === 11);
     const sm = (a) => { a = Math.max(0, Math.min(1, a)); return a * a * (3 - 2 * a); };
     const zb = (x) => (x < 32 ? 8 * Math.pow((32 - x) / 32, 1.5) : 0);
     // a point of the hull at station x, from the point (y, z) of the midship section: fine bow with a raked stem,
@@ -3856,7 +4009,7 @@ const H3D = (() => {
       return [x, y, z];
     }
     const HB = []; for (let i = 0; i <= NH; i++) HB.push(LO + i * HL);
-    const STA = [0, 2, 4, 7, 10, 14, 19, 25, 32, 40].concat(HB, [155, 160, 165, 168, 170, 174, 177, 179, 180]);
+    const STA = []; for (let x = 0; x < LO; x += 2) STA.push(x); STA.push(...HB); for (let x = HI + 2; x <= 180; x += x < 176 ? 2 : 1) STA.push(x);
     const mir = (q) => q.map(([x, y, z]) => [x, -y, z]);
     // a strip of plating between two stations: starboard then port, outer side by the winding
     const strip = (q, o) => { A(q.slice().reverse(), o); A(mir(q), o); };
@@ -3865,7 +4018,7 @@ const H3D = (() => {
     const shellC = (k) => (k + 1 <= WL ? '#7A2E1F' : k === BASE.length - 2 ? '#14303F' : '#1C3A4F');
     for (let i = 1; i < STA.length; i++) {
       const xa = STA[i - 1], xb = STA[i];
-      for (let k = 0; k < BASE.length - 1; k++) strip([P(xa, ...BASE[k]), P(xb, ...BASE[k]), P(xb, ...BASE[k + 1]), P(xa, ...BASE[k + 1])], { co: shellC(k), ci: IN, cut: true });
+      for (let k = 0; k < BASE.length - 1; k++) strip([P(xa, ...BASE[k]), P(xb, ...BASE[k]), P(xb, ...BASE[k + 1]), P(xa, ...BASE[k + 1])], { co: shellC(k), ci: IN, cut: true, sm: 'shell' });
     }
     // transom
     for (let k = 0; k < BASE.length - 1; k++) {
@@ -3879,9 +4032,9 @@ const H3D = (() => {
     };
     for (let i = 1; i < STA.length; i++) if (STA[i] <= LO || (STA[i - 1] >= HI && STA[i] <= 168)) deckHalf(STA[i - 1], STA[i], DP, {});
     // forecastle: sides, deck, its aft wall, windlasses, bitts and the foremast
-    const FS = [168, 170, 174, 177, 179, 180];
+    const FS = STA.filter((x) => x >= 168);
     for (let i = 1; i < FS.length; i++) {
-      strip([P(FS[i - 1], 15, DP), P(FS[i], 15, DP), P(FS[i], 15, 19), P(FS[i - 1], 15, 19)], { n: 11, co: '#1C3A4F', ci: IN });
+      strip([P(FS[i - 1], 15, DP), P(FS[i], 15, DP), P(FS[i], 15, 19), P(FS[i - 1], 15, 19)], { n: 11, co: '#1C3A4F', ci: IN, sm: 'shell' });
       deckHalf(FS[i - 1], FS[i], 19, { n: 11, co: '#7E8F88' });
     }
     { const a = P(168, 15, DP), b = P(168, 15, 19); A([a, b, [b[0], -b[1], b[2]], [a[0], -a[1], a[2]]], { n: 11, co: WHITE, ci: IN, ref: [172, 0, 18] }); }
@@ -3889,7 +4042,7 @@ const H3D = (() => {
       box(170.5, 173, sg * 2.4, sg * 5, 19, 20.3, { n: 11, co: '#55636D' }, '-z');
       box(175, 175.8, sg * 3.2, sg * 4, 19, 19.9, { n: 11, co: '#3A4650' }, '-z');
     }
-    box(176.6, 177.1, -0.25, 0.25, 19, 26, { n: 11, co: '#E07B2A' }, '-z');
+    rod([176.85, 0, 0], 2, 19, 26, 0.28, { n: 11, co: '#E07B2A' }, 14);
 
     // the cargo area, hold by hold
     for (let h = 0; h < NH; h++) {
@@ -3928,7 +4081,7 @@ const H3D = (() => {
         const sec = [[0, 6.4], [3.5, 5.6], [6.5, 3.6], [8, 1.8]], xs = [[a + 1.2, 0], [a + 5, 1], [b - 5, 1], [b - 1.2, 0]];
         const pt = (j, k, sg) => [xs[j][0], sec[k][0] * sg, 1.8 + (sec[k][1] - 1.8) * xs[j][1]];
         for (let j = 1; j < xs.length; j++) for (let k = 1; k < sec.length; k++) for (const sg of [1, -1])
-          A([pt(j - 1, k - 1, sg), pt(j, k - 1, sg), pt(j, k, sg), pt(j - 1, k, sg)], { n: 2, co: '#8A6E4B', ref: [xm, 0, 0], nl: true, cut: true });
+          A([pt(j - 1, k - 1, sg), pt(j, k - 1, sg), pt(j, k, sg), pt(j - 1, k, sg)], { n: 2, co: '#8A6E4B', ref: [xm, 0, 0], nl: true, cut: true, sm: 'ore' + h });
       }
     }
     // transverse bulkheads, the ends of the wing tanks, and floors in the double bottom
@@ -3946,11 +4099,9 @@ const H3D = (() => {
     box(16, 28, -4, 4, 3.4, 11, { n: 8, co: '#6C7A84' }, '-z');
     box(17, 27, -2.6, 2.6, 11, 13, { n: 8, co: '#5C6B75' }, '-z');
     const ring = (x, yc, zc, ry, rz, m) => { const r = []; for (let i = 0; i <= m; i++) { const a = i / m * 2 * Math.PI; r.push([x, yc + ry * Math.cos(a), zc + rz * Math.sin(a)]); } return r; };
-    { const r0 = ring(5, 0, 4.6, 0.35, 0.35, 8), r1 = ring(16, 0, 4.6, 0.35, 0.35, 8); for (let k = 1; k < r0.length; k++) A([r0[k - 1], r1[k - 1], r1[k], r0[k]], { n: 8, co: '#8C979D', ref: [10, 0, 4.6], nl: true }); }
+    rod([0, 0, 4.6], 0, 5, 16, 0.35, { n: 8, co: '#8C979D', mt: METAL }, 16);
     // propeller: hub and four blades
-    { const r0 = ring(3.6, 0, 4.6, 0.7, 0.7, 10), r1 = ring(5.0, 0, 4.6, 0.7, 0.7, 10);
-      for (let k = 1; k < r0.length; k++) A([r0[k - 1], r1[k - 1], r1[k], r0[k]], { n: 9, co: '#A07F4C', ref: [4.3, 0, 4.6], nl: true });
-      A(r0.slice(0, -1), { n: 9, co: '#A07F4C', ref: [4.3, 0, 4.6] });
+    { rod([0, 0, 4.6], 0, 3.6, 5, 0.7, { n: 9, co: '#A07F4C' }, 20);
       for (let i = 0; i < 4; i++) {
         const a0 = Math.PI / 4 + i * Math.PI / 2, pt = (r, da, dx) => [4.3 + dx, r * Math.cos(a0 + da), 4.6 + r * Math.sin(a0 + da)];
         A([pt(0.6, -0.42, -0.3), pt(2.5, -0.3, -0.3), pt(3.4, 0, 0), pt(2.5, 0.3, 0.3), pt(0.6, 0.42, 0.3)], { n: 9, co: '#B08D57', ci: '#9A7A48' });
@@ -3969,15 +4120,15 @@ const H3D = (() => {
     box(0.4, 3.0, -0.35, 0.35, 1.0, 8.0, { n: 10, co: '#7A2E1F' });
     // bulbous bow
     { const rs = [];
-      for (const x of [171, 174, 177, 179, 181, 183, 184.5, 185.5, 186.1, 186.2]) { const k = x <= 179 ? 1 : Math.sqrt(Math.max(0, 1 - Math.pow((x - 179) / 7.2, 2))); rs.push(ring(x, 0, 4.4, 3.0 * k, 3.6 * k, 12)); }
-      for (let i = 1; i < rs.length; i++) for (let k = 1; k < rs[i].length; k++) A([rs[i - 1][k - 1], rs[i][k - 1], rs[i][k], rs[i - 1][k]], { n: 12, co: '#7A2E1F', ci: IN, ref: [180, 0, 4.4], nl: true });
+      for (const x of [171, 174, 177, 179, 181, 183, 184.5, 185.5, 186.1, 186.2]) { const k = x <= 179 ? 1 : Math.sqrt(Math.max(0, 1 - Math.pow((x - 179) / 7.2, 2))); rs.push(ring(x, 0, 4.4, 3.0 * k, 3.6 * k, 32)); }
+      loft(rs, { n: 12, co: '#7A2E1F', ci: IN, ref: [180, 0, 4.4] }, 2);
     }
 
     // accommodation: house, wheelhouse with bridge wings, windows, mast
     box(12, 25, -11, 11, DP, 28, { n: 6, co: WHITE }, '-z');
     box(17.5, 25, -8, 8, 28, 30.8, { n: 6, co: WHITE }, '-z');
     box(21.5, 25, -14.5, 14.5, 28, 28.4, { n: 6, co: '#D5D2C8' });
-    box(20, 20.6, -0.3, 0.3, 30.8, 35, { n: 6, co: '#E07B2A' }, '-z');
+    rod([20.3, 0, 0], 2, 30.8, 35, 0.32, { n: 6, co: '#E07B2A' }, 14);
     const win = (o) => Object.assign({ n: 6, co: GLASS, nl: true }, o);
     for (const z of [18.4, 21.2, 24, 26.8]) {
       A([[25.04, -10, z], [25.04, 10, z], [25.04, 10, z + 0.9], [25.04, -10, z + 0.9]], win({ ref: [20, 0, z] }));
@@ -3986,12 +4137,13 @@ const H3D = (() => {
     A([[25.04, -7.6, 29.2], [25.04, 7.6, 29.2], [25.04, 7.6, 30.4], [25.04, -7.6, 30.4]], win({ ref: [20, 0, 29] }));
     for (const sg of [1, -1]) A([[18.5, 8.04 * sg, 29.2], [24.5, 8.04 * sg, 29.2], [24.5, 8.04 * sg, 30.4], [18.5, 8.04 * sg, 30.4]], win({ ref: [20, 0, 29] }));
     // funnel with a black top
-    box(6.5, 11, -2.8, 2.8, DP, 31.2, { n: 7, co: '#B8432C' }, '-z');
-    box(6.5, 11, -2.8, 2.8, 31.2, 32.8, { n: 7, co: '#1E262B' }, '-z');
+    rbox([6.5, -2.8, DP], [11, 2.8, 31.2], 1.3, { n: 7, co: '#B8432C' }, '2-2+', 4);
+    rbox([6.5, -2.8, 31.2], [11, 2.8, 32.8], 1.3, { n: 7, co: '#1E262B' }, '2-2+', 4);
+    A([[7.8, -2.8, 32.6], [9.7, -2.8, 32.6], [11, -1.5, 32.6], [11, 1.5, 32.6], [9.7, 2.8, 32.6], [7.8, 2.8, 32.6], [6.5, 1.5, 32.6], [6.5, -1.5, 32.6]], { n: 7, co: '#1E262B', nl: true, ref: [8, 0, 20] });
     // free-fall lifeboat on its ramp over the stern, bow down
-    tbox([3.6, 0, 19.8], 6.2, 1.4, 0.25, 0.5, { n: 13, co: '#5C6B75' });
-    tbox([3.1, 0, 20.8], 6.4, 2.6, 2.0, 0.5, { n: 13, co: '#E8762B' });
-    tbox([2.5, 0, 21.95], 4.2, 2.0, 0.6, 0.5, { n: 13, co: '#F08A3E' });
+    tbox([3.6, 0, 19.8], 6.2, 1.4, 0.25, 0.5, 0.05, { n: 13, co: '#5C6B75' });
+    tbox([3.1, 0, 20.8], 6.4, 2.6, 2.0, 0.5, 0.9, { n: 13, co: '#E8762B' });
+    tbox([2.5, 0, 21.95], 4.2, 2.0, 0.6, 0.5, 0.28, { n: 13, co: '#F08A3E' });
     box(5.6, 6.0, -0.9, 0.9, DP, 20.9, { n: 13, co: '#5C6B75' }, '-z');
     box(1.4, 1.8, -0.9, 0.9, DP, 18.6, { n: 13, co: '#5C6B75' }, '-z');
 
@@ -4017,8 +4169,10 @@ const H3D = (() => {
     const EXB = { 7: UP(60), 22: OUT(0, -50) };
     const { polys, add } = builder((o) => EXB[o.n] || [0, 0, 0]);
     const A = (pts, o) => add(pts.map((p) => W(p[0], p[1], p[2])), Object.assign({}, o, { ref: o.ref ? W(o.ref[0], o.ref[1], o.ref[2]) : null }));
+    const { rbox, turned, rod } = shapes(A, W);
     const N = '#0B2233', CON = '#5C6B75', DARK = '#3A4650', SCR = '#16324A', WALL = '#EEEBE3', WALLO = '#DCD8CE', FLOOR = '#CFC8B6', RH = 73;
     function box(x0, x1, y0, y1, h0, h1, o, skip) {
+      if (o.n ? o.r !== 0 : o.r) return rbox([x0, y0, h0], [x1, y1, h1], o.r || Math.min(1.4, Math.min(Math.abs(x1 - x0), Math.abs(y1 - y0), Math.abs(h1 - h0)) * 0.25), o, (skip || '').includes('-h') ? '2-' : '');
       const c = [(x0 + x1) / 2, (y0 + y1) / 2, (h0 + h1) / 2], f = {
         '-x': [[x0, y0, h0], [x0, y1, h0], [x0, y1, h1], [x0, y0, h1]], '+x': [[x1, y0, h0], [x1, y1, h0], [x1, y1, h1], [x1, y0, h1]],
         '-y': [[x0, y0, h0], [x1, y0, h0], [x1, y0, h1], [x0, y0, h1]], '+y': [[x0, y1, h0], [x1, y1, h0], [x1, y1, h1], [x0, y1, h1]],
@@ -4061,11 +4215,11 @@ const H3D = (() => {
     A([[120, fy(26) - 1.5, 26], [880, fy(26) - 1.5, 26], [880, fy(26) - 1.5, 29], [120, fy(26) - 1.5, 29]], { n: 22, co: N, ref: [500, 60, 27], tag: 2 });
     // roof, with what stands on it: satellite antennas and the capsule of the voyage data recorder
     box(110, 890, fy(RH) - 6, 308, RH, RH + 5, { co: '#E2DED4', ci: '#C9C3B5', tag: 1, ex: UP(70) });
-    for (const x of [300, 700]) { box(x - 3, x + 3, 257, 263, RH + 5, RH + 17, { n: 8, co: '#8C979D', tag: 1, ex: UP(70) }); box(x - 8, x + 8, 252, 268, RH + 17, RH + 23, { n: 8, co: '#F3F0E8', tag: 1, ex: UP(70) }); }
+    for (const x of [300, 700]) { box(x - 3, x + 3, 257, 263, RH + 5, RH + 17, { n: 8, co: '#8C979D', tag: 1, ex: UP(70) }); turned([x, 260, 0], 2, [[RH + 16, 6], [RH + 17, 8], [RH + 20, 8.4], [RH + 24, 7.4], [RH + 27, 5], [RH + 28.6, 2.4], [RH + 29, 0]], { n: 8, co: '#F3F0E8', tag: 1, ex: UP(70) }); }
     box(300, 330, 120, 140, RH + 5, RH + 17, { n: 17, co: '#E07B2A', tag: 1, ex: UP(70) });
 
     // forward console: port workstation, centre (conning), starboard workstation; screens face aft
-    const desk = (x0, x1, y0, y1) => box(x0, x1, y0, y1, 0, 28, { co: CON }, '-h');
+    const desk = (x0, x1, y0, y1) => box(x0, x1, y0, y1, 0, 28, { co: CON, r: 2.5 }, '-h');
     desk(220, 410, 62, 118); desk(420, 590, 62, 122); desk(600, 790, 62, 118);
     const screen = (x0, x1, n, col) => { box(x0, x1, 64, 70, 28, 58, { n, co: DARK }); face(x0 + 2, x1 - 2, 64, 70, 31, 56, '+y', { n, co: col }); };
     screen(232, 292, 2, '#BFD9E6'); screen(300, 360, 0, '#123B2E'); screen(428, 476, 3, SCR); screen(612, 672, 1, '#123B2E'); screen(680, 740, 0, '#BFD9E6'); screen(748, 784, 9, '#1C3A2E');
@@ -4078,14 +4232,14 @@ const H3D = (() => {
     for (const [h, c] of [[50, '#E0412A'], [42, '#F2B33D'], [34, '#3FAF7A']]) face(568, 580, 70, 76, h - 3, h + 3, '+y', { n: 13, co: c });
     // steering stand with its wheel, facing aft
     box(484, 516, 130, 148, 0, 32, { n: 4, co: CON });
-    { const c = [500, 150, 40], ring = (r) => { const o = []; for (let i = 0; i <= 16; i++) { const a = i / 16 * 2 * Math.PI; o.push([c[0] + r * Math.cos(a), c[1], c[2] + r * Math.sin(a)]); } return o; };
-      const ro = ring(12), ri = ring(9); for (let i = 1; i < ro.length; i++) A([ri[i - 1], ro[i - 1], ro[i], ri[i]], { n: 4, co: N, nl: true });
-      box(498, 502, 148, 150, 30, 50, { n: 4, co: N }); box(490, 510, 148, 150, 38, 42, { n: 4, co: N }); }
+    { const m = 32, R = 11, q = 1.3, P = (i, j) => { const u = i / m * 2 * Math.PI, v = j / 10 * 2 * Math.PI, k = R + q * Math.cos(v); return [500 + k * Math.cos(u), 151 + q * Math.sin(v), 40 + k * Math.sin(u)]; };
+      for (let i = 0; i < m; i++) for (let j = 0; j < 10; j++) { const u = (i + 0.5) / m * 2 * Math.PI; A([P(i, j), P(i + 1, j), P(i + 1, j + 1), P(i, j + 1)], { n: 4, co: N, nl: true, sm: 'wheel', ref: [500 + R * Math.cos(u), 151, 40 + R * Math.sin(u)] }); }
+      box(499, 501, 150, 152, 30, 50, { n: 4, co: N }); box(490, 510, 150, 152, 39, 41, { n: 4, co: N }); rod([500, 0, 40], 1, 147, 153, 3, { n: 4, co: '#A9B4BA' }, 16); }
     // chairs
-    for (const cx of [315, 695]) { box(cx - 4, cx + 4, 146, 154, 0, 14, { co: '#22323D' }); box(cx - 15, cx + 15, 137, 165, 14, 22, { co: '#33505F' }); box(cx - 15, cx + 15, 161, 167, 22, 48, { co: '#33505F' }); }
+    for (const cx of [315, 695]) { rod([cx, 150, 0], 2, 0, 14, 4, { co: '#5C6B75', mt: METAL }, 16); rod([cx, 150, 0], 2, 0, 2, 12, { co: '#3A4650' }, 20); for (const [y0, y1, h0, h1] of [[137, 165, 14, 21], [160, 167, 22, 50]]) rbox([cx - 14, y0, h0], [cx + 14, y1, h1], 3.4, { co: '#33505F' }, '', 3); for (const d of [-15, 15]) rbox([cx + d - 2, 142, 27], [cx + d + 2, 163, 30], 1.4, { co: '#3A4650' }, '', 2); }
     // magnetic compass on the roof, with the tube that shows it to the helmsman below
-    box(490, 510, 200, 220, RH + 5, RH + 26, { n: 7, co: '#D8CFB8' }); box(487, 513, 197, 223, RH + 26, RH + 32, { n: 7, co: '#B08D57' });
-    box(497, 503, 207, 213, 44, RH + 5, { n: 7, co: '#8C979D' }); box(493, 507, 203, 217, 40, 46, { n: 7, co: '#5C6B75' });
+    rod([500, 210, 0], 2, RH + 5, RH + 26, 9, { n: 7, co: '#D8CFB8' }); turned([500, 210, 0], 2, [[RH + 26, 11], [RH + 29, 11.4], [RH + 32, 10], [RH + 35, 7], [RH + 36.6, 3.4], [RH + 37, 0]], { n: 7, co: '#B08D57' });
+    rod([500, 210, 0], 2, 46, RH + 5, 3, { n: 7, co: '#8C979D', mt: METAL }, 16); rod([500, 210, 0], 2, 40, 46, 7, { n: 7, co: '#5C6B75' }, 20);
 
     // port wall: navigation lights and signals, watch alarm, voyage data recorder
     box(128, 196, 70, 120, 0, 28, { n: 21, co: CON }); box(122, 132, 72, 118, 28, 60, { n: 21, co: DARK });
@@ -4126,8 +4280,10 @@ const H3D = (() => {
     const EXE = { 2: UP(45), 20: UP(80), 6: OUT(-40, 0) };
     const { polys, add } = builder((o, c) => EXE[o.n] || (!o.n ? [0, 0, 0] : c[2] < -60 ? [0, 0, -45] : c[2] > 60 ? [0, 0, 45] : [0, 0, 0]));
     const A = (pts, o) => add(pts.map((p) => W(p[0], p[1], p[2])), Object.assign({}, o, { ref: o.ref ? W(o.ref[0], o.ref[1], o.ref[2]) : null }));
+    const { rbox, rod, tube } = shapes(A, W);
     const N = '#0B2233', MACH = '#5C6B75', DARK = '#3A4650', STEEL = '#8C979D', PUMP = '#4A7A8C', GEN = '#6C7A84', TANK = '#C9D9E2', HH = 92;
     function box(x0, x1, y0, y1, h0, h1, o, skip) {
+      if (o.n ? o.r !== 0 : o.r) return rbox([x0, y0, h0], [x1, y1, h1], o.r || Math.min(1.4, Math.min(Math.abs(x1 - x0), Math.abs(y1 - y0), Math.abs(h1 - h0)) * 0.25), o, (skip || '').includes('-h') ? '2-' : '');
       const c = [(x0 + x1) / 2, (y0 + y1) / 2, (h0 + h1) / 2], f = {
         '-x': [[x0, y0, h0], [x0, y1, h0], [x0, y1, h1], [x0, y0, h1]], '+x': [[x1, y0, h0], [x1, y1, h0], [x1, y1, h1], [x1, y0, h1]],
         '-y': [[x0, y0, h0], [x1, y0, h0], [x1, y0, h1], [x0, y0, h1]], '+y': [[x0, y1, h0], [x1, y1, h0], [x1, y1, h1], [x0, y1, h1]],
@@ -4141,32 +4297,21 @@ const H3D = (() => {
       A(p, Object.assign({ nl: true }, o));
     }
     // a standing cylinder, and one lying along the ship
-    function cyl(cx, cy, r, h0, h1, o, sg) {
-      sg = sg || 14; const ring = (h) => { const p = []; for (let i = 0; i < sg; i++) { const a = i / sg * 2 * Math.PI; p.push([cx + r * Math.cos(a), cy + r * Math.sin(a), h]); } return p; };
-      const lo = ring(h0), hi = ring(h1), c = [cx, cy, (h0 + h1) / 2];
-      for (let i = 0; i < sg; i++) { const j = (i + 1) % sg; A([lo[i], lo[j], hi[j], hi[i]], Object.assign({ ref: c, nl: true }, o)); }
-      A(hi, Object.assign({ ref: c }, o)); A(lo, Object.assign({ ref: c, nl: true }, o));
-    }
-    function hcyl(x0, x1, cy, ch, r, o, sg) {
-      sg = sg || 12; const ring = (x) => { const p = []; for (let i = 0; i < sg; i++) { const a = i / sg * 2 * Math.PI; p.push([x, cy + r * Math.cos(a), ch + r * Math.sin(a)]); } return p; };
-      const a = ring(x0), b = ring(x1), c = [(x0 + x1) / 2, cy, ch];
-      for (let i = 0; i < sg; i++) { const j = (i + 1) % sg; A([a[i], a[j], b[j], b[i]], Object.assign({ ref: c, nl: true }, o)); }
-      A(a, Object.assign({ ref: c }, o)); A(b, Object.assign({ ref: c }, o));
-    }
+    const cyl = (cx, cy, r, h0, h1, o) => rod([cx, cy, 0], 2, h0, h1, r, o, r > 12 ? 40 : 24), hcyl = (x0, x1, cy, ch, r, o) => rod([0, cy, ch], 0, x0, x1, r, o, 28);
     // half breadth of the hull in the plan: full from x 320 forward, narrowing aft to the stern
     const hb = (x) => {
       if (x >= 320) return 140;
       let lo = 0, hi = 1; for (let k = 0; k < 40; k++) { const t = (lo + hi) / 2; if ((1 - t) * (1 - t) * 20 + 2 * (1 - t) * t * 150 + t * t * 320 < x) lo = t; else hi = t; }
       const t = lo; return (1 - t) * (1 - t) * 75 + 2 * (1 - t) * t * 135 + t * t * 140;
     };
-    const XS = [20, 40, 60, 80, 100, 130, 160, 200, 240, 280, 320, 640, 960];
+    const XS = []; for (let x = 20; x < 320; x += 10) XS.push(x); XS.push(320, 640, 960);
     // ship's sides: red below the waterline outside, light inside; the starboard side is cut away by the peel
     for (const sg of [-1, 1]) {
       const o = sg < 0 ? { ex: OUT(0, -90) } : { tag: 1, ex: OUT(0, 90) };
       for (let i = 0; i < XS.length - 1; i++) {
         const a = XS[i], b = XS[i + 1], ya = 170 + sg * hb(a), yb = 170 + sg * hb(b), m = (a + b) / 2;
-        A([[a, ya, 0], [b, yb, 0], [b, yb, 50], [a, ya, 50]], Object.assign({ co: '#8E3B2E', ci: '#C3CBD0', ref: [m, 170, 35] }, o));
-        A([[a, ya, 50], [b, yb, 50], [b, yb, HH], [a, ya, HH]], Object.assign({ co: '#1F3A4D', ci: '#C3CBD0', ref: [m, 170, 95] }, o));
+        A([[a, ya, 0], [b, yb, 0], [b, yb, 50], [a, ya, 50]], Object.assign({ co: '#8E3B2E', ci: '#C3CBD0', ref: [m, 170, 35], sm: 'side' }, o));
+        A([[a, ya, 50], [b, yb, 50], [b, yb, HH], [a, ya, HH]], Object.assign({ co: '#1F3A4D', ci: '#C3CBD0', ref: [m, 170, 95], sm: 'side' }, o));
         // the deck edge, cut short so the room stays open from above
         const ia = 170 + sg * (hb(a) - 10), ib = 170 + sg * (hb(b) - 10);
         A([[a, ya, HH], [b, yb, HH], [b, ib, HH], [a, ia, HH]], Object.assign({ co: '#9AA5AB', ref: [m, 170, 0] }, o));
@@ -4189,7 +4334,7 @@ const H3D = (() => {
     box(428, 692, 140, 200, 70, 96, { n: 1, co: '#7A8A94' }, '-h');
     for (let i = 0; i < 6; i++) { const x = 452 + 44 * i; cyl(x, 170, 16, 96, 104, { n: 1, co: '#A9B4BA' }); box(x - 5, x + 5, 165, 175, 104, 114, { n: 1, co: DARK }); }
     hcyl(436, 684, 124, 96, 9, { n: 1, co: '#B4C8D3' });
-    for (let i = 0; i < 6; i++) box(448 + 44 * i, 456 + 44 * i, 124, 160, 100, 106, { n: 1, co: '#B4C8D3' });
+    for (let i = 0; i < 6; i++) { const x = 452 + 44 * i; tube([[x, 164, 109], [x, 152, 110], [x, 138, 109], [x, 127, 104], [x, 124, 97]], 3.6, { n: 1, co: '#B4C8D3' }); }
     // 2 turbocharger, with the exhaust uptake to the funnel
     hcyl(560, 620, 109, 96, 15, { n: 2, co: '#E07B2A' }); box(566, 614, 100, 118, 70, 82, { n: 2, co: DARK });
     cyl(590, 109, 9, 110, 150, { n: 2, co: '#8C979D' });
@@ -4206,7 +4351,7 @@ const H3D = (() => {
     // 7 generators: an engine and its alternator, three times
     for (const a of [714, 784, 854]) { box(a, a + 42, 236, 284, 0, 34, { n: 7, co: GEN }, '-h'); box(a + 4, a + 38, 244, 276, 34, 42, { n: 7, co: MACH }); box(a + 42, a + 58, 240, 280, 0, 32, { n: 7, co: '#33505F' }, '-h'); }
     // 8 engine control room, open at the top, with its window on the engine; 9 main switchboard
-    const ecr = { n: 8, co: '#E8E4DA', ci: '#F3F0E8' };
+    const ecr = { n: 8, co: '#E8E4DA', ci: '#F3F0E8', r: 0 };
     box(720, 940, 34, 37, 0, 50, ecr); box(720, 723, 37, 117, 0, 50, ecr); box(937, 940, 37, 117, 0, 50, ecr);
     box(720, 940, 117, 120, 0, 20, ecr); box(720, 940, 117, 120, 44, 50, ecr); box(720, 760, 117, 120, 20, 44, ecr); box(900, 940, 117, 120, 20, 44, ecr);
     A([[760, 118.5, 20], [900, 118.5, 20], [900, 118.5, 44], [760, 118.5, 44]], { n: 8, co: '#9CC3D5', a: 0.35, cap: true });
@@ -4256,8 +4401,10 @@ const H3D = (() => {
         case 8: return UP(-40); default: return [0, 0, 0]; } };
     const { polys, add } = builder((o, c) => exn(o.n, c));
     const A = (pts, o) => add(pts.map((p) => W(p[0], p[1], p[2])), Object.assign({}, o, { ref: o.ref ? W(o.ref[0], o.ref[1], o.ref[2]) : null }));
+    const { rbox, rod } = shapes(A, W);
     const N = '#0B2233', IN = '#C9CFD3', SLOPE = '#B7C0C5', X0 = 280, X1 = 720, BH = [305, 695];
     function box(x0, x1, h0, h1, z0, z1, o) {
+      if (o.n && !o.nl) return rbox([x0, h0, z0], [x1, h1, z1], Math.min(1.4, Math.min(Math.abs(x1 - x0), Math.abs(h1 - h0), Math.abs(z1 - z0)) * 0.25), o);
       const c = [(x0 + x1) / 2, (h0 + h1) / 2, (z0 + z1) / 2], f = [
         [[x0, h0, z0], [x0, h1, z0], [x0, h1, z1], [x0, h0, z1]], [[x1, h0, z0], [x1, h1, z0], [x1, h1, z1], [x1, h0, z1]],
         [[x0, h0, z0], [x1, h0, z0], [x1, h1, z0], [x0, h1, z0]], [[x0, h0, z1], [x1, h0, z1], [x1, h1, z1], [x0, h1, z1]],
@@ -4266,12 +4413,7 @@ const H3D = (() => {
     }
     // a plate running the length of the model between two points of the cross section, [z, h]
     const run = (a, b, o, x0, x1) => A([[x0 || X0, a[1], a[0]], [x1 || X1, a[1], a[0]], [x1 || X1, b[1], b[0]], [x0 || X0, b[1], b[0]]], o);
-    function cyl(cx, cz, r, h0, h1, o) {
-      const sg = 12, ring = (h) => { const p = []; for (let i = 0; i < sg; i++) { const a = i / sg * 2 * Math.PI; p.push([cx + r * Math.cos(a), h, cz + r * Math.sin(a)]); } return p; };
-      const lo = ring(h0), hi = ring(h1), c = [cx, (h0 + h1) / 2, cz];
-      for (let i = 0; i < sg; i++) { const j = (i + 1) % sg; A([lo[i], lo[j], hi[j], hi[i]], Object.assign({ ref: c, nl: true }, o)); }
-      A(hi, Object.assign({ ref: c }, o));
-    }
+    const cyl = (cx, cz, r, h0, h1, o) => rod([cx, 0, cz], 1, h0, h1, r, o, 24);
 
     for (const s of [-1, 1]) {
       const cut = s > 0 ? { tag: 1 } : {}, o = (x) => Object.assign({}, x, cut);
@@ -4349,7 +4491,7 @@ const H3D = (() => {
 
   // ---------------- drawing: WebGL with a depth buffer, numbers and the part name on a 2D canvas above it
   const MODELS = { hull, bulk, bridgeplan: bridge, engineroom, cargohold }, BUILT = {};
-  const model = (id) => BUILT[id] || (BUILT[id] = MODELS[id]());
+  const model = (id) => BUILT[id] || (BUILT[id] = finish(MODELS[id]()));
   const V = { yaw: -0.72, pitch: 0.4, zoom: 1, part: 0, hover: 0, numbers: true, peel: 0, spread: 0, spreadTo: 0, cv: null, ui: null, gl: null, M: null, dirty: false, dots: [], cw: 1000, ch: 560, name: String, pick: () => {} };
   const hidden = (n) => V.M.tag[n] && V.M.tag[n] <= V.peel;
   function cam(w, h) {
@@ -4371,43 +4513,89 @@ const H3D = (() => {
     const out = []; for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) out.push(Mx[i][j]);
     return out;
   }
-  // meshes: filled plates (opaque and the see-through cuts), holes, and plate edges
+  // meshes: filled plates (opaque and the see-through cuts), holes, and plate edges. A corner takes 40 bytes: place (3 floats),
+  // normal and peel level (4 shorts), both colours with the material and the part number (8 bytes), and the way it moves when spread apart
+  const SIZE = 40;
   function meshes(M) {
-    const fill = [], caps = [], holes = [], lines = [];
-    const put = (arr, p, q) => arr.push(p[0], p[1], p[2], q.n[0], q.n[1], q.n[2], ...q.co, ...q.ci, q.n0, q.tag, ...q.ex);
+    const lists = { fill: [], caps: [], holes: [], lines: [] };
     for (const q of M.polys) {
-      const pts = q.flip ? q.p.slice().reverse() : q.p;
-      const arr = q.a < 1 ? caps : fill;
-      for (let i = 1; i < pts.length - 1; i++) { put(arr, pts[0], q); put(arr, pts[i], q); put(arr, pts[i + 1], q); }
-      if (!q.nl) for (let i = 0; i < q.p.length; i++) { put(lines, q.p[i], q); put(lines, q.p[(i + 1) % q.p.length], q); }
-      if (q.hw) for (const [c, r] of q.hw) for (let i = 1; i < r.length; i++) { put(holes, c, q); put(holes, r[i - 1], q); put(holes, r[i], q); }
+      const ix = q.p.map((_, i) => i); if (q.flip) ix.reverse();
+      // frames and stiffeners (corners between edges that no other plate shares) stand a hair clear of the plating, so that they do not show through it
+      const inn = q.nl ? q.p : q.p.map((p) => (q.sm || q.a < 1 ? p : p.map((v, i) => { const d = q.c[i] - v; return v + Math.sign(d) * Math.min(M.D * 0.0006, Math.abs(d) * 0.3); })));
+      const arr = q.a < 1 ? lists.caps : lists.fill, at = q.nl ? q.p : q.p.map((p, i) => (q.free[i] && q.free[(i + q.p.length - 1) % q.p.length] ? inn[i] : p));
+      for (let i = 1; i < ix.length - 1; i++) for (const k of [ix[0], ix[i], ix[i + 1]]) arr.push([at[k], q.vn ? q.vn[k] : q.n, q, q.tag]);
+      // a loose edge (one no other plate shares) is outlined a hair inside the plate, so that it does not show through the plating it stands on
+      if (!q.nl) {
+        q.ln.forEach((tag, i) => { if (tag !== null) for (const j of [i, (i + 1) % inn.length]) lists.lines.push([(q.free[i] ? inn : q.p)[j], q.n, q, tag]); });
+      }
+      if (q.hw) for (const [c, r] of q.hw) for (let i = 1; i < r.length; i++) for (const p of [c, r[i - 1], r[i]]) lists.holes.push([p, q.n, q, q.tag]);
     }
-    return { fill, caps, holes, lines };
+    const out = {};
+    for (const k in lists) {
+      const L = lists[k], b = new ArrayBuffer(L.length * SIZE), f = new Float32Array(b), h = new Int16Array(b), u = new Uint8Array(b);
+      L.forEach(([p, n, q, tag], i) => {
+        f.set(p, i * 10); for (let j = 0; j < 3; j++) h[i * 20 + 6 + j] = Math.round(n[j] * 32767); h[i * 20 + 9] = tag * 1000;
+        u.set(q.co, i * SIZE + 20); u[i * SIZE + 23] = q.mt; u.set(q.ci, i * SIZE + 24); u[i * SIZE + 27] = q.n0; f.set(q.ex, i * 10 + 7);
+      });
+      out[k] = [b, L.length];
+    }
+    return out;
   }
-  const VS = 'attribute vec3 p,n,co,ci,e;attribute vec2 m;uniform mat4 M;uniform mat3 Rv;uniform float spread;varying vec3 vn,vco,vci;varying vec2 vm;'
-    + 'void main(){gl_Position=M*vec4(p+e*spread,1.);vn=Rv*n;vco=co/255.;vci=ci/255.;vm=m;}';
-  const FS = 'precision mediump float;varying vec3 vn,vco,vci;varying vec2 vm;uniform float sel,hov,peel,alpha;uniform vec4 fixc;'
-    + 'void main(){if(vm.y>.5&&vm.y<peel+.5)discard;'
-    + 'if(fixc.a>0.){gl_FragColor=fixc;return;}'
-    + 'bool f=gl_FrontFacing;vec3 nn=normalize(f?vn:-vn);vec3 c=(f?vco:vci)*(.58+.42*max(0.,dot(nn,normalize(vec3(-.35,.6,.72)))));'
-    + 'float h=abs(vm.x-sel)<.5?.6:(abs(vm.x-hov)<.5?.35:0.);gl_FragColor=vec4(mix(c,vec3(.878,.482,.165),h),alpha);}';
+  // SH: the shadow map; the lamp stands still while the model turns, up and to the left of the eye.
+  const PEEL = 'if(vm.y>.5&&vm.y<peel+.5||vm.y<-.5&&-vm.y>peel+.5)discard;';
+  const VS = 'attribute vec3 p,e;attribute vec4 n,co,ci;uniform mat4 M,L;uniform mat3 Rv;uniform vec3 tv;uniform float spread,off;varying vec3 vn,vp,vs,vo,vco,vci;varying vec3 vm;'
+    + 'void main(){vec3 w=p+e*spread;gl_Position=M*vec4(w,1.);vn=Rv*n.xyz;vp=Rv*w+tv;vs=(L*vec4(w,1.)).xyz;vo=(L*vec4(n.xyz*off,0.)).xyz;vco=co.rgb;vci=ci.rgb;vm=vec3(ci.a*255.,floor(n.w*32.767+.5),co.a*255.);}';
+  const FS = 'varying vec3 vn,vp,vs,vo,vco,vci;varying vec3 vm;uniform float sel,hov,peel,alpha,ns;uniform vec4 fixc;uniform vec3 lv,uv;uniform sampler2D sh;'
+    + 'float lit(vec3 q){if(ns<1.)return 1.;q=q*.5+.5;if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)return 1.;vec2 t=q.xy*ns-.5,b=floor(t),f=t-b;float a=0.;'
+    + 'for(int i=-1;i<3;i++)for(int j=-1;j<3;j++){float d=dot(texture2D(sh,(b+vec2(float(i),float(j))+.5)/ns),vec4(1.,1./255.,1./65025.,1./16581375.));'
+    + 'a+=step(q.z-.0006,d)*(i==-1?1.-f.x:i==2?f.x:1.)*(j==-1?1.-f.y:j==2?f.y:1.);}return a/9.;}'
+    + 'void main(){' + PEEL + 'if(fixc.a>0.){gl_FragColor=fixc;return;}'
+    + 'float s=gl_FrontFacing?1.:-1.;vec3 n=normalize(vn)*s,v=normalize(-vp),b=s>0.?vco:vci;float d=dot(n,lv),k=d>0.?d*lit(vs+vo*s):0.,m=floor(vm.z+.5),up=dot(n,uv)*.5+.5;'
+    + 'vec3 c=b*(mix(vec3(.45,.44,.43),vec3(.56,.585,.61),up)+vec3(.47,.455,.42)*k+.09*max(dot(n,v),0.));'
+    + 'float h=max(dot(n,normalize(lv+v)),0.),f=pow(1.-max(dot(n,v),0.),4.);vec3 r=mix(vec3(.55,.57,.58),vec3(.84,.90,.94),smoothstep(-.2,.6,dot(reflect(-v,n),uv)));'
+    + 'if(m<.5)c+=.10*pow(h,28.)*k+r*f*.07;else if(m<1.5)c=mix(c,c*.5+r*b*.6,.55)+.26*pow(h,48.)*k;else if(m<2.5)c=mix(c,r,.10+.45*f)+.5*pow(h,120.)*k;'
+    + 'c=mix(c,.72+.28*(1.-exp((.72-c)/.28)),step(.72,c));float g=abs(vm.x-sel)<.5?.6:(abs(vm.x-hov)<.5?.35:0.);gl_FragColor=vec4(mix(c,vec3(.878,.482,.165)*(.62+.42*k+.1*up),g),alpha);}';
+  const DS = 'varying vec3 vs,vm;uniform float peel;void main(){' + PEEL + 'vec4 q=fract(clamp(vs.z*.5+.5,0.,.9999)*vec4(1.,255.,65025.,16581375.));gl_FragColor=q-q.yzww*vec4(1./255.,1./255.,1./255.,0.);}';
   function setup(cv) {
     const gl = cv.getContext('webgl', { antialias: true, premultipliedAlpha: false });
     if (!gl) return null;
-    const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
-    const pr = gl.createProgram(); gl.attachShader(pr, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(pr);
-    if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return null;
-    gl.useProgram(pr);
-    const at = {}; for (const a of ['p', 'n', 'co', 'ci', 'm', 'e']) { at[a] = gl.getAttribLocation(pr, a); gl.enableVertexAttribArray(at[a]); }
-    const un = {}; for (const u of ['M', 'Rv', 'sel', 'hov', 'peel', 'alpha', 'fixc', 'spread']) un[u] = gl.getUniformLocation(pr, u);
-    return { gl, at, un, bufs: new Map() };
+    const hp = gl.getShaderPrecisionFormat(gl.FRAGMENT_SHADER, gl.HIGH_FLOAT), fine = !!hp && hp.precision > 0, AT = ['p', 'n', 'co', 'ci', 'e'];
+    const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, (type === gl.VERTEX_SHADER || fine ? 'precision highp float;' : 'precision mediump float;') + src); gl.compileShader(s); return s; };
+    const make = (fs) => {
+      const pr = gl.createProgram(); gl.attachShader(pr, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, fs)); AT.forEach((a, i) => gl.bindAttribLocation(pr, i, a)); gl.linkProgram(pr);
+      if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return null;
+      const un = {}; for (const u of ['M', 'L', 'Rv', 'tv', 'off', 'sel', 'hov', 'peel', 'alpha', 'fixc', 'spread', 'ns', 'lv', 'uv', 'sh']) un[u] = gl.getUniformLocation(pr, u);
+      return { pr, un };
+    };
+    const main = make(FS); if (!main) return null;
+    AT.forEach((a, i) => gl.enableVertexAttribArray(i));
+    return { gl, main, shade: fine ? shadeMap(gl, make(DS), cv) : null, bufs: new Map() };
+  }
+  // the shadow map: a texture the model is drawn into as the lamp sees it. Without it, the model is drawn without shadows.
+  function shadeMap(gl, prog, cv) {
+    if (!prog) return null;
+    const n = Math.min((cv.clientWidth || 900) < 600 ? 1024 : 2048, gl.getParameter(gl.MAX_TEXTURE_SIZE), gl.getParameter(gl.MAX_RENDERBUFFER_SIZE)), tex = gl.createTexture(), fb = gl.createFramebuffer(), rb = gl.createRenderbuffer();
+    gl.bindTexture(gl.TEXTURE_2D, tex); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, n, n, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+    for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.NEAREST], [gl.TEXTURE_MAG_FILTER, gl.NEAREST], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
+    gl.bindRenderbuffer(gl.RENDERBUFFER, rb); gl.renderbufferStorage(gl.RENDERBUFFER, gl.DEPTH_COMPONENT16, n, n);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0); gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.RENDERBUFFER, rb);
+    const ok = gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE; gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    return ok ? { prog, n, fb } : null;
+  }
+  // the lamp: its direction in the model's axes, and the matrix from the model to the shadow map
+  function lamp(M, n) {
+    const cy = Math.cos(V.yaw), sy = Math.sin(V.yaw), l = norm([-0.5, 0.78, 0.56]), z = [l[0] * cy - l[2] * sy, l[1], l[0] * sy + l[2] * cy], x = norm(cross([0, 1, 0], z)), y = cross(z, x), B = M.bb;
+    const row = (a, sg) => { let lo = 1e9, hi = -1e9; for (let i = 0; i < 8; i++) { const p = [0, 1, 2].map((k) => { const h = i >> k & 1; return B[h][k] + (B[h + 2][k] - B[h][k]) * V.spread; }), v = dot(a, p) * sg; lo = Math.min(lo, v); hi = Math.max(hi, v); }
+      const w = (hi - lo) * 1.02 || 1; return { r: a.map((v) => v * sg * 2 / w), t: -(hi + lo) / w, w }; };
+    const X = row(x, 1), Y = row(y, 1), Z = row(z, -1), m = []; for (let j = 0; j < 3; j++) m.push(X.r[j], Y.r[j], Z.r[j], 0); m.push(X.t, Y.t, Z.t, 1);
+    return { dir: z, m, off: 1.6 * Math.max(X.w, Y.w) / n };
   }
   // the model's vertex buffers on this canvas, made the first time it is drawn there
   function buffers(G, M) {
     let buf = G.bufs.get(M);
     if (!buf) {
       const gl = G.gl, ms = meshes(M); buf = {};
-      for (const k in ms) { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(ms[k]), gl.STATIC_DRAW); buf[k] = [b, ms[k].length / 17]; }
+      for (const k in ms) { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, ms[k][0], gl.STATIC_DRAW); buf[k] = [b, ms[k][1]]; }
       G.bufs.set(M, buf);
     }
     return buf;
@@ -4415,22 +4603,28 @@ const H3D = (() => {
   function draw() {
     V.dirty = false;
     const cv = V.cv, G = V.gl, M = V.M; if (!cv || !cv.isConnected || !G || !M) return;
-    const { gl, at, un } = G, buf = buffers(G, M), w = cv.width, h = cv.height, C = cam(w, h);
-    gl.viewport(0, 0, w, h); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-    gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL);
-    gl.uniformMatrix4fv(un.M, false, mvp(C, w, h));
-    const R = C.Rm; gl.uniformMatrix3fv(un.Rv, false, [R[0][0], R[1][0], R[2][0], R[0][1], R[1][1], R[2][1], R[0][2], R[1][2], R[2][2]]);
-    gl.uniform1f(un.sel, V.part || -9); gl.uniform1f(un.hov, V.hover || -9); gl.uniform1f(un.peel, V.peel); gl.uniform1f(un.spread, V.spread);
+    const { gl, shade } = G, buf = buffers(G, M), w = cv.width, h = cv.height, C = cam(w, h), S = lamp(M, shade ? shade.n : 1);
     const run = (k, mode) => {
       const [b, n] = buf[k]; if (!n) return;
       gl.bindBuffer(gl.ARRAY_BUFFER, b);
-      const o = [['p', 3, 0], ['n', 3, 3], ['co', 3, 6], ['ci', 3, 9], ['m', 2, 12], ['e', 3, 14]];
-      for (const [a, s, off] of o) gl.vertexAttribPointer(at[a], s, gl.FLOAT, false, 68, off * 4);
+      gl.vertexAttribPointer(0, 3, gl.FLOAT, false, SIZE, 0); gl.vertexAttribPointer(1, 4, gl.SHORT, true, SIZE, 12); gl.vertexAttribPointer(2, 4, gl.UNSIGNED_BYTE, true, SIZE, 20); gl.vertexAttribPointer(3, 4, gl.UNSIGNED_BYTE, true, SIZE, 24); gl.vertexAttribPointer(4, 3, gl.FLOAT, false, SIZE, 28);
       gl.drawArrays(mode, 0, n);
     };
+    gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL); gl.depthMask(true);
+    if (shade) {
+      const un = shade.prog.un; gl.useProgram(shade.prog.pr); gl.bindFramebuffer(gl.FRAMEBUFFER, shade.fb); gl.viewport(0, 0, shade.n, shade.n); gl.disable(gl.BLEND);
+      gl.clearColor(1, 1, 1, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+      gl.uniformMatrix4fv(un.M, false, S.m); gl.uniformMatrix4fv(un.L, false, S.m); gl.uniform1f(un.peel, V.peel); gl.uniform1f(un.spread, V.spread);
+      run('fill', gl.TRIANGLES); gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    }
+    const un = G.main.un, R = C.Rm, turn = (v) => R.map((q) => dot(q, v)), tv = turn(V.at || M.T).map((v) => -v); tv[2] -= M.D; gl.useProgram(G.main.pr);
+    gl.viewport(0, 0, w, h); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.uniformMatrix4fv(un.M, false, mvp(C, w, h)); gl.uniformMatrix4fv(un.L, false, S.m); gl.uniform1f(un.off, S.off); gl.uniform1f(un.ns, shade ? shade.n : 0); gl.uniform1i(un.sh, 0);
+    gl.uniformMatrix3fv(un.Rv, false, [R[0][0], R[1][0], R[2][0], R[0][1], R[1][1], R[2][1], R[0][2], R[1][2], R[2][2]]); gl.uniform3fv(un.tv, tv); gl.uniform3fv(un.lv, turn(S.dir)); gl.uniform3fv(un.uv, turn([0, 1, 0]));
+    gl.uniform1f(un.sel, V.part || -9); gl.uniform1f(un.hov, V.hover || -9); gl.uniform1f(un.peel, V.peel); gl.uniform1f(un.spread, V.spread);
     gl.enable(gl.BLEND); gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(1, 2);
-    gl.uniform1f(un.alpha, 1); gl.uniform4f(un.fixc, 0, 0, 0, 0); gl.depthMask(true);
+    gl.uniform1f(un.alpha, 1); gl.uniform4f(un.fixc, 0, 0, 0, 0);
     run('fill', gl.TRIANGLES);
     gl.disable(gl.POLYGON_OFFSET_FILL);
     gl.uniform4f(un.fixc, 0.29, 0.36, 0.41, 1); run('holes', gl.TRIANGLES);
@@ -4468,9 +4662,12 @@ const H3D = (() => {
     const cv = V.cv, M = V.M, b = cv.getBoundingClientRect(), k = cv.width / b.width, px = (ev.clientX - b.left) * k, py = (ev.clientY - b.top) * k;
     for (const [n, dx, dy, r] of V.dots) if (Math.hypot(dx - px, dy - py) <= r) return n;
     const C = cam(cv.width, cv.height), o = (V.at || M.T).map((v, i) => v + C.inv([0, 0, M.D])[i]), d = C.inv([(px - C.ox) / C.F, -(py - C.oy) / C.F, -1]);
-    let best = null, bt = Infinity;
+    let best = null, bt = Infinity; const dd = dot(d, d);
     for (const q of M.polys) {
       if (q.cap || (q.tag && q.tag <= V.peel)) continue;
+      // first a quick test: does the ray pass through the ball around the plate?
+      const X = q.c[0] + q.ex[0] * V.spread - o[0], Y = q.c[1] + q.ex[1] * V.spread - o[1], Z = q.c[2] + q.ex[2] * V.spread - o[2], al = X * d[0] + Y * d[1] + Z * d[2];
+      if (X * X + Y * Y + Z * Z - al * al / dd > q.r * q.r) continue;
       const den = dot(q.n, d); if (Math.abs(den) < 1e-9) continue;
       const sh = q.ex.map((v) => v * V.spread), t = dot(q.n, sub([q.c[0] + sh[0], q.c[1] + sh[1], q.c[2] + sh[2]], o)) / den; if (t <= 0 || t >= bt) continue;
       const P = [o[0] + d[0] * t, o[1] + d[1] * t, o[2] + d[2] * t], ax = q.n.map(Math.abs), drop = ax[0] > ax[1] ? (ax[0] > ax[2] ? 0 : 2) : (ax[1] > ax[2] ? 1 : 2);
@@ -4542,6 +4739,7 @@ const H3D = (() => {
   return {
     get cw() { return V.cw; }, get ch() { return V.ch; },
     has: (id) => !!MODELS[id],
+    test: { ids: Object.keys(MODELS), model, meshes, SIZE }, // for tools/tests/models.test.mjs
     // the last peel step of a model
     peelMax: (id) => (MODELS[id] ? model(id).maxPeel : 0),
     // After each render: find the canvas, and draw the model (id) the page state asks for.
@@ -4568,68 +4766,6 @@ const H3D = (() => {
   };
 })();
 /*end H3D*/
-/*HOME*/
-const picOf = (kind, id) => (typeof window !== 'undefined' && window.SK_BASE || '') + 'pics/' + kind + '/' + id + '.webp';
-const LESSON_TOPICS = [
-  ['Handling a ship', ['mooring', 'docking', 'propulsion', 'resist', 'turning', 'anchoring', 'lights', 'locks', 'pilot']],
-  ['Cargo and stability', ['cargo', 'stability', 'hydro', 'loadline', 'stowage', 'tankcargo', 'roro']],
-  ['Building and upkeep', ['shipbuild', 'hogsag', 'materials', 'corrosion']],
-  ['Work and safety at sea', ['jackup', 'anchorhandling', 'trawl', 'helideck', 'lifeboats']],
-  ['Sailing', ['sailing']]];
-const topicName = (n) => [t('Handling a ship'), t('Cargo and stability'), t('Building and upkeep'), t('Work and safety at sea'), t('Sailing')][n];
-const topicOf = (id) => LESSON_TOPICS.findIndex((x) => x[1].includes(id));
-const LESSON_ORDER = LESSON_TOPICS.flatMap((x) => x[1]);
-// Length overall in metres, from the size table or from the vessel details.
-function lengthOf(sh){
-  if (LEN[sh.id]) return LEN[sh.id][0];
-  for (const [k, v] of sh.facts || []) if (/^length/i.test(k)) { const m = /(\d+(?:\.\d+)?)/.exec(v.replace(/,/g, '')); if (m) return +m[1]; }
-  return null;
-}
-function shipCard(sh){
-  const m = lengthOf(sh), loc = LANG === 'en' ? 'en' : LANG + '-' + LANG.toUpperCase();
-  return { id: sh.id, m: m || 0, group: groupOf(sh), name: t(sh.label), href: '#' + sh.id, pic: picOf('ships', sh.id), info: m ? tf('about {m} m long', { m: Math.round(m).toLocaleString(loc) }) : t('Drawing and 3D model'), bar: m ? 'width:' + Math.max(3, m / 3.3).toFixed(1) + '%' : 'display:none' };
-}
-const lessonCard = (L) => ({ id: L.id, name: L.title, href: '#learn/' + L.id, pic: picOf('lessons', L.id), info: tf('{n} steps', { n: L.steps.length }) });
-function whyList(){
-  return [
-    [t('Why does a ship made of steel float?'), t('Because most of it is air. A ship sinks into the water until it has pushed aside its own weight in water. Then the push from below equals the weight, and it stops sinking.'), 'learn/cargo', t('Cargo and ballast')],
-    [t('Why do big ships have a bulb under the bow?'), t('The bulb makes a wave of its own, just ahead of the wave of the bow. The two partly cancel each other. The ship pushes up less water, and burns less fuel.'), 'bulk', t('Bulk carrier')],
-    [t('Why is the bottom of a ship often red?'), t('The paint under water keeps weed and barnacles away. For a long time that paint was made with red-brown copper compounds. Other colours exist now, but red has stayed common.'), 'learn/corrosion', t('Rust, paint and anodes')],
-    [t('How does a ship stop without brakes?'), t('It turns its propeller the other way, or turns the blades. Even then a big loaded ship can need a few kilometres to stop, so the crew must think far ahead.'), 'learn/propulsion', t('Propulsion and steering')],
-    [t('Is it the anchor or the chain that holds a ship?'), t('Both. A long part of the chain lies on the seabed, so it pulls the anchor flat along the bottom. That is how the anchor digs in. With too little chain, it breaks out.'), 'learn/anchoring', t('Anchoring')],
-    [t('Can a yacht sail against the wind?'), t('Not straight into it. But it can sail at about 45° to the wind, first on one side and then on the other. In a zigzag it gets there.'), 'learn/sailing/4', t('How a yacht sails')],
-    [t('What is the circle with a line on the side of a ship?'), t('It is the load line mark. It shows how deep the ship may lie in the water. Anyone on the quay can see whether too much has been loaded.'), 'learn/loadline', t('Load lines and draught marks')],
-    [t('Why does an empty ship carry water?'), t('An empty ship floats too high: its propeller comes near the surface, and the wind catches it. Sea water in the ballast tanks brings it down and keeps it steady.'), 'glossary/ballast', t('Ballast')]];
-}
-function homeBlock(me, s){
-  const by = (id) => SHIPS.find((x) => x.id === id), LS = lessonsData(), les = (id) => LS.find((x) => x.id === id), C = by('container'), part = (n) => t(C.list[n - 1]);
-  const L = (href, label) => ({ href: '#' + href, label });
-  return { kick: t('Free, in your browser, no account'), h1: t('See how ships work'), lede: tf('Open up {n} ships and boats, watch short animations, and take the wheel yourself.', { n: VESSELS }),
-    explore: t('Explore the ships'), surpriseLabel: t('Surprise me'), surprise: () => { let i; do i = Math.floor(Math.random() * SHIPS.length); while (SHIPS[i].group === 'struct' || i === s.ship); me.setState({ view: 'ship', ship: i, part: SHIPS[i].spots[0][0], face: 'side', hover: null, query: '' }); },
-    sceneLabel: t('A container ship, cut open to show the holds, off a coast with a lighthouse.'), p1: part(1), p8: part(8), p22: part(22),
-    startH: t('Where do you want to start?'), paths: [
-      { pic: picOf('ships', 'tallship'), h: t('Just curious'), p: t('Look around, guess and play.'), links: [L('ships', t('All ships in pictures')), L('sail', t('Sail a yacht in 3D')), L('quiz', t('Test yourself in the quiz'))] },
-      { pic: picOf('lessons', 'stowage'), h: t('At school'), p: t('Short lessons with questions, and a worksheet to print.'), links: [L('learn/stability', les('stability').title), L('learn/sailing', les('sailing').title), L('learn', t('All lessons'))] },
-      { pic: picOf('ships', 'engineroom'), h: t('Studying or working at sea'), p: t('Formulas, worked examples and the machinery itself.'), links: [L('study', t('Formula sheet')), L('study/exam', t('Exam mode')), L('engineroom/3d', t('An engine room in 3D'))] }],
-    whyH: t('Why is that?'), whyP: t('Guess first, then open the answer.'),
-    whys: whyList().map(([q, a, href, more], i) => { const on = s.why === i; return { q, a, href: '#' + href, more, open: on, on: on ? 'true' : 'false', sign: on ? '−' : '+', cls: on ? 'hm-why on' : 'hm-why', pick: () => me.setState({ why: on ? null : i }) }; }),
-    shipsH: t('Look inside a ship'), allShips: tf('All {n} ships', { n: VESSELS }), ships: ['cruise', 'submarine', 'icebreaker', 'carrier', 'tug', 'fireboat', 'jackup', 'lng'].map((id) => shipCard(by(id))),
-    lessonsH: t('Watch how it works'), allLessons: tf('All {n} lessons', { n: LS.length }), lessons: ['mooring', 'locks', 'pilot', 'shipbuild'].map((id) => lessonCard(les(id))) };
-}
-function fleetBlock(me, s, groups){
-  const g = s.fGroup || 'all', all = SHIPS.map(shipCard), items = all.filter((c) => g === 'all' || c.group === g), by = (a, b) => b.m - a.m;
-  const names = groups;
-  return { typeLabel: t('Type of ship'), types: [['all', t('All ships')]].concat(names).map(([id, label]) => ({ label, on: g === id ? 'true' : 'false', pick: () => me.setState({ fGroup: id }) })),
-    byLen: s.fLen ? 'true' : 'false', sortLabel: t('Longest first'), sort: () => me.setState({ fLen: !s.fLen }),
-    groups: s.fLen ? [{ name: t('Longest first'), n: items.filter((c) => c.m).length, items: items.filter((c) => c.m).sort(by) }]
-      : names.map(([id, name]) => ({ name, items: items.filter((c) => c.group === id) })).filter((x) => x.items.length).map((x) => ({ ...x, n: x.items.length })),
-    note: t('The drawings are all the same width. The orange bar shows the real length: a full bar is an aircraft carrier of 330 m.') };
-}
-function lessonsBlock(){
-  const LS = lessonsData();
-  return { groups: LESSON_TOPICS.map(([, ids], n) => ({ name: topicName(n), items: ids.map((id) => lessonCard(LS.find((x) => x.id === id))) })) };
-}
-/*end HOME*/
 class Component extends DCLogic {
   constructor(p){ super(p); this.state = { view: 'home', why: null, fGroup: 'all', fLen: false, gCat: '', ship: 0, part: 12, hover: null, numbers: true, query: '', face: 'side',
     quiz: null, qScope: 'all', qMode: 'mix', qEasy: false, gTerm: null, lang: startLang(), sideHidden: false, pickOpen: false, sizeOpen: true, listOpen: false, qNo: 0, score: 0, total: 0, streak: 0, best: 0, retry: [], zoom: 1, wordOpen: null, lesson: 'mooring', lstep: 0, lplay: true, lend: false, lnonce: 0, lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {}, lsl: { h: [8000, 8000, 8000, 8000, 8000, 8000, 8000], db: 0, fp: 0, ap: 0 }, hyd: { T: 10, KG: 10.5 }, rsl: { ship: 'bulk', v: { bulk: 14, box: 21, coaster: 11 }, foul: 0, nm: 5000 }, chk: {}, sTab: 'formulas', exam: null /*STUDY*/ };
