@@ -140,6 +140,18 @@ the cockpit.
 
 Done when: the 5,288 game checks pass, `SAIL.dry` still counts no water in the cockpit, and drawing time is within the budget.
 
+**Session 4 built (2026-12-23).** One helper, `skin`, cuts any curved surface into triangles with smooth normals; the hull, deckhouse, cushions, winches, mast and the motor boat all use it. The boats come in three versions: the one you sail, another one within 90 m, and one far away or in the harbour. The shader draws the planks, lets metal and glass mirror the sky, and shades the deck behind the sails, the deckhouse and the edge of the cockpit. Size, weight, sail area, sail position and the lid did not change.
+
+| | Result | Limit |
+|---|---|---|
+| Triangles, the yacht you sail | 13,719 | 15,000 |
+| Triangles, another yacht, near and far | 3,926 and 943 | 4,000 and 1,000 |
+| Triangles, motor boat, near and far | 3,665 and 655 | 4,000 and 1,000 |
+| Game drawing time against the old boats, side by side in one page | 9 to 15% more | 15% more |
+| Extra download, sessions 1 to 4 | 28.8 kB | 30 kB |
+
+`SAIL.dry`: no water in the cockpit in 72 views each in a calm, moderate and fresh sea. Not tried on a real phone. With 1.2 kB of download left, session 5 needs a new limit first.
+
 ### Session 5 (optional): more ships in 3D
 
 The new parts make further ships much cheaper to build. Suggested order:

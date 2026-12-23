@@ -382,77 +382,125 @@ const SAIL = ((t) => {
   // a thin rod, and a round post whose radius goes from r0 to r1
   const rod = (O, a, b, w, col) => { const d = norm(sub(b, a)), p = norm(cross(d, Math.abs(d[1]) > 0.9 ? [1, 0, 0] : [0, 1, 0])), q = cross(d, p), c = (o, i, j) => add(o, add(mul(p, i * w), mul(q, j * w))); [[1, 1, 1, -1], [1, -1, -1, -1], [-1, -1, -1, 1], [-1, 1, 1, 1]].forEach(([i, j, k, l]) => quad(O, c(a, i, j), c(b, i, j), c(b, k, l), c(a, k, l), col)); };
   const post = (O, x, z, y0, y1, r0, r1, col, n, cap) => { n = n || 10; for (let i = 0; i < n; i++) { const a = i / n * TAU, b = (i + 1) / n * TAU, ca = Math.cos(a), sa = Math.sin(a), cb = Math.cos(b), sb = Math.sin(b), A = [ca, 0, sa], E = [cb, 0, sb]; quad(O, [x + r0 * ca, y0, z + r0 * sa], [x + r0 * cb, y0, z + r0 * sb], [x + r1 * cb, y1, z + r1 * sb], [x + r1 * ca, y1, z + r1 * sa], col, [A, E, E, A]); if (cap && r1 > 0) tri(O, [x, y1, z], [x + r1 * ca, y1, z + r1 * sa], [x + r1 * cb, y1, z + r1 * sb], col, [[0, 1, 0], [0, 1, 0], [0, 1, 0]]); } };
-  function boatMesh(coarse) {
-    const T = [], IN = [];
-    const XS = []; for (let x = -7.5; x < 7.49; x += coarse ? 1.2 : 0.3) XS.push(+x.toFixed(3)); XS.push(7.5); for (const c of [CK.x0, CK.x1]) if (!XS.includes(c)) XS.push(c); XS.sort((a, b) => a - b);
-    const NVV = coarse ? 6 : 14, at = (x, v, sd) => { const a = v * Math.PI / 2, b = halfB(x), y0 = botY(x), y1 = deckY(x); return [x, y0 + (y1 - y0) * (1 - Math.pow(Math.sin(a), 1.1)), sd * b * Math.pow(Math.max(0, Math.cos(a)), 0.75)]; };
-    const nAt = (x, v, sd) => { const e = 0.02, X0 = Math.max(-7.5, x - e), X1 = Math.min(7.5, x + e), v0 = Math.max(0, v - 0.02), v1 = Math.min(1, v + 0.02); const n = norm(cross(sub(at(X1, v, sd), at(X0, v, sd)), sub(at(x, v1, sd), at(x, v0, sd)))); return n[2] * sd < -0.001 || (Math.abs(n[2]) <= 0.001 && n[1] > 0) ? mul(n, -1) : n; };
-    const NAVY = rgb('#1C3A4F'), DECK = rgb('#E9E4D6'), TEAK = rgb('#B98F5C'), WHITE = rgb('#F4F2EC'), GLASS = rgb('#22384A'), METAL = rgb('#A9B4BA'), LEAD = rgb('#4A5A66');
-    for (const sd of [-1, 1]) for (let i = 0; i + 1 < XS.length; i++) for (let j = 0; j < NVV; j++) {
-      const a = XS[i], b = XS[i + 1], v = j / NVV, w = (j + 1) / NVV;
-      quad(T, at(a, v, sd), at(b, v, sd), at(b, w, sd), at(a, w, sd), NAVY, [nAt(a, v, sd), nAt(b, v, sd), nAt(b, w, sd), nAt(a, w, sd)], 1);
-    }
-    for (let j = 0; j < NVV; j++) { const v = j / NVV, w = (j + 1) / NVV, n = [-1, 0, 0]; quad(T, at(-7.5, v, -1), at(-7.5, v, 1), at(-7.5, w, 1), at(-7.5, w, -1), NAVY, [n, n, n, n], 1); }
-    // the deck, with the cockpit left open
-    const D = (x, z) => [x, deckY(x), z];
+  // A curved surface S(u, v) cut into nu by nv pieces, with the smooth normals of the surface itself; off lifts it along them.
+  // Which way a normal points does not matter: the shader turns it to the eye.
+  function skin(O, S, u0, u1, v0, v1, nu, nv, col, k, off) {
+    const P = [], eu = (u1 - u0) * 0.004, ev = (v1 - v0) * 0.004, um = (u0 + u1) / 2, vm = (v0 + v1) / 2;
+    const nrm = (u, v) => { for (const q of [0, 0.03, 0.12]) { const x = u + (um - u) * q, y = v + (vm - v) * q, n = cross(sub(S(x + eu, y), S(x - eu, y)), sub(S(x, y + ev), S(x, y - ev))), l = Math.hypot(n[0], n[1], n[2]); if (l > 1e-11) return mul(n, 1 / l); } return [0, 1, 0]; };
+    for (let i = 0; i <= nu; i++) { P.push([]); for (let j = 0; j <= nv; j++) { const u = u0 + (u1 - u0) * i / nu, v = v0 + (v1 - v0) * j / nv, n = nrm(u, v), p = S(u, v); P[i].push([off ? add(p, mul(n, off)) : p, n]); } }
+    const three = (A, C, D) => { const n = cross(sub(C[0], A[0]), sub(D[0], A[0])); if (n[0] * n[0] + n[1] * n[1] + n[2] * n[2] > 1e-18) for (const [p, m] of [A, C, D]) O.push(p[0], p[1], p[2], m[0], m[1], m[2], col[0], col[1], col[2], k || 0); };
+    for (let i = 0; i < nu; i++) for (let j = 0; j < nv; j++) { three(P[i][j], P[i + 1][j], P[i + 1][j + 1]); three(P[i][j], P[i + 1][j + 1], P[i][j + 1]); }
+  }
+  const pw = (x, e) => Math.sign(x) * Math.pow(Math.abs(x), e), PI = Math.PI;
+  // a round or oval bar from a to b; a turned shape from a list of [height, radius]; a cushion: a box with round edges (e small) or a ball (e = 1)
+  const tube = (O, a, b, r0, r1, col, n, k, flat) => { const d = norm(sub(b, a)), p = norm(cross(d, Math.abs(d[1]) > 0.9 ? [0, 0, 1] : [0, 1, 0])), q = cross(d, p); skin(O, (u, v) => { const r = r0 + (r1 - r0) * u; return add(add(a, mul(sub(b, a), u)), add(mul(p, r * Math.cos(v)), mul(q, r * (flat || 1) * Math.sin(v)))); }, 0, 1, 0, TAU, 1, n, col, k); };
+  const lathe = (O, x, y, z, L, col, n, k) => { for (let i = 0; i + 1 < L.length; i++) skin(O, (u, v) => { const r = L[i][1] + (L[i + 1][1] - L[i][1]) * u; return [x + r * Math.cos(v), y + L[i][0] + (L[i + 1][0] - L[i][0]) * u, z + r * Math.sin(v)]; }, 0, 1, 0, TAU, 1, n, col, k); };
+  const pill = (O, c, h, e, nu, nv, col, k) => skin(O, (u, v) => { const r = pw(Math.cos(u), e); return [c[0] + h[0] * r * pw(Math.cos(v), e), c[1] + h[1] * pw(Math.sin(u), e), c[2] + h[2] * r * pw(Math.sin(v), e)]; }, -PI / 2, PI / 2, PI / 4, PI / 4 + TAU, nu, nv, col, k);
+  // a deckhouse: round edges, a roof with camber; w and h give its half width and height along the boat, y its foot; v runs from side to side
+  const hump = (w, h, y, e) => (x, v) => { const s = pw(Math.sin(v), e), c = Math.pow(Math.max(0, Math.cos(v)), e); return [x, y(x) + h(x) * c * (1 + 0.12 * (1 - s * s)), w(x) * s]; };
+  // the angle on such a house at which the wall has reached the part f of its height
+  const upTo = (f, e) => Math.acos(Math.pow(f, 1 / e));
+  const TEAKY = -2, SHINY = -3; // kinds for the shader: planks along the boat, and metal or glass that mirrors the sky
+  const HOUSE = hump((x) => 1.16 * Math.pow(1 - 0.98 * clamp((x - 0.7) / 2.12, 0, 1) ** 2.4, 0.5), (x) => 0.62 * Math.pow(1 - clamp((x - 1.2) / 1.62, 0, 1) ** 2, 0.7), (x) => deckY(x) - 0.03, 0.34);
+  // The yacht. lod 0: the one you sail; 1: another one near by; 2: far away, or lying in the harbour.
+  function boatMesh(lod) {
+    lod = lod || 0; const T = [], IN = [], by = (a, b, c) => [a, b, c][lod], near = lod < 1, some = lod < 2;
+    const NAVY = rgb('#1C3A4F'), DECK = rgb('#EFEBDF'), TEAK = rgb('#B98F5C'), LTEAK = rgb('#CBAA78'), WHITE = rgb('#F4F2EC'), GLASS = rgb('#1D3040'), METAL = rgb('#A9B4BA'), LEAD = rgb('#4A5A66'), BLUE = rgb('#3E5C6E'), SEAT = rgb('#D8DCD8'), BLACK = rgb('#2A343C');
+    const XS = []; for (let x = -7.5; x < 7.49; x += by(0.3, 0.75, 1.5)) XS.push(+x.toFixed(3)); XS.push(7.5); for (const c of [CK.x0, CK.x1]) if (!XS.includes(c)) XS.push(c); XS.sort((a, b) => a - b);
+    // The hull: full topsides that lean in a little towards the deck. At the stern the upper part stands further forward, which leaves a platform to step on.
+    const PLAT = 0.66, cut = (y) => 0.3 * clamp((y - PLAT) / 0.04, 0, 1), aft = (x, y) => x + clamp((-6.4 - x) / 1.1, 0, 1) * (0.08 + cut(y)), NVV = by(14, 5, 4);
+    const hull = (sd) => (x, v) => { x = clamp(x, -7.5, 7.5); const a = clamp(v, 0, 1) * PI / 2, y0 = botY(x), y = y0 + (deckY(x) - y0) * (1 - Math.pow(Math.sin(a), 1.1)); return [aft(x, y), y, sd * halfB(x) * Math.pow(Math.max(0, Math.cos(a)), 0.7) * (1 + 0.015 * Math.sin(Math.min(PI, a * 4.5)))]; };
+    for (const sd of [-1, 1]) { const H = hull(sd); skin(T, (i, v) => { const q = clamp(Math.floor(i), 0, XS.length - 2); return H(XS[q] + (XS[q + 1] - XS[q]) * (i - q), v); }, 0, XS.length - 1, 0, 1, XS.length - 1, NVV, NAVY, 1);
+      if (some) for (let i = 1; i + 1 < XS.length; i++) skin(T, (x, v) => { const y = deckY(x) - 0.13 - 0.035 * v; let lo = 0, hi = 0.6; for (let n = 0; n < 12; n++) { const m = (lo + hi) / 2; if (H(x, m)[1] > y) lo = m; else hi = m; } const p = H(x, lo); return [p[0], p[1], p[2] + sd * 0.012]; }, XS[i], Math.min(XS[i + 1], 7.2), 0, 1, 1, 1, rgb('#E2C98F')); }
+    const rim = (v) => { const p = hull(1)(-7.5, v); return [p[1], p[2]]; };
+    skin(T, (v, q) => { const [y, z] = rim(v); return [-7.5 + cut(y) + 0.08 * q * q, y, z * q]; }, 0, 1, -1, 1, by(24, 8, 6), by(8, 3, 2), NAVY, 1);
+    if (some) { const z = 1.45, y = PLAT + 0.012; quad(T, [-7.47, y, -z], [-7.2, y, -z], [-7.2, y, z], [-7.47, y, z], TEAK, null, TEAKY); }
+    // the deck, planked inside a painted edge, with the cockpit left open
+    const D = (x, z) => [aft(x, deckY(x)), deckY(x), z]; skin(T, (u, q) => [-7.12 - 0.08 * u * (1 - q * q), deckY(-7.5), q * halfB(-7.5)], 0, 1, -1, 1, 1, by(8, 3, 2), DECK);
     for (let i = 0; i + 1 < XS.length; i++) {
-      const a = XS[i], b = XS[i + 1], A = halfB(a), E = halfB(b), open = a >= CK.x0 && b <= CK.x1;
-      if (open) for (const s of [-1, 1]) quad(T, D(a, s * CK.z), D(b, s * CK.z), D(b, s * E), D(a, s * A), DECK, null);
-      else quad(T, D(a, -A), D(b, -E), D(b, E), D(a, A), DECK, null);
+      const a = XS[i], b = XS[i + 1], A = halfB(a), E = halfB(b), open = a >= CK.x0 && b <= CK.x1, m = some ? 0.14 : 0, A1 = Math.max(0, A - m), E1 = Math.max(0, E - m);
+      if (m) for (const s of [-1, 1]) quad(T, D(a, s * A1), D(b, s * E1), D(b, s * E), D(a, s * A), DECK, null);
+      if (open) for (const s of [-1, 1]) quad(T, D(a, s * CK.z), D(b, s * CK.z), D(b, s * E1), D(a, s * A1), LTEAK, null, TEAKY);
+      else if (A1 + E1 > 0.01) { if (E1 < 0.001) tri(T, D(a, -A1), D(b, 0), D(a, A1), LTEAK, null, TEAKY); else quad(T, D(a, -A1), D(b, -E1), D(b, E1), D(a, A1), LTEAK, null, TEAKY); }
     }
-    // the cockpit: coaming, inner walls, floor and two benches. They go in their own list, so a test can count their pixels.
-    const top = deckY(CK.x1) + CK.top, w = 0.1, { x0, x1, z, floor } = CK;
-    for (const s of [-1, 1]) { const o = s * (z + w), i = s * z; box(T, x0 - w, x1 + w, deckY(x0) - 0.05, top, Math.min(i, o), Math.max(i, o), WHITE); }
-    box(T, x0 - w, x0, deckY(x0) - 0.05, top, -z, z, WHITE); box(T, x1, x1 + w, deckY(x0) - 0.05, top, -z, z, WHITE);
+    // the cockpit: a round coaming, inner walls, floor and two benches. The inside goes in its own list, so a test can count its pixels.
+    const top = deckY(CK.x1) + CK.top, { x0, x1, z, floor } = CK, CP = [[0, top], [0.04, top + 0.02], [0.1, top + 0.012], [0.16, top - 0.06], [0.2, top - 0.2], [0.24, deckY(x0) - 0.05]], CC = [[x1, z, 0], [x0, z, 1], [x0, -z, 2], [x1, -z, 3]], nc = by(4, 3, 1);
+    const RIM = []; for (const [cx, cz, q] of CC) for (let i = 0; i <= nc; i++) RIM.push([cx, cz, (q + i / nc) * PI / 2]); RIM.push(RIM[0]);
+    const ring = (i, j) => { const [cx, cz, a] = RIM[i], [o, y] = CP[j]; return [cx + o * Math.cos(a), y, cz + o * Math.sin(a)]; }, slope = (i, j) => { const a = RIM[i][2], p = CP[Math.max(0, j - 1)], q = CP[Math.min(5, j + 1)], l = Math.hypot(q[0] - p[0], q[1] - p[1]); return [(p[1] - q[1]) / l * Math.cos(a), (q[0] - p[0]) / l, (p[1] - q[1]) / l * Math.sin(a)]; };
+    for (let i = 0; i + 1 < RIM.length; i++) for (let j = 0; j < 5; j++) quad(T, ring(i, j), ring(i + 1, j), ring(i + 1, j + 1), ring(i, j + 1), WHITE, [slope(i, j), slope(i + 1, j), slope(i + 1, j + 1), slope(i, j + 1)]);
     for (const s of [-1, 1]) quad(IN, [x0, floor, s * z], [x1, floor, s * z], [x1, top, s * z], [x0, top, s * z], WHITE, null);
-    quad(IN, [x0, floor, -z], [x0, floor, z], [x0, top, z], [x0, top, -z], WHITE, null); quad(IN, [x1, floor, -z], [x1, floor, z], [x1, top, z], [x1, top, -z], WHITE, null);
-    quad(IN, [x0, floor, -z], [x1, floor, -z], [x1, floor, z], [x0, floor, z], TEAK, [0, 1, 2, 3].map(() => [0, 1, 0]));
-    for (const s of [-1, 1]) box(IN, x0 + 1.5, x1, floor, floor + 0.45, Math.min(s * z, s * 0.62), Math.max(s * z, s * 0.62), TEAK);
-    // the deckhouse, the mast with its stays, the keel with its bulb, and the post of the wheel
-    box(T, -2.2, 1.9, 1.1, 1.75, -1.15, 1.15, WHITE); for (const s of [-1, 1]) box(T, -1.8, 1.4, 1.35, 1.6, s * 1.16 - 0.01, s * 1.16 + 0.01, GLASS);
-    box(T, 1.05, 1.25, 1.2, 20, -0.08, 0.08, METAL); box(T, 0.95, 1.25, 11.4, 11.48, -1.1, 1.1, METAL);
-    rod(T, RIG.tack, RIG.head, 0.016, LEAD); rod(T, [-7.3, deckY(-7.3), 0], [1.1, 19.9, 0], 0.012, LEAD); for (const s of [-1, 1]) { rod(T, [0.9, deckY(1), s * 2.0], [1.1, 11.44, s * 1.1], 0.012, LEAD); rod(T, [1.1, 11.44, s * 1.1], [1.15, 19.2, s * 0.05], 0.012, LEAD); }
-    box(T, WHEEL.x + 0.06, WHEEL.x + 0.34, CK.floor, WHEEL.y + 0.1, -0.13, 0.13, WHITE);
-    const plain = [...T, ...IN]; box(plain, -4.6, 1.0, 2.95, 3.35, -0.14, 0.14, rgb('#3E5C6E')); // her sail is stowed on the boom under a cover
-    // the keel: a wing under water, thick in front and thin behind, with the ballast in a bulb at its foot
-    const wing = (O, x0, x1, y0, X0, X1, y1, t, col) => { const c = [[0, 0], [0.12, 0.8], [0.35, 1], [0.7, 0.55], [1, 0.04]], P = (i, sd, up) => { const a = up ? x1 : X1, b = up ? x0 : X0, q = c[i]; return [a + (b - a) * q[0], up ? y1 : y0, sd * t * q[1] * (up ? 1.15 : 1)]; }; for (const sd of [-1, 1]) for (let i = 0; i < 4; i++) quad(O, P(i, sd, 0), P(i + 1, sd, 0), P(i + 1, sd, 1), P(i, sd, 1), col); };
-    wing(T, -0.9, 1.35, -2.1, -0.75, 1.0, -0.55, 0.14, LEAD);
-    { const C = [[1.75, 0.02], [1.5, 0.15], [1.0, 0.24], [0, 0.26], [-0.9, 0.19], [-1.7, 0.03]], at = (i, a) => [C[i][0], -2.04 + C[i][1] * Math.cos(a), C[i][1] * Math.sin(a)]; for (let i = 0; i < 5; i++) for (let j = 0; j < 10; j++) { const a = j / 10 * TAU, b = (j + 1) / 10 * TAU, n = (q) => [0, Math.cos(q), Math.sin(q)]; quad(T, at(i, a), at(i + 1, a), at(i + 1, b), at(i, b), LEAD, [n(a), n(a), n(b), n(b)]); } }
-    // the strut that carries the propeller shaft
-    box(T, -4.15, -3.95, -0.98, -0.35, -0.04, 0.04, LEAD); rod(T, [-4.5, -0.95, 0], [-2.6, -0.62, 0], 0.03, METAL);
-    // on deck: hatches, winches, handrails, anchor, guard rails round the edge, the pulpit, and the raised rim of the deck
-    const onDeck = (x, z, y) => [x, deckY(x) + y, z], DK = (x) => halfB(x) - 0.1;
-    box(T, 3.1, 3.8, deckY(3.4), deckY(3.4) + 0.12, -0.35, 0.35, GLASS); box(T, 0.1, 0.8, 1.75, 1.84, -0.35, 0.35, GLASS); box(T, -2.15, -1.5, 1.75, 1.82, -0.42, 0.42, TEAK);
-    for (const sd of [-1, 1]) {
-      post(T, -2.9, sd * 1.5, deckY(-3), deckY(-3) + 0.3, 0.12, 0.09, METAL, 8, 1); post(T, -4.7, sd * 1.5, deckY(-4.7), deckY(-4.7) + 0.24, 0.1, 0.08, METAL, 8, 1); rod(T, [-1.7, 1.87, sd * 0.85], [1.4, 1.87, sd * 0.85], 0.02, TEAK);
-      const P = [-7.0, -5.2, -3.4, -1.6, 0.2, 2, 3.8, 5.4, 6.6]; for (let i = 0; i < P.length; i++) { const a = P[i], z = sd * DK(a); rod(T, onDeck(a, z, 0), onDeck(a, z, 0.62), 0.014, METAL); if (i) { const b = P[i - 1]; for (const h of [0.32, 0.61]) rod(T, onDeck(b, sd * DK(b), h), onDeck(a, z, h), 0.007, METAL); } }
-      rod(T, onDeck(6.6, sd * DK(6.6), 0.62), onDeck(7.4, sd * 0.06, 0.72), 0.016, METAL); rod(T, onDeck(7.2, sd * 0.1, 0), onDeck(7.4, sd * 0.06, 0.72), 0.014, METAL);
-      for (let i = 0; i + 1 < XS.length; i++) { const a = XS[i], b = XS[i + 1]; if (b < 7.2) quad(T, onDeck(a, sd * (halfB(a) - 0.02), 0), onDeck(b, sd * (halfB(b) - 0.02), 0), onDeck(b, sd * (halfB(b) - 0.04), 0.07), onDeck(a, sd * (halfB(a) - 0.04), 0.07), TEAK); }
+    for (const x of [x0, x1]) quad(IN, [x, floor, -z], [x, floor, z], [x, top, z], [x, top, -z], WHITE, null);
+    quad(IN, [x0, floor, -z], [x1, floor, -z], [x1, floor, z], [x0, floor, z], TEAK, null, TEAKY);
+    for (const s of [-1, 1]) { const p = s * z, q = s * 0.6, y = floor + 0.42, X = x0 + 1.5; quad(IN, [X, floor, q], [x1, floor, q], [x1, y, q], [X, y, q], WHITE, null); quad(IN, [X, floor, p], [X, floor, q], [X, y, q], [X, y, p], WHITE, null); quad(IN, [X, y, p], [x1, y, p], [x1, y, q], [X, y, q], TEAK, null, TEAKY);
+      if (some) for (const c of [0, 1]) { pill(IN, [X + 0.6 + c * 1.14, y + 0.05, s * 0.86], [0.55, 0.06, 0.24], 0.3, by(6, 3), by(20, 8), SEAT); if (near) pill(IN, [X + 0.6 + c * 1.14, y + 0.3, s * 1.09], [0.53, 0.17, 0.05], 0.3, 6, 20, SEAT); } }
+    // the deckhouse with framed windows, the way below, a hatch, handrails
+    const e = 0.34, NA = by(24, 12, 8), roof = (x, z) => { const w = HOUSE(x, PI / 2)[2]; return HOUSE(x, Math.asin(Math.pow(Math.min(1, Math.abs(z) / w), 1 / e)))[1]; };
+    skin(T, HOUSE, -2.2, 1.2, -PI / 2, PI / 2, by(4, 2, 1), NA, WHITE); skin(T, (q, v) => HOUSE(1.2 + 1.62 * Math.sin(q), v), 0, PI / 2, -PI / 2, PI / 2, by(10, 6, 3), NA, WHITE);
+    skin(T, (q, v) => { const p = HOUSE(-2.2, v), c = deckY(-2.2); return [-2.2, c + (p[1] - c) * q, p[2] * q]; }, 0, 1, -PI / 2, PI / 2, 1, NA, WHITE);
+    const pane = (x0, x1, f0, f1) => { for (const s of [-1, 1]) { const a = upTo(f0, e), b = upTo(f1, e), g = 0.035; if (some) skin(T, HOUSE, x0 - g, x1 + g, s * (a + 0.03), s * (b - 0.06), 3, 3, METAL, SHINY, s * 0.008); skin(T, HOUSE, x0, x1, s * a, s * b, by(4, 3, 1), by(4, 3, 2), GLASS, SHINY, s * 0.018); } };
+    if (some) { pane(-1.85, -0.8, 0.42, 0.8); pane(-0.6, 0.45, 0.42, 0.8); pane(0.65, 1.5, 0.42, 0.8); } else pane(-1.8, 1.4, 0.42, 0.8);
+    if (some) {
+      box(T, -2.24, -2.2, deckY(-2.2) + 0.1, roof(-2.2, 0.3) - 0.05, -0.33, 0.33, TEAK); pill(T, [-1.75, roof(-1.75, 0) + 0.02, 0], [0.5, 0.045, 0.4], 0.25, by(4, 3), by(20, 8), WHITE);
+      for (const [x, w] of [[-0.3, 0.3], [2.05, 0.24]]) { const y = roof(x, 0), t = (roof(x + 0.1, 0) - roof(x - 0.1, 0)) / 0.2, tilt = (O) => { for (let i = 0; i < O.length; i += NF) O[i + 1] += (O[i] - x) * t; T.push(...O); }, A = []; pill(A, [x, y + 0.01, 0], [w + 0.04, 0.04, w + 0.04], 0.25, by(4, 3), by(20, 8), METAL, SHINY); pill(A, [x, y + 0.025, 0], [w, 0.045, w], 0.25, by(4, 3), by(20, 8), GLASS, SHINY); tilt(A); }
+      { const x = 3.9, y = deckY(x); pill(T, [x, y + 0.03, 0], [0.36, 0.05, 0.36], 0.25, by(4, 3), by(20, 8), METAL, SHINY); pill(T, [x, y + 0.05, 0], [0.31, 0.055, 0.31], 0.25, by(4, 3), by(20, 8), GLASS, SHINY); }
+      if (near) for (const s of [-1, 1]) for (let i = 0; i < 4; i++) { const p = (k) => { const x = -1.6 + k * 0.62; return [x, roof(x, 0.72) + 0.09, s * 0.72]; }; tube(T, p(i), p(i + 1), 0.018, 0.018, TEAK, 6); tube(T, p(i), add(p(i), [0, -0.1, 0]), 0.015, 0.02, TEAK, 5); }
     }
-    rod(T, onDeck(-7.2, -DK(-7), 0.6), onDeck(-7.2, DK(-7), 0.6), 0.016, METAL);
+    // the rig: an oval mast, two pairs of swept spreaders, shrouds and stays
+    const oval = (y0, y1, a, b) => skin(T, (u, v) => { const k = a + (b - a) * u; return [1.15 + 0.125 * k * Math.cos(v), y0 + (y1 - y0) * u, 0.08 * k * Math.sin(v)]; }, 0, 1, 0, TAU, 1, by(16, 8, 4), METAL, SHINY);
+    oval(1.2, 17, 1, 1); oval(17, 20, 1, 0.65); if (some) box(T, 1.03, 1.27, 19.98, 20, -0.05, 0.05, METAL);
+    const wire = (a, b, r) => rod(T, a, b, r || 0.011, LEAD), tip = [[8.4, 1.0], [13.9, 0.8]], TOP = [1.12, 19.4, 0];
+    wire(RIG.tack, RIG.head, 0.016); wire([-6.95, deckY(-7), 0], [1.05, 19.9, 0]);
+    for (const s of [-1, 1]) { let p = [0.8, deckY(0.8), s * 1.98]; for (const [y, w] of tip) { const q = [0.82, y + 0.06, s * w]; tube(T, [1.15, y, s * 0.05], q, 0.075, 0.045, METAL, by(8, 6, 4), SHINY, 0.3); wire(p, q); p = q; } wire(p, TOP); if (some) { wire([0.55, deckY(0.6), s * 1.95], [1.1, 8.3, s * 0.06]); wire([0.82, 8.46, s * 1], [1.1, 13.8, s * 0.05]); } }
+    if (near) { rod(T, [1.2, 20, 0], [1.2, 20.35, 0], 0.008, BLACK); box(T, 1.05, 1.4, 20.34, 20.37, -0.01, 0.01, BLACK); tube(T, [1.28, 1.95, 0], [1.28, 2.1, 0], 0.05, 0.05, BLACK, 8); pill(T, [1.45, 9.6, 0], [0.24, 0.12, 0.24], 0.7, 8, 14, WHITE); }
+    // the pedestal of the wheel, with the compass on top and a rail to hold on to
+    { const x = WHEEL.x + 0.2, h = WHEEL.y - floor; lathe(T, x, floor, 0, [[0, 0.17], [0.05, 0.12], [h - 0.1, 0.085], [h + 0.03, 0.12], [h + 0.09, 0.12], [h + 0.1, 0]], WHITE, by(16, 8, 5)); if (some) pill(T, [x, WHEEL.y + 0.1, 0], [0.09, 0.085, 0.09], 1, by(8, 5), by(14, 8), BLACK, SHINY); if (near) { const R = [[0, floor, 0.2], [0, WHEEL.y - 0.05, 0.2], [0, WHEEL.y + 0.2, 0.13], [0, WHEEL.y + 0.24, 0]]; for (const s of [-1, 1]) for (let i = 0; i < 3; i++) tube(T, [x + 0.17, R[i][1], s * R[i][2]], [x + 0.17, R[i + 1][1], s * R[i + 1][2]], 0.015, 0.015, METAL, 6, SHINY); } }
+    // the keel: a wing under water, thick in front and thin behind, with the ballast in a bulb at its foot; and the strut of the propeller shaft
+    const foil = (v) => { const c = (1 - Math.cos(v)) / 2; return [c, Math.sign(Math.sin(v)) * 2.6 * (0.2969 * Math.sqrt(c) - 0.126 * c - 0.3516 * c * c + 0.2843 * c ** 3 - 0.1015 * c ** 4)]; };
+    skin(T, (u, v) => { const [c, t] = foil(v), a = 1.0 + 0.35 * u, b = -0.75 - 0.15 * u; return [a + (b - a) * c, -2.1 + 1.5 * u, 0.17 * (1 + 0.15 * u) * t]; }, 0, 1, 0.001, TAU - 0.001, 1, by(20, 10, 6), LEAD);
+    skin(T, (u, v) => { const c = (1 - Math.cos(u)) / 2, r = 0.26 * Math.pow(Math.sin(u), 0.8) * (1.12 - 0.35 * c); return [1.75 - 3.45 * c, -2.04 + r * Math.cos(v), r * Math.sin(v)]; }, 0, PI, 0, TAU, by(14, 6, 4), by(14, 6, 5), LEAD);
+    if (some) { box(T, -4.15, -3.95, -0.98, -0.35, -0.03, 0.03, LEAD); tube(T, [-4.5, -0.95, 0], [-2.6, -0.62, 0], 0.03, 0.03, METAL, 8, SHINY); }
+    // on deck: winches, cleats, guard rails round the edge, pulpit and pushpit, the tracks of the genoa, the bow roller and the raised rim of the deck
+    const onDeck = (x, z, y) => [x, deckY(x) + y, z], DK = (x) => halfB(x) - 0.1, bar = (a, b, r) => some ? tube(T, a, b, r, r, METAL, by(6, 4), SHINY) : rod(T, a, b, r, METAL);
+    for (const sd of [-1, 1]) {
+      if (some) {
+        for (const [x, k] of [[-2.9, 1.15], [-4.7, 0.95]]) lathe(T, x, deckY(x) - 0.01, sd * 1.6, [[0, 0.13], [0.05, 0.12], [0.07, 0.085], [0.17, 0.075], [0.22, 0.1], [0.25, 0.095], [0.26, 0]].map(([h, r]) => [h * k, r * k]), METAL, by(14, 6), SHINY);
+        if (near) for (const x of [-6.6, 1.5, 6.2]) { const p = onDeck(x, sd * (DK(x) - 0.1), 0.07); tube(T, add(p, [-0.13, 0, 0]), add(p, [0.13, 0, 0]), 0.018, 0.018, METAL, by(6, 4), SHINY); box(T, x - 0.05, x + 0.05, p[1] - 0.08, p[1], p[2] - 0.02, p[2] + 0.02, METAL); }
+        box(T, -1.9, 0.3, deckY(-0.8) - 0.03, deckY(-0.8) + 0.045, sd * 1.68 - 0.02, sd * 1.68 + 0.02, BLACK); box(T, 6.85, 7.44, deckY(7.1) - 0.05, deckY(7.1) + 0.1, 0.14 + sd * 0.08 - 0.008, 0.14 + sd * 0.08 + 0.008, METAL);
+      }
+      const P = by([-6.9, -5.2, -3.4, -1.6, 0.2, 2, 3.8, 5.4, 6.6], [-6.9, -5.2, -3.4, -1.6, 0.2, 2, 3.8, 5.4, 6.6], [-6.9, -2, 2.4, 6.6]); for (let i = 0; i < P.length; i++) { const a = P[i], z = sd * DK(a); bar(onDeck(a, z, 0), onDeck(a, z, 0.62), 0.014); if (near) lathe(T, a, deckY(a), z, [[0, 0.04], [0.025, 0.035], [0.08, 0.018]], METAL, 8, SHINY); if (i) { const b = P[i - 1], n = near ? 3 : 1; for (const h of some ? [0.32, 0.61] : [0.61]) for (let j = 0; j < n; j++) { const c = b + (a - b) * j / n, d = b + (a - b) * (j + 1) / n; rod(T, onDeck(c, sd * DK(c), h), onDeck(d, sd * DK(d), h), 0.006, METAL); } } }
+      if (some) { bar(onDeck(6.6, sd * DK(6.6), 0.62), onDeck(7.38, sd * 0.1, 0.7), 0.016); bar(onDeck(7.38, sd * 0.1, 0.7), onDeck(7.38, 0, 0.7), 0.016); bar(onDeck(7.15, sd * 0.12, 0), onDeck(7.38, sd * 0.1, 0.7), 0.014); for (const h of [0.32, 0.62]) bar(onDeck(-6.9, sd * DK(-6.9), h), onDeck(-7.0, sd * 0.5, h), 0.015); bar(onDeck(-7.0, sd * 0.5, 0), onDeck(-7.0, sd * 0.5, 0.62), 0.015); }
+      if (some) for (let i = 0; i + 1 < XS.length; i++) { const a = XS[i], b = XS[i + 1], r = (x, o, y) => [aft(x, deckY(x)), deckY(x) + y, sd * (halfB(x) - o)]; if (b < 7.3) for (const [o, y, p, q] of [[0.005, 0, 0.012, 0.06], [0.012, 0.06, 0.05, 0.06], [0.05, 0.06, 0.055, 0]]) quad(T, r(a, o, y), r(b, o, y), r(b, p, q), r(a, p, q), TEAK); }
+    }
     // The lid: a sheet over the cockpit that is never seen. It is drawn into the depth buffer only, after the boat and before
     // the sea, so water that lies lower than the coaming cannot show inside the boat, however she heels or pitches.
     const lid = [[x0, top, -z], [x1, top, -z], [x1, top, z], [x0, top, -z], [x1, top, z], [x0, top, z]].flatMap((p) => [...p, 0, 1, 0, 1, 1, 1, 0]);
+    const plain = [...T, ...IN]; skin(plain, (u, v) => [1 - 5.6 * u, 3.12 + (0.2 - 0.06 * u) * Math.sin(v), 0.13 * Math.cos(v)], 0, 1, 0, TAU, 1, 6, BLUE); // her sail is stowed on the boom under a cover
     return { out: T, inside: IN, lid, plain };
   }
-  // ---------------- the parts that move: sails, boom, wheel and rudder, worked out anew for every frame (about 1100 triangles)
+  // ---------------- the parts that move: sails, boom, wheel and rudder, worked out anew for every frame (about 1500 triangles)
   const RIG = { x: 1.0, y: 3.12, boom: 5.6, luff: 15.8, tack: [7.2, 1.72, 0], head: [1.35, 18.8, 0], foot: 7.3 }, WHEEL = { x: -5.15, y: 1.22, r: 0.56 };
   const reefed = (V) => areas({ up: 1, reef: V.reef });
   // A point of a sail: s from the front edge (0) to the back (1), v from the foot (0) to the head (1). The cloth follows its
   // boom or sheet, opens a little towards the top, curves to leeward when it is full and shakes when it flaps.
-  function sailPoint(V, jib, s, v) {
-    const k = jib ? reefed(V)[1] / B.genoa * V.up : Math.sqrt(reefed(V)[0] / B.main), b = jib ? V.bJ : V.bM, fl = jib ? V.flapJ : V.flapM, side = clamp((jib ? V.jib : V.boom) / 0.1, -1, 1);
+  function sailPoint(V, jib, s, v, A) {
+    A = A || reefed(V); const k = jib ? A[1] / B.genoa * V.up : Math.sqrt(A[0] / B.main), b = jib ? V.bJ : V.bM, fl = jib ? V.flapJ : V.flapM, side = clamp((jib ? V.jib : V.boom) / 0.1, -1, 1);
     const a = (jib ? V.jib : V.boom) + side * (jib ? 0.2 : 0.16) * v * Math.abs(b), c = jib ? RIG.foot * k * Math.pow(1 - v, 1.05) + 0.06 : RIG.boom * 0.97 * k * Math.pow(1 - v, 0.82) + 0.1, sa = Math.sin(a), ca = Math.cos(a);
     const out = c * (0.12 * b * 4 * s * (1 - s) * (1.3 - 0.6 * s) * (jib ? 1 : Math.min(1, 0.3 + v * 4)) + (STILL ? 0.02 : 0.055) * fl * s * Math.sin(9 * s + 5 * v - (STILL ? 0 : 15) * V.t) * (jib ? 1 : Math.min(1, 0.2 + v * 4)));
     const o = jib ? [RIG.tack[0] + (RIG.head[0] - RIG.tack[0]) * v, RIG.tack[1] + (RIG.head[1] - RIG.tack[1]) * v + 0.1 * s * (1 - v)] : [RIG.x, RIG.y + 0.06 + RIG.luff * k * Math.max(V.up, 0.015) * v];
     return [o[0] - c * s * ca - sa * out, o[1], c * s * sa - ca * out];
   }
-  const CLOTH = rgb('#F6F3EA'), ALU = rgb('#B6C0C5'), DARK = rgb('#3A4A56'), NS = 9, NH = 13;
+  const CLOTH = rgb('#F6F3EA'), ALU = rgb('#B6C0C5'), DARK = rgb('#3A4A56'), LINE = rgb('#E7E2D2'), COVER = rgb('#3E5C6E');
+  const WHEELS = [];
+  function wheelMesh(far) { // round the origin; one spoke is marked: up means rudder straight
+    if (WHEELS[far]) return WHEELS[far]; const L = [], r = WHEEL.r - 0.02; skin(L, (u, v) => { const q = r + 0.02 * Math.cos(v); return [0.02 + 0.02 * Math.sin(v), q * Math.cos(u), q * Math.sin(u)]; }, 0, TAU, 0, TAU, far ? 8 : 28, far ? 3 : 6, DARK);
+    if (!far) for (let i = 0; i < 5; i++) { const a = i / 5 * TAU; tube(L, [0.02, 0, 0], [0.02, r * Math.cos(a), r * Math.sin(a)], 0.018, 0.012, i ? ALU : rgb('#D9742B'), 5); }
+    return (WHEELS[far] = new Float32Array(L));
+  }
   function moving(V, O, under) {
-    let n = 0; const put = (p, m, c, k) => { O[n++] = p[0]; O[n++] = p[1]; O[n++] = p[2]; O[n++] = m[0]; O[n++] = m[1]; O[n++] = m[2]; O[n++] = c[0]; O[n++] = c[1]; O[n++] = c[2]; O[n++] = k; };
+    const NS = V.far > 1 ? 4 : 9, NH = V.far > 1 ? 6 : 13; let n = 0; const put = (p, m, c, k) => { O[n++] = p[0]; O[n++] = p[1]; O[n++] = p[2]; O[n++] = m[0]; O[n++] = m[1]; O[n++] = m[2]; O[n++] = c[0]; O[n++] = c[1]; O[n++] = c[2]; O[n++] = k; };
     const four = (a, b, c, d, col) => { const m = norm(cross(sub(b, a), sub(d, a))); for (const p of [a, b, c, a, c, d]) put(p, m, col, 0); };
     for (const jib of [0, 1]) {
-      if (V.up < 0.02) continue; const Q = [], N = []; for (let i = 0; i <= NS; i++) { Q.push([]); N.push([]); for (let j = 0; j <= NH; j++) Q[i].push(sailPoint(V, jib, i / NS, j / NH)); }
+      if (V.up < 0.02) continue; const Q = [], N = [], ar = reefed(V); for (let i = 0; i <= NS; i++) { Q.push([]); N.push([]); for (let j = 0; j <= NH; j++) Q[i].push(sailPoint(V, jib, i / NS, j / NH, ar)); }
       for (let i = 0; i <= NS; i++) for (let j = 0; j <= NH; j++) N[i].push(norm(cross(sub(Q[Math.min(NS, i + 1)][j], Q[Math.max(0, i - 1)][j]), sub(Q[i][Math.min(NH, j + 1)], Q[i][Math.max(0, j - 1)]))));
       for (let i = 0; i < NS; i++) for (let j = 0; j < NH; j++) for (const [x, y] of [[i, j], [i + 1, j], [i + 1, j + 1], [i, j], [i + 1, j + 1], [i, j + 1]]) put(Q[x][y], N[x][y], CLOTH, 2 + y / NH * 0.9);
     }
@@ -462,15 +510,26 @@ const SAIL = ((t) => {
     for (let i = 0; i < 3; i++) { const a = i / 3 * TAU + (V.spin || 0), c = Math.cos(a), q = Math.sin(a), P = (k, w, x) => [-4.55 + x, -0.96 + k * c - w * q, k * q + w * c]; four(P(0.03, -0.04, 0), P(0.3, -0.09, 0.05), P(0.3, 0.09, -0.05), P(0.03, 0.04, 0), rgb('#B98A3C')); }
     // under water: specks that hang still, so the boat's way past them can be seen
     if (under) { const A = axes(V), w = 22, m = (v) => v - w * Math.floor(v / w); for (let i = 0; i < 90; i++) { const q = [m(i * 7.31 - V.p[0]) - w / 2, -0.8 - (i * 3.7) % 7 - V.p[1], m(i * 12.17 - V.p[2]) - w / 2]; if (n + 60 > O.length) break; const l = [dot(q, A.f), dot(q, A.u), dot(q, A.s)]; if (Math.abs(l[0]) < 7.5 && Math.abs(l[2]) < 2.3 && l[1] > -2.4 || Math.hypot(l[0] + 6.5, l[2] - 8.5) < 4) continue; const e = 0.02 + 0.012 * (i % 3); four([l[0] - e, l[1] - e, l[2]], [l[0] + e, l[1] - e, l[2]], [l[0] + e, l[1] + e, l[2]], [l[0] - e, l[1] + e, l[2]], rgb('#E8F2EC')); } }
-    // the boom
-    const ca = Math.cos(V.boom), sa = Math.sin(V.boom), bm = (d, y, w) => [RIG.x - d * ca - w * sa, RIG.y + y, d * sa - w * ca], w = 0.08, E = [[w, 0], [w, -0.2], [-w, -0.2], [-w, 0]], L = RIG.boom + 0.15;
-    for (let i = 0; i < 4; i++) { const [a, b] = E[i], [c, d] = E[(i + 1) % 4]; four(bm(0, b, a), bm(L, b, a), bm(L, d, c), bm(0, d, c), ALU); } four(...E.map(([a, b]) => bm(L, b, a)), ALU);
-    // the mainsheet, from the boom down to the deck behind the cockpit
-    const q = bm(L - 0.25, -0.2, 0), g = [-6.55, 1.1, 0]; for (const o of [[0.02, 0], [0, 0.02]]) four([q[0] - o[0], q[1], q[2] - o[1]], [q[0] + o[0], q[1], q[2] + o[1]], [g[0] + o[0], g[1], g[2] + o[1]], [g[0] - o[0], g[1], g[2] - o[1]], DARK);
+    // round things that move: pts gives the places of ring i, corner j; and a rope of two crossed strips
+    const round = (ni, nj, f, col, k) => { const q = [], m = []; for (let i = 0; i <= ni; i++) { q.push([]); for (let j = 0; j <= nj; j++) q[i].push(f(i, j)); } const g = (i, j) => norm(cross(sub(q[Math.min(ni, i + 1)][j], q[Math.max(0, i - 1)][j]), sub(q[ni > 1 ? clamp(i, 1, ni - 1) : i][j === nj ? 1 : j + 1], q[ni > 1 ? clamp(i, 1, ni - 1) : i][j ? j - 1 : nj - 1]))); for (let i = 0; i <= ni; i++) { m.push([]); for (let j = 0; j <= nj; j++) m[i].push(g(i, j)); } for (let i = 0; i < ni; i++) for (let j = 0; j < nj; j++) for (const [x, y] of [[i, j], [i + 1, j], [i + 1, j + 1], [i, j], [i + 1, j + 1], [i, j + 1]]) put(q[x][y], m[x][y], col, k || 0); };
+    const rope = (a, b, r, col) => { const d = norm(sub(b, a)), p = mul(norm(cross(d, Math.abs(d[1]) > 0.9 ? [1, 0, 0] : [0, 1, 0])), r), q = cross(d, p); for (const o of [p, q]) four(sub(a, o), add(a, o), add(b, o), sub(b, o), col); };
+    const block = (p) => round(2, 6, (i, j) => { const a = j / 6 * TAU, r = i === 1 ? 0.055 : 0; return add(p, [r * Math.cos(a), r * Math.sin(a), (i - 1) * 0.035]); }, DARK, SHINY);
+    // the boom, oval; with the sail stowed on it under a cover when it is down, and the genoa rolled up on its stay
+    const ca = Math.cos(V.boom), sa = Math.sin(V.boom), bm = (d, y, w) => [RIG.x - d * ca - w * sa, RIG.y + y, d * sa - w * ca], L = RIG.boom + 0.15, nb = V.far ? 5 : 8;
+    round(3, nb, (i, j) => { const a = j / nb * TAU, r = i % 3 ? 1 : 0; return bm(i < 2 ? 0 : L, -0.1 + r * 0.12 * Math.sin(a), r * 0.075 * Math.cos(a)); }, ALU, SHINY);
+    if (V.up < 0.35) round(4, 8, (i, j) => { const a = j / 8 * TAU, r = [0, 1, 0.9, 0.75, 0][i]; return bm([0.05, 0.1, 2.6, L - 0.2, L - 0.15][i], 0.1 + r * 0.2 * Math.sin(a), r * 0.13 * Math.cos(a)); }, COVER);
+    if (V.up < 0.1) round(3, 6, (i, j) => { const a = j / 6 * TAU, r = [0.02, 0.085, 0.05, 0.02][i], v = [0.02, 0.05, 0.6, 0.97][i], p = add(RIG.tack, mul(sub(RIG.head, RIG.tack), v)); return add(p, [r * Math.cos(a), 0, r * Math.sin(a)]); }, CLOTH);
+    if (!V.far) {
+      // the vang holds the boom down; the mainsheet runs through blocks to the deck behind the cockpit
+      rope(bm(1.7, -0.2, 0), [1.0, 1.95, 0], 0.025, ALU); block(bm(1.7, -0.24, 0));
+      const q = bm(L - 0.25, -0.27, 0), g = [-6.62, 1.2, 0]; block(q); block(g); for (const o of [-0.04, 0, 0.04]) rope(add(q, [0, 0, o]), add(g, [0, 0, o]), 0.009, LINE); four([-6.64, 1.13, -0.75], [-6.58, 1.13, -0.75], [-6.58, 1.13, 0.75], [-6.64, 1.13, 0.75], DARK);
+      // the working sheet of the genoa: from its corner to a block on the side deck and on to the winch
+      if (V.up > 0.6) { const c = sailPoint(V, 1, 1, 0.004), s = c[2] < 0 ? -1 : 1, k = [clamp(c[0] - 1.6, -1.8, 0.2), deckY(-0.8) + 0.12, s * 1.68], w = [-2.9, deckY(-2.9) + 0.14, s * 1.7]; block(k); rope(c, k, 0.011, LINE); rope(k, w, 0.011, LINE); round(1, 8, (i, j) => { const a = j / 8 * TAU; return [-2.9 + 0.1 * Math.cos(a), w[1] - 0.05 + 0.08 * i, s * 1.6 + 0.1 * Math.sin(a)]; }, LINE); }
+    }
     // the wheel turns about two thirds of a turn to each side; its top goes the way the bow will go
-    const R = V.rud / P.rud.max * 4.2, wp = (th, r, x) => [WHEEL.x + x, WHEEL.y + r * Math.cos(th + R), r * Math.sin(th + R)], K = 20;
-    for (let i = 0; i < K; i++) { const a = i / K * TAU, b = (i + 1) / K * TAU, r0 = WHEEL.r - 0.045; four(wp(a, r0, 0), wp(b, r0, 0), wp(b, WHEEL.r, 0), wp(a, WHEEL.r, 0), DARK); four(wp(a, WHEEL.r, 0), wp(b, WHEEL.r, 0), wp(b, WHEEL.r, 0.05), wp(a, WHEEL.r, 0.05), DARK); }
-    for (let i = 0; i < 5; i++) { const a = i / 5 * TAU, e = 0.02, u = (r, d) => { const c = wp(a, r, 0.01); return [c[0], c[1] - d * Math.sin(a + R), c[2] + d * Math.cos(a + R)]; }; four(u(0.02, -e), u(WHEEL.r, -e), u(WHEEL.r, e), u(0.02, e), i ? ALU : rgb('#D9742B')); } // one spoke is marked: up means rudder straight
+    // (it is made once and then only turned)
+    const W = wheelMesh(V.far ? 1 : 0), R = V.rud / P.rud.max * 4.2, cR = Math.cos(R), sR = Math.sin(R);
+    for (let i = 0; i < W.length; i += NF) { O[n] = WHEEL.x + W[i]; O[n + 1] = WHEEL.y + W[i + 1] * cR - W[i + 2] * sR; O[n + 2] = W[i + 2] * cR + W[i + 1] * sR; O[n + 3] = W[i + 3]; O[n + 4] = W[i + 4] * cR - W[i + 5] * sR; O[n + 5] = W[i + 5] * cR + W[i + 4] * sR; for (let k = 6; k < NF; k++) O[n + k] = W[i + k]; n += NF; }
     // the rudder turns on its stock; its back edge swings to the side she turns to
     const cr = Math.cos(V.rud), sr = Math.sin(V.rud), rp = (d, y, z) => [-5.8 - d * cr - z * sr, y, d * sr - z * cr]; for (const z of [-0.05, 0.05]) four(rp(-0.15, 0.05, z), rp(0.5, 0.05, z), rp(0.42, -1.7, z), rp(-0.1, -1.7, z), LEADC); four(rp(0.5, 0.05, -0.05), rp(0.5, 0.05, 0.05), rp(0.42, -1.7, 0.05), rp(0.42, -1.7, -0.05), LEADC); four(rp(-0.1, -1.7, -0.05), rp(0.42, -1.7, -0.05), rp(0.42, -1.7, 0.05), rp(-0.1, -1.7, 0.05), LEADC);
     return n / NF;
@@ -489,7 +548,7 @@ const SAIL = ((t) => {
     arrow(at, add(mul(A.f, fx / 1000 / k), mul(A.s, fy / 1000 / k)), ORANGE); arrow(add(at, mul(A.u, -0.4)), mul(A.f, fx / 1000 / k), LIME); arrow(place(A, [0.35, -1.1, 0]), mul(A.s, size(V.fs[2])), BLUE);
     return [streaks, n / NF];
   }
-  const WAKE = 6 * 6 * 6 * 70, LEADC = rgb('#4A5A66'), MOVE = 32000; // numbers kept ready for the moving parts
+  const WAKE = 6 * 6 * 6 * 70, LEADC = rgb('#4A5A66'), MOVE = 50000; // numbers kept ready for the moving parts
   // ---------------- the land: the ground with its woods, the harbour, the village and the lighthouse, all made once
   const rnd = (i) => { const v = Math.sin(i * 127.1 + 11.7) * 43758.5453; return v - Math.floor(v); };
   function worldMesh() {
@@ -530,7 +589,7 @@ const SAIL = ((t) => {
     for (const [z, c] of [[HB.gate[0] - 5, RED], [HB.gate[1] + 5, GREEN]]) { post(H, HB.x0, z, 2.2, 3.2, 1.6, 1.6, CONC, 12, 1); post(H, HB.x0, z, 3.2, 9, 0.9, 0.7, c, 12, 1); post(H, HB.x0, z, 9, 9.9, 0.45, 0.45, rgb('#DCE6E8'), 10, 1); post(H, HB.x0, z, 9.9, 10.4, 0.6, 0.05, c, 10); }
     for (const [a, b, z] of PONTOONS) { for (let x = a; x < b; x += 6) box(H, x, Math.min(b, x + 5.9), -0.35, 0.5, z - 1.5, z + 1.5, PLANK); for (let x = a + 1; x < b; x += 19) post(H, x, z - 1.75, -5, 2.6, 0.2, 0.2, DARK, 8, 1); for (let x = a + 4; x < b; x += 7) box(H, x - 0.12, x + 0.12, 0.5, 1.4, z - 0.12, z + 0.12, WHITE); box(H, b - 1, b + 0.5, 0.4, HB.quay + 0.1, z - 0.8, z + 0.8, CONC); }
     // the boats in their berths are the yacht again, smaller and in other colours
-    const M = boatMesh(true).plain, HULLS = [rgb('#F1EEE6'), rgb('#2F5D7C'), rgb('#7A2E2A'), rgb('#E3E0D6')], NAVY = rgb('#1C3A4F');
+    const M = boatMesh(2).plain, HULLS = [rgb('#F1EEE6'), rgb('#2F5D7C'), rgb('#7A2E2A'), rgb('#E3E0D6')], NAVY = rgb('#1C3A4F');
     for (const m of MOORED) { const c = Math.cos(m.hdg), q = Math.sin(m.hdg); for (let i = 0; i < M.length; i += NF) { const t = (a, b) => [a * q + b * c, -a * c + b * q], o = t(M[i], M[i + 2]), n = t(M[i + 3], M[i + 5]), hull = M[i + 9] === 1; H.push(m.x + o[0] * m.k, M[i + 1] * m.k, m.z + o[1] * m.k, n[0], M[i + 4], n[1], ...(hull ? HULLS[m.c] : [M[i + 6], M[i + 7], M[i + 8]]), hull ? 1 : 0); } }
     return { land: L, built: H, trees: W };
   }
@@ -562,13 +621,34 @@ const SAIL = ((t) => {
     return n * 2;
   }
   // ---------------- other boats, the anchor and its chain, the mooring lines, and the lights at night
-  function craftMesh(kind) {
+  function craftMesh(kind, far) {
     if (kind === 'sail') { // the same kind of yacht under sail on starboard tack, the wind from her side
-      const q = -18 * DEG, O = new Float32Array(MOVE), n = moving({ up: 1, reef: 0, boom: q * 2, jib: q * 1.7, flapM: 0, flapJ: 0, bM: 1, bJ: 1, rud: 0, t: 0, spin: 0, p: [0, 0, 0] }, O, false), M = boatMesh(true), T = [...M.out, ...M.inside], NAVY = rgb('#1F4C6B'); for (let i = 0; i < T.length; i += NF) if (T[i + 9] === 1) T.splice(i + 6, 3, ...NAVY); return [...T, ...O.subarray(0, n * NF)];
+      const q = -18 * DEG, O = new Float32Array(MOVE), n = moving({ far: far ? 2 : 1, up: 1, reef: 0, boom: q * 2, jib: q * 1.7, flapM: 0, flapJ: 0, bM: 1, bJ: 1, rud: 0, t: 0, spin: 0, p: [0, 0, 0] }, O, false), M = boatMesh(far ? 2 : 1), T = [...M.out, ...M.inside], NAVY = rgb('#1F4C6B'); for (let i = 0; i < T.length; i += NF) if (T[i + 9] === 1) for (let k = 0; k < 3; k++) T[i + 6 + k] = NAVY[k]; for (let i = 0; i < n * NF; i++) T.push(O[i]); return T;
     }
-    const O = [], X = [-5.4, -3, 0, 2.6, 4.4, 5.6], W = [1.65, 1.8, 1.8, 1.5, 0.85, 0.04], D = [1.05, 1.05, 1.15, 1.35, 1.55, 1.75], WHITE = rgb('#F2EFE7'), BLUE2 = rgb('#274E66'), GL = rgb('#22313A');
-    for (const s of [-1, 1]) for (let i = 0; i < 5; i++) { const P = (k, y, f) => [X[k] - (y < 0 && k === 5 ? 0.9 : 0), y, s * W[k] * f]; quad(O, P(i, -0.5, 0.7), P(i + 1, -0.5, 0.7), P(i + 1, 0.35, 0.92), P(i, 0.35, 0.92), BLUE2); quad(O, P(i, 0.35, 0.92), P(i + 1, 0.35, 0.92), P(i + 1, D[i + 1], 1), P(i, D[i], 1), WHITE); if (s > 0) quad(O, [X[i], D[i], -W[i]], [X[i + 1], D[i + 1], -W[i + 1]], [X[i + 1], D[i + 1], W[i + 1]], [X[i], D[i], W[i]], rgb('#CDB58C')); }
-    quad(O, [-5.4, -0.5, -1.15], [-5.4, -0.5, 1.15], [-5.4, 1.05, 1.65], [-5.4, 1.05, -1.65], WHITE); box(O, -2.6, 2.1, 1.05, 1.55, -1.35, 1.35, WHITE); box(O, -2.4, 1.75, 1.55, 2.2, -1.25, 1.25, GL); box(O, -2.9, 1.9, 2.2, 2.35, -1.4, 1.4, WHITE); rod(O, [-0.8, 2.3, 0], [-1.1, 4.3, 0], 0.04, WHITE); return O;
+    // a motor boat of 11 m: a bow that flares out over a sharp stem, a rounded cabin, an open cockpit behind it
+    const O = [], WHITE = rgb('#F2EFE7'), BLUE2 = rgb('#274E66'), GL = rgb('#1B2A34'), STEEL = rgb('#A9B4BA'), DK = rgb('#CDB58C'), SEAT = rgb('#8FA3AE'), by = (a, b) => far ? b : a;
+    const fw = (x) => clamp((x + 0.6) / 6.2, 0, 1), W = (x) => (1.68 + 0.12 * clamp((x + 5.4) / 3, 0, 1)) * Math.pow(Math.max(0, 1 - fw(x) ** 2.6), 0.62) + 0.02, D = (x) => 1.05 + 0.7 * fw(x) ** 1.7, low = (x) => -0.5 + 0.55 * fw(x) ** 4;
+    const H = (s) => (x, v) => { x = clamp(x, -5.4, 5.6); v = clamp(v, 0, 1); return [x - 0.95 * fw(x) ** 2 * (1 - v), low(x) + (D(x) - low(x)) * v, s * W(x) * Math.pow(v, 0.3 + 0.75 * fw(x))]; };
+    for (const s of [-1, 1]) { for (const [a, b, n] of [[-5.4, 0, by(4, 2)], [0, 5.6, by(13, 6)]]) { skin(O, H(s), a, b, 0, 1, n, by(11, 6), WHITE, 1); skin(O, (x, v) => add(H(s)(x, 0.9 - 0.07 * v), [0, 0, s * 0.02]), a, b, 0, 1, n, 1, BLUE2); if (!far) skin(O, (x, v) => { const p = H(s)(x, 1); return [p[0], p[1] + 0.035 * Math.sin(v), p[2] + s * 0.035 * Math.cos(v)]; }, a, b, -PI / 2, PI / 2, n, 3, STEEL, SHINY); } }
+    skin(O, (v, q) => { const p = H(1)(-5.4, v); return [-5.4, p[1], p[2] * q]; }, 0, 1, -1, 1, by(14, 6), 1, WHITE, 1); // the transom
+    const deck = (a, b, n) => skin(O, (x, q) => [x, D(x) - 0.01, W(x) * q], a, b, -1, 1, n, 1, DK, null); deck(-2.7, 5.6, by(20, 7));
+    // the cockpit behind the cabin: a floor half a metre down, side decks and a bench across the stern
+    for (const s of [-1, 1]) { const w = 1.3 * s; quad(O, [-5.4, 1.04, s * W(-5.4)], [-2.7, 1.04, s * W(-2.7)], [-2.7, 1.04, w], [-5.4, 1.04, w], DK); quad(O, [-5.2, 0.55, w], [-2.7, 0.55, w], [-2.7, 1.04, w], [-5.2, 1.04, w], WHITE); }
+    quad(O, [-5.2, 0.55, -1.3], [-2.7, 0.55, -1.3], [-2.7, 0.55, 1.3], [-5.2, 0.55, 1.3], DK, null, far ? 0 : TEAKY); quad(O, [-5.4, 1.04, -1.3], [-5.2, 1.04, -1.3], [-5.2, 1.04, 1.3], [-5.4, 1.04, 1.3], DK); quad(O, [-5.2, 0.55, -1.3], [-5.2, 0.55, 1.3], [-5.2, 1.04, 1.3], [-5.2, 1.04, -1.3], WHITE);
+    pill(O, [-4.9, 0.78, 0], [0.26, 0.2, 1.2], 0.3, by(4, 3), by(12, 8), SEAT);
+    // the cabin and the low trunk in front of it, both of the same rounded kind
+    const e = 0.3, C = hump((x) => 1.32 - 0.25 * clamp((x + 0.2) / 2.2, 0, 1) ** 2, (x) => 1.25 * Math.pow(1 - clamp((x - 0.3) / 1.75, 0, 1) ** 1.8, 0.5), () => 1.0, e), N = by(18, 10), house = (S, a, m, b) => { skin(O, S, a, m, -PI / 2, PI / 2, by(3, 1), N, WHITE); skin(O, (q, v) => S(m + (b - m) * Math.sin(q), v), 0, PI / 2, -PI / 2, PI / 2, by(9, 4), N, WHITE); };
+    house(C, -2.7, 0.3, 2.05); house(hump((x) => 1.05 - 0.55 * clamp((x - 1.4) / 2.7, 0, 1) ** 2, (x) => 0.42 * Math.pow(1 - clamp((x - 2.2) / 1.9, 0, 1) ** 2, 0.6), (x) => D(x) - 0.03, 0.4), 1.2, 2.2, 4.1);
+    skin(O, (q, v) => { const p = C(-2.7, v); return [-2.7, 0.9 + (p[1] - 0.9) * q, p[2] * q]; }, 0, 1, -PI / 2, PI / 2, 1, N, WHITE); quad(O, [-2.7, 0.55, -1.3], [-2.7, 0.55, 1.3], [-2.7, 1.05, 1.3], [-2.7, 1.05, -1.3], WHITE); box(O, -2.73, -2.69, 0.56, 2.05, -0.36, 0.36, GL);
+    const a0 = upTo(0.5, e), a1 = upTo(0.88, e); for (const s of [-1, 1]) for (const [a, b] of far ? [[-2.4, 0.9]] : [[-2.45, -1.35], [-1.2, -0.1], [0.05, 1.05]]) { if (!far) skin(O, C, a - 0.04, b + 0.04, s * (a0 + 0.03), s * (a1 - 0.05), 3, 3, STEEL, SHINY, s * 0.008); skin(O, C, a, b, s * a0, s * a1, by(4, 2), by(4, 2), GL, SHINY, s * 0.02); }
+    skin(O, (q, v) => C(0.3 + 1.75 * q, v), 0.72, 0.95, -1.05, 1.05, by(6, 2), by(12, 6), GL, SHINY, -0.02); // the windscreen
+    pill(O, [-0.95, 2.44, 0], [2.0, 0.05, 1.36], 0.35, by(6, 3), by(20, 12), WHITE); tube(O, [-0.8, 2.45, 0], [-1.1, 4.3, 0], 0.05, 0.025, WHITE, by(8, 4));
+    if (!far) {
+      pill(O, [-0.95, 3.25, 0], [0.3, 0.11, 0.3], 0.8, 6, 12, WHITE); box(O, -1.05, -0.95, 3.0, 3.16, -0.05, 0.05, WHITE); box(O, -5.75, -5.4, 0.28, 0.34, -1.2, 1.2, DK);
+      for (const s of [-1, 1]) { let p = null; for (const x of [0.9, 2, 3, 3.9, 4.7, 5.4]) { const q = [x, D(x) + 0.6, s * Math.max(0.05, W(x) - 0.1)]; tube(O, [x, D(x) - 0.02, q[2]], q, 0.015, 0.015, STEEL, 6, SHINY); if (p) tube(O, p, q, 0.017, 0.017, STEEL, 6, SHINY); p = q; } tube(O, p, [5.42, p[1], 0], 0.017, 0.017, STEEL, 6, SHINY); for (const x of [-4.2, 3.4]) tube(O, [x - 0.13, D(x) + 0.06, s * (W(x) - 0.16)], [x + 0.13, D(x) + 0.06, s * (W(x) - 0.16)], 0.02, 0.02, STEEL, 6, SHINY); for (const x of [-3.6, -0.6]) pill(O, [x, 0.72, s * (W(x) + 0.09)], [0.11, 0.3, 0.11], 0.8, 5, 8, BLUE2); }
+      pill(O, [2.75, D(2.75) + 0.42, 0], [0.28, 0.035, 0.28], 0.25, 4, 16, GL, SHINY); rod(O, [-1.3, 2.45, 0.9], [-1.6, 4.0, 0.9], 0.01, WHITE);
+    }
+    return O;
   }
   // how another boat lies on the waves: her axes, and the height of the water under her
   function afloat(V, q) {
@@ -651,12 +731,18 @@ const SAIL = ((t) => {
   // how far one can see (m) and how grey the sky is, L[8] the clouds: how far they have drifted, and how much of the sky they fill.
   const SKY = 'uniform vec3 Q[9];\n#define sun Q[0]\n#define nt Q[7].x\nfloat ng(){return 1.-.86*nt;}vec3 sky(vec3 d){float u=max(d.y,0.),s=max(dot(d,sun),0.);return mix(Q[1],Q[2],pow(u,.5))+Q[4]*(.14*pow(s,8.)+.22*pow(s,64.))*(1.-nt)*(1.-Q[7].z)+Q[6]*pow(s,3.)*exp(-u*5.);}'
     + 'float dith(){return (fract(52.9829*fract(dot(gl_FragCoord.xy,vec2(.06711,.00584))))-.5)/255.;}';
-  const BVS = 'attribute vec3 p,n,c;attribute float k;uniform mat4 VP,Mo;varying vec3 vn,vc,vw;varying vec2 vk;void main(){vec4 w=Mo*vec4(p,1.);vw=w.xyz;vn=mat3(Mo[0].xyz,Mo[1].xyz,Mo[2].xyz)*n;vc=c;vk=vec2(k,p.y);gl_Position=VP*w;}';
+  const BVS = 'attribute vec3 p,n,c;attribute float k;uniform mat4 VP,Mo;varying vec3 vn,vc,vw,vq;varying vec2 vk;void main(){vq=p;vec4 w=Mo*vec4(p,1.);vw=w.xyz;vn=mat3(Mo[0].xyz,Mo[1].xyz,Mo[2].xyz)*n;vc=c;vk=vec2(k,p.y);gl_Position=VP*w;}';
   // uw: the colour of the water when the eye is below the surface (its fourth number then says so)
   const FAR = 'uniform vec4 uw;vec3 deep(vec3 d){return uw.rgb*(.95+.55*d.y);}vec3 far(vec3 o,vec3 v,float D){if(uw.a>0.)return mix(deep(-v),o*vec3(1.0,1.4,1.45)+vec3(.02,.07,.08),exp(-D/26.));return mix(o,sky(normalize(vec3(-v.x,0.,-v.z))),1.-exp(-pow(D/Q[7].y,2.)));}';
-  const BFS = SKY + FAR + 'uniform vec3 eye;uniform vec4 flat_;varying vec3 vn,vc,vw;varying vec2 vk;void main(){if(flat_.a>0.){gl_FragColor=vec4(flat_.rgb,1.);return;}if(vk.x>2.95){gl_FragColor=vec4(vc,1.);return;}vec3 v=normalize(eye-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;'
+  // Light on board: sl is the sun as seen from the boat (nothing when another thing is drawn), SC the corners of her two sails. A
+  // place is in the shade when its line to the sun meets a sail, the deckhouse, or the edge of the cockpit it lies in.
+  const SHD = 'uniform vec3 sl,SC[6];float tr(vec3 a,vec3 b,vec3 c){vec3 e=b-a,f=c-a,h=cross(sl,f),s=vq-a,q=cross(s,e);float d=dot(e,h);if(abs(d)<.001)return 0.;float u=dot(s,h)/d,w=dot(sl,q)/d;return dot(f,q)/d>.12?smoothstep(-.012,.012,min(min(u,w),1.-u-w)):0.;}'
+    + 'float lit(){if(sl.y<.03||vq.y<.1)return 1.;float s=max(tr(SC[0],SC[1],SC[2]),tr(SC[3],SC[4],SC[5]));if(vq.y<1.33&&vq.x>-6.31&&vq.x<-2.49&&abs(vq.z)<1.16){vec2 q=vq.xz+sl.xz*(1.34-vq.y)/sl.y;s=max(s,1.-smoothstep(-.03,.03,min(min(q.x+6.3,-2.5-q.x),1.15-abs(q.y))));}'
+    + 'vec3 i=1./(abs(sl)+1e-4),m=(vec3(-.3,1.35,0.)-vq)*i*sign(sl+1e-5),k=vec3(1.85,.3,1.)*i,a=m-k,b=m+k;s=max(s,smoothstep(0.,.12,min(b.x,min(b.y,b.z))-max(max(a.x,max(a.y,a.z)),0.)));return 1.-.85*s*smoothstep(.1,.3,vq.y);}';
+  const BFS = SKY + FAR + 'uniform vec3 eye;uniform vec4 flat_;varying vec3 vn,vc,vw,vq;varying vec2 vk;' + SHD + 'void main(){if(flat_.a>0.){gl_FragColor=vec4(flat_.rgb,1.);return;}if(vk.x>2.95){gl_FragColor=vec4(vc,1.);return;}vec3 v=normalize(eye-vw),n=normalize(vn);if(dot(n,v)<0.)n=-n;'
     + 'float hu=step(.5,vk.x)*step(vk.x,1.5),cl=step(1.5,vk.x);vec3 c=vc;if(hu>.5)c=vk.y<.06?vec3(.48,.18,.12):vk.y<.17?vec3(.95,.94,.91):vc;'
-    + 'vec3 l=Q[3]*(.8+.2*n.y)+Q[4]*max(dot(n,sun),0.);if(cl>.5){l+=Q[4]*.6*max(-dot(n,sun),0.);c*=1.-.10*smoothstep(.03,.0,abs(fract((vk.x-2.)*7.)-.5));}float f=pow(1.-max(dot(n,v),0.),4.);vec3 o=c*l;if(vk.x<-.5)o=mix(o,vec3(1.,.76,.40),nt);o=mix(o,sky(reflect(-v,n)),hu*f*.35);o+=hu*.35*Q[5]*pow(max(dot(reflect(-sun,n),v),0.),40.);gl_FragColor=vec4(far(o,v,length(eye-vw))+dith(),1.);}';
+    + 'float D=length(eye-vw),sh=cl>.5?1.:lit(),te=step(vk.x,-1.5)*step(-2.5,vk.x),gs=step(vk.x,-2.5);if(te>.5){float g=vq.z/.075;c*=1.-(1.-smoothstep(9.,24.,D))*(.5*smoothstep(.40,.47,abs(fract(g)-.5))+.12*fract(sin(floor(g)*12.9)*43.7));}'
+    + 'vec3 l=Q[3]*(.8+.2*n.y)+Q[4]*sh*max(dot(n,sun),0.);if(cl>.5){l+=Q[4]*.6*max(-dot(n,sun),0.);c*=1.-.10*smoothstep(.03,.0,abs(fract((vk.x-2.)*7.)-.5));}float f=pow(1.-max(dot(n,v),0.),4.);vec3 o=c*l;if(vk.x<-.5&&vk.x>-1.5)o=mix(o,vec3(1.,.76,.40),nt);if(gs>.5)o=mix(o,sky(reflect(-v,n))*(.4+.6*sh),.22+.6*f)+sh*.5*Q[5]*pow(max(dot(reflect(-sun,n),v),0.),60.);o=mix(o,sky(reflect(-v,n)),hu*f*.35);o+=hu*.35*Q[5]*pow(max(dot(reflect(-sun,n),v),0.),40.);gl_FragColor=vec4(far(o,v,D)+dith(),1.);}';
   const NOISE = 'float hs(PR vec2 c){PR vec3 q=fract(vec3(c.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}float ns(PR vec2 x,float m){PR vec2 i=floor(x),f=x-i;f=f*f*(3.-2.*f);PR vec2 a=mod(i,m),b=mod(i+1.,m);return mix(mix(hs(a),hs(vec2(b.x,a.y)),f.x),mix(hs(vec2(a.x,b.y)),hs(b),f.x),f.y);}';
   // The same waves as height() above: W holds each wave's direction and size, height, and phase at the boat; L its length.
   const WVS = 'attribute vec2 a;uniform mat4 VP;uniform PR vec4 W[' + NW + '];uniform PR float L[' + NW + '];uniform float lift;uniform PR vec4 HB;varying PR vec3 vw;varying float vl;void main(){float r=length(a),h=0.;'
@@ -727,17 +813,17 @@ const SAIL = ((t) => {
     const hp = gl.getShaderPrecisionFormat(gl.FRAGMENT_SHADER, gl.HIGH_FLOAT), P = hp && hp.precision > 0 ? 'highp' : 'mediump';
     const sh = (ty, src) => { const s = gl.createShader(ty); gl.shaderSource(s, '#define PR ' + P + '\nprecision ' + (ty === gl.VERTEX_SHADER ? 'highp' : P) + ' float;\n' + src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS) && !gl.isContextLost()) console.warn('Set sail! shader:', gl.getShaderInfoLog(s)); return s; };
     const prog = (vs, fs, at, un) => { const p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, fs)); at.forEach((a, i) => gl.bindAttribLocation(p, i, a)); gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) return null; const u = {}; for (const k of un) u[k] = gl.getUniformLocation(p, k); return { p, u, n: at.length }; };
-    const boat = prog(BVS, BFS, ['p', 'n', 'c', 'k'], ['VP', 'Mo', 'eye', 'flat_', 'uw', 'Q']), sea = prog(WVS, WFS, ['a'], ['VP', 'W', 'L', 'eye', 'flat_', 'amp', 'lift', 'org', 'GU', 'uw', 'HB', 'pos', 'dm', 'Q']), sky = prog(SVS, SFS, ['a'], ['R', 'U', 'F', 'uw', 'Q']), wake = prog(KVS, KFS, ['p', 'k'], ['VP', 'org', 'nt']), lamp = prog(LVS, LFS, ['p', 'c', 'q'], ['VP']);
+    const boat = prog(BVS, BFS, ['p', 'n', 'c', 'k'], ['VP', 'Mo', 'eye', 'flat_', 'uw', 'Q', 'sl', 'SC']), sea = prog(WVS, WFS, ['a'], ['VP', 'W', 'L', 'eye', 'flat_', 'amp', 'lift', 'org', 'GU', 'uw', 'HB', 'pos', 'dm', 'Q']), sky = prog(SVS, SFS, ['a'], ['R', 'U', 'F', 'uw', 'Q']), wake = prog(KVS, KFS, ['p', 'k'], ['VP', 'org', 'nt']), lamp = prog(LVS, LFS, ['p', 'c', 'q'], ['VP']);
     if (!boat || !sea || !sky || !wake || !lamp) return null;
     const mk = (a) => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(a), gl.STATIC_DRAW); return { b, n: a.length / NF }; };
-    const m = boatMesh(), mv = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, mv); gl.bufferData(gl.ARRAY_BUFFER, MOVE * 4, gl.DYNAMIC_DRAW);
+    const m = boatMesh(0), mv = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, mv); gl.bufferData(gl.ARRAY_BUFFER, MOVE * 4, gl.DYNAMIC_DRAW);
     const blocks = (a) => { const m = blocked(a), o = mk(m.a); o.cells = m.cells; return o; }, w = worldMesh(), buoys = {}; for (const { kind } of BUOYS) if (!buoys[kind]) buoys[kind] = mk(buoyMesh(kind));
     // the depths as a small picture, for the colour of the water: 0 to 16 m in each point
     const DN = 320, px = new Uint8Array(DN * DN); for (let j = 0; j < DN; j++) for (let i = 0; i < DN; i++) px[j * DN + i] = Math.round(clamp(-ground(((i + 0.5) / DN - 0.5) * 2 * SPAN, ((j + 0.5) / DN - 0.5) * 2 * SPAN) / 16, 0, 1) * 255);
     const dm = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, dm); gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1); gl.texImage2D(gl.TEXTURE_2D, 0, gl.LUMINANCE, DN, DN, 0, gl.LUMINANCE, gl.UNSIGNED_BYTE, px); for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
     const kb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, kb); gl.bufferData(gl.ARRAY_BUFFER, WAKE * 4, gl.DYNAMIC_DRAW);
     const dyn = (n) => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, n * 4, gl.DYNAMIC_DRAW); return { b, n: 0, a: new Float32Array(n) }; };
-    return { gl, two, boat, sea, sky, wake, lamp, lamps: dyn(LAMPS), drops: dyn(DROPS * 2 * NF), gear: dyn(GEAR), craft: { sail: mk(craftMesh('sail')), motor: mk(craftMesh('motor')) }, land: blocks(w.land), built: blocks(w.built), trees: blocks(w.trees), buoys, dm, foam: { b: kb, a: new Float32Array(WAKE) }, aid: { b: (() => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, AIDS * 4, gl.DYNAMIC_DRAW); return b; })(), a: new Float32Array(AIDS) }, out: mk(m.out), inside: mk(m.inside), lid: mk(m.lid), move: { b: mv, n: 0, a: new Float32Array(MOVE) }, full: mk([-1, -1, 3, -1, -1, 3]), grids: {}, on: 0 };
+    return { gl, two, boat, sea, sky, wake, lamp, lamps: dyn(LAMPS), drops: dyn(DROPS * 2 * NF), gear: dyn(GEAR), craft: { sail: mk(craftMesh('sail')), motor: mk(craftMesh('motor')), sail2: mk(craftMesh('sail', 1)), motor2: mk(craftMesh('motor', 1)) }, land: blocks(w.land), built: blocks(w.built), trees: blocks(w.trees), buoys, dm, foam: { b: kb, a: new Float32Array(WAKE) }, aid: { b: (() => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, AIDS * 4, gl.DYNAMIC_DRAW); return b; })(), a: new Float32Array(AIDS) }, out: mk(m.out), inside: mk(m.inside), lid: mk(m.lid), move: { b: mv, n: 0, a: new Float32Array(MOVE) }, full: mk([-1, -1, 3, -1, -1, 3]), grids: {}, on: 0 };
   }
   // The land cut into squares of 500 m, so that only those in front of the eye are sent to the graphics card
   function blocked(a) {
@@ -777,14 +863,15 @@ const SAIL = ((t) => {
     gl.viewport(0, 0, w, h); gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL); gl.depthMask(true); gl.colorMask(true, true, true, true); gl.clearColor(0.8, 0.87, 0.9, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     use(R, R.boat); const b = R.boat.u; gl.uniformMatrix4fv(b.VP, false, VP); gl.uniformMatrix4fv(b.Mo, false, [...A.f, 0, ...A.u, 0, ...A.s, 0, 0, 0, 0, 1]); gl.uniform3fv(b.eye, cam.eye); gl.uniform4fv(b.uw, uw); gl.uniform3fv(b.Q, V.light.Q);
     const part = (m, fl) => { gl.uniform4fv(b.flat_, fl || [0, 0, 0, 0]); gl.bindBuffer(gl.ARRAY_BUFFER, m.b); [[0, 3, 0], [1, 3, 12], [2, 3, 24], [3, 1, 36]].forEach(([i, n, o]) => gl.vertexAttribPointer(i, n, gl.FLOAT, false, NF * 4, o)); gl.drawArrays(gl.TRIANGLES, 0, m.n); };
+    const own = V.light.Q; gl.uniform3f(b.sl, dot(own, A.f), dot(own, A.u), dot(own, A.s)); gl.uniform3fv(b.SC, V.boom != null && V.up > 0.4 ? [[0, 0, 0], [0, 1, 0], [0, 0, 1], [1, 0, 0], [1, 1, 0], [1, 0, 1]].flatMap((q) => sailPoint({ ...V, flapM: 0, flapJ: 0 }, ...q)) : new Array(18).fill(0));
     if (V.boom != null) { R.move.n = moving(V, R.move.a, cam.under); gl.bindBuffer(gl.ARRAY_BUFFER, R.move.b); gl.bufferSubData(gl.ARRAY_BUFFER, 0, R.move.a.subarray(0, R.move.n * NF)); part(R.move); }
-    part(R.out); part(R.inside, mode && [0, 1, 1, 1]);
+    part(R.out); part(R.inside, mode && [0, 1, 1, 1]); gl.uniform3f(b.sl, 0, 0, 0);
     if (mode !== 'nolid') { gl.colorMask(false, false, false, false); part(R.lid); gl.colorMask(true, true, true, true); }
     if (V.land && !mode) { // the land stands still in the world, so it moves the other way past the boat
       gl.uniformMatrix4fv(b.Mo, false, [...id, -V.p[0], -V.p[1], -V.p[2], 1]); const F = norm(sub(cam.at, cam.eye)), ty = Math.tan(Math.max(cam.fov, w < h ? 1.15 : 0) / 2), half = Math.atan(ty * Math.hypot(1, w / h)), fogged = V.light.fog * 2.6; G0.sent = 0;
       for (const m of cam.under ? [R.land, R.built] : [R.land, R.built, R.trees]) { gl.uniform4fv(b.flat_, [0, 0, 0, 0]); gl.bindBuffer(gl.ARRAY_BUFFER, m.b); [[0, 3, 0], [1, 3, 12], [2, 3, 24], [3, 1, 36]].forEach(([i, n, o]) => gl.vertexAttribPointer(i, n, gl.FLOAT, false, NF * 4, o)); for (const c of m.cells) if (inView([c.c[0] - V.p[0] - cam.eye[0], c.c[1] - V.p[1] - cam.eye[1], c.c[2] - V.p[2] - cam.eye[2]], c.r, F, half, fogged)) { gl.drawArrays(gl.TRIANGLES, c.at, c.n); G0.sent += c.n / 3; } }
       for (const q of BUOYS) { const dx = q.x - V.p[0], dz = q.z - V.p[2], d = Math.hypot(dx, dz); if (d > 2600) continue; const h = height(V.sea, q.x, q.z, V.t, d), tx = (height(V.sea, q.x + 1, q.z, V.t, d) - h) * 0.7, tz = (height(V.sea, q.x, q.z + 1, V.t, d) - h) * 0.7, U = norm([-tx, 1, -tz]), F = norm(cross(U, [0, 0, 1])), N = cross(F, U); gl.uniformMatrix4fv(b.Mo, false, [...F, 0, ...U, 0, ...N, 0, dx, h - V.p[1], dz, 1]); part(R.buoys[q.kind]); }
-      for (const q of V.others || []) { const dx = q.x - V.p[0], dz = q.z - V.p[2], A2 = afloat(V, q); gl.uniformMatrix4fv(b.Mo, false, [...A2.f, 0, ...A2.u, 0, ...A2.s, 0, dx, A2.y - V.p[1], dz, 1]); part(R.craft[q.kind]); }
+      for (const q of V.others || []) { const dx = q.x - V.p[0], dz = q.z - V.p[2], A2 = afloat(V, q); gl.uniformMatrix4fv(b.Mo, false, [...A2.f, 0, ...A2.u, 0, ...A2.s, 0, dx, A2.y - V.p[1], dz, 1]); part(R.craft[q.kind + (Math.hypot(dx - cam.eye[0], dz - cam.eye[2]) > 90 ? '2' : '')]); }
       const g = R.gear; g.n = gear(V, A, g.a); gl.uniformMatrix4fv(b.Mo, false, [...id, 0, 0, 0, 1]); gl.bindBuffer(gl.ARRAY_BUFFER, g.b); gl.bufferSubData(gl.ARRAY_BUFFER, 0, g.a.subarray(0, g.n * NF)); part(g);
     }
     if (mode !== 'nosea') {
