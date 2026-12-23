@@ -6,6 +6,14 @@ page shows the options in a fixed shuffled order (see order()), so the right one
 """
 
 CHK = {
+    'hydro': [
+        ('What does TPC tell you?', ['How many tonnes sink the ship one centimetre', 'How many tonnes the ship weighs empty', 'How many centimetres the ship is trimmed'],
+         'TPC is tonnes per centimetre: the load that puts one more centimetre of hull under water.'),
+        ('About which point does a ship trim?', ['F, the centre of the waterplane', 'G, the centre of gravity', 'The propeller'],
+         'When a weight moves forward, the ship turns about F, so one end goes down and the other comes up.'),
+        ('Two ships have the same underwater volume. Which one has the larger BM?', ['The one with the wider waterplane', 'The one with the narrower waterplane', 'Both have the same BM'],
+         'BM = I / ∇, and in I the breadth counts cubed. A wider waterplane moves the buoyancy further when she heels.'),
+    ],
     'mooring': [
         ('What do fenders do when a ship comes alongside?', ['Take the bump and keep the hull off the quay', 'Pull the ship towards the quay', 'Stop the ship moving ahead'],
          'Fenders sit between the hull and the quay edge, take the bump and keep the steel apart.'),
@@ -204,6 +212,7 @@ CHK = {
 
 # one short box per technical lesson: the school topic behind it
 PHYS = {
+    'hydro': ('Area under a curve', 'The wet area of each slice, drawn along the length of the ship, gives a curve. The area under that curve is the volume. Cutting it into strips and adding them up is integration, the way you find the distance travelled from a graph of speed against time.'),
     'stability': ('Moments and centre of gravity', 'A force that acts at a distance from a pivot makes a turning effect, a moment: force times distance. The righting moment is the weight of the ship times GZ. It is the same idea as a seesaw.'),
     'cargo': ('Archimedes\' principle', 'A floating body pushes aside its own weight of water. Load 1,000 tonnes of cargo and the ship sinks until she pushes aside 1,000 tonnes more water.'),
     'loadline': ('Density', 'Density is mass divided by volume. Sea water (about 1.025 t/m³) is denser than fresh water (1.000 t/m³), so the same ship has to push aside more volume of fresh water, and floats deeper.'),
@@ -221,6 +230,14 @@ PHYS = {
 
 # key words before each lab: (word, plain explanation)
 PREP = {
+    'hydro': [
+        ('Draught', 'How deep the ship sits: from the water surface down to the keel.'),
+        ('Waterplane', 'The flat shape you would see if you cut the hull along the water surface and looked down on it.'),
+        ('TPC and MCTC', 'The load that sinks her one centimetre, and the moment that changes her trim by one centimetre.'),
+        ('B, M and G', 'The centre of the underwater volume, the metacentre above it, and the centre of the ship\'s weight. She is stable as long as M is above G.'),
+        ('LCB and LCF', 'Where B and F lie along the ship, measured from midships, halfway along her length.'),
+        ('Second moment of area', 'A number for how far an area is spread out from a line. Parts far from the line count much more than parts close to it.'),
+    ],
     'stability': [
         ('Displacement', 'The weight of the whole ship and everything on board, in tonnes. It equals the weight of the water she pushes aside.'),
         ('KG', 'The height of the centre of gravity G above the keel. Cargo loaded high raises it.'),

@@ -48,6 +48,15 @@ Phase 2 so far: 2.1 (formula sheet) and 2.2 (exam mode) were built on 14 Decembe
 
 2.3 was built on 14 December 2026, in `tools/drawings/study_ex2.py`: 30 new examples, so 44 in all (15 on stability, 10 on load lines, 5 on cargo, 6 on hogging and sagging, 4 on stowage and 4 on tank cargo). They cover every topic in the list above except the angle of maximum GZ, which needs a whole GZ curve and fits better in the hydrostatics lab of 2.4. A lesson shows its first four examples, with a button for the rest. Draught answers are checked to within 2 mm (or 1 cm for the barge), not to 1%, which would let a wrong draught through.
 
+2.4 was built on 23 December 2026: the lesson "The hull under water" (`tools/drawings/lesson_hydro.py`) and its lab (`tools/drawings/study_hydro.py`).
+
+- **Hull:** 180 m × 32 m × 18 m, given by one formula for the half-breadth, with a fuller stern above the water. Its block coefficient is 0.77 to 0.84. It is not a real ship, and the lab says so.
+- **Curves:** displacement, TPC, MCTC, KB, BM, KM and LCB against the draught, from Simpson's rule over 60 slices. A table sets them beside a box of the same size.
+- **Angle of maximum GZ:** the whole hull is heeled at constant displacement in steps of 3°, without a change of trim. The height of G is a slider.
+- **BM = I/∇:** in the lesson, in five steps with live numbers in the lab, and on the formula sheet.
+- **Also added:** five worked examples (49 in all), five entries on the formula sheet, three questions, key words and sources.
+- **Checked:** `tools/tests/hydro.test.mjs` compares the sums with exact answers for a box, and the hull's values with each other.
+
 ## Not planned
 
 - Seakeeping and ship motions: they need more than a box model to be honest.

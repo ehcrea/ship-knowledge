@@ -27,14 +27,14 @@ An interactive guide to ships, boats and offshore units.
   - "Front or rear?": say which end of the ship you are looking at.
 
   A question you miss comes back two questions later, marked "Second try", until you get it right; the score card shows how many are waiting. Easy mode gives two answers to choose from instead of four. The score keeps your streak and best streak. Quiz one vessel or all of them.
-- **How it works:** 24 animated lessons, each in steps with a caption:
+- **How it works:** 25 animated lessons, each in steps with a caption:
   - Handling a ship: mooring lines, docking, lights and rules of the road, propulsion and steering, anchoring, turning, locks, pilot boarding.
-  - Cargo and stability: cargo and ballast, stability and the metacentre, load lines, tanker cargo, ro-ro loading, container stowage.
+  - Cargo and stability: cargo and ballast, stability and the metacentre, the hull under water (hydrostatics), load lines, tanker cargo, ro-ro loading, container stowage.
   - Building and upkeep: how a ship is built, hogging and sagging, hull materials, rust and paint.
   - Work at sea: the jack-up rig, anchor handling, trawl fishing, helicopter landing, lifeboats and liferafts.
   - Sailing: how a yacht sails.
 
-  They play on their own, or step through them with the buttons or the arrow keys. With reduced motion switched on in the system, each step shows its end state. Under each lesson are questions to check yourself; some lessons add a link to school physics, worked examples or a lab.
+  They play on their own, or step through them with the buttons or the arrow keys. With reduced motion switched on in the system, each step shows its end state. Under each lesson are questions to check yourself; some lessons add a link to school physics, worked examples or a lab. There are three labs: load a bulk carrier and check her stability, bend her hull girder, and read the hydrostatic curves of a ship-shaped hull.
 - **Set sail!:** a 3D game with the site's own sailing yacht in a made-up bay. Twelve short exercises cover sailing, anchoring, rules of the road, mooring and a night entry, and "Show me" sails each one for you. You choose the wind, the weather and the time of day. It works with a keyboard, mouse, touch screen or controller. Nothing is scored or stored, and it does not replace training.
 - **Study:** a formula sheet with derivations, and exam mode with the worked examples.
 - **Search:** across all part names and descriptions, and the glossary.
@@ -71,7 +71,7 @@ An interactive guide to ships, boats and offshore units.
 | `tools/pictures.py` | Makes `pics/` (needs Google Chrome and Pillow); run it after changing a drawing, then `build.py` |
 | `tools/drawings/` | Scripts that generate the ship drawings in the design file; see its README |
 | `tools/game/` | The sailing game (`sail.js`, `sail_page.js`) and `sail.py`, which installs it in the design file |
-| `tools/tests/` | `sail.test.mjs`: tests of the game's physics, exercises and links, run with Node |
+| `tools/tests/` | `sail.test.mjs`: tests of the game's physics, exercises and links; `hydro.test.mjs`: the sums of the hydrostatics lab against exact answers for a box. Run with Node |
 | `tools/i18n/` | Translations (`tr.tsv`, `nl.tsv`, `de.tsv`) and the scripts that extract, list (`missing.py`), add (`add.py`) and embed them |
 | `docs/LEARNINGS_AND_SPEC.md` | How the site is built, its content rules, what we learned, and a plan for a sister site (aircraft) |
 | `docs/PLAN_SET_SAIL.md` | The plan of the sailing game and notes on how it was built |
