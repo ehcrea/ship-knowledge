@@ -23,7 +23,7 @@ css = re.search(r'<helmet>(.*?)</helmet>', s, re.S).group(1)
 defs = re.search(r'<!--bd-->.*?<!--end bd-->', s, re.S).group(0)
 
 # The step whose picture tells the lesson best; the others use step 3.
-STEP = {'lights': 2, 'cargo': 3, 'stability': 3, 'hydro': 3, 'loadline': 2, 'helideck': 3, 'materials': 2, 'sailing': 4, 'mooring': 5, 'shipbuild': 4, 'trawl': 3}
+STEP = {'lights': 2, 'cargo': 3, 'stability': 3, 'hydro': 3, 'resist': 2, 'loadline': 2, 'helideck': 3, 'materials': 2, 'sailing': 4, 'mooring': 5, 'shipbuild': 4, 'trawl': 3}
 
 js = r"""
 const fs=require('fs'),vm=require('vm');const src=fs.readFileSync(process.argv[1],'utf8');

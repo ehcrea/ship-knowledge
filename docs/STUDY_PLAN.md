@@ -57,6 +57,14 @@ Phase 2 so far: 2.1 (formula sheet) and 2.2 (exam mode) were built on 14 Decembe
 - **Also added:** five worked examples (49 in all), five entries on the formula sheet, three questions, key words and sources.
 - **Checked:** `tools/tests/hydro.test.mjs` compares the sums with exact answers for a box, and the hull's values with each other.
 
+2.5 was built on 23 December 2026: the lesson "Resistance and power" (`tools/drawings/lesson_resist.py`) and its lab (`tools/drawings/study_resist.py`).
+
+- **Method:** Holtrop and Mennen (1982), with the ITTC-57 friction line, for three ships of typical size: a 180 m bulk carrier, a 300 m container ship and an 85 m coaster.
+- **Lab:** sliders for the speed, the fouling of the hull and the length of the voyage. It shows the ship with her own waves (the length to scale), the resistance in four parts, the power against speed beside an exact cube, and a table that compares with sailing 10% slower.
+- **Limits, also stated in the lab:** calm deep water, fixed propulsive efficiency and fuel rate, main engine only.
+- **Also added:** five worked examples (54 in all), a formula sheet section with four entries, three questions, key words and sources.
+- **Checked:** `tools/tests/resist.test.mjs` compares the method with the example ship printed in the paper, and the numbers in the lesson with the lab.
+
 ## Not planned
 
 - Seakeeping and ship motions: they need more than a box model to be honest.

@@ -151,7 +151,7 @@ CSS = ('/*HOME*/.hm{display:flex;flex-direction:column;gap:38px}.hm-hero{positio
 JS = r"""/*HOME*/
 const picOf = (kind, id) => (typeof window !== 'undefined' && window.SK_BASE || '') + 'pics/' + kind + '/' + id + '.webp';
 const LESSON_TOPICS = [
-  ['Handling a ship', ['mooring', 'docking', 'propulsion', 'turning', 'anchoring', 'lights', 'locks', 'pilot']],
+  ['Handling a ship', ['mooring', 'docking', 'propulsion', 'resist', 'turning', 'anchoring', 'lights', 'locks', 'pilot']],
   ['Cargo and stability', ['cargo', 'stability', 'hydro', 'loadline', 'stowage', 'tankcargo', 'roro']],
   ['Building and upkeep', ['shipbuild', 'hogsag', 'materials', 'corrosion']],
   ['Work and safety at sea', ['jackup', 'anchorhandling', 'trawl', 'helideck', 'lifeboats']],

@@ -3767,3 +3767,155 @@ qvzzlz	De GZ-kromme en de hoek van de grootste GZ
 a6ewbk	Grootste GZ
 1w9lptr	IS Code: de grootste GZ hoort bij 25° of meer te liggen
 1r09av8	De romp is 180 m lang, 32 m breed en 18 m hoog en is met een formule getekend: geen echt schip heeft precies deze vorm. Het water is zeewater van 1,025 t/m³. In de GZ-kromme is het dek gesloten, zijn er geen luiken of dekhuis en verandert de trim niet tijdens het hellen. MCTC gebruikt zoals gebruikelijk de BM in de lengte in plaats van de GM.
+1xgw8fg	Weerstand en vermogen
+1vy6vob	Wrijving
+mk7bdf	Een varende romp sleept het water mee dat hem raakt, en die laag sleept de volgende mee. Dat is wrijving. Bij normale snelheden is dit het grootste deel van de weerstand van een groot vrachtschip. De wrijving groeit met het natte oppervlak van de romp, en een ruwe of aangegroeide romp maakt het erger.
+kg75wu	Golven maken
+h5h9yp	Een schip steekt ook energie in golven. Hoe harder het vaart, hoe langer zijn golven worden. Bij lage snelheid passen er veel korte golven langs de romp. Wordt de golf langer ten opzichte van het schip, dan graaft het een kuil voor zichzelf en schiet deze weerstand omhoog. Het getal van Froude laat zien hoe dichtbij dat is.
+8wkp8h	Van de motor naar het water
+2t9hv0	Vermogen is kracht maal snelheid: de weerstand maal de snelheid van het schip. Maar de motor moet meer leveren. In de as en de lagers gaat een beetje verloren, en veel meer bij de schroef, die een stroom wervelend water achterlaat. Van het motorvermogen beweegt ongeveer 70% het schip.
+150cyh9	Iets sneller, veel meer vermogen
+6ee9ta	De weerstand groeit minstens met het kwadraat van de snelheid. Vermogen is weerstand maal snelheid, dus het groeit ruwweg met de derde macht: twee keer zo snel vraagt ongeveer acht keer zoveel vermogen. Als de golven groeien, is het nog meer. Dit is een containerschip van 300 m lang.
+1k3ckmg	Langzaam varen (slow steaming)
+1o5a65q	Over dezelfde afstand heeft het langzamere schip veel minder vermogen nodig, maar wel langer. De brandstof voor de reis daalt ruwweg met het kwadraat van de snelheid. Hier gaat het schip van 21 naar 17 knopen: het komt ruim twee dagen later aan en verbruikt 38% minder. Probeer het in het lab hieronder.
+hjxu47	De romp sleept water mee
+igzfgi	Van dichtbij: de romp en het water ernaast
+1lk3bfj	Verder weg blijft het water stil
+16eltgp	Schip van 180 m, 14 knopen: korte golven
+1iwkquz	Hetzelfde schip, 33 knopen: één lange golf
+qdm38q	De golf is zo lang als het schip
+2x1y1j	Motor: 100%
+58ol0k	Na de as: 98%
+tcbv9	Beweegt het schip: ongeveer 70%
+ibku11	Motorvermogen (MW)
+3cvxju	Snelheid (knopen)
+cz8ic3	21 knopen: 9,9 dagen voor 5.000 zeemijl
+1f2t4gt	1.200 t brandstof
+13zbr9f	17 knopen: 12,3 dagen
+14h0j29	740 t brandstof
+1gfswu8	J. Holtrop and G. G. J. Mennen, An approximate power prediction method, International Shipbuilding Progress 29 (1982)
+ibcl7k	De methode achter het lab: de weerstand berekend uit de hoofdafmetingen van een schip.
+8fyfxe	ITTC Recommended Procedure 7.5-02-02-01, Resistance Test
+1l0083l	Hoe sleeptanks de weerstand meten, met de wrijvingslijn ITTC-57.
+1wkfcgu	MARPOL, bijlage VI, hoofdstuk 4
+1hgpmvr	Energie-efficiëntie van schepen: EEDI, EEXI en het label voor koolstofintensiteit (CII).
+167kz5g	A. F. Molland, S. R. Turnock and D. A. Hudson, Ship Resistance and Propulsion (Cambridge University Press)
+ye1dcn	Leerboek: wrijving, golven, schroeven en vermogen.
+k05o31	Een schip heeft een waterlijn van {L} m en vaart {k} knopen. Bereken het getal van Froude. Eén knoop is {c} m/s.
+12ttq0t	Snelheid: {k} × {c} = {v} m/s.
+12c8esj	√(g × L) = √({g} × {L}) = {q} m/s.
+tlu6pn	Fn = {v} ÷ {q} = {F}.
+1tcwkd7	Een romp heeft een nat oppervlak van {S} m² en vaart {v} m/s in zeewater ({r} t/m³). Het getal van Reynolds is {e} × 10⁹. Bereken met de lijn ITTC-57 de wrijving in kN.
+1mjw8kp	log₁₀ Re = {lg}.
+1g1elwm	C_F = {a} ÷ ({lg} − 2)² = {C} × 10⁻³.
+1m4cv80	R_F = ½ × {r} × {v}² × {S} × {C} × 10⁻³ = {F} kN.
+72n9da	Bij {k} knopen is de weerstand van een schip {T} kN. Het voortstuwingsrendement is {h} en het asrendement {s}. Bereken het motorvermogen in kW. Eén knoop is {c} m/s.
+oe31f	Effectief vermogen: P_E = {T} × {v} = {E} kW.
+o5w2ls	Motorvermogen: {E} ÷ ({h} × {s}) = {B} kW.
+uj7s66	Een schip verbruikt {F} t brandstof per dag bij {a} knopen. In plaats daarvan vaart het {n} zeemijl met {b} knopen. Neem aan dat het verbruik per dag met de derde macht van de snelheid groeit. Hoeveel brandstof verbruikt het op de reis?
+iyo3mm	Brandstof per dag bij {b} knopen: {F} × ({b} ÷ {a})³ = {D} t.
+e3f9gq	Tijd: {n} ÷ {b} ÷ 24 = {t} dagen.
+1akiipe	Brandstof voor de reis: {D} × {t} = {T} t.
+1umscxk	Een golf die meeloopt met een schip met snelheid v heeft een lengte λ = 2π · v² / g. Bij welke snelheid in knopen is de golf zo lang als een schip van {L} m? Eén knoop is {c} m/s.
+h3r5au	Stel λ = L: v = √(g · L / 2π) = √({g} × {L} ÷ 2π) = {v} m/s.
+1vz9osr	In knopen: {v} ÷ {c} = {k}.
+1lfvbrj	Vrachtschepen blijven ruim onder deze snelheid. Alleen snelle schepen met een slanke of planerende romp gaan erboven.
+xxd0mk	knopen
+qqjvnz	Wat remt een groot vrachtschip bij normale snelheid het meest?
+1r7l88z	De wind op het dekhuis
+1fcffmr	De golven die het maakt
+lofw11	De wrijving van het water langs de romp
+xgj6he	Bij normale snelheden is wrijving het grootste deel. De golven nemen het pas over als het schip harder vaart.
+urx5hw	Een schip verdubbelt zijn snelheid. Hoeveel vermogen heeft het ongeveer nodig?
+1drktae	Twee keer zoveel
+n2ya82	Ongeveer acht keer zoveel
+1gb575	Ongeveer vier keer zoveel
+ljm9rv	Vermogen groeit ruwweg met de derde macht van de snelheid: 2 × 2 × 2 = 8. Maakt het schip grote golven, dan is het nog meer.
+58fh0z	Waarom verbruikt een langzamer schip op dezelfde reis minder brandstof?
+7d37k2	De motor draait korter
+1cn9tk2	Het ligt hoger in het water
+p59d4s	Het heeft veel minder vermogen nodig, en dat weegt zwaarder dan de langere tijd
+dnnvd0	Het vaart langer, maar het vermogen daalt veel sneller dan de tijd toeneemt. De brandstof daalt ruwweg met het kwadraat van de snelheid.
+1jamndy	Vermogen
+anepsy	Vermogen is arbeid per seconde: kracht maal afstand gedeeld door tijd, dus kracht maal snelheid. Op de fiets voel je hetzelfde. Twee keer zo hard rijden kost veel meer dan twee keer zoveel inspanning, omdat de weerstand ook groeit.
+2410g	Weerstand
+26kwrp	De kracht die het schip tegenhoudt. Bij een vaste snelheid moet de stuwkracht van de schroef even groot zijn.
+3tsa01	Eén zeemijl per uur: 1,852 km/u, of 0,514 m/s.
+u7ust7	Getal van Froude
+s935tm	De snelheid vergeleken met de lengte van het schip. Het zegt hoe groot de golven zijn. Grote vrachtschepen varen bij ongeveer 0,15 tot 0,25.
+sxa7ml	Voortstuwingsrendement
+1qqasv	Het deel van het vermogen bij de schroef dat het schip echt beweegt, ongeveer 0,65 tot 0,75.
+8zg97y	kW en MW
+1lhz7g7	Kilowatt en megawatt. 1 MW is 1.000 kW, ongeveer het vermogen van tien gezinsauto's.
+1vfqjm1	v
+nvj136	snelheid van het schip (m/s); één knoop is 0,514 m/s
+3xnb4x	R_T, R_F
+u9buil	totale weerstand en wrijving (kN)
+1ne22hu	S
+1ls6jk0	nat oppervlak van de romp (m²)
+1f2g7ag	ν
+drvm8k	kinematische viscositeit van het water; zeewater van 15 °C: 1,19 × 10⁻⁶ m²/s
+1p9qm80	Re, Fn, C_F
+fdboa7	getal van Reynolds, getal van Froude, wrijvingscoëfficiënt (geen eenheid)
+1gqdtga	λ
+1o8i1tc	lengte van een golf (m)
+1awkjyw	P_E, P_B
+douxz9	effectief vermogen, dat de romp beweegt, en motorvermogen (kW)
+10s7c2c	η_D, η_S
+1fwdmq4	rendement van de voortstuwing en van de as
+y2of1e	Weerstand en voortstuwing
+1my7855	Wrijving (ITTC-57)
+muavou	Re = v · L / ν
+9qqtso	C_F = 0,075 / (log₁₀ Re − 2)²
+7sb9fc	R_F = ½ · ρ · v² · S · C_F
+11rtpxe	De druk van het bewegende water is ½·ρ·v². Wrijving is een klein deel C_F daarvan, over het hele natte oppervlak. De lijn voor C_F is in 1957 door de sleeptanks afgesproken, op basis van proeven met platen en modellen. Met ρ in t/m³ is de uitkomst in kN.
+16c14zm	Getal van Froude en de golf van het schip
+uch0yi	Fn = v / √(g · L)
+8xg0wc	λ = 2π · v² / g
+nsff41	λ / L = 2π · Fn²
+1ft6rqf	Een golf in diep water met lengte λ loopt met v = √(g·λ / 2π). De golven van een schip houden het bij, dus hun snelheid is die van het schip, en dat bepaalt hun lengte. Bij Fn = 0,4 is de golf zo lang als het schip. Modellen worden bij hetzelfde getal van Froude gesleept als het schip, zodat hun golven dezelfde vorm hebben.
+15q044i	P_E = R_T · v
+9kg51r	P_B = P_E / (η_D · η_S)
+h4hduf	Arbeid is kracht maal afstand, dus vermogen is kracht maal snelheid. Met R in kN en v in m/s is de uitkomst in kW. De motor moet ook de verliezen bij de schroef en in de as dekken.
+1r41i2k	Snelheid, vermogen en brandstof
+aaqe0i	vermogen ≈ constante · v³
+1ru40hh	brandstof voor een reis ≈ constante · v²
+1v4f53n	Groeit de weerstand met v², dan groeit het vermogen met v³. De reistijd daalt met 1/v, dus de brandstof, vermogen maal tijd, groeit met v². Waar golven meetellen, groeien beide sneller.
+1yk4cdh	Golflengte {l} m
+hwk5qd	Het schip van opzij met de golven die het maakt, {l} m lang; het schip is {s} m lang
+8bapcv	Vorm van de romp
+z65pks	Ruwheid en lucht
+1f5tpqd	Golven
+1p53lb8	Weerstand (kN)
+18tbomy	precies de derde macht van de snelheid
+18b8w0s	Weerstand tegen snelheid, gestapeld: wrijving, vorm van de romp, ruwheid en lucht, golven
+1aoiswu	Motorvermogen tegen snelheid
+1ngjpzs	{d} dagen
+60nusa	Motorvermogen
+kqba9g	Brandstof per dag
+o62mh9	Tijd voor de reis
+1kply26	Brandstof voor de reis
+fb6ckk	CO₂ voor de reis
+ogvq3m	Getal van Reynolds: Re = v · L / ν = {Re} × 10⁹. Wrijvingslijn van de ITTC: C_F = {a} / (log₁₀ Re − 2)² = {CF} × 10⁻³.
+yqytk2	Wrijving van de schone romp: ½ · ρ · v² · S · C_F = {fr} kN, met een nat oppervlak S van {S} m² en v = {v} m/s.
+bpr7vz	Getal van Froude: Fn = v / √(g · L) = {Fn}. Het bepaalt hoe groot de golven zijn.
+1cc7ozk	Tel de andere delen erbij: R = {R} kN. Vermogen om de romp te bewegen: P_E = R · v = {PE}.
+lnet4a	Motorvermogen: P_B = P_E / (η_D · η_S) = {PE} / ({e} × {sh}) = {PB}.
+wpl7h9	Bij deze snelheid maakt het schip nauwelijks golven. Bijna al het vermogen gaat naar wrijving, dus een schone romp telt het zwaarst.
+1qxo3lo	Golven nemen nu {p}% van de weerstand en groeien snel: elke extra knoop is erg duur.
+jn2xwk	Schepen van dit soort varen meestal ongeveer {v} knopen.
+5ry4c4	De aangegroeide romp kost bij deze snelheid {t} t brandstof per dag meer dan een schone.
+1859tpg	Probeer het: kies een snelheid
+h66bmm	Kies een schip en verander de snelheid. Het lab berekent wat het schip tegenhoudt, hoeveel vermogen de motor moet leveren en hoeveel brandstof het op de reis verbruikt. Vergelijk dat met 10% langzamer varen.
+1h56cdj	Bulkcarrier, 180 m
+1ttncpc	Containerschip, 300 m
+15xwg3m	Kustvaarder, 85 m
+1uqnwha	Extra wrijving door aangroei
+iiryou	Lengte van de reis
+1t7pk7e	{n} zeemijl
+inxnsv	Deze snelheid, en 10% langzamer
+196dbgu	Deze snelheid
+1xuy14z	10% langzamer
+18wuq59	Verschil
+13jyob6	Hoe de getallen worden berekend
+zwfbju	De weerstand volgt de methode van Holtrop en Mennen (1982), die scheepsbouwkundigen voor een eerste schatting gebruiken. De drie schepen hebben typische afmetingen en zijn geen echte schepen. Kalm, diep zeewater, geen wind en geen stroom; op zee heeft een motor ongeveer 15% extra marge nodig. Het lab rekent met 170 g brandstof per kWh en een vast schroefrendement, en telt alleen de hoofdmotor.

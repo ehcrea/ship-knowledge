@@ -3767,3 +3767,155 @@ qvzzlz	GZ eğrisi ve en büyük GZ açısı
 a6ewbk	En büyük GZ
 1w9lptr	IS Code: en büyük GZ 25° veya daha büyük açıda olmalıdır
 1r09av8	Tekne 180 m boyunda, 32 m genişliğinde ve 18 m derinliğindedir ve bir formülle çizilir: hiçbir gerçek gemi tam bu şekilde değildir. Su, 1,025 t/m³ yoğunluğunda deniz suyudur. GZ eğrisinde güverte kapalıdır, ambar ağzı veya üst yapı yoktur ve gemi yatarken trim değişmez. MCTC'de, alışıldığı gibi, GM yerine boyuna BM kullanılır.
+1xgw8fg	Direnç ve güç
+1vy6vob	Sürtünme
+mk7bdf	Hareket eden tekne kendisine değen suyu sürükler, o tabaka da bir sonrakini sürükler. Buna sürtünme denir. Normal hızlarda büyük bir yük gemisinin direncinin en büyük bölümü budur. Teknenin ıslak yüzeyiyle birlikte artar; pürüzlü veya yosun ve midye tutmuş bir tekne bunu daha da büyütür.
+kg75wu	Dalga oluşturmak
+h5h9yp	Gemi dalgalara da enerji harcar. Ne kadar hızlı giderse dalgaları o kadar uzar. Düşük hızda tekne boyunca birçok kısa dalga sığar. Dalga gemiye göre uzadıkça gemi kendine bir çukur kazar ve bu direnç hızla yükselir. Froude sayısı, geminin buna ne kadar yakın olduğunu gösterir.
+8wkp8h	Makineden suya
+2t9hv0	Güç, kuvvet çarpı hızdır: direnç çarpı geminin hızı. Ama makine bundan fazlasını vermelidir. Şaftta ve yataklarında az bir kayıp olur, arkasında dönen bir su akıntısı bırakan pervanede ise çok daha fazlası. Makine gücünün yaklaşık %70'i gemiyi yürütür.
+150cyh9	Biraz daha hızlı, çok daha fazla güç
+6ee9ta	Direnç en az hızın karesiyle artar. Güç direnç çarpı hız olduğundan kabaca hızın küpüyle artar: iki kat hız yaklaşık sekiz kat güç ister. Dalgalar büyüyünce daha da fazlası gerekir. Bu, 300 m boyunda bir konteyner gemisidir.
+1k3ckmg	Yavaş seyir
+1o5a65q	Aynı mesafede yavaş gemi çok daha az güce, ama daha uzun süre ihtiyaç duyar. Sefer yakıtı kabaca hızın karesiyle azalır. Burada gemi 21 knottan 17 knota iniyor: iki günden fazla geç varıyor ve %38 daha az yakıyor. Aşağıdaki laboratuvarda dene.
+hjxu47	Tekne suyu kendisiyle sürükler
+igzfgi	Yakından: tekne ve yanındaki su
+1lk3bfj	Daha uzakta su durgun kalır
+16eltgp	180 m'lik gemi, 14 knot: kısa dalgalar
+1iwkquz	Aynı gemi, 33 knot: tek uzun dalga
+qdm38q	Dalga gemi kadar uzun
+2x1y1j	Makine: %100
+58ol0k	Şafttan sonra: %98
+tcbv9	Gemiyi yürüten: yaklaşık %70
+ibku11	Makine gücü (MW)
+3cvxju	Hız (knot)
+cz8ic3	21 knot: 5.000 deniz mili için 9,9 gün
+1f2t4gt	1.200 t yakıt
+13zbr9f	17 knot: 12,3 gün
+14h0j29	740 t yakıt
+1gfswu8	J. Holtrop and G. G. J. Mennen, An approximate power prediction method, International Shipbuilding Progress 29 (1982)
+ibcl7k	Laboratuvarın dayandığı yöntem: direnç, geminin ana ölçülerinden hesaplanır.
+8fyfxe	ITTC Recommended Procedure 7.5-02-02-01, Resistance Test
+1l0083l	Model havuzlarının direnci nasıl ölçtüğü; ITTC-57 sürtünme çizgisiyle birlikte.
+1wkfcgu	MARPOL, Ek VI, Bölüm 4
+1hgpmvr	Gemilerin enerji verimliliği: EEDI, EEXI ve karbon yoğunluğu notu (CII).
+167kz5g	A. F. Molland, S. R. Turnock and D. A. Hudson, Ship Resistance and Propulsion (Cambridge University Press)
+ye1dcn	Ders kitabı: sürtünme, dalgalar, pervaneler ve güç.
+k05o31	Su hattı boyu {L} m olan bir gemi {k} knotla gidiyor. Froude sayısını bul. Bir knot {c} m/s'dir.
+12ttq0t	Hız: {k} × {c} = {v} m/s.
+12c8esj	√(g × L) = √({g} × {L}) = {q} m/s.
+tlu6pn	Fn = {v} ÷ {q} = {F}.
+1tcwkd7	Bir teknenin ıslak yüzeyi {S} m² ve deniz suyunda ({r} t/m³) {v} m/s hızla ilerliyor. Reynolds sayısı {e} × 10⁹. ITTC-57 çizgisiyle sürtünmeyi kN olarak bul.
+1mjw8kp	log₁₀ Re = {lg}.
+1g1elwm	C_F = {a} ÷ ({lg} − 2)² = {C} × 10⁻³.
+1m4cv80	R_F = ½ × {r} × {v}² × {S} × {C} × 10⁻³ = {F} kN.
+72n9da	{k} knotta bir geminin direnci {T} kN. Sevk verimi {h}, şaft verimi {s}. Makine gücünü kW olarak bul. Bir knot {c} m/s'dir.
+oe31f	Efektif güç: P_E = {T} × {v} = {E} kW.
+o5w2ls	Makine gücü: {E} ÷ ({h} × {s}) = {B} kW.
+uj7s66	Bir gemi {a} knotta günde {F} t yakıt yakıyor. Bunun yerine {n} deniz milini {b} knotla gidiyor. Günlük yakıtın hızın küpüyle arttığını kabul et. Seferde ne kadar yakıt yakar?
+iyo3mm	{b} knotta günlük yakıt: {F} × ({b} ÷ {a})³ = {D} t.
+e3f9gq	Süre: {n} ÷ {b} ÷ 24 = {t} gün.
+1akiipe	Sefer yakıtı: {D} × {t} = {T} t.
+1umscxk	v hızındaki bir gemiyle birlikte ilerleyen dalganın boyu λ = 2π · v² / g'dir. Dalga hangi hızda, knot olarak, {L} m'lik bir gemi kadar uzun olur? Bir knot {c} m/s'dir.
+h3r5au	λ = L yaz: v = √(g · L / 2π) = √({g} × {L} ÷ 2π) = {v} m/s.
+1vz9osr	Knot olarak: {v} ÷ {c} = {k}.
+1lfvbrj	Yük gemileri bu hızın çok altında kalır. Yalnızca ince veya kayan tekneli hızlı gemiler bunu aşar.
+xxd0mk	knot
+qqjvnz	Büyük bir yük gemisini normal hızında en çok ne yavaşlatır?
+1r7l88z	Üst yapıya çarpan rüzgâr
+1fcffmr	Oluşturduğu dalgalar
+lofw11	Suyun tekne boyunca sürtünmesi
+xgj6he	Normal hızlarda en büyük bölüm sürtünmedir. Dalgalar ancak gemi daha hızlı gidince öne geçer.
+urx5hw	Bir gemi hızını iki katına çıkarıyor. Yaklaşık ne kadar daha çok güç gerekir?
+1drktae	İki katı
+n2ya82	Yaklaşık sekiz katı
+1gb575	Yaklaşık dört katı
+ljm9rv	Güç kabaca hızın küpüyle artar: 2 × 2 × 2 = 8. Gemi büyük dalgalar oluşturunca daha da fazladır.
+58fh0z	Daha yavaş bir gemi aynı seferde neden daha az yakıt yakar?
+7d37k2	Makinesi daha kısa süre çalışır
+1cn9tk2	Suda daha yüksek yüzer
+p59d4s	Çok daha az güç gerekir ve bu, uzayan süreden ağır basar
+dnnvd0	Daha uzun yol alır, ama güç, sürenin arttığından çok daha hızlı azalır. Yakıt kabaca hızın karesiyle düşer.
+1jamndy	Güç
+anepsy	Güç, saniye başına iştir: kuvvet çarpı yol bölü zaman, yani kuvvet çarpı hız. Bisiklet süren biri de aynısını hisseder. İki kat hızlı gitmek iki kattan çok daha fazla çaba ister, çünkü direnç de artar.
+2410g	Direnç
+26kwrp	Gemiyi geri tutan kuvvet. Sabit hızda pervanenin itmesi buna eşit olmalıdır.
+3tsa01	Saatte bir deniz mili: 1,852 km/sa veya 0,514 m/s.
+u7ust7	Froude sayısı
+s935tm	Geminin boyuna göre hızı. Dalgalarının ne kadar büyük olduğunu gösterir. Büyük yük gemileri yaklaşık 0,15 ile 0,25 arasında seyreder.
+sxa7ml	Sevk verimi
+1qqasv	Pervanedeki gücün gemiyi gerçekten yürüten bölümü, yaklaşık 0,65 ile 0,75.
+8zg97y	kW ve MW
+1lhz7g7	Kilovat ve megavat. 1 MW, 1.000 kW'tır; yaklaşık on aile otomobilinin gücü.
+1vfqjm1	v
+nvj136	geminin hızı (m/s); bir knot 0,514 m/s'dir
+3xnb4x	R_T, R_F
+u9buil	toplam direnç ve sürtünme (kN)
+1ne22hu	S
+1ls6jk0	teknenin ıslak yüzeyi (m²)
+1f2g7ag	ν
+drvm8k	suyun kinematik viskozitesi; 15 °C'de deniz suyu: 1,19 × 10⁻⁶ m²/s
+1p9qm80	Re, Fn, C_F
+fdboa7	Reynolds sayısı, Froude sayısı, sürtünme katsayısı (birimsiz)
+1gqdtga	λ
+1o8i1tc	dalga boyu (m)
+1awkjyw	P_E, P_B
+douxz9	tekneyi yürüten efektif güç ve makine gücü (kW)
+10s7c2c	η_D, η_S
+1fwdmq4	sevk verimi ve şaft verimi
+y2of1e	Direnç ve sevk
+1my7855	Sürtünme (ITTC-57)
+muavou	Re = v · L / ν
+9qqtso	C_F = 0,075 / (log₁₀ Re − 2)²
+7sb9fc	R_F = ½ · ρ · v² · S · C_F
+11rtpxe	Hareket eden suyun basıncı ½·ρ·v²'dir. Sürtünme, bütün ıslak yüzeyde bunun küçük bir C_F kadarıdır. C_F çizgisi, levha ve model deneylerine dayanarak 1957'de model havuzlarınca kabul edildi. ρ t/m³ olunca sonuç kN çıkar.
+16c14zm	Froude sayısı ve geminin dalgası
+uch0yi	Fn = v / √(g · L)
+8xg0wc	λ = 2π · v² / g
+nsff41	λ / L = 2π · Fn²
+1ft6rqf	Derin suda λ boyundaki bir dalga v = √(g·λ / 2π) hızıyla ilerler. Geminin dalgaları ona ayak uydurur; hızları geminin hızıdır ve bu da boylarını belirler. Fn = 0,4'te dalga gemi kadar uzundur. Modeller, dalgaları aynı biçimde olsun diye gemiyle aynı Froude sayısında çekilir.
+15q044i	P_E = R_T · v
+9kg51r	P_B = P_E / (η_D · η_S)
+h4hduf	İş, kuvvet çarpı yoldur; bu yüzden güç, kuvvet çarpı hızdır. R kN, v m/s olunca sonuç kW çıkar. Makine, pervanedeki ve şafttaki kayıpları da karşılamalıdır.
+1r41i2k	Hız, güç ve yakıt
+aaqe0i	güç ≈ sabit · v³
+1ru40hh	sefer yakıtı ≈ sabit · v²
+1v4f53n	Direnç v² ile artarsa güç v³ ile artar. Sefer süresi 1/v ile kısalır; bu yüzden güç çarpı zaman olan yakıt v² ile artar. Dalgaların önemli olduğu yerde ikisi de bundan hızlı artar.
+1yk4cdh	Dalga boyu {l} m
+hwk5qd	Gemi yandan, oluşturduğu {l} m boyundaki dalgalarla; gemi {s} m boyunda
+8bapcv	Teknenin biçimi
+z65pks	Pürüzlülük ve hava
+1f5tpqd	Dalgalar
+1p53lb8	Direnç (kN)
+18tbomy	tam olarak hızın küpü
+18b8w0s	Hıza göre direnç, üst üste: sürtünme, teknenin biçimi, pürüzlülük ve hava, dalgalar
+1aoiswu	Hıza göre makine gücü
+1ngjpzs	{d} gün
+60nusa	Makine gücü
+kqba9g	Günlük yakıt
+o62mh9	Sefer süresi
+1kply26	Sefer yakıtı
+fb6ckk	Seferin CO₂'si
+ogvq3m	Reynolds sayısı: Re = v · L / ν = {Re} × 10⁹. ITTC sürtünme çizgisi: C_F = {a} / (log₁₀ Re − 2)² = {CF} × 10⁻³.
+yqytk2	Temiz teknenin sürtünmesi: ½ · ρ · v² · S · C_F = {fr} kN; ıslak yüzey S {S} m², v = {v} m/s.
+bpr7vz	Froude sayısı: Fn = v / √(g · L) = {Fn}. Dalgaların ne kadar büyük olduğunu belirler.
+1cc7ozk	Öbür bölümleri ekle: R = {R} kN. Tekneyi yürüten güç: P_E = R · v = {PE}.
+lnet4a	Makine gücü: P_B = P_E / (η_D · η_S) = {PE} / ({e} × {sh}) = {PB}.
+wpl7h9	Bu hızda neredeyse hiç dalga oluşturmuyor. Gücün hemen hepsi sürtünmeye gidiyor; bu yüzden en önemlisi temiz bir teknedir.
+1qxo3lo	Dalgalar artık direncin %{p} kadarını alıyor ve hızla büyüyor: her fazladan knot çok pahalı.
+jn2xwk	Bu tür gemiler genellikle yaklaşık {v} knotla seyreder.
+5ry4c4	Kirli tekne bu hızda temiz bir tekneden günde {t} t fazla yakıt harcar.
+1859tpg	Dene: bir hız seç
+h66bmm	Bir gemi seç ve hızı değiştir. Laboratuvar gemiyi neyin yavaşlattığını, makinesinin ne kadar güç vermesi gerektiğini ve seferde ne kadar yakıt yaktığını hesaplar. Sonra %10 daha yavaş gitmekle karşılaştır.
+1h56cdj	Dökme yük gemisi, 180 m
+1ttncpc	Konteyner gemisi, 300 m
+15xwg3m	Koster, 85 m
+1uqnwha	Kirli teknenin ek sürtünmesi
+iiryou	Seferin uzunluğu
+1t7pk7e	{n} deniz mili
+inxnsv	Bu hız ve %10 daha yavaş
+196dbgu	Bu hız
+1xuy14z	%10 yavaş
+18wuq59	Değişim
+13jyob6	Sayılar nasıl hesaplanıyor
+zwfbju	Direnç, gemi mühendislerinin ilk tahmin için kullandığı Holtrop ve Mennen (1982) yöntemiyle hesaplanır. Üç gemi tipik ölçülerdedir, gerçek gemiler değildir. Sakin ve derin deniz suyu, rüzgâr ve akıntı yok; denizde bir makineye yaklaşık %15 fazla pay gerekir. Laboratuvar kWh başına 170 g yakıt ve sabit bir pervane verimi alır, yalnızca ana makineyi sayar.

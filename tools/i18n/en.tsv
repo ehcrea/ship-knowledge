@@ -233,6 +233,17 @@ f27lqf	Close to the wind, the sail pulls much more sideways than forwards. The k
 sm9kq	To reach a place upwind she sails a zigzag. Each time she turns her bow through the wind, she tacks, and the sails change sides. Turning the stern through the wind is a gybe: the boom can sweep across fast and hard, so the sheet is pulled in first and everyone keeps their head down.
 1f1mtzi	Heeling and reefing
 1nej6en	The wind pushes high up in the sails and the keel holds low in the water, so the yacht leans over: she heels. The heavy bulb under the keel pulls her upright again. In a strong wind the crew takes in a reef, which makes the sail smaller. She then sails more upright, is easier to steer and loses little speed.
+1xgw8fg	Resistance and power
+1vy6vob	Friction
+mk7bdf	A moving hull drags along the water that touches it, and that layer drags the next one. This is friction. At normal speeds it is the largest part of the resistance of a big cargo ship. It grows with the wetted surface of the hull, and a rough or overgrown hull makes it worse.
+kg75wu	Making waves
+h5h9yp	A ship also spends energy on waves. The faster she goes, the longer her waves become. At low speed many short waves fit along the hull. As the wave gets longer compared with the ship, she digs a trough for herself and this resistance shoots up. The Froude number shows how close she is to that.
+8wkp8h	From the engine to the water
+2t9hv0	Power is force times speed: the resistance times the speed of the ship. But the engine must give more than that. A little is lost in the shaft and its bearings, and much more at the propeller, which leaves behind a stream of swirling water. Of the power of the engine, about 70% moves the ship.
+150cyh9	A little faster, a lot more power
+6ee9ta	Resistance grows at least with the square of the speed. Power is resistance times speed, so it grows roughly with the cube: twice the speed needs about eight times the power. When the waves grow, it is even more. This is a container ship 300 m long.
+1k3ckmg	Slow steaming
+1o5a65q	Over the same distance, the slower ship needs far less power, but for a longer time. The fuel for the voyage falls roughly with the square of the speed. Here she goes from 21 to 17 knots: she arrives over two days later and burns 38% less. Try it in the lab below.
 1n1e26d	Quay
 1uc1qei	Berth
 l336em	Fenders
@@ -464,6 +475,21 @@ fytaok	F: the centre of the waterplane
 98dd7r	Added up over the ship
 1mcw7gj	Height of M above B
 1vhg88d	Go across at the draught and read the values
+hjxu47	The hull drags water along with it
+igzfgi	Close up: the hull and the water beside it
+1lk3bfj	Further away, the water stays still
+16eltgp	A ship 180 m long at 14 knots: short waves
+1iwkquz	The same ship at 33 knots: one long wave
+qdm38q	The wave is as long as the ship
+2x1y1j	Engine: 100%
+58ol0k	After the shaft: 98%
+tcbv9	Moves the ship: about 70%
+ibku11	Power of the engine (MW)
+3cvxju	Speed (knots)
+cz8ic3	21 knots: 9.9 days for 5,000 nautical miles
+1f2t4gt	1,200 t of fuel
+13zbr9f	17 knots: 12.3 days
+14h0j29	740 t of fuel
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -706,6 +732,14 @@ m4bpvj	IMO Intact Stability Code 2008 (IS Code), Part A, 2.2
 lzazae	Textbook: centre of gravity, metacentre, GZ curves and free surface.
 vnbl7z	The largest righting lever should come at an angle of heel of 25° or more.
 1i5jo36	Textbook: Simpson's rules, TPC, trim, hydrostatic curves and KN cross curves.
+1gfswu8	J. Holtrop and G. G. J. Mennen, An approximate power prediction method, International Shipbuilding Progress 29 (1982)
+ibcl7k	The method behind the lab: resistance worked out from the main sizes of a ship.
+8fyfxe	ITTC Recommended Procedure 7.5-02-02-01, Resistance Test
+1l0083l	How towing tanks measure resistance, with the ITTC-57 friction line.
+1wkfcgu	MARPOL, Annex VI, Chapter 4
+1hgpmvr	Energy efficiency of ships: EEDI, EEXI and the carbon intensity rating (CII).
+167kz5g	A. F. Molland, S. R. Turnock and D. A. Hudson, Ship Resistance and Propulsion (Cambridge University Press)
+ye1dcn	Textbook: friction, waves, propellers and power.
 1crpeap	International Convention on Load Lines 1966, and its 1988 Protocol
 be1riq	Freeboard, the load line mark and the seasonal zones.
 znxrnv	How deep a ship may be loaded.
@@ -942,6 +976,41 @@ t5lkp9	The largest is at {m}°. The IS Code asks for 25° or more. To find the e
 1xbg1fi	A ship is {L} m long and {B} m wide and floats at {T} m in sea water ({r} t/m³). Her block coefficient is {c}. Find her displacement.
 1n1bx5v	Underwater volume: ∇ = C_B × L × B × T = {c} × {L} × {B} × {T} = {V} m³.
 1gm4wde	Displacement: {V} × {r} = {D} t.
+k05o31	A ship has a waterline {L} m long and sails at {k} knots. Find her Froude number. One knot is {c} m/s.
+12ttq0t	Speed: {k} × {c} = {v} m/s.
+12c8esj	√(g × L) = √({g} × {L}) = {q} m/s.
+tlu6pn	Fn = {v} ÷ {q} = {F}.
+1tcwkd7	A hull has a wetted surface of {S} m² and moves at {v} m/s in sea water ({r} t/m³). The Reynolds number is {e} × 10⁹. Use the ITTC-57 line to find the friction in kN.
+1mjw8kp	log₁₀ Re = {lg}.
+1g1elwm	C_F = {a} ÷ ({lg} − 2)² = {C} × 10⁻³.
+1m4cv80	R_F = ½ × {r} × {v}² × {S} × {C} × 10⁻³ = {F} kN.
+72n9da	At {k} knots the resistance of a ship is {T} kN. The propulsive efficiency is {h} and the shaft efficiency {s}. Find the power of the engine in kW. One knot is {c} m/s.
+oe31f	Effective power: P_E = {T} × {v} = {E} kW.
+o5w2ls	Power of the engine: {E} ÷ ({h} × {s}) = {B} kW.
+uj7s66	A ship burns {F} t of fuel a day at {a} knots. She sails {n} nautical miles at {b} knots instead. Take the fuel a day as growing with the cube of the speed. How much fuel does she burn on the voyage?
+iyo3mm	Fuel a day at {b} knots: {F} × ({b} ÷ {a})³ = {D} t.
+e3f9gq	Time: {n} ÷ {b} ÷ 24 = {t} days.
+1akiipe	Fuel for the voyage: {D} × {t} = {T} t.
+1umscxk	A wave that runs along with a ship at speed v has a length λ = 2π · v² / g. At what speed in knots is the wave as long as a ship of {L} m? One knot is {c} m/s.
+h3r5au	Put λ = L: v = √(g · L / 2π) = √({g} × {L} ÷ 2π) = {v} m/s.
+1vz9osr	In knots: {v} ÷ {c} = {k}.
+1lfvbrj	Cargo ships stay well below this speed. Only fast ships with slender or planing hulls go beyond it.
+xxd0mk	knots
+qqjvnz	What holds a big cargo ship back most at her normal speed?
+1r7l88z	The wind on the deckhouse
+1fcffmr	The waves she makes
+lofw11	Friction of the water along the hull
+xgj6he	At normal speeds friction is the largest part. The waves take over only when she goes faster.
+urx5hw	A ship doubles her speed. About how much more power does she need?
+1drktae	Twice as much
+n2ya82	About eight times as much
+1gb575	About four times as much
+ljm9rv	Power grows roughly with the cube of the speed: 2 × 2 × 2 = 8. When she makes big waves, it is even more.
+58fh0z	Why does a slower ship burn less fuel on the same voyage?
+7d37k2	Her engine runs for a shorter time
+1cn9tk2	She floats higher in the water
+p59d4s	She needs far less power, which outweighs the longer time
+dnnvd0	She sails longer, but the power falls much faster than the time grows. The fuel falls roughly with the square of the speed.
 mazbu0	What does TPC tell you?
 nd377k	How many tonnes the ship weighs empty
 iwu53l	How many tonnes sink the ship one centimetre
@@ -1315,6 +1384,8 @@ k8ns1l	A flapping luff means the sail is too far out for this course.
 19jk72l	The keel comes out of the water
 10t7b2u	The boom can sweep across fast and hard
 1k63jx9	That is why the sheet is pulled in first and everyone keeps their head down.
+1jamndy	Power
+anepsy	Power is work per second: force times distance, divided by time, which is force times speed. A cyclist feels the same. Going twice as fast takes far more than twice the effort, because the resistance grows as well.
 1lu1quu	Area under a curve
 11pv42h	The wet area of each slice, drawn along the length of the ship, gives a curve. The area under that curve is the volume. Cutting it into strips and adding them up is integration, the way you find the distance travelled from a graph of speed against time.
 u9hdll	Moments and centre of gravity
@@ -1343,6 +1414,16 @@ n3u72p	Friction and the direction of a force
 g9puu2	Strength, density, stiffness and resistance to corrosion decide which material suits which job. A light, strong material suits a fast boat, a cheap, easy-to-weld one a big cargo ship.
 1pq9a3h	Splitting a force into parts
 1rp8qzo	One slanting force can be split into two at right angles. The pull of the sail has a large sideways part and a small forward part. The keel balances the first, so only the second is left to move the yacht.
+2410g	Resistance
+26kwrp	The force that holds the ship back. At a steady speed, the thrust of the propeller must equal it.
+1brr29j	Knot
+3tsa01	One nautical mile an hour: 1.852 km/h, or 0.514 m/s.
+u7ust7	Froude number
+s935tm	The speed compared with the length of the ship. It tells how large her waves are. Big cargo ships sail at about 0.15 to 0.25.
+sxa7ml	Propulsive efficiency
+1qqasv	The part of the power at the propeller that really moves the ship, about 0.65 to 0.75.
+8zg97y	kW and MW
+1lhz7g7	Kilowatts and megawatts. 1 MW is 1,000 kW, about the power of ten family cars.
 1sb25ra	Draught
 w45lu7	How deep the ship sits: from the water surface down to the keel.
 gak6j6	Waterplane
@@ -1426,6 +1507,22 @@ gdrxn4	F, M
 7x2kw4	second moment of area of the hull section (m⁴), distance from the neutral axis (m), section modulus (m³)
 jfpi7m	σ
 1nsrqr1	bending stress (MPa)
+1vfqjm1	v
+nvj136	speed of the ship (m/s); one knot is 0.514 m/s
+3xnb4x	R_T, R_F
+u9buil	total resistance and friction (kN)
+1ne22hu	S
+1ls6jk0	wetted surface of the hull (m²)
+1f2g7ag	ν
+drvm8k	kinematic viscosity of the water; sea water at 15 °C: 1.19 × 10⁻⁶ m²/s
+1p9qm80	Re, Fn, C_F
+fdboa7	Reynolds number, Froude number, friction coefficient (no unit)
+1gqdtga	λ
+1o8i1tc	length of a wave (m)
+1awkjyw	P_E, P_B
+douxz9	effective power, which moves the hull, and power of the engine (kW)
+10s7c2c	η_D, η_S
+1fwdmq4	efficiency of the propulsion and of the shaft
 17sc7cw	V, m
 lu7bk	volume (m³) and mass (t) of a cargo
 1kjb3r0	n, Q
@@ -1498,6 +1595,24 @@ acuyx5	area under GZ, 0°–30°: ≥ 0.055 m·rad
 1lxiv9w	largest GZ at 25° or more
 1sur7q7	GM₀ ≥ 0.15 m
 upvtin	The areas are energy: how much work wind and waves must do to heel the ship that far. The criteria come from statistics of ships that survived and ships that capsized. 40° is replaced by the angle at which water floods in, if that is smaller.
+y2of1e	Resistance and propulsion
+1my7855	Friction (ITTC-57)
+muavou	Re = v · L / ν
+9qqtso	C_F = 0.075 / (log₁₀ Re − 2)²
+7sb9fc	R_F = ½ · ρ · v² · S · C_F
+11rtpxe	The pressure of the moving water is ½·ρ·v². Friction is a small part C_F of it, over the whole wetted surface. The line for C_F was agreed by the towing tanks in 1957, from tests with plates and models. With ρ in t/m³ the result is in kN.
+16c14zm	Froude number and the wave of the ship
+uch0yi	Fn = v / √(g · L)
+8xg0wc	λ = 2π · v² / g
+nsff41	λ / L = 2π · Fn²
+1ft6rqf	A wave in deep water with length λ runs at v = √(g·λ / 2π). The waves of a ship keep up with her, so their speed is hers, and that sets their length. At Fn = 0.4 the wave is as long as the ship. Models are towed at the same Froude number as the ship, so that their waves have the same shape.
+15q044i	P_E = R_T · v
+9kg51r	P_B = P_E / (η_D · η_S)
+h4hduf	Work is force times distance, so power is force times speed. With R in kN and v in m/s the result is in kW. The engine must also cover the losses at the propeller and in the shaft.
+1r41i2k	Speed, power and fuel
+aaqe0i	power ≈ constant · v³
+1ru40hh	fuel for a voyage ≈ constant · v²
+1v4f53n	If the resistance grows with v², the power grows with v³. The voyage takes a time that falls with 1/v, so the fuel, power times time, grows with v². Where waves matter, both grow faster than this.
 2w9yzy	Longitudinal strength
 y5yqyb	Load, shear force and bending moment
 16lvo4l	q(x) = b(x) − w(x)
@@ -1709,6 +1824,46 @@ qvzzlz	The GZ curve and the angle of maximum GZ
 a6ewbk	Largest GZ
 1w9lptr	IS Code: the largest GZ should come at 25° or more
 1r09av8	The hull is 180 m long, 32 m wide and 18 m deep, drawn by a formula: no real ship has exactly this shape. The water is sea water of 1.025 t/m³. In the GZ curve the deck is closed, there are no hatches or deckhouse, and the trim does not change as she heels. MCTC uses BM lengthwise in place of GM, as is usual.
+1yk4cdh	Wave length {l} m
+hwk5qd	The ship from the side with the waves she makes, {l} m long; the ship is {s} m long
+8bapcv	Shape of the hull
+z65pks	Roughness and air
+1f5tpqd	Waves
+1p53lb8	Resistance (kN)
+18tbomy	exactly the cube of the speed
+18b8w0s	Resistance against speed, stacked: friction, shape of the hull, roughness and air, waves
+1aoiswu	Power of the engine against speed
+1ngjpzs	{d} days
+2w2xwg	Speed
+60nusa	Power of the engine
+kqba9g	Fuel a day
+o62mh9	Time for the voyage
+1kply26	Fuel for the voyage
+fb6ckk	CO₂ for the voyage
+ogvq3m	Reynolds number: Re = v · L / ν = {Re} × 10⁹. Friction line of the ITTC: C_F = {a} / (log₁₀ Re − 2)² = {CF} × 10⁻³.
+yqytk2	Friction of the clean hull: ½ · ρ · v² · S · C_F = {fr} kN, with a wetted surface S of {S} m² and v = {v} m/s.
+bpr7vz	Froude number: Fn = v / √(g · L) = {Fn}. It decides how large the waves are.
+1cc7ozk	Add the other parts: R = {R} kN. Power to move the hull: P_E = R · v = {PE}.
+lnet4a	Power of the engine: P_B = P_E / (η_D · η_S) = {PE} / ({e} × {sh}) = {PB}.
+wpl7h9	She hardly makes waves at this speed. Almost all the power goes into friction, so a clean hull matters most.
+1qxo3lo	Waves now take {p}% of the resistance and grow fast: every extra knot is very expensive.
+jn2xwk	Ships of this kind usually sail at about {v} knots.
+5ry4c4	The fouled hull costs {t} t of fuel a day more than a clean one at this speed.
+1859tpg	Try it: choose a speed
+h66bmm	Choose a ship and move the speed. The lab works out what holds her back, how much power her engine must give, and how much fuel she burns on the voyage. Then compare with sailing 10% slower.
+ccmhen	Ship
+1h56cdj	Bulk carrier, 180 m
+1ttncpc	Container ship, 300 m
+15xwg3m	Coaster, 85 m
+1uqnwha	Extra friction from a fouled hull
+iiryou	Length of the voyage
+1t7pk7e	{n} nautical miles
+inxnsv	This speed, and 10% slower
+196dbgu	This speed
+1xuy14z	10% slower
+18wuq59	Change
+13jyob6	How the numbers are worked out
+zwfbju	The resistance follows the method of Holtrop and Mennen (1982), which naval architects use for a first estimate. The three ships are typical sizes, not real ships. Calm, deep sea water, no wind and no current; at sea an engine needs a margin of about 15% more. The lab takes 170 g of fuel per kWh and a fixed propeller efficiency, and counts only the main engine.
 qsectb	Handling a ship
 9q2gnl	Cargo and stability
 1c643yw	Building and upkeep
@@ -2097,7 +2252,6 @@ kkplb3	Roll on, roll off: cargo that drives on and off on its own wheels over ra
 1rd7vwg	Anchor and windlass
 bhzm8k	The anchor holds the ship in place on the sea bed. The windlass is the winch that lets the anchor chain out and heaves it back in.
 1wjcct0	Speed and distance
-1brr29j	Knot
 1xvvato	The unit of speed at sea: one nautical mile per hour, about 1.85 km/h. A ship doing 20 knots goes about 37 km/h.
 vaup49	Nautical mile
 8y9dx1	1,852 metres: the distance of one minute of latitude on the globe, which is why sea charts use it.
@@ -2223,7 +2377,6 @@ x0jipu	Container ship
 serueh	Capacity
 oc4062	3604 TEU
 yokw26	48,508
-2w2xwg	Speed
 7hyl0g	23.5 knots
 xvhrif	41,615 hp Sulzer
 4d40nv	Steers the ship. Turned by the steering engine, it deflects the water flowing from the propeller and swings the stern to one side.
@@ -3321,7 +3474,6 @@ op5xnq	Barge
 r87023	Hull structure
 1as0du	Hull structure: midship section of a bulk carrier
 y18gbz	A cut straight across the middle of a bulk carrier, looking forward. A steel hull is a long box girder: plates for the skin, and frames, longitudinals and girders inside that keep the plates from buckling.
-ccmhen	Ship
 1hx6q9h	Panamax bulk carrier
 vz2atb	32.2 m
 1lu11u2	Depth
