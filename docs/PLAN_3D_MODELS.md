@@ -105,6 +105,10 @@ cargo hold 2,604. Each model builds in under 100 ms on a laptop, and `app.js` gr
 
 Done when: bow, stern and midship stills look right beside the 2D drawing, and all 17 numbers point to their parts.
 
+**Session 2 built (23 December 2026).** The hull is one formula, the half breadth `Y(x, z)` in `bulk()`: 229 m long, 32.2 m wide,
+20 m deep, draught 14.2 m, block coefficient 0.845, displacement about 85,600 t (`models.test.mjs` checks length and coefficient).
+35,489 triangles, built in about 80 ms; `app.js` is about 13 kB larger, compressed, than before session 1. Not tried on a real phone.
+
 ### Session 3: inside the ship
 
 - **Engine room:** round cylinders, pipes with bends and flanges, valves, pump and generator shapes, gratings, handrails,
