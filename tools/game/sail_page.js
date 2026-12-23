@@ -3,16 +3,18 @@ function sailBlock() {
   const on = SAIL.now(), now = SAIL.windNow(), C = SAIL.crew(), focus = (fn) => () => { fn(); SAIL.focus(); };
   const pill = (on) => 'min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #0B2233;font:inherit;font-size:14px;font-weight:600;' + (on ? 'background:#0B2233;color:#F3F0E8' : 'background:#FFFDF8;color:#0B2233');
   const btn = (label, fn, off) => ({ label, pick: focus(fn), off: off ? 'true' : 'false', style: 'min-height:44px;min-width:44px;padding:0 14px;border-radius:8px;border:1px solid #0B2233;font:inherit;font-size:14px;font-weight:600;background:#FFFDF8;color:#0B2233;' + (off ? 'opacity:.45' : '') });
+  const tile = (n, label, on, fn, ok) => ({ n: ok ? '✓' : n, label, on: on ? 'true' : 'false', pick: focus(fn), dot: 'flex:none;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;' + (ok ? 'background:#1E7F56;color:#FFFFFF' : on ? 'background:#F0A35E;color:#0B2233' : 'background:#E6EEF1;color:#0B2233'), style: 'min-height:52px;padding:8px 12px;border-radius:12px;border:1px solid ' + (on ? '#0B2233;background:#0B2233;color:#F3F0E8' : '#D6CFBF;background:#FFFDF8;color:#0B2233') + ';font:inherit;font-size:15px;font-weight:600;text-align:left;display:flex;gap:10px;align-items:center' });
   const pick = (label, on, fn) => ({ label, on: on ? 'true' : 'false', style: pill(on), pick: focus(fn) });
   const eng = Math.round(C.eng * 100), power = eng ? (eng > 0 ? t('ahead {n}%') : t('astern {n}%')).replace('{n}', Math.abs(eng)) : t('off');
   const gear = SAIL.gear(), X = SAIL.exNow(), W = SAIL.exWords(X), ids = SAIL.exIds(), w = X && W[X.id], i = X ? ids.indexOf(X.id) : -1, les = X && SAIL.exLesson(X.id), go = (id) => () => { SAIL.exercise(id); SAIL.focus(); };
   return {
     ex: {
-      h: t('Exercises'), items: ids.map((id, k) => pick((k + 1) + '. ' + W[id][0] + (SAIL.exDone(id) ? ' ✓' : ''), !!X && X.id === id, () => SAIL.exercise(id))).concat(pick(t('Sail freely'), !X, () => SAIL.exercise(null))),
+      h: t('Exercises'), items: ids.map((id, k) => tile(String(k + 1), W[id][0], !!X && X.id === id, () => SAIL.exercise(id), SAIL.exDone(id))).concat(tile('~', t('Sail freely'), !X, () => SAIL.exercise(null))),
       on: !!X, name: w ? w[0] : '', steps: w ? w[1].map((text, k) => ({ text, mark: k < X.i ? '✓' : String(k + 1), style: 'display:flex;gap:10px;align-items:flex-start;' + (k === X.i ? 'font-weight:700;color:#0B2233' : 'color:#4A5A66'), dot: 'flex:none;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;' + (k < X.i ? 'background:#1E7F56;color:#FFFFFF' : k === X.i ? 'background:#0B2233;color:#F3F0E8' : 'border:1px solid #4A5A66;color:#33444F') })) : [],
       done: !!X && X.done, learnH: t('What you learned'), learn: w && X.done ? w[2] : '', lesson: !!les && X.done, href: '#learn/' + les, lessonLabel: t('Open the lesson'),
       btns: X ? [btn(SAIL.demo() ? t('Now you') : t('Show me'), () => SAIL.show()), btn(t('Start the exercise again'), go(X.id))].concat(ids[i + 1] ? [btn(t('Next') + ': ' + W[ids[i + 1]][0], go(ids[i + 1]))] : []) : [],
     },
+    allH: t('All controls'), keysH: t('Keys and controller'), look: t('To look around, drag with the right mouse button, or with two fingers in full screen. There the mouse wheel zooms too. Changing the view turns the picture straight again.'),
     groups: [
       { h: t('Wind'), picks: [['light', t('Light')], ['moderate', t('Moderate')], ['strong', t('Strong')]].map(([id, l]) => pick(l, now === id, () => SAIL.wind(id))), btns: [] },
       { h: t('Weather'), picks: Object.entries(SAIL.skyWords()).map(([id, l]) => pick(l, SAIL.weatherNow() === id, () => SAIL.weather(id))), btns: [] },
