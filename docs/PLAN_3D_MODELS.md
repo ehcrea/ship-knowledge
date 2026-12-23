@@ -119,6 +119,11 @@ Done when: bow, stern and midship stills look right beside the 2D drawing, and a
 
 Done when: no round thing shows corners at normal zoom, and "Peel away" and "Spread apart" still explain the structure.
 
+**Session 3 built (23 December 2026).** New shared helpers in `hull3d.js`: `pipe` (round bends and flanges), `holed` (a plate with
+a real opening and rim) and `art` (pictures on screens); rounded boxes now take 44 triangles instead of 108. Engine room 39,466
+triangles, cargo hold about 16,000, bridge 15,100, hull section 13,300; each builds in under 100 ms. `app.js` is about 23 kB larger,
+compressed, than before session 1, so about 7 kB are left for session 4. The engine room is at its limit. Not tried on a real phone.
+
 ### Session 4: the yacht and the boats in the game
 
 - **Deckhouse:** curved front, rounded edges, a cambered roof, windows with frames.
