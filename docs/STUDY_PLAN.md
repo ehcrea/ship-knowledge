@@ -67,6 +67,14 @@ Phase 2 so far: 2.1 (formula sheet) and 2.2 (exam mode) were built on 14 Decembe
 - **Also added:** five worked examples (54 in all), a formula sheet section with four entries, three questions, key words and sources.
 - **Checked:** `tools/tests/resist.test.mjs` compares the method with the example ship printed in the paper, and the numbers in the lesson with the lab.
 
+2.7 was built on 23 December 2026, in `tools/drawings/study_prog.py`. It is the last step of phase 2.
+
+- **Where it is kept:** in the visitor's own browser (`localStorage`, `sk-progress`). Nothing is sent anywhere. The About page says so, and "Clear my progress" removes it.
+- **When a lesson is ticked off:** every step was on screen for a second and a half, and every question was answered right. Worked examples count apart, when right before their solution was opened.
+- **Where it shows:** a tick on the lesson cards, a line above the lessons, a note under each lesson's questions, and the page "My progress" in the Study tab, with the best and last exam mark.
+- **Order matters:** progress is kept by the number of a step, question or example, so add new ones at the end of their list.
+- **Checked:** `tools/tests/progress.test.mjs` ticks off every lesson and example, and tries two open tabs, damaged data and a browser that refuses to store.
+
 ## Not planned
 
 - Seakeeping and ship motions: they need more than a box model to be honest.

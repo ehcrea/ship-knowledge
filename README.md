@@ -36,7 +36,7 @@ An interactive guide to ships, boats and offshore units.
 
   They play on their own, or step through them with the buttons or the arrow keys. With reduced motion switched on in the system, each step shows its end state. Under each lesson are questions to check yourself; some lessons add a link to school physics, worked examples or a lab. There are four labs: load a bulk carrier and check her stability, bend her hull girder, read the hydrostatic curves of a ship-shaped hull, and see what speed costs in power and fuel.
 - **Set sail!:** a 3D game with the site's own sailing yacht in a made-up bay. Twelve short exercises cover sailing, anchoring, rules of the road, mooring and a night entry, and "Show me" sails each one for you. You choose the wind, the weather and the time of day. It works with a keyboard, mouse, touch screen or controller. Nothing is scored or stored, and it does not replace training.
-- **Study:** a formula sheet with derivations, and exam mode with the worked examples.
+- **Study:** a formula sheet with derivations, exam mode with the worked examples, and "My progress", which is kept only on the visitor's own device.
 - **Search:** across all part names and descriptions, and the glossary.
 - **About:** what the site is, the author (E. Tozlu · ehcrea.com), links to ehcrea.studio on Instagram and Facebook, the other tools at tools.ehcrea.com, the license and the source on GitHub, and a disclaimer.
 - **Languages:** English, Turkish, Dutch and German, switched with the EN / TR / NL / DE buttons at the top. The choice is remembered; `?lang=tr` in the address opens a language directly. The words in the drawings and the flags on the ships follow the language.
@@ -48,7 +48,7 @@ An interactive guide to ships, boats and offshore units.
   - `#glossary/ballast`: the glossary, at "ballast".
   - `#learn/mooring/3`: the mooring lesson, step 3 (also `docking`, `lights`, `stability`, `sailing` and the others).
   - `#sail`: the sailing game; `#sail/tack` opens one exercise.
-  - `#study`: the Study tab.
+  - `#study`: the Study tab (`#study/exam`, `#study/progress`).
   - `#about`: the About page.
 
   The "Copy link to this part" button copies the current one.
@@ -71,7 +71,7 @@ An interactive guide to ships, boats and offshore units.
 | `tools/pictures.py` | Makes `pics/` (needs Google Chrome and Pillow); run it after changing a drawing, then `build.py` |
 | `tools/drawings/` | Scripts that generate the ship drawings in the design file; see its README |
 | `tools/game/` | The sailing game (`sail.js`, `sail_page.js`) and `sail.py`, which installs it in the design file |
-| `tools/tests/` | `sail.test.mjs`: tests of the game's physics, exercises and links; `hydro.test.mjs`: the sums of the hydrostatics lab against exact answers for a box; `resist.test.mjs`: the speed and power lab against a published example ship; `damage.test.mjs`: the figures of the damage stability lesson, worked out a second way; `models.test.mjs`: the plates, numbers and size limits of the 3D models. Run with Node |
+| `tools/tests/` | `sail.test.mjs`: tests of the game's physics, exercises and links; `hydro.test.mjs`: the sums of the hydrostatics lab against exact answers for a box; `resist.test.mjs`: the speed and power lab against a published example ship; `progress.test.mjs`: the progress store and its page; `damage.test.mjs`: the figures of the damage stability lesson, worked out a second way; `models.test.mjs`: the plates, numbers and size limits of the 3D models. Run with Node |
 | `tools/i18n/` | Translations (`tr.tsv`, `nl.tsv`, `de.tsv`) and the scripts that extract, list (`missing.py`), add (`add.py`) and embed them |
 | `docs/LEARNINGS_AND_SPEC.md` | How the site is built, its content rules, what we learned, and a plan for a sister site (aircraft) |
 | `docs/PLAN_SET_SAIL.md` | The plan of the sailing game and notes on how it was built |

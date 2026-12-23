@@ -1432,7 +1432,6 @@ s1tolz	ehcrea.studio Instagram'da (yeni sekmede açılır)
 1gfkpsb	ehcrea.studio Facebook'ta (yeni sekmede açılır)
 1lghlpv	Gemi Bilgisi, gemilerin yapısını tanıtan ücretsiz ve etkileşimli bir rehberdir. Römorkör ve kılavuz botlarından konteyner gemilerine, sondaj platformlarına ve uçak gemilerine kadar {n} tür deniz aracını, parça parça inceleyebileceğin çizimlerle gösterir: yandan, üstten, baştan ve kıçtan.
 1cepq4	Sözlük, gemicilerin ve gemi inşacılarının kullandığı terimleri açıklar; test de bunları akılda tutmanıza yardım eder: parçaları adlandır, çizimde bul, gemileri siluetinden tanı. Site İngilizce, Türkçe, Felemenkçe ve Almanca olarak kullanılabilir.
-l8v6jc	Öğrenciler, güverte ve makine stajyerleri, denizcilik sektörüne yeni adım atanlar ve gemileri merak eden herkes için hazırlandı. Tamamen tarayıcında çalışır; hesap ve izleme yoktur, hatırladığı tek şey dil seçimindir.
 rgxuoa	Yazarın diğer çalışmaları
 1c3bk3e	Precision Engineering Calculators gibi diğer ücretsiz araçların listesi:
 xl4dw2	Sorumluluk reddi
@@ -3143,7 +3142,6 @@ h51ulg	Çok iyi: bu konuyu iyi biliyorsun.
 1f6m9uc	Henüz geçmedin. Derslere ve çözümlü örneklerine dön, sonra yeniden dene.
 wnajuo	Yeni sınav
 1vqq2d6	Bu sınavı bırak
-1mrnhns	Derslerin ve laboratuvarların ardındaki her formülü içeren bir formül sayfası ve sınav modu: tüm çözümlü örneklerden seçilen, notlandırılan bir sınav.
 148vp8j	Δ
 mjply	∇
 ivqato	ρ
@@ -4010,3 +4008,35 @@ tp7k51	Δ₁ = Δ + w
 tjkk75	Güvertedeki konteynerler yok
 16mwzu4	Yelkenler yok
 jltgvm	Güverte ve yan taraf kesik
+2u9im	{a}/{n} adım
+6althw	{a}/{n} soru
+1yayd4y	İlerlemem
+e5rnqk	Bu ders tamamlandı.
+i50aih	Bütün adımları gördün. Dersi tamamlamak için soruların hepsini doğru yanıtla.
+pgwlrh	Bu dersi tamamlamak için bütün adımlara bak (şimdiye kadar {a}/{n}) ve soruların hepsini doğru yanıtla.
+fsrlg4	{a}/{n} ders tamamlandı
+zudsgh	Bütün adımlarını gördüğün ve bütün sorularını doğru yanıtladığın ders tamamlanmış sayılır. Çözümlü bir örnek, çözümünü açmadan doğru yanıtı bulursan sayılır.
+9tzktm	Tamamlanan dersler
+dh05fw	Doğru yanıtlanan sorular
+1jr5ewy	Doğru çözülen örnekler
+vnsguh	{a}/{n}
+noq89f	Sınavlar
+9hg1yh	En iyi not %{b}, son not %{l}
+i99hdy	Henüz sınav teslim etmedin
+1asmcwg	1 sınav teslim edildi
+4zfo5k	{n} sınav teslim edildi
+hlok4o	Sınav modunu dene
+1mvncoc	Kaldığın yer
+1btzmbg	Sıradaki ders
+1ch7ihv	Buradan başla
+1ak504h	Bütün dersleri tamamladın. Tebrikler!
+swruq0	{a}/{n} örnek
+1mefwb3	Başlanmadı
+6fm73j	İlerlemen yalnızca bu cihazdaki bu tarayıcıda tutulur. Hiçbir yere gönderilmez ve bu tarayıcıyı kullanmayan kimse onu göremez. Tarayıcı verilerini silersen ilerlemen de silinir.
+6k18dy	Bu tarayıcı sitenin bilgi saklamasına izin vermiyor. Sayfayı kapatınca ilerlemen silinir.
+z5wjej	İlerlememi sil
+wbvtqj	Bu cihazdaki bütün işaretler, yanıtlar ve sınav notları silinsin mi? Bu işlem geri alınamaz.
+ogjcny	Evet, sil
+1b1e2ut	Vazgeç
+klbw1y	Derslerin ve laboratuvarların ardındaki bütün formülleri içeren formül sayfası, çözümlü örneklerden hazırlanan ve notlanan bir testle sınav modu ve kendi ilerlemen.
+e66jdd	Öğrenciler, güverte ve makine stajyerleri, denizcilik sektörüne yeni adım atanlar ve gemileri merak eden herkes için hazırlandı. Tamamen tarayıcında çalışır; hesap ve izleme yoktur. Dil seçimini ve derslerdeki ilerlemeni yalnızca kendi cihazında hatırlar; ilerlemeni Çalışma sekmesinden silebilirsin.
