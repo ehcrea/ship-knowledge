@@ -15,6 +15,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from study_hs import CHK, PHYS, PREP, order  # noqa: E402
+from study_damage import DMG_EX, DMG_EX_COUNT
 from study_resist import RSL_CODE, RSL_EX, RSL_EX_COUNT, RSL_TPL
 from study_hydro import HYD_CODE, HYD_EX, HYD_EX_COUNT, HYD_TPL
 from study_ex2 import EX_MORE, EX_MORE_COUNT  # noqa: E402
@@ -63,6 +64,11 @@ REFS = {
         ('SOLAS, Chapter II-1, Regulation 5-1', 'The stability information that must be given to the master.'),
         ('IMO Intact Stability Code 2008 (IS Code), Part A, 2.2', 'The largest righting lever should come at an angle of heel of 25° or more.'),
         ('B. Barrass and D. R. Derrett, Ship Stability for Masters and Mates (Butterworth-Heinemann)', 'Textbook: Simpson\'s rules, TPC, trim, hydrostatic curves and KN cross curves.'),
+    ],
+    'damage': [
+        ('SOLAS, Chapter II-1, Part B-1 (Regulations 4 to 8-1)', 'Damage stability: many possible damages are weighed by how likely they are. Regulation 7-3 gives the permeabilities.'),
+        ('SOLAS, Chapter II-1, Regulation 12', 'Where the collision bulkhead must stand, and the bulkheads around the engine room and the shaft.'),
+        ('B. Barrass and D. R. Derrett, Ship Stability for Masters and Mates (Butterworth-Heinemann)', 'Textbook: flooded compartments, permeability, lost buoyancy and added weight.'),
     ],
     'resist': [
         ('J. Holtrop and G. G. J. Mennen, An approximate power prediction method, International Shipbuilding Progress 29 (1982)', 'The method behind the lab: resistance worked out from the main sizes of a ship.'),
@@ -229,16 +235,16 @@ function exOf(id) {
             t('Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.')], ans: m, dec: 0, unit: 't' }; }
     ]
   };
-  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id));
+  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id));
 }
 """
 
-EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'resist']
-EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT
+EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist']
+EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT
 
 
 def ex_js():
-    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n'
+    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n'
 
 
 def hs_js():

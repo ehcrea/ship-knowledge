@@ -6,6 +6,14 @@ page shows the options in a fixed shuffled order (see order()), so the right one
 """
 
 CHK = {
+    'damage': [
+        ('A hole lets the sea into one hold. Why does the ship not fill up completely?', ['Watertight bulkheads keep the water in that hold', 'The air in the ship pushes the water out', 'Steel is lighter than water'],
+         'The bulkheads divide the hull into separate watertight spaces, so the others stay dry and keep her afloat.'),
+        ('The same hold floods twice: once empty, once with cargo in it. When does the ship sink deeper?', ['When the hold is empty', 'When the hold has cargo in it', 'It makes no difference'],
+         'Cargo takes up room, so less water fits in. Of the empty hold, more buoyancy is lost.'),
+        ('Why does the collision bulkhead stand close behind the bow?', ['The bow is hit most often, and only a small space then floods', 'To keep the anchor chain dry', 'To make the ship faster'],
+         'In a collision the bow is damaged first. With the bulkhead close behind it, little buoyancy is lost and she trims only a little.'),
+    ],
     'resist': [
         ('What holds a big cargo ship back most at her normal speed?', ['Friction of the water along the hull', 'The wind on the deckhouse', 'The waves she makes'],
          'At normal speeds friction is the largest part. The waves take over only when she goes faster.'),
@@ -220,6 +228,7 @@ CHK = {
 
 # one short box per technical lesson: the school topic behind it
 PHYS = {
+    'damage': ('Archimedes\' principle', 'The upward push of the water equals the weight of the water pushed aside. A flooded space pushes no water aside. The ship weighs as much as before, so the rest of the hull must go deeper to push aside the same amount.'),
     'resist': ('Power', 'Power is work per second: force times distance, divided by time, which is force times speed. A cyclist feels the same. Going twice as fast takes far more than twice the effort, because the resistance grows as well.'),
     'hydro': ('Area under a curve', 'The wet area of each slice, drawn along the length of the ship, gives a curve. The area under that curve is the volume. Cutting it into strips and adding them up is integration, the way you find the distance travelled from a graph of speed against time.'),
     'stability': ('Moments and centre of gravity', 'A force that acts at a distance from a pivot makes a turning effect, a moment: force times distance. The righting moment is the weight of the ship times GZ. It is the same idea as a seesaw.'),
@@ -239,6 +248,14 @@ PHYS = {
 
 # key words before each lab: (word, plain explanation)
 PREP = {
+    'damage': [
+        ('Compartment', 'A space between two watertight bulkheads.'),
+        ('Permeability (μ)', 'The part of a space that water can fill, from 0 to 1. An empty space has almost 1, a space full of stores about 0.6.'),
+        ('Lost buoyancy', 'A way to calculate: the flooded space no longer belongs to the ship. Her weight and G stay the same.'),
+        ('Added weight', 'Another way to calculate: the water in the ship counts as cargo, with a free surface. Her weight and G change.'),
+        ('Trim and heel', 'Trim: one end is deeper than the other. Heel: the ship leans to one side.'),
+        ('Progressive flooding', 'Water that spreads from one space to the next, over a bulkhead or through an open door or pipe.'),
+    ],
     'resist': [
         ('Resistance', 'The force that holds the ship back. At a steady speed, the thrust of the propeller must equal it.'),
         ('Knot', 'One nautical mile an hour: 1.852 km/h, or 0.514 m/s.'),

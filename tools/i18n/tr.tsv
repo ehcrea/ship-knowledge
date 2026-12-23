@@ -3929,3 +3929,84 @@ fh0g2u	Tüm kontroller
 6nj4eg	Tuşlar ve oyun kolu
 18nz86k	Çevrene bakmak için sağ fare düğmesiyle ya da tam ekranda iki parmakla sürükle. Tam ekranda fare tekerleği yakınlaştırır da. Görünümü değiştirince resim yeniden düzelir.
 1wpgllm	Motorla yavaşça rüzgâra karşı, adacığın arkasındaki turuncu işarete git ve orada dur.
+11stc0r	Yaralı stabilite
+15dd8og	İçeri su girer
+1nal5iu	Su hattının altındaki bir delikten deniz içeri girer. Su geçmez perdeler suyu tek bir bölmede tutar. Teknenin o kısmı artık gemiyi taşımaya yardım etmez, bu yüzden gemi, teknenin geri kalanı ağırlığını taşıyana kadar biraz daha batar. Perdeler olmasa su bütün gemiye yayılırdı.
+35xq96	Hesaplamanın iki yolu
+1sxoh2v	Kutu biçimli, 100 m boyunda ve 6 m draftında bir gemi düşün. Gemi ortasında 20 m uzunluğunda boş bir bölme su alıyor. Kayıp sephiye: o bölme artık denize aittir ve gemiyi kalan 80 m taşımalıdır. Eklenen ağırlık: tekne bütündür, ama içinde 3.075 t su vardır. İkisi de aynı yeni draftı verir: 7,5 m.
+3iv0u8	Permeabilite
+ro2k8q	İçinde yük ya da makine olan bir bölmede suya daha az yer kalır. Permeabilite, bir bölmenin suyun doldurabileceği kısmıdır. Gemimizin su alan bölmesinde yük varsa bölmenin %70'i dolabilir ve gemi 7,5 m yerine 7,0 m drafta iner. Güvenlik kuralları her bölme türü için bir değer verir.
+n8uyoq	Trim ve meyil
+1nebkxt	Ortadaki su gemiyi düz batırır. Bir uçtaki su gemiyi eğer: burada yalnızca 10 m uzunluğundaki dolu bir bölme, baş draftını 6 m'den 9,5 m'ye çıkarır. Bir yandaki su gemiyi yana yatırır. Deniz bir perdenin üstüne ya da açık bir kapıya ulaşırsa yandaki bölme de dolar. Titanic 1912'de böyle battı.
+j41l00	Perdeler neden oldukları yerde
+58wvrl	En çok baş taraf çarpar, bu yüzden çatışma perdesi onun hemen arkasında, boyun yaklaşık %5 ila 8'inde durur. Kıç pik perdesi, pervane şaftının tekneden çıktığı yeri korur. Makine dairesinin iki ucunda da perde vardır. Öbür perdeler her ambarı, gemi bir bölmesi doluyken yüzebilecek kadar kısa tutar.
+1wuw171	Deniz buradan girer
+10d5zln	Öbür bölmeler kuru kalır
+1q6cta5	Kayıp sephiye: hasarlı kısım denize aittir
+njxteo	Gemiyi teknenin 80 m'si taşır
+zw3a8o	7,5 m
+1l1qdd3	Eklenen ağırlık: su gemiye aittir
+14x8qms	Gemide 3.075 t daha fazla
+omfejc	Boş bölme: draft 7,5 m
+1235f4c	Yükle: draft 7,0 m
+yoz3n5	Su bir bölmenin ne kadarını doldurabilir?
+6yk3oi	Boş tank
+ll732a	Kuru yük ambarı, tam yüklü gemi
+1ozoas5	Su bir uçta: gemi trim yapar
+195puk9	Kıç 4,4 m, baş 9,5 m derinde
+18b57wn	Su bir yanda: gemi yatar
+7rqpuu	Meyil 12°
+wq0xyx	Kıç pik perdesi
+o8yd9x	Ambarlar arasındaki perdeler
+pfpn4m	SOLAS, Bölüm II-1, Kısım B-1 (Kural 4 ila 8-1)
+159plng	Yaralı stabilite: olası birçok hasar, olasılığına göre değerlendirilir. Permeabilite değerleri Kural 7-3'tedir.
+ewekq5	SOLAS, Bölüm II-1, Kural 12
+1hvxb8w	Çatışma perdesinin nerede durması gerektiği ve makine dairesi ile şaftın çevresindeki perdeler.
+szs7mz	Ders kitabı: su alan bölmeler, permeabilite, kayıp sephiye ve eklenen ağırlık.
+1i1ev13	Kutu biçimli bir gemi {L} m boyunda ve {B} m genişliğindedir. {T} m draftta yüzer ve KG'si {KG} m'dir. Gemi ortasında, tüm genişlik ve derinlik boyunca {l} m uzunluğunda bir bölme su alır. Permeabilitesi, su yüzeyinde de, {m}'dir. Yeni GM'ini kayıp sephiye yöntemiyle bul.
+1xm2cu9	Gemiyi hâlâ taşıyan tekne boyu: L − μ · l = {L} − {m} × {l} = {e} m.
+121vxsv	Ağırlığı değişmedi, bu yüzden hacim aynıdır: {L} × {B} × {T} = {V} m³. Yeni draft: {L} × {T} ÷ {e} = {T1} m.
+55142y	KB = {T1} ÷ 2 = {KB} m.
+8zyahx	Su hattı alanı, su alan kısmı kaybetti: I = {e} × {B}³ ÷ 12 = {I} m⁴. BM = {I} ÷ {V} = {BM} m.
+11y89x5	KM = {KB} + {BM} = {KM} m. G yerinden oynamadı, yani GM = {KM} − {KG} = {GM} m.
+d0suyt	Gemi daha derinde yüzdüğü için B yükselir, ama su hattı alanı küçüldüğü için BM azalır. İkisi birbirine karşı çalışır.
+a6ha9f	Bir delikten tek bir ambara deniz giriyor. Gemi neden tamamen dolmaz?
+13u6xhy	Gemideki hava suyu dışarı iter
+ypaqhd	Su geçmez perdeler suyu o ambarda tutar
+5xcny1	Çelik sudan hafiftir
+1oyb62x	Perdeler tekneyi ayrı su geçmez bölmelere ayırır; öbürleri kuru kalır ve gemiyi yüzdürür.
+5zdlng	Aynı ambar iki kez su alıyor: bir kez boşken, bir kez içinde yük varken. Gemi hangisinde daha çok batar?
+16ebc6n	Ambarda yük varken
+1fsdohk	Ambar boşken
+1o2ypft	Fark etmez
+bl1por	Yük yer kaplar, bu yüzden içeri daha az su sığar. Boş ambarda daha çok sephiye kaybolur.
+1nteqrx	Çatışma perdesi neden başın hemen arkasındadır?
+atnta3	Demir zincirini kuru tutmak için
+n70sg3	En çok baş çarpar ve o zaman yalnızca küçük bir bölme dolar
+1gqe1na	Gemiyi hızlandırmak için
+1ntghbw	Bir çatışmada önce baş hasar görür. Perde hemen arkasındaysa az sephiye kaybolur ve gemi yalnızca biraz trim yapar.
+1vjdl8a	Suyun yukarı itmesi, yer değiştiren suyun ağırlığına eşittir. Su alan bölme suyu itmez. Gemi eskisi kadar ağırdır, bu yüzden aynı miktarda suyu itmek için teknenin geri kalanı daha derine inmelidir.
+d6qs4b	Bölme
+1o99mmg	İki su geçmez perde arasındaki alan.
+a3m8m7	Permeabilite (μ)
+93xvid	Bir bölmenin suyun doldurabileceği kısmı, 0 ile 1 arasında. Boş bir bölmede neredeyse 1, kumanya dolu bir bölmede yaklaşık 0,6'dır.
+pbmvtz	Kayıp sephiye
+wbsp1t	Bir hesap yolu: su alan bölme artık gemiye ait değildir. Ağırlığı ve G aynı kalır.
+18fiid7	Eklenen ağırlık
+rnp5qh	Başka bir hesap yolu: gemideki su, serbest yüzeyli bir yük sayılır. Ağırlığı ve G değişir.
+1olgt25	Trim: bir uç öbüründen daha derindedir. Meyil: gemi bir yana yatar.
+1qlbu54	İlerleyen su alma
+kvzecv	Bir perdenin üstünden, açık bir kapıdan ya da borudan bir bölmeden öbürüne yayılan su.
+c4ctg9	l, μ
+1a2y8jp	su alan bölmenin uzunluğu (m) ve permeabilitesi: suyun doldurabileceği kısım (birimsiz)
+1t15jmv	Kayıp sephiye, kutu biçimli tekne
+122ll2v	T₁ = L · T / (L − μ · l)
+gjspha	I₁ = (L − μ · l) · B³ / 12
+gt4oyi	BM₁ = I₁ / ∇
+c1769f	w = ρ · μ · l · B · T₁
+tp7k51	Δ₁ = Δ + w
+1lkjp7y	Gemi ortasında, tüm genişlik ve derinliği kaplayan bir bölme için. Ağırlık aynı kalır, bu yüzden gemiyi taşıyan hacim L·B·T olarak kalır. Bunu sağlamak için yalnızca L − μ·l boyu kalmıştır, bu yüzden draft artar. Su hattı alanının su alan kısmı artık sayılmaz, bu yüzden I azalır. G yerinden oynamaz.
+1ypjrui	Su, bölmeyi yeni su hattı T₁'e kadar dolduran bir ağırlık sayılır. T₁ w'ye, w de T₁'e bağlıdır; bu yüzden ikisini birlikte ya da adım adım çöz. Suyun serbest yüzeyini hesaba kat. GM, kayıp sephiye yöntemindekinden farklı çıkar, ama doğrultucu moment Δ·GM aynıdır.
+tjkk75	Güvertedeki konteynerler yok
+16mwzu4	Yelkenler yok
+jltgvm	Güverte ve yan taraf kesik

@@ -14,7 +14,7 @@ An interactive guide to ships, boats and offshore units.
   - Service and navy vessels: fishing vessel, tug, icebreaker, trailing suction hopper dredger, cable-laying ship, frigate, submarine, cutter suction dredger, aircraft carrier, research vessel, minehunter, seismic survey vessel, split hopper barge, floating dock.
   - Offshore units: anchor handling tug supplier, jack-up rig, drill ship, semi-submersible, crane vessel, FPSO, pipelay vessel, wind turbine installation vessel, supply vessel, diving support vessel, standby rescue vessel.
   - Small craft: pilot boat, rescue lifeboat, motor yacht, harbour fireboat, push boat, crew transfer vessel.
-  - Ship structure: a hull section, a bridge, an engine room and a cargo hold, each as a drawing and a 3D model.
+  - Ship structure: a hull section, a bridge, an engine room and a cargo hold, each as a drawing and a 3D model. Four whole ships have a 3D model too: the bulk carrier, the container ship, the tug and the sailing yacht.
 
   Pick a ship from the list on the left (on a phone, from the "Choose a ship" button); the « button hides the list to give the drawing more room. Hover over a part (or tap it on a phone) to see its name and what it does. Click it to pin it in the card below the drawing, then step through the parts with the ‹ › buttons or the left and right arrow keys. Next to it, "Vessel details" gives the main figures. To look closer, pinch the drawing on a phone or trackpad, or use the − / + buttons (up to 400%); a new ship or view starts at 100% again. Two folds under the cards open a size comparison with a person, a city bus and a football pitch, and the full parts list; clicking a part there shows it on the drawing. Propellers, radars, flags, sails and water jets move gently; in the top views the cranes slew, radars turn, navigation and helideck lights glow and blink, and the waves and wake drift; in the front and rear views the clouds drift, funnels smoke, crane hooks sway and the navigation lights glow. The motion stops when the system asks for reduced motion.
 - **Words to know:** under a selected part, chips pick out the maritime words in its description. Clicking one opens its definition right in the card, with a link to the full glossary.
@@ -27,9 +27,9 @@ An interactive guide to ships, boats and offshore units.
   - "Front or rear?": say which end of the ship you are looking at.
 
   A question you miss comes back two questions later, marked "Second try", until you get it right; the score card shows how many are waiting. Easy mode gives two answers to choose from instead of four. The score keeps your streak and best streak. Quiz one vessel or all of them.
-- **How it works:** 26 animated lessons, each in steps with a caption:
+- **How it works:** 27 animated lessons, each in steps with a caption:
   - Handling a ship: mooring lines, docking, lights and rules of the road, propulsion and steering, resistance and power, anchoring, turning, locks, pilot boarding.
-  - Cargo and stability: cargo and ballast, stability and the metacentre, the hull under water (hydrostatics), load lines, tanker cargo, ro-ro loading, container stowage.
+  - Cargo and stability: cargo and ballast, stability and the metacentre, the hull under water (hydrostatics), damage stability, load lines, tanker cargo, ro-ro loading, container stowage.
   - Building and upkeep: how a ship is built, hogging and sagging, hull materials, rust and paint.
   - Work at sea: the jack-up rig, anchor handling, trawl fishing, helicopter landing, lifeboats and liferafts.
   - Sailing: how a yacht sails.
@@ -71,7 +71,7 @@ An interactive guide to ships, boats and offshore units.
 | `tools/pictures.py` | Makes `pics/` (needs Google Chrome and Pillow); run it after changing a drawing, then `build.py` |
 | `tools/drawings/` | Scripts that generate the ship drawings in the design file; see its README |
 | `tools/game/` | The sailing game (`sail.js`, `sail_page.js`) and `sail.py`, which installs it in the design file |
-| `tools/tests/` | `sail.test.mjs`: tests of the game's physics, exercises and links; `hydro.test.mjs`: the sums of the hydrostatics lab against exact answers for a box; `resist.test.mjs`: the speed and power lab against a published example ship; `models.test.mjs`: the plates, numbers and size limits of the 3D models. Run with Node |
+| `tools/tests/` | `sail.test.mjs`: tests of the game's physics, exercises and links; `hydro.test.mjs`: the sums of the hydrostatics lab against exact answers for a box; `resist.test.mjs`: the speed and power lab against a published example ship; `damage.test.mjs`: the figures of the damage stability lesson, worked out a second way; `models.test.mjs`: the plates, numbers and size limits of the 3D models. Run with Node |
 | `tools/i18n/` | Translations (`tr.tsv`, `nl.tsv`, `de.tsv`) and the scripts that extract, list (`missing.py`), add (`add.py`) and embed them |
 | `docs/LEARNINGS_AND_SPEC.md` | How the site is built, its content rules, what we learned, and a plan for a sister site (aircraft) |
 | `docs/PLAN_SET_SAIL.md` | The plan of the sailing game and notes on how it was built |

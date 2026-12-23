@@ -54,5 +54,11 @@ for (const id of ids) {
 { const M = model('bulk'), { Y, aft, stem, T, B } = M.form, z = M.polys.filter((q) => q.sm === 'shell').flatMap((q) => q.p.map((p) => p[2])), L = Math.max(...z) - Math.min(...z), nz = 71, nx = 400, Lpp = 219.5 - 3.4; let V = 0;
   for (let i = 0; i < nz; i++) { const h = (i + 0.5) / nz * T, a = aft(h), b = stem(h), bilge = h < 2.6 ? (16.1 - 2.6 + Math.sqrt(2.6 ** 2 - (2.6 - h) ** 2)) / 16.1 : 1; for (let j = 0; j < nx; j++) V += 2 * bilge * Y(a + (j + 0.5) / nx * (b - a), h) * (b - a) / nx * T / nz; }
   const cb = V / (Lpp * B * T); ok('length about 229 m', Math.abs(L - 229) < 2, L); ok('block coefficient of a bulk carrier', cb > 0.8 && cb < 0.88, cb); console.log(`bulk carrier: ${L.toFixed(1)} m, displacement ${(V * 1.025 / 1000).toFixed(1)} thousand tonnes, block coefficient ${cb.toFixed(3)}`); }
+// the other whole ships: length over all of the hull, beam, and a fullness that fits the type (underwater volume over the box round it)
+for (const [id, k, L0, B0, lo, hi] of [['container', 1, 266, 32.2, 0.55, 0.72], ['tug', 5, 39.6, 13, 0.45, 0.68], ['yacht', 13, 15, 4.3, 0.3, 0.5]]) {
+  const M = model(id), { Y, aft, stem, T, B } = M.form, low = id === 'yacht' ? -0.68 : 0, sh = M.polys.filter((q) => /^shell/.test(q.sm || '')).flatMap((q) => q.p.map((p) => p[2] / k)), L = Math.max(...sh) - Math.min(...sh), nz = 60, nx = 300; let V = 0;
+  for (let j = 0; j < nz; j++) { const z = low + (T - low) * (j + 0.5) / nz, a = aft(z), b = stem(z); for (let i = 0; i < nx; i++) { const y = Y(a + (b - a) * (i + 0.5) / nx, z); if (y > 0) V += 2 * y * (b - a) / nx * (T - low) / nz; } }
+  const cb = V / (L * B * (T - low)); ok(id + ' length', Math.abs(L - L0) < L0 * 0.01, L); ok(id + ' beam', Math.abs(B - B0) < 0.01, B); ok(id + ' fullness', cb > lo && cb < hi, cb); console.log(`${id}: ${L.toFixed(1)} m, displacement ${(V * 1.025).toFixed(0)} t, fullness ${cb.toFixed(2)}`);
+}
 console.log(`${n} checks, ${bad} failed`);
 process.exit(bad ? 1 : 0);

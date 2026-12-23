@@ -3929,3 +3929,84 @@ fh0g2u	Alle bedieningen
 6nj4eg	Toetsen en controller
 18nz86k	Om rond te kijken sleep je met de rechtermuisknop, of met twee vingers in volledig scherm. Daar zoomt het muiswiel ook. Als je van beeld wisselt, staat het beeld weer recht.
 1wpgllm	Vaar op de motor langzaam tegen de wind in naar de oranje markering achter het eilandje, en stop daar.
+11stc0r	Lekstabiliteit
+15dd8og	Er komt water binnen
+1nal5iu	Door een gat onder de waterlijn stroomt de zee naar binnen. Waterdichte schotten houden het water in één ruimte. Dat deel van de romp helpt niet meer om het schip te dragen, dus zakt ze iets dieper tot de rest van de romp haar gewicht draagt. Zonder schotten zou het water door het hele schip lopen.
+35xq96	Twee manieren om het uit te rekenen
+1sxoh2v	Neem een doosvormig schip van 100 m lang met een diepgang van 6 m. Midscheeps loopt een lege ruimte van 20 m lang vol. Verloren drijfvermogen: die ruimte hoort nu bij de zee en de andere 80 m moet het schip dragen. Toegevoegd gewicht: de romp is heel, maar heeft 3.075 t water aan boord. Beide geven dezelfde nieuwe diepgang: 7,5 m.
+3iv0u8	Permeabiliteit
+ro2k8q	In een ruimte met lading of machines is minder plaats voor water. Permeabiliteit is het deel van een ruimte dat water kan vullen. Met lading in de volgelopen ruimte van ons schip kan 70% vollopen, en zakt ze tot 7,0 m in plaats van 7,5 m. De veiligheidsregels geven een waarde voor elk soort ruimte.
+n8uyoq	Trim en slagzij
+1nebkxt	Water midscheeps laat haar gelijkmatig zakken. Water aan één uiteinde doet haar kantelen: hier brengt een volgelopen ruimte van maar 10 m de boeg van 6 m naar 9,5 m. Water aan één zijde geeft slagzij. Bereikt de zee de bovenkant van een schot of een open deur, dan loopt ook de volgende ruimte vol. Zo verging de Titanic in 1912.
+j41l00	Waarom de schotten staan waar ze staan
+58wvrl	De boeg wordt het vaakst geraakt, dus staat het aanvaringsschot er vlak achter, op ongeveer 5 tot 8% van de lengte. Het achterpiekschot beschermt de plek waar de schroefas de romp verlaat. De machinekamer heeft aan elk uiteinde een schot. De andere houden elk ruim zo kort dat het schip kan drijven met een volgelopen ruimte.
+1wuw171	Hier komt de zee binnen
+10d5zln	De andere ruimten blijven droog
+1q6cta5	Verloren drijfvermogen: het beschadigde deel hoort bij de zee
+njxteo	80 m romp draagt het schip
+zw3a8o	7,5 m
+1l1qdd3	Toegevoegd gewicht: het water hoort bij het schip
+14x8qms	3.075 t meer aan boord
+omfejc	Lege ruimte: diepgang 7,5 m
+1235f4c	Met lading: diepgang 7,0 m
+yoz3n5	Hoeveel van een ruimte kan vollopen?
+6yk3oi	Lege tank
+ll732a	Ruim met droge lading, vol geladen schip
+1ozoas5	Water aan één uiteinde: ze trimt
+195puk9	Achterschip 4,4 m, boeg 9,5 m diep
+18b57wn	Water aan één zijde: slagzij
+7rqpuu	Slagzij 12°
+wq0xyx	Achterpiekschot
+o8yd9x	Schotten tussen de ruimen
+pfpn4m	SOLAS, hoofdstuk II-1, deel B-1 (voorschriften 4 tot en met 8-1)
+159plng	Lekstabiliteit: veel mogelijke schades worden gewogen naar hoe waarschijnlijk ze zijn. Voorschrift 7-3 geeft de permeabiliteiten.
+ewekq5	SOLAS, hoofdstuk II-1, voorschrift 12
+1hvxb8w	Waar het aanvaringsschot moet staan, en de schotten rond de machinekamer en de as.
+szs7mz	Studieboek: volgelopen compartimenten, permeabiliteit, verloren drijfvermogen en toegevoegd gewicht.
+1i1ev13	Een doosvormig schip is {L} m lang en {B} m breed en ligt op een diepgang van {T} m, met KG {KG} m. Midscheeps loopt een ruimte van {l} m lang vol, over de volle breedte en holte. De permeabiliteit is {m}, ook aan het wateroppervlak. Bereken haar nieuwe GM met de methode van het verloren drijfvermogen.
+1xm2cu9	Lengte van de romp die haar nog draagt: L − μ · l = {L} − {m} × {l} = {e} m.
+121vxsv	Haar gewicht is niet veranderd, dus het volume is hetzelfde: {L} × {B} × {T} = {V} m³. Nieuwe diepgang: {L} × {T} ÷ {e} = {T1} m.
+55142y	KB = {T1} ÷ 2 = {KB} m.
+8zyahx	Het waterlijnvlak is het volgelopen deel kwijt: I = {e} × {B}³ ÷ 12 = {I} m⁴. BM = {I} ÷ {V} = {BM} m.
+11y89x5	KM = {KB} + {BM} = {KM} m. G is niet verplaatst, dus GM = {KM} − {KG} = {GM} m.
+d0suyt	B komt hoger omdat ze dieper ligt, maar BM wordt kleiner omdat het waterlijnvlak kleiner is. De twee werken elkaar tegen.
+a6ha9f	Door een gat loopt de zee één ruim in. Waarom loopt het schip niet helemaal vol?
+13u6xhy	De lucht in het schip duwt het water naar buiten
+ypaqhd	Waterdichte schotten houden het water in dat ruim
+5xcny1	Staal is lichter dan water
+1oyb62x	De schotten verdelen de romp in aparte waterdichte ruimten, dus de andere blijven droog en houden haar drijvend.
+5zdlng	Hetzelfde ruim loopt twee keer vol: één keer leeg, één keer met lading erin. Wanneer zakt het schip dieper?
+16ebc6n	Als er lading in het ruim ligt
+1fsdohk	Als het ruim leeg is
+1o2ypft	Het maakt geen verschil
+bl1por	Lading neemt plaats in, dus er past minder water in. Bij het lege ruim gaat meer drijfvermogen verloren.
+1nteqrx	Waarom staat het aanvaringsschot vlak achter de boeg?
+atnta3	Om de ankerketting droog te houden
+n70sg3	De boeg wordt het vaakst geraakt, en dan loopt maar een kleine ruimte vol
+1gqe1na	Om het schip sneller te maken
+1ntghbw	Bij een aanvaring raakt de boeg het eerst beschadigd. Met het schot er vlak achter gaat weinig drijfvermogen verloren en trimt ze maar een beetje.
+1vjdl8a	De opwaartse kracht van het water is gelijk aan het gewicht van het verplaatste water. Een volgelopen ruimte verplaatst geen water. Het schip weegt evenveel als eerst, dus de rest van de romp moet dieper om evenveel water te verplaatsen.
+d6qs4b	Compartiment
+1o99mmg	Een ruimte tussen twee waterdichte schotten.
+a3m8m7	Permeabiliteit (μ)
+93xvid	Het deel van een ruimte dat water kan vullen, van 0 tot 1. Een lege ruimte heeft bijna 1, een ruimte vol voorraden ongeveer 0,6.
+pbmvtz	Verloren drijfvermogen
+wbsp1t	Een manier van rekenen: de volgelopen ruimte hoort niet meer bij het schip. Haar gewicht en G blijven gelijk.
+18fiid7	Toegevoegd gewicht
+rnp5qh	Een andere manier van rekenen: het water in het schip telt als lading, met een vrij vloeistofoppervlak. Haar gewicht en G veranderen.
+1olgt25	Trim: het ene uiteinde ligt dieper dan het andere. Slagzij: het schip helt naar één kant.
+1qlbu54	Voortschrijdende vervulling
+kvzecv	Water dat van de ene ruimte naar de volgende stroomt, over een schot of door een open deur of leiding.
+c4ctg9	l, μ
+1a2y8jp	lengte van een volgelopen ruimte (m) en haar permeabiliteit: het deel dat water kan vullen (geen eenheid)
+1t15jmv	Verloren drijfvermogen, doosvormige romp
+122ll2v	T₁ = L · T / (L − μ · l)
+gjspha	I₁ = (L − μ · l) · B³ / 12
+gt4oyi	BM₁ = I₁ / ∇
+c1769f	w = ρ · μ · l · B · T₁
+tp7k51	Δ₁ = Δ + w
+1lkjp7y	Voor een ruimte midscheeps, over de volle breedte en holte. Haar gewicht blijft gelijk, dus het volume dat haar draagt blijft L·B·T. Alleen de lengte L − μ·l is over om dat te leveren, dus de diepgang neemt toe. Het volgelopen deel van het waterlijnvlak telt niet meer mee, dus I wordt kleiner. G verplaatst niet.
+1ypjrui	Het water telt als gewicht aan boord dat de ruimte vult tot de nieuwe waterlijn T₁. T₁ hangt af van w en w van T₁, dus los ze samen of stap voor stap op. Houd rekening met het vrije vloeistofoppervlak. GM komt anders uit dan bij verloren drijfvermogen, maar het oprichtend moment Δ·GM is hetzelfde.
+tjkk75	Zonder containers aan dek
+16mwzu4	Zonder zeilen
+jltgvm	Dek en zijkant weggesneden
