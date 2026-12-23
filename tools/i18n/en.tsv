@@ -193,6 +193,17 @@ b1te1d	Sagging
 ed40ex	With crests at both ends and a trough in the middle, the middle loses support and drops: sagging. Now the deck is squeezed and the bottom is stretched. At sea a ship goes from one to the other with every wave.
 1ou3x5w	The hull girder
 be3aqt	The hull works as one long box girder. Like the flanges of an I-beam, the deck and the bottom carry most of the bending, so they get the thickest plates and run with longitudinals. Before sailing, the loading computer checks that the cargo does not bend the hull too far.
+1oujzx6	The hull under water
+1dkpgpu	Cut the hull into slices
+l7t2a1	A ship is not a box, so no simple formula gives her underwater volume. Naval architects cut the hull into slices, measure the wet area of each one, and add them up. The result is the volume ∇. Multiplied by the density of the water, it gives the displacement Δ.
+ym7yky	One centimetre deeper
+7na48c	Load a little more and the ship sinks until she pushes aside the same weight of extra water. That water is a thin layer in the shape of the waterplane, the cut through the hull at the water surface. The load that sinks her one centimetre is called TPC, tonnes per centimetre.
+vdo4wo	The ship trims about F
+blr2ty	Move a weight forward and the bow goes down while the stern comes up. The ship turns about F, the centre of the waterplane, and F is rarely exactly at midships. The moment that changes the trim by one centimetre is called MCTC.
+o9cpvi	Why BM = I / ∇
+9dgfdt	Heel the ship by a small angle φ. A wedge of hull comes out of the water on one side and an equal wedge goes in on the other. That moves the centre of buoyancy from B to B₁. The wider the waterplane, the further it moves, and the higher the metacentre M lies above B.
+1xdk6zk	The hydrostatic curves
+1t4i0y0	Repeat the sums for every draught and draw the results as curves. The officer reads the draught marks, goes across at that draught and finds the displacement, TPC, KM and the other values. Try it in the lab below.
 153kggc	Hull materials
 1ea4gpw	Steel
 1yhvnci	Almost every large ship is built of steel. It is strong, cheap and easy to weld, and a shipyard can repair it almost anywhere. Its weak points are its weight and rust: sea water and air attack it, so it must be painted and protected.
@@ -441,6 +452,18 @@ p3ejjv	Hold of the keel
 1wlwij0	Reefed: more upright
 1d396ih	Push of the wind
 leyhus	The heavy bulb pulls her upright
+1hvepw1	Each slice has its own wet area
+w8iore	Add up the slices: the underwater volume ∇
+1hyz7cx	A little more cargo
+1p81fqb	Waterplane area × 1 cm
+k3s57p	The extra layer, seen from above
+1wa1nlz	A weight moves forward
+fytaok	F: the centre of the waterplane
+1xp7vj6	Size of the wedge, per metre
+1ewas9	Distance it moves
+98dd7r	Added up over the ship
+1mcw7gj	Height of M above B
+1vhg88d	Go across at the draught and read the values
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -681,6 +704,8 @@ m4bpvj	IMO Intact Stability Code 2008 (IS Code), Part A, 2.2
 1vy9ju1	The stability information that must be given to the master.
 1m488ep	B. Barrass and D. R. Derrett, Ship Stability for Masters and Mates (Butterworth-Heinemann)
 lzazae	Textbook: centre of gravity, metacentre, GZ curves and free surface.
+vnbl7z	The largest righting lever should come at an angle of heel of 25° or more.
+1i5jo36	Textbook: Simpson's rules, TPC, trim, hydrostatic curves and KN cross curves.
 1crpeap	International Convention on Load Lines 1966, and its 1988 Protocol
 be1riq	Freeboard, the load line mark and the seasonal zones.
 znxrnv	How deep a ship may be loaded.
@@ -900,6 +925,38 @@ bwhoou	The deck is {yd} m above the neutral axis: {M} × {yd} ÷ {I} = {sd} MPa,
 1gu2rjy	G moves sideways: {w} × {d} ÷ {W} = {g} m.
 1bnjo45	tan θ = {g} ÷ {GM} = {tn}, so she lists {th}° to port.
 119onp3	The planner balances each bay across the ship, so that the ship sails upright.
+te3a8h	The half-breadths of a waterplane, from stern to bow, are {a}, {b}, {m}, {d} and 0 m, spaced {h} m apart. Use Simpson's first rule to find the waterplane area.
+5z0hp6	Simpson's multipliers for five half-breadths are 1, 4, 2, 4, 1.
+4uax9c	Sum: 1 × {a} + 4 × {b} + 2 × {m} + 4 × {d} + 1 × 0 = {S} m.
+fmvnii	Both sides: area = 2 × {h}/3 × {S} = {A} m².
+v3fr7i	At her present draught a ship has an underwater volume of {V} m³ and a KB of {KB} m. The second moment of area of her waterplane about the centreline is {I} m⁴. Find her KM.
+lnwtij	BM = I_T ÷ ∇ = {I} ÷ {V} = {BM} m.
+ipn1ri	A hydrostatic table gives a displacement of {Da} t at a draught of {a} m, and {Db} t at {b} m. The ship floats at {T} m. Find her displacement.
+1drspvc	The draught lies {t} ÷ {h} = {k} of the way between the two lines.
+738oj4	The displacement grows by {Db} − {Da} = {d} t between them.
+1gbhm7m	Displacement = {Da} + {k} × {d} = {D} t.
+iuxthp	For her displacement a ship's cross curves give KN = {k1} m at 15°, {k2} m at 30°, {k3} m at 45° and {k4} m at 60°. Her KG is {KG} m. At which of these angles is GZ largest?
+ggjb06	GZ = KN − KG × sin φ, worked out at each angle.
+g0uoal	GZ is {g1} m at 15°, {g2} m at 30°, {g3} m at 45° and {g4} m at 60°.
+t5lkp9	The largest is at {m}°. The IS Code asks for 25° or more. To find the exact top, draw the curve.
+1xbg1fi	A ship is {L} m long and {B} m wide and floats at {T} m in sea water ({r} t/m³). Her block coefficient is {c}. Find her displacement.
+1n1bx5v	Underwater volume: ∇ = C_B × L × B × T = {c} × {L} × {B} × {T} = {V} m³.
+1gm4wde	Displacement: {V} × {r} = {D} t.
+mazbu0	What does TPC tell you?
+nd377k	How many tonnes the ship weighs empty
+iwu53l	How many tonnes sink the ship one centimetre
+d023a	How many centimetres the ship is trimmed
+k4x91i	TPC is tonnes per centimetre: the load that puts one more centimetre of hull under water.
+1w6jtro	About which point does a ship trim?
+12vh1w3	G, the centre of gravity
+12o6rmv	The propeller
+bh65ku	F, the centre of the waterplane
+19uzl9w	When a weight moves forward, the ship turns about F, so one end goes down and the other comes up.
+4zx3s3	Two ships have the same underwater volume. Which one has the larger BM?
+de3e1o	The one with the narrower waterplane
+25p3uw	Both have the same BM
+17lvb9f	The one with the wider waterplane
+mnijbm	BM = I / ∇, and in I the breadth counts cubed. A wider waterplane moves the buoyancy further when she heels.
 1du1zqr	What do fenders do when a ship comes alongside?
 1yr958q	Pull the ship towards the quay
 5nzzsr	Stop the ship moving ahead
@@ -1258,6 +1315,8 @@ k8ns1l	A flapping luff means the sail is too far out for this course.
 19jk72l	The keel comes out of the water
 10t7b2u	The boom can sweep across fast and hard
 1k63jx9	That is why the sheet is pulled in first and everyone keeps their head down.
+1lu1quu	Area under a curve
+11pv42h	The wet area of each slice, drawn along the length of the ship, gives a curve. The area under that curve is the volume. Cutting it into strips and adding them up is integration, the way you find the distance travelled from a graph of speed against time.
 u9hdll	Moments and centre of gravity
 r5gxdx	A force that acts at a distance from a pivot makes a turning effect, a moment: force times distance. The righting moment is the weight of the ship times GZ. It is the same idea as a seesaw.
 qrcjkj	Archimedes' principle
@@ -1284,6 +1343,18 @@ n3u72p	Friction and the direction of a force
 g9puu2	Strength, density, stiffness and resistance to corrosion decide which material suits which job. A light, strong material suits a fast boat, a cheap, easy-to-weld one a big cargo ship.
 1pq9a3h	Splitting a force into parts
 1rp8qzo	One slanting force can be split into two at right angles. The pull of the sail has a large sideways part and a small forward part. The keel balances the first, so only the second is left to move the yacht.
+1sb25ra	Draught
+w45lu7	How deep the ship sits: from the water surface down to the keel.
+gak6j6	Waterplane
+10zn340	The flat shape you would see if you cut the hull along the water surface and looked down on it.
+xpxk2o	TPC and MCTC
+7qdxxk	The load that sinks her one centimetre, and the moment that changes her trim by one centimetre.
+1hcplts	B, M and G
+1rfmbyo	The centre of the underwater volume, the metacentre above it, and the centre of the ship's weight. She is stable as long as M is above G.
+uqef32	LCB and LCF
+xxllks	Where B and F lie along the ship, measured from midships, halfway along her length.
+ha5axd	Second moment of area
+tqplon	A number for how far an area is spread out from a line. Parts far from the line count much more than parts close to it.
 1ooa8za	Displacement
 rp64xs	The weight of the whole ship and everything on board, in tonnes. It equals the weight of the water she pushes aside.
 bmunjr	KG
@@ -1318,6 +1389,16 @@ dtql4l	L, B, T
 aves1v	waterplane area (m²)
 a38b6m	TPC
 5xaxz6	tonnes per centimetre immersion (t/cm)
+pixi90	MCTC
+are0qf	moment to change trim by one centimetre (t·m/cm)
+8uqrk7	LCB, LCF
+1ha74gp	positions along the ship of B and of F, the centre of the waterplane (m)
+lzl1jj	C_B
+10hugk4	block coefficient: how much of the box around the hull is filled
+1uwbs1c	y, h
+vct59k	half-breadth of the waterplane and the spacing between two of them (m)
+94y8b0	KN
+iq7e8i	righting lever measured from the keel, read from the cross curves (m)
 1f0o4dz	FWA, DWA
 bh5tge	fresh water and dock water allowance (mm)
 1gbm4u4	w, kg
@@ -1328,6 +1409,8 @@ bh5tge	fresh water and dock water allowance (mm)
 y5e0qo	heights and distances between those points (m)
 1x6pkf	I_T
 14tjwuh	second moment of area of the waterplane about the centreline (m⁴)
+1yqdxzr	I_L
+1lrk12c	second moment of area of the waterplane about the crosswise axis through F (m⁴)
 1thtbr8	i
 jidp4q	second moment of area of a tank's free surface (m⁴)
 42p4rt	FSM
@@ -1362,6 +1445,17 @@ qtkquv	∇ = L · B · T
 l4z1uc	KB = T / 2
 cfncn2	A_w = L · B
 1cenukd	For a box the underwater part is a rectangular block: its volume is length times breadth times draught, and its centre, B, is halfway up the draught.
+i4bc03	Block coefficient
+i8gq1p	C_B = ∇ / (L · B · T)
+qg0xui	∇ = C_B · L · B · T
+ryksv7	Put the underwater hull in a box of the same length, breadth and draught: C_B is the part of the box she fills. A full bulk carrier has about 0.8 to 0.85, a fast container ship about 0.6 to 0.7.
+7baxqy	Simpson's first rule
+1k6wtf2	area = h/3 · (y₀ + 4y₁ + 2y₂ + 4y₃ + y₄)
+f5id7h	A parabola is drawn through each group of three points, and the area under a parabola is known exactly: h/3 · (1, 4, 1). Joining the groups gives 1, 4, 2, 4, 1. It needs an odd number of points. For a waterplane given by half-breadths, double the result.
+1w6qynd	Trim
+1cwf8sb	MCTC = Δ · GM_L / (100 · L) ≈ ρ · I_L / (100 · L)
+1u2fj4	change of trim (cm) = w · d / MCTC
+vc6had	Moving a weight w a distance d along the ship gives a trimming moment w·d. She turns about F until the righting moment lengthwise, Δ·GM_L·(trim / L), balances it. For a trim of 1 cm that is Δ·GM_L/(100·L). GM_L is nearly BM_L = I_L/∇, because KB − KG is small beside it.
 by0b92	Load lines
 gqx3ze	Fresh water allowance
 rut4gb	FWA (mm) = Δ / (4 · TPC)
@@ -1384,6 +1478,10 @@ k25qz6	GM = KM − KG
 1qfxriv	BM = I_T / ∇
 1qb6l0r	box: I_T = L · B³ / 12, so BM = B² / (12 · T)
 1h5xhaz	Heeled by a small angle φ, a wedge of buoyancy moves from the high side to the low side. A strip of waterplane with half-breadth y moves a wedge of ½y²φ per metre a distance of 4y/3. Summed over the length this is φ·I_T, so B moves BB₁ = I_T·φ/∇ sideways. M is where the new line of buoyancy crosses the centreline, so BM = BB₁/φ = I_T/∇.
+64phqt	GZ from the cross curves, and its largest value
+hnb7d5	GZ = KN − KG · sin φ
+tk642s	largest GZ: where dGZ/dφ = 0
+1sjc6jg	KN is the lever for a ship with G at the keel, and depends on the hull alone. Raising G by KG takes KG·sin φ off it. The curve is highest where it stops rising. Up to that angle a steady push that slowly grows can still be held; beyond it the ship goes over.
 d3iwp0	FSM = ρ_liquid · i
 19opn9l	rectangular tank: i = l · b³ / 12
 fbqj33	GM_fluid = GM − ΣFSM / Δ
@@ -1527,7 +1625,6 @@ ki7ld1	The ship from the side, bow to the right, floating at {a} m aft and {f} m
 1vin2vi	Loading condition
 gg1tqj	Draught aft
 extlan	Draught forward
-1w6qynd	Trim
 1rlsfuv	Hull strength in still water
 14zxqno	needed
 1t08tto	This loading keeps the hull within its allowed strength: the ship may sail.
@@ -1569,6 +1666,49 @@ gmx2ri	KG, centre of gravity above the keel
 13435mx	IS Code 2008, general criteria
 1ajhj4i	This loading meets the criteria: the ship may sail.
 1y6osd7	This loading fails: change it before the ship sails.
+wumvye	Stern half
+u31ba8	Bow half
+12h5qgs	The hull from the ends, floating at {t} m, with B, G and M on the centreline
+x7y45g	midships
+zxkizd	The waterplane from above, with F and B
+1dr8vsg	Draught (m)
+ri2aie	Hydrostatic curves: the values across, against the draught upwards
+1gaom3l	at midships
+157om2b	{x} m forward
+1ozkmjz	{x} m aft
+1mqw69s	TPC, tonnes per centimetre
+h6a07y	MCTC, moment to change trim 1 cm
+s29u2t	KB, centre of buoyancy above the keel
+vri01h	BM, metacentre above B
+1uyjv60	LCB, position of B along the ship
+j3tznk	LCF, position of F along the ship
+hygsxf	Block coefficient C_B
+eof5u5	Heel the ship by a small angle φ. At every metre of her length, a triangle of hull with base y and height y·φ goes into the water on the low side. Its area is ½·y²·φ. The same triangle comes out on the high side.
+7fc2nt	The centre of a triangle lies two thirds of the way out, so the buoyancy moves from ⅔·y on one side to ⅔·y on the other: a distance of 4⁄3·y.
+159ucpo	Area times distance is ⅔·y³·φ for each metre. Added up along the ship, ⅔·y³ is the second moment of area I_T of the waterplane, so the total is I_T·φ.
+1p02cda	Moving a part moves the centre of the whole, in proportion: BB₁ = I_T·φ / ∇. M lies where the line up from B₁ crosses the centreline, so BB₁ = BM·φ. Divide by φ: BM = I_T / ∇.
+zld7yh	For this hull now: BM = {I} m⁴ ÷ {V} m³ = {BM} m.
+19lwrso	G is above M: she cannot stay upright. She leans over until the curve crosses zero, or capsizes if it never does.
+1dflo8p	The deck edge at midships goes under at about {d}°. From there the waterplane narrows, so the curve flattens and then falls.
+1fjlkp3	The largest GZ comes before 25°, so she fails this rule of the IS Code. Lower G to put that right.
+16zxhh2	At a light draught the underwater volume is small and the waterplane still wide, so BM and KM are very large.
+1oubky1	Deeper in the water the wide stern goes under. That adds waterplane aft, so F moves towards the stern.
+1qdh3yy	Try it: read the hydrostatic curves
+a8iy93	Change the draught and watch what the hull under water does to every value. The curves are worked out from the shape of the hull, slice by slice, in the way of a ship's own hydrostatic tables.
+120fzq6	Light, 4 m
+qmuooo	Half loaded, 8 m
+unquj4	Loaded, 12 m
+qcqx3z	Each curve has its own scale; the table gives the values at the dashed line.
+1m2g8kq	Value
+100txjo	This hull
+68hcj1	A box
+qj2n3k	Values at a draught of {t} m, beside a box of the same length, breadth and draught
+xtj8w9	Where BM = I_T / ∇ comes from
+qvzzlz	The GZ curve and the angle of maximum GZ
+1xrwf6n	For large angles M moves, so GM alone no longer tells how stable the ship is. The lab heels the whole hull at the same displacement and measures the lever. Choose the height of G and find where the curve is highest.
+a6ewbk	Largest GZ
+1w9lptr	IS Code: the largest GZ should come at 25° or more
+1r09av8	The hull is 180 m long, 32 m wide and 18 m deep, drawn by a formula: no real ship has exactly this shape. The water is sea water of 1.025 t/m³. In the GZ curve the deck is closed, there are no hatches or deckhouse, and the trim does not change as she heels. MCTC uses BM lengthwise in place of GM, as is usual.
 qsectb	Handling a ship
 9q2gnl	Cargo and stability
 1c643yw	Building and upkeep
@@ -1935,7 +2075,6 @@ dt6sel	The length of the ship from the tip of the bow to the end of the stern, o
 javjjt	The width of the ship at its widest point. Also called breadth.
 1lz5jze	Waterline
 1936fer	The line where the water meets the hull. It moves up the side as the ship is loaded, and down as it is unloaded.
-1sb25ra	Draught
 6yjag7	How deep the bottom of the ship is below the waterline. A loaded ship has a deeper draught, so it needs deeper water. Numbers painted on the bow and stern show it. Spelled “draft” in American English.
 x65v6k	The height of the ship’s side above the water, from the waterline up to the main deck. More freeboard keeps the deck drier in waves.
 dyhnp4	A mark painted on the ship’s side, also called the Plimsoll mark, that shows how deep it may be loaded. There are separate lines for summer, winter, the tropics and fresh water.

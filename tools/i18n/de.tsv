@@ -3628,3 +3628,142 @@ maq8ic	Schiffstyp
 12ghzx8	Nächste Lektion
 sxyan8	Thema
 tshoxh	Alle Wörter
+1oujzx6	Der Rumpf unter Wasser
+1dkpgpu	Den Rumpf in Scheiben schneiden
+l7t2a1	Ein Schiff ist kein Quader, deshalb liefert keine einfache Formel sein Unterwasservolumen. Schiffbauer schneiden den Rumpf in Scheiben, messen die nasse Fläche jeder Scheibe und addieren sie. Das Ergebnis ist das Volumen ∇. Mal der Dichte des Wassers ergibt es die Verdrängung Δ.
+ym7yky	Einen Zentimeter tiefer
+7na48c	Lädst du etwas mehr, sinkt das Schiff, bis es das gleiche Gewicht an zusätzlichem Wasser verdrängt. Dieses Wasser ist eine dünne Schicht in der Form der Wasserlinienfläche, des Schnitts durch den Rumpf an der Wasseroberfläche. Die Ladung, die das Schiff einen Zentimeter tiefer sinken lässt, heißt TPC, Tonnen je Zentimeter.
+vdo4wo	Das Schiff trimmt um F
+blr2ty	Verschiebst du ein Gewicht nach vorn, sinkt der Bug und das Heck hebt sich. Das Schiff dreht sich um F, den Schwerpunkt der Wasserlinienfläche, und F liegt selten genau mittschiffs. Das Moment, das den Trimm um einen Zentimeter ändert, heißt MCTC.
+o9cpvi	Warum BM = I / ∇
+9dgfdt	Neige das Schiff um einen kleinen Winkel φ. Auf einer Seite taucht ein Keil des Rumpfs aus, auf der anderen ein gleich großer ein. Dadurch wandert der Auftriebsschwerpunkt von B nach B₁. Je breiter die Wasserlinienfläche, desto weiter wandert er und desto höher liegt das Metazentrum M über B.
+1xdk6zk	Die hydrostatischen Kurven
+1t4i0y0	Wiederhole die Rechnung für jeden Tiefgang und zeichne die Ergebnisse als Kurven. Der Offizier liest die Tiefgangsmarken ab, geht bei diesem Tiefgang waagerecht hinüber und findet Verdrängung, TPC, KM und die anderen Werte. Probiere es unten im Labor aus.
+1hvepw1	Jede Scheibe hat ihre eigene nasse Fläche
+w8iore	Scheiben addieren: das Unterwasservolumen ∇
+1hyz7cx	Etwas mehr Ladung
+1p81fqb	Wasserlinienfläche × 1 cm
+k3s57p	Die zusätzliche Schicht von oben
+1wa1nlz	Ein Gewicht wandert nach vorn
+fytaok	F: der Schwerpunkt der Wasserlinienfläche
+1xp7vj6	Größe des Keils, je Meter
+1ewas9	Weg, den er wandert
+98dd7r	Summiert über das Schiff
+1mcw7gj	Höhe von M über B
+1vhg88d	Beim Tiefgang waagerecht gehen und ablesen
+vnbl7z	Der größte aufrichtende Hebelarm soll bei einem Krängungswinkel von 25° oder mehr liegen.
+1i5jo36	Lehrbuch: Simpson-Regeln, TPC, Trimm, hydrostatische Kurven und KN-Pantokarenen.
+te3a8h	Die halben Breiten einer Wasserlinienfläche betragen vom Heck zum Bug {a}, {b}, {m}, {d} und 0 m, im Abstand von {h} m. Bestimme mit der ersten Simpson-Regel die Wasserlinienfläche.
+5z0hp6	Die Simpson-Faktoren für fünf halbe Breiten sind 1, 4, 2, 4, 1.
+4uax9c	Summe: 1 × {a} + 4 × {b} + 2 × {m} + 4 × {d} + 1 × 0 = {S} m.
+fmvnii	Beide Seiten: Fläche = 2 × {h}/3 × {S} = {A} m².
+v3fr7i	Beim jetzigen Tiefgang hat ein Schiff ein Unterwasservolumen von {V} m³ und ein KB von {KB} m. Das Flächenträgheitsmoment der Wasserlinienfläche um die Mittschiffsebene beträgt {I} m⁴. Bestimme KM.
+lnwtij	BM = I_T ÷ ∇ = {I} ÷ {V} = {BM} m.
+ipn1ri	Eine hydrostatische Tabelle gibt bei {a} m Tiefgang eine Verdrängung von {Da} t an und bei {b} m {Db} t. Das Schiff schwimmt auf {T} m. Bestimme seine Verdrängung.
+1drspvc	Der Tiefgang liegt bei {t} ÷ {h} = {k} des Wegs zwischen den beiden Zeilen.
+738oj4	Dazwischen wächst die Verdrängung um {Db} − {Da} = {d} t.
+1gbhm7m	Verdrängung = {Da} + {k} × {d} = {D} t.
+iuxthp	Für die Verdrängung eines Schiffs liefern die Pantokarenen KN = {k1} m bei 15°, {k2} m bei 30°, {k3} m bei 45° und {k4} m bei 60°. Sein KG ist {KG} m. Bei welchem dieser Winkel ist GZ am größten?
+ggjb06	GZ = KN − KG × sin φ, für jeden Winkel ausgerechnet.
+g0uoal	GZ beträgt {g1} m bei 15°, {g2} m bei 30°, {g3} m bei 45° und {g4} m bei 60°.
+t5lkp9	Der größte liegt bei {m}°. Der IS-Code verlangt 25° oder mehr. Um den genauen Scheitel zu finden, zeichne die Kurve.
+1xbg1fi	Ein {L} m langes und {B} m breites Schiff schwimmt in Seewasser ({r} t/m³) auf {T} m Tiefgang. Sein Blockkoeffizient ist {c}. Bestimme seine Verdrängung.
+1n1bx5v	Unterwasservolumen: ∇ = C_B × L × B × T = {c} × {L} × {B} × {T} = {V} m³.
+1gm4wde	Verdrängung: {V} × {r} = {D} t.
+mazbu0	Was sagt dir der TPC?
+nd377k	Wie viele Tonnen das leere Schiff wiegt
+iwu53l	Wie viele Tonnen das Schiff einen Zentimeter tiefer sinken lassen
+d023a	Wie viele Zentimeter das Schiff vertrimmt ist
+k4x91i	TPC heißt Tonnen je Zentimeter: die Ladung, die einen weiteren Zentimeter Rumpf unter Wasser bringt.
+1w6jtro	Um welchen Punkt trimmt ein Schiff?
+12vh1w3	G, der Gewichtsschwerpunkt
+12o6rmv	Der Propeller
+bh65ku	F, der Schwerpunkt der Wasserlinienfläche
+19uzl9w	Wandert ein Gewicht nach vorn, dreht sich das Schiff um F: Ein Ende sinkt, das andere hebt sich.
+4zx3s3	Zwei Schiffe haben das gleiche Unterwasservolumen. Welches hat das größere BM?
+de3e1o	Das mit der schmaleren Wasserlinienfläche
+25p3uw	Beide haben das gleiche BM
+17lvb9f	Das mit der breiteren Wasserlinienfläche
+mnijbm	BM = I / ∇, und in I zählt die Breite in der dritten Potenz. Eine breitere Wasserlinienfläche verschiebt den Auftrieb beim Krängen weiter.
+1lu1quu	Fläche unter einer Kurve
+11pv42h	Trägst du die nasse Fläche jeder Scheibe über der Schiffslänge auf, erhältst du eine Kurve. Die Fläche unter dieser Kurve ist das Volumen. Sie in Streifen zu teilen und zu addieren heißt integrieren, so wie du aus einem Geschwindigkeits-Zeit-Diagramm den zurückgelegten Weg findest.
+w45lu7	Wie tief das Schiff liegt: von der Wasseroberfläche bis zum Kiel.
+gak6j6	Wasserlinienfläche
+10zn340	Die ebene Form, die du sähest, wenn du den Rumpf entlang der Wasseroberfläche schneidest und von oben daraufschaust.
+xpxk2o	TPC und MCTC
+7qdxxk	Die Ladung, die das Schiff einen Zentimeter tiefer sinken lässt, und das Moment, das den Trimm um einen Zentimeter ändert.
+1hcplts	B, M und G
+1rfmbyo	Der Schwerpunkt des Unterwasservolumens, das Metazentrum darüber und der Gewichtsschwerpunkt des Schiffs. Es ist stabil, solange M über G liegt.
+uqef32	LCB und LCF
+xxllks	Wo B und F in Längsrichtung liegen, gemessen von mittschiffs, der halben Schiffslänge.
+ha5axd	Flächenträgheitsmoment
+tqplon	Eine Zahl dafür, wie weit eine Fläche von einer Linie weg verteilt ist. Teile weit von der Linie zählen viel mehr als Teile nahe bei ihr.
+pixi90	MCTC
+are0qf	Moment für einen Zentimeter Trimmänderung (t·m/cm)
+8uqrk7	LCB, LCF
+1ha74gp	Längslage von B und von F, dem Schwerpunkt der Wasserlinienfläche (m)
+lzl1jj	C_B
+10hugk4	Blockkoeffizient: welcher Teil des Quaders um den Rumpf gefüllt ist
+1uwbs1c	y, h
+vct59k	halbe Breite der Wasserlinienfläche und der Abstand zwischen zweien (m)
+94y8b0	KN
+iq7e8i	aufrichtender Hebelarm ab Kiel, aus den Pantokarenen abgelesen (m)
+1yqdxzr	I_L
+1lrk12c	Flächenträgheitsmoment der Wasserlinienfläche um die Querachse durch F (m⁴)
+i4bc03	Blockkoeffizient
+i8gq1p	C_B = ∇ / (L · B · T)
+qg0xui	∇ = C_B · L · B · T
+ryksv7	Setze den Unterwasserrumpf in einen Quader mit gleicher Länge, Breite und gleichem Tiefgang: C_B ist der Teil des Quaders, den das Schiff füllt. Ein völliger Massengutfrachter hat etwa 0,8 bis 0,85, ein schnelles Containerschiff etwa 0,6 bis 0,7.
+7baxqy	Erste Simpson-Regel
+1k6wtf2	Fläche = h/3 · (y₀ + 4y₁ + 2y₂ + 4y₃ + y₄)
+f5id7h	Durch je drei Punkte wird eine Parabel gelegt, und die Fläche unter einer Parabel ist genau bekannt: h/3 · (1, 4, 1). Zusammengesetzt ergeben die Gruppen 1, 4, 2, 4, 1. Die Zahl der Punkte muss ungerade sein. Bei einer Wasserlinienfläche aus halben Breiten verdopple das Ergebnis.
+1cwf8sb	MCTC = Δ · GM_L / (100 · L) ≈ ρ · I_L / (100 · L)
+1u2fj4	Trimmänderung (cm) = w · d / MCTC
+vc6had	Verschiebst du ein Gewicht w um die Strecke d in Längsrichtung, entsteht ein Trimmmoment w·d. Das Schiff dreht sich um F, bis das aufrichtende Moment in Längsrichtung, Δ·GM_L·(Trimm / L), es ausgleicht. Für 1 cm Trimm sind das Δ·GM_L/(100·L). GM_L ist fast gleich BM_L = I_L/∇, denn KB − KG ist dagegen klein.
+64phqt	GZ aus den Pantokarenen und sein größter Wert
+hnb7d5	GZ = KN − KG · sin φ
+tk642s	größter GZ: wo dGZ/dφ = 0
+1sjc6jg	KN ist der Hebel für ein Schiff mit G am Kiel und hängt nur vom Rumpf ab. Liegt G um KG höher, geht KG·sin φ davon ab. Die Kurve ist dort am höchsten, wo sie nicht mehr steigt. Bis zu diesem Winkel hält das Schiff einem stetigen, langsam wachsenden Druck stand; darüber hinaus kentert es.
+wumvye	Hintere Hälfte
+u31ba8	Vordere Hälfte
+12h5qgs	Der Rumpf von den Enden gesehen, bei {t} m Tiefgang, mit B, G und M auf der Mittellinie
+x7y45g	mittschiffs
+zxkizd	Die Wasserlinienfläche von oben, mit F und B
+1dr8vsg	Tiefgang (m)
+ri2aie	Hydrostatische Kurven: die Werte waagerecht, der Tiefgang nach oben
+1gaom3l	mittschiffs
+157om2b	{x} m nach vorn
+1ozkmjz	{x} m nach achtern
+1mqw69s	TPC, Tonnen je Zentimeter
+h6a07y	MCTC, Moment für 1 cm Trimm
+s29u2t	KB, Auftriebsschwerpunkt über Kiel
+vri01h	BM, Metazentrum über B
+1uyjv60	LCB, Längslage von B
+j3tznk	LCF, Längslage von F
+hygsxf	Blockkoeffizient C_B
+eof5u5	Neige das Schiff um einen kleinen Winkel φ. Auf jedem Meter der Länge taucht an der tiefen Seite ein Dreieck des Rumpfs mit der Grundseite y und der Höhe y·φ ein. Seine Fläche ist ½·y²·φ. Das gleiche Dreieck taucht an der hohen Seite aus.
+7fc2nt	Der Schwerpunkt eines Dreiecks liegt auf zwei Dritteln nach außen, also wandert der Auftrieb von ⅔·y auf der einen Seite nach ⅔·y auf der anderen: eine Strecke von 4⁄3·y.
+159ucpo	Fläche mal Weg ist ⅔·y³·φ für jeden Meter. Über das Schiff summiert ist ⅔·y³ das Flächenträgheitsmoment I_T der Wasserlinienfläche, also ist die Summe I_T·φ.
+1p02cda	Verschiebt sich ein Teil, wandert der Schwerpunkt des Ganzen im gleichen Verhältnis: BB₁ = I_T·φ / ∇. M liegt dort, wo die Linie von B₁ nach oben die Mittellinie schneidet, also BB₁ = BM·φ. Teile durch φ: BM = I_T / ∇.
+zld7yh	Für diesen Rumpf jetzt: BM = {I} m⁴ ÷ {V} m³ = {BM} m.
+19lwrso	G liegt über M: Das Schiff kann nicht aufrecht bleiben. Es neigt sich, bis die Kurve die Null schneidet, oder kentert, wenn sie das nie tut.
+1dflo8p	Die Deckskante taucht mittschiffs bei etwa {d}° ein. Danach wird die Wasserlinienfläche schmaler, sodass die Kurve abflacht und dann fällt.
+1fjlkp3	Der größte GZ kommt vor 25°, also erfüllt das Schiff diese Regel des IS-Codes nicht. Senke G, um das zu beheben.
+16zxhh2	Bei kleinem Tiefgang ist das Unterwasservolumen klein und die Wasserlinienfläche noch breit, deshalb sind BM und KM sehr groß.
+1oubky1	Tiefer im Wasser taucht das breite Heck ein. Das vergrößert achtern die Wasserlinienfläche, also wandert F zum Heck.
+1qdh3yy	Probier es aus: die hydrostatischen Kurven lesen
+a8iy93	Ändere den Tiefgang und sieh, was der Rumpf unter Wasser mit jedem Wert macht. Die Kurven werden Scheibe für Scheibe aus der Form des Rumpfs berechnet, wie bei den hydrostatischen Tabellen eines echten Schiffs.
+120fzq6	Leicht, 4 m
+qmuooo	Halb beladen, 8 m
+unquj4	Beladen, 12 m
+qcqx3z	Jede Kurve hat ihren eigenen Maßstab; die Tabelle gibt die Werte an der gestrichelten Linie.
+1m2g8kq	Wert
+100txjo	Dieser Rumpf
+68hcj1	Ein Quader
+qj2n3k	Werte bei {t} m Tiefgang, neben einem Quader mit gleicher Länge, Breite und gleichem Tiefgang
+xtj8w9	Woher BM = I_T / ∇ kommt
+qvzzlz	Die GZ-Kurve und der Winkel des größten GZ
+1xrwf6n	Bei großen Winkeln wandert M, deshalb sagt GM allein nicht mehr, wie stabil das Schiff ist. Das Labor neigt den ganzen Rumpf bei gleicher Verdrängung und misst den Hebel. Wähle die Höhe von G und finde, wo die Kurve am höchsten ist.
+a6ewbk	Größter GZ
+1w9lptr	IS-Code: Der größte GZ soll bei 25° oder mehr liegen
+1r09av8	Der Rumpf ist 180 m lang, 32 m breit und 18 m hoch und wird mit einer Formel gezeichnet: Kein echtes Schiff hat genau diese Form. Das Wasser ist Seewasser mit 1,025 t/m³. In der GZ-Kurve ist das Deck geschlossen, es gibt keine Luken und kein Deckshaus, und der Trimm ändert sich beim Krängen nicht. MCTC verwendet wie üblich das BM in Längsrichtung statt GM.

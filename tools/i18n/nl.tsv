@@ -3628,3 +3628,142 @@ maq8ic	Soort schip
 12ghzx8	Volgende les
 sxyan8	Onderwerp
 tshoxh	Alle woorden
+1oujzx6	De romp onder water
+1dkpgpu	Snijd de romp in plakken
+l7t2a1	Een schip is geen doos, dus geen simpele formule geeft het onderwatervolume. Scheepsbouwkundigen snijden de romp in plakken, meten van elke plak het natte oppervlak en tellen alles op. Het resultaat is het volume ∇. Vermenigvuldigd met de dichtheid van het water geeft dat de waterverplaatsing Δ.
+ym7yky	Eén centimeter dieper
+7na48c	Laad iets meer en het schip zakt tot het hetzelfde gewicht aan extra water verplaatst. Dat water is een dunne laag in de vorm van het waterlijnvlak, de doorsnede van de romp op het wateroppervlak. De lading die het schip één centimeter laat zakken heet TPC, ton per centimeter.
+vdo4wo	Het schip trimt om F
+blr2ty	Verplaats een gewicht naar voren en de boeg zakt terwijl het achterschip omhoogkomt. Het schip draait om F, het zwaartepunt van het waterlijnvlak, en F ligt zelden precies midscheeps. Het moment dat de trim één centimeter verandert heet MCTC.
+o9cpvi	Waarom BM = I / ∇
+9dgfdt	Laat het schip over een kleine hoek φ hellen. Aan de ene kant komt een wig van de romp uit het water, aan de andere kant gaat een even grote wig erin. Daardoor verschuift het drukkingspunt van B naar B₁. Hoe breder het waterlijnvlak, hoe verder het verschuift en hoe hoger het metacentrum M boven B ligt.
+1xdk6zk	De hydrostatische krommen
+1t4i0y0	Herhaal de sommen voor elke diepgang en teken de uitkomsten als krommen. De officier leest de diepgangsmerken af, gaat bij die diepgang opzij en vindt de waterverplaatsing, de TPC, de KM en de andere waarden. Probeer het in het lab hieronder.
+1hvepw1	Elke plak heeft zijn eigen natte oppervlak
+w8iore	Tel de plakken op: het onderwatervolume ∇
+1hyz7cx	Iets meer lading
+1p81fqb	Waterlijnoppervlak × 1 cm
+k3s57p	De extra laag, van boven gezien
+1wa1nlz	Een gewicht verschuift naar voren
+fytaok	F: het zwaartepunt van het waterlijnvlak
+1xp7vj6	Grootte van de wig, per meter
+1ewas9	Afstand die hij verschuift
+98dd7r	Opgeteld over het schip
+1mcw7gj	Hoogte van M boven B
+1vhg88d	Ga opzij bij de diepgang en lees de waarden af
+vnbl7z	De grootste oprichtende arm hoort bij een hellingshoek van 25° of meer te liggen.
+1i5jo36	Leerboek: de regels van Simpson, TPC, trim, hydrostatische krommen en KN-pantokarenen.
+te3a8h	De halve breedtes van een waterlijnvlak zijn van achter naar voren {a}, {b}, {m}, {d} en 0 m, met een tussenafstand van {h} m. Bereken met de eerste regel van Simpson het waterlijnoppervlak.
+5z0hp6	De factoren van Simpson voor vijf halve breedtes zijn 1, 4, 2, 4, 1.
+4uax9c	Som: 1 × {a} + 4 × {b} + 2 × {m} + 4 × {d} + 1 × 0 = {S} m.
+fmvnii	Beide kanten: oppervlak = 2 × {h}/3 × {S} = {A} m².
+v3fr7i	Bij de huidige diepgang heeft een schip een onderwatervolume van {V} m³ en een KB van {KB} m. Het traagheidsmoment van het waterlijnoppervlak om de middellijn is {I} m⁴. Bereken de KM.
+lnwtij	BM = I_T ÷ ∇ = {I} ÷ {V} = {BM} m.
+ipn1ri	Een hydrostatische tabel geeft een waterverplaatsing van {Da} t bij een diepgang van {a} m en {Db} t bij {b} m. Het schip ligt op {T} m. Bereken de waterverplaatsing.
+1drspvc	De diepgang ligt op {t} ÷ {h} = {k} van de afstand tussen de twee regels.
+738oj4	De waterverplaatsing neemt daartussen {Db} − {Da} = {d} t toe.
+1gbhm7m	Waterverplaatsing = {Da} + {k} × {d} = {D} t.
+iuxthp	Voor de waterverplaatsing van een schip geven de pantokarenen KN = {k1} m bij 15°, {k2} m bij 30°, {k3} m bij 45° en {k4} m bij 60°. De KG is {KG} m. Bij welke van deze hoeken is GZ het grootst?
+ggjb06	GZ = KN − KG × sin φ, uitgerekend voor elke hoek.
+g0uoal	GZ is {g1} m bij 15°, {g2} m bij 30°, {g3} m bij 45° en {g4} m bij 60°.
+t5lkp9	De grootste ligt bij {m}°. De IS Code vraagt 25° of meer. Teken de kromme om de precieze top te vinden.
+1xbg1fi	Een schip van {L} m lang en {B} m breed ligt in zeewater ({r} t/m³) op {T} m. De blokcoëfficiënt is {c}. Bereken de waterverplaatsing.
+1n1bx5v	Onderwatervolume: ∇ = C_B × L × B × T = {c} × {L} × {B} × {T} = {V} m³.
+1gm4wde	Waterverplaatsing: {V} × {r} = {D} t.
+mazbu0	Wat zegt de TPC je?
+nd377k	Hoeveel ton het schip leeg weegt
+iwu53l	Hoeveel ton het schip één centimeter laat zakken
+d023a	Hoeveel centimeter het schip getrimd ligt
+k4x91i	TPC is ton per centimeter: de lading die nog één centimeter romp onder water brengt.
+1w6jtro	Om welk punt trimt een schip?
+12vh1w3	G, het gewichtszwaartepunt
+12o6rmv	De schroef
+bh65ku	F, het zwaartepunt van het waterlijnvlak
+19uzl9w	Als een gewicht naar voren verschuift, draait het schip om F: het ene einde zakt en het andere komt omhoog.
+4zx3s3	Twee schepen hebben hetzelfde onderwatervolume. Welk schip heeft de grootste BM?
+de3e1o	Het schip met het smallere waterlijnvlak
+25p3uw	Beide hebben dezelfde BM
+17lvb9f	Het schip met het bredere waterlijnvlak
+mnijbm	BM = I / ∇, en in I telt de breedte tot de derde macht. Een breder waterlijnvlak verschuift de opwaartse kracht verder als het schip helt.
+1lu1quu	Oppervlakte onder een kromme
+11pv42h	Zet je het natte oppervlak van elke plak uit over de lengte van het schip, dan krijg je een kromme. De oppervlakte onder die kromme is het volume. In stroken verdelen en optellen is integreren, net zoals je de afgelegde weg vindt uit een grafiek van snelheid tegen tijd.
+w45lu7	Hoe diep het schip ligt: van het wateroppervlak tot aan de kiel.
+gak6j6	Waterlijnvlak
+10zn340	De platte vorm die je zou zien als je de romp langs het wateroppervlak doorsneed en er van boven op keek.
+xpxk2o	TPC en MCTC
+7qdxxk	De lading die het schip één centimeter laat zakken, en het moment dat de trim één centimeter verandert.
+1hcplts	B, M en G
+1rfmbyo	Het middelpunt van het onderwatervolume, het metacentrum erboven en het zwaartepunt van het schip. Het schip is stabiel zolang M boven G ligt.
+uqef32	LCB en LCF
+xxllks	Waar B en F in de lengte van het schip liggen, gemeten vanaf midscheeps, halverwege de lengte.
+ha5axd	Traagheidsmoment van een oppervlak
+tqplon	Een getal voor hoe ver een oppervlak rond een lijn is uitgespreid. Delen ver van de lijn tellen veel zwaarder dan delen dichtbij.
+pixi90	MCTC
+are0qf	moment om de trim één centimeter te veranderen (t·m/cm)
+8uqrk7	LCB, LCF
+1ha74gp	ligging in de lengte van B en van F, het zwaartepunt van het waterlijnvlak (m)
+lzl1jj	C_B
+10hugk4	blokcoëfficiënt: welk deel van de doos om de romp gevuld is
+1uwbs1c	y, h
+vct59k	halve breedte van het waterlijnvlak en de afstand tussen twee ervan (m)
+94y8b0	KN
+iq7e8i	oprichtende arm gemeten vanaf de kiel, afgelezen uit de pantokarenen (m)
+1yqdxzr	I_L
+1lrk12c	traagheidsmoment van het waterlijnoppervlak om de dwarsas door F (m⁴)
+i4bc03	Blokcoëfficiënt
+i8gq1p	C_B = ∇ / (L · B · T)
+qg0xui	∇ = C_B · L · B · T
+ryksv7	Zet de onderwaterromp in een doos met dezelfde lengte, breedte en diepgang: C_B is het deel van de doos dat het schip vult. Een volle bulkcarrier heeft ongeveer 0,8 tot 0,85, een snel containerschip ongeveer 0,6 tot 0,7.
+7baxqy	Eerste regel van Simpson
+1k6wtf2	oppervlak = h/3 · (y₀ + 4y₁ + 2y₂ + 4y₃ + y₄)
+f5id7h	Door elke groep van drie punten gaat een parabool, en de oppervlakte onder een parabool is exact bekend: h/3 · (1, 4, 1). Voeg je de groepen samen, dan krijg je 1, 4, 2, 4, 1. Het aantal punten moet oneven zijn. Voor een waterlijnvlak met halve breedtes verdubbel je de uitkomst.
+1cwf8sb	MCTC = Δ · GM_L / (100 · L) ≈ ρ · I_L / (100 · L)
+1u2fj4	trimverandering (cm) = w · d / MCTC
+vc6had	Een gewicht w over een afstand d in de lengte verplaatsen geeft een trimmend moment w·d. Het schip draait om F tot het oprichtende moment in de lengte, Δ·GM_L·(trim / L), evenwicht maakt. Voor 1 cm trim is dat Δ·GM_L/(100·L). GM_L is bijna gelijk aan BM_L = I_L/∇, want KB − KG is daarbij klein.
+64phqt	GZ uit de pantokarenen, en de grootste waarde
+hnb7d5	GZ = KN − KG · sin φ
+tk642s	grootste GZ: waar dGZ/dφ = 0
+1sjc6jg	KN is de arm voor een schip met G op de kiel en hangt alleen van de romp af. G met KG verhogen haalt er KG·sin φ af. De kromme is het hoogst waar hij ophoudt te stijgen. Tot die hoek is een gestage, langzaam groeiende druk nog te houden; daarna slaat het schip om.
+wumvye	Achterste helft
+u31ba8	Voorste helft
+12h5qgs	De romp vanaf de uiteinden, bij een diepgang van {t} m, met B, G en M op de middellijn
+x7y45g	midscheeps
+zxkizd	Het waterlijnvlak van boven, met F en B
+1dr8vsg	Diepgang (m)
+ri2aie	Hydrostatische krommen: de waarden opzij, de diepgang omhoog
+1gaom3l	midscheeps
+157om2b	{x} m naar voren
+1ozkmjz	{x} m naar achteren
+1mqw69s	TPC, ton per centimeter
+h6a07y	MCTC, moment voor 1 cm trim
+s29u2t	KB, drukkingspunt boven de kiel
+vri01h	BM, metacentrum boven B
+1uyjv60	LCB, ligging van B in de lengte
+j3tznk	LCF, ligging van F in de lengte
+hygsxf	Blokcoëfficiënt C_B
+eof5u5	Laat het schip over een kleine hoek φ hellen. Op elke meter van de lengte gaat aan de lage kant een driehoek van de romp met basis y en hoogte y·φ het water in. De oppervlakte is ½·y²·φ. Dezelfde driehoek komt aan de hoge kant uit het water.
+7fc2nt	Het zwaartepunt van een driehoek ligt op twee derde naar buiten, dus de opwaartse kracht verschuift van ⅔·y aan de ene kant naar ⅔·y aan de andere: een afstand van 4⁄3·y.
+159ucpo	Oppervlakte maal afstand is ⅔·y³·φ voor elke meter. Opgeteld over het schip is ⅔·y³ het traagheidsmoment I_T van het waterlijnoppervlak, dus het totaal is I_T·φ.
+1p02cda	Een deel verplaatsen verschuift het middelpunt van het geheel naar verhouding: BB₁ = I_T·φ / ∇. M ligt waar de lijn omhoog vanuit B₁ de middellijn snijdt, dus BB₁ = BM·φ. Deel door φ: BM = I_T / ∇.
+zld7yh	Voor deze romp nu: BM = {I} m⁴ ÷ {V} m³ = {BM} m.
+19lwrso	G ligt boven M: het schip kan niet rechtop blijven. Het helt tot de kromme door nul gaat, of slaat om als dat nooit gebeurt.
+1dflo8p	De dekrand gaat midscheeps bij ongeveer {d}° onder water. Daarna wordt het waterlijnvlak smaller, dus de kromme vlakt af en daalt dan.
+1fjlkp3	De grootste GZ komt vóór 25°, dus het schip voldoet niet aan deze regel van de IS Code. Verlaag G om dat te verhelpen.
+16zxhh2	Bij een kleine diepgang is het onderwatervolume klein en het waterlijnvlak nog breed, dus zijn BM en KM heel groot.
+1oubky1	Dieper in het water gaat het brede achterschip onder. Dat geeft achteraan meer waterlijnoppervlak, dus F verschuift naar achteren.
+1qdh3yy	Probeer het: lees de hydrostatische krommen
+a8iy93	Verander de diepgang en kijk wat de romp onder water met elke waarde doet. De krommen worden plak voor plak uit de vorm van de romp berekend, zoals bij de hydrostatische tabellen van een echt schip.
+120fzq6	Licht, 4 m
+qmuooo	Halfgeladen, 8 m
+unquj4	Geladen, 12 m
+qcqx3z	Elke kromme heeft een eigen schaal; de tabel geeft de waarden bij de streepjeslijn.
+1m2g8kq	Waarde
+100txjo	Deze romp
+68hcj1	Een doos
+qj2n3k	Waarden bij een diepgang van {t} m, naast een doos met dezelfde lengte, breedte en diepgang
+xtj8w9	Waar BM = I_T / ∇ vandaan komt
+qvzzlz	De GZ-kromme en de hoek van de grootste GZ
+1xrwf6n	Bij grote hoeken verschuift M, dus GM alleen zegt niet meer hoe stabiel het schip is. Het lab laat de hele romp hellen bij dezelfde waterverplaatsing en meet de arm. Kies de hoogte van G en zoek waar de kromme het hoogst is.
+a6ewbk	Grootste GZ
+1w9lptr	IS Code: de grootste GZ hoort bij 25° of meer te liggen
+1r09av8	De romp is 180 m lang, 32 m breed en 18 m hoog en is met een formule getekend: geen echt schip heeft precies deze vorm. Het water is zeewater van 1,025 t/m³. In de GZ-kromme is het dek gesloten, zijn er geen luiken of dekhuis en verandert de trim niet tijdens het hellen. MCTC gebruikt zoals gebruikelijk de BM in de lengte in plaats van de GM.

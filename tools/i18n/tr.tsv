@@ -3628,3 +3628,142 @@ maq8ic	Gemi türü
 12ghzx8	Sonraki ders
 sxyan8	Konu
 tshoxh	Tüm sözcükler
+1oujzx6	Su altındaki tekne
+1dkpgpu	Tekneyi dilimlere kes
+l7t2a1	Gemi bir kutu değildir, bu yüzden su altındaki hacmini veren basit bir formül yoktur. Gemi mühendisleri tekneyi dilimlere böler, her dilimin ıslak alanını ölçer ve bunları toplar. Sonuç ∇ hacmidir. Suyun yoğunluğuyla çarpılınca deplasmanı, yani Δ'yı verir.
+ym7yky	Bir santimetre daha derin
+7na48c	Biraz daha yük alınca gemi, aynı ağırlıkta fazladan suyu itene kadar batar. Bu su, su hattı alanı biçiminde ince bir tabakadır; su hattı alanı, teknenin su yüzeyindeki kesitidir. Gemiyi bir santimetre batıran yüke TPC, yani santimetre batma tonu denir.
+vdo4wo	Gemi F etrafında trim yapar
+blr2ty	Bir ağırlığı başa doğru kaydırınca baş batar, kıç yükselir. Gemi, su hattı alanının merkezi olan F etrafında döner ve F nadiren tam gemi ortasındadır. Trimi bir santimetre değiştiren momente MCTC denir.
+o9cpvi	Neden BM = I / ∇
+9dgfdt	Gemiyi küçük bir φ açısı kadar yatır. Teknenin bir kaması bir tarafta sudan çıkar, eşit bir kama öbür tarafta suya girer. Bu, yüzdürme merkezini B'den B₁'e kaydırır. Su hattı alanı ne kadar genişse kayma o kadar büyür ve metasantr M, B'nin o kadar üstünde olur.
+1xdk6zk	Hidrostatik eğriler
+1t4i0y0	Hesapları her draft için yinele ve sonuçları eğri olarak çiz. Zabit draft markalarını okur, o draftta yatay gider ve deplasmanı, TPC'yi, KM'yi ve öbür değerleri bulur. Aşağıdaki laboratuvarda dene.
+1hvepw1	Her dilimin kendi ıslak alanı var
+w8iore	Dilimleri topla: su altı hacmi ∇
+1hyz7cx	Biraz daha yük
+1p81fqb	Su hattı alanı × 1 cm
+k3s57p	Fazladan tabaka, yukarıdan
+1wa1nlz	Bir ağırlık başa doğru kayar
+fytaok	F: su hattı alanının merkezi
+1xp7vj6	Kamanın büyüklüğü, metre başına
+1ewas9	Kaydığı uzaklık
+98dd7r	Bütün gemi boyunca toplam
+1mcw7gj	M'nin B'den yüksekliği
+1vhg88d	Draftta yatay git ve değerleri oku
+vnbl7z	En büyük doğrultucu kol 25° veya daha büyük bir meyil açısında oluşmalıdır.
+1i5jo36	Ders kitabı: Simpson kuralları, TPC, trim, hidrostatik eğriler ve KN pantokarin eğrileri.
+te3a8h	Bir su hattı alanının kıçtan başa yarı genişlikleri {a}, {b}, {m}, {d} ve 0 m; aralıkları {h} m. Simpson'ın birinci kuralıyla su hattı alanını bul.
+5z0hp6	Beş yarı genişlik için Simpson çarpanları 1, 4, 2, 4, 1'dir.
+4uax9c	Toplam: 1 × {a} + 4 × {b} + 2 × {m} + 4 × {d} + 1 × 0 = {S} m.
+fmvnii	İki taraf birlikte: alan = 2 × {h}/3 × {S} = {A} m².
+v3fr7i	Bir geminin şimdiki draftında su altı hacmi {V} m³, KB'si {KB} m. Su hattı alanının merkez hattına göre alan atalet momenti {I} m⁴. KM değerini bul.
+lnwtij	BM = I_T ÷ ∇ = {I} ÷ {V} = {BM} m.
+ipn1ri	Hidrostatik tabloda {a} m draftta deplasman {Da} t, {b} m'de {Db} t. Gemi {T} m draftta yüzüyor. Deplasmanını bul.
+1drspvc	Draft, iki satır arasındaki yolun {t} ÷ {h} = {k} kadarındadır.
+738oj4	Aralarında deplasman {Db} − {Da} = {d} t artar.
+1gbhm7m	Deplasman = {Da} + {k} × {d} = {D} t.
+iuxthp	Bir geminin deplasmanı için pantokarin eğrileri KN'yi 15°'de {k1} m, 30°'de {k2} m, 45°'de {k3} m ve 60°'de {k4} m veriyor. KG değeri {KG} m. GZ bu açıların hangisinde en büyüktür?
+ggjb06	GZ = KN − KG × sin φ, her açı için hesaplanır.
+g0uoal	GZ 15°'de {g1} m, 30°'de {g2} m, 45°'de {g3} m ve 60°'de {g4} m'dir.
+t5lkp9	En büyüğü {m}°'dedir. IS Code 25° veya daha fazlasını ister. Tam tepe noktasını bulmak için eğriyi çiz.
+1xbg1fi	{L} m boyunda ve {B} m genişliğinde bir gemi deniz suyunda ({r} t/m³) {T} m draftla yüzüyor. Blok katsayısı {c}. Deplasmanını bul.
+1n1bx5v	Su altı hacmi: ∇ = C_B × L × B × T = {c} × {L} × {B} × {T} = {V} m³.
+1gm4wde	Deplasman: {V} × {r} = {D} t.
+mazbu0	TPC sana ne söyler?
+nd377k	Boş geminin kaç ton geldiğini
+iwu53l	Kaç tonun gemiyi bir santimetre batırdığını
+d023a	Geminin kaç santimetre trimli olduğunu
+k4x91i	TPC santimetre batma tonudur: teknenin bir santimetresini daha suya sokan yük.
+1w6jtro	Gemi hangi nokta etrafında trim yapar?
+12vh1w3	G, ağırlık merkezi
+12o6rmv	Pervane
+bh65ku	F, su hattı alanının merkezi
+19uzl9w	Bir ağırlık başa doğru kayınca gemi F etrafında döner; bir uç batar, öbürü yükselir.
+4zx3s3	İki geminin su altı hacmi aynı. Hangisinin BM'si daha büyüktür?
+de3e1o	Su hattı alanı daha dar olanın
+25p3uw	İkisinin BM'si aynıdır
+17lvb9f	Su hattı alanı daha geniş olanın
+mnijbm	BM = I / ∇ ve I içinde genişliğin küpü yer alır. Gemi yatınca daha geniş bir su hattı alanı kaldırma kuvvetini daha uzağa kaydırır.
+1lu1quu	Eğrinin altındaki alan
+11pv42h	Her dilimin ıslak alanı gemi boyunca çizilince bir eğri çıkar. Bu eğrinin altındaki alan hacimdir. Onu şeritlere bölüp toplamak integral almaktır; hız-zaman grafiğinden alınan yolu da böyle bulursun.
+w45lu7	Geminin suda ne kadar derin oturduğu: su yüzeyinden omurgaya kadar.
+gak6j6	Su hattı alanı
+10zn340	Tekneyi su yüzeyi boyunca kesip yukarıdan baksan göreceğin düz şekil.
+xpxk2o	TPC ve MCTC
+7qdxxk	Gemiyi bir santimetre batıran yük ve trimini bir santimetre değiştiren moment.
+1hcplts	B, M ve G
+1rfmbyo	Su altı hacminin merkezi, onun üstündeki metasantr ve gemi ağırlığının merkezi. M, G'nin üstünde olduğu sürece gemi dengelidir.
+uqef32	LCB ve LCF
+xxllks	B ve F'nin gemi boyunca yeri; geminin boyunun yarısından, yani gemi ortasından ölçülür.
+ha5axd	Alan atalet momenti
+tqplon	Bir alanın bir çizgiden ne kadar uzağa yayıldığını gösteren sayı. Çizgiden uzak parçalar, yakın olanlardan çok daha fazla sayılır.
+pixi90	MCTC
+are0qf	trimi bir santimetre değiştiren moment (t·m/cm)
+8uqrk7	LCB, LCF
+1ha74gp	B'nin ve su hattı alanının merkezi F'nin gemi boyunca yeri (m)
+lzl1jj	C_B
+10hugk4	blok katsayısı: teknenin çevresindeki kutunun ne kadarının dolu olduğu
+1uwbs1c	y, h
+vct59k	su hattı alanının yarı genişliği ve iki yarı genişlik arasındaki aralık (m)
+94y8b0	KN
+iq7e8i	omurgadan ölçülen doğrultucu kol, pantokarin eğrilerinden okunur (m)
+1yqdxzr	I_L
+1lrk12c	su hattı alanının F'den geçen enine eksene göre alan atalet momenti (m⁴)
+i4bc03	Blok katsayısı
+i8gq1p	C_B = ∇ / (L · B · T)
+qg0xui	∇ = C_B · L · B · T
+ryksv7	Teknenin su altı kısmını aynı boy, genişlik ve draftta bir kutuya koy: C_B, kutunun geminin doldurduğu kısmıdır. Dolgun bir dökme yük gemisinde yaklaşık 0,8 ile 0,85, hızlı bir konteyner gemisinde yaklaşık 0,6 ile 0,7'dir.
+7baxqy	Simpson'ın birinci kuralı
+1k6wtf2	alan = h/3 · (y₀ + 4y₁ + 2y₂ + 4y₃ + y₄)
+f5id7h	Her üç noktadan bir parabol geçirilir ve parabolün altındaki alan kesin olarak bilinir: h/3 · (1, 4, 1). Gruplar birleşince 1, 4, 2, 4, 1 çıkar. Nokta sayısı tek olmalıdır. Yarı genişliklerle verilen bir su hattı alanında sonucu ikiyle çarp.
+1cwf8sb	MCTC = Δ · GM_L / (100 · L) ≈ ρ · I_L / (100 · L)
+1u2fj4	trim değişimi (cm) = w · d / MCTC
+vc6had	w ağırlığını gemi boyunca d kadar kaydırmak w·d trim momenti verir. Gemi, boyuna doğrultucu moment Δ·GM_L·(trim / L) bunu dengeleyene kadar F etrafında döner. 1 cm trim için bu Δ·GM_L/(100·L) eder. GM_L, neredeyse BM_L = I_L/∇ kadardır, çünkü KB − KG bunun yanında küçüktür.
+64phqt	Pantokarin eğrilerinden GZ ve en büyük değeri
+hnb7d5	GZ = KN − KG · sin φ
+tk642s	en büyük GZ: dGZ/dφ = 0 olan yerde
+1sjc6jg	KN, G'si omurgada olan bir geminin koludur ve yalnızca tekneye bağlıdır. G'yi KG kadar yükseltmek bundan KG·sin φ eksiltir. Eğri, yükselmeyi bıraktığı yerde en yüksektir. Bu açıya kadar yavaşça büyüyen sürekli bir itme karşılanabilir; ötesinde gemi devrilir.
+wumvye	Kıç yarısı
+u31ba8	Baş yarısı
+12h5qgs	Tekne uçlardan, {t} m draftta yüzerken; merkez hattında B, G ve M
+x7y45g	gemi ortası
+zxkizd	Yukarıdan su hattı alanı, F ve B ile
+1dr8vsg	Draft (m)
+ri2aie	Hidrostatik eğriler: değerler yatay, draft dikey
+1gaom3l	gemi ortasında
+157om2b	{x} m başa doğru
+1ozkmjz	{x} m kıça doğru
+1mqw69s	TPC, santimetre batma tonu
+h6a07y	MCTC, trimi 1 cm değiştiren moment
+s29u2t	KB, yüzdürme merkezinin omurgadan yüksekliği
+vri01h	BM, metasantrın B'den yüksekliği
+1uyjv60	LCB, B'nin gemi boyunca yeri
+j3tznk	LCF, F'nin gemi boyunca yeri
+hygsxf	Blok katsayısı C_B
+eof5u5	Gemiyi küçük bir φ açısı kadar yatır. Boyunun her metresinde, tabanı y ve yüksekliği y·φ olan bir tekne üçgeni alçak tarafta suya girer. Alanı ½·y²·φ'dir. Aynı üçgen yüksek tarafta sudan çıkar.
+7fc2nt	Üçgenin merkezi, dışa doğru yolun üçte ikisindedir; bu yüzden kaldırma kuvveti bir taraftaki ⅔·y'den öbür taraftaki ⅔·y'ye kayar: 4⁄3·y uzaklık.
+159ucpo	Alan çarpı uzaklık, her metre için ⅔·y³·φ eder. Gemi boyunca toplanınca ⅔·y³, su hattı alanının I_T alan atalet momentidir; toplam I_T·φ olur.
+1p02cda	Bir parçayı kaydırmak bütünün merkezini aynı oranda kaydırır: BB₁ = I_T·φ / ∇. M, B₁'den yukarı çıkan çizginin merkez hattını kestiği yerdedir, yani BB₁ = BM·φ. φ'ye böl: BM = I_T / ∇.
+zld7yh	Bu tekne için şimdi: BM = {I} m⁴ ÷ {V} m³ = {BM} m.
+19lwrso	G, M'nin üstünde: gemi dik duramaz. Eğri sıfırı kesene kadar yatar, hiç kesmiyorsa devrilir.
+1dflo8p	Gemi ortasında güverte kenarı yaklaşık {d}°'de suya girer. Bundan sonra su hattı alanı daralır; eğri yatıklaşır ve sonra düşer.
+1fjlkp3	En büyük GZ 25°'den önce geliyor; gemi IS Code'un bu kuralını karşılamıyor. Bunu düzeltmek için G'yi alçalt.
+16zxhh2	Az draftta su altı hacmi küçük, su hattı alanı ise hâlâ geniştir; bu yüzden BM ve KM çok büyüktür.
+1oubky1	Gemi derine indikçe geniş kıç suya girer. Bu, kıçta su hattı alanını büyütür ve F kıça doğru kayar.
+1qdh3yy	Dene: hidrostatik eğrileri oku
+a8iy93	Draftı değiştir ve su altındaki teknenin her değere ne yaptığını izle. Eğriler, bir geminin kendi hidrostatik tablolarında olduğu gibi teknenin şeklinden dilim dilim hesaplanır.
+120fzq6	Hafif, 4 m
+qmuooo	Yarı yüklü, 8 m
+unquj4	Yüklü, 12 m
+qcqx3z	Her eğrinin kendi ölçeği vardır; tablo, kesikli çizgideki değerleri verir.
+1m2g8kq	Değer
+100txjo	Bu tekne
+68hcj1	Kutu
+qj2n3k	{t} m draftta değerler; yanında aynı boy, genişlik ve draftta bir kutu
+xtj8w9	BM = I_T / ∇ nereden gelir
+qvzzlz	GZ eğrisi ve en büyük GZ açısı
+1xrwf6n	Büyük açılarda M yer değiştirir; bu yüzden GM tek başına geminin ne kadar dengeli olduğunu artık söylemez. Laboratuvar bütün tekneyi aynı deplasmanda yatırır ve kolu ölçer. G'nin yüksekliğini seç ve eğrinin nerede en yüksek olduğunu bul.
+a6ewbk	En büyük GZ
+1w9lptr	IS Code: en büyük GZ 25° veya daha büyük açıda olmalıdır
+1r09av8	Tekne 180 m boyunda, 32 m genişliğinde ve 18 m derinliğindedir ve bir formülle çizilir: hiçbir gerçek gemi tam bu şekilde değildir. Su, 1,025 t/m³ yoğunluğunda deniz suyudur. GZ eğrisinde güverte kapalıdır, ambar ağzı veya üst yapı yoktur ve gemi yatarken trim değişmez. MCTC'de, alışıldığı gibi, GM yerine boyuna BM kullanılır.
