@@ -6,6 +6,14 @@ page shows the options in a fixed shuffled order (see order()), so the right one
 """
 
 CHK = {
+    'resist': [
+        ('What holds a big cargo ship back most at her normal speed?', ['Friction of the water along the hull', 'The wind on the deckhouse', 'The waves she makes'],
+         'At normal speeds friction is the largest part. The waves take over only when she goes faster.'),
+        ('A ship doubles her speed. About how much more power does she need?', ['About eight times as much', 'Twice as much', 'About four times as much'],
+         'Power grows roughly with the cube of the speed: 2 × 2 × 2 = 8. When she makes big waves, it is even more.'),
+        ('Why does a slower ship burn less fuel on the same voyage?', ['She needs far less power, which outweighs the longer time', 'Her engine runs for a shorter time', 'She floats higher in the water'],
+         'She sails longer, but the power falls much faster than the time grows. The fuel falls roughly with the square of the speed.'),
+    ],
     'hydro': [
         ('What does TPC tell you?', ['How many tonnes sink the ship one centimetre', 'How many tonnes the ship weighs empty', 'How many centimetres the ship is trimmed'],
          'TPC is tonnes per centimetre: the load that puts one more centimetre of hull under water.'),
@@ -212,6 +220,7 @@ CHK = {
 
 # one short box per technical lesson: the school topic behind it
 PHYS = {
+    'resist': ('Power', 'Power is work per second: force times distance, divided by time, which is force times speed. A cyclist feels the same. Going twice as fast takes far more than twice the effort, because the resistance grows as well.'),
     'hydro': ('Area under a curve', 'The wet area of each slice, drawn along the length of the ship, gives a curve. The area under that curve is the volume. Cutting it into strips and adding them up is integration, the way you find the distance travelled from a graph of speed against time.'),
     'stability': ('Moments and centre of gravity', 'A force that acts at a distance from a pivot makes a turning effect, a moment: force times distance. The righting moment is the weight of the ship times GZ. It is the same idea as a seesaw.'),
     'cargo': ('Archimedes\' principle', 'A floating body pushes aside its own weight of water. Load 1,000 tonnes of cargo and the ship sinks until she pushes aside 1,000 tonnes more water.'),
@@ -230,6 +239,13 @@ PHYS = {
 
 # key words before each lab: (word, plain explanation)
 PREP = {
+    'resist': [
+        ('Resistance', 'The force that holds the ship back. At a steady speed, the thrust of the propeller must equal it.'),
+        ('Knot', 'One nautical mile an hour: 1.852 km/h, or 0.514 m/s.'),
+        ('Froude number', 'The speed compared with the length of the ship. It tells how large her waves are. Big cargo ships sail at about 0.15 to 0.25.'),
+        ('Propulsive efficiency', 'The part of the power at the propeller that really moves the ship, about 0.65 to 0.75.'),
+        ('kW and MW', 'Kilowatts and megawatts. 1 MW is 1,000 kW, about the power of ten family cars.'),
+    ],
     'hydro': [
         ('Draught', 'How deep the ship sits: from the water surface down to the keel.'),
         ('Waterplane', 'The flat shape you would see if you cut the hull along the water surface and looked down on it.'),

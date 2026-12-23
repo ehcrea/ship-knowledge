@@ -3767,3 +3767,155 @@ qvzzlz	Die GZ-Kurve und der Winkel des größten GZ
 a6ewbk	Größter GZ
 1w9lptr	IS-Code: Der größte GZ soll bei 25° oder mehr liegen
 1r09av8	Der Rumpf ist 180 m lang, 32 m breit und 18 m hoch und wird mit einer Formel gezeichnet: Kein echtes Schiff hat genau diese Form. Das Wasser ist Seewasser mit 1,025 t/m³. In der GZ-Kurve ist das Deck geschlossen, es gibt keine Luken und kein Deckshaus, und der Trimm ändert sich beim Krängen nicht. MCTC verwendet wie üblich das BM in Längsrichtung statt GM.
+1xgw8fg	Widerstand und Leistung
+1vy6vob	Reibung
+mk7bdf	Ein fahrender Rumpf zieht das Wasser mit, das ihn berührt, und diese Schicht zieht die nächste mit. Das ist Reibung. Bei normalen Geschwindigkeiten ist sie der größte Teil des Widerstands eines großen Frachtschiffs. Sie wächst mit der benetzten Fläche des Rumpfs, und ein rauer oder bewachsener Rumpf macht sie größer.
+kg75wu	Wellen machen
+h5h9yp	Ein Schiff steckt auch Energie in Wellen. Je schneller es fährt, desto länger werden seine Wellen. Bei niedriger Geschwindigkeit passen viele kurze Wellen an den Rumpf. Wird die Welle im Vergleich zum Schiff länger, gräbt es sich selbst eine Mulde, und dieser Widerstand schießt in die Höhe. Die Froude-Zahl zeigt, wie nah es daran ist.
+8wkp8h	Von der Maschine ins Wasser
+2t9hv0	Leistung ist Kraft mal Geschwindigkeit: der Widerstand mal die Geschwindigkeit des Schiffs. Aber die Maschine muss mehr liefern. In der Welle und ihren Lagern geht wenig verloren, viel mehr am Propeller, der einen Strom wirbelnden Wassers zurücklässt. Von der Maschinenleistung bewegen etwa 70 % das Schiff.
+150cyh9	Etwas schneller, viel mehr Leistung
+6ee9ta	Der Widerstand wächst mindestens mit dem Quadrat der Geschwindigkeit. Leistung ist Widerstand mal Geschwindigkeit, also wächst sie ungefähr mit der dritten Potenz: Doppelte Geschwindigkeit braucht etwa die achtfache Leistung. Wachsen die Wellen, ist es noch mehr. Dies ist ein 300 m langes Containerschiff.
+1k3ckmg	Langsamfahrt (Slow Steaming)
+1o5a65q	Auf derselben Strecke braucht das langsamere Schiff viel weniger Leistung, aber länger. Der Brennstoff für die Reise sinkt ungefähr mit dem Quadrat der Geschwindigkeit. Hier geht es von 21 auf 17 Knoten: Das Schiff kommt über zwei Tage später an und verbraucht 38 % weniger. Probiere es unten im Labor aus.
+hjxu47	Der Rumpf zieht Wasser mit
+igzfgi	Von nahem: der Rumpf und das Wasser daneben
+1lk3bfj	Weiter weg bleibt das Wasser ruhig
+16eltgp	180-m-Schiff, 14 Knoten: kurze Wellen
+1iwkquz	Dasselbe Schiff, 33 Knoten: eine lange Welle
+qdm38q	Die Welle ist so lang wie das Schiff
+2x1y1j	Maschine: 100 %
+58ol0k	Nach der Welle: 98 %
+tcbv9	Bewegt das Schiff: etwa 70 %
+ibku11	Maschinenleistung (MW)
+3cvxju	Geschwindigkeit (Knoten)
+cz8ic3	21 Knoten: 9,9 Tage für 5.000 Seemeilen
+1f2t4gt	1.200 t Brennstoff
+13zbr9f	17 Knoten: 12,3 Tage
+14h0j29	740 t Brennstoff
+1gfswu8	J. Holtrop and G. G. J. Mennen, An approximate power prediction method, International Shipbuilding Progress 29 (1982)
+ibcl7k	Die Methode hinter dem Labor: der Widerstand, berechnet aus den Hauptabmessungen eines Schiffs.
+8fyfxe	ITTC Recommended Procedure 7.5-02-02-01, Resistance Test
+1l0083l	Wie Schlepptanks den Widerstand messen, mit der Reibungslinie ITTC-57.
+1wkfcgu	MARPOL, Anlage VI, Kapitel 4
+1hgpmvr	Energieeffizienz von Schiffen: EEDI, EEXI und die Einstufung der Kohlenstoffintensität (CII).
+167kz5g	A. F. Molland, S. R. Turnock and D. A. Hudson, Ship Resistance and Propulsion (Cambridge University Press)
+ye1dcn	Lehrbuch: Reibung, Wellen, Propeller und Leistung.
+k05o31	Ein Schiff hat eine {L} m lange Wasserlinie und fährt {k} Knoten. Bestimme seine Froude-Zahl. Ein Knoten sind {c} m/s.
+12ttq0t	Geschwindigkeit: {k} × {c} = {v} m/s.
+12c8esj	√(g × L) = √({g} × {L}) = {q} m/s.
+tlu6pn	Fn = {v} ÷ {q} = {F}.
+1tcwkd7	Ein Rumpf hat eine benetzte Fläche von {S} m² und fährt {v} m/s in Seewasser ({r} t/m³). Die Reynolds-Zahl ist {e} × 10⁹. Bestimme mit der ITTC-57-Linie die Reibung in kN.
+1mjw8kp	log₁₀ Re = {lg}.
+1g1elwm	C_F = {a} ÷ ({lg} − 2)² = {C} × 10⁻³.
+1m4cv80	R_F = ½ × {r} × {v}² × {S} × {C} × 10⁻³ = {F} kN.
+72n9da	Bei {k} Knoten beträgt der Widerstand eines Schiffs {T} kN. Der Propulsionswirkungsgrad ist {h}, der Wellenwirkungsgrad {s}. Bestimme die Maschinenleistung in kW. Ein Knoten sind {c} m/s.
+oe31f	Effektive Leistung: P_E = {T} × {v} = {E} kW.
+o5w2ls	Maschinenleistung: {E} ÷ ({h} × {s}) = {B} kW.
+uj7s66	Ein Schiff verbraucht bei {a} Knoten {F} t Brennstoff am Tag. Stattdessen fährt es {n} Seemeilen mit {b} Knoten. Nimm an, dass der Tagesverbrauch mit der dritten Potenz der Geschwindigkeit wächst. Wie viel Brennstoff verbraucht es auf der Reise?
+iyo3mm	Brennstoff am Tag bei {b} Knoten: {F} × ({b} ÷ {a})³ = {D} t.
+e3f9gq	Zeit: {n} ÷ {b} ÷ 24 = {t} Tage.
+1akiipe	Brennstoff für die Reise: {D} × {t} = {T} t.
+1umscxk	Eine Welle, die mit einem Schiff der Geschwindigkeit v mitläuft, hat die Länge λ = 2π · v² / g. Bei welcher Geschwindigkeit in Knoten ist die Welle so lang wie ein Schiff von {L} m? Ein Knoten sind {c} m/s.
+h3r5au	Setze λ = L: v = √(g · L / 2π) = √({g} × {L} ÷ 2π) = {v} m/s.
+1vz9osr	In Knoten: {v} ÷ {c} = {k}.
+1lfvbrj	Frachtschiffe bleiben weit unter dieser Geschwindigkeit. Nur schnelle Schiffe mit schlankem oder gleitendem Rumpf fahren schneller.
+xxd0mk	Knoten
+qqjvnz	Was bremst ein großes Frachtschiff bei normaler Geschwindigkeit am meisten?
+1r7l88z	Der Wind auf das Deckshaus
+1fcffmr	Die Wellen, die es macht
+lofw11	Die Reibung des Wassers am Rumpf
+xgj6he	Bei normalen Geschwindigkeiten ist Reibung der größte Teil. Die Wellen überwiegen erst, wenn das Schiff schneller fährt.
+urx5hw	Ein Schiff verdoppelt seine Geschwindigkeit. Wie viel Leistung braucht es ungefähr?
+1drktae	Doppelt so viel
+n2ya82	Etwa achtmal so viel
+1gb575	Etwa viermal so viel
+ljm9rv	Die Leistung wächst ungefähr mit der dritten Potenz der Geschwindigkeit: 2 × 2 × 2 = 8. Macht das Schiff große Wellen, ist es noch mehr.
+58fh0z	Warum verbraucht ein langsameres Schiff auf derselben Reise weniger Brennstoff?
+7d37k2	Seine Maschine läuft kürzer
+1cn9tk2	Es liegt höher im Wasser
+p59d4s	Es braucht viel weniger Leistung, und das überwiegt die längere Zeit
+dnnvd0	Es fährt länger, aber die Leistung sinkt viel schneller, als die Zeit zunimmt. Der Brennstoff sinkt ungefähr mit dem Quadrat der Geschwindigkeit.
+1jamndy	Leistung
+anepsy	Leistung ist Arbeit pro Sekunde: Kraft mal Weg geteilt durch Zeit, also Kraft mal Geschwindigkeit. Auf dem Fahrrad spürst du dasselbe. Doppelt so schnell zu fahren kostet viel mehr als die doppelte Anstrengung, weil auch der Widerstand wächst.
+2410g	Widerstand
+26kwrp	Die Kraft, die das Schiff bremst. Bei gleichmäßiger Fahrt muss der Schub des Propellers sie ausgleichen.
+3tsa01	Eine Seemeile pro Stunde: 1,852 km/h oder 0,514 m/s.
+u7ust7	Froude-Zahl
+s935tm	Die Geschwindigkeit im Vergleich zur Länge des Schiffs. Sie zeigt, wie groß seine Wellen sind. Große Frachtschiffe fahren bei etwa 0,15 bis 0,25.
+sxa7ml	Propulsionswirkungsgrad
+1qqasv	Der Teil der Leistung am Propeller, der das Schiff wirklich bewegt, etwa 0,65 bis 0,75.
+8zg97y	kW und MW
+1lhz7g7	Kilowatt und Megawatt. 1 MW sind 1.000 kW, etwa die Leistung von zehn Familienautos.
+1vfqjm1	v
+nvj136	Geschwindigkeit des Schiffs (m/s); ein Knoten sind 0,514 m/s
+3xnb4x	R_T, R_F
+u9buil	Gesamtwiderstand und Reibung (kN)
+1ne22hu	S
+1ls6jk0	benetzte Fläche des Rumpfs (m²)
+1f2g7ag	ν
+drvm8k	kinematische Viskosität des Wassers; Seewasser bei 15 °C: 1,19 × 10⁻⁶ m²/s
+1p9qm80	Re, Fn, C_F
+fdboa7	Reynolds-Zahl, Froude-Zahl, Reibungsbeiwert (ohne Einheit)
+1gqdtga	λ
+1o8i1tc	Länge einer Welle (m)
+1awkjyw	P_E, P_B
+douxz9	effektive Leistung, die den Rumpf bewegt, und Maschinenleistung (kW)
+10s7c2c	η_D, η_S
+1fwdmq4	Wirkungsgrad der Propulsion und der Welle
+y2of1e	Widerstand und Propulsion
+1my7855	Reibung (ITTC-57)
+muavou	Re = v · L / ν
+9qqtso	C_F = 0,075 / (log₁₀ Re − 2)²
+7sb9fc	R_F = ½ · ρ · v² · S · C_F
+11rtpxe	Der Druck des bewegten Wassers ist ½·ρ·v². Reibung ist ein kleiner Teil C_F davon, über die ganze benetzte Fläche. Die Linie für C_F haben die Schlepptanks 1957 nach Versuchen mit Platten und Modellen vereinbart. Mit ρ in t/m³ ist das Ergebnis in kN.
+16c14zm	Froude-Zahl und die Welle des Schiffs
+uch0yi	Fn = v / √(g · L)
+8xg0wc	λ = 2π · v² / g
+nsff41	λ / L = 2π · Fn²
+1ft6rqf	Eine Welle der Länge λ läuft in tiefem Wasser mit v = √(g·λ / 2π). Die Wellen eines Schiffs halten mit ihm Schritt, also ist ihre Geschwindigkeit die des Schiffs, und das legt ihre Länge fest. Bei Fn = 0,4 ist die Welle so lang wie das Schiff. Modelle werden bei derselben Froude-Zahl geschleppt wie das Schiff, damit ihre Wellen dieselbe Form haben.
+15q044i	P_E = R_T · v
+9kg51r	P_B = P_E / (η_D · η_S)
+h4hduf	Arbeit ist Kraft mal Weg, also ist Leistung Kraft mal Geschwindigkeit. Mit R in kN und v in m/s ist das Ergebnis in kW. Die Maschine muss auch die Verluste am Propeller und in der Welle decken.
+1r41i2k	Geschwindigkeit, Leistung und Brennstoff
+aaqe0i	Leistung ≈ Konstante · v³
+1ru40hh	Brennstoff für eine Reise ≈ Konstante · v²
+1v4f53n	Wächst der Widerstand mit v², wächst die Leistung mit v³. Die Reisezeit sinkt mit 1/v, also wächst der Brennstoff, Leistung mal Zeit, mit v². Wo Wellen eine Rolle spielen, wachsen beide schneller.
+1yk4cdh	Wellenlänge {l} m
+hwk5qd	Das Schiff von der Seite mit seinen Wellen, {l} m lang; das Schiff ist {s} m lang
+8bapcv	Form des Rumpfs
+z65pks	Rauheit und Luft
+1f5tpqd	Wellen
+1p53lb8	Widerstand (kN)
+18tbomy	genau die dritte Potenz der Geschwindigkeit
+18b8w0s	Widerstand über der Geschwindigkeit, gestapelt: Reibung, Form des Rumpfs, Rauheit und Luft, Wellen
+1aoiswu	Maschinenleistung über der Geschwindigkeit
+1ngjpzs	{d} Tage
+60nusa	Maschinenleistung
+kqba9g	Brennstoff am Tag
+o62mh9	Zeit für die Reise
+1kply26	Brennstoff für die Reise
+fb6ckk	CO₂ für die Reise
+ogvq3m	Reynolds-Zahl: Re = v · L / ν = {Re} × 10⁹. Reibungslinie der ITTC: C_F = {a} / (log₁₀ Re − 2)² = {CF} × 10⁻³.
+yqytk2	Reibung des sauberen Rumpfs: ½ · ρ · v² · S · C_F = {fr} kN, mit einer benetzten Fläche S von {S} m² und v = {v} m/s.
+bpr7vz	Froude-Zahl: Fn = v / √(g · L) = {Fn}. Sie bestimmt, wie groß die Wellen sind.
+1cc7ozk	Addiere die anderen Teile: R = {R} kN. Leistung, um den Rumpf zu bewegen: P_E = R · v = {PE}.
+lnet4a	Maschinenleistung: P_B = P_E / (η_D · η_S) = {PE} / ({e} × {sh}) = {PB}.
+wpl7h9	Bei dieser Geschwindigkeit macht das Schiff kaum Wellen. Fast die ganze Leistung geht in die Reibung, also zählt ein sauberer Rumpf am meisten.
+1qxo3lo	Wellen machen jetzt {p} % des Widerstands aus und wachsen schnell: Jeder weitere Knoten ist sehr teuer.
+jn2xwk	Schiffe dieser Art fahren meist etwa {v} Knoten.
+5ry4c4	Der bewachsene Rumpf kostet bei dieser Geschwindigkeit {t} t Brennstoff am Tag mehr als ein sauberer.
+1859tpg	Probier es aus: eine Geschwindigkeit wählen
+h66bmm	Wähle ein Schiff und ändere die Geschwindigkeit. Das Labor berechnet, was das Schiff bremst, wie viel Leistung die Maschine liefern muss und wie viel Brennstoff es auf der Reise verbraucht. Vergleiche dann mit 10 % langsamerer Fahrt.
+1h56cdj	Massengutfrachter, 180 m
+1ttncpc	Containerschiff, 300 m
+15xwg3m	Kümo, 85 m
+1uqnwha	Zusätzliche Reibung durch Bewuchs
+iiryou	Länge der Reise
+1t7pk7e	{n} Seemeilen
+inxnsv	Diese Geschwindigkeit und 10 % langsamer
+196dbgu	Dieses Tempo
+1xuy14z	10 % langsamer
+18wuq59	Änderung
+13jyob6	Wie die Zahlen berechnet werden
+zwfbju	Der Widerstand folgt der Methode von Holtrop und Mennen (1982), die Schiffbauer für eine erste Schätzung verwenden. Die drei Schiffe haben typische Größen und sind keine echten Schiffe. Ruhiges, tiefes Seewasser, kein Wind und keine Strömung; auf See braucht eine Maschine etwa 15 % Reserve. Das Labor rechnet mit 170 g Brennstoff je kWh und einem festen Propellerwirkungsgrad und zählt nur die Hauptmaschine.
