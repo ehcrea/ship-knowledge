@@ -608,8 +608,6 @@ tmh5vl	Een extra drijfkast aan het ponton, voor meer drijfvermogen en meer dekla
 8t81og	Kraanschip
 199f082	Halfafzinkbaar kraanschip
 7j0r2h	Een halfafzinkbaar kraanschip voor twee taken: de twee zware kranen installeren complete platformjackets en -modules (en verwijderen oude platforms), en de J-lay-toren legt pijpleidingen.
-12f44wc	Max. hijslast per kraan
-682fd8	7.000 t (2003)
 1s6didm	Modules
 13ihnus	tot 12.000 t
 1378pzn	J-lay-toren
@@ -725,13 +723,11 @@ ekfzpq	Dubbele huid (ballasttanks)
 # ship lng
 165l0d0	LNG-tanker
 211nkn	LNG-tanker (gastanker)
-11kotlf	Een gastanker die vloeibaar aardgas vervoert, gekoeld tot ongeveer −161 °C zodat het vloeibaar blijft. De lading zit in zwaar geïsoleerde bolvormige tanks. Gas dat verdampt wordt vaak verstookt in de ketels van de stoomturbine van het schip.
 17i3pm5	LNG bewaard op
 e9m8kz	ongeveer −161 °C
 r07zui	LPG (propaan)
 cztxyr	ongeveer −42 °C
 115m6zc	Voortstuwing
-mpdaub	vaak een stoomturbine
 xtw0xp	Bolvormige ladingtanks
 10j1dia	Bollen van aluminium of nikkelstaal, omhuld met dikke isolatie, die het vloeibare gas bevatten. De isolatie houdt warmte buiten: warm staal zou de lading laten verdampen, en de kou zou gewoon staal bros maken.
 u47a4z	Tankkappen
@@ -742,9 +738,7 @@ b3v7kd	Tankdomes
 dfrguj	Ventilatiemast
 1m2cbzg	Een hoge pijp om gas uit de tanks veilig af te blazen, hoog boven het dek, als de druk te hoog wordt.
 1usys30	Bemanningshutten, kombuis en messroom, met de stuurhut erbovenop, ver achteruit weg van de lading.
-1mtlm7q	Voert de uitlaatgassen weg van het dek. Op veel gastankers verstoken de ketels het verdampte gas van de lading.
 1ss6u68	Machinekamer (stoomturbine)
-8jad7y	De machineruimte. Gastankers worden vaak aangedreven door stoomturbines, met ketels die het van de lading verdampte gas kunnen verstoken.
 dpkw8z	Ballasttanks tussen de ladingtanks en de buitenhuid. Ze beschermen de tanks als de romp beschadigd raakt en geven het schip gewicht als het leeg vaart.
 # ship reefer
 16duhfs	Koelschip
@@ -827,7 +821,6 @@ f3guuj	Voedersilo's
 grf5bp	Hoge silo's met het voer. Het voer gaat ervandaan naar de dekken: automatisch voor schapen, met transportband en kruiwagen voor koeien.
 10rafbk	Grote ventilatoren die de lucht in de stallen minstens 45 keer per uur verversen, om de dieren gezond te houden.
 j8mdnc	Mesttransportband
-4eyemr	Een netwerk van transportbanden en liften dat de mest afvoert en overboord stort.
 1b395q1	Bemanningshutten, kombuis en messroom, met de stuurhut erbovenop aan de voorkant.
 hl5br	Voert de uitlaatgassen van de motoren omhoog en weg van het dek.
 11uo99m	Reddingsboten
@@ -837,9 +830,7 @@ hfk5zw	Cruiseschip
 662871	Cruiseschepen
 nnak4z	Een drijvend vakantieoord dat luxe reizen maakt naar verre landen en havens. Aan boord zijn zwembaden, bioscopen, bars, casino's en theaters. Goede airconditioning is standaard, en stabilisatorvinnen houden het slingeren heel klein.
 upctdz	Mensen aan boord
-1tygv6p	tot 4.000
 634tco	Bemanning
-las1ny	de helft tot twee derde daarvan
 fu5v9u	Slingeren
 17ml3ew	beperkt tot 2°, hoogstens 4°
 1rr0akt	Passagiershutten met balkon
@@ -861,10 +852,7 @@ g3j4zt	Vleugels die onder water uit de romp steken en draaien om tegen de golven
 # ship yacht
 13w7nw7	Zeiljacht
 1q14h4p	Jachten
-10wzewy	Een zeewaardig zeiljacht met hulpmotor, ongeveer 15 meter lang. Jachten worden grotendeels gebouwd als vrachtschepen, maar met meer aandacht voor afwerking en uiterlijk. Jachten van 25 meter en meer heten megajachten.
 92zdg4	15 m
-lzt0ve	Megajachten
-1go9tkg	25 m en meer
 kuq1pc	Aangedreven door
 cwtdw5	zeilen, plus een hulpmotor
 w42ycr	De hoge rondhout die de zeilen draagt, overeind gehouden door de stagen en het want.
@@ -945,13 +933,11 @@ mysfkj	Dieselgeneratoren die elektriciteit maken voor de elektrische voortstuwin
 14flrus	Baggerschip
 17by0mn	Sleephopperzuiger
 17vbt79	Baggerschepen
-4hli59	Een schip dat zand, grind of slib van de zeebodem in zijn eigen ruim zuigt, de beun. Het houdt vaargeulen diep en bouwt kunstmatige eilanden. In 2003 konden deze schepen tot 155 meter diep baggeren.
 3g2f2s	167 m
 1jwywia	31 m
 1v03764	Laadvermogen
 zmsuzi	30.000 t
 1a1i7sj	Grootste beun
-klnb0b	13.000 m³
 bo2rcv	Beun
 y8kgcw	Het ruim waar het gebaggerde materiaal bezinkt. Het water loopt weg en het zand blijft achter.
 exuxig	Zuigbuis
@@ -1001,8 +987,6 @@ agwrfb	Een schroef die helemaal rond kan draaien. Samen met de boegschroeven hou
 1d0go7h	Een veelzijdig oorlogsschip voor luchtverdediging, onderzeebootbestrijding en oppervlakteoorlogvoering. Het draagt veel sensoren en wapensystemen, bediend vanuit de commandocentrale. Gasturbines in twee machinekamers maken het snel, en het is zeer wendbaar.
 se5qup	ongeveer 130 m
 os1n84	ongeveer 150
-1yoelwz	Vanaf 30 knopen
-1qszg5y	stopt binnen 1,5 scheepslengte
 1v1jas2	Hoofdkanon
 14s8end	Het kanon op het voordek, gebruikt tegen schepen, vliegtuigen en doelen aan wal.
 opmvwu	Verticale raketlanceerders
@@ -1090,9 +1074,7 @@ ou8dqi	Hutten, messroom en kombuis voor de bemanning, die dag en nacht in ploege
 # ship carrier
 1tixx6j	Vliegdekschip
 26waei	Vliegdekschip (CTOL)
-kqdidz	Een middelgroot tot groot oorlogsschip van waaraf vliegtuigen en helikopters opstijgen en landen. Conventionele (CTOL) vliegdekschepen lanceren hun jets met stoomkatapulten en stoppen landende toestellen met vangkabels op een schuin dek. Kleinere STOVL-schepen gebruiken in plaats daarvan een skischans.
 1ok720u	CTOL-vliegdekschepen
-16ms8md	stoomkatapulten, schuin dek, vangkabels
 24m8ay	STOVL-vliegdekschepen
 18f5eh4	kleiner, met een skischans
 13cc4po	Vliegdek
@@ -1120,10 +1102,7 @@ i4jzpi	Grote schroeven, aangedreven door de stoomturbines.
 qq0xpl	Autoschip
 73xtgi	Auto- en vrachtwagenschip (PCTC)
 x4wxta	Autoschepen
-pflcso	Een drijvende parkeergarage met vele verdiepingen. Tot 13 dekken bieden plaats aan duizenden auto's, die over een grote hekklep en een zijklep aan en van boord rijden. De vlakke, hoge romp is licht, dus wind is een groot probleem bij het manoeuvreren.
-rskxsb	tot ongeveer 8.000 auto's
 199dyzl	Dekken
-1o8eqzp	tot 13, sommige hijsbaar
 1iwbpvz	schuine hekklep en zijklep
 wupwyz	Schuine hekklep
 1p0lswl	Een lange, zware klep op de stuurboordhoek van het hek, schuin geplaatst zodat het schip aan een gewone kade kan afmeren. Hier is hij voor de reis tegen het hek opgeklapt.
@@ -1463,11 +1442,9 @@ y5qki1	Langszij
 1qxic7v	Het schip komt zachtjes tegen de stootwillen. De eerste lijnen gaan aan de wal, en de sleepboot gooit los zodra het schip vastligt.
 6hz4ge	Lichten en verkeersregels
 ujb4cw	Navigatieverlichting
-rp691w	's Nachts voert een schip met motor een wit toplicht naar voren over 225°, een rood boordlicht aan bakboord en een groen aan stuurboord, elk over 112,5°, en een wit heklicht over de 135° erachter. Aan de lichten die je ziet, herken je welke kant een ander schip op vaart.
 wmw7h6	Recht op elkaar af
 yp8z0z	Als twee motorschepen recht op elkaar af varen, wijken beide uit naar stuurboord, zodat ze bakboord aan bakboord passeren.
 1vzh5i5	Kruisende koersen
-1pqguii	Als twee schepen elkaars koers kruisen, wijkt het schip uit dat de ander aan zijn eigen stuurboordzijde heeft: het ziet het rode licht van de ander. Het draait naar stuurboord en gaat achter de ander langs. Het andere schip houdt koers en vaart.
 1qax8en	Oplopen
 1qlp1a6	Een schip dat een ander oploopt, moet uit de weg blijven tot het er ruim voorbij en vrij van is. Je loopt op wanneer je van achteren komt en van de ander alleen het witte heklicht ziet.
 1bgcnf4	Voortstuwing en sturen
@@ -1625,7 +1602,6 @@ qi909z	Naar de wal pompen
 1rvo076	Inert gas
 1jyyiud	De ruimte die de olie in een tank achterlaat, mag niet met lucht vollopen, want oliedamp gemengd met lucht kan ontploffen. Daarom wordt inert gas ingeblazen, gereinigd uitlaatgas met heel weinig zuurstof, om die ruimte te vullen.
 wiz0zf	Leeg en licht
-1mf4olp	De laatste olie wordt uit de bodem van elke tank gehaald, en de laadarm wordt losgekoppeld. Leeg drijft de tanker veel hoger. Voor de reis naar de volgende lading neemt hij ballastwater in.
 nidsw2	Ro-ro laden
 16zfgp5	Hekdeur omlaag
 f62bzq	Een ro-roschip (roll-on, roll-off) vervoert lading op wielen: auto's, vrachtwagens en opleggers. Langs de kade wordt de grote hekdeur als een ophaalbrug op de kade neergelaten.
@@ -1683,7 +1659,6 @@ znv1if	Het schip verliest vaart in de bocht
 1ib5kyl	Het plimsollmerk
 16jxj5h	De uitwateringsmerken staan midscheeps op beide zijden van een schip en tonen hoe diep het geladen mag worden. De ring met een streep erdoor is het plimsollmerk. De hoogte van de zijde van de dekslijn tot daar is het vrijboord: romp die als reserve boven water blijft.
 1wcwdru	Zomer en winter
-csgqvt	Een schip mag geladen worden tot het water het juiste merk bereikt, en niet dieper. S is het zomermerk. In de winter, als stormen waarschijnlijker zijn, moet het meer vrijboord houden: W, of WNA in de Noord-Atlantische Oceaan. In de tropen mag het iets dieper laden: T.
 1aujpy0	Zoet water
 1s8dswk	Zoet water is minder dicht dan zeewater, dus een schip ligt dieper in een rivier. In zoet water mag het laden tot het F-merk (TF in de tropen), omdat het weer tot zijn zeewatermerk oprijst zodra het de zee bereikt.
 y915t9	De diepgang aflezen
@@ -2678,7 +2653,6 @@ g00chp	Twee motorschepen komen recht op elkaar af. Wat doen ze allebei?
 hquqzx	Naar bakboord draaien en stuurboord aan stuurboord passeren
 1szpb5a	Allebei stoppen
 bnrf9o	Allebei wijken ze uit naar stuurboord, zodat ze bakboord aan bakboord passeren.
-1xe7zxn	Twee schepen kruisen elkaar. Welk schip moet uitwijken?
 3j4h9c	Het grootste
 1r4nqx9	Het snelste
 1r698lt	Het schip dat het andere aan zijn eigen stuurboordzijde heeft
@@ -4040,3 +4014,164 @@ ogjcny	Ja, wissen
 1b1e2ut	Bewaren
 klbw1y	Een formuleblad met alle formules achter de lessen en labs, een examenmodus met een toets met cijfer uit alle uitgewerkte voorbeelden, en je eigen voortgang.
 e66jdd	Hij is gemaakt voor scholieren en studenten, cadetten, starters in de maritieme sector en iedereen die nieuwsgierig is naar schepen. Alles draait in je browser, zonder account en zonder tracking. De site onthoudt je taalkeuze en je voortgang in de lessen, alleen op je eigen apparaat; je voortgang kun je wissen op het tabblad Studeren.
+8ag5tv	's Nachts voert een schip met motor een wit toplicht naar voren over 225° (schepen van 50 m of langer hebben er verder naar achteren een tweede, hoger toplicht bij), een rood boordlicht aan bakboord en een groen aan stuurboord, elk over 112,5°, en een wit heklicht over de 135° erachter. Aan de lichten die je ziet, herken je welke kant een ander schip op vaart.
+1srxj2a	Als twee motorschepen elkaars koers kruisen, wijkt het schip uit dat de ander aan zijn eigen stuurboordzijde heeft: het ziet het rode licht van de ander. Het draait naar stuurboord en gaat achter de ander langs. Het andere schip houdt koers en vaart.
+onwig7	De laatste olie wordt uit de bodem van elke tank gehaald, en de laadarm wordt losgekoppeld. Een lege tanker drijft veel hoger, dus heeft hij tijdens het lossen al ballastwater ingenomen. Dat heeft hij nodig voor de reis naar de volgende lading.
+lchp0v	Een schip mag geladen worden tot het water het juiste merk bereikt, en niet dieper. S is het zomermerk. In de winter, als stormen waarschijnlijker zijn, moet het meer vrijboord houden: W. Schepen tot 100 m lang hebben nog een merk, WNA, voor de winter in de Noord-Atlantische Oceaan. In de tropen mag het iets dieper laden: T.
+10o8rpp	Lading zo stuwen en vastzetten dat ze op zee niet kan schuiven.
+xhpr3b	IMDG-code
+bu5gho	Internationale code voor gevaarlijke stoffen op zee: verpakken, markeren en stuwen.
+13259up	SOLAS, hoofdstuk VI, voorschrift 2
+y2lkfz	Het gewicht van elke volle container moet voor het laden worden gecontroleerd.
+1dm2o72	IMO MSC/Circ.608/Rev.1
+j3fntx	Voorlopige richtlijnen voor open containerschepen.
+fehrun	SOLAS, hoofdstuk II-1, deel B-1
+xz69ut	Waterdichte indeling en lekstabiliteit: blijven drijven met volgelopen compartimenten.
+93obeo	Akkoord van Stockholm 1996
+3q8fg2	Extra stabiliteit voor ro-ro-passagiersschepen in Noord-Europa, met water op het autodek.
+17heqwb	SOLAS, hoofdstuk II-2, voorschrift 20
+11yqfvm	Brandbeveiliging van voertuig- en ro-ro-ruimten.
+6sb9xs	IBC-code
+hfb94a	Internationale code voor chemicaliën in bulk: hoe chemicaliëntankers worden gebouwd en uitgerust.
+19bgxmm	MARPOL, bijlage II
+1amw7x7	Verontreiniging door schadelijke vloeistoffen die in bulk worden vervoerd.
+1tk9sss	IMO-resolutie MSC.415(97), wijziging van de IS-code, deel B
+173y2ki	Stabiliteit bij ankerbehandeling, slepen, escorteren en hijsen.
+6cdus6	IMO-resolutie MSC.235(82)
+19w6sfd	Richtlijnen voor ontwerp en bouw van offshore-bevoorradingsschepen.
+4ft2pb	IMO MSC/Circ.884
+i3t0ds	Richtlijnen voor veilig slepen op zee.
+1mtm9h8	Overeenkomst van Kaapstad van 2012
+1anq2ap	Veiligheid van vissersschepen van 24 meter en langer.
+oiubsv	FAO-gedragscode voor verantwoorde visserij (1995)
+gp0dmw	Vissen zonder de zee leeg te halen: vistuig, bijvangst en visbestanden.
+10c9ch5	IMO MODU-code 2009
+lvb3dw	Bouw en uitrusting van verplaatsbare boorplatforms op zee.
+14kr7ge	ISO 19905-1
+kw77bz	Controleren of een jack-up op een bepaalde plek veilig kan staan: zeebodem, golven en wind.
+uc6k1q	IMO MSC.1/Circ.1580
+ndm9kh	Richtlijnen voor schepen en eenheden met dynamische positionering, met de DP-klassen 1, 2 en 3.
+11yutep	DNV-ST-N001
+157mkbr	Norm voor maritieme operaties: zware hijsklussen, transporten en installatie op zee.
+1n95w6p	IMO-resolutie MEPC.311(73)
+uba5ix	Hoe de regels tegen olieverontreiniging uit MARPOL bijlage I gelden voor FPSO's en opslageenheden.
+1hov76m	DNV-ST-F101
+2bcs23	Norm voor onderzeese pijpleidingen: ontwerp, leggen en testen.
+1t8iuyx	Constructieregels voor de ruimen, tanks, schotten en luiken van bulkcarriers en olietankers.
+k58bwz	MARPOL, bijlage I, voorschrift 19
+sfdcpj	Dubbele rompen voor olietankers.
+yq76zr	IGC-code
+10npmmi	Internationale gastankercode: tanks, materialen en veiligheid op schepen die vloeibaar gas vervoeren.
+1iqpc0g	McGuire en White, Liquefied Gas Handling Principles on Ships and in Terminals (SIGTTO)
+1oumhus	Leerboek: gastanks, verdampend gas en het opnieuw vloeibaar maken.
+75c1dj	Leerboek: hoofdmotoren, koeling en andere scheepssystemen.
+eb3cl9	Marine Order 43, Australische maritieme veiligheidsautoriteit (AMSA)
+1b8lord	Regels voor schepen die vee vervoeren: hokken, lucht, water en stabiliteit.
+1cdck9b	MARPOL, bijlage IV
+1ytvdx2	Sanitair afval van schepen, ook afvoer uit ruimten met levende dieren.
+177f57c	SOLAS, hoofdstuk II-2, voorschrift 21
+1aqmdvj	Veilige terugkeer naar de haven: na een beperkte brand moet een groot passagiersschip nog kunnen varen.
+1pflxm1	L. Larsson, R. E. Eliasson en M. Orych, Principles of Yacht Design (Adlard Coles)
+1nd4ocw	Leerboek: romp, kiel, tuigage en stabiliteit van jachten.
+klz2hx	ISO 12217
+117arll	Stabiliteit en drijfvermogen van kleine vaartuigen met een romp tot 24 meter.
+1kkj0bn	H. Hensen, Tug Use in Port (The Nautical Institute)
+l4ldql	Leerboek: soorten sleepboten en hoe ze schepen helpen.
+1l9wzal	IMO Polar Code
+1a4uamw	Regels voor veiligheid en milieu voor schepen in poolwateren.
+1tnlcrq	IACS Unified Requirements I1 tot en met I3
+sr49xx	Poolklassen: hoe sterk de romp en de machines moeten zijn voor ijs.
+114gtq7	DR-68, Guidelines for the assignment of reduced freeboards for dredgers
+1qu44v9	Wanneer een baggerschip dieper mag laden dan andere schepen.
+u07z19	Verdrag van Londen 1972 en het Protocol van 1996
+13oudui	Storten in zee, ook van gebaggerd zand en slib.
+1z3lbe	R. N. Bray, A. D. Bates en J. M. Land, Dredging: A Handbook for Engineers
+12evs86	Leerboek: soorten baggerschepen, grondsoorten en hoeveel ze kunnen verplaatsen.
+b8uqq8	Aanbevelingen van het International Cable Protection Committee (ICPC)
+vlvj0h	Kabels op de zeebodem plannen, leggen en repareren.
+1x582ny	COLREGs 1972, voorschrift 27
+3qo29h	Lichten en dagmerken voor schepen die moeilijk kunnen uitwijken, zoals schepen die iets slepen, met duikers werken of mijnen ruimen.
+13nw37u	Naval Ship Code (NAVO ANEP-77)
+eqiojj	Een veiligheidsnorm voor marineschepen boven water, gebaseerd op de IMO-regels.
+1yiss13	K. J. Rawson en E. C. Tupper, Basic Ship Theory (Butterworth-Heinemann)
+yqzm0r	Leerboek: stabiliteit, sterkte en ontwerp van schepen, ook oorlogsschepen.
+ypniv1	R. Burcher en L. Rydill, Concepts in Submarine Design (Cambridge University Press)
+2w48zy	Leerboek: romp, drijfvermogen, voortstuwing en indeling van onderzeeërs.
+luc46k	IMO Intact Stability Code 2008 (IS Code), deel A, 2.3
+eqaqf8	Het weercriterium: wind van opzij en slingeren in golven.
+14zdd80	HSC-code 2000
+1ol6mw	Internationale veiligheidscode voor hogesnelheidsvaartuigen.
+8y4pzh	IMO Special Purpose Ships Code 2008 (SPS-code)
+1emco8z	Veiligheid op schepen met wetenschappers, leerlingen of ander speciaal personeel.
+7d547p	Workboat Code Edition 3, Britse Maritime and Coastguard Agency (MCA)
+1h2u4l9	Bouw en uitrusting van kleine werkboten en loodsboten.
+rjglkg	Internationaal verdrag inzake opsporing en redding op zee 1979 (SAR)
+a7g89q	Hoe landen redding op zee organiseren.
+1b5qxp2	IAMSAR-handboek
+1h81577	Internationaal handboek voor opsporing en redding met vliegtuigen en schepen.
+h6nr59	NFPA 1925
+edbf2b	Norm voor blusvaartuigen.
+tc1e41	ES-TRIN
+1xl4bte	Europese norm met technische eisen voor binnenschepen.
+60ky83	IMO-resolutie MSC.548(107)
+a8yti6	Internationale veiligheidscode voor duikwerkzaamheden 2023.
+wr9zo3	JNCC-richtlijnen voor geofysisch onderzoek (2017)
+101klun	Het risico op schade aan walvissen en dolfijnen door hard geluid verkleinen.
+6kzhnm	Lloyd’s Register, Rules for the Construction and Classification of Floating Docks
+1999iur	Sterkte, stabiliteit en uitrusting van drijvende dokken.
+qb8m2e	R. W. Rowe, The Shiphandler's Guide (The Nautical Institute)
+1wjas4n	Leerboek: draaipunt, draaien, afmeren en ankeren.
+1bcses7	SOLAS, hoofdstuk II-1, voorschrift 29
+yu2015	Stuurmachine: hoe snel en hoe ver ze het roer moet draaien.
+1nsks44	IMO-resolutie MSC.137(76)
+1jy8ovl	Normen voor de manoeuvreerbaarheid van schepen: draaicirkel, stoppen en koers houden.
+1ml92vm	IACS Unified Requirement A1
+1vx6gsg	Ankeruitrusting: hoe zwaar de ankers en hoe lang de kettingen moeten zijn.
+1f5qfvx	PIANC-rapport 106, Innovations in Navigation Lock Design (2009)
+fq731h	Hoe moderne sluizen worden gepland, gevuld en geleegd.
+1grd5zn	IACS Unified Requirement W11
+za16p7	Normale en hogesterkte-staalsoorten voor de scheepsromp.
+b8y40v	Twee motorschepen kruisen elkaar. Welk schip moet uitwijken?
+4x0nq8	Ton per centimeter: hoeveel ton je moet laden om het schip één centimeter dieper te laten zakken. Hoe groter het oppervlak van de waterlijn, hoe groter de TPC.
+144pkgo	Hoe vol de romp onder water is, vergeleken met een doos met dezelfde lengte, breedte en diepgang. Ongeveer 0,85 voor een tanker, ongeveer 0,6 voor een snel schip. Je schrijft CB.
+wnbc3s	Stabiliteit
+1edt7sb	Metacentrum
+15reqne	Het punt waar een schip omheen lijkt te schommelen als het een beetje helt. De hoogte ervan boven het zwaartepunt heet GM. Hoe groter GM, hoe sterker het schip weer rechtop komt. Is GM kleiner dan nul, dan kan het niet rechtop blijven.
+1yi2y9l	Zwaartepunt
+17w2zrm	Het punt waar het hele gewicht van het schip en alles aan boord lijkt aan te grijpen, G genoemd. Gewicht hoog in het schip laden brengt het omhoog, en dat maakt het schip minder stabiel.
+1bz13jn	De opwaartse druk van het water op de romp, gelijk aan het gewicht van het verplaatste water. Ze grijpt aan in het drukkingspunt, B: het midden van het deel van de romp onder water.
+1ls8jvp	Oprichtende arm (GZ)
+1rpcr7t	De zijwaartse afstand tussen het gewicht dat omlaag trekt en de opwaartse kracht als een schip helt. Vermenigvuldig die met de waterverplaatsing en je weet hoe sterk het schip weer rechtop draait.
+127yboa	Het verschil tussen de diepgang voor en achter. Een schip dat achter dieper ligt, is achterlastig. Zeilers trimmen ook een zeil: dat betekent dat ze het in de juiste stand zetten.
+1360n8h	Slagzij
+1acuo42	Een blijvende helling naar één kant, door gewicht of water dat niet gelijk is verdeeld. Helling door iets van buiten, zoals wind of een bocht, heet hellen.
+1mqbzyl	Het deel van een ruimte dat water kan vullen als ze volloopt. Een leeg ruim heeft een permeabiliteit van ongeveer 95%. In een ruim vol lading komt minder water, omdat de lading al plaats inneemt.
+17s1yfn	Sjorren
+a4otv1	Lading vastmaken met stangen, kettingen, draden of banden, zodat ze niet schuift als het schip slingert.
+zprh8i	Afmeren en ankeren
+1csd3c9	Een klein schip met heel sterke motoren dat grote schepen duwt of trekt. De kracht heet paaltrek: hoe hard het kan trekken terwijl het stilligt.
+lp9l73	De snelheid vergeleken met de lengte van het schip. Twee schepen met dezelfde vorm en hetzelfde getal van Froude maken hetzelfde golfpatroon, dus een klein model kan laten zien hoe een groot schip zich gedraagt.
+v4zvpf	Grootste kranen
+1hijn20	10.000 t per stuk, twee op één schip
+i170cm	Een gastanker die vloeibaar aardgas vervoert, gekoeld tot ongeveer −161 °C zodat het vloeibaar blijft. Het schip op de tekening heeft geïsoleerde bolvormige tanks en een stoomturbine die het verdampte gas gebruikt. De meeste nieuwere schepen hebben membraantanks, die de binnenkant van de romp bekleden, en dieselmotoren die op gas lopen.
+1b6rl3g	bolvormig, of membraan op de meeste nieuwere schepen
+1wjgc90	stoomturbine, of dual-fuel dieselmotoren op nieuwere schepen
+6xox2w	Voert de uitlaatgassen weg van het dek. Op gastankers met stoomaandrijving verstoken de ketels het verdampte gas van de lading.
+18b6ya3	De machineruimte. Op dit schip verstoken ketels het gas dat van de lading verdampt en maken ze stoom voor een turbine. Nieuwere gastankers verbranden het in dual-fuel dieselmotoren.
+1sqer90	Een netwerk van transportbanden en liften dat de mest afvoert. De mest gaat in tanks of, ver genoeg uit de kust, in zee: MARPOL behandelt die als sanitair afval.
+1ha8xk5	tot ongeveer 10.000 op de grootste
+bcf74e	ongeveer één op elke twee of drie passagiers
+1e4tps9	Een zeewaardig zeiljacht met hulpmotor, ongeveer 15 meter lang. Jachten worden grotendeels gebouwd als vrachtschepen, maar met meer aandacht voor afwerking en uiterlijk. Jachten langer dan ongeveer 24 meter heten meestal superjachten.
+11ylj5g	Superjachten
+yal07b	langer dan ongeveer 24 m
+uv24qn	Een schip dat zand, grind of slib van de zeebodem in zijn eigen ruim zuigt, de beun. Het houdt vaargeulen diep en bouwt kunstmatige eilanden. De schepen die het diepst reiken, baggeren tot ongeveer 155 meter.
+v4qofx	46.000 m³
+59wqy5	gasturbines, vaak samen met diesel- of elektromotoren
+1pbln3o	Een middelgroot tot groot oorlogsschip van waaraf vliegtuigen en helikopters opstijgen en landen. Conventionele (CTOL) vliegdekschepen lanceren hun jets met stoomkatapulten, of met elektromagnetische op de nieuwste schepen, en stoppen landende toestellen met vangkabels op een schuin dek. Kleinere STOVL-schepen gebruiken in plaats daarvan een skischans.
+x1p5b5	katapulten, schuin dek, vangkabels
+1x9ipih	Een drijvende parkeergarage met vele verdiepingen. Tot 14 dekken bieden plaats aan duizenden auto's, die over een grote hekklep en een zijklep aan en van boord rijden. De vlakke, hoge romp is licht, dus wind is een groot probleem bij het manoeuvreren.
+8cfvh2	tot ongeveer 10.800 auto's op de grootste
+m4gwqg	tot 14, sommige hijsbaar
+n0jfe7	Koelcontainer
+3jk0hl	Een container met een eigen koelmachine. Hij wordt op de stroom van het schip aangesloten en houdt de lading op een ingestelde temperatuur. Ook een schip met gekoelde ruimen heet een reefer.
+1ajk1tw	Kussens van rubber of lucht tussen het schip en de kade, of tussen twee schepen. Ze vangen de klap op en beschermen de verf en de platen.

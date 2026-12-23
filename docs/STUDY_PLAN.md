@@ -75,6 +75,21 @@ Phase 2 so far: 2.1 (formula sheet) and 2.2 (exam mode) were built on 14 Decembe
 - **Order matters:** progress is kept by the number of a step, question or example, so add new ones at the end of their list.
 - **Checked:** `tools/tests/progress.test.mjs` ticks off every lesson and example, and tries two open tabs, damaged data and a browser that refuses to store.
 
+## Content review, 23 December 2026
+
+All English content was read again after phase 2. Scores: hobbyists 9, high school 9, bachelor 7.5 (on 8 December: 9, 8 and 6). The Turkish, Dutch and German texts were not reviewed.
+
+Fixed after the review:
+
+- **Outdated facts:** the largest cruise ships, car carriers, dredgers and crane vessels, membrane tanks and dual-fuel engines on LNG carriers, electromagnetic catapults, manure on cattle ships, superyachts.
+- **Removed:** the claim that a frigate stops from 30 knots within 1.5 ship lengths. No reliable source was found.
+- **Rules made exact:** the crossing rule is for power-driven ships, ships of 50 m or more carry a second masthead light, the WNA mark is for ships up to 100 m long.
+- **Sources:** every ship page, structure page and lesson now names its main rules or books (`SRC` and `PAGE_SRC` in `tools/drawings/study.py`).
+- **Glossary:** 14 more words, with the new topics "Stability" and "Mooring and anchoring".
+- **Privacy:** the fonts come from the site itself (`fonts/`), so nothing is asked from Google.
+
+Still open, for a possible phase 3: lessons on the environment (MARPOL, emissions, new fuels), ship motions, tides and passage planning; worked examples for anchoring, turning and propulsion; squat, cavitation and fatigue.
+
 ## Not planned
 
 - Seakeeping and ship motions: they need more than a box model to be honest.

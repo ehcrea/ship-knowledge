@@ -118,8 +118,8 @@ pct = masked(k, W, d, f'''
 ''')
 pct = sea(pct, W, stern=60, bow=962)
 ship('pctc', 'cargo', 'Car carrier', 'Pure car and truck carrier (PCTC)', 'Car carriers',
-     'A floating multi-storey car park. Up to 13 decks hold several thousand cars, driven on and off over a big stern ramp and a side ramp. The slab-sided hull is tall and light, so wind is a big issue when manoeuvring.',
-     [['Capacity', 'up to about 8,000 cars'], ['Decks', 'up to 13, some of them hoistable'], ['Loading', 'stern quarter ramp and side ramp']],
+     'A floating multi-storey car park. Up to 14 decks hold thousands of cars, driven on and off over a big stern ramp and a side ramp. The slab-sided hull is tall and light, so wind is a big issue when manoeuvring.',
+     [['Capacity', 'up to about 10,800 cars on the largest'], ['Decks', 'up to 14, some of them hoistable'], ['Loading', 'stern quarter ramp and side ramp']],
      [('Rudder', 12, 84, 232, 28, 58, R),
       ('Propeller', 12, 116, 240, 32, 56, P),
       ('Stern quarter ramp', 8, 48, 88, 44, 150, 'A long, heavy ramp at the starboard quarter, angled so ships can berth at an ordinary quay. Here it is folded up against the stern for the voyage.'),

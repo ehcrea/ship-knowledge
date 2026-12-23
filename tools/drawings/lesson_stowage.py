@@ -117,7 +117,7 @@ CSS = ''.join([
     f'{S}.paused .cs-ship{{animation-play-state:paused}}',
 ])
 
-ENTRY = """{ id: 'stowage', cls: 'an-stow', ms: 9000, words: ['teu', 'hatch', 'hold'], title: t('Container stowage'), steps: [
+ENTRY = """{ id: 'stowage', cls: 'an-stow', ms: 9000, words: ['teu', 'lashing', 'hatch', 'hold'], title: t('Container stowage'), steps: [
       [t('Bay, row and tier'), t('Every container slot on board has a six-digit number. The bay counts along the ship, the row across it from the centre line, odd numbers to starboard and even to port, and the tier upwards: 02, 04, 06 in the hold, 82 and up on deck. So 140384 is bay 14, row 03, tier 84.')],
       [t('Cell guides'), t('Below deck, the hold is divided into cells by upright steel rails, the cell guides. The crane lowers each container straight down its cell, and the guides hold the stack in place, so containers in the hold need no lashing. Then the hatch covers go back on.')],
       [t('Lashing on deck'), t('On deck, the containers stand on the hatch covers. Twistlocks lock each corner to the container below, and lashing bars tie the lower tiers down. The crew fit them from the lashing bridges, steel walkways between the bays.')],

@@ -67,6 +67,7 @@ An interactive guide to ships, boats and offshore units.
 | `design/project/canvas.json` | Canvas index for the design |
 | `tools/build.py` | Builds the pages, `app.js` and `sitemap.xml` from the design file (needs Node) |
 | `tools/seo_content.mjs` | Reads the ships, lessons and glossary out of the design file in each language, for `build.py` |
+| `fonts/` | The fonts Archivo and Inter with their open licences (SIL OFL 1.1), served from the site itself, so no visitor's address goes to a font service |
 | `pics/` | Small pictures of the ships, lessons and glossary words, made from the drawings by `tools/pictures.py` (generated) |
 | `tools/pictures.py` | Makes `pics/` (needs Google Chrome and Pillow); run it after changing a drawing, then `build.py` |
 | `tools/drawings/` | Scripts that generate the ship drawings in the design file; see its README |

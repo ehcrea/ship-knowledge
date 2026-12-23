@@ -78,7 +78,7 @@ CSS = ''.join([
 
 ENTRY = """{ id: 'loadline', cls: 'an-load', ms: 9000, words: ['load-line', 'freeboard', 'draught'], title: t('Load lines and draught marks'), steps: [
       [t('The Plimsoll mark'), t('Painted on both sides of a ship, midships, the load line marks show how deep she may be loaded. The ring with a line through it is the Plimsoll mark. The height of the side from the deck line down to it is the freeboard: hull kept above the water, as a reserve.')],
-      [t('Summer and winter'), t('A ship may be loaded until the water reaches the right mark, and no deeper. S is the summer mark. In winter, when storms are more likely, she must keep more freeboard: W, or WNA in the North Atlantic. In the tropics she may load a little deeper: T.')],
+      [t('Summer and winter'), t('A ship may be loaded until the water reaches the right mark, and no deeper. S is the summer mark. In winter, when storms are more likely, she must keep more freeboard: W. Ships up to 100 m long have one more mark, WNA, for winter in the North Atlantic. In the tropics she may load a little deeper: T.')],
       [t('Fresh water'), t('Fresh water is less dense than sea water, so a ship floats deeper in a river. In fresh water she may load down to the F mark (TF in the tropics), because she will rise back to her sea water mark once she reaches the sea.')],
       [t('Reading the draught'), t('Draught marks at the bow and the stern show how deep the ship floats. The figures are 10 cm high and 20 cm apart. Where the water touches the bottom of a figure, the draught is that figure: here 8.40 m. Bow and stern readings together show whether she floats level.')]] },"""
 

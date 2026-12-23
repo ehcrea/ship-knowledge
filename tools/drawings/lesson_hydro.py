@@ -248,7 +248,7 @@ CSS = ''.join([
     f'{S}.c5 .hy-sweep{{animation:hy-sweep 9s 4s ease-in-out infinite}}',
 ])
 
-ENTRY = """{ id: 'hydro', cls: 'an-hydro', ms: 11000, words: ['draught', 'displacement', 'waterline', 'midships'], title: t('The hull under water'), steps: [
+ENTRY = """{ id: 'hydro', cls: 'an-hydro', ms: 11000, words: ['draught', 'displacement', 'tpc', 'trim', 'block-coefficient'], title: t('The hull under water'), steps: [
       [t('Cut the hull into slices'), t('A ship is not a box, so no simple formula gives her underwater volume. Naval architects cut the hull into slices, measure the wet area of each one, and add them up. The result is the volume ∇. Multiplied by the density of the water, it gives the displacement Δ.')],
       [t('One centimetre deeper'), t('Load a little more and the ship sinks until she pushes aside the same weight of extra water. That water is a thin layer in the shape of the waterplane, the cut through the hull at the water surface. The load that sinks her one centimetre is called TPC, tonnes per centimetre.')],
       [t('The ship trims about F'), t('Move a weight forward and the bow goes down while the stern comes up. The ship turns about F, the centre of the waterplane, and F is rarely exactly at midships. The moment that changes the trim by one centimetre is called MCTC.')],

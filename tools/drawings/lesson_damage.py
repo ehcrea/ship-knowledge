@@ -132,7 +132,7 @@ CSS = ''.join([
     f'{S}.c4 .dm-trim,{S}.c4 .dm-heel{{animation:dm-level 4s .8s ease-in-out both}}',
 ])
 
-ENTRY = """{ id: 'damage', cls: 'an-damage', ms: 11000, words: ['bulkhead', 'draught', 'freeboard', 'displacement'], title: t('Damage stability'), steps: [
+ENTRY = """{ id: 'damage', cls: 'an-damage', ms: 11000, words: ['bulkhead', 'permeability', 'buoyancy', 'trim', 'list'], title: t('Damage stability'), steps: [
       [t('Water comes in'), t('A hole below the waterline lets the sea in. Watertight bulkheads keep the water in one space. That part of the hull no longer helps to carry the ship, so she sinks a little deeper until the rest of the hull carries her weight. Without bulkheads the water would run through the whole ship.')],
       [t('Two ways to work it out'), t('Take a box-shaped ship, 100 m long with a draught of 6 m. An empty space 20 m long floods amidships. Lost buoyancy: that space now belongs to the sea, and the other 80 m must carry the ship. Added weight: the hull is whole, but has 3,075 t of water on board. Both give the same new draught, 7.5 m.')],
       [t('Permeability'), t('A space with cargo or machines in it has less room for water. Permeability is the part of a space that water can fill. With cargo in the flooded space of our ship, 70% of it can fill, and she sinks to 7.0 m instead of 7.5 m. The safety rules give a value for each kind of space.')],

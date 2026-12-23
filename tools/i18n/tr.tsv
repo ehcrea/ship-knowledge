@@ -608,8 +608,6 @@ tmh5vl	Dubaya eklenen ek yüzerlik kutusu; daha fazla yüzerlik ve daha fazla g�
 8t81og	Vinç gemisi
 199f082	Yarı batık vinç gemisi
 7j0r2h	Çift amaçlı yarı batık vinç gemisi: iki ağır vinci platform ceketlerini ve modüllerini bütün hâlinde yerleştirir (ve eski platformları söker), J-lay kulesi ise boru hattı döşer.
-12f44wc	Vinç başına azami kaldırma
-682fd8	7.000 t (2003)
 1s6didm	Modüller
 13ihnus	12.000 t'ye kadar
 1378pzn	J-lay kulesi
@@ -725,13 +723,11 @@ ekfzpq	Çift cidar (safra tankları)
 # ship lng
 165l0d0	LNG tankeri
 211nkn	LNG tankeri (gaz tankeri)
-11kotlf	Sıvı kalması için yaklaşık −161 °C'ye soğutulmuş sıvılaştırılmış doğal gaz taşıyan gaz tankeri. Yük, kalın yalıtımlı küresel tanklarda durur. Buharlaşan gaz çoğu zaman geminin buhar türbininin kazanlarında yakılır.
 17i3pm5	LNG'nin tutulduğu sıcaklık
 e9m8kz	yaklaşık −161 °C
 r07zui	LPG (propan)
 cztxyr	yaklaşık −42 °C
 115m6zc	Sevk
-mpdaub	çoğunlukla buhar türbini
 xtw0xp	Küresel yük tankları
 10j1dia	Sıvı gazı tutan, kalın yalıtımla sarılmış alüminyum veya nikel çeliğinden küreler. Yalıtım ısıyı dışarıda tutar: ılık çelik yükü buharlaştırır, soğuk ise sıradan çeliği gevrekleştirir.
 u47a4z	Tank örtüleri
@@ -742,9 +738,7 @@ b3v7kd	Tank domları
 dfrguj	Havalandırma direği
 1m2cbzg	Basınç fazla yükselirse tanklardaki gazı güvertenin çok yukarısından güvenle bırakan uzun boru.
 1usys30	Mürettebat kamaraları, kuzine ve salon; en üstte dümen evi, yükten uzakta en kıçta.
-1mtlm7q	Egzoz gazlarını güverteden uzaklaştırır. Birçok gaz tankerinde kazanlar yükten buharlaşan gazı yakar.
 1ss6u68	Makine dairesi (buhar türbini)
-8jad7y	Makine bölümü. Gaz tankerleri çoğu zaman yükten buharlaşan gazı yakabilen kazanlı buhar türbinleriyle yürütülür.
 dpkw8z	Yük tankları ile dış gövde arasındaki safra tankları. Gövde hasar görürse tankları korur, boş seyirde gemiye ağırlık verirler.
 # ship reefer
 16duhfs	Frigorifik gemi
@@ -827,7 +821,6 @@ f3guuj	Yem siloları
 grf5bp	Yemi tutan yüksek silolar. Yem buradan güvertelere taşınır: koyunlar için otomatik, inekler için konveyör ve el arabasıyla.
 10rafbk	Hayvanları sağlıklı tutmak için ahırlardaki havayı saatte en az 45 kez yenileyen büyük fanlar.
 j8mdnc	Gübre konveyörü
-4eyemr	Gübreyi taşıyıp denize atan konveyör bantları ve asansörlerden oluşan ağ.
 1b395q1	Mürettebat kamaraları, kuzine ve salon; en üstte, başta dümen evi.
 hl5br	Makinelerin egzoz gazlarını güverteden yukarı ve uzağa taşır.
 11uo99m	Can filikaları
@@ -837,9 +830,7 @@ hfk5zw	Kruvaziyer gemisi
 662871	Kruvaziyer gemileri
 nnak4z	Uzak ülkelere ve limanlara lüks yolculuklar yapan yüzer bir tatil köyü. Gemide yüzme havuzları, sinemalar, barlar, kumarhaneler ve tiyatrolar vardır. İyi klima standarttır; stabilizatör kanatları yalpayı çok küçük tutar.
 upctdz	Gemideki kişi sayısı
-1tygv6p	4.000'e kadar
 634tco	Mürettebat
-las1ny	bunun yarısı ile üçte ikisi kadar
 fu5v9u	Yalpa
 17ml3ew	2° ile sınırlı, en fazla 4°
 1rr0akt	Balkonlu yolcu kamaraları
@@ -861,10 +852,7 @@ g3j4zt	Su altında gövdeden dışarı çıkan ve dalgalara karşı çalışmak 
 # ship yacht
 13w7nw7	Yelkenli yat
 1q14h4p	Yatlar
-10wzewy	Yardımcı motorlu, yaklaşık 15 metrelik denize elverişli bir yelkenli yat. Yatlar ticari gemilere çok benzer biçimde inşa edilir, ama işçilik ve görünüşe daha çok özen gösterilir. 25 metre ve üzerindeki yatlara mega yat denir.
 92zdg4	15 m
-lzt0ve	Mega yatlar
-1go9tkg	25 m ve üzeri
 kuq1pc	Sevk
 cwtdw5	yelkenler ve yardımcı motor
 w42ycr	Yelkenleri taşıyan, ıstralya, pupa çarmıhı ve çarmıhlarla ayakta tutulan uzun direk.
@@ -945,13 +933,11 @@ mysfkj	Elektrikli sevk motorları için elektrik üreten dizel jeneratörler.
 14flrus	Tarak gemisi
 17by0mn	Emici hazneli tarak gemisi (TSHD)
 17vbt79	Tarak gemileri
-4hli59	Deniz tabanından kum, çakıl veya çamuru kendi haznesine emen gemi. Kanalları ve seyir yollarını derin tutar, yapay adalar inşa eder. 2003 itibarıyla bu gemiler 155 metreye kadar tarama yapabiliyordu.
 3g2f2s	167 m
 1jwywia	31 m
 1v03764	Taşıma kapasitesi
 zmsuzi	30.000 t
 1a1i7sj	En büyük hazne
-klnb0b	13.000 m³
 bo2rcv	Hazne
 y8kgcw	Taranan malzemenin çöktüğü ambar. Su akıp gider, kum geride kalır.
 exuxig	Emme borusu
@@ -1001,8 +987,6 @@ agwrfb	Tam tur dönebilen pervane. Baş iticilerle birlikte gemiyi konumunda ve 
 1d0go7h	Hava savunması, denizaltı savunması ve su üstü harbi için çok yönlü bir savaş gemisi. Komuta odasından yönetilen çok sayıda sensör ve silah sistemi taşır. İki makine dairesindeki gaz türbinleri onu hızlı yapar ve çok manevra kabiliyetlidir.
 se5qup	yaklaşık 130 m
 os1n84	yaklaşık 150
-1yoelwz	30 knottan
-1qszg5y	1,5 gemi boyu içinde durur
 1v1jas2	Ana top
 14s8end	Baş güvertedeki top; gemilere, uçaklara ve karadaki hedeflere karşı kullanılır.
 opmvwu	Dikey füze atıcıları
@@ -1090,9 +1074,7 @@ ou8dqi	Gece gündüz vardiyayla çalışan mürettebat için kamaralar, salon ve
 # ship carrier
 1tixx6j	Uçak gemisi
 26waei	Uçak gemisi (CTOL)
-kqdidz	Uçakların ve helikopterlerin kalkıp indiği orta-büyük boy savaş gemisi. Konvansiyonel (CTOL) uçak gemileri jetlerini buhar mancınıklarıyla fırlatır, inen uçakları açılı güvertedeki durdurma telleriyle durdurur. Daha küçük STOVL gemileri bunun yerine kayak atlama rampası kullanır.
 1ok720u	CTOL uçak gemileri
-16ms8md	buhar mancınıkları, açılı güverte, durdurma telleri
 24m8ay	STOVL uçak gemileri
 18f5eh4	daha küçük, kayak atlama rampalı
 13cc4po	Uçuş güvertesi
@@ -1120,10 +1102,7 @@ i4jzpi	Buhar türbinleriyle döndürülen büyük pervaneler.
 qq0xpl	Araç taşıyıcı
 73xtgi	Saf otomobil ve kamyon taşıyıcı (PCTC)
 x4wxta	Araç taşıyıcılar
-pflcso	Yüzen çok katlı bir otopark. 13'e kadar güverte, büyük bir kıç rampası ve bir yan rampadan girip çıkan binlerce otomobil alır. Düz bordalı gövde yüksek ve hafiftir, bu yüzden manevrada rüzgâr büyük sorundur.
-rskxsb	yaklaşık 8.000 otomobile kadar
 199dyzl	Güverteler
-1o8eqzp	13'e kadar, bir kısmı kaldırılabilir
 1iwbpvz	kıç omuzluk rampası ve yan rampa
 wupwyz	Kıç omuzluk rampası
 1p0lswl	Sancak kıç omuzluktaki uzun, ağır rampa; gemiler sıradan bir rıhtıma yanaşabilsin diye açılıdır. Burada sefer için kıça katlanmış durumda.
@@ -1463,11 +1442,9 @@ y5qki1	Rıhtımda
 1qxic7v	Gemi usturmaçalara yavaşça oturur. İlk halatlar rıhtıma verilir ve gemi tutulunca römorkör ayrılır.
 6hz4ge	Fenerler ve yol kuralları
 ujb4cw	Seyir fenerleri
-rp691w	Geceleyin makineli bir gemi, ileriye 225°'lik bir açıda beyaz direk feneri, iskele tarafında kırmızı ve sancak tarafında yeşil birer borda feneri (her biri 112,5°) ve arkadaki 135°'de beyaz pupa feneri gösterir. Gördüğün fenerler, öbür geminin hangi yöne gittiğini söyler.
 wmw7h6	Karşı karşıya gelme
 yp8z0z	İki makineli gemi karşı karşıya geldiğinde ikisi de rotasını sancağa değiştirir; böylece iskele bordadan iskele bordaya geçerler.
 1vzh5i5	Kesişme
-1pqguii	İki gemi kesiştiğinde, öbürünü kendi sancak tarafında gören gemi yol verir: öbür geminin kırmızı fenerini görür. Sancağa döner ve onun kıçından geçer. Öbür gemi rotasını ve hızını korur.
 1qax8en	Yetişme
 1qlp1a6	Başka bir gemiye yetişen gemi, onu tamamen geçip açık hale gelene kadar ondan uzak durmalıdır. Arkadan gelip öbür geminin yalnızca beyaz pupa fenerini görüyorsan, yetişen gemi sensin.
 1bgcnf4	Sevk ve dümen
@@ -1625,7 +1602,6 @@ qi909z	Karaya basma
 1rvo076	İnert gaz
 1jyyiud	Petrolün tankta boşalttığı yer havayla dolmamalıdır, çünkü havayla karışan petrol buharı patlayabilir. Bu yüzden o boşluğu doldurmak için inert gaz, yani içinde çok az oksijen bulunan temizlenmiş egzoz gazı basılır.
 wiz0zf	Boş ve hafif
-1mf4olp	Son petrol her tankın dibinden çekilir ve kol sökülür. Boşalan tanker çok daha yüksekte yüzer. Bir sonraki yükü almaya giderken safra suyu alır.
 nidsw2	Ro-ro yükleme
 16zfgp5	Kıç rampa iniyor
 f62bzq	Bir ro-ro gemisi (roll-on, roll-off) tekerlekli yük taşır: otomobil, kamyon ve römork. Rıhtıma yanaşınca büyük kıç rampası, bir kale köprüsü gibi rıhtıma indirilir.
@@ -1683,7 +1659,6 @@ znv1if	Gemi dönüşte yavaşlar
 1ib5kyl	Plimsoll markası
 16jxj5h	Geminin iki yanında, ortasında boyanan yükleme hattı markaları, geminin ne kadar derin yüklenebileceğini gösterir. Ortasından çizgi geçen halka Plimsoll markasıdır. Güverte hattından ona kadar olan borda yüksekliği fribordtur: yedek olarak suyun üstünde tutulan tekne.
 1wcwdru	Yaz ve kış
-csgqvt	Gemi, su doğru markaya ulaşana kadar yüklenebilir, daha derine değil. S yaz markasıdır. Fırtınaların daha olası olduğu kışın daha fazla fribord bırakmalıdır: W, Kuzey Atlantik'te WNA. Tropiklerde biraz daha derin yüklenebilir: T.
 1aujpy0	Tatlı su
 1s8dswk	Tatlı su deniz suyundan daha az yoğundur, bu yüzden gemi nehirde daha derin yüzer. Tatlı suda F markasına kadar (tropiklerde TF) yüklenebilir, çünkü denize ulaşınca deniz suyu markasına geri yükselecektir.
 y915t9	Draftı okumak
@@ -2678,7 +2653,6 @@ g00chp	Makineyle yürüyen iki gemi karşı karşıya geliyor. İkisi de ne yapa
 hquqzx	İskeleye döner ve sancaktan sancağa geçer
 1szpb5a	İkisi de durur
 bnrf9o	İkisi de rotasını sancağa değiştirir, böylece iskele tarafları birbirine bakarak geçerler.
-1xe7zxn	İki gemi rotaları kesişerek ilerliyor. Hangisi yol verir?
 3j4h9c	Büyük olan
 1r4nqx9	Hızlı olan
 1r698lt	Diğerini kendi sancak tarafında gören
@@ -4040,3 +4014,164 @@ ogjcny	Evet, sil
 1b1e2ut	Vazgeç
 klbw1y	Derslerin ve laboratuvarların ardındaki bütün formülleri içeren formül sayfası, çözümlü örneklerden hazırlanan ve notlanan bir testle sınav modu ve kendi ilerlemen.
 e66jdd	Öğrenciler, güverte ve makine stajyerleri, denizcilik sektörüne yeni adım atanlar ve gemileri merak eden herkes için hazırlandı. Tamamen tarayıcında çalışır; hesap ve izleme yoktur. Dil seçimini ve derslerdeki ilerlemeni yalnızca kendi cihazında hatırlar; ilerlemeni Çalışma sekmesinden silebilirsin.
+8ag5tv	Geceleyin makineli bir gemi, ileriye 225°'lik bir açıda beyaz direk feneri (50 m ve üzerindeki gemilerde daha geride ve daha yüksekte ikinci bir tane), iskele tarafında kırmızı ve sancak tarafında yeşil birer borda feneri (her biri 112,5°) ve arkadaki 135°'de beyaz pupa feneri gösterir. Gördüğün fenerler, öbür geminin hangi yöne gittiğini söyler.
+1srxj2a	Makineyle yürüyen iki geminin rotaları kesiştiğinde, öbürünü kendi sancak tarafında gören gemi yol verir: öbür geminin kırmızı fenerini görür. Sancağa döner ve onun kıçından geçer. Öbür gemi rotasını ve hızını korur.
+onwig7	Son petrol her tankın dibinden çekilir ve kol sökülür. Boş bir tanker çok daha yüksekte yüzer, bu yüzden petrol boşaltılırken safra suyu almıştır. Bir sonraki yükü almaya giderken bu suya ihtiyacı vardır.
+lchp0v	Gemi, su doğru markaya ulaşana kadar yüklenebilir, daha derine değil. S yaz markasıdır. Fırtınaların daha olası olduğu kışın daha fazla fribord bırakmalıdır: W. Boyu 100 m'ye kadar olan gemilerde kışın Kuzey Atlantik için bir marka daha vardır: WNA. Tropiklerde biraz daha derin yüklenebilir: T.
+10o8rpp	Yükün denizde kaymaması için istiflenmesi ve bağlanması.
+xhpr3b	IMDG Kodu
+bu5gho	Tehlikeli yüklerin denizde taşınması kodu: paketleme, işaretleme ve istifleme.
+13259up	SOLAS, Bölüm VI, Kural 2
+y2lkfz	Dolu her konteynerin ağırlığı yüklenmeden önce doğrulanmalıdır.
+1dm2o72	IMO MSC/Circ.608/Rev.1
+j3fntx	Üstü açık konteyner gemileri için geçici rehber.
+fehrun	SOLAS, Bölüm II-1, Kısım B-1
+xz69ut	Bölmeleme ve yaralı stabilite: su dolmuş bölmelerle yüzer kalmak.
+93obeo	Stockholm Anlaşması 1996
+3q8fg2	Kuzey Avrupa'daki ro-ro yolcu gemileri için, araç güvertesinde su varken ek stabilite.
+17heqwb	SOLAS, Bölüm II-2, Kural 20
+11yqfvm	Araç ve ro-ro mahallerinin yangından korunması.
+6sb9xs	IBC Kodu
+hfb94a	Dökme kimyasallar için uluslararası kod: kimyasal tankerlerin yapımı ve donanımı.
+19bgxmm	MARPOL, Ek II
+1amw7x7	Dökme taşınan zararlı sıvı maddelerden kaynaklanan kirlilik.
+1tk9sss	IMO Kararı MSC.415(97), IS Kodu Kısım B değişikliği
+173y2ki	Demir elleçleme, çekme, eskort ve kaldırma işlerinde stabilite.
+6cdus6	IMO Kararı MSC.235(82)
+19w6sfd	Açık deniz ikmal gemilerinin tasarımı ve yapımı için rehber.
+4ft2pb	IMO MSC/Circ.884
+i3t0ds	Açık denizde güvenli çekme rehberi.
+1mtm9h8	Cape Town Anlaşması, 2012
+1anq2ap	24 metre ve üzerindeki balıkçı gemilerinin güvenliği.
+oiubsv	FAO Sorumlu Balıkçılık Davranış Kuralları (1995)
+gp0dmw	Denizi boşaltmadan avlanmak: av araçları, hedef dışı av ve balık stokları.
+10c9ch5	IMO MODU Kodu 2009
+lvb3dw	Hareketli açık deniz sondaj birimlerinin yapımı ve donanımı.
+14kr7ge	ISO 19905-1
+kw77bz	Bir jack-up'ın belirli bir yerde güvenle durabileceğinin kontrolü: deniz tabanı, dalgalar ve rüzgâr.
+uc6k1q	IMO MSC.1/Circ.1580
+ndm9kh	Dinamik konumlandırmalı gemi ve birimler için rehber, DP sınıfları 1, 2 ve 3 ile birlikte.
+11yutep	DNV-ST-N001
+157mkbr	Deniz operasyonları standardı: ağır kaldırma, taşıma ve denizde kurulum.
+1n95w6p	IMO Kararı MEPC.311(73)
+uba5ix	MARPOL Ek I'deki petrol kirliliği kurallarının FPSO'lara ve depolama birimlerine nasıl uygulandığı.
+1hov76m	DNV-ST-F101
+2bcs23	Deniz altı boru hatları standardı: tasarım, döşeme ve test.
+1t8iuyx	Dökme yük gemileri ve petrol tankerlerinin ambar, tank, perde ve kapakları için yapısal kurallar.
+k58bwz	MARPOL, Ek I, Kural 19
+sfdcpj	Petrol tankerleri için çift cidar.
+yq76zr	IGC Kodu
+10npmmi	Uluslararası gaz tankeri kodu: sıvılaştırılmış gaz taşıyan gemilerde tanklar, malzemeler ve güvenlik.
+1iqpc0g	McGuire ve White, Liquefied Gas Handling Principles on Ships and in Terminals (SIGTTO)
+1oumhus	Ders kitabı: gaz tankları, buharlaşan gaz ve yeniden sıvılaştırma.
+75c1dj	Ders kitabı: ana makineler, soğutma ve diğer gemi sistemleri.
+eb3cl9	Marine Order 43, Avustralya Deniz Emniyeti Kurumu (AMSA)
+1b8lord	Canlı hayvan taşıyan gemiler için kurallar: bölmeler, hava, su ve stabilite.
+1cdck9b	MARPOL, Ek IV
+1ytvdx2	Gemilerin pis suyu, canlı hayvan bulunan mahallerden akan su dahil.
+177f57c	SOLAS, Bölüm II-2, Kural 21
+1aqmdvj	Limana güvenli dönüş: sınırlı bir yangından sonra büyük bir yolcu gemisi hâlâ seyredebilmelidir.
+1pflxm1	L. Larsson, R. E. Eliasson ve M. Orych, Principles of Yacht Design (Adlard Coles)
+1nd4ocw	Ders kitabı: yatlarda gövde, salma, arma ve stabilite.
+klz2hx	ISO 12217
+117arll	Gövde boyu 24 metreye kadar olan küçük teknelerin stabilitesi ve yüzerliği.
+1kkj0bn	H. Hensen, Tug Use in Port (The Nautical Institute)
+l4ldql	Ders kitabı: römorkör tipleri ve gemilere nasıl yardım ettikleri.
+1l9wzal	IMO Kutup Kodu
+1a4uamw	Kutup sularındaki gemiler için güvenlik ve kirlilik kuralları.
+1tnlcrq	IACS Birleşik Kuralları I1 ile I3 arası
+sr49xx	Kutup sınıfları: gövde ve makinenin buz için ne kadar güçlü olması gerektiği.
+114gtq7	DR-68, Guidelines for the assignment of reduced freeboards for dredgers
+1qu44v9	Bir tarak gemisinin ne zaman diğer gemilerden daha derin yüklenebileceği.
+u07z19	Londra Sözleşmesi 1972 ve 1996 Protokolü
+13oudui	Taranan kum ve silt dahil, denize boşaltma.
+1z3lbe	R. N. Bray, A. D. Bates ve J. M. Land, Dredging: A Handbook for Engineers
+12evs86	Ders kitabı: tarak gemisi tipleri, zeminler ve ne kadar malzeme taşıyabildikleri.
+b8uqq8	Uluslararası Kablo Koruma Komitesi (ICPC) tavsiyeleri
+vlvj0h	Deniz tabanındaki kabloların planlanması, döşenmesi ve onarımı.
+1x582ny	COLREGs 1972, Kural 27
+3qo29h	Kolayca yol veremeyen teknelerin fener ve şekilleri; örneğin donanım çekenler, dalış yapanlar veya mayın temizleyenler.
+13nw37u	Naval Ship Code (NATO ANEP-77)
+eqiojj	Donanma su üstü gemileri için, IMO kurallarına dayanan bir güvenlik standardı.
+1yiss13	K. J. Rawson ve E. C. Tupper, Basic Ship Theory (Butterworth-Heinemann)
+yqzm0r	Ders kitabı: savaş gemileri dahil, gemilerin stabilitesi, mukavemeti ve tasarımı.
+ypniv1	R. Burcher ve L. Rydill, Concepts in Submarine Design (Cambridge University Press)
+2w48zy	Ders kitabı: denizaltılarda gövde, yüzerlik, sevk ve yerleşim.
+luc46k	IMO Hasarsız Stabilite Kodu 2008 (IS Kodu), Kısım A, 2.3
+eqaqf8	Hava kriteri: yandan rüzgâr ve dalgalarda yalpa.
+14zdd80	HSC Kodu 2000
+1ol6mw	Yüksek süratli tekneler için uluslararası güvenlik kodu.
+8y4pzh	IMO Özel Maksatlı Gemiler Kodu 2008 (SPS Kodu)
+1emco8z	Bilim insanı, öğrenci veya başka özel personel taşıyan gemilerde güvenlik.
+7d547p	Workboat Code Edition 3, Birleşik Krallık Denizcilik ve Sahil Güvenlik Kurumu (MCA)
+1h2u4l9	Küçük iş teknelerinin ve pilot botlarının yapımı ve donanımı.
+rjglkg	Uluslararası Denizde Arama ve Kurtarma Sözleşmesi 1979 (SAR)
+a7g89q	Ülkelerin denizde kurtarmayı nasıl düzenlediği.
+1b5qxp2	IAMSAR El Kitabı
+1h81577	Uçak ve gemilerle arama kurtarma için uluslararası el kitabı.
+h6nr59	NFPA 1925
+edbf2b	Yangın söndürme gemileri standardı.
+tc1e41	ES-TRIN
+1xl4bte	İç su gemileri için teknik gereklilikleri içeren Avrupa standardı.
+60ky83	IMO Kararı MSC.548(107)
+a8yti6	Dalış operasyonları için uluslararası güvenlik kodu, 2023.
+wr9zo3	JNCC jeofizik araştırma rehberi (2017)
+101klun	Yüksek sesin balinalara ve yunuslara zarar verme riskini azaltmak.
+6kzhnm	Lloyd’s Register, Rules for the Construction and Classification of Floating Docks
+1999iur	Yüzer havuzların mukavemeti, stabilitesi ve donanımı.
+qb8m2e	R. W. Rowe, The Shiphandler's Guide (The Nautical Institute)
+1wjas4n	Ders kitabı: dönme noktası, dönüş, yanaşma ve demirleme.
+1bcses7	SOLAS, Bölüm II-1, Kural 29
+yu2015	Dümen makinesi: dümeni ne kadar hızlı ve ne kadar çok çevirmesi gerektiği.
+1nsks44	IMO Kararı MSC.137(76)
+1jy8ovl	Gemi manevra kabiliyeti standartları: dönüş dairesi, durma ve rotada kalma.
+1ml92vm	IACS Birleşik Kuralı A1
+1vx6gsg	Demirleme donanımı: demirlerin ne kadar ağır, zincirlerin ne kadar uzun olması gerektiği.
+1f5qfvx	PIANC Raporu 106, Innovations in Navigation Lock Design (2009)
+fq731h	Modern havuzların nasıl planlandığı, doldurulduğu ve boşaltıldığı.
+1grd5zn	IACS Birleşik Kuralı W11
+za16p7	Normal ve yüksek mukavemetli gemi yapım çelikleri.
+b8y40v	Makineyle yürüyen iki geminin rotaları kesişiyor. Hangisi yol verir?
+4x0nq8	Santimetre başına ton: geminin bir santimetre daha batması için kaç ton yüklemen gerektiği. Su hattı alanı ne kadar büyükse TPC de o kadar büyüktür.
+144pkgo	Gövdenin su altındaki kısmının, aynı boy, genişlik ve su çekimindeki bir kutuya göre ne kadar dolgun olduğu. Tankerde yaklaşık 0,85, hızlı bir gemide yaklaşık 0,6. CB diye yazılır.
+wnbc3s	Stabilite
+1edt7sb	Metasantr
+15reqne	Gemi biraz yattığında etrafında sallanıyormuş gibi göründüğü nokta. Ağırlık merkezinin üzerindeki yüksekliğine GM denir. GM ne kadar büyükse gemi o kadar güçlü doğrulur. GM sıfırın altındaysa dik duramaz.
+1yi2y9l	Ağırlık merkezi
+17w2zrm	Geminin ve üzerindeki her şeyin toplam ağırlığının etki ediyor göründüğü nokta; G ile gösterilir. Yukarıya ağırlık yüklemek onu yükseltir ve gemiyi daha az stabil yapar.
+1bz13jn	Suyun gövdeyi yukarı itmesi; kenara itilen suyun ağırlığına eşittir. Kaldırma merkezi B'de etki eder: gövdenin su altındaki kısmının ortası.
+1ls8jvp	Doğrultucu moment kolu (GZ)
+1rpcr7t	Gemi yattığında aşağı çeken ağırlık ile yukarı iten kaldırma kuvveti arasındaki yatay uzaklık. Deplasmanla çarparsan geminin ne kadar güçlü doğrulduğunu bulursun.
+127yboa	Baştaki ve kıçtaki su çekimi arasındaki fark. Kıçı daha derinde olan gemi kıça trimlidir. Denizciler yelken trimi de der; bu, yelkeni doğru açıya ayarlamak demektir.
+1360n8h	Meyil
+1acuo42	Eşit dağılmamış ağırlık veya suyun yol açtığı, bir tarafa sürekli yatıklık. Yatma ise rüzgâr veya dönüş gibi dışarıdan gelen bir etkiyle olur.
+1mqbzyl	Bir mahalle su dolduğunda suyun kaplayabileceği pay. Boş bir ambarın permeabilitesi yaklaşık %95'tir. Yük dolu bir ambara daha az su girer, çünkü yük zaten yer kaplar.
+17s1yfn	Bağlama (laşing)
+a4otv1	Gemi yalpalarken kaymasın diye yükü çubuk, zincir, tel veya kayışlarla bağlamak.
+zprh8i	Bağlama ve demirleme
+1csd3c9	Büyük gemileri iten veya çeken, çok güçlü makineli küçük gemi. Gücü bollard pull ile verilir: yerinde dururken ne kadar kuvvetle çekebildiği.
+lp9l73	Geminin boyuna göre hızı. Aynı biçimde ve aynı Froude sayısında iki gemi aynı dalga desenini yapar; bu yüzden küçük bir model, büyük bir geminin nasıl davranacağını gösterebilir.
+v4zvpf	En büyük vinçler
+1hijn20	her biri 10.000 t, bir gemide iki tane
+i170cm	Sıvı kalması için yaklaşık −161 °C'ye soğutulmuş sıvılaştırılmış doğal gaz taşıyan gaz tankeri. Burada çizilen gemide yalıtımlı küresel tanklar ve buharlaşan gazı yakan bir buhar türbini vardır. Yeni gemilerin çoğunda gövdenin içini kaplayan membran tanklar ve gaz yakan dizel makineler bulunur.
+1b6rl3g	küresel; yeni gemilerin çoğunda membran
+1wjgc90	buhar türbini; yeni gemilerde çift yakıtlı dizel makineler
+6xox2w	Egzoz gazlarını güverteden uzaklaştırır. Buharla yürüyen gaz tankerlerinde kazanlar yükten buharlaşan gazı yakar.
+18b6ya3	Makine bölümü. Bu gemide kazanlar yükten buharlaşan gazı yakar ve türbin için buhar üretir. Yeni gaz tankerleri bu gazı çift yakıtlı dizel makinelerde yakar.
+1sqer90	Gübreyi taşıyan konveyör bantları ve asansörlerden oluşan ağ. Gübre tanklara veya karadan yeterince uzakta denize gider: MARPOL onu pis su sayar.
+1ha8xk5	en büyüklerinde yaklaşık 10.000'e kadar
+bcf74e	iki veya üç yolcuya yaklaşık bir kişi
+1e4tps9	Yardımcı motorlu, yaklaşık 15 metrelik denize elverişli bir yelkenli yat. Yatlar ticari gemilere çok benzer biçimde inşa edilir, ama işçilik ve görünüşe daha çok özen gösterilir. Yaklaşık 24 metreden uzun yatlara genellikle süper yat denir.
+11ylj5g	Süper yatlar
+yal07b	yaklaşık 24 m'den uzun
+uv24qn	Deniz tabanından kum, çakıl veya çamuru kendi haznesine emen gemi. Kanalları ve seyir yollarını derin tutar, yapay adalar inşa eder. En derine ulaşanlar yaklaşık 155 metreye kadar tarama yapabilir.
+v4qofx	46.000 m³
+59wqy5	gaz türbinleri, çoğu zaman dizel veya elektrik motorlarıyla birlikte
+1pbln3o	Uçakların ve helikopterlerin kalkıp indiği orta-büyük boy savaş gemisi. Konvansiyonel (CTOL) uçak gemileri jetlerini buhar mancınıklarıyla, en yenilerinde elektromanyetik mancınıklarla fırlatır; inen uçakları açılı güvertedeki durdurma telleriyle durdurur. Daha küçük STOVL gemileri bunun yerine kayak atlama rampası kullanır.
+x1p5b5	mancınıklar, açılı güverte, durdurma telleri
+1x9ipih	Yüzen çok katlı bir otopark. 14'e kadar güverte, büyük bir kıç rampası ve bir yan rampadan girip çıkan binlerce otomobil alır. Düz bordalı gövde yüksek ve hafiftir, bu yüzden manevrada rüzgâr büyük sorundur.
+8cfvh2	en büyüklerinde yaklaşık 10.800 otomobile kadar
+m4gwqg	14'e kadar, bir kısmı kaldırılabilir
+n0jfe7	Soğutmalı konteyner
+3jk0hl	Kendi soğutma ünitesi olan konteyner. Geminin elektriğine bağlanır ve yükünü ayarlanan sıcaklıkta tutar. Soğutmalı ambarları olan gemilere de İngilizcede reefer denir.
+1ajk1tw	Gemi ile rıhtım veya iki gemi arasındaki kauçuk ya da hava yastıkları. Çarpmayı karşılar, boyayı ve sacları korurlar.
