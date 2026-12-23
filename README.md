@@ -6,18 +6,19 @@ An interactive guide to ships, boats and offshore units.
 
 ## What's inside
 
+- **Front page:** a harbour scene with a cut-open container ship, three starting points (just curious, at school, studying or working at sea), eight "Why is that?" questions to guess at, and pictures of ships and lessons.
+- **Galleries:** all ships in pictures by type, or the longest first with a bar for the real length; all lessons in pictures by topic.
 - **Ship anatomy:** 49 vessels, each drawn four ways (side, top, front and rear) with numbered parts. The top view lines up with the side view, and parts below deck or under water are shown dashed. Switch with the Side / Top / Front / Rear buttons, or swipe past either end of the drawing on a phone. They are grouped as:
-  - Ships: multi-purpose ship, container ship, car & passenger ferry, chemical tanker, anchor handling tug supplier, fishing vessel.
-  - Cargo ships: bulk carrier (with a midship cross-section of its ballast tanks), crude oil tanker, LNG carrier, reefer, ro-ro carrier, heavy-lift ship, cattle ship, car carrier, LPG carrier, coaster.
-  - Passenger ships: cruise ship, sailing yacht, fast ferry, tall ship.
-  - Service and navy vessels: tug, icebreaker, trailing suction hopper dredger, cable-laying ship, frigate, submarine, cutter suction dredger, aircraft carrier, research vessel, minehunter, seismic survey vessel, split hopper barge, floating dock.
-  - Offshore units: jack-up rig, drill ship, semi-submersible, crane vessel, FPSO, pipelay vessel, wind turbine installation vessel, supply vessel, diving support vessel, standby rescue vessel.
+  - Cargo ships: multi-purpose ship, container ship, chemical tanker, bulk carrier (with a midship cross-section of its ballast tanks), crude oil tanker, LNG carrier, reefer, ro-ro carrier, heavy-lift ship, cattle ship, car carrier, LPG carrier, coaster.
+  - Passenger ships: car & passenger ferry, cruise ship, sailing yacht, fast ferry, tall ship.
+  - Service and navy vessels: fishing vessel, tug, icebreaker, trailing suction hopper dredger, cable-laying ship, frigate, submarine, cutter suction dredger, aircraft carrier, research vessel, minehunter, seismic survey vessel, split hopper barge, floating dock.
+  - Offshore units: anchor handling tug supplier, jack-up rig, drill ship, semi-submersible, crane vessel, FPSO, pipelay vessel, wind turbine installation vessel, supply vessel, diving support vessel, standby rescue vessel.
   - Small craft: pilot boat, rescue lifeboat, motor yacht, harbour fireboat, push boat, crew transfer vessel.
   - Ship structure: a hull section, a bridge, an engine room and a cargo hold, each as a drawing and a 3D model.
 
   Pick a ship from the list on the left (on a phone, from the "Choose a ship" button); the « button hides the list to give the drawing more room. Hover over a part (or tap it on a phone) to see its name and what it does. Click it to pin it in the card below the drawing, then step through the parts with the ‹ › buttons or the left and right arrow keys. Next to it, "Vessel details" gives the main figures. To look closer, pinch the drawing on a phone or trackpad, or use the − / + buttons (up to 400%); a new ship or view starts at 100% again. Two folds under the cards open a size comparison with a person, a city bus and a football pitch, and the full parts list; clicking a part there shows it on the drawing. Propellers, radars, flags, sails and water jets move gently; in the top views the cranes slew, radars turn, navigation and helideck lights glow and blink, and the waves and wake drift; in the front and rear views the clouds drift, funnels smoke, crane hooks sway and the navigation lights glow. The motion stops when the system asks for reduced motion.
 - **Words to know:** under a selected part, chips pick out the maritime words in its description. Clicking one opens its definition right in the card, with a link to the full glossary.
-- **Glossary:** 84 maritime terms in plain language (bow and stern, port and starboard, draught, ballast, bulkhead and more), grouped by topic. Where a word can be seen on a drawing, a button takes you there.
+- **Glossary:** 84 maritime terms in plain language (bow and stern, port and starboard, draught, ballast, bulkhead and more), by topic, with a filter. Where a word can be seen on a drawing, the card shows a picture of that part and a button takes you there.
 - **Quiz:** five kinds of question, alone or mixed:
   - "Name it": pick the name of the highlighted part.
   - "Find it": click the named part on the drawing.
@@ -42,6 +43,7 @@ An interactive guide to ships, boats and offshore units.
 - **Links:** the address follows what you look at, so any ship, view and part can be shared. Examples:
   - `#ferry/12`: the ferry, side view, part 12.
   - `#tanker/front/3`: the chemical tanker, front view, part 3.
+  - `#ships` and `#learn`: the ship and lesson galleries. No `#` at all is the front page.
   - `#quiz`: start the quiz.
   - `#glossary/ballast`: the glossary, at "ballast".
   - `#learn/mooring/3`: the mooring lesson, step 3 (also `docking`, `lights`, `stability`, `sailing` and the others).
@@ -65,6 +67,8 @@ An interactive guide to ships, boats and offshore units.
 | `design/project/canvas.json` | Canvas index for the design |
 | `tools/build.py` | Builds the pages, `app.js` and `sitemap.xml` from the design file (needs Node) |
 | `tools/seo_content.mjs` | Reads the ships, lessons and glossary out of the design file in each language, for `build.py` |
+| `pics/` | Small pictures of the ships, lessons and glossary words, made from the drawings by `tools/pictures.py` (generated) |
+| `tools/pictures.py` | Makes `pics/` (needs Google Chrome and Pillow); run it after changing a drawing, then `build.py` |
 | `tools/drawings/` | Scripts that generate the ship drawings in the design file; see its README |
 | `tools/game/` | The sailing game (`sail.js`, `sail_page.js`) and `sail.py`, which installs it in the design file |
 | `tools/tests/` | `sail.test.mjs`: tests of the game's physics, exercises and links, run with Node |

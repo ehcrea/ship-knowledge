@@ -40,9 +40,24 @@
     return s;
   }
 
+  // Symbols such as A_w or T_summer get a real subscript (in HTML text, not inside drawings).
+  var SUB = /([\p{L}]{1,2})_(\p{L}+)/gu;
+  function texts(s, node) {
+    if (s.indexOf('_') < 0 || (node.parentNode && node.parentNode.namespaceURI === 'http://www.w3.org/2000/svg')) return [document.createTextNode(s)];
+    var out = [], at = 0;
+    s.replace(SUB, function (m, a, b, i) {
+      var el = document.createElement('sub');
+      el.__h = {}; el.textContent = b;
+      out.push(document.createTextNode(s.slice(at, i) + a), el);
+      at = i + m.length;
+    });
+    out.push(document.createTextNode(s.slice(at)));
+    return out;
+  }
+
   // Build fresh DOM nodes for a template node; returns an array.
   function build(node, scope) {
-    if (node.nodeType === 3) return [document.createTextNode(interp(node.nodeValue, scope))];
+    if (node.nodeType === 3) return texts(interp(node.nodeValue, scope), node);
     if (node.nodeType !== 1) return [];
     var tag = node.localName;
     if (tag === 'sc-if') {

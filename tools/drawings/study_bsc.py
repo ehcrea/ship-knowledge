@@ -147,7 +147,7 @@ function studyBlock(comp, s) {
     secs: D.sheet.map(([h, fs]) => ({ h, fs: fs.map(([n, lines, d, l]) => ({ n, lines: lines.map((x) => ({ x })), d,
       go: go(l), goLabel: (EX_IDS.includes(l) ? tf('Lesson and worked examples: {t}', { t: title(l) }) : tf('Lesson: {t}', { t: title(l) })) })) })),
     printLabel: t('Print the formula sheet'),
-    print: () => { const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    print: () => { const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/(\p{L}{1,2})_(\p{L}+)/gu, '$1<sub>$2</sub>');
       skPrint('<h1>' + esc(t('Ship Knowledge')) + ': ' + esc(t('Formula sheet')) + '</h1>'
         + '<h2>' + esc(t('Symbols and units')) + '</h2><table>' + D.sym.map(([a, b]) => '<tr><td><b>' + esc(a) + '</b></td><td>' + esc(b) + '</td></tr>').join('') + '</table>'
         + D.sheet.map(([h, fs]) => '<h2>' + esc(h) + '</h2>' + fs.map(([n, lines, d]) => '<div class="f"><b>' + esc(n) + '</b>' + lines.map((x) => '<div class="eq">' + esc(x) + '</div>').join('') + '<div class="d">' + esc(d) + '</div></div>').join('')).join('')); } };
@@ -203,7 +203,7 @@ STUDY_TPL = """<!--SRC:study--><sc-if value="{{isStudy}}" hint-placeholder-val="
 <h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 22px; line-height: 1.2">{{st.sheet.h}}</h2>
 <p style="margin: 0; color: #33444F; max-width: 760px">{{st.sheet.intro}}</p>
 </div>
-<button onClick="{{st.sheet.print}}" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #D6CFBF; background: #FFFDF8; color: #0B2233; font: inherit; font-size: 14px; font-weight: 600">⎙ {{st.sheet.printLabel}}</button>
+<button onClick="{{st.sheet.print}}" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #D6CFBF; background: #FFFDF8; color: #0B2233; font: inherit; font-size: 14px; font-weight: 600">{{st.sheet.printLabel}}</button>
 </div>
 <details style="background: #F3F0E8; border-radius: 10px; padding: 10px 16px">
 <summary style="cursor: pointer; font-weight: 700; color: #0B2233; min-height: 28px; display: list-item">{{st.sheet.symH}}</summary>

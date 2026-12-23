@@ -79,6 +79,8 @@ Scripts write generated content into the source between comment markers. Running
 | Lesson | `/*L:id*/ … /*end L:id*/` |
 | 3D renderer | `/*H3D*/ … /*end H3D*/` |
 | Set sail! game (`tools/game/sail.py`) | `/*sail*/ … /*end sail*/` |
+| Front page and galleries (`tools/drawings/home.py`) | `<!--HOME--> … <!--end HOME-->`, `/*HOME*/ … /*end HOME*/` (CSS and logic) |
+| Lesson skies and seas (`tools/drawings/backdrop.py`) | `<!--bd--> … <!--end bd-->`, `/*bd*/ … /*end bd*/` |
 | Translations | `/*i18n*/ … /*endi18n*/` |
 
 Rule: **edit the generator, not the generated block.** The exception is the old vessel drawings, which were hand-tuned after they were generated (see `tools/drawings/README.md`).
@@ -247,6 +249,7 @@ The 3D models use plain WebGL in about 900 lines, with no library. `hull3d.py` i
 ```bash
 python3 tools/drawings/<script>.py                    # writes into the source
 python3 tools/drawings/hull3d.py                      # if the 3D models changed
+python3 tools/pictures.py                             # if a drawing changed: the small pictures in pics/
 python3 tools/build.py                                # pages, app.js, sw.js, sitemap
 node tools/seo_content.mjs design/project/Main.dc.html >/dev/null   # catches syntax errors in the data
 python3 -m http.server 8765 --bind 127.0.0.1          # then open http://127.0.0.1:8765/#<id>
@@ -279,6 +282,9 @@ Before each commit:
 | Part numbers are drawn on top of everything, so a number for a part at the back can sit over a part at the front | Accepted; turning the model or opening a peel step makes it clear. A future fix is to dim numbers whose anchor is hidden behind something (depth-test the anchor). |
 | A glossary block appended after a block that already ended in a comma made `,,` (an empty slot), and the build crashed on `None` | Strip comments before checking for a trailing comma (now done in the generators). |
 | The local preview showed an old build | The service worker served the cached page. Unregister it and clear the caches (or use a cache-busting query) while testing. |
+| Back left the site at once, because every page only replaced the address | A new page (view, ship or lesson) gets its own step in the browser's history; a new part or lesson step replaces the address. Test Back with real clicks: Chrome skips steps made by scripts. |
+| A visitor landed on a ship with no introduction | The front page is the default view; the address without `#` opens it. All old links still work. |
+| A new lesson, ship or glossary word needs its picture | Run `tools/pictures.py`; add a new lesson to `LESSON_TOPICS` in `home.py`, or it is missing from the gallery. |
 | A phone view picked while the canvas was still wide | The narrow view is chosen when the model opens. After resizing, press Reset view. |
 | Balloons crowded on busy drawings | `check()` in every generator, and `nudge.js` to suggest moves; use leader lines in top views. |
 | Re-running old drawing scripts overwrote hand fixes | Mark such scripts as stale in the README, and keep hand fixes in JSON (`viewfix.json`, `topfix.json`) that the scripts apply. |

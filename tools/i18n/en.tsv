@@ -1569,6 +1569,59 @@ gmx2ri	KG, centre of gravity above the keel
 13435mx	IS Code 2008, general criteria
 1ajhj4i	This loading meets the criteria: the ship may sail.
 1y6osd7	This loading fails: change it before the ship sails.
+qsectb	Handling a ship
+9q2gnl	Cargo and stability
+1c643yw	Building and upkeep
+83i2jh	Work and safety at sea
+1ivo8n8	Sailing
+oc6u0c	about {m} m long
+twhpxu	Drawing and 3D model
+i71d6o	{n} steps
+1itxx3z	Why does a ship made of steel float?
+1cu43y4	Because most of it is air. A ship sinks into the water until it has pushed aside its own weight in water. Then the push from below equals the weight, and it stops sinking.
+1mtqkon	Why do big ships have a bulb under the bow?
+1fhv493	The bulb makes a wave of its own, just ahead of the wave of the bow. The two partly cancel each other. The ship pushes up less water, and burns less fuel.
+1rkn3j1	Bulk carrier
+1u4fol	Why is the bottom of a ship often red?
+yibxak	The paint under water keeps weed and barnacles away. For a long time that paint was made with red-brown copper compounds. Other colours exist now, but red has stayed common.
+1iq1t66	How does a ship stop without brakes?
+xbtrmh	It turns its propeller the other way, or turns the blades. Even then a big loaded ship can need a few kilometres to stop, so the crew must think far ahead.
+hbc5d8	Is it the anchor or the chain that holds a ship?
+hkltew	Both. A long part of the chain lies on the seabed, so it pulls the anchor flat along the bottom. That is how the anchor digs in. With too little chain, it breaks out.
+19ustsh	Can a yacht sail against the wind?
+zt7nzd	Not straight into it. But it can sail at about 45° to the wind, first on one side and then on the other. In a zigzag it gets there.
+9l5yyd	What is the circle with a line on the side of a ship?
+f5anyy	It is the load line mark. It shows how deep the ship may lie in the water. Anyone on the quay can see whether too much has been loaded.
+5epayn	Why does an empty ship carry water?
+ygqfoa	An empty ship floats too high: its propeller comes near the surface, and the wind catches it. Sea water in the ballast tanks brings it down and keeps it steady.
+oe0xb	Free, in your browser, no account
+dwx7a6	See how ships work
+fsj4hy	Open up {n} ships and boats, watch short animations, and take the wheel yourself.
+wjhsmc	Explore the ships
+1gqk3mc	Surprise me
+dqd1tl	A container ship, cut open to show the holds, off a coast with a lighthouse.
+v2zmlq	Where do you want to start?
+zogd1	Just curious
+30qjp	Look around, guess and play.
+1d7i9g1	All ships in pictures
+bjtl2i	Sail a yacht in 3D
+1xt58xn	Test yourself in the quiz
+qwk1tw	At school
+hr7d3p	Short lessons with questions, and a worksheet to print.
+sh2icp	All lessons
+1xl296i	Studying or working at sea
+1rsyxgs	Formulas, worked examples and the machinery itself.
+1add8u9	An engine room in 3D
+1vpnfz5	Why is that?
+1l8brba	Guess first, then open the answer.
+8g4z9t	Look inside a ship
+1lct7jj	All {n} ships
+lwi2qh	Watch how it works
+1esghix	All {n} lessons
+maq8ic	Type of ship
+1ojwctb	All ships
+1mksjyj	Longest first
+1l6v2l0	The drawings are all the same width. The orange bar shows the real length: a full bar is an aircraft carrier of 330 m.
 1omqhoh	{i} of {n}
 z566ko	Part {n} on the {ship}
 mbtrw5	Glossary
@@ -1618,6 +1671,7 @@ onrqou	About
 1lrzbkg	How it works
 1m6nthw	Quiz
 qz90lz	Explore ships
+7gus1i	Pick a picture to look inside: every part has a name and a job.
 1h1jj8i	Short animations of how ships moor, dock, pass through locks, keep clear of each other, move and turn, anchor, load cargo and stay upright, and how crews fish, take a pilot on board and leave a ship in an emergency. Let them play, or go step by step.
 tskuhk	A sailing yacht of 15 m on the open water, in 3D. Nothing is scored: take the wheel and see what she does.
 1j9p8k1	What this site is, who made it, and where to find more.
@@ -1670,6 +1724,8 @@ e9bumu	Drawings are simplified schematics, not to scale.
 1kj5h4z	Turn the ship the other way
 16us7mj	Language
 ig9vv2	Ship anatomy
+4ls90e	Ship structure
+rgxuoa	More from the author
 1vqtjrz	Step {n} of {m}
 g2buxe	Try it in Set sail!
 84odjq	Lessons
@@ -1678,6 +1734,7 @@ g2buxe	Try it in Set sail!
 1mxszis	Steps
 1xwuz9h	Words in this lesson:
 nf59k0	The animations are simplified to show the idea. They are not to scale, and they are no substitute for proper training.
+12ghzx8	Next lesson
 1mot8sa	Previous step
 1bhqoze	Next step
 1ywsgdu	Replay
@@ -1690,7 +1747,6 @@ s1tolz	ehcrea.studio on Instagram (opens in a new tab)
 1lghlpv	Ship Knowledge is a free, interactive guide to the anatomy of ships. It shows {n} kinds of vessel, from tugs and pilot boats to container ships, drilling rigs and aircraft carriers, as drawings you can explore part by part: from the side, from above, and from the bow and the stern.
 1cepq4	A glossary explains the words sailors and shipbuilders use, and a quiz helps you remember them: name the parts, find them on the drawing, recognise ships by their outline. The site is in English, Turkish, Dutch and German.
 l8v6jc	It is made for students, cadets, people starting out in the maritime industry and anyone curious about ships. It runs entirely in your browser, with no account and no tracking; the only thing it remembers is your choice of language.
-rgxuoa	More from the author
 1c3bk3e	Other free tools, such as the Precision Engineering Calculators, are listed at
 fsdtk4	License
 10vm76w	Open source under the MIT License: you may use, copy, modify and share it freely, as long as the copyright and license notice are kept.
@@ -1698,12 +1754,13 @@ yfcdep	Read the license
 6homid	Source code on GitHub
 xl4dw2	Disclaimer
 forc12	The drawings are simplified schematics made for learning. They show where the main parts are and what they do, not the exact design of a particular ship. Do not use this site for navigation, design or safety decisions.
+sxyan8	Topic
+tshoxh	All words
 pckhfd	See it on the {ship}
 1k72qkl	See it on the {ship} ({view})
 h9zs5d	Sail it
 foo2qb	Link copied
 867cs4	Copy link to this part
-4ls90e	Ship structure
 wiwy1x	Drawing
 cms19o	Section
 8icj76	Plan
@@ -1850,7 +1907,6 @@ oo7opc	A rounded bulb sticking out under water at the bow. It makes a wave of it
 1ms1bz8	Turning blades that push water backwards so the ship moves forwards. Sailors also call it the screw.
 p0g66o	Thruster
 1odfcbs	A propeller in a tunnel across the bow or stern. It pushes the ship sideways, so it can berth without tugs.
-1ivo8n8	Sailing
 4inogs	Windward and leeward
 1cyggfa	Windward is the side the wind comes from, leeward the side it blows to. The windward side of a yacht is the high side when she heels.
 s6dqnu	Apparent wind
@@ -2403,7 +2459,6 @@ vm2bmd	A 400-tonne crane for lifting pipe, reels and subsea equipment.
 1i8ey5q	Accommodation / helideck / lifeboat station
 1uuuy9y	Crew quarters with the helideck at the bow and the lifeboat stations alongside.
 # ship bulk
-1rkn3j1	Bulk carrier
 17y8r6y	Bulk carriers
 10iw49y	A ship for loose cargo poured straight into the holds: coal, ore, grain, fertiliser or cement. It is loaded by shooters or conveyor belts and discharged by grabs or suction pipes. Large ballast tanks give the empty ship enough draught to sail well.
 j0p0wq	Handysize
