@@ -125,7 +125,7 @@ CSS = ''.join([
     f'{S}.c5 .rs-s5 .rs-fuel{{animation:rs-bar 5s .6s linear both}}',
 ])
 
-ENTRY = """{ id: 'resist', cls: 'an-resist', ms: 11000, words: ['knot', 'propeller', 'bulbous-bow', 'antifouling'], title: t('Resistance and power'), steps: [
+ENTRY = """{ id: 'resist', cls: 'an-resist', ms: 11000, words: ['knot', 'froude-number', 'propeller', 'bulbous-bow', 'antifouling'], title: t('Resistance and power'), steps: [
       [t('Friction'), t('A moving hull drags along the water that touches it, and that layer drags the next one. This is friction. At normal speeds it is the largest part of the resistance of a big cargo ship. It grows with the wetted surface of the hull, and a rough or overgrown hull makes it worse.')],
       [t('Making waves'), t('A ship also spends energy on waves. The faster she goes, the longer her waves become. At low speed many short waves fit along the hull. As the wave gets longer compared with the ship, she digs a trough for herself and this resistance shoots up. The Froude number shows how close she is to that.')],
       [t('From the engine to the water'), t('Power is force times speed: the resistance times the speed of the ship. But the engine must give more than that. A little is lost in the shaft and its bearings, and much more at the propeller, which leaves behind a stream of swirling water. Of the power of the engine, about 70% moves the ship.')],

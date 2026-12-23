@@ -26,11 +26,11 @@ y5qki1	Alongside
 1qxic7v	The ship lands gently on the fenders. The first lines go ashore, and the tug lets go once the ship is held.
 6hz4ge	Lights and rules of the road
 ujb4cw	Navigation lights
-rp691w	At night a power-driven ship shows a white masthead light ahead over 225°, a red light on the port side and a green one on the starboard side, each over 112.5°, and a white stern light over the 135° behind. The lights you see tell you which way another ship is heading.
+8ag5tv	At night a power-driven ship shows a white masthead light ahead over 225° (ships of 50 m or more carry a second, higher one further aft), a red light on the port side and a green one on the starboard side, each over 112.5°, and a white stern light over the 135° behind. The lights you see tell you which way another ship is heading.
 wmw7h6	Meeting head-on
 yp8z0z	When two power-driven ships meet head-on, both alter course to starboard, so that they pass port side to port side.
 1vzh5i5	Crossing
-1pqguii	When two ships cross, the one that has the other on her own starboard side gives way: she sees the other ship's red light. She turns to starboard and passes astern. The other ship keeps her course and speed.
+1srxj2a	When two power-driven ships cross, the one that has the other on her own starboard side gives way: she sees the other ship's red light. She turns to starboard and passes astern. The other ship keeps her course and speed.
 1qax8en	Overtaking
 1qlp1a6	A ship that overtakes another must keep out of her way until she is well past and clear. You are overtaking when you come up from behind and see only the other ship's white stern light.
 1bgcnf4	Propulsion and steering
@@ -104,7 +104,7 @@ qi909z	Pumping ashore
 1rvo076	Inert gas
 1jyyiud	The space the oil leaves in a tank must not fill with air, because oil vapour mixed with air can explode. So inert gas, cleaned exhaust gas with very little oxygen in it, is blown in to fill that space.
 wiz0zf	Empty and light
-1mf4olp	The last oil is drained from the bottom of each tank, and the arm is disconnected. Empty, the tanker floats much higher. She takes on ballast water for the voyage to her next cargo.
+onwig7	The last oil is drained from the bottom of each tank, and the arm is disconnected. An empty tanker floats much higher, so she has been taking on ballast water while the oil was pumped out. She needs it for the voyage to her next cargo.
 nidsw2	Ro-ro loading
 16zfgp5	Stern ramp down
 f62bzq	A ro-ro ship (roll-on, roll-off) carries cargo on wheels: cars, trucks and trailers. Alongside the quay, her big stern ramp is lowered onto the quay like a drawbridge.
@@ -127,7 +127,7 @@ viktwf	Kept turning, the ship sails a full circle and loses much of her speed. T
 1ib5kyl	The Plimsoll mark
 16jxj5h	Painted on both sides of a ship, midships, the load line marks show how deep she may be loaded. The ring with a line through it is the Plimsoll mark. The height of the side from the deck line down to it is the freeboard: hull kept above the water, as a reserve.
 1wcwdru	Summer and winter
-csgqvt	A ship may be loaded until the water reaches the right mark, and no deeper. S is the summer mark. In winter, when storms are more likely, she must keep more freeboard: W, or WNA in the North Atlantic. In the tropics she may load a little deeper: T.
+lchp0v	A ship may be loaded until the water reaches the right mark, and no deeper. S is the summer mark. In winter, when storms are more likely, she must keep more freeboard: W. Ships up to 100 m long have one more mark, WNA, for winter in the North Atlantic. In the tropics she may load a little deeper: T.
 1aujpy0	Fresh water
 1s8dswk	Fresh water is less dense than sea water, so a ship floats deeper in a river. In fresh water she may load down to the F mark (TF in the tropics), because she will rise back to her sea water mark once she reaches the sea.
 y915t9	Reading the draught
@@ -820,6 +820,119 @@ mslh1n	Pilot transfer arrangements: pilot ladders and how they are rigged.
 1syd7sv	Performance standard for protective coatings in ballast tanks.
 792lpk	C. A. Marchaj, Aero-Hydrodynamics of Sailing (Adlard Coles)
 1xibxrg	Textbook: the forces on sails, keel and hull.
+10o8rpp	Stowing and securing cargo so it cannot shift at sea.
+xhpr3b	IMDG Code
+bu5gho	International Maritime Dangerous Goods Code: packing, marking and stowing dangerous goods.
+13259up	SOLAS, Chapter VI, Regulation 2
+y2lkfz	The weight of every packed container must be checked before it is loaded.
+1dm2o72	IMO MSC/Circ.608/Rev.1
+j3fntx	Interim guidelines for open-top container ships.
+fehrun	SOLAS, Chapter II-1, Part B-1
+xz69ut	Subdivision and damage stability: staying afloat with flooded compartments.
+93obeo	Stockholm Agreement 1996
+3q8fg2	Extra stability for ro-ro passenger ships in northern Europe, with water on the car deck.
+17heqwb	SOLAS, Chapter II-2, Regulation 20
+11yqfvm	Fire protection of vehicle and ro-ro spaces.
+6sb9xs	IBC Code
+hfb94a	International Bulk Chemical Code: how chemical tankers are built and equipped.
+19bgxmm	MARPOL, Annex II
+1amw7x7	Pollution by noxious liquid substances carried in bulk.
+1tk9sss	IMO Resolution MSC.415(97), amending the IS Code, Part B
+173y2ki	Stability during anchor handling, towing, escort and lifting work.
+6cdus6	IMO Resolution MSC.235(82)
+19w6sfd	Guidelines for the design and construction of offshore supply vessels.
+4ft2pb	IMO MSC/Circ.884
+i3t0ds	Guidelines for safe ocean towing.
+1mtm9h8	Cape Town Agreement of 2012
+1anq2ap	Safety of fishing vessels of 24 metres and over.
+oiubsv	FAO Code of Conduct for Responsible Fisheries (1995)
+gp0dmw	Fishing without emptying the sea: gear, by-catch and fish stocks.
+10c9ch5	IMO MODU Code 2009
+lvb3dw	Construction and equipment of mobile offshore drilling units.
+14kr7ge	ISO 19905-1
+kw77bz	Checking that a jack-up can stand safely at a given site: seabed, waves and wind.
+uc6k1q	IMO MSC.1/Circ.1580
+ndm9kh	Guidelines for vessels and units with dynamic positioning, and the DP classes 1, 2 and 3.
+11yutep	DNV-ST-N001
+157mkbr	Standard for marine operations: heavy lifts, transports and installation at sea.
+1n95w6p	IMO Resolution MEPC.311(73)
+uba5ix	How the oil pollution rules of MARPOL Annex I apply to FPSOs and storage units.
+1hov76m	DNV-ST-F101
+2bcs23	Standard for submarine pipelines: design, laying and testing.
+1t8iuyx	Structural rules for the holds, tanks, bulkheads and hatches of bulk carriers and oil tankers.
+k58bwz	MARPOL, Annex I, Regulation 19
+sfdcpj	Double hulls for oil tankers.
+yq76zr	IGC Code
+10npmmi	International Gas Carrier Code: tanks, materials and safety on ships that carry liquefied gas.
+1iqpc0g	McGuire and White, Liquefied Gas Handling Principles on Ships and in Terminals (SIGTTO)
+1oumhus	Textbook: gas tanks, boil-off gas and reliquefaction.
+75c1dj	Textbook: main engines, refrigeration and other ship systems.
+eb3cl9	Marine Order 43, Australian Maritime Safety Authority
+1b8lord	Rules for ships that carry livestock: pens, air, water and stability.
+1cdck9b	MARPOL, Annex IV
+1ytvdx2	Sewage from ships, including drainage from spaces with live animals.
+177f57c	SOLAS, Chapter II-2, Regulation 21
+1aqmdvj	Safe return to port: after a limited fire, a large passenger ship must still be able to sail.
+1pflxm1	L. Larsson, R. E. Eliasson and M. Orych, Principles of Yacht Design (Adlard Coles)
+1nd4ocw	Textbook: hull, keel, rig and stability of yachts.
+klz2hx	ISO 12217
+117arll	Stability and buoyancy of small craft with a hull up to 24 metres long.
+1kkj0bn	H. Hensen, Tug Use in Port (The Nautical Institute)
+l4ldql	Textbook: types of tugs and how they assist ships.
+1l9wzal	IMO Polar Code
+1a4uamw	Safety and pollution rules for ships in polar waters.
+1tnlcrq	IACS Unified Requirements I1 to I3
+sr49xx	Polar classes: how strong the hull and machinery must be for ice.
+114gtq7	DR-68, Guidelines for the assignment of reduced freeboards for dredgers
+1qu44v9	When a dredger may load deeper than other ships.
+u07z19	London Convention 1972 and its 1996 Protocol
+13oudui	Dumping at sea, including dredged sand and silt.
+1z3lbe	R. N. Bray, A. D. Bates and J. M. Land, Dredging: A Handbook for Engineers
+12evs86	Textbook: types of dredgers, soils and how much they can move.
+b8uqq8	Recommendations of the International Cable Protection Committee (ICPC)
+vlvj0h	Planning, laying and repairing cables on the sea floor.
+1x582ny	COLREGs 1972, Rule 27
+3qo29h	Lights and shapes for vessels that cannot easily get out of the way, such as those towing gear, diving or clearing mines.
+13nw37u	Naval Ship Code (NATO ANEP-77)
+eqiojj	A safety standard for navy surface ships, based on the IMO rules.
+1yiss13	K. J. Rawson and E. C. Tupper, Basic Ship Theory (Butterworth-Heinemann)
+yqzm0r	Textbook: stability, strength and design of ships, warships included.
+ypniv1	R. Burcher and L. Rydill, Concepts in Submarine Design (Cambridge University Press)
+2w48zy	Textbook: hull, buoyancy, propulsion and layout of submarines.
+luc46k	IMO Intact Stability Code 2008 (IS Code), Part A, 2.3
+eqaqf8	The weather criterion: wind from the side and rolling in waves.
+14zdd80	HSC Code 2000
+1ol6mw	International Code of Safety for High-Speed Craft.
+8y4pzh	IMO Special Purpose Ships Code 2008 (SPS Code)
+1emco8z	Safety on ships that carry scientists, trainees or other special staff.
+7d547p	Workboat Code Edition 3, UK Maritime and Coastguard Agency
+1h2u4l9	Construction and equipment of small workboats and pilot boats.
+rjglkg	International Convention on Maritime Search and Rescue 1979 (SAR)
+a7g89q	How countries organise rescue at sea.
+1b5qxp2	IAMSAR Manual
+1h81577	International handbook for search and rescue by aircraft and ships.
+h6nr59	NFPA 1925
+edbf2b	Standard on marine fire-fighting vessels.
+tc1e41	ES-TRIN
+1xl4bte	European standard with technical requirements for inland navigation vessels.
+60ky83	IMO Resolution MSC.548(107)
+a8yti6	International Code of Safety for Diving Operations 2023.
+wr9zo3	JNCC guidelines for geophysical surveys (2017)
+101klun	Reducing the risk of harm to whales and dolphins from loud sound.
+6kzhnm	Lloyd’s Register, Rules for the Construction and Classification of Floating Docks
+1999iur	Strength, stability and equipment of floating docks.
+qb8m2e	R. W. Rowe, The Shiphandler's Guide (The Nautical Institute)
+1wjas4n	Textbook: pivot point, turning, berthing and anchoring.
+1bcses7	SOLAS, Chapter II-1, Regulation 29
+yu2015	Steering gear: how fast and how far it must turn the rudder.
+1nsks44	IMO Resolution MSC.137(76)
+1jy8ovl	Standards for ship manoeuvrability: turning circle, stopping and keeping course.
+1ml92vm	IACS Unified Requirement A1
+1vx6gsg	Anchoring equipment: how heavy the anchors and how long the chains must be.
+1f5qfvx	PIANC Report 106, Innovations in Navigation Lock Design (2009)
+fq731h	How modern locks are planned, filled and emptied.
+1grd5zn	IACS Unified Requirement W11
+za16p7	Normal and higher strength hull structural steels.
 j1uye0	A bulk carrier has a light ship of {L} t with its centre of gravity {kL} m above the keel. She loads {C} t of iron ore with its centre of gravity at {kC} m, and {B} t of ballast in the double bottom at {kB} m. Find her KG.
 vyhf6l	Take moments about the keel: each weight times its height above the keel.
 3ujiwv	Light ship: {L} × {kL} = {mL} t·m. Ore: {C} × {kC} = {mC} t·m. Ballast: {B} × {kB} = {mB} t·m.
@@ -1132,10 +1245,10 @@ g00chp	Two power-driven ships meet head-on. What do they both do?
 hquqzx	Turn to port and pass starboard to starboard
 1szpb5a	Both stop
 bnrf9o	Both alter course to starboard, so they pass port side to port side.
-1xe7zxn	Two ships are crossing. Which one gives way?
+b8y40v	Two power-driven ships are crossing. Which one gives way?
+1r698lt	The one that has the other on her starboard side
 3j4h9c	The bigger one
 1r4nqx9	The faster one
-1r698lt	The one that has the other on her starboard side
 l63juh	She sees the other ship's red light, turns to starboard and passes astern.
 1rz8qj6	Why does a ship move forward when the propeller pushes water aft?
 194dh7	The water pulls the ship along
@@ -2362,6 +2475,20 @@ y7w2pv	Deadweight
 37gfmz	Gross tonnage
 1543xba	A measure of how much space is enclosed inside the ship, not of its weight. Harbour fees and many rules are based on it.
 cdx5vo	Sea water pumped into tanks to make an empty ship sit deeper and steadier, so the propeller stays under water. It is pumped out again when cargo comes on board.
+4x0nq8	Tonnes per centimetre: how many tonnes you must load to make the ship sink one centimetre deeper. The larger the area of the waterline, the larger the TPC.
+144pkgo	How full the hull is under water, compared with a box of the same length, breadth and draught. About 0.85 for a tanker, about 0.6 for a fast ship. Written CB.
+wnbc3s	Stability
+1edt7sb	Metacentre
+15reqne	The point a ship seems to swing around when she heels a little. Its height above the centre of gravity is called GM. The larger GM is, the harder she pushes back upright. If GM is below zero, she cannot stay upright.
+1yi2y9l	Centre of gravity
+17w2zrm	The point where the whole weight of the ship and everything on board seems to act, called G. Loading weight high up raises it, which makes the ship less stable.
+1bz13jn	The upward push of the water on the hull, equal to the weight of the water pushed aside. It acts at the centre of buoyancy, B: the middle of the under-water part of the hull.
+1ls8jvp	Righting lever (GZ)
+1rpcr7t	The sideways distance between the weight pulling down and the buoyancy pushing up when a ship heels. Multiply it by the displacement and you know how hard she turns back upright.
+127yboa	The difference between the draught at the bow and at the stern. A ship that lies deeper at the stern is trimmed by the stern. Sailors also say they trim a sail, which means setting it at the right angle.
+1360n8h	List
+1acuo42	A steady lean to one side, caused by weight or water that is not evenly spread. Heel is a lean caused by something from outside, such as wind or a turn.
+1mqbzyl	The share of a space that water can fill when it floods. An empty hold is about 95% permeable. A hold full of cargo takes in less water, because the cargo is already in the way.
 cqyh94	Hold
 1u98foh	A large cargo space inside the hull, below the main deck.
 1a9s81	Hatch
@@ -2370,14 +2497,22 @@ bpwin9	TEU
 zlj6vs	Twenty-foot equivalent unit: the space of one standard 20-foot container. A ship of 3,604 TEU can carry 3,604 of them, or about half as many 40-foot ones.
 z6uwgq	Ro-ro
 kkplb3	Roll on, roll off: cargo that drives on and off on its own wheels over ramps, such as cars, trucks and trailers.
+17s1yfn	Lashing
+a4otv1	Tying cargo down with rods, chains, wires or straps, so it cannot shift when the ship rolls.
+n0jfe7	Reefer container
+3jk0hl	A container with its own refrigeration unit. It plugs into the ship’s power supply and keeps its cargo at a set temperature. A ship with cooled holds is also called a reefer.
+zprh8i	Mooring and anchoring
 1al3e1w	Mooring
 1lf5ufx	Tying a ship to a quay or buoy with ropes called mooring lines, using winches, bollards and fairleads.
 1rd7vwg	Anchor and windlass
 bhzm8k	The anchor holds the ship in place on the sea bed. The windlass is the winch that lets the anchor chain out and heaves it back in.
+1ajk1tw	Cushions of rubber or air between the ship and the quay, or between two ships. They take the bump and protect the paint and the plates.
+1csd3c9	A small ship with very strong engines that pushes or pulls big ships. Its strength is given as bollard pull: how hard it can pull while standing still.
 1wjcct0	Speed and distance
 1xvvato	The unit of speed at sea: one nautical mile per hour, about 1.85 km/h. A ship doing 20 knots goes about 37 km/h.
 vaup49	Nautical mile
 8y9dx1	1,852 metres: the distance of one minute of latitude on the globe, which is why sea charts use it.
+lp9l73	Speed compared with the length of the ship. Two ships of the same shape with the same Froude number make the same pattern of waves, so a small model can show how a big ship will behave.
 10qnu2l	Bridge and navigation
 m1owfm	Radar and ARPA
 1rxqydr	Radar sends out radio pulses and shows their echoes from ships, land and buoys. ARPA (automatic radar plotting aid) follows each echo and works out its course, speed and how close it will pass.
@@ -2818,8 +2953,8 @@ tmh5vl	An extra buoyancy box added to the floater, giving more buoyancy and allo
 8t81og	Crane vessel
 199f082	Semi-submersible crane vessel
 7j0r2h	A dual-purpose semi-submersible crane vessel: its two heavy cranes install whole platform jackets and modules (and remove old platforms), and its J-lay tower lays pipelines.
-12f44wc	Max lift per crane
-682fd8	7,000 t (2003)
+v4zvpf	Largest cranes
+1hijn20	10,000 t each, two on one vessel
 1s6didm	Modules
 13ihnus	up to 12,000 t
 1378pzn	J-lay tower
@@ -2931,13 +3066,15 @@ ekfzpq	Double hull (ballast tanks)
 # ship lng
 165l0d0	LNG carrier
 211nkn	LNG carrier (gas tanker)
-11kotlf	A gas tanker that carries liquefied natural gas, cooled to about −161 °C so it stays liquid. The cargo sits in heavily insulated spherical tanks. Gas that boils off is often burned in the boilers of the ship’s steam turbine.
+i170cm	A gas tanker that carries liquefied natural gas, cooled to about −161 °C so it stays liquid. The ship drawn here has insulated spherical tanks and a steam turbine that burns the gas boiling off. Most newer ships have membrane tanks, which line the inside of the hull, and gas-burning diesel engines.
 17i3pm5	LNG kept at
 e9m8kz	about −161 °C
 r07zui	LPG (propane)
 cztxyr	about −42 °C
+1b5ov1q	Tanks
+1b6rl3g	spherical, or membrane on most newer ships
 115m6zc	Propulsion
-mpdaub	often a steam turbine
+1wjgc90	steam turbine, or dual-fuel diesel engines on newer ships
 xtw0xp	Spherical cargo tanks
 10j1dia	Spheres of aluminium or nickel steel, wrapped in thick insulation, that hold the liquid gas. The insulation keeps heat out: warm steel would boil off the cargo, and the cold would make ordinary steel brittle.
 u47a4z	Tank covers
@@ -2948,9 +3085,9 @@ b3v7kd	Tank domes
 dfrguj	Vent mast
 1m2cbzg	A tall pipe for releasing gas from the tanks safely, high above the deck, if the pressure gets too high.
 1usys30	Crew cabins, galley and mess, with the wheelhouse on top, far aft away from the cargo.
-1mtlm7q	Carries the exhaust gases away from the deck. On many gas tankers the boilers burn the boil-off gas from the cargo.
+6xox2w	Carries the exhaust gases away from the deck. On steam-driven gas tankers the boilers burn the boil-off gas from the cargo.
 1ss6u68	Engine room (steam turbine)
-8jad7y	The machinery space. Gas tankers are often driven by steam turbines, with boilers that can burn the gas that boils off the cargo.
+18b6ya3	The machinery space. On this ship boilers burn the gas that boils off the cargo and make steam for a turbine. Newer gas tankers burn it in dual-fuel diesel engines instead.
 dpkw8z	Ballast tanks between the cargo tanks and the outer hull. They protect the tanks if the hull is damaged and give the ship weight when it sails empty.
 # ship reefer
 16duhfs	Reefer
@@ -3031,7 +3168,7 @@ f3guuj	Fodder silos
 grf5bp	Tall silos that hold the fodder. Feed is moved from them to the decks: automatically for sheep, by conveyor and wheelbarrow for cows.
 10rafbk	Big fans that change the air in the stables at least 45 times an hour, to keep the animals healthy.
 j8mdnc	Manure conveyor
-4eyemr	A network of conveyor belts and lifts that carries the manure away and dumps it overboard.
+1sqer90	A network of conveyor belts and lifts that carries the manure away. It goes into tanks or, far enough from land, into the sea: MARPOL treats it as sewage.
 1b395q1	Crew cabins, galley and mess, with the wheelhouse on top at the bow.
 hl5br	Carries the exhaust gases of the engines up and away from the deck.
 11uo99m	Lifeboats
@@ -3041,9 +3178,9 @@ hfk5zw	Cruise ship
 662871	Cruise ships
 nnak4z	A floating holiday resort that makes luxurious trips to distant countries and ports. On board are swimming pools, cinemas, bars, casinos and theatres. Good air conditioning is standard, and stability fins keep the rolling very small.
 upctdz	People on board
-1tygv6p	up to 4,000
+1ha8xk5	up to about 10,000 on the largest
 634tco	Crew
-las1ny	half to two-thirds of that
+bcf74e	about one for every two or three passengers
 fu5v9u	Rolling
 17ml3ew	limited to 2°, at most 4°
 1rr0akt	Passenger cabins with balconies
@@ -3065,10 +3202,10 @@ g3j4zt	Wings that stick out from the hull below the water and swivel to work aga
 # ship yacht
 13w7nw7	Sailing yacht
 1q14h4p	Yachts
-10wzewy	A seaworthy sailing yacht with an auxiliary motor, about 15 metres long. Yachts are built much like commercial ships, but with more attention to finish and appearance. Yachts of 25 metres and over are called mega-yachts.
+1e4tps9	A seaworthy sailing yacht with an auxiliary motor, about 15 metres long. Yachts are built much like commercial ships, but with more attention to finish and appearance. Yachts longer than about 24 metres are usually called superyachts.
 92zdg4	15 m
-lzt0ve	Mega-yachts
-1go9tkg	25 m and over
+11ylj5g	Superyachts
+yal07b	longer than about 24 m
 kuq1pc	Driven by
 cwtdw5	sails, plus an auxiliary motor
 w42ycr	The tall spar that carries the sails, held up by the stays and shrouds.
@@ -3146,13 +3283,13 @@ mysfkj	Diesel generators that make electricity for the electric propulsion motor
 14flrus	Dredger
 17by0mn	Trailing suction hopper dredger
 17vbt79	Dredgers
-4hli59	A ship that sucks sand, gravel or mud from the sea floor into its own hold, called the hopper. It keeps channels and fairways deep and builds artificial islands. By 2003 these ships could dredge down to 155 metres.
+uv24qn	A ship that sucks sand, gravel or mud from the sea floor into its own hold, called the hopper. It keeps channels and fairways deep and builds artificial islands. The deepest-reaching ones can dredge down to about 155 metres.
 3g2f2s	167 m
 1jwywia	31 m
 1v03764	Carrying capacity
 zmsuzi	30,000 t
 1a1i7sj	Largest hopper
-klnb0b	13,000 m³
+v4qofx	46,000 m³
 bo2rcv	Hopper
 y8kgcw	The hold where the dredged material settles. The water runs off and the sand stays behind.
 exuxig	Suction pipe
@@ -3202,8 +3339,7 @@ agwrfb	A propeller that can turn all the way round. Together with the bow thrust
 1d0go7h	A versatile warship for air defence, anti-submarine and surface warfare. It carries many sensors and weapon systems, controlled from the command room. Gas turbines in two engine rooms make it fast, and it is very manoeuvrable.
 se5qup	about 130 m
 os1n84	about 150
-1yoelwz	From 30 knots
-1qszg5y	stops within 1.5 ship lengths
+59wqy5	gas turbines, often with diesels or electric motors
 1v1jas2	Main gun
 14s8end	The gun on the foredeck, used against ships, aircraft and targets on shore.
 opmvwu	Vertical missile launchers
@@ -3291,9 +3427,9 @@ ou8dqi	Cabins, mess and galley for the crew, who work in shifts around the clock
 # ship carrier
 1tixx6j	Aircraft carrier
 26waei	Aircraft carrier (CTOL)
-kqdidz	A medium-size to large warship from which aircraft and helicopters take off and land. Conventional (CTOL) carriers launch their jets with steam catapults and stop landing aircraft with arresting wires on an angled deck. Smaller STOVL carriers use a ski-jump instead.
+1pbln3o	A medium-size to large warship from which aircraft and helicopters take off and land. Conventional (CTOL) carriers launch their jets with steam catapults, or electromagnetic ones on the newest ships, and stop landing aircraft with arresting wires on an angled deck. Smaller STOVL carriers use a ski-jump instead.
 1ok720u	CTOL carriers
-16ms8md	steam catapults, angled deck, arresting wires
+x1p5b5	catapults, angled deck, arresting wires
 24m8ay	STOVL carriers
 18f5eh4	smaller, with a ski-jump
 13cc4po	Flight deck
@@ -3321,10 +3457,10 @@ i4jzpi	Large propellers driven by the steam turbines.
 qq0xpl	Car carrier
 73xtgi	Pure car and truck carrier (PCTC)
 x4wxta	Car carriers
-pflcso	A floating multi-storey car park. Up to 13 decks hold several thousand cars, driven on and off over a big stern ramp and a side ramp. The slab-sided hull is tall and light, so wind is a big issue when manoeuvring.
-rskxsb	up to about 8,000 cars
+1x9ipih	A floating multi-storey car park. Up to 14 decks hold thousands of cars, driven on and off over a big stern ramp and a side ramp. The slab-sided hull is tall and light, so wind is a big issue when manoeuvring.
+8cfvh2	up to about 10,800 cars on the largest
 199dyzl	Decks
-1o8eqzp	up to 13, some of them hoistable
+m4gwqg	up to 14, some of them hoistable
 1iwbpvz	stern quarter ramp and side ramp
 wupwyz	Stern quarter ramp
 1p0lswl	A long, heavy ramp at the starboard quarter, angled so ships can berth at an ordinary quay. Here it is folded up against the stern for the voyage.
@@ -3349,7 +3485,6 @@ rncf9a	An enclosed lifeboat on a ramp at the stern. The crew strap in and the bo
 bm5w7d	propane, butane, ammonia
 1hj1zc8	Kept liquid by
 1kwzbcw	pressure (small ships) or cooling to −45 °C
-1b5ov1q	Tanks
 vpf02e	independent, not part of the hull
 1ezmgv2	Pressure tank
 heyuhx	A round steel tank that keeps the gas liquid under pressure. It is not part of the hull: it rests on saddles and can move a little as it cools and warms.

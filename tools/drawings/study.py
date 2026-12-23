@@ -126,6 +126,141 @@ REFS = {
     ],
 }
 
+# sources shared by several pages, by short name
+SRC = {
+    'LL': ('International Convention on Load Lines 1966, and its 1988 Protocol', 'Freeboard, the load line mark and the seasonal zones.'),
+    'CSS': ('IMO Code of Safe Practice for Cargo Stowage and Securing (CSS Code)', 'Stowing and securing cargo so it cannot shift at sea.'),
+    'IMDG': ('IMDG Code', 'International Maritime Dangerous Goods Code: packing, marking and stowing dangerous goods.'),
+    'VGM': ('SOLAS, Chapter VI, Regulation 2', 'The weight of every packed container must be checked before it is loaded.'),
+    'OPEN': ('IMO MSC/Circ.608/Rev.1', 'Interim guidelines for open-top container ships.'),
+    'RVEH': ('SOLAS, Chapter II-2, Regulation 20', 'Fire protection of vehicle and ro-ro spaces.'),
+    'DAM': ('SOLAS, Chapter II-1, Part B-1', 'Subdivision and damage stability: staying afloat with flooded compartments.'),
+    'STHLM': ('Stockholm Agreement 1996', 'Extra stability for ro-ro passenger ships in northern Europe, with water on the car deck.'),
+    'SRTP': ('SOLAS, Chapter II-2, Regulation 21', 'Safe return to port: after a limited fire, a large passenger ship must still be able to sail.'),
+    'LSAP': ('SOLAS, Chapter III', 'Life-saving appliances and arrangements.'),
+    'IBC': ('IBC Code', 'International Bulk Chemical Code: how chemical tankers are built and equipped.'),
+    'MAR2': ('MARPOL, Annex II', 'Pollution by noxious liquid substances carried in bulk.'),
+    'MAR1': ('MARPOL, Annex I, Regulation 19', 'Double hulls for oil tankers.'),
+    'ISG': ('ISGOTT, International Safety Guide for Oil Tankers and Terminals', 'Safe cargo handling, inert gas and tank cleaning.'),
+    'IGC': ('IGC Code', 'International Gas Carrier Code: tanks, materials and safety on ships that carry liquefied gas.'),
+    'LGH': ('McGuire and White, Liquefied Gas Handling Principles on Ships and in Terminals (SIGTTO)', 'Textbook: gas tanks, boil-off gas and reliquefaction.'),
+    'OSV': ('IMO Resolution MSC.235(82)', 'Guidelines for the design and construction of offshore supply vessels.'),
+    'ISB': ('IMO Resolution MSC.415(97), amending the IS Code, Part B', 'Stability during anchor handling, towing, escort and lifting work.'),
+    'TOW': ('IMO MSC/Circ.884', 'Guidelines for safe ocean towing.'),
+    'CTA': ('Cape Town Agreement of 2012', 'Safety of fishing vessels of 24 metres and over.'),
+    'FAO': ('FAO Code of Conduct for Responsible Fisheries (1995)', 'Fishing without emptying the sea: gear, by-catch and fish stocks.'),
+    'MODU': ('IMO MODU Code 2009', 'Construction and equipment of mobile offshore drilling units.'),
+    'JU': ('ISO 19905-1', 'Checking that a jack-up can stand safely at a given site: seabed, waves and wind.'),
+    'DP': ('IMO MSC.1/Circ.1580', 'Guidelines for vessels and units with dynamic positioning, and the DP classes 1, 2 and 3.'),
+    'WARR': ('DNV-ST-N001', 'Standard for marine operations: heavy lifts, transports and installation at sea.'),
+    'FPSO': ('IMO Resolution MEPC.311(73)', 'How the oil pollution rules of MARPOL Annex I apply to FPSOs and storage units.'),
+    'PIPE': ('DNV-ST-F101', 'Standard for submarine pipelines: design, laying and testing.'),
+    'SOL12': ('SOLAS, Chapter XII', 'Additional safety measures for bulk carriers.'),
+    'IMSBC': ('IMSBC Code', 'International Maritime Solid Bulk Cargoes Code: how each bulk cargo may be loaded and carried.'),
+    'CSRr': (CSR, 'Structural rules for the holds, tanks, bulkheads and hatches of bulk carriers and oil tankers.'),
+    'TAY': ('D. A. Taylor, Introduction to Marine Engineering (Butterworth-Heinemann)', 'Textbook: main engines, refrigeration and other ship systems.'),
+    'EYR': (EYRES, 'Textbook: hull structure, framing systems and how ships are built.'),
+    'MO43': ('Marine Order 43, Australian Maritime Safety Authority', 'Rules for ships that carry livestock: pens, air, water and stability.'),
+    'MAR4': ('MARPOL, Annex IV', 'Sewage from ships, including drainage from spaces with live animals.'),
+    'YD': ('L. Larsson, R. E. Eliasson and M. Orych, Principles of Yacht Design (Adlard Coles)', 'Textbook: hull, keel, rig and stability of yachts.'),
+    'I12217': ('ISO 12217', 'Stability and buoyancy of small craft with a hull up to 24 metres long.'),
+    'HENS': ('H. Hensen, Tug Use in Port (The Nautical Institute)', 'Textbook: types of tugs and how they assist ships.'),
+    'POLAR': ('IMO Polar Code', 'Safety and pollution rules for ships in polar waters.'),
+    'URI': ('IACS Unified Requirements I1 to I3', 'Polar classes: how strong the hull and machinery must be for ice.'),
+    'DR68': ('DR-68, Guidelines for the assignment of reduced freeboards for dredgers', 'When a dredger may load deeper than other ships.'),
+    'LONDON': ('London Convention 1972 and its 1996 Protocol', 'Dumping at sea, including dredged sand and silt.'),
+    'BRAY': ('R. N. Bray, A. D. Bates and J. M. Land, Dredging: A Handbook for Engineers', 'Textbook: types of dredgers, soils and how much they can move.'),
+    'ICPC': ('Recommendations of the International Cable Protection Committee (ICPC)', 'Planning, laying and repairing cables on the sea floor.'),
+    'NSC': ('Naval Ship Code (NATO ANEP-77)', 'A safety standard for navy surface ships, based on the IMO rules.'),
+    'RT': ('K. J. Rawson and E. C. Tupper, Basic Ship Theory (Butterworth-Heinemann)', 'Textbook: stability, strength and design of ships, warships included.'),
+    'SUBM': ('R. Burcher and L. Rydill, Concepts in Submarine Design (Cambridge University Press)', 'Textbook: hull, buoyancy, propulsion and layout of submarines.'),
+    'R27': ('COLREGs 1972, Rule 27', 'Lights and shapes for vessels that cannot easily get out of the way, such as those towing gear, diving or clearing mines.'),
+    'WIND': ('IMO Intact Stability Code 2008 (IS Code), Part A, 2.3', 'The weather criterion: wind from the side and rolling in waves.'),
+    'HSC': ('HSC Code 2000', 'International Code of Safety for High-Speed Craft.'),
+    'SPS': ('IMO Special Purpose Ships Code 2008 (SPS Code)', 'Safety on ships that carry scientists, trainees or other special staff.'),
+    'WB': ('Workboat Code Edition 3, UK Maritime and Coastguard Agency', 'Construction and equipment of small workboats and pilot boats.'),
+    'V23': ('SOLAS, Chapter V, Regulation 23', 'Pilot transfer arrangements: pilot ladders and how they are rigged.'),
+    'SAR': ('International Convention on Maritime Search and Rescue 1979 (SAR)', 'How countries organise rescue at sea.'),
+    'IAM': ('IAMSAR Manual', 'International handbook for search and rescue by aircraft and ships.'),
+    'LSA': ('LSA Code', 'International Life-Saving Appliance Code: lifeboats, liferafts and launching.'),
+    'NFPA': ('NFPA 1925', 'Standard on marine fire-fighting vessels.'),
+    'TRIN': ('ES-TRIN', 'European standard with technical requirements for inland navigation vessels.'),
+    'DIVE': ('IMO Resolution MSC.548(107)', 'International Code of Safety for Diving Operations 2023.'),
+    'JNCC': ('JNCC guidelines for geophysical surveys (2017)', 'Reducing the risk of harm to whales and dolphins from loud sound.'),
+    'LRD': ('Lloyd’s Register, Rules for the Construction and Classification of Floating Docks', 'Strength, stability and equipment of floating docks.'),
+    'MEG': ('OCIMF, Mooring Equipment Guidelines (MEG4)', 'Design and safe use of mooring lines, winches and fittings.'),
+    'ROWE': ("R. W. Rowe, The Shiphandler's Guide (The Nautical Institute)", 'Textbook: pivot point, turning, berthing and anchoring.'),
+    'MOLL': ('A. F. Molland, S. R. Turnock and D. A. Hudson, Ship Resistance and Propulsion (Cambridge University Press)', 'Textbook: friction, waves, propellers and power.'),
+    'STEER': ('SOLAS, Chapter II-1, Regulation 29', 'Steering gear: how fast and how far it must turn the rudder.'),
+    'MANO': ('IMO Resolution MSC.137(76)', 'Standards for ship manoeuvrability: turning circle, stopping and keeping course.'),
+    'URA': ('IACS Unified Requirement A1', 'Anchoring equipment: how heavy the anchors and how long the chains must be.'),
+    'PIANC': ('PIANC Report 106, Innovations in Navigation Lock Design (2009)', 'How modern locks are planned, filled and emptied.'),
+    'URW': ('IACS Unified Requirement W11', 'Normal and higher strength hull structural steels.'),
+}
+PAGE_SRC = """
+capricorn CSS IMDG LL
+container CSS VGM OPEN
+ferry DAM STHLM RVEH
+tanker IBC MAR2
+ahts ISB OSV TOW
+fishing CTA FAO
+jackup MODU JU
+drillship MODU DP
+semisub MODU DP
+cranevessel ISB WARR DP
+fpso FPSO
+pipelay PIPE DP
+bulk SOL12 IMSBC CSRr
+vlcc MAR1 ISG CSRr
+lng IGC LGH
+reefer LL TAY
+heavylift WARR CSS
+cattle MO43 MAR4
+cruise DAM SRTP LSAP
+yacht YD I12217
+tug ISB TOW HENS
+icebreaker POLAR URI
+dredger DR68 LONDON BRAY
+cableship ICPC DP R27
+frigate NSC RT
+submarine SUBM
+cutterdredger BRAY LONDON
+carrier NSC RT
+pctc RVEH CSS WIND
+lpg IGC LGH
+fastcat HSC
+research SPS R27
+wtiv JU WARR ISB
+pilotboat WB V23
+sarboat SAR IAM
+motoryacht I12217 YD
+fireboat NFPA
+pushboat TRIN
+psv OSV DP
+minehunter NSC R27
+coaster LL IMSBC CSS
+tallship SPS RT
+dsv DIVE DP R27
+seismic JNCC SPS R27
+ctv WB
+errv IAM LSA
+hopper LONDON DR68
+floatingdock LRD EYR
+docking HENS MEG ROWE
+propulsion MOLL STEER
+turning MANO ROWE
+anchoring URA ROWE
+locks PIANC
+materials URW EYR
+anchorhandling ISB OSV
+trawl CTA FAO
+"""
+for _line in PAGE_SRC.split('\n'):
+    if _line:
+        _id, *_src = _line.split()
+        assert _id not in REFS, _id
+        REFS[_id] = [SRC[k] for k in _src]
+
 def js(s):
     return "t('" + s.replace('\\', '\\\\').replace("'", "\\'") + "')"
 

@@ -608,8 +608,6 @@ tmh5vl	Ein zusätzlicher Auftriebskasten am Ponton für mehr Auftrieb und mehr D
 8t81og	Kranschiff
 199f082	Halbtauchendes Kranschiff
 7j0r2h	Ein halbtauchendes Mehrzweck-Kranschiff: Seine zwei Schwerlastkräne installieren ganze Plattform-Jackets und -Module (und bauen alte Plattformen ab), sein J-Lay-Turm verlegt Pipelines.
-12f44wc	Max. Hublast je Kran
-682fd8	7.000 t (2003)
 1s6didm	Module
 13ihnus	bis 12.000 t
 1378pzn	J-Lay-Turm
@@ -725,13 +723,11 @@ ekfzpq	Doppelhülle (Ballasttanks)
 # ship lng
 165l0d0	LNG-Tanker
 211nkn	LNG-Tanker (Gastanker)
-11kotlf	Ein Gastanker, der verflüssigtes Erdgas transportiert, auf etwa −161 °C gekühlt, damit es flüssig bleibt. Die Ladung liegt in stark isolierten Kugeltanks. Verdampfendes Gas wird oft in den Kesseln der Dampfturbine des Schiffes verbrannt.
 17i3pm5	LNG gehalten bei
 e9m8kz	etwa −161 °C
 r07zui	LPG (Propan)
 cztxyr	etwa −42 °C
 115m6zc	Antrieb
-mpdaub	oft eine Dampfturbine
 xtw0xp	Kugelförmige Ladetanks
 10j1dia	Kugeln aus Aluminium oder Nickelstahl, in dicke Isolierung gehüllt, die das Flüssiggas aufnehmen. Die Isolierung hält die Wärme draußen: Warmer Stahl würde die Ladung verdampfen lassen, und die Kälte würde normalen Stahl spröde machen.
 u47a4z	Tankabdeckungen
@@ -742,9 +738,7 @@ b3v7kd	Tankdome
 dfrguj	Entlüftungsmast
 1m2cbzg	Ein hohes Rohr, um bei zu hohem Druck Gas aus den Tanks sicher hoch über dem Deck abzulassen.
 1usys30	Mannschaftskabinen, Kombüse und Messe, obenauf das Ruderhaus, weit achtern fern der Ladung.
-1mtlm7q	Führt die Abgase vom Deck weg. Auf vielen Gastankern verbrennen die Kessel das Boil-off-Gas aus der Ladung.
 1ss6u68	Maschinenraum (Dampfturbine)
-8jad7y	Der Maschinenraum. Gastanker werden oft von Dampfturbinen angetrieben, deren Kessel das von der Ladung verdampfende Gas verbrennen können.
 dpkw8z	Ballasttanks zwischen den Ladetanks und der Außenhaut. Sie schützen die Tanks bei einem Hüllenschaden und geben dem Schiff Gewicht, wenn es leer fährt.
 # ship reefer
 16duhfs	Kühlschiff
@@ -827,7 +821,6 @@ f3guuj	Futtersilos
 grf5bp	Hohe Silos mit dem Futter. Von dort gelangt es auf die Decks: automatisch für Schafe, per Förderband und Schubkarre für Rinder.
 10rafbk	Große Lüfter, die die Luft in den Ställen mindestens 45-mal pro Stunde wechseln, um die Tiere gesund zu halten.
 j8mdnc	Mistförderband
-4eyemr	Ein Netz aus Förderbändern und Aufzügen, das den Mist abtransportiert und außenbords kippt.
 1b395q1	Mannschaftskabinen, Kombüse und Messe, obenauf das Ruderhaus am Bug.
 hl5br	Führt die Abgase der Motoren nach oben und weg vom Deck.
 11uo99m	Rettungsboote
@@ -837,9 +830,7 @@ hfk5zw	Kreuzfahrtschiff
 662871	Kreuzfahrtschiffe
 nnak4z	Ein schwimmendes Urlaubsresort, das luxuriöse Reisen in ferne Länder und Häfen unternimmt. An Bord gibt es Schwimmbäder, Kinos, Bars, Casinos und Theater. Gute Klimatisierung ist Standard, und Stabilisatorflossen halten das Rollen sehr gering.
 upctdz	Personen an Bord
-1tygv6p	bis 4.000
 634tco	Besatzung
-las1ny	die Hälfte bis zwei Drittel davon
 fu5v9u	Rollen
 17ml3ew	begrenzt auf 2°, höchstens 4°
 1rr0akt	Passagierkabinen mit Balkon
@@ -861,10 +852,7 @@ g3j4zt	Flügel, die unter Wasser aus dem Rumpf ragen und sich drehen, um gegen d
 # ship yacht
 13w7nw7	Segelyacht
 1q14h4p	Yachten
-10wzewy	Eine seetüchtige Segelyacht mit Hilfsmotor, etwa 15 Meter lang. Yachten werden ähnlich wie Handelsschiffe gebaut, aber mit mehr Sorgfalt bei Verarbeitung und Aussehen. Yachten ab 25 Metern heißen Megayachten.
 92zdg4	15 m
-lzt0ve	Megayachten
-1go9tkg	ab 25 m
 kuq1pc	Angetrieben durch
 cwtdw5	Segel, dazu ein Hilfsmotor
 w42ycr	Die hohe Spiere, die die Segel trägt, gehalten von Stagen und Wanten.
@@ -945,13 +933,11 @@ mysfkj	Dieselgeneratoren, die Strom für die elektrischen Fahrmotoren erzeugen.
 14flrus	Bagger
 17by0mn	Laderaumsaugbagger
 17vbt79	Bagger
-4hli59	Ein Schiff, das Sand, Kies oder Schlick vom Meeresboden in seinen eigenen Laderaum saugt, den Hopper. Es hält Fahrrinnen tief und baut künstliche Inseln. 2003 konnten diese Schiffe bis 155 Meter tief baggern.
 3g2f2s	167 m
 1jwywia	31 m
 1v03764	Tragfähigkeit
 zmsuzi	30.000 t
 1a1i7sj	Größter Hopper
-klnb0b	13.000 m³
 bo2rcv	Hopper (Laderaum)
 y8kgcw	Der Laderaum, in dem sich das gebaggerte Material absetzt. Das Wasser läuft ab, der Sand bleibt zurück.
 exuxig	Saugrohr
@@ -1001,8 +987,6 @@ agwrfb	Ein Propeller, der sich ganz herum drehen lässt. Zusammen mit den Bugstr
 1d0go7h	Ein vielseitiges Kriegsschiff für Luftverteidigung, U-Boot-Abwehr und Seekriegführung. Es trägt viele Sensoren und Waffensysteme, die von der Operationszentrale aus gesteuert werden. Gasturbinen in zwei Maschinenräumen machen es schnell, und es ist sehr wendig.
 se5qup	etwa 130 m
 os1n84	etwa 150
-1yoelwz	Aus 30 Knoten
-1qszg5y	stoppt innerhalb von 1,5 Schiffslängen
 1v1jas2	Hauptgeschütz
 14s8end	Das Geschütz auf dem Vordeck, eingesetzt gegen Schiffe, Flugzeuge und Ziele an Land.
 opmvwu	Senkrechtstartanlagen
@@ -1090,9 +1074,7 @@ ou8dqi	Kabinen, Messe und Kombüse für die Besatzung, die rund um die Uhr in Sc
 # ship carrier
 1tixx6j	Flugzeugträger
 26waei	Flugzeugträger (CTOL)
-kqdidz	Ein mittelgroßes bis großes Kriegsschiff, von dem Flugzeuge und Hubschrauber starten und landen. Konventionelle (CTOL-)Träger starten ihre Jets mit Dampfkatapulten und stoppen landende Maschinen mit Fangseilen auf einem Winkeldeck. Kleinere STOVL-Träger nutzen stattdessen eine Sprungschanze.
 1ok720u	CTOL-Träger
-16ms8md	Dampfkatapulte, Winkeldeck, Fangseile
 24m8ay	STOVL-Träger
 18f5eh4	kleiner, mit Sprungschanze
 13cc4po	Flugdeck
@@ -1120,10 +1102,7 @@ i4jzpi	Große Propeller, angetrieben von den Dampfturbinen.
 qq0xpl	Autotransporter
 73xtgi	Auto- und Lkw-Transporter (PCTC)
 x4wxta	Autotransporter
-pflcso	Ein schwimmendes Parkhaus. Bis zu 13 Decks fassen mehrere tausend Autos, die über eine große Heckrampe und eine Seitenrampe an und von Bord fahren. Der kastenförmige Rumpf ist hoch und leicht, daher ist Wind beim Manövrieren ein großes Problem.
-rskxsb	bis etwa 8.000 Autos
 199dyzl	Decks
-1o8eqzp	bis 13, einige davon hebbar
 1iwbpvz	Heckschrägrampe und Seitenrampe
 wupwyz	Heckschrägrampe
 1p0lswl	Eine lange, schwere Rampe an der Steuerbord-Heckecke, schräg angeordnet, damit das Schiff an einer normalen Kaje anlegen kann. Hier ist sie für die Reise ans Heck hochgeklappt.
@@ -1463,11 +1442,9 @@ y5qki1	Längsseits
 1qxic7v	Das Schiff legt sich sanft an die Fender. Die ersten Leinen gehen an Land, und der Schlepper wirft los, sobald das Schiff gehalten ist.
 6hz4ge	Lichter und Ausweichregeln
 ujb4cw	Navigationslichter
-rp691w	Nachts führt ein Maschinenfahrzeug ein weißes Topplicht nach vorn über 225°, ein rotes Seitenlicht an Backbord und ein grünes an Steuerbord, jedes über 112,5°, und ein weißes Hecklicht über die 135° nach achtern. An den Lichtern, die du siehst, erkennst du, wohin ein anderes Schiff fährt.
 wmw7h6	Entgegengesetzte Kurse
 yp8z0z	Begegnen sich zwei Maschinenfahrzeuge auf entgegengesetzten Kursen, ändern beide ihren Kurs nach Steuerbord, sodass sie Backbord an Backbord passieren.
 1vzh5i5	Kreuzende Kurse
-1pqguii	Kreuzen sich die Kurse zweier Schiffe, weicht das Schiff aus, das das andere an seiner eigenen Steuerbordseite hat: Es sieht das rote Licht des anderen. Es dreht nach Steuerbord und geht hinter dem anderen durch. Das andere Schiff hält Kurs und Geschwindigkeit.
 1qax8en	Überholen
 1qlp1a6	Ein überholendes Schiff muss dem anderen ausweichen, bis es klar vorbei ist. Du überholst, wenn du von achtern kommst und vom anderen Schiff nur das weiße Hecklicht siehst.
 1bgcnf4	Antrieb und Steuern
@@ -1625,7 +1602,6 @@ qi909z	An Land pumpen
 1rvo076	Inertgas
 1jyyiud	Der Raum, den das Öl im Tank frei macht, darf sich nicht mit Luft füllen, denn Öldampf kann mit Luft vermischt explodieren. Deshalb wird Inertgas eingeblasen, gereinigtes Abgas mit sehr wenig Sauerstoff, das diesen Raum füllt.
 wiz0zf	Leer und leicht
-1mf4olp	Das letzte Öl wird vom Boden jedes Tanks abgesaugt, und der Ladearm wird abgekoppelt. Leer schwimmt der Tanker viel höher. Für die Reise zur nächsten Ladung nimmt er Ballastwasser auf.
 nidsw2	Ro-Ro-Beladung
 16zfgp5	Heckrampe runter
 f62bzq	Ein Ro-Ro-Schiff (roll-on, roll-off) befördert Ladung auf Rädern: Autos, Lkw und Trailer. Am Kai wird seine große Heckrampe wie eine Zugbrücke auf den Kai abgesenkt.
@@ -1683,7 +1659,6 @@ znv1if	Das Schiff wird in der Drehung langsamer
 1ib5kyl	Die Plimsoll-Marke
 16jxj5h	Die Freibordmarken sind mittschiffs auf beide Seiten gemalt und zeigen, wie tief das Schiff beladen werden darf. Der Ring mit dem Strich hindurch ist die Plimsoll-Marke. Die Höhe der Bordwand von der Decklinie bis dorthin ist das Freibord: Rumpf, der als Reserve über Wasser bleibt.
 1wcwdru	Sommer und Winter
-csgqvt	Ein Schiff darf beladen werden, bis das Wasser die richtige Marke erreicht, und nicht tiefer. S ist die Sommermarke. Im Winter, wenn Stürme wahrscheinlicher sind, muss es mehr Freibord behalten: W, oder WNA im Nordatlantik. In den Tropen darf es etwas tiefer laden: T.
 1aujpy0	Süßwasser
 1s8dswk	Süßwasser hat eine geringere Dichte als Seewasser, deshalb liegt ein Schiff im Fluss tiefer. Im Süßwasser darf es bis zur F-Marke laden (TF in den Tropen), weil es wieder auf seine Seewassermarke aufsteigt, sobald es das Meer erreicht.
 y915t9	Den Tiefgang ablesen
@@ -2678,7 +2653,6 @@ g00chp	Zwei Maschinenfahrzeuge kommen sich genau entgegen. Was tun beide?
 hquqzx	Nach Backbord drehen und Steuerbord an Steuerbord passieren
 1szpb5a	Beide stoppen
 bnrf9o	Beide ändern den Kurs nach Steuerbord und passieren sich Backbord an Backbord.
-1xe7zxn	Zwei Schiffe kreuzen sich. Welches muss ausweichen?
 3j4h9c	Das größere
 1r4nqx9	Das schnellere
 1r698lt	Das Schiff, das das andere an seiner eigenen Steuerbordseite hat
@@ -4040,3 +4014,164 @@ ogjcny	Ja, löschen
 1b1e2ut	Behalten
 klbw1y	Ein Formelblatt mit allen Formeln hinter den Lektionen und Laboren, ein Prüfungsmodus mit einem bewerteten Test aus allen Rechenbeispielen und dein eigener Fortschritt.
 e66jdd	Sie ist für Schüler und Studierende, Kadetten, Einsteiger in die maritime Branche und alle gedacht, die sich für Schiffe interessieren. Sie läuft vollständig in deinem Browser, ohne Konto und ohne Tracking. Sie merkt sich deine Sprachwahl und deinen Fortschritt in den Lektionen, nur auf deinem eigenen Gerät; deinen Fortschritt kannst du im Tab „Lernen“ löschen.
+8ag5tv	Nachts führt ein Maschinenfahrzeug ein weißes Topplicht nach vorn über 225° (Schiffe ab 50 m Länge führen weiter achtern ein zweites, höheres), ein rotes Seitenlicht an Backbord und ein grünes an Steuerbord, jedes über 112,5°, und ein weißes Hecklicht über die 135° nach achtern. An den Lichtern, die du siehst, erkennst du, wohin ein anderes Schiff fährt.
+1srxj2a	Kreuzen sich die Kurse zweier Maschinenfahrzeuge, weicht das Schiff aus, das das andere an seiner eigenen Steuerbordseite hat: Es sieht das rote Licht des anderen. Es dreht nach Steuerbord und geht hinter dem anderen durch. Das andere Schiff hält Kurs und Geschwindigkeit.
+onwig7	Das letzte Öl wird vom Boden jedes Tanks abgesaugt, und der Ladearm wird abgekoppelt. Ein leerer Tanker schwimmt viel höher, deshalb hat er schon während des Löschens Ballastwasser aufgenommen. Er braucht es für die Reise zur nächsten Ladung.
+lchp0v	Ein Schiff darf beladen werden, bis das Wasser die richtige Marke erreicht, und nicht tiefer. S ist die Sommermarke. Im Winter, wenn Stürme wahrscheinlicher sind, muss es mehr Freibord behalten: W. Schiffe bis 100 m Länge haben eine weitere Marke, WNA, für den Winter im Nordatlantik. In den Tropen darf es etwas tiefer laden: T.
+10o8rpp	Ladung so stauen und sichern, dass sie auf See nicht verrutscht.
+xhpr3b	IMDG-Code
+bu5gho	Internationaler Code für Gefahrgut im Seeverkehr: Verpackung, Kennzeichnung und Stauung.
+13259up	SOLAS, Kapitel VI, Regel 2
+y2lkfz	Das Gewicht jedes gepackten Containers muss vor dem Laden geprüft werden.
+1dm2o72	IMO MSC/Circ.608/Rev.1
+j3fntx	Vorläufige Richtlinien für offene Containerschiffe.
+fehrun	SOLAS, Kapitel II-1, Teil B-1
+xz69ut	Unterteilung und Leckstabilität: mit gefluteten Abteilungen schwimmfähig bleiben.
+93obeo	Stockholmer Übereinkommen 1996
+3q8fg2	Zusätzliche Stabilität für Ro-Ro-Fahrgastschiffe in Nordeuropa, mit Wasser auf dem Autodeck.
+17heqwb	SOLAS, Kapitel II-2, Regel 20
+11yqfvm	Brandschutz in Fahrzeug- und Ro-Ro-Räumen.
+6sb9xs	IBC-Code
+hfb94a	Internationaler Code für Chemikalien als Massengut: Bau und Ausrüstung von Chemikalientankern.
+19bgxmm	MARPOL, Anlage II
+1amw7x7	Verschmutzung durch schädliche flüssige Stoffe, die als Massengut befördert werden.
+1tk9sss	IMO-Entschließung MSC.415(97), Änderung des IS-Codes, Teil B
+173y2ki	Stabilität beim Ankerziehen, Schleppen, Eskortieren und Heben.
+6cdus6	IMO-Entschließung MSC.235(82)
+19w6sfd	Richtlinien für Entwurf und Bau von Offshore-Versorgern.
+4ft2pb	IMO MSC/Circ.884
+i3t0ds	Richtlinien für sicheres Schleppen auf See.
+1mtm9h8	Kapstadt-Übereinkommen von 2012
+1anq2ap	Sicherheit von Fischereifahrzeugen ab 24 Metern Länge.
+oiubsv	FAO-Verhaltenskodex für verantwortungsvolle Fischerei (1995)
+gp0dmw	Fischen, ohne das Meer zu leeren: Fanggeräte, Beifang und Fischbestände.
+10c9ch5	IMO MODU-Code 2009
+lvb3dw	Bau und Ausrüstung beweglicher Offshore-Bohreinheiten.
+14kr7ge	ISO 19905-1
+kw77bz	Prüfen, ob eine Hubinsel an einem bestimmten Ort sicher stehen kann: Meeresboden, Wellen und Wind.
+uc6k1q	IMO MSC.1/Circ.1580
+ndm9kh	Richtlinien für Schiffe und Einheiten mit dynamischer Positionierung, mit den DP-Klassen 1, 2 und 3.
+11yutep	DNV-ST-N001
+157mkbr	Standard für Arbeiten auf See: Schwerlasthübe, Transporte und Installation.
+1n95w6p	IMO-Entschließung MEPC.311(73)
+uba5ix	Wie die Regeln gegen Ölverschmutzung aus MARPOL Anlage I für FPSOs und Lagereinheiten gelten.
+1hov76m	DNV-ST-F101
+2bcs23	Standard für Unterwasser-Pipelines: Entwurf, Verlegung und Prüfung.
+1t8iuyx	Strukturregeln für Laderäume, Tanks, Schotte und Luken von Massengutschiffen und Öltankern.
+k58bwz	MARPOL, Anlage I, Regel 19
+sfdcpj	Doppelhüllen für Öltanker.
+yq76zr	IGC-Code
+10npmmi	Internationaler Gastanker-Code: Tanks, Werkstoffe und Sicherheit auf Schiffen, die verflüssigtes Gas befördern.
+1iqpc0g	McGuire und White, Liquefied Gas Handling Principles on Ships and in Terminals (SIGTTO)
+1oumhus	Lehrbuch: Gastanks, Boil-off-Gas und Rückverflüssigung.
+75c1dj	Lehrbuch: Hauptmaschinen, Kühlung und andere Schiffssysteme.
+eb3cl9	Marine Order 43, australische Seesicherheitsbehörde (AMSA)
+1b8lord	Regeln für Schiffe, die Vieh befördern: Buchten, Luft, Wasser und Stabilität.
+1cdck9b	MARPOL, Anlage IV
+1ytvdx2	Schiffsabwasser, auch der Ablauf aus Räumen mit lebenden Tieren.
+177f57c	SOLAS, Kapitel II-2, Regel 21
+1aqmdvj	Sichere Rückkehr in den Hafen: Nach einem begrenzten Brand muss ein großes Fahrgastschiff noch fahren können.
+1pflxm1	L. Larsson, R. E. Eliasson und M. Orych, Principles of Yacht Design (Adlard Coles)
+1nd4ocw	Lehrbuch: Rumpf, Kiel, Rigg und Stabilität von Yachten.
+klz2hx	ISO 12217
+117arll	Stabilität und Auftrieb kleiner Wasserfahrzeuge mit bis zu 24 Metern Rumpflänge.
+1kkj0bn	H. Hensen, Tug Use in Port (The Nautical Institute)
+l4ldql	Lehrbuch: Schleppertypen und wie sie Schiffen helfen.
+1l9wzal	IMO-Polarkodex
+1a4uamw	Sicherheits- und Umweltregeln für Schiffe in Polargewässern.
+1tnlcrq	IACS Unified Requirements I1 bis I3
+sr49xx	Polarklassen: wie stark Rumpf und Maschinen für Eis sein müssen.
+114gtq7	DR-68, Guidelines for the assignment of reduced freeboards for dredgers
+1qu44v9	Wann ein Bagger tiefer laden darf als andere Schiffe.
+u07z19	Londoner Übereinkommen 1972 und sein Protokoll von 1996
+13oudui	Verklappen auf See, auch von gebaggertem Sand und Schlick.
+1z3lbe	R. N. Bray, A. D. Bates und J. M. Land, Dredging: A Handbook for Engineers
+12evs86	Lehrbuch: Baggertypen, Böden und wie viel sie bewegen können.
+b8uqq8	Empfehlungen des International Cable Protection Committee (ICPC)
+vlvj0h	Planung, Verlegung und Reparatur von Kabeln auf dem Meeresboden.
+1x582ny	COLREGs 1972 (KVR), Regel 27
+3qo29h	Lichter und Signalkörper für Fahrzeuge, die schlecht ausweichen können, etwa beim Schleppen von Gerät, Tauchen oder Minenräumen.
+13nw37u	Naval Ship Code (NATO ANEP-77)
+eqiojj	Ein Sicherheitsstandard für Überwasserschiffe der Marine, der auf den IMO-Regeln beruht.
+1yiss13	K. J. Rawson und E. C. Tupper, Basic Ship Theory (Butterworth-Heinemann)
+yqzm0r	Lehrbuch: Stabilität, Festigkeit und Entwurf von Schiffen, auch Kriegsschiffen.
+ypniv1	R. Burcher und L. Rydill, Concepts in Submarine Design (Cambridge University Press)
+2w48zy	Lehrbuch: Rumpf, Auftrieb, Antrieb und Aufteilung von U-Booten.
+luc46k	IMO Intact Stability Code 2008 (IS-Code), Teil A, 2.3
+eqaqf8	Das Wetterkriterium: Wind von der Seite und Rollen im Seegang.
+14zdd80	HSC-Code 2000
+1ol6mw	Internationaler Sicherheitscode für Hochgeschwindigkeitsfahrzeuge.
+8y4pzh	IMO Special Purpose Ships Code 2008 (SPS-Code)
+1emco8z	Sicherheit auf Schiffen mit Forschenden, Auszubildenden oder anderem Spezialpersonal.
+7d547p	Workboat Code Edition 3, britische Maritime and Coastguard Agency (MCA)
+1h2u4l9	Bau und Ausrüstung kleiner Arbeitsboote und Lotsenboote.
+rjglkg	Internationales Übereinkommen über den Such- und Rettungsdienst auf See 1979 (SAR)
+a7g89q	Wie Staaten die Rettung auf See organisieren.
+1b5qxp2	IAMSAR-Handbuch
+1h81577	Internationales Handbuch für Suche und Rettung mit Flugzeugen und Schiffen.
+h6nr59	NFPA 1925
+edbf2b	Standard für Feuerlöschboote.
+tc1e41	ES-TRIN
+1xl4bte	Europäischer Standard mit technischen Vorschriften für Binnenschiffe.
+60ky83	IMO-Entschließung MSC.548(107)
+a8yti6	Internationaler Sicherheitscode für Taucharbeiten 2023.
+wr9zo3	JNCC-Richtlinien für geophysikalische Untersuchungen (2017)
+101klun	Das Risiko verringern, dass lauter Schall Walen und Delfinen schadet.
+6kzhnm	Lloyd’s Register, Rules for the Construction and Classification of Floating Docks
+1999iur	Festigkeit, Stabilität und Ausrüstung von Schwimmdocks.
+qb8m2e	R. W. Rowe, The Shiphandler's Guide (The Nautical Institute)
+1wjas4n	Lehrbuch: Drehpunkt, Drehen, Anlegen und Ankern.
+1bcses7	SOLAS, Kapitel II-1, Regel 29
+yu2015	Ruderanlage: wie schnell und wie weit sie das Ruder legen muss.
+1nsks44	IMO-Entschließung MSC.137(76)
+1jy8ovl	Normen für die Manövrierfähigkeit von Schiffen: Drehkreis, Stoppen und Kurshalten.
+1ml92vm	IACS Unified Requirement A1
+1vx6gsg	Ankerausrüstung: wie schwer die Anker und wie lang die Ketten sein müssen.
+1f5qfvx	PIANC-Bericht 106, Innovations in Navigation Lock Design (2009)
+fq731h	Wie moderne Schleusen geplant, gefüllt und geleert werden.
+1grd5zn	IACS Unified Requirement W11
+za16p7	Normal- und höherfeste Schiffbaustähle.
+b8y40v	Die Kurse zweier Maschinenfahrzeuge kreuzen sich. Welches muss ausweichen?
+4x0nq8	Tonnen pro Zentimeter: wie viele Tonnen du laden musst, damit das Schiff einen Zentimeter tiefer einsinkt. Je größer die Wasserlinienfläche, desto größer die TPC.
+144pkgo	Wie völlig der Rumpf unter Wasser ist, verglichen mit einem Kasten gleicher Länge, Breite und gleichen Tiefgangs. Etwa 0,85 bei einem Tanker, etwa 0,6 bei einem schnellen Schiff. Geschrieben CB.
+wnbc3s	Stabilität
+1edt7sb	Metazentrum
+15reqne	Der Punkt, um den ein Schiff zu pendeln scheint, wenn es sich leicht neigt. Seine Höhe über dem Schwerpunkt heißt GM. Je größer GM ist, desto stärker richtet sich das Schiff wieder auf. Ist GM kleiner als null, kann es nicht aufrecht bleiben.
+1yi2y9l	Schwerpunkt
+17w2zrm	Der Punkt, an dem das ganze Gewicht des Schiffes und von allem an Bord anzugreifen scheint, G genannt. Gewicht weit oben zu laden hebt ihn an und macht das Schiff weniger stabil.
+1bz13jn	Der Druck des Wassers nach oben auf den Rumpf, gleich dem Gewicht des verdrängten Wassers. Er greift am Verdrängungsschwerpunkt B an: der Mitte des Rumpfteils unter Wasser.
+1ls8jvp	Aufrichtender Hebelarm (GZ)
+1rpcr7t	Der seitliche Abstand zwischen dem Gewicht, das nach unten zieht, und dem Auftrieb, der nach oben drückt, wenn ein Schiff krängt. Multipliziere ihn mit der Verdrängung und du weißt, wie stark es sich wieder aufrichtet.
+127yboa	Der Unterschied zwischen dem Tiefgang am Bug und am Heck. Ein Schiff, das achtern tiefer liegt, ist achterlastig. Segler trimmen auch ein Segel: Sie stellen es in den richtigen Winkel.
+1360n8h	Schlagseite
+1acuo42	Eine dauernde Neigung zu einer Seite, weil Gewicht oder Wasser ungleich verteilt ist. Krängung ist eine Neigung durch etwas von außen, etwa Wind oder eine Drehung.
+1mqbzyl	Der Anteil eines Raumes, den Wasser füllen kann, wenn er vollläuft. Ein leerer Laderaum hat eine Flutbarkeit von etwa 95 %. In einen vollen Laderaum passt weniger Wasser, weil die Ladung schon Platz einnimmt.
+17s1yfn	Laschen
+a4otv1	Ladung mit Stangen, Ketten, Drähten oder Gurten festzurren, damit sie nicht verrutscht, wenn das Schiff rollt.
+zprh8i	Festmachen und Ankern
+1csd3c9	Ein kleines Schiff mit sehr starken Maschinen, das große Schiffe schiebt oder zieht. Seine Kraft wird als Pfahlzug angegeben: wie stark es im Stillstand ziehen kann.
+lp9l73	Die Geschwindigkeit im Verhältnis zur Länge des Schiffes. Zwei Schiffe gleicher Form mit gleicher Froude-Zahl erzeugen dasselbe Wellenmuster. Darum kann ein kleines Modell zeigen, wie sich ein großes Schiff verhält.
+v4zvpf	Größte Krane
+1hijn20	je 10.000 t, zwei auf einem Schiff
+i170cm	Ein Gastanker, der verflüssigtes Erdgas transportiert, auf etwa −161 °C gekühlt, damit es flüssig bleibt. Das gezeichnete Schiff hat isolierte Kugeltanks und eine Dampfturbine, die das verdampfende Gas nutzt. Die meisten neueren Schiffe haben Membrantanks, die den Rumpf von innen auskleiden, und Dieselmotoren, die Gas verbrennen.
+1b6rl3g	kugelförmig, auf den meisten neueren Schiffen Membrantanks
+1wjgc90	Dampfturbine, auf neueren Schiffen Dual-Fuel-Dieselmotoren
+6xox2w	Führt die Abgase vom Deck weg. Auf Gastankern mit Dampfantrieb verbrennen die Kessel das Boil-off-Gas aus der Ladung.
+18b6ya3	Der Maschinenraum. Auf diesem Schiff verbrennen Kessel das Gas, das aus der Ladung verdampft, und erzeugen Dampf für eine Turbine. Neuere Gastanker verbrennen es in Dual-Fuel-Dieselmotoren.
+1sqer90	Ein Netz aus Förderbändern und Aufzügen, das den Mist abtransportiert. Er kommt in Tanks oder, weit genug vom Land, ins Meer: MARPOL behandelt ihn als Abwasser.
+1ha8xk5	bis etwa 10.000 auf den größten
+bcf74e	etwa eine Person auf zwei oder drei Passagiere
+1e4tps9	Eine seetüchtige Segelyacht mit Hilfsmotor, etwa 15 Meter lang. Yachten werden ähnlich wie Handelsschiffe gebaut, aber mit mehr Sorgfalt bei Verarbeitung und Aussehen. Yachten über etwa 24 Meter heißen meist Superyachten.
+11ylj5g	Superyachten
+yal07b	länger als etwa 24 m
+uv24qn	Ein Schiff, das Sand, Kies oder Schlick vom Meeresboden in seinen eigenen Laderaum saugt, den Hopper. Es hält Fahrrinnen tief und baut künstliche Inseln. Die Schiffe mit der größten Reichweite baggern bis etwa 155 Meter tief.
+v4qofx	46.000 m³
+59wqy5	Gasturbinen, oft zusammen mit Diesel- oder Elektromotoren
+1pbln3o	Ein mittelgroßes bis großes Kriegsschiff, von dem Flugzeuge und Hubschrauber starten und landen. Konventionelle (CTOL-)Träger starten ihre Jets mit Dampfkatapulten, die neuesten mit elektromagnetischen, und stoppen landende Maschinen mit Fangseilen auf einem Winkeldeck. Kleinere STOVL-Träger nutzen stattdessen eine Sprungschanze.
+x1p5b5	Katapulte, Winkeldeck, Fangseile
+1x9ipih	Ein schwimmendes Parkhaus. Bis zu 14 Decks fassen Tausende Autos, die über eine große Heckrampe und eine Seitenrampe an und von Bord fahren. Der kastenförmige Rumpf ist hoch und leicht, daher ist Wind beim Manövrieren ein großes Problem.
+8cfvh2	bis etwa 10.800 Autos auf den größten
+m4gwqg	bis 14, einige davon hebbar
+n0jfe7	Kühlcontainer
+3jk0hl	Ein Container mit eigenem Kühlaggregat. Er wird an das Bordnetz angeschlossen und hält seine Ladung auf einer eingestellten Temperatur. Auch ein Schiff mit gekühlten Laderäumen heißt Reefer.
+1ajk1tw	Polster aus Gummi oder Luft zwischen Schiff und Kai oder zwischen zwei Schiffen. Sie fangen den Stoß ab und schützen Farbe und Platten.

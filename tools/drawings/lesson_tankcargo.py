@@ -96,7 +96,7 @@ ENTRY = """{ id: 'tankcargo', cls: 'an-tank', ms: 8500, words: ['draught', 'deck
       [t('At the terminal'), t('An oil tanker lies alongside a terminal. A loading arm, or a cargo hose, is connected to the manifold in the middle of the deck. From there, pipes run to every cargo tank.')],
       [t('Pumping ashore'), t('To discharge, the ship\\'s own cargo pumps, low down in the pump room, push the oil up through the pipes and the loading arm into the tanks ashore. To load, it works the other way round: pumps ashore push the oil on board.')],
       [t('Inert gas'), t('The space the oil leaves in a tank must not fill with air, because oil vapour mixed with air can explode. So inert gas, cleaned exhaust gas with very little oxygen in it, is blown in to fill that space.')],
-      [t('Empty and light'), t('The last oil is drained from the bottom of each tank, and the arm is disconnected. Empty, the tanker floats much higher. She takes on ballast water for the voyage to her next cargo.')]] },"""
+      [t('Empty and light'), t('The last oil is drained from the bottom of each tank, and the arm is disconnected. An empty tanker floats much higher, so she has been taking on ballast water while the oil was pumped out. She needs it for the voyage to her next cargo.')]] },"""
 
 LABELS = ("tk_arm: t('Loading arm'), tk_manifold: t('Manifold'), tk_tanks: t('Cargo tanks'), tk_shoreTank: t('Shore tank'), tk_pumps: t('Cargo pumps'), "
           "tk_ashore: t('Oil pumped ashore'), tk_inertGas: t('Inert gas fills the tanks'), tk_off: t('Arm disconnected'), tk_higher: t('The empty ship floats higher')")

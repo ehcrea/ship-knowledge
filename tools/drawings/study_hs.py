@@ -51,7 +51,7 @@ CHK = {
          'The red sidelight is on the port side, the green one on the starboard side.'),
         ('Two power-driven ships meet head-on. What do they both do?', ['Turn to starboard and pass port to port', 'Turn to port and pass starboard to starboard', 'Both stop'],
          'Both alter course to starboard, so they pass port side to port side.'),
-        ('Two ships are crossing. Which one gives way?', ['The one that has the other on her starboard side', 'The bigger one', 'The faster one'],
+        ('Two power-driven ships are crossing. Which one gives way?', ['The one that has the other on her starboard side', 'The bigger one', 'The faster one'],
          'She sees the other ship\'s red light, turns to starboard and passes astern.'),
     ],
     'propulsion': [
