@@ -1725,6 +1725,37 @@ j1nifa	Pumping time
 rhehvy	slot = BB RR TT
 15d9spu	Σ m (stack) ≤ allowed stack weight
 1cd9i99	Bay along the ship, row across it from the centre line (odd to starboard, even to port), tier upwards (02, 04 … in the hold, 82 and up on deck). The hatch cover and the corner posts limit what a stack may weigh.
+i71d6o	{n} steps
+2u9im	{a} of {n} steps
+6althw	{a} of {n} questions
+1yayd4y	My progress
+e5rnqk	This lesson is ticked off.
+i50aih	Every step seen. Answer all the questions right to tick off this lesson.
+pgwlrh	To tick off this lesson, look at every step ({a} of {n} so far) and answer all the questions right.
+fsrlg4	{a} of {n} lessons done
+zudsgh	A lesson is ticked off when you have seen every step and answered every question right. A worked example counts when you get it right before you open its solution.
+9tzktm	Lessons done
+dh05fw	Questions right
+1jr5ewy	Worked examples right
+vnsguh	{a} of {n}
+noq89f	Exams
+9hg1yh	Best mark {b}%, last mark {l}%
+i99hdy	None handed in yet
+1asmcwg	1 exam handed in
+4zfo5k	{n} exams handed in
+hlok4o	Try exam mode
+1mvncoc	Go on with
+1btzmbg	Next for you
+1ch7ihv	Start here
+1ak504h	You have ticked off every lesson. Well done!
+swruq0	{a} of {n} examples
+1mefwb3	Not started
+6fm73j	Your progress is kept only in this browser, on this device. It is never sent anywhere, and nobody else can see it unless they use this browser. Clearing the browser data removes it too.
+6k18dy	This browser does not let the site keep anything, so your progress is lost when you close the page.
+z5wjej	Clear my progress
+wbvtqj	Clear all ticks, answers and exam marks on this device? This cannot be undone.
+ogjcny	Yes, clear it
+1b1e2ut	Keep it
 1lq50ix	Worksheet: {t}
 4el6o6	Name
 ggjuyh	Date
@@ -1961,7 +1992,6 @@ qsectb	Handling a ship
 1ivo8n8	Sailing
 oc6u0c	about {m} m long
 twhpxu	Drawing and 3D model
-i71d6o	{n} steps
 1itxx3z	Why does a ship made of steel float?
 1cu43y4	Because most of it is air. A ship sinks into the water until it has pushed aside its own weight in water. Then the push from below equals the weight, and it stops sinking.
 1mtqkon	Why do big ships have a bulb under the bow?
@@ -2060,7 +2090,7 @@ qz90lz	Explore ships
 1h1jj8i	Short animations of how ships moor, dock, pass through locks, keep clear of each other, move and turn, anchor, load cargo and stay upright, and how crews fish, take a pilot on board and leave a ship in an emergency. Let them play, or go step by step.
 tskuhk	A sailing yacht of 15 m on the open water, in 3D. Nothing is scored: take the wheel and see what she does.
 1j9p8k1	What this site is, who made it, and where to find more.
-1mrnhns	A formula sheet with every formula behind the lessons and labs, and exam mode: a marked test drawn from all the worked examples.
+klbw1y	A formula sheet with every formula behind the lessons and labs, exam mode with a marked test drawn from all the worked examples, and your own progress.
 1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
 6iixxn	Name parts, find them on the drawing, recognise ships from their outline and from above, and tell the bow from the stern.
 1t6oozh	Scroll the menu back
@@ -2131,7 +2161,7 @@ s1tolz	ehcrea.studio on Instagram (opens in a new tab)
 1gfkpsb	ehcrea.studio on Facebook (opens in a new tab)
 1lghlpv	Ship Knowledge is a free, interactive guide to the anatomy of ships. It shows {n} kinds of vessel, from tugs and pilot boats to container ships, drilling rigs and aircraft carriers, as drawings you can explore part by part: from the side, from above, and from the bow and the stern.
 1cepq4	A glossary explains the words sailors and shipbuilders use, and a quiz helps you remember them: name the parts, find them on the drawing, recognise ships by their outline. The site is in English, Turkish, Dutch and German.
-l8v6jc	It is made for students, cadets, people starting out in the maritime industry and anyone curious about ships. It runs entirely in your browser, with no account and no tracking; the only thing it remembers is your choice of language.
+e66jdd	It is made for students, cadets, people starting out in the maritime industry and anyone curious about ships. It runs entirely in your browser, with no account and no tracking. It remembers your choice of language and your progress in the lessons, only on your own device; you can clear your progress in the Study tab.
 1c3bk3e	Other free tools, such as the Precision Engineering Calculators, are listed at
 fsdtk4	License
 10vm76w	Open source under the MIT License: you may use, copy, modify and share it freely, as long as the copyright and license notice are kept.

@@ -4,6 +4,7 @@ SYMBOLS: (symbol, meaning and unit), shown once at the top of the formula sheet.
 SHEET: sections of (title, formulas); a formula is (name, [formula lines], where it comes from, lesson id).
 The formula lines are symbols only and are not translated; their decimal points follow the reader's language.
 """
+from study_prog import PROG_TPL
 
 SYMBOLS = [
     ('Δ', 'displacement: the mass of the ship and everything on board (t)'),
@@ -186,10 +187,10 @@ function studyBlock(comp, s) {
   const LS = lessonsData(), title = (id) => (LS.find((x) => x.id === id) || {}).title || '';
   const go = (id) => () => comp.setState((p) => ({ view: 'learn', lesson: id, lstep: 0, lplay: true, lend: false, lnonce: p.lnonce + 1, query: '' }));
   const tabSt = (on) => 'min-height:42px;padding:0 18px;border-radius:999px;font:inherit;font-weight:700;border:1px solid ' + (on ? '#0B2233;background:#0B2233;color:#F3F0E8;' : '#D6CFBF;background:#FFFDF8;color:#0B2233;');
-  const D = studyData(), isEx = s.sTab === 'exam';
-  const out = { on: true, isSheet: !isEx, isExam: isEx, tabsLabel: t('Study'),
-    tabs: [['formulas', t('Formula sheet')], ['exam', t('Exam mode')]].map(([id, label]) => ({ label, on: (id === 'exam') === isEx ? 'true' : 'false', style: tabSt((id === 'exam') === isEx),
-      pick: () => comp.setState({ sTab: id }) })) };
+  const D = studyData(), isEx = s.sTab === 'exam', isPg = s.sTab === 'progress';
+  const out = { on: true, isSheet: !isEx && !isPg, isExam: isEx, isProg: isPg, pg: progBlock(comp, s), tabsLabel: t('Study'),
+    tabs: [['formulas', t('Formula sheet')], ['exam', t('Exam mode')], ['progress', t('My progress')]].map(([id, label]) => ({ label, on: id === (isEx ? 'exam' : isPg ? 'progress' : 'formulas') ? 'true' : 'false', style: tabSt(id === (isEx ? 'exam' : isPg ? 'progress' : 'formulas')),
+      pick: () => comp.setState({ sTab: id, progAsk: false }) })) };
   // the formula sheet
   out.sheet = { h: t('Formula sheet'), intro: t('Every formula the lessons, labs and worked examples use, with its symbols and where it comes from. Open a lesson to see the idea at work, and its worked examples to practise it.'),
     symH: t('Symbols and units'), sym: D.sym.map(([a, b]) => ({ a, b })), fromLabel: t('Where it comes from'),
@@ -225,7 +226,10 @@ function studyBlock(comp, s) {
         steps: P.steps.map((x) => ({ x })) };
     });
     const blank = E.v.filter((x) => String(x).trim() === '').length, mins = Math.max(1, Math.round(((E.t1 || Date.now()) - E.t0) / 60000)), pct = Math.round(100 * right / E.items.length);
-    ex.handIn = () => setE((c) => (c.done ? {} : { done: true, t1: Date.now() }));
+    // handing in keeps the mark, and ticks off every example that was answered right
+    ex.handIn = () => { const c = comp.state.exam; if (!c || c.done) return; let k = 0;
+      c.items.forEach((it, qi) => { const P = exMake(exOf(it.k)[it.i], it.seed, nf); if (exNear(c.v[qi], P.ans, P.dec, P.tol)) { k++; PROG.example(it.k + '-' + it.i); } });
+      PROG.exam(Math.round(100 * k / c.items.length)); setE(() => ({ done: true, t1: Date.now() })); };
     ex.handInLabel = t('Hand in');
     ex.blankNote = blank === 1 ? t('One question has no answer yet.') : blank ? tf('{n} questions have no answer yet.', { n: blank }) : '';
     ex.score = tf('Your mark: {r} of {n} right ({p}%). Time taken: {m} min.', { r: right, n: E.items.length, p: pct, m: mins });
@@ -281,7 +285,7 @@ STUDY_TPL = """<!--SRC:study--><sc-if value="{{isStudy}}" hint-placeholder-val="
 </sc-for>
 </section>
 </sc-if>
-<sc-if value="{{st.isExam}}" hint-placeholder-val="{{ false }}">
+@PROG@<sc-if value="{{st.isExam}}" hint-placeholder-val="{{ false }}">
 <section aria-label="{{st.ex.h}}" style="background: #FFFDF8; border: 1px solid #D6CFBF; border-radius: 16px; padding: 18px 22px 20px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; flex-direction: column; gap: 6px">
 <h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 22px; line-height: 1.2">{{st.ex.h}}</h2>
@@ -345,11 +349,14 @@ STUDY_TPL = """<!--SRC:study--><sc-if value="{{isStudy}}" hint-placeholder-val="
 
 # hooks for the Study tab: (anchor, text put right after it); each is wrapped in /*STAB*/ … /*end STAB*/ so a rerun replaces it
 S2_HOOKS = [
-    ("if (h[0] === 'about') return { view: 'about', query: '' };", " if (h[0] === 'study') return { view: 'study', sTab: h[1] === 'exam' ? 'exam' : 'formulas', query: '' };"),
-    ("function hashOf(s){", " if (s.view === 'study') return '#study' + (s.sTab === 'exam' ? '/exam' : '');"),
+    ("if (h[0] === 'about') return { view: 'about', query: '' };", " if (h[0] === 'study') return { view: 'study', sTab: h[1] === 'exam' || h[1] === 'progress' ? h[1] : 'formulas', query: '' };"),
+    ("function hashOf(s){", " if (s.view === 'study') return '#study' + (s.sTab === 'exam' || s.sTab === 'progress' ? '/' + s.sTab : '');"),
     ("s.view === 'about' ? t('About') :", " s.view === 'study' ? t('Study') :"),
-    (": s.view === 'about' && !q ? t('What this site is, who made it, and where to find more.')", " : s.view === 'study' && !q ? t('A formula sheet with every formula behind the lessons and labs, and exam mode: a marked test drawn from all the worked examples.')"),
+    (": s.view === 'about' && !q ? t('What this site is, who made it, and where to find more.')", " : s.view === 'study' && !q ? t('A formula sheet with every formula behind the lessons and labs, exam mode with a marked test drawn from all the worked examples, and your own progress.')"),
     ("tab('sail', t('Set sail!')),", " tab('study', t('Study')),"),
     ("['view', 'ship', 'face', 'part', 'gTerm', 'lesson', 'lstep', 'sx', 'h3d'", ", 'sTab'"),
     ("isAbout: s.view === 'about' && !q,", " isStudy: s.view === 'study' && !q, st: studyBlock(this, s),"),
+    ("componentDidUpdate(prevProps, prevState){", " progWatch(this);"),
+    ("componentDidMount(){", " progWatch(this);"),
 ]
+STUDY_TPL = STUDY_TPL.replace('@PROG@', PROG_TPL)

@@ -98,7 +98,7 @@ TPL = ('''<!--HOME--><sc-if value="{{isHome}}" hint-placeholder-val="{{ false }}
 <section>
 <div class="hm-row"><h2 class="hm-h2">{{hm.lessonsH}}</h2><a href="#learn">{{hm.allLessons}} →</a></div>
 <div class="sk-cards sk-c4">
-<sc-for list="{{hm.lessons}}" as="c" hint-placeholder-count="4"><a class="sk-card" href="{{c.href}}"><img src="{{c.pic}}" alt="" width="480" height="212" loading="lazy"><span class="sk-cname">{{c.name}}</span><span class="sk-cinfo">{{c.info}}</span></a></sc-for>
+<sc-for list="{{hm.lessons}}" as="c" hint-placeholder-count="4"><a class="sk-card" href="{{c.href}}"><img src="{{c.pic}}" alt="" width="480" height="212" loading="lazy"><sc-if value="{{c.done}}" hint-placeholder-val="{{ false }}"><span class="sk-tick" aria-hidden="true">✓</span></sc-if><span class="sk-cname">{{c.name}}</span><span class="sk-cinfo">{{c.info}}</span></a></sc-for>
 </div>
 </section>
 </div>
@@ -116,9 +116,10 @@ TPL = ('''<!--HOME--><sc-if value="{{isHome}}" hint-placeholder-val="{{ false }}
 </sc-if>
 <sc-if value="{{isLessons}}" hint-placeholder-val="{{ false }}">
 <div class="hm">
+<sc-if value="{{ll.prog.on}}" hint-placeholder-val="{{ false }}"><div class="sk-pbar"><span>{{ll.prog.label}}</span><span aria-hidden="true"><i style="{{ll.prog.bar}}"></i></span><a href="#study/progress">{{ll.prog.more}} →</a></div></sc-if>
 <sc-for list="{{ll.groups}}" as="gr" hint-placeholder-count="5">
 <section><h2 class="hm-h2">{{gr.name}}</h2>
-<div class="sk-cards"><sc-for list="{{gr.items}}" as="c" hint-placeholder-count="6"><a class="sk-card" href="{{c.href}}"><img src="{{c.pic}}" alt="" width="480" height="212" loading="lazy"><span class="sk-cname">{{c.name}}</span><span class="sk-cinfo">{{c.info}}</span></a></sc-for></div></section>
+<div class="sk-cards"><sc-for list="{{gr.items}}" as="c" hint-placeholder-count="6"><a class="sk-card" href="{{c.href}}"><img src="{{c.pic}}" alt="" width="480" height="212" loading="lazy"><sc-if value="{{c.done}}" hint-placeholder-val="{{ false }}"><span class="sk-tick" aria-hidden="true">✓</span></sc-if><span class="sk-cname">{{c.name}}</span><span class="sk-cinfo">{{c.info}}</span></a></sc-for></div></section>
 </sc-for>
 </div>
 </sc-if><!--end HOME-->
@@ -136,7 +137,8 @@ CSS = ('/*HOME*/.hm{display:flex;flex-direction:column;gap:38px}.hm-hero{positio
        '.hm-path ul{list-style:none;margin:0;padding:0}.hm-path li a{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;border-top:1px solid #ECE6D8;color:#0B2233;font-weight:600;text-decoration:none}.hm-path li a:hover{color:#A63C14}'
        '.hm-whys{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;align-items:start}.hm-why{background:#0B2233;color:#F3F0E8;border-radius:14px}.hm-why.on{background:#FFFDF8;color:#0B2233;box-shadow:inset 0 0 0 2px #E07B2A}'
        '.hm-why>button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:84px;padding:14px 18px;border:0;background:none;color:inherit;font:700 17px/1.300 Archivo,sans-serif;text-align:left}.hm-sign{flex:none;font-size:26px;line-height:1;color:#E9A26B}.hm-why.on .hm-sign{color:#A63C14}.hm-ans{padding:0 18px 16px}.hm-ans p{margin:0 0 10px;color:#33444F}'
-       '.sk-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}.sk-c4{grid-template-columns:repeat(4,minmax(0,1fr))}.sk-card{display:flex;flex-direction:column;overflow:hidden;background:#FFFDF8;border:1px solid #D6CFBF;border-radius:14px;color:#0B2233;text-decoration:none;transition:transform .15s,box-shadow .15s}.sk-card:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(11,34,51,.16)}'
+       '.sk-tick{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;background:#2E7D4F;color:#FFF;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #FFFDF8}.sk-pbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;background:#FFFDF8;border:1px solid #D6CFBF;border-radius:14px;padding:10px 18px;color:#0B2233;font-weight:700}.sk-pbar>span:nth-child(2){flex:1 1 160px;height:8px;border-radius:4px;background:#DDD6C6;overflow:hidden}.sk-pbar i{display:block;height:100%;background:#2E7D4F}.sk-pbar a{color:#A63C14;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}'
+       '.sk-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}.sk-c4{grid-template-columns:repeat(4,minmax(0,1fr))}.sk-card{position:relative;display:flex;flex-direction:column;overflow:hidden;background:#FFFDF8;border:1px solid #D6CFBF;border-radius:14px;color:#0B2233;text-decoration:none;transition:transform .15s,box-shadow .15s}.sk-card:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(11,34,51,.16)}'
        '.sk-card img{display:block;width:100%;height:auto}.sk-cname{padding:10px 14px 0;font-weight:700;line-height:1.3}.sk-cinfo{padding:1px 14px 12px;font-size:13px;color:#4A5A66}.sk-cbar{height:5px;margin-top:auto;background:#E07B2A;border-radius:0 3px 0 0}'
        '.sk-chips{display:flex;flex-wrap:wrap;gap:8px}.sk-chips button{min-height:42px;padding:0 16px;border-radius:999px;border:1px solid #D6CFBF;background:#FFFDF8;color:#0B2233;font:inherit;font-weight:600}.sk-chips button[aria-pressed=true]{background:#0B2233;border-color:#0B2233;color:#F3F0E8}.sk-chips .sk-sort{margin-left:auto;border-color:#0B2233}'
        '.sk-les{display:grid;grid-template-columns:minmax(0,1fr)}@media (min-width:1080px){.sk-les{grid-template-columns:minmax(0,1fr) 372px}.sk-les>*{grid-column:1/-1}.sk-les>.sk-lesA{grid-column:1}.sk-les>.sk-lesB{grid-column:2;flex-direction:column;flex-wrap:nowrap!important;justify-content:space-between;border-left:1px solid #ECE6D8}.sk-les>.sk-lesB>div:first-child{flex:0 1 auto!important}.sk-les>.sk-lesA+.sk-lesB+*{border-top:1px solid #ECE6D8;padding-top:16px!important}}'
@@ -169,7 +171,7 @@ function shipCard(sh){
   const m = lengthOf(sh), loc = LANG === 'en' ? 'en' : LANG + '-' + LANG.toUpperCase();
   return { id: sh.id, m: m || 0, group: groupOf(sh), name: t(sh.label), href: '#' + sh.id, pic: picOf('ships', sh.id), info: m ? tf('about {m} m long', { m: Math.round(m).toLocaleString(loc) }) : t('Drawing and 3D model'), bar: m ? 'width:' + Math.max(3, m / 3.3).toFixed(1) + '%' : 'display:none' };
 }
-const lessonCard = (L) => ({ id: L.id, name: L.title, href: '#learn/' + L.id, pic: picOf('lessons', L.id), info: tf('{n} steps', { n: L.steps.length }) });
+const lessonCard = (L) => ({ id: L.id, name: L.title, href: '#learn/' + L.id, pic: picOf('lessons', L.id), ...progCard(L.id) });
 function whyList(){
   return [
     [t('Why does a ship made of steel float?'), t('Because most of it is air. A ship sinks into the water until it has pushed aside its own weight in water. Then the push from below equals the weight, and it stops sinking.'), 'learn/cargo', t('Cargo and ballast')],
@@ -207,7 +209,7 @@ function fleetBlock(me, s, groups){
 }
 function lessonsBlock(){
   const LS = lessonsData();
-  return { groups: LESSON_TOPICS.map(([, ids], n) => ({ name: topicName(n), items: ids.map((id) => lessonCard(LS.find((x) => x.id === id))) })) };
+  return { prog: progBar(), groups: LESSON_TOPICS.map(([, ids], n) => ({ name: topicName(n), items: ids.map((id) => lessonCard(LS.find((x) => x.id === id))) })) };
 }
 /*end HOME*/
 """

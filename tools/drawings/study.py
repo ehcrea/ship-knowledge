@@ -18,6 +18,7 @@ from study_hs import CHK, PHYS, PREP, order  # noqa: E402
 from study_damage import DMG_EX, DMG_EX_COUNT
 from study_resist import RSL_CODE, RSL_EX, RSL_EX_COUNT, RSL_TPL
 from study_hydro import HYD_CODE, HYD_EX, HYD_EX_COUNT, HYD_TPL
+from study_prog import PROG_CODE
 from study_ex2 import EX_MORE, EX_MORE_COUNT  # noqa: E402
 from study_bsc import bsc_js, BSC_CODE, STUDY_TPL, S2_HOOKS  # noqa: E402
 
@@ -295,7 +296,7 @@ function hsBlock(comp, s) {
   const picks = ((s.chk || {})[L.id] || []).slice();
   // handlers can outlive a render: each pick reads the live state, and an answered question stays answered
   const pick = (qi, oi) => () => comp.setState((p) => { const all = Object.assign({}, p.chk), cur = (all[L.id] || []).slice();
-    if (cur[qi] !== undefined && cur[qi] !== null) return {}; cur[qi] = oi; all[L.id] = cur; return { chk: all }; });
+    if (cur[qi] !== undefined && cur[qi] !== null) return {}; cur[qi] = oi; all[L.id] = cur; if (oi === qs[qi][2]) PROG.right(L.id, qi); return { chk: all }; });
   const ABC = 'ABCD';
   const items = qs.map(([q, opts, right, why], qi) => {
     const got = picks[qi], done = got !== undefined && got !== null;
@@ -314,7 +315,7 @@ function hsBlock(comp, s) {
     chk: { on: qs.length > 0, h: t('Check yourself'), intro: t('Three quick questions on this lesson. Pick an answer to see whether it is right, and why.'), items,
       all, score: tf('You got {n} of {m} right.', { n: nRight, m: qs.length }), scoreTip: nRight === qs.length ? t('Well done.') : t('Go through the steps of the lesson again, then try once more.'),
       retry: () => comp.setState((p) => ({ chk: Object.assign({}, p.chk, { [L.id]: [] }) })), retryLabel: t('Try again'),
-      print: () => hsPrint(L, qs, phys), printLabel: t('Print a worksheet'), printTip: t('Lesson, questions and a page of answers for the teacher.') },
+      prog: progNote(L.id), print: () => hsPrint(L, qs, phys), printLabel: t('Print a worksheet'), printTip: t('Lesson, questions and a page of answers for the teacher.') },
     prepOn: prep.length > 0, prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
 }
 """
@@ -359,6 +360,7 @@ CHK_TPL = """<!--SRC:chk--><sc-if value="{{hs.chk.on}}" hint-placeholder-val="{{
 <button onClick="{{hs.chk.retry}}" style="min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid #0B2233; background: #0B2233; color: #F3F0E8; font: inherit; font-size: 14px; font-weight: 600">↻ {{hs.chk.retryLabel}}</button>
 </div>
 </sc-if>
+<sc-if value="{{hs.chk.prog.on}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 14px; color: #33444F" aria-live="polite"><span aria-hidden="true" style="color: #2E7D4F; font-weight: 800">{{hs.chk.prog.mark}}</span> {{hs.chk.prog.x}} <a href="#study/progress" style="color: #A63C14; font-weight: 700">{{hs.chk.prog.more}}</a></p></sc-if>
 </section>
 </sc-if><!--end SRC:chk-->"""
 
@@ -383,7 +385,7 @@ function exBlock(comp, s) {
   if (!list.length) return { on: false };
   const loc = LANG === 'en' ? 'en' : LANG + '-' + LANG.toUpperCase();
   const nf = (x, d) => (+x.toFixed(d)).toLocaleString(loc, { minimumFractionDigits: d, maximumFractionDigits: d });
-  const blank = { v: '', r: '', open: false, seed: 0 };
+  const blank = { v: '', r: '', open: false, seed: 0, seen: false };
   const st = (k) => Object.assign({}, blank, (s.ex || {})[k]);
   // handlers can outlive a render, so each change reads the live state: f(current) gives the fields to change
   const set = (k, f) => comp.setState((p) => { const cur = Object.assign({}, blank, (p.ex || {})[k]);
@@ -399,13 +401,13 @@ function exBlock(comp, s) {
   const items = list.map((gen, i) => {
     const k = s.lesson + '-' + i, e = st(k), P = make(gen, e.seed), a = nf(P.ans, P.dec) + (P.unit ? ' ' + P.unit : '');
     const res = e.r === 'ok' ? tf('Right: {a}.', { a }) : e.r === 'no' ? t('Not yet. Check your steps, or open the worked solution.') : e.r === 'empty' ? t('Type your answer first.') : '';
-    return { n: tf('Example {n}', { n: i + 1 }), q: P.q, unit: P.unit, value: e.v, inputLabel: tf('Your answer to example {n}', { n: i + 1 }),
+    return { n: tf('Example {n}', { n: i + 1 }), tick: PROG.get().x[k] ? '✓ ' + t('Done') : '', q: P.q, unit: P.unit, value: e.v, inputLabel: tf('Your answer to example {n}', { n: i + 1 }),
       onInput: (ev) => { const v = ev.target.value; set(k, () => ({ v, r: '' })); },
       // the answer is worked out again from the live seed, so a click right after "New numbers" checks the new problem
-      check: () => set(k, (c) => { const Q = make(gen, c.seed); return { r: String(c.v).trim() === '' ? 'empty' : near(c.v, Q.ans, Q.dec, Q.tol) ? 'ok' : 'no' }; }),
-      fresh: () => set(k, (c) => { let n = 0; while (!n || n === c.seed) n = 1 + Math.floor(Math.random() * 1e9); return { seed: n, v: '', r: '', open: false }; }),
+      check: () => set(k, (c) => { const Q = make(gen, c.seed), r = String(c.v).trim() === '' ? 'empty' : near(c.v, Q.ans, Q.dec, Q.tol) ? 'ok' : 'no'; if (r === 'ok' && !c.seen) PROG.example(k); return { r }; }),
+      fresh: () => set(k, (c) => { let n = 0; while (!n || n === c.seed) n = 1 + Math.floor(Math.random() * 1e9); return { seed: n, v: '', r: '', open: false, seen: false }; }),
       res, resStyle: 'margin:0;font-size:14px;font-weight:700;color:' + (e.r === 'ok' ? '#2E7D4F' : e.r === 'no' ? '#B3261E' : '#4A5A66'),
-      open: e.open, openOn: e.open ? 'true' : 'false', toggle: () => set(k, (c) => ({ open: !c.open })), toggleLabel: e.open ? t('Hide the worked solution') : t('Show the worked solution'),
+      open: e.open, openOn: e.open ? 'true' : 'false', toggle: () => set(k, (c) => ({ open: !c.open, seen: true })), toggleLabel: e.open ? t('Hide the worked solution') : t('Show the worked solution'),
       steps: P.steps.map((x, j) => ({ n: j + 1, x })), answer: tf('Answer: {a}', { a }) };
   });
   // a lesson with many examples shows the first four, and the rest on request
@@ -702,7 +704,7 @@ EX_TPL = """<!--SRC:ex--><sc-if value="{{ex.on}}" hint-placeholder-val="{{ false
 </div>
 <sc-for list="{{ex.items}}" as="it" hint-placeholder-count="3">
 <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 14px; border-top: 1px solid #ECE6D8">
-<p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #B8441A; font-weight: 700">{{it.n}}</p>
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #B8441A; font-weight: 700">{{it.n}} <span style="color: #2E7D4F">{{it.tick}}</span></p>
 <p style="margin: 0; color: #0B2233; max-width: 760px">{{it.q}}</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
 <input type="text" inputmode="decimal" autocomplete="off" value="{{it.value}}" onChange="{{it.onInput}}" aria-label="{{it.inputLabel}}" style="width: 130px; height: 40px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #B9B09C; background: #FFFFFF; color: #0B2233; font: inherit; font-size: 15px">
@@ -846,7 +848,7 @@ if __name__ == '__main__':
     s = open(P, encoding='utf-8').read()
     # code
     s = re.sub(r'/\*STUDY\*/\n.*?/\*end STUDY\*/\n', '', s, flags=re.S)
-    code = '/*STUDY*/\n' + refs_js() + ex_js() + hs_js() + bsc_js(js, EX_LESSONS) + HS_CODE.strip() + '\n' + BSC_CODE.strip() + '\n' + CODE.strip() + '\n' + HYD_CODE.strip() + '\n' + RSL_CODE.strip() + '\n/*end STUDY*/\n'
+    code = '/*STUDY*/\n' + refs_js() + ex_js() + hs_js() + bsc_js(js, EX_LESSONS) + PROG_CODE.strip() + '\n' + HS_CODE.strip() + '\n' + BSC_CODE.strip() + '\n' + CODE.strip() + '\n' + HYD_CODE.strip() + '\n' + RSL_CODE.strip() + '\n/*end STUDY*/\n'
     a = s.index('/*H3D*/')
     s = s[:a] + code + s[a:]
     # templates
