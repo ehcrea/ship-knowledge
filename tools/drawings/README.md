@@ -27,6 +27,8 @@ The ship drawings in `design/project/Main.dc.html` are generated SVG. These scri
 | `trucks.py` | Ferry vehicle deck |
 | `balloons.js` | Checks that number balloons are at least 30 units apart |
 | `nudge.js` | Suggests balloon moves for any that are too close |
+| `backdrop.py` | Sky, clouds, far coast and sea of the ship drawings and lessons, and the ship seen from above in the mooring and docking lessons (rerun-safe) |
+| `home.py` | The front page and the ship and lesson galleries: template, CSS and logic between `HOME` markers (rerun-safe; the harbour scene is built from the container ship drawing) |
 | `sea.py` | One-off: sea and waterline pass (already applied) |
 
 Generated JSON goes to `out/`, which is not committed.

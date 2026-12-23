@@ -245,8 +245,11 @@ self.addEventListener('fetch', (e) => {
 """
 files = [f"app.js?v={ver}", "dc-runtime.js", "site.webmanifest", "icons/icon.svg", "icons/favicon.ico",
          "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png"]
+pics = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "pics").rglob("*.webp"))   # tools/pictures.py
+files += pics
+picsum = hashlib.sha1(b"".join((ROOT / p).read_bytes() for p in pics)).hexdigest()
 pages = ["./"] + [f"{l}/" for l in langs if l != "en"]
-(ROOT / "sw.js").write_text(SW % {"ver": hashlib.sha1((app + "".join(page(l) for l in langs) + "".join((ROOT / f).read_text(encoding="utf-8") for f in ("dc-runtime.js", "site.webmanifest"))).encode("utf-8")).hexdigest()[:10],
+(ROOT / "sw.js").write_text(SW % {"ver": hashlib.sha1((app + "".join(page(l) for l in langs) + "".join((ROOT / f).read_text(encoding="utf-8") for f in ("dc-runtime.js", "site.webmanifest")) + picsum).encode("utf-8")).hexdigest()[:10],
                                   "pages": json.dumps(pages), "files": json.dumps(files),
                                   "fonts": json.dumps([html.unescape(u) for u in re.findall(r'href="(https://fonts.googleapis.com/css2[^"]+)"', helmet)])}, encoding="utf-8")
 print("wrote sw.js")

@@ -315,7 +315,7 @@ CHK_TPL = """<!--SRC:chk--><sc-if value="{{hs.chk.on}}" hint-placeholder-val="{{
 <h2 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 22px; line-height: 1.2">{{hs.chk.h}}</h2>
 <p style="margin: 0; color: #33444F; max-width: 760px">{{hs.chk.intro}}</p>
 </div>
-<button onClick="{{hs.chk.print}}" title="{{hs.chk.printTip}}" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #D6CFBF; background: #FFFDF8; color: #0B2233; font: inherit; font-size: 14px; font-weight: 600">⎙ {{hs.chk.printLabel}}</button>
+<button onClick="{{hs.chk.print}}" title="{{hs.chk.printTip}}" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #D6CFBF; background: #FFFDF8; color: #0B2233; font: inherit; font-size: 14px; font-weight: 600">{{hs.chk.printLabel}}</button>
 </div>
 <sc-for list="{{hs.chk.items}}" as="cq" hint-placeholder-count="3">
 <div style="display: flex; flex-direction: column; gap: 8px; padding-top: 14px; border-top: 1px solid #ECE6D8">
