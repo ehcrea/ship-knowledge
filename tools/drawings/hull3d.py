@@ -13,6 +13,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 P = os.path.join(HERE, '..', '..', 'design', 'project', 'Main.dc.html')
 
 js = open(os.path.join(HERE, 'hull3d.js'), encoding='utf-8').read().strip()
+js = js.replace('/*SHIPS3D*/', open(os.path.join(HERE, 'ships3d.js'), encoding='utf-8').read().rstrip())   # the container ship, the tug and the yacht
+assert 'function container()' in js
 s = open(P, encoding='utf-8').read()
 s = re.sub(r'/\*H3D\*/.*?/\*end H3D\*/\n', '', s, flags=re.S)
 anchor = 'class Component extends DCLogic {'

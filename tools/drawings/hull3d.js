@@ -53,6 +53,7 @@ const H3D = (() => {
         for (let j = 0; j < sg; j++) { const m = (j + 1) % sg; A([R0[j], R0[m], R1[m], R1[j]], Object.assign({ sm, nl: true }, o, { ref: at((a0 + a1) / 2 + (r1 - r0), (r0 + r1) / 2 - (a1 - a0), an(j + 0.5)) })); }
       }
       const e = prof[prof.length - 1], b = prof[0], sg0 = Math.sign(e[0] - b[0]);
+      if (e[0] === b[0] && e[1] === b[1]) return; // a ring, such as a tyre: nothing to close
       if (b[1] > 1e-6) A(ring(b[0], b[1]), Object.assign({}, o, { ref: at(b[0] + sg0, 0, 0) }));
       if (e[1] > 1e-6) A(ring(e[0], e[1]), Object.assign({}, o, { ref: at(e[0] - sg0, 0, 0) }));
     }
@@ -102,7 +103,7 @@ const H3D = (() => {
         const d = norm(sub(P[Math.min(P.length - 1, i + 1)], P[Math.max(0, i - 1)])); up = norm(cross(cross(d, up || (Math.abs(d[2]) > 0.9 ? [1, 0, 0] : [0, 0, 1])), d)); const s = cross(d, up);
         return Array.from({ length: sg + 1 }, (_, j) => { const a = j / sg * 2 * Math.PI, n = [0, 1, 2].map((m) => up[m] * Math.cos(a) + s[m] * Math.sin(a)); return [p.map((v, m) => v + n[m] * r), n]; });
       });
-      for (let i = 1; i < rows.length; i++) for (let j = 1; j <= sg; j++) { const q = [rows[i - 1][j - 1], rows[i][j - 1], rows[i][j], rows[i - 1][j]]; A(q.map((x) => x[0]), Object.assign({ nl: true }, o, { ref: null, vn: q.map((x) => dir(x[0], x[1])) })); }
+      for (let i = 1; i < rows.length; i++) for (let j = 1; j <= sg; j++) { const q = [rows[i - 1][j - 1], rows[i][j - 1], rows[i][j], rows[i - 1][j]]; A(q.map((x) => x[0]), Object.assign({ nl: true }, o, { ref: null, vn: q.map((x) => norm(dir(x[0], x[1]))) })); }
     }
     // pipe: a tube with round bends (radius R) at the corners of its path, and a flange at each end; nf leaves the flanges out
     const mix = (a, b, t) => a.map((v, k) => v + (b[k] - v) * t);
@@ -294,6 +295,51 @@ const H3D = (() => {
     return { polys, anch, tag: TAG, maxPeel: 3, home: { yaw: -0.72, pitch: 0.4 }, T: [0, 135, 0], D: 1700, fw: 660, fh: 500, sp: 0.55 };
   }
 
+  // ---- small things used on every ship: A adds plates, S are the shapes of the model, Y(x, z) is the half breadth of its hull
+  function gear(A, S, Y) {
+    const { rbox, turned } = S, STEEL = '#5C6B75', DARK = '#3A4650', RAIL = '#D5D2C8';
+    // a straight square bar
+    function bar(a, b, r, o) {
+      const d = norm(sub(b, a)), u = norm(cross(d, Math.abs(d[2]) > 0.9 ? [1, 0, 0] : [0, 0, 1])), v = cross(d, u), c = (p, i) => p.map((x, k) => x + r * ((i & 2 ? 1 : -1) * u[k] + ((i + 1) & 2 ? 1 : -1) * v[k])), m = a.map((x, k) => (x + b[k]) / 2);
+      if (r < 0.05) { const e = (p, i) => p.map((x, k) => x + r * 1.3 * (u[k] * Math.cos(i * 2.0944) + v[k] * Math.sin(i * 2.0944))); for (let i = 0; i < 3; i++) A([e(a, i), e(b, i), e(b, i + 1), e(a, i + 1)], Object.assign({ nl: true }, o, { ref: m })); return; }
+      for (let i = 0; i < 4; i++) A([c(a, i), c(b, i), c(b, (i + 1) % 4), c(a, (i + 1) % 4)], Object.assign({ nl: true }, o, { ref: m }));
+    }
+    // a plain cylinder and a plain box, for small things there are many of; map moves the finished box
+    const cyl = (c, k, a0, a1, r, o, sg) => turned(c, k, [[a0, r], [a1, r]], o, sg || 10);
+    function slab(lo, hi, o, map, skip) {
+      const m = map || ((p) => p), c = (i) => m([0, 1, 2].map((k) => (i >> k & 1 ? hi : lo)[k])), ref = m(lo.map((v, k) => (v + hi[k]) / 2));
+      [[0, 2, 6, 4], [1, 3, 7, 5], [0, 1, 5, 4], [2, 3, 7, 6], [0, 1, 3, 2], [4, 5, 7, 6]].forEach((f, i) => { if (i !== 4 || skip === false) A(f.map(c), Object.assign({ nl: true }, o, { ref })); }); // no bottom, unless asked for
+    }
+    // a guard rail along a path, with posts about every gap metres
+    function rail(path, o, gap, h) {
+      o = Object.assign({ co: RAIL }, o); h = h || 1.05; const up = (p, z) => [p[0], p[1], p[2] + z];
+      for (let i = 0; i < path.length; i++) {
+        bar(path[i], up(path[i], h), 0.044, o); if (!i) continue;
+        const a = path[i - 1], b = path[i], n = Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]) / (gap || 2.4)));
+        for (let j = 1; j < n; j++) { const p = a.map((v, k) => v + (b[k] - v) * j / n); bar(p, up(p, h), 0.045, o); }
+        for (const z of [h, h * 0.52]) bar(up(a, z), up(b, z), 0.045, o);
+      }
+    }
+    function stairs(a, b, w, o) { // from a up to b, w wide across the run
+      const s = norm(cross([b[0] - a[0], b[1] - a[1], 0], [0, 0, 1])).map((v) => v * w / 2), n = Math.round((b[2] - a[2]) / 0.35), at = (t, sg) => a.map((v, k) => v + (b[k] - v) * t + s[k] * sg);
+      for (const sg of [1, -1]) { bar(at(0, sg), at(1, sg), 0.06, o); bar(at(0, sg).map((v, k) => v + (k === 2 ? 1 : 0)), at(1, sg).map((v, k) => v + (k === 2 ? 1 : 0)), 0.04, o); }
+      for (let i = 1; i < n; i++) { const p = at(i / n, 1), q = at(i / n, -1), d = [(b[0] - a[0]) / n * 0.4, (b[1] - a[1]) / n * 0.4]; A([[p[0] - d[0], p[1] - d[1], p[2]], [q[0] - d[0], q[1] - d[1], q[2]], [q[0] + d[0], q[1] + d[1], q[2]], [p[0] + d[0], p[1] + d[1], p[2]]], Object.assign({ nl: true, ref: [p[0], p[1], p[2] - 1] }, o)); }
+    }
+    // a mooring winch across the ship: bed, two rope drums with flanges, warping head, gear box and motor; chain: a windlass
+    function winch(x, y, z, sg, o, chain) {
+      const g = Object.assign({ co: STEEL }, o), k = Object.assign({ co: DARK }, o), rope = Object.assign({ co: '#C8B48A' }, o), c = [x, 0, z + 1.05], Yy = (a, b, r, q, n) => cyl(c, 1, Math.min(y + sg * a, y + sg * b), Math.max(y + sg * a, y + sg * b), r, q, n || 12);
+      slab([x - 1, Math.min(y - sg * 0.2, y + sg * 5), z], [x + 1, Math.max(y - sg * 0.2, y + sg * 5), z + 0.22], k);
+      Yy(-0.1, 5.1, 0.13, k, 10);
+      for (const d of [0.9, 2.6]) { Yy(d + 0.1, d + 1.2, 0.5, d > 2 || !chain ? rope : k); for (const e of [d, d + 1.2]) Yy(e, e + 0.1, 0.85, g, 18); }
+      Yy(4.4, 5.1, 0.32, g); rbox([x - 0.6, Math.min(y, y + sg * 0.75), z + 0.2], [x + 0.6, Math.max(y, y + sg * 0.75), z + 1.8], 0.12, g); rbox([x - 1.5, Math.min(y + sg * 0.1, y + sg * 0.65), z + 0.3], [x - 0.6, Math.max(y + sg * 0.1, y + sg * 0.65), z + 1.1], 0.15, k);
+    }
+    function bollard(x, y, z, o) { slab([x - 1, y - 0.35, z], [x + 1, y + 0.35, z + 0.15], Object.assign({ co: DARK }, o)); for (const d of [-0.55, 0.55]) turned([x + d, y, 0], 2, [[z + 0.1, 0.24], [z + 0.85, 0.24], [z + 1, 0.33]], Object.assign({ co: DARK }, o), 9); }
+    // a fairlead with two upright rollers at the deck edge
+    function fairlead(x, z, sg, o) { const y = sg * (Y(x, z) - 0.4); slab([x - 0.8, y - 0.3, z], [x + 0.8, y + 0.3, z + 0.2], Object.assign({ co: DARK }, o)); for (const d of [-0.45, 0.45]) cyl([x + d, y, 0], 2, z + 0.15, z + 0.8, 0.2, Object.assign({ co: '#A9B4BA', mt: METAL }, o), 8); }
+    const mushroom = (x, y, z, r, o) => turned([x, y, 0], 2, [[z, r * 0.7], [z + r * 2.6, r * 0.7], [z + r * 2.6, r * 1.3], [z + r * 3.1, r * 1.25], [z + r * 3.7, 0]], Object.assign({ co: RAIL }, o), 10);
+    return { bar, cyl, slab, rail, stairs, winch, bollard, fairlead, mushroom };
+  }
+
   // ---------------- the bulk carrier, in metres: x forward from the transom, y to port, z up from the keel. A Panamax type
   // ship, 229 m long and 32.2 m wide. Everything in the hull goes through P, so the holds follow the plating at the ends.
   function bulk() {
@@ -366,47 +412,7 @@ const H3D = (() => {
     { const a = Y(XF, DP), b = Y(XF, FC); A([[XF, a, DP], [XF, b, FC], [XF, -b, FC], [XF, -a, DP]], { n: 11, co: WHITE, ci: IN, ref: [215, 0, 21] });
       for (const y of [-6, 6]) A([[XF - 0.05, y - 0.45, DP + 0.2], [XF - 0.05, y + 0.45, DP + 0.2], [XF - 0.05, y + 0.45, DP + 2.1], [XF - 0.05, y - 0.45, DP + 2.1]], { n: 11, co: STEEL, nl: true, ref: [215, y, 21] }); }
 
-    // ---- small things used all over the ship
-    // a straight square bar
-    function bar(a, b, r, o) {
-      const d = norm(sub(b, a)), u = norm(cross(d, Math.abs(d[2]) > 0.9 ? [1, 0, 0] : [0, 0, 1])), v = cross(d, u), c = (p, i) => p.map((x, k) => x + r * ((i & 2 ? 1 : -1) * u[k] + ((i + 1) & 2 ? 1 : -1) * v[k])), m = a.map((x, k) => (x + b[k]) / 2);
-      if (r < 0.05) { const e = (p, i) => p.map((x, k) => x + r * 1.3 * (u[k] * Math.cos(i * 2.0944) + v[k] * Math.sin(i * 2.0944))); for (let i = 0; i < 3; i++) A([e(a, i), e(b, i), e(b, i + 1), e(a, i + 1)], Object.assign({ nl: true }, o, { ref: m })); return; }
-      for (let i = 0; i < 4; i++) A([c(a, i), c(b, i), c(b, (i + 1) % 4), c(a, (i + 1) % 4)], Object.assign({ nl: true }, o, { ref: m }));
-    }
-    // a plain cylinder and a plain box, for small things there are many of; map moves the finished box
-    const cyl = (c, k, a0, a1, r, o, sg) => turned(c, k, [[a0, r], [a1, r]], o, sg || 10);
-    function slab(lo, hi, o, map, skip) {
-      const m = map || ((p) => p), c = (i) => m([0, 1, 2].map((k) => (i >> k & 1 ? hi : lo)[k])), ref = m(lo.map((v, k) => (v + hi[k]) / 2));
-      [[0, 2, 6, 4], [1, 3, 7, 5], [0, 1, 5, 4], [2, 3, 7, 6], [0, 1, 3, 2], [4, 5, 7, 6]].forEach((f, i) => { if (i !== 4 || skip === false) A(f.map(c), Object.assign({ nl: true }, o, { ref })); }); // no bottom, unless asked for
-    }
-    // a guard rail along a path, with posts about every gap metres
-    function rail(path, o, gap, h) {
-      o = Object.assign({ co: RAIL }, o); h = h || 1.05; const up = (p, z) => [p[0], p[1], p[2] + z];
-      for (let i = 0; i < path.length; i++) {
-        bar(path[i], up(path[i], h), 0.044, o); if (!i) continue;
-        const a = path[i - 1], b = path[i], n = Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]) / (gap || 2.4)));
-        for (let j = 1; j < n; j++) { const p = a.map((v, k) => v + (b[k] - v) * j / n); bar(p, up(p, h), 0.045, o); }
-        for (const z of [h, h * 0.52]) bar(up(a, z), up(b, z), 0.045, o);
-      }
-    }
-    function stairs(a, b, w, o) { // from a up to b, w wide across the run
-      const s = norm(cross([b[0] - a[0], b[1] - a[1], 0], [0, 0, 1])).map((v) => v * w / 2), n = Math.round((b[2] - a[2]) / 0.35), at = (t, sg) => a.map((v, k) => v + (b[k] - v) * t + s[k] * sg);
-      for (const sg of [1, -1]) { bar(at(0, sg), at(1, sg), 0.06, o); bar(at(0, sg).map((v, k) => v + (k === 2 ? 1 : 0)), at(1, sg).map((v, k) => v + (k === 2 ? 1 : 0)), 0.04, o); }
-      for (let i = 1; i < n; i++) { const p = at(i / n, 1), q = at(i / n, -1), d = [(b[0] - a[0]) / n * 0.4, (b[1] - a[1]) / n * 0.4]; A([[p[0] - d[0], p[1] - d[1], p[2]], [q[0] - d[0], q[1] - d[1], q[2]], [q[0] + d[0], q[1] + d[1], q[2]], [p[0] + d[0], p[1] + d[1], p[2]]], Object.assign({ nl: true, ref: [p[0], p[1], p[2] - 1] }, o)); }
-    }
-    // a mooring winch across the ship: bed, two rope drums with flanges, warping head, gear box and motor; chain: a windlass
-    function winch(x, y, z, sg, o, chain) {
-      const g = Object.assign({ co: STEEL }, o), k = Object.assign({ co: DARK }, o), rope = Object.assign({ co: '#C8B48A' }, o), c = [x, 0, z + 1.05], Yy = (a, b, r, q, n) => cyl(c, 1, Math.min(y + sg * a, y + sg * b), Math.max(y + sg * a, y + sg * b), r, q, n || 12);
-      slab([x - 1, Math.min(y - sg * 0.2, y + sg * 5), z], [x + 1, Math.max(y - sg * 0.2, y + sg * 5), z + 0.22], k);
-      Yy(-0.1, 5.1, 0.13, k, 10);
-      for (const d of [0.9, 2.6]) { Yy(d + 0.1, d + 1.2, 0.5, d > 2 || !chain ? rope : k); for (const e of [d, d + 1.2]) Yy(e, e + 0.1, 0.85, g, 18); }
-      Yy(4.4, 5.1, 0.32, g); rbox([x - 0.6, Math.min(y, y + sg * 0.75), z + 0.2], [x + 0.6, Math.max(y, y + sg * 0.75), z + 1.8], 0.12, g); rbox([x - 1.5, Math.min(y + sg * 0.1, y + sg * 0.65), z + 0.3], [x - 0.6, Math.max(y + sg * 0.1, y + sg * 0.65), z + 1.1], 0.15, k);
-    }
-    function bollard(x, y, z, o) { slab([x - 1, y - 0.35, z], [x + 1, y + 0.35, z + 0.15], Object.assign({ co: DARK }, o)); for (const d of [-0.55, 0.55]) turned([x + d, y, 0], 2, [[z + 0.1, 0.24], [z + 0.85, 0.24], [z + 1, 0.33]], Object.assign({ co: DARK }, o), 9); }
-    // a fairlead with two upright rollers at the deck edge
-    function fairlead(x, z, sg, o) { const y = sg * (Y(x, z) - 0.4); slab([x - 0.8, y - 0.3, z], [x + 0.8, y + 0.3, z + 0.2], Object.assign({ co: DARK }, o)); for (const d of [-0.45, 0.45]) cyl([x + d, y, 0], 2, z + 0.15, z + 0.8, 0.2, Object.assign({ co: '#A9B4BA', mt: METAL }, o), 8); }
-    const mushroom = (x, y, z, r, o) => turned([x, y, 0], 2, [[z, r * 0.7], [z + r * 2.6, r * 0.7], [z + r * 2.6, r * 1.3], [z + r * 3.1, r * 1.25], [z + r * 3.7, 0]], Object.assign({ co: RAIL }, o), 10);
-
+    const { bar, cyl, slab, rail, stairs, winch, bollard, fairlead, mushroom } = gear(A, { rbox, turned }, Y);
     // ---- the cargo area, hold by hold
     const CUT = { cut: true };
     for (let h = 0; h < NH; h++) {
@@ -1040,7 +1046,8 @@ const H3D = (() => {
   }
 
   // ---------------- drawing: WebGL with a depth buffer, numbers and the part name on a 2D canvas above it
-  const MODELS = { hull, bulk, bridgeplan: bridge, engineroom, cargohold }, BUILT = {};
+/*SHIPS3D*/
+  const MODELS = { hull, bulk, bridgeplan: bridge, engineroom, cargohold, container, tug, yacht }, BUILT = {};
   const model = (id) => BUILT[id] || (BUILT[id] = finish(MODELS[id]()));
   const V = { yaw: -0.72, pitch: 0.4, zoom: 1, part: 0, hover: 0, numbers: true, peel: 0, spread: 0, spreadTo: 0, cv: null, ui: null, gl: null, M: null, dirty: false, dots: [], cw: 1000, ch: 560, name: String, pick: () => {} };
   const hidden = (n) => V.M.tag[n] && V.M.tag[n] <= V.peel;

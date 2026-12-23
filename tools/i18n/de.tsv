@@ -3929,3 +3929,84 @@ fh0g2u	Alle Bedienelemente
 6nj4eg	Tasten und Controller
 18nz86k	Zum Umsehen ziehe mit der rechten Maustaste oder im Vollbild mit zwei Fingern. Dort zoomt auch das Mausrad. Wechselst du die Ansicht, steht das Bild wieder gerade.
 1wpgllm	Fahre unter Motor langsam gegen den Wind zur orangen Markierung hinter der kleinen Insel und halte dort an.
+11stc0r	Leckstabilität
+15dd8og	Wasser dringt ein
+1nal5iu	Durch ein Loch unter der Wasserlinie strömt das Meer herein. Wasserdichte Schotten halten das Wasser in einem Raum. Dieser Teil des Rumpfes trägt das Schiff nicht mehr mit, also sinkt es etwas tiefer, bis der übrige Rumpf sein Gewicht trägt. Ohne Schotten würde das Wasser durch das ganze Schiff laufen.
+35xq96	Zwei Wege, es zu berechnen
+1sxoh2v	Nimm ein kastenförmiges Schiff, 100 m lang, mit 6 m Tiefgang. Mittschiffs läuft ein leerer Raum von 20 m Länge voll. Verlorener Auftrieb: Dieser Raum gehört jetzt zum Meer, und die anderen 80 m müssen das Schiff tragen. Zusätzliches Gewicht: Der Rumpf ist ganz, hat aber 3.075 t Wasser an Bord. Beides ergibt denselben neuen Tiefgang: 7,5 m.
+3iv0u8	Flutbarkeit
+ro2k8q	In einem Raum mit Ladung oder Maschinen ist weniger Platz für Wasser. Die Flutbarkeit ist der Teil eines Raumes, den Wasser füllen kann. Mit Ladung im gefluteten Raum unseres Schiffes können 70 % volllaufen, und es sinkt auf 7,0 m statt auf 7,5 m. Die Sicherheitsregeln geben für jede Art von Raum einen Wert an.
+n8uyoq	Trimm und Krängung
+1nebkxt	Wasser mittschiffs lässt das Schiff gleichmäßig sinken. Wasser an einem Ende kippt es: Hier bringt ein gefluteter Raum von nur 10 m den Bug von 6 m auf 9,5 m. Wasser auf einer Seite lässt es krängen. Erreicht das Meer die Oberkante eines Schotts oder eine offene Tür, läuft auch der nächste Raum voll. So ging 1912 die Titanic unter.
+j41l00	Warum die Schotten dort stehen, wo sie stehen
+58wvrl	Der Bug wird am häufigsten getroffen, deshalb steht das Kollisionsschott dicht dahinter, bei etwa 5 bis 8 % der Länge. Das Achterpiekschott schützt die Stelle, an der die Propellerwelle den Rumpf verlässt. Der Maschinenraum hat an jedem Ende ein Schott. Die übrigen halten jeden Laderaum so kurz, dass das Schiff mit einem gefluteten Raum schwimmen kann.
+1wuw171	Hier dringt das Meer ein
+10d5zln	Die anderen Räume bleiben trocken
+1q6cta5	Verlorener Auftrieb: Der beschädigte Teil gehört zum Meer
+njxteo	80 m Rumpf tragen das Schiff
+zw3a8o	7,5 m
+1l1qdd3	Zusätzliches Gewicht: Das Wasser gehört zum Schiff
+14x8qms	3.075 t mehr an Bord
+omfejc	Leerer Raum: Tiefgang 7,5 m
+1235f4c	Mit Ladung: Tiefgang 7,0 m
+yoz3n5	Wie viel eines Raumes kann Wasser füllen?
+6yk3oi	Leerer Tank
+ll732a	Raum mit Trockenladung, voll beladen
+1ozoas5	Wasser an einem Ende: Es trimmt
+195puk9	Heck 4,4 m, Bug 9,5 m tief
+18b57wn	Wasser auf einer Seite: Es krängt
+7rqpuu	Krängung 12°
+wq0xyx	Achterpiekschott
+o8yd9x	Schotten zwischen den Laderäumen
+pfpn4m	SOLAS, Kapitel II-1, Teil B-1 (Regeln 4 bis 8-1)
+159plng	Leckstabilität: Viele mögliche Schäden werden danach gewichtet, wie wahrscheinlich sie sind. Regel 7-3 nennt die Flutbarkeiten.
+ewekq5	SOLAS, Kapitel II-1, Regel 12
+1hvxb8w	Wo das Kollisionsschott stehen muss, und die Schotten um Maschinenraum und Welle.
+szs7mz	Lehrbuch: geflutete Abteilungen, Flutbarkeit, verlorener Auftrieb und zusätzliches Gewicht.
+1i1ev13	Ein kastenförmiges Schiff ist {L} m lang und {B} m breit und schwimmt mit {T} m Tiefgang, KG {KG} m. Mittschiffs wird ein {l} m langer Raum über die volle Breite und Höhe geflutet. Seine Flutbarkeit ist {m}, auch an der Wasseroberfläche. Berechne das neue GM mit der Methode des verlorenen Auftriebs.
+1xm2cu9	Rumpflänge, die das Schiff noch trägt: L − μ · l = {L} − {m} × {l} = {e} m.
+121vxsv	Das Gewicht hat sich nicht geändert, also ist das Volumen gleich: {L} × {B} × {T} = {V} m³. Neuer Tiefgang: {L} × {T} ÷ {e} = {T1} m.
+55142y	KB = {T1} ÷ 2 = {KB} m.
+8zyahx	Der Wasserlinienfläche fehlt der geflutete Teil: I = {e} × {B}³ ÷ 12 = {I} m⁴. BM = {I} ÷ {V} = {BM} m.
+11y89x5	KM = {KB} + {BM} = {KM} m. G hat sich nicht bewegt, also GM = {KM} − {KG} = {GM} m.
+d0suyt	B steigt, weil das Schiff tiefer liegt, aber BM sinkt, weil die Wasserlinienfläche kleiner ist. Beides wirkt gegeneinander.
+a6ha9f	Durch ein Loch strömt das Meer in einen Laderaum. Warum läuft das Schiff nicht ganz voll?
+13u6xhy	Die Luft im Schiff drückt das Wasser hinaus
+ypaqhd	Wasserdichte Schotten halten das Wasser in diesem Raum
+5xcny1	Stahl ist leichter als Wasser
+1oyb62x	Die Schotten teilen den Rumpf in getrennte wasserdichte Räume, also bleiben die anderen trocken und halten das Schiff über Wasser.
+5zdlng	Derselbe Laderaum läuft zweimal voll: einmal leer, einmal mit Ladung. Wann sinkt das Schiff tiefer?
+16ebc6n	Wenn Ladung im Raum ist
+1fsdohk	Wenn der Raum leer ist
+1o2ypft	Es macht keinen Unterschied
+bl1por	Ladung braucht Platz, also passt weniger Wasser hinein. Beim leeren Raum geht mehr Auftrieb verloren.
+1nteqrx	Warum steht das Kollisionsschott dicht hinter dem Bug?
+atnta3	Um die Ankerkette trocken zu halten
+n70sg3	Der Bug wird am häufigsten getroffen, und dann läuft nur ein kleiner Raum voll
+1gqe1na	Um das Schiff schneller zu machen
+1ntghbw	Bei einer Kollision wird zuerst der Bug beschädigt. Steht das Schott dicht dahinter, geht wenig Auftrieb verloren, und das Schiff trimmt nur wenig.
+1vjdl8a	Der Auftrieb ist so groß wie das Gewicht des verdrängten Wassers. Ein gefluteter Raum verdrängt kein Wasser. Das Schiff wiegt so viel wie vorher, also muss der übrige Rumpf tiefer sinken, um gleich viel Wasser zu verdrängen.
+d6qs4b	Abteilung
+1o99mmg	Ein Raum zwischen zwei wasserdichten Schotten.
+a3m8m7	Flutbarkeit (μ)
+93xvid	Der Teil eines Raumes, den Wasser füllen kann, von 0 bis 1. Ein leerer Raum hat fast 1, ein Raum voller Vorräte etwa 0,6.
+pbmvtz	Verlorener Auftrieb
+wbsp1t	Ein Rechenweg: Der geflutete Raum gehört nicht mehr zum Schiff. Gewicht und G bleiben gleich.
+18fiid7	Zusätzliches Gewicht
+rnp5qh	Ein anderer Rechenweg: Das Wasser im Schiff zählt als Ladung mit freier Oberfläche. Gewicht und G ändern sich.
+1olgt25	Trimm: Ein Ende liegt tiefer als das andere. Krängung: Das Schiff neigt sich zur Seite.
+1qlbu54	Fortschreitende Flutung
+kvzecv	Wasser, das sich von einem Raum in den nächsten ausbreitet, über ein Schott oder durch eine offene Tür oder Leitung.
+c4ctg9	l, μ
+1a2y8jp	Länge eines gefluteten Raumes (m) und seine Flutbarkeit: der Teil, den Wasser füllen kann (ohne Einheit)
+1t15jmv	Verlorener Auftrieb, kastenförmiger Rumpf
+122ll2v	T₁ = L · T / (L − μ · l)
+gjspha	I₁ = (L − μ · l) · B³ / 12
+gt4oyi	BM₁ = I₁ / ∇
+c1769f	w = ρ · μ · l · B · T₁
+tp7k51	Δ₁ = Δ + w
+1lkjp7y	Für einen Raum mittschiffs über die volle Breite und Höhe. Das Gewicht bleibt gleich, also bleibt das tragende Volumen L·B·T. Dafür steht nur noch die Länge L − μ·l bereit, also wächst der Tiefgang. Der geflutete Teil der Wasserlinienfläche zählt nicht mehr, also sinkt I. G bewegt sich nicht.
+1ypjrui	Das Wasser zählt als Gewicht an Bord, das den Raum bis zur neuen Wasserlinie T₁ füllt. T₁ hängt von w ab und w von T₁, also löse beide zusammen oder schrittweise. Berücksichtige die freie Oberfläche. GM fällt anders aus als beim verlorenen Auftrieb, aber das aufrichtende Moment Δ·GM ist dasselbe.
+tjkk75	Ohne Deckscontainer
+16mwzu4	Ohne Segel
+jltgvm	Deck und Seite aufgeschnitten

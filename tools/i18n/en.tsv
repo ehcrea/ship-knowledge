@@ -204,6 +204,17 @@ o9cpvi	Why BM = I / ∇
 9dgfdt	Heel the ship by a small angle φ. A wedge of hull comes out of the water on one side and an equal wedge goes in on the other. That moves the centre of buoyancy from B to B₁. The wider the waterplane, the further it moves, and the higher the metacentre M lies above B.
 1xdk6zk	The hydrostatic curves
 1t4i0y0	Repeat the sums for every draught and draw the results as curves. The officer reads the draught marks, goes across at that draught and finds the displacement, TPC, KM and the other values. Try it in the lab below.
+11stc0r	Damage stability
+15dd8og	Water comes in
+1nal5iu	A hole below the waterline lets the sea in. Watertight bulkheads keep the water in one space. That part of the hull no longer helps to carry the ship, so she sinks a little deeper until the rest of the hull carries her weight. Without bulkheads the water would run through the whole ship.
+35xq96	Two ways to work it out
+1sxoh2v	Take a box-shaped ship, 100 m long with a draught of 6 m. An empty space 20 m long floods amidships. Lost buoyancy: that space now belongs to the sea, and the other 80 m must carry the ship. Added weight: the hull is whole, but has 3,075 t of water on board. Both give the same new draught, 7.5 m.
+3iv0u8	Permeability
+ro2k8q	A space with cargo or machines in it has less room for water. Permeability is the part of a space that water can fill. With cargo in the flooded space of our ship, 70% of it can fill, and she sinks to 7.0 m instead of 7.5 m. The safety rules give a value for each kind of space.
+n8uyoq	Trim and heel
+1nebkxt	Water amidships makes her sink level. Water at one end tips her: here a flooded space of only 10 m takes the bow from 6 m to 9.5 m. Water at one side makes her heel. If the sea reaches the top of a bulkhead or an open door, the next space floods too. That is how the Titanic was lost in 1912.
+j41l00	Why the bulkheads are where they are
+58wvrl	The bow is hit most often, so the collision bulkhead stands close behind it, at about 5 to 8% of the length. The aft peak bulkhead guards the place where the propeller shaft leaves the hull. The engine room has a bulkhead at each end. The others keep each hold short enough that the ship can float with a space flooded.
 153kggc	Hull materials
 1ea4gpw	Steel
 1yhvnci	Almost every large ship is built of steel. It is strong, cheap and easy to weld, and a shipyard can repair it almost anywhere. Its weak points are its weight and rust: sea water and air attack it, so it must be painted and protected.
@@ -490,6 +501,26 @@ cz8ic3	21 knots: 9.9 days for 5,000 nautical miles
 1f2t4gt	1,200 t of fuel
 13zbr9f	17 knots: 12.3 days
 14h0j29	740 t of fuel
+1wuw171	The sea comes in here
+10d5zln	The other spaces stay dry
+1q6cta5	Lost buoyancy: the damaged part belongs to the sea
+njxteo	80 m of hull carries the ship
+zw3a8o	7.5 m
+1l1qdd3	Added weight: the water belongs to the ship
+14x8qms	3,075 t more on board
+omfejc	Empty space: draught 7.5 m
+1235f4c	With cargo: draught 7.0 m
+yoz3n5	How much of a space can water fill?
+6yk3oi	Empty tank
+y7yzlq	Engine room
+ll732a	Hold with dry cargo, fully loaded ship
+1ozoas5	Water at one end: she trims
+195puk9	Stern 4.4 m, bow 9.5 m deep
+18b57wn	Water at one side: she heels
+7rqpuu	Heel 12°
+1f3owjn	Collision bulkhead
+wq0xyx	Aft peak bulkhead
+o8yd9x	Bulkheads between the holds
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -742,6 +773,11 @@ m4bpvj	IMO Intact Stability Code 2008 (IS Code), Part A, 2.2
 lzazae	Textbook: centre of gravity, metacentre, GZ curves and free surface.
 vnbl7z	The largest righting lever should come at an angle of heel of 25° or more.
 1i5jo36	Textbook: Simpson's rules, TPC, trim, hydrostatic curves and KN cross curves.
+pfpn4m	SOLAS, Chapter II-1, Part B-1 (Regulations 4 to 8-1)
+159plng	Damage stability: many possible damages are weighed by how likely they are. Regulation 7-3 gives the permeabilities.
+ewekq5	SOLAS, Chapter II-1, Regulation 12
+1hvxb8w	Where the collision bulkhead must stand, and the bulkheads around the engine room and the shaft.
+szs7mz	Textbook: flooded compartments, permeability, lost buoyancy and added weight.
 1gfswu8	J. Holtrop and G. G. J. Mennen, An approximate power prediction method, International Shipbuilding Progress 29 (1982)
 ibcl7k	The method behind the lab: resistance worked out from the main sizes of a ship.
 8fyfxe	ITTC Recommended Procedure 7.5-02-02-01, Resistance Test
@@ -1006,6 +1042,28 @@ h3r5au	Put λ = L: v = √(g · L / 2π) = √({g} × {L} ÷ 2π) = {v} m/s.
 1vz9osr	In knots: {v} ÷ {c} = {k}.
 1lfvbrj	Cargo ships stay well below this speed. Only fast ships with slender or planing hulls go beyond it.
 xxd0mk	knots
+1i1ev13	A box-shaped ship is {L} m long and {B} m wide and floats at a draught of {T} m, with KG {KG} m. A space {l} m long, over her full breadth and depth, is flooded amidships. Its permeability is {m}, also at the water surface. Find her new GM with the lost buoyancy method.
+1xm2cu9	Length of hull that still carries her: L − μ · l = {L} − {m} × {l} = {e} m.
+121vxsv	Her weight has not changed, so the volume is the same: {L} × {B} × {T} = {V} m³. New draught: {L} × {T} ÷ {e} = {T1} m.
+55142y	KB = {T1} ÷ 2 = {KB} m.
+8zyahx	The waterplane has lost the flooded part: I = {e} × {B}³ ÷ 12 = {I} m⁴. BM = {I} ÷ {V} = {BM} m.
+11y89x5	KM = {KB} + {BM} = {KM} m. G has not moved, so GM = {KM} − {KG} = {GM} m.
+d0suyt	B rises because she floats deeper, but BM falls because the waterplane is smaller. The two work against each other.
+a6ha9f	A hole lets the sea into one hold. Why does the ship not fill up completely?
+13u6xhy	The air in the ship pushes the water out
+ypaqhd	Watertight bulkheads keep the water in that hold
+5xcny1	Steel is lighter than water
+1oyb62x	The bulkheads divide the hull into separate watertight spaces, so the others stay dry and keep her afloat.
+5zdlng	The same hold floods twice: once empty, once with cargo in it. When does the ship sink deeper?
+16ebc6n	When the hold has cargo in it
+1fsdohk	When the hold is empty
+1o2ypft	It makes no difference
+bl1por	Cargo takes up room, so less water fits in. Of the empty hold, more buoyancy is lost.
+1nteqrx	Why does the collision bulkhead stand close behind the bow?
+atnta3	To keep the anchor chain dry
+n70sg3	The bow is hit most often, and only a small space then floods
+1gqe1na	To make the ship faster
+1ntghbw	In a collision the bow is damaged first. With the bulkhead close behind it, little buoyancy is lost and she trims only a little.
 qqjvnz	What holds a big cargo ship back most at her normal speed?
 1r7l88z	The wind on the deckhouse
 1fcffmr	The waves she makes
@@ -1394,13 +1452,14 @@ k8ns1l	A flapping luff means the sail is too far out for this course.
 19jk72l	The keel comes out of the water
 10t7b2u	The boom can sweep across fast and hard
 1k63jx9	That is why the sheet is pulled in first and everyone keeps their head down.
+qrcjkj	Archimedes' principle
+1vjdl8a	The upward push of the water equals the weight of the water pushed aside. A flooded space pushes no water aside. The ship weighs as much as before, so the rest of the hull must go deeper to push aside the same amount.
 1jamndy	Power
 anepsy	Power is work per second: force times distance, divided by time, which is force times speed. A cyclist feels the same. Going twice as fast takes far more than twice the effort, because the resistance grows as well.
 1lu1quu	Area under a curve
 11pv42h	The wet area of each slice, drawn along the length of the ship, gives a curve. The area under that curve is the volume. Cutting it into strips and adding them up is integration, the way you find the distance travelled from a graph of speed against time.
 u9hdll	Moments and centre of gravity
 r5gxdx	A force that acts at a distance from a pivot makes a turning effect, a moment: force times distance. The righting moment is the weight of the ship times GZ. It is the same idea as a seesaw.
-qrcjkj	Archimedes' principle
 ckje7h	A floating body pushes aside its own weight of water. Load 1,000 tonnes of cargo and the ship sinks until she pushes aside 1,000 tonnes more water.
 1q5zigr	Density
 1u7u822	Density is mass divided by volume. Sea water (about 1.025 t/m³) is denser than fresh water (1.000 t/m³), so the same ship has to push aside more volume of fresh water, and floats deeper.
@@ -1424,6 +1483,17 @@ n3u72p	Friction and the direction of a force
 g9puu2	Strength, density, stiffness and resistance to corrosion decide which material suits which job. A light, strong material suits a fast boat, a cheap, easy-to-weld one a big cargo ship.
 1pq9a3h	Splitting a force into parts
 1rp8qzo	One slanting force can be split into two at right angles. The pull of the sail has a large sideways part and a small forward part. The keel balances the first, so only the second is left to move the yacht.
+d6qs4b	Compartment
+1o99mmg	A space between two watertight bulkheads.
+a3m8m7	Permeability (μ)
+93xvid	The part of a space that water can fill, from 0 to 1. An empty space has almost 1, a space full of stores about 0.6.
+pbmvtz	Lost buoyancy
+wbsp1t	A way to calculate: the flooded space no longer belongs to the ship. Her weight and G stay the same.
+18fiid7	Added weight
+rnp5qh	Another way to calculate: the water in the ship counts as cargo, with a free surface. Her weight and G change.
+1olgt25	Trim: one end is deeper than the other. Heel: the ship leans to one side.
+1qlbu54	Progressive flooding
+kvzecv	Water that spreads from one space to the next, over a bulkhead or through an open door or pipe.
 2410g	Resistance
 26kwrp	The force that holds the ship back. At a steady speed, the thrust of the propeller must equal it.
 1brr29j	Knot
@@ -1517,6 +1587,8 @@ gdrxn4	F, M
 7x2kw4	second moment of area of the hull section (m⁴), distance from the neutral axis (m), section modulus (m³)
 jfpi7m	σ
 1nsrqr1	bending stress (MPa)
+c4ctg9	l, μ
+1a2y8jp	length of a flooded space (m) and its permeability: the part that water can fill (no unit)
 1vfqjm1	v
 nvj136	speed of the ship (m/s); one knot is 0.514 m/s
 3xnb4x	R_T, R_F
@@ -1605,6 +1677,14 @@ acuyx5	area under GZ, 0°–30°: ≥ 0.055 m·rad
 1lxiv9w	largest GZ at 25° or more
 1sur7q7	GM₀ ≥ 0.15 m
 upvtin	The areas are energy: how much work wind and waves must do to heel the ship that far. The criteria come from statistics of ships that survived and ships that capsized. 40° is replaced by the angle at which water floods in, if that is smaller.
+1t15jmv	Lost buoyancy, box-shaped hull
+122ll2v	T₁ = L · T / (L − μ · l)
+gjspha	I₁ = (L − μ · l) · B³ / 12
+gt4oyi	BM₁ = I₁ / ∇
+1lkjp7y	For a space amidships, over the full breadth and depth. Her weight stays the same, so the volume that carries her stays L·B·T. Only the length L − μ·l is left to provide it, so the draught grows. The flooded part of the waterplane no longer counts, so I falls. G does not move.
+c1769f	w = ρ · μ · l · B · T₁
+tp7k51	Δ₁ = Δ + w
+1ypjrui	The water counts as a weight on board that fills the space up to the new waterline T₁. T₁ depends on w and w on T₁, so solve them together or step by step. Take the free surface of the water into account. GM comes out different from the lost buoyancy method, but the righting moment Δ·GM is the same.
 y2of1e	Resistance and propulsion
 1my7855	Friction (ITTC-57)
 muavou	Re = v · L / ν
@@ -2078,6 +2158,9 @@ rcgk2q	Complete
 1i8gwpu	Roof off
 1syt91v	Walls off
 lhm24c	Side cut away
+tjkk75	Deck containers off
+16mwzu4	Sails off
+jltgvm	Deck and side cut away
 1f1mqdy	Hatch covers off
 dikzww	Put together
 14mysx4	Spread apart
@@ -2282,7 +2365,6 @@ rhxd0l	Automatic identification system: a radio on every large ship that sends i
 zrse1	Bridge navigational watch alarm system: an alarm that checks every few minutes that the officer on watch is awake, and calls other officers if no one answers.
 1le9ie1	Voyage data recorder (VDR)
 1sz8e1u	The ship's “black box”: it records the position, radar, alarms, radio calls and voices on the bridge, so accident investigators can find out what happened.
-y7yzlq	Engine room
 1cza6m6	Two-stroke diesel
 1c4mdid	An engine whose pistons make a power stroke on every turn of the crankshaft. Big slow ones drive the propeller directly and are the most efficient engines in the world, turning half the energy of the fuel into work.
 4it7v	Turbocharger
@@ -2369,7 +2451,6 @@ zshkk7	Breakwater
 d47e8f	An angled steel wall on the forecastle. It deflects sea water breaking over the bow and protects the deck cargo behind it.
 1tzczkh	Anchor winch
 29i1iy	The windlass, which heaves in and pays out the anchor chain. Its drums are also used to handle mooring lines.
-1f3owjn	Collision bulkhead
 uj8qq9	The strongest watertight bulkhead, just behind the bow. If the bow is holed in a collision, it stops water from flooding the rest of the ship.
 1e92peb	Deeptank
 1adpyh1	Bow thruster in nozzle

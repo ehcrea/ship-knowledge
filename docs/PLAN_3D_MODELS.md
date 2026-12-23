@@ -160,6 +160,10 @@ The new parts make further ships much cheaper to build. Suggested order:
 2. **Container ship:** the hull method of session 2, with stacks of containers, lashing bridges and cell guides.
 3. **Crude oil tanker** or **ferry,** after seeing how visitors like the first two.
 
+**Built on 23 December 2026:** the container ship, the sailing yacht and, instead of a tanker or ferry, the seagoing tug
+(`tools/drawings/ships3d.js`). They have 32,484, 11,193 and 22,565 triangles and build in under 60 ms, inside the limits above.
+The 30 kB download limit covered sessions 1 to 4 only. For session 5 the new limit is 25 kB; the three ships take about 15 kB.
+
 Each needs its numbers matched to the existing parts, a view for phones, and its own peel levels.
 
 ## 5. How each session is checked

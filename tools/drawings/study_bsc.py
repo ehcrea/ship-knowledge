@@ -32,6 +32,7 @@ SYMBOLS = [
     ('F, M', 'shear force (MN) and bending moment (MN·m)'),
     ('I, y, Z', 'second moment of area of the hull section (m⁴), distance from the neutral axis (m), section modulus (m³)'),
     ('σ', 'bending stress (MPa)'),
+    ('l, μ', 'length of a flooded space (m) and its permeability: the part that water can fill (no unit)'),
     ('v', 'speed of the ship (m/s); one knot is 0.514 m/s'),
     ('R_T, R_F', 'total resistance and friction (kN)'),
     ('S', 'wetted surface of the hull (m²)'),
@@ -101,6 +102,14 @@ SHEET = [
         ('IS Code general criteria (MSC.267(85))', ['area under GZ, 0°–30°: ≥ 0.055 m·rad', '0°–40°: ≥ 0.090 m·rad', '30°–40°: ≥ 0.030 m·rad', 'GZ ≥ 0.20 m at 30° or more', 'largest GZ at 25° or more', 'GM₀ ≥ 0.15 m'],
          'The areas are energy: how much work wind and waves must do to heel the ship that far. The criteria come from statistics of ships that survived and ships that capsized. 40° is replaced by the angle at which water floods in, if that is smaller.',
          'stability'),
+    ]),
+    ('Damage stability', [
+        ('Lost buoyancy, box-shaped hull', ['T₁ = L · T / (L − μ · l)', 'I₁ = (L − μ · l) · B³ / 12', 'BM₁ = I₁ / ∇'],
+         'For a space amidships, over the full breadth and depth. Her weight stays the same, so the volume that carries her stays L·B·T. Only the length L − μ·l is left to provide it, so the draught grows. The flooded part of the waterplane no longer counts, so I falls. G does not move.',
+         'damage'),
+        ('Added weight', ['w = ρ · μ · l · B · T₁', 'Δ₁ = Δ + w'],
+         'The water counts as a weight on board that fills the space up to the new waterline T₁. T₁ depends on w and w on T₁, so solve them together or step by step. Take the free surface of the water into account. GM comes out different from the lost buoyancy method, but the righting moment Δ·GM is the same.',
+         'damage'),
     ]),
     ('Resistance and propulsion', [
         ('Friction (ITTC-57)', ['Re = v · L / ν', 'C_F = 0.075 / (log₁₀ Re − 2)²', 'R_F = ½ · ρ · v² · S · C_F'],
