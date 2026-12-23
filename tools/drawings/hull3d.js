@@ -62,14 +62,25 @@ const H3D = (() => {
       [lo, hi] = [lo.map((v, k) => Math.min(v, hi[k])), hi.map((v, k) => Math.max(v, lo[k]))]; skip = skip || ''; seg = seg || 1; map = map || ((p) => p);
       r = Math.min(r, ...[0, 1, 2].map((k) => (hi[k] - lo[k]) * 0.49));
       const il = lo.map((v, k) => (skip.includes(k + '-') ? v : v + r)), ih = hi.map((v, k) => (skip.includes(k + '+') ? v : v - r));
+      const put = (q) => { const w = q.map(([p]) => map(p)); A(w, Object.assign({ nl: true }, o, { ref: null, vn: q.map(([p, n], m) => { const e = map([p[0] + n[0] * 0.01, p[1] + n[1] * 0.01, p[2] + n[2] * 0.01]); return norm(dir(w[m], sub(e, w[m]))); }) })); };
+      if (seg === 1) { // six faces, a bevel along each edge and a small triangle at each corner, shaded round
+        const at = (k, sk, v) => { const p = [0, 0, 0], n = [0, 0, 0]; for (let j = 0; j < 3; j++) p[j] = v[j] < 0 ? il[j] : ih[j]; p[k] = sk < 0 ? lo[k] : hi[k]; n[k] = sk; return [p, n]; };
+        const sides = [0, 1, 2].map((k) => [-1, 1].filter((e) => !skip.includes(k + (e < 0 ? '-' : '+')))), v3 = (k, a, u, b, w, c) => { const v = [0, 0, 0]; v[k] = a; v[u] = b; v[w] = c; return v; };
+        for (let k = 0; k < 3; k++) {
+          const u = (k + 1) % 3, w = (k + 2) % 3;
+          for (const e of sides[k]) put([[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([b, c]) => at(k, e, v3(k, e, u, b, w, c))));
+          for (const b of sides[u]) for (const c of sides[w]) put([at(u, b, v3(k, -1, u, b, w, c)), at(u, b, v3(k, 1, u, b, w, c)), at(w, c, v3(k, 1, u, b, w, c)), at(w, c, v3(k, -1, u, b, w, c))]);
+        }
+        for (const a of sides[0]) for (const b of sides[1]) for (const c of sides[2]) put([at(0, a, [a, b, c]), at(1, b, [a, b, c]), at(2, c, [a, b, c])]);
+        return;
+      }
       const st = [0, 1, 2].map((k) => { const d = []; for (let j = seg; j >= 0; j--) d.push(r * Math.tan(Math.PI / 4 * j / seg)); return (il[k] > lo[k] ? d.map((v) => il[k] - v) : [lo[k]]).concat(ih[k] < hi[k] ? d.map((v) => ih[k] + v).reverse() : [hi[k]]); });
       const pt = (p) => { const q = p.map((v, k) => Math.max(il[k], Math.min(ih[k], v))), n = norm(sub(p, q)); return [q.map((v, k) => v + n[k] * r), n]; };
       for (let k = 0; k < 3; k++) for (const s of ['-', '+']) {
         if (skip.includes(k + s)) continue;
         const u = (k + 1) % 3, v = (k + 2) % 3, a = st[u], b = st[v], P = (i, j) => { const p = [0, 0, 0]; p[k] = s === '-' ? lo[k] : hi[k]; p[u] = a[i]; p[v] = b[j]; return pt(p); };
         for (let i = 1; i < a.length; i++) for (let j = 1; j < b.length; j++) {
-          const q = [P(i - 1, j - 1), P(i, j - 1), P(i, j), P(i - 1, j)], w = q.map(([p]) => map(p));
-          A(w, Object.assign({ nl: true }, o, { ref: null, vn: q.map(([p, n], m) => { const e = map([p[0] + n[0] * 0.01, p[1] + n[1] * 0.01, p[2] + n[2] * 0.01]); return norm(dir(w[m], sub(e, w[m]))); }) }));
+          put([P(i - 1, j - 1), P(i, j - 1), P(i, j), P(i - 1, j)]);
         }
       }
     }
@@ -93,7 +104,38 @@ const H3D = (() => {
       });
       for (let i = 1; i < rows.length; i++) for (let j = 1; j <= sg; j++) { const q = [rows[i - 1][j - 1], rows[i][j - 1], rows[i][j], rows[i - 1][j]]; A(q.map((x) => x[0]), Object.assign({ nl: true }, o, { ref: null, vn: q.map((x) => dir(x[0], x[1])) })); }
     }
-    return { turned, rod, rbox, loft, tube };
+    // pipe: a tube with round bends (radius R) at the corners of its path, and a flange at each end; nf leaves the flanges out
+    const mix = (a, b, t) => a.map((v, k) => v + (b[k] - v) * t);
+    function pipe(path, r, o, R, sg, nf) {
+      const P = [path[0]], L = path.length;
+      for (let i = 1; i < L - 1; i++) {
+        const c = path[i], la = Math.hypot(...sub(path[i - 1], c)), lb = Math.hypot(...sub(path[i + 1], c)), d = Math.min(R || r * 2.2, la * 0.48, lb * 0.48), a = mix(c, path[i - 1], d / la), b = mix(c, path[i + 1], d / lb);
+        for (let j = 0; j <= 4; j++) { const t = j / 4; P.push(mix(mix(a, c, t), mix(c, b, t), t)); }
+      }
+      P.push(path[L - 1]); tube(P, r, o, sg || 10, 1);
+      if (!nf) for (const [e, f] of [[path[0], path[1]], [path[L - 1], path[L - 2]]]) { const u = norm(sub(f, e)), k = [0, 1, 2].find((j) => Math.abs(u[j]) > 0.99); if (k !== undefined) rod(e, k, Math.min(e[k], e[k] + u[k] * 1.8), Math.max(e[k], e[k] + u[k] * 1.8), r * 1.55, o, sg || 10); }
+    }
+    // holed: a flat plate with a real oval opening [u, v, ru, rv] and a rim round it. pts is its outline [u, v], P(u, v, d) a point d off its plane.
+    function holed(pts, [cu, cv, ru, rv], P, o, sg, d) {
+      sg = sg || 28; d = d === undefined ? 1.6 : d; const T = 2 * Math.PI, m = pts.length, at = (a, k) => [cu + ru * k * Math.cos(a), cv + rv * k * Math.sin(a)], an = [];
+      for (let i = 0; i < sg; i++) an.push(i / sg * T);
+      for (const [u, v] of pts) { const a = (Math.atan2((v - cv) / rv, (u - cu) / ru) + T) % T; if (!an.some((b) => Math.abs(a - b) < 1e-3)) an.push(a); }
+      an.sort((a, b) => a - b);
+      const out = (a) => { const x = ru * Math.cos(a), y = rv * Math.sin(a); let t = 1e9; for (let i = 0; i < m; i++) { const [px, py] = pts[i], ex = pts[(i + 1) % m][0] - px, ey = pts[(i + 1) % m][1] - py, q = x * ey - y * ex; if (Math.abs(q) < 1e-9) continue; const f = ((px - cu) * ey - (py - cv) * ex) / q, g = ((px - cu) * y - (py - cv) * x) / q; if (f > 0 && g > -1e-6 && g < 1 + 1e-6) t = Math.min(t, f); } return at(a, t); };
+      const rim = 'h' + ++group;
+      an.forEach((a, i) => {
+        const b = an[(i + 1) % an.length], p = at(a, 1), q = at(b, 1), O = Object.assign({ nl: true }, o); A([P(...p, 0), P(...q, 0), P(...out(b), 0), P(...out(a), 0)], O);
+        if (d) A([P(...p, -d), P(...q, -d), P(...q, d), P(...p, d)], Object.assign(O, { co: '#7F919B', ci: null, sm: rim, ref: P(...at((a + b) / 2, 2), 0) }));
+      });
+    }
+    // art: simple pictures on a screen; P(u, v, layer) is a point of the screen
+    function art(P, n) {
+      const put = (q, co, l) => A(q.map(([u, v]) => P(u, v, l || 1)), { n, co, nl: true });
+      const line = (pts, w, co, l) => { for (let i = 1; i < pts.length; i++) { const [a, b] = [pts[i - 1], pts[i]], L = Math.hypot(b[0] - a[0], b[1] - a[1]), x = -(b[1] - a[1]) / L * w / 2, y = (b[0] - a[0]) / L * w / 2; put([[a[0] + x, a[1] + y], [b[0] + x, b[1] + y], [b[0] - x, b[1] - y], [a[0] - x, a[1] - y]], co, l); } };
+      const ring = (u, v, r, w, co, a0, a1) => line(Array.from({ length: 25 }, (_, i) => { const a = (a0 || 0) + i / 24 * ((a1 === undefined ? 2 * Math.PI : a1) - (a0 || 0)); return [u + r * Math.cos(a), v + r * Math.sin(a)]; }), w, co, 2);
+      return { put, line, ring };
+    }
+    return { turned, rod, rbox, loft, tube, pipe, holed, art };
   }
 
   // Shade shared corners as one curve, and find the edges to outline: not between plates that run on into each other. An edge that
@@ -146,13 +188,7 @@ const H3D = (() => {
     const EXD = { 15: [0, 110], 14: [0, 70], 13: [0.45, 55], 12: [1, 25], 9: [1, 0], 10: [0.5, 0], 11: [0.55, 30], 7: [0.55, -20],
       19: [0.8, -40], 8: [1.15, -70], 2: [0, -80], 1: [0, -110], 5: [0, -50], 4: [0, -30], 18: [0, -30], 6: [0, 25], 16: [0, 80], 3: [0, -50] };
     const EX = (n, sg) => { const d = EXD[n] || [0, 0]; return [d[0] * sg * 80, d[1], 0]; };
-    const { polys, add: add0 } = builder((o, c) => EX(o.host || o.n, Math.abs(c[0]) < 30 ? 0 : Math.sign(c[0])));
-    // One flat polygon; holes are [x, y, rx, ry] in the section, on the plate's z.
-    function add(pts, o) {
-      const z = pts[0][2];
-      const hw = o.holes && o.holes.map(([hx, hy, rx, ry]) => { const r = []; for (let a = 0; a <= 360; a += 10) r.push(W(hx + rx * Math.cos(a * Math.PI / 180), hy + ry * Math.sin(a * Math.PI / 180), z)); return [W(hx, hy, z), r]; });
-      add0(pts, Object.assign({}, o, { hw }));
-    }
+    const { polys, add } = builder((o, c) => EX(o.host || o.n, Math.abs(c[0]) < 30 ? 0 : Math.sign(c[0])));
     // A plate along the ship: a section line swept from z0 to z1, cut at the web frames so far-first sorting holds.
     function sweep(line, z0, z1, o, ref2) {
       const zs = [z0].concat(ZS.filter((z) => z > z0 && z < z1), [z1]);
@@ -167,10 +203,17 @@ const H3D = (() => {
     const flat = (line, z, o) => add(line.map(([x, y]) => W(x, y, z)), o);
     const arc = (cx, cy, r, a0, a1) => { const o = []; for (let a = a0; a1 > a0 ? a <= a1 : a >= a1; a += a1 > a0 ? 5 : -5) o.push([cx + r * Math.cos(a * Math.PI / 180), cy + r * Math.sin(a * Math.PI / 180)]); return o; };
     const quad = (p0, p1, p2, n) => { const o = []; for (let i = 0; i <= n; i++) { const t = i / n, u = 1 - t; o.push([u * u * p0[0] + 2 * u * t * p1[0] + t * t * p2[0], u * u * p0[1] + 2 * u * t * p1[1] + t * t * p2[1]]); } return o; };
-    // Longitudinal flat bars along a plate, as in the 2D drawing.
+    const { holed, tube } = shapes((pts, o) => add(pts.map((p) => W(...p)), Object.assign({}, o, { ref: o.ref ? W(...o.ref) : null })), W);
+    // a plate across the ship with openings: cut into strips at the lines xs, one opening in each
+    const web = (line, z, o, holes, xs) => holes.forEach((h, i) => {
+      let q = line.map(([x, y]) => [500 + (x - 500) * 0.9965, y < 60 ? y + 0.9 : Math.min(y, 321.2)]); const cut = (x, sg) => { const out = []; q.forEach((a, k) => { const b = q[(k + 1) % q.length], da = (a[0] - x) * sg, db = (b[0] - x) * sg; if (da >= 0) out.push(a); if (da * db < 0) out.push([x, a[1] + (b[1] - a[1]) * da / (da - db)]); }); q = out; };
+      if (xs) { cut(xs[i], 1); cut(xs[i + 1], -1); }
+      holed(q, h, (u, v, d) => [u, v, z + d], o);
+    });
+    // T bars along a plate: the web starts just off the plate, the flange closes it.
     function longis(x1, y1, x2, y2, n, side, tag, host) {
       const dx = x2 - x1, dy = y2 - y1, ln = Math.hypot(dx, dy), nx = -dy / ln * side, ny = dx / ln * side;
-      for (let k = 1; k <= n; k++) { const t = k / (n + 1), x = x1 + dx * t, y = y1 + dy * t; sweep([[x, y], [x + nx * 8, y + ny * 8]], -LZ, LZ, { n: 17, co: STEEL, tag, host }); }
+      for (let k = 1; k <= n; k++) { const t = k / (n + 1), x = x1 + dx * t, y = y1 + dy * t; const o = { n: 17, co: STEEL, tag, host }, e = [x + nx * 8, y + ny * 8]; sweep([[x + nx, y + ny], e], -LZ, LZ, o); sweep([[e[0] - ny * 2.6, e[1] + nx * 2.6], [e[0] + ny * 2.6, e[1] - nx * 2.6]], -LZ, LZ, Object.assign({ nl: true }, o, { co: '#5B6C78' })); }
     }
     const floorLine = [[250, 292], [250, 296]].concat(arc(276, 296, 26, 180, 90), arc(724, 296, 26, 90, 0), [[750, 292]]);
 
@@ -191,13 +234,14 @@ const H3D = (() => {
       sweep(m([[640, 54], [750, 128]]), -LZ, LZ, { n: 11, co: HOLDC, ci: TANKC, tag: 3 }, [735, 70]);
       sweep(m([[650, 292], [700, 256], [750, 220]]), -LZ, LZ, { n: 7, co: HOLDC, ci: TANKC, tag: 3 }, [735, 280]);
       for (const z of WEB) {
-        flat(m([[650, 292], [750, 220], [750, 292]]), z, { n: 7, co: '#B4C8D3', holes: [[X(716), 262, 9, 13]] });
-        flat(m([[640, 54], [750, 50], [750, 128]]), z, { n: 11, co: '#B4C8D3', holes: [[X(712), 78, 13, 8]] });
+        web(m([[650, 292], [750, 220], [750, 292]]), z, { n: 7, co: '#B4C8D3', mt: PAINT }, [[X(720), 263, 10, 14]]);
+        web(m([[640, 54], [750, 50], [750, 128]]), z, { n: 11, co: '#B4C8D3', mt: PAINT }, [[X(716), 78, 14, 9]]);
       }
       flat(m([[650, 292], [750, 220], [750, 292]]), LZ, { n: 7, co: '#8FB7CC', a: 0.5, tag: 3, cap: true });
       flat(m([[640, 54], [750, 50], [750, 128]]), LZ, { n: 11, co: '#8FB7CC', a: 0.5, tag: 3, cap: true });
       // side frames in the hold, with their brackets
-      for (let z = -112; z <= 112; z += 16) for (const f of [[[750, 106], [722, 110], [742, 140], [750, 140]], [[742, 140], [742, 206], [750, 206], [750, 140]], [[742, 206], [722, 240], [750, 240], [750, 206]]]) flat(m(f), z, { n: 10, co: '#566672' });
+      for (let z = -112; z <= 112; z += 16) for (const f of [[[750, 106], [722, 110], [742, 140], [750, 140]], [[742, 140], [742, 206], [750, 206], [750, 140]], [[742, 206], [722, 240], [750, 240], [750, 206]]]) flat(m(f.map(([x, y]) => [Math.min(x, 749), y])), z, { n: 10, co: '#566672', nl: true });
+      for (let z = -112; z <= 112; z += 16) sweep(m([[722, 110], [742, 140], [742, 206], [722, 240]]), z - 2.6, z + 2.6, { n: 10, co: '#6B7C88', nl: true });
       // bilge keel
       sweep(m([[742.4, 314.4], [756.4, 328.4]]), -90, 90, { n: 8, co: '#3A2A24' });
       // longitudinals: deck, topside and hopper plates, side shell in the tanks, bottom, tank top
@@ -205,11 +249,19 @@ const H3D = (() => {
       L(640, 53, 750, 50, 4, 1, 2, 13);
       L(640, 54, 750, 128, 4, 1, 0, 11);
       L(650, 292, 750, 220, 4, -1, 0, 7);
-      for (const y of [72, 94, 116, 238, 260, 280]) sweep([[X(750), y], [X(742), y]], -LZ, LZ, { n: 17, co: STEEL, host: 9 });
+      for (const y of [72, 94, 116, 238, 260, 280]) { sweep([[X(749), y], [X(742), y]], -LZ, LZ, { n: 17, co: STEEL, host: 9 }); sweep([[X(742), y - 2.6], [X(742), y + 2.6]], -LZ, LZ, { n: 17, co: '#5B6C78', host: 9, nl: true }); }
       L(508, 322, 724, 322, 9, -1, 0, 2);
       L(508, 292, 650, 292, 5, 1, 0, 6);
       // side girder in the double bottom
       sweep([[X(600), 292], [X(600), 322]], -LZ, LZ, { n: 18, co: '#AEBAC1' });
+      // weld beads where the shell plates meet: round the section at the block joint, and along the ship at the seams
+      const bead = (path, n, co) => tube(path, 0.7, { n, co, tag: 0 }, 6, 1);
+      for (const z of [-40, 40]) { bead([[X(750.7), 86, z], [X(750.7), 140, z]], 9, '#2C4E66'); bead([[X(750.7), 142, z], [X(750.7), 296, z]], 9, '#8E4030'); bead(arc(724, 296, 26.7, 0, 90).map(([x, y]) => [X(x), y, z]), 19, '#8E4030'); bead([[X(724), 322.7, z], [X(531), 322.7, z]], 2, '#8E4030'); }
+      for (const y of [200, 250]) bead([[X(750.7), y, -LZ], [X(750.7), y, LZ]], 9, '#8E4030');
+      for (const x of [590, 660]) bead([[X(x), 322.7, -LZ], [X(x), 322.7, LZ]], 2, '#8E4030');
+      // stays that hold the hatch coaming upright, and its top bar
+      for (const z of WEB.slice(1, 5)) flat(m([[641, 28], [641, 53], [658, 52.6]]), z, { n: 14, co: '#6C7C88', tag: 2, nl: true });
+      sweep(m([[637, 24], [645, 24]]), -HZ, HZ, { n: 14, co: '#7A8A94', tag: 2 });
       void s;
     }
     // keel, centre girder, tank top
@@ -218,7 +270,7 @@ const H3D = (() => {
     sweep([[250, 292], [350, 292], [500, 292], [650, 292], [750, 292]], -LZ, LZ, { n: 6, co: '#A9B3B8', ci: TANKC, tag: 3 }, [500, 310]);
     // floors with lightening holes, and the front cut through the double bottom
     const holes = [300, 350, 440, 560, 650, 700].map((x) => [x, 307, 14, 8]);
-    for (const z of WEB) flat(floorLine, z, { n: 5, co: '#CFD8DC', holes });
+    for (const z of WEB) web(floorLine, z, { n: 5, co: '#CFD8DC' }, holes, [250, 325, 395, 500, 605, 675, 750]);
     flat(floorLine, LZ, { n: 3, co: '#8FB7CC', a: 0.5, tag: 3, cap: true });
     // cross deck at both ends of the hatch, and the end coamings
     for (const [z0, z1] of [[HZ, LZ], [-LZ, -HZ]]) add([W(360, 54, z0), W(640, 54, z0), W(640, 54, z1), W(360, 54, z1)], { n: 13, co: '#8C979D', ci: IN, tag: 2, ref: W(500, 120, 0) });
@@ -562,7 +614,7 @@ const H3D = (() => {
     const EXB = { 7: UP(60), 22: OUT(0, -50) };
     const { polys, add } = builder((o) => EXB[o.n] || [0, 0, 0]);
     const A = (pts, o) => add(pts.map((p) => W(p[0], p[1], p[2])), Object.assign({}, o, { ref: o.ref ? W(o.ref[0], o.ref[1], o.ref[2]) : null }));
-    const { rbox, turned, rod } = shapes(A, W);
+    const { rbox, turned, rod, tube, pipe, art } = shapes(A, W);
     const N = '#0B2233', CON = '#5C6B75', DARK = '#3A4650', SCR = '#16324A', WALL = '#EEEBE3', WALLO = '#DCD8CE', FLOOR = '#CFC8B6', RH = 73;
     function box(x0, x1, y0, y1, h0, h1, o, skip) {
       if (o.n ? o.r !== 0 : o.r) return rbox([x0, y0, h0], [x1, y1, h1], o.r || Math.min(1.4, Math.min(Math.abs(x1 - x0), Math.abs(y1 - y0), Math.abs(h1 - h0)) * 0.25), o, (skip || '').includes('-h') ? '2-' : '');
@@ -604,8 +656,13 @@ const H3D = (() => {
       const x1 = Math.min(880, x + 38);
       A([[x, fy(26), 26], [x1, fy(26), 26], [x1, fy(RH), RH], [x, fy(RH), RH]], { n: 22, co: '#9CC3D5', a: 0.35, cap: true, tag: 2 });
       A([[x - 2, fy(26) - 1, 26], [x + 2, fy(26) - 1, 26], [x + 2, fy(RH) - 1, RH], [x - 2, fy(RH) - 1, RH]], { n: 22, co: N, ref: [x, 60, 50], tag: 2 });
+      if (x > 120) A([[x - 1.6, fy(26) + 3, 26], [x + 1.6, fy(26) + 3, 26], [x + 1.6, fy(RH) + 3, RH], [x - 1.6, fy(RH) + 3, RH]], { n: 22, co: '#8C979D', tag: 2, nl: true });
+      if (x > 230 && x < 780 && x % 3 === 0) { const g = (dx, h, w) => [x + 19 + dx, fy(h) - 2.2 - (w || 0), h]; tube([g(0, 70), g(9, 44)], 0.7, { n: 22, co: N, tag: 2 }, 6, 1); tube([g(4, 32), g(12, 58)], 0.9, { n: 22, co: N, tag: 2 }, 6, 1); }
     }
     A([[120, fy(26) - 1.5, 26], [880, fy(26) - 1.5, 26], [880, fy(26) - 1.5, 29], [120, fy(26) - 1.5, 29]], { n: 22, co: N, ref: [500, 60, 27], tag: 2 });
+    A([[120, fy(70) - 1.6, 70], [880, fy(70) - 1.6, 70], [880, fy(RH) - 1.6, RH], [120, fy(RH) - 1.6, RH]], { n: 22, co: N, ref: [500, 60, 71], tag: 2 });
+    // the grab rail under the front windows
+    pipe([[128, 41, 25], [128, 45, 25], [872, 45, 25], [872, 41, 25]], 1.1, { co: '#A9B4BA' }, 3, 8, true);
     // roof, with what stands on it: satellite antennas and the capsule of the voyage data recorder
     box(110, 890, fy(RH) - 6, 308, RH, RH + 5, { co: '#E2DED4', ci: '#C9C3B5', tag: 1, ex: UP(70) });
     for (const x of [300, 700]) { box(x - 3, x + 3, 257, 263, RH + 5, RH + 17, { n: 8, co: '#8C979D', tag: 1, ex: UP(70) }); turned([x, 260, 0], 2, [[RH + 16, 6], [RH + 17, 8], [RH + 20, 8.4], [RH + 24, 7.4], [RH + 27, 5], [RH + 28.6, 2.4], [RH + 29, 0]], { n: 8, co: '#F3F0E8', tag: 1, ex: UP(70) }); }
@@ -614,22 +671,43 @@ const H3D = (() => {
     // forward console: port workstation, centre (conning), starboard workstation; screens face aft
     const desk = (x0, x1, y0, y1) => box(x0, x1, y0, y1, 0, 28, { co: CON, r: 2.5 }, '-h');
     desk(220, 410, 62, 118); desk(420, 590, 62, 122); desk(600, 790, 62, 118);
-    const screen = (x0, x1, n, col) => { box(x0, x1, 64, 70, 28, 58, { n, co: DARK }); face(x0 + 2, x1 - 2, 64, 70, 31, 56, '+y', { n, co: col }); };
-    screen(232, 292, 2, '#BFD9E6'); screen(300, 360, 0, '#123B2E'); screen(428, 476, 3, SCR); screen(612, 672, 1, '#123B2E'); screen(680, 740, 0, '#BFD9E6'); screen(748, 784, 9, '#1C3A2E');
+    // the sloping keyboard shelf along each console, with its keys and trackball, and a grab rail in front of the watchkeeper
+    for (const [x0, x1, y] of [[222, 408, 117], [422, 482, 121], [518, 588, 121], [602, 788, 117]]) {
+      const Y0 = y, Y1 = y + 11, S = (x, d, u) => [x, Y0 + d, 27.4 - d * 0.42 + (u || 0)], O = { co: '#6E7E89', mt: PAINT };
+      A([S(x0, 0), S(x1, 0), S(x1, 11), S(x0, 11)], Object.assign({ ref: [x0 + 1, Y0, 0] }, O)); A([[x0, Y1, 22.78], [x1, Y1, 22.78], [x1, Y1, 19], [x0, Y1, 19]], Object.assign({ ref: [x0, 0, 20] }, O)); A([[x0, Y1, 19], [x1, Y1, 19], [x1, Y0, 12], [x0, Y0, 12]], Object.assign({ ref: [x0, Y0, 40] }, O));
+      for (const x of [x0, x1]) A([[x, Y0, 27.4], [x, Y1, 22.78], [x, Y1, 19], [x, Y0, 12]], Object.assign({ ref: [(x0 + x1) / 2, Y0, 20] }, O));
+      for (let x = x0 + 10; x < x1 - 26; x += 62) { for (let i = 0; i < 6; i++) for (let k = 0; k < 2; k++) A([S(x + 3.6 * i, 3 + 3.4 * k, 0.4), S(x + 2.8 + 3.6 * i, 3 + 3.4 * k, 0.4), S(x + 2.8 + 3.6 * i, 5.6 + 3.4 * k, 0.4), S(x + 3.6 * i, 5.6 + 3.4 * k, 0.4)], { co: i === 5 ? '#F2B33D' : '#DCE3E6', nl: true }); turned([x + 28, Y0 + 6, 0], 2, [[24.6, 2.6], [26, 2.2], [26.8, 0]], { co: N }, 12); }
+      if (x1 - x0 > 100) pipe([[x0 + 6, Y1 - 1, 21], [x0 + 6, Y1 + 5, 21], [x1 - 6, Y1 + 5, 21], [x1 - 6, Y1 - 1, 21]], 1.1, { co: '#A9B4BA' }, 4, 8, true);
+    }
+    const screen = (x0, x1, n, col, pic) => {
+      rbox([x0, 64, 29], [x1, 69, 58], 1.8, { n, co: DARK }); rod([(x0 + x1) / 2, 66, 0], 2, 27, 30, 3, { n, co: DARK }, 10);
+      const w = x1 - x0 - 5, h = 24, D = art((u, v, l) => [x0 + 2.5 + u, 69.2 + 0.32 * l, 31.5 + v], n); D.put([[0, 0], [w, 0], [w, h], [0, h]], col); pic(D, w, h);
+    };
+    // the pictures: a radar with range rings, heading line and targets; a sea chart with land, shallows and the route; text and dials
+    const targets = [[9, 4], [-6, 7], [-8, -5], [5, -8]];
+    const radar = (D, w, h) => { const u = h / 2 + 2, v = h / 2; for (const q of [3.6, 7.2, 10.8]) D.ring(u, v, q, 0.35, '#2E8F63'); D.line([[u, v], [u, h - 1.2]], 0.5, '#9FE8BE', 2); D.line([[u, v], [u + 8.6, v + 6.4]], 0.7, '#4FD08C', 2); D.put([[u - 10, v + 1], [u - 6, v + 3], [u - 7, v + 6.4], [u - 9, v + 5]], '#C98F26', 2);
+      for (const [a, b] of targets) { D.put([[u + a - 0.7, v + b - 0.7], [u + a + 0.7, v + b - 0.7], [u + a + 0.7, v + b + 0.7], [u + a - 0.7, v + b + 0.7]], '#F2D06B', 3); D.line([[u + a, v + b], [u + a - a * 0.3, v + b + 1.8]], 0.3, '#F2D06B', 3); }
+      for (let i = 0; i < 6; i++) D.line([[h + 6, h - 3 - 3.4 * i], [h + 6 + (w - h - 9) * (i % 2 ? 0.6 : 0.95), h - 3 - 3.4 * i]], 0.8, '#7FCFA6', 2); };
+    const chart = (D, w, h) => { D.put([[0, h], [0, h * 0.45], [w * 0.12, h * 0.5], [w * 0.3, h * 0.78], [w * 0.42, h]], '#9CCBE3', 2); D.put([[0, h], [0, h * 0.62], [w * 0.1, h * 0.66], [w * 0.24, h * 0.86], [w * 0.3, h]], '#E3D08F', 3);
+      D.put([[w, 0], [w, h * 0.5], [w * 0.88, h * 0.36], [w * 0.74, 0]], '#9CCBE3', 2); D.put([[w, 0], [w, h * 0.3], [w * 0.92, h * 0.2], [w * 0.84, 0]], '#E3D08F', 3);
+      D.line([[w * 0.16, 2], [w * 0.36, h * 0.4], [w * 0.62, h * 0.55], [w * 0.8, h - 2]], 0.6, '#C2402F', 3); for (const [a, b] of [[0.36, 0.4], [0.62, 0.55]]) D.ring(w * a, h * b, 1.2, 0.4, '#C2402F'); D.put([[w * 0.45, h * 0.41], [w * 0.5, h * 0.47], [w * 0.43, h * 0.47]], N, 3); };
+    const conning = (D, w, h) => { D.ring(w * 0.3, h * 0.62, 6, 0.6, '#BFD9E6'); D.line([[w * 0.3, h * 0.62], [w * 0.3 + 2.4, h * 0.62 + 4.6]], 0.7, '#F2B33D', 3); D.ring(w * 0.74, h * 0.55, 6.4, 0.6, '#BFD9E6', Math.PI, 2 * Math.PI); D.line([[w * 0.74, h * 0.55], [w * 0.74 - 2, h * 0.55 - 5]], 0.7, '#3FAF7A', 3); for (let i = 0; i < 4; i++) D.line([[3 + i * w * 0.24, 3.4], [3 + i * w * 0.24 + 6, 3.4]], 2, i === 2 ? '#F2B33D' : '#3FAF7A', 2); };
+    const depth = (D, w, h) => { const p = Array.from({ length: 13 }, (_, i) => [w * i / 12, h * (0.36 + 0.12 * Math.sin(i * 0.9) + 0.05 * Math.sin(i * 2.3))]); for (let i = 1; i < 13; i++) D.put([[p[i - 1][0], 0], [p[i][0], 0], p[i], p[i - 1]], '#B0683A', 2); D.line(p, 0.7, '#F2D06B', 3); D.line([[2, h - 4], [12, h - 4]], 2.6, '#BFD9E6', 2); };
+    screen(232, 292, 2, '#CFE6F0', chart); screen(300, 360, 0, '#123B2E', radar); screen(428, 476, 3, SCR, conning); screen(612, 672, 1, '#123B2E', radar); screen(680, 740, 0, '#CFE6F0', chart); screen(748, 784, 9, '#1C3A2E', depth);
     box(368, 402, 72, 108, 28, 40, { n: 18, co: DARK }); box(374, 396, 78, 86, 40, 44, { n: 18, co: N });
     face(377, 383, 96, 102, 28, 40, '+h', { n: 18, co: '#E0412A' });
     box(482, 512, 72, 110, 28, 32, { n: 5, co: DARK }); box(492, 502, 84, 94, 32, 36, { n: 5, co: '#22323D' });
-    box(518, 556, 72, 112, 28, 31, { n: 6, co: DARK });
-    for (const [x, y] of [[528, 86], [544, 96]]) { box(x, x + 4, y, y + 4, 31, 44, { n: 6, co: N }); box(x - 3, x + 7, y - 2, y + 6, 44, 49, { n: 6, co: '#E07B2A' }); }
+    box(518, 556, 72, 112, 28, 31, { n: 6, co: DARK }); for (let i = 0; i < 7; i++) for (const x of [524, 550]) face(x - 1.6, x + 1.6, 78 + 4.4 * i, 78.8 + 4.4 * i, 28, 31, '+h', { n: 6, co: i === 3 ? '#F2B33D' : '#DCE3E6' });
+    for (const [x, y] of [[528, 86], [544, 96]]) { tube([[x + 2, y - 2, 30], [x + 2, y, 38], [x + 2, y + 2, 45]], 1.5, { n: 6, co: '#A9B4BA' }, 10, 2); rbox([x - 3.5, y - 1, 44], [x + 7.5, y + 5, 49.6], 2.4, { n: 6, co: '#E07B2A' }, '', 2); }
     box(562, 586, 70, 76, 28, 56, { n: 13, co: DARK });
     for (const [h, c] of [[50, '#E0412A'], [42, '#F2B33D'], [34, '#3FAF7A']]) face(568, 580, 70, 76, h - 3, h + 3, '+y', { n: 13, co: c });
     // steering stand with its wheel, facing aft
-    box(484, 516, 130, 148, 0, 32, { n: 4, co: CON });
+    rbox([484, 133, 0], [516, 148, 34], 3.5, { n: 4, co: CON }, '2-', 2); turned([500, 141, 0], 2, [[33.6, 6], [35.4, 6], [36, 5], [36.1, 0]], { n: 4, co: '#EEF3F5' }, 24);
     { const m = 32, R = 11, q = 1.3, P = (i, j) => { const u = i / m * 2 * Math.PI, v = j / 10 * 2 * Math.PI, k = R + q * Math.cos(v); return [500 + k * Math.cos(u), 151 + q * Math.sin(v), 40 + k * Math.sin(u)]; };
       for (let i = 0; i < m; i++) for (let j = 0; j < 10; j++) { const u = (i + 0.5) / m * 2 * Math.PI; A([P(i, j), P(i + 1, j), P(i + 1, j + 1), P(i, j + 1)], { n: 4, co: N, nl: true, sm: 'wheel', ref: [500 + R * Math.cos(u), 151, 40 + R * Math.sin(u)] }); }
       box(499, 501, 150, 152, 30, 50, { n: 4, co: N }); box(490, 510, 150, 152, 39, 41, { n: 4, co: N }); rod([500, 0, 40], 1, 147, 153, 3, { n: 4, co: '#A9B4BA' }, 16); }
     // chairs
-    for (const cx of [315, 695]) { rod([cx, 150, 0], 2, 0, 14, 4, { co: '#5C6B75', mt: METAL }, 16); rod([cx, 150, 0], 2, 0, 2, 12, { co: '#3A4650' }, 20); for (const [y0, y1, h0, h1] of [[137, 165, 14, 21], [160, 167, 22, 50]]) rbox([cx - 14, y0, h0], [cx + 14, y1, h1], 3.4, { co: '#33505F' }, '', 3); for (const d of [-15, 15]) rbox([cx + d - 2, 142, 27], [cx + d + 2, 163, 30], 1.4, { co: '#3A4650' }, '', 2); }
+    for (const cx of [315, 695]) { rod([cx, 150, 0], 2, 0, 14, 4, { co: '#5C6B75', mt: METAL }, 16); rod([cx, 150, 0], 2, 0, 2, 12, { co: '#3A4650' }, 20); for (const [y0, y1, h0, h1] of [[137, 165, 14, 21], [160, 167, 22, 50]]) rbox([cx - 14, y0, h0], [cx + 14, y1, h1], 3.4, { co: '#33505F' }, '', 3); rbox([cx - 8, 160.5, 51], [cx + 8, 166, 59], 2.4, { co: '#33505F' }); pipe([[cx - 9, 146, 9], [cx - 9, 134, 5], [cx + 9, 134, 5], [cx + 9, 146, 9]], 1, { co: '#A9B4BA' }, 3, 8, true); for (const d of [-15, 15]) rbox([cx + d - 2, 142, 27], [cx + d + 2, 163, 30], 1.4, { co: '#3A4650' }, '', 2); }
     // magnetic compass on the roof, with the tube that shows it to the helmsman below
     rod([500, 210, 0], 2, RH + 5, RH + 26, 9, { n: 7, co: '#D8CFB8' }); turned([500, 210, 0], 2, [[RH + 26, 11], [RH + 29, 11.4], [RH + 32, 10], [RH + 35, 7], [RH + 36.6, 3.4], [RH + 37, 0]], { n: 7, co: '#B08D57' });
     rod([500, 210, 0], 2, 46, RH + 5, 3, { n: 7, co: '#8C979D', mt: METAL }, 16); rod([500, 210, 0], 2, 40, 46, 7, { n: 7, co: '#5C6B75' }, 20);
@@ -640,20 +718,25 @@ const H3D = (() => {
     box(120, 128, 140, 166, 40, 60, { n: 16, co: DARK }); face(120, 128, 147, 159, 44, 56, '+x', { n: 16, co: '#F2B33D' });
     box(124, 170, 182, 212, 0, 50, { n: 17, co: '#E07B2A' }); face(124, 170, 182, 212, 38, 42, '+x', { n: 17, co: '#22323D' });
     // starboard wall: AIS and the machinery alarm cabinet
-    box(822, 872, 70, 112, 0, 28, { co: CON }, '-h'); box(858, 872, 74, 108, 28, 56, { n: 10, co: DARK }); face(858, 872, 78, 104, 31, 53, '-x', { n: 10, co: '#123B2E' });
+    box(822, 872, 70, 112, 0, 28, { co: CON }, '-h'); box(858, 872, 74, 108, 28, 56, { n: 10, co: DARK }); { const D = art((u, v, l) => [857.4 - 0.32 * l, 78 + u, 31 + v], 10); D.put([[0, 0], [26, 0], [26, 22], [0, 22]], '#123B2E'); for (let i = 0; i < 5; i++) D.line([[2, 19 - 4 * i], [i % 2 ? 17 : 23, 19 - 4 * i]], 1.2, '#7FCFA6', 2); }
     box(840, 876, 128, 200, 0, 66, { n: 14, co: DARK });
     for (let i = 0; i < 20; i++) face(840, 876, 134 + 14 * (i % 4) + 2, 134 + 14 * (i % 4) + 10, 56 - 8 * Math.floor(i / 4) - 3, 56 - 8 * Math.floor(i / 4) + 2, '-x', { n: 14, co: i === 3 || i === 9 ? '#E0412A' : '#3FAF7A' });
     // aft: fire and safety panel, phones, chart table with the satellite receivers, GMDSS station
     box(140, 290, 290, 298, 18, 66, { n: 15, co: DARK }); face(146, 284, 290, 298, 24, 60, '-y', { n: 15, co: '#DCE3E6' });
     for (const [x, h, c] of [[180, 44, '#E0412A'], [222, 40, '#3FAF7A'], [254, 48, '#3FAF7A']]) A([[x - 3, 289, h - 3], [x + 3, 289, h - 3], [x + 3, 289, h + 3], [x - 3, 289, h + 3]], { n: 15, co: c, nl: true, ref: [x, 300, h] });
-    box(300, 356, 292, 298, 28, 62, { n: 20, co: DARK }); for (const x of [308, 334]) box(x, x + 14, 286, 292, 36, 56, { n: 20, co: N });
-    box(380, 560, 236, 296, 0, 26, { n: 11, co: '#C8B48A' }); face(430, 550, 242, 290, 0, 26, '+h', { n: 11, co: '#EEF3F5' });
-    for (const y of [244, 266]) { box(386, 420, y, y + 18, 26, 30, { n: 8, co: DARK }); box(386, 420, y + 12, y + 18, 30, 44, { n: 8, co: DARK }); face(389, 417, y + 12, y + 18, 32, 42, '-y', { n: 8, co: SCR }); }
+    box(300, 356, 292, 298, 28, 62, { n: 20, co: DARK }); for (const x of [308, 334]) { rbox([x, 287, 36], [x + 14, 292, 57], 1.6, { n: 20, co: N }); tube([[x + 3, 285, 38], [x + 3, 283.6, 42], [x + 3, 283.6, 51], [x + 3, 285, 55]], 2, { n: 20, co: '#33505F' }, 10, 3); for (let i = 0; i < 6; i++) A([[x + 7 + 3 * (i % 2), 286.6, 50 - 4 * (i >> 1)], [x + 9 + 3 * (i % 2), 286.6, 50 - 4 * (i >> 1)], [x + 9 + 3 * (i % 2), 286.6, 52.4 - 4 * (i >> 1)], [x + 7 + 3 * (i % 2), 286.6, 52.4 - 4 * (i >> 1)]], { n: 20, co: '#DCE3E6', nl: true }); }
+    box(380, 560, 236, 296, 0, 26, { n: 11, co: '#C8B48A' }); { const D = art((u, v, l) => [430 + u, 242 + v, 26.3 + 0.32 * l], 11); D.put([[0, 0], [120, 0], [120, 48], [0, 48]], '#EEF3F5'); D.put([[2, 2], [44, 2], [36, 12], [22, 16], [12, 28], [2, 30]], '#E3D08F', 2); D.put([[118, 46], [118, 24], [104, 30], [92, 40], [90, 46]], '#E3D08F', 2);
+      D.line([[8, 42], [34, 32], [66, 26], [98, 8]], 0.7, '#C2402F', 2); for (const [u, v] of [[34, 32], [66, 26]]) D.ring(u, v, 2, 0.5, '#C2402F'); D.ring(80, 38, 6, 0.5, '#6B8FA6'); D.line([[80, 31], [80, 45]], 0.4, '#6B8FA6', 2);
+      rbox([478, 268, 26.6], [520, 272, 27.8], 0.5, { n: 11, co: '#B08D57' }); for (const y of [246, 262, 278]) { box(560, 561, y - 6, y + 8, 5, 22, { n: 11, co: '#B59E72' }); rod([0, y + 1, 14], 0, 560, 562.6, 1.6, { n: 11, co: '#A9B4BA' }, 10); } }
+    for (const y of [244, 266]) { box(386, 420, y, y + 18, 26, 30, { n: 8, co: DARK }); box(386, 420, y + 12, y + 18, 30, 44, { n: 8, co: DARK }); const D = art((u, v, l) => [389 + u, y + 11.8 - 0.32 * l, 32 + v], 8); D.put([[0, 0], [28, 0], [28, 10], [0, 10]], SCR); D.line([[2, 7], [24, 7]], 1.6, '#9FE8BE', 2); D.line([[2, 3.4], [18, 3.4]], 1.6, '#9FE8BE', 2); }
     box(640, 800, 236, 296, 0, 26, { n: 19, co: DARK });
-    for (const x of [648, 688, 728]) { box(x, x + 34, 280, 296, 26, 58, { n: 19, co: CON }); face(x + 3, x + 31, 280, 296, 30, 54, '-y', { n: 19, co: SCR }); }
+    for (const x of [648, 688, 728]) { box(x, x + 34, 280, 296, 26, 58, { n: 19, co: CON }); const D = art((u, v, l) => [x + 3 + u, 279.8 - 0.32 * l, 30 + v], 19); D.put([[0, 0], [28, 0], [28, 24], [0, 24]], SCR); for (let i = 0; i < 5; i++) D.line([[2, 20 - 3.6 * i], [i % 2 ? 16 : 25, 20 - 3.6 * i]], 1.1, i ? '#BFD9E6' : '#F2B33D', 2); }
     box(768, 792, 268, 292, 26, 40, { n: 19, co: '#EEF3F5' });
     // wing consoles
-    for (const x0 of [26, 914]) { box(x0, x0 + 60, 56, 96, 0, 30, { n: 12, co: CON }); for (const dx of [16, 34]) box(x0 + dx, x0 + dx + 4, 70, 74, 30, 42, { n: 12, co: N }); }
+    for (const x0 of [26, 914]) { // the top slopes down towards the officer, who looks along the ship's side
+      const dn = (y) => (y - 56) * 0.2, top = (x, y, u) => [x, y, 34 - dn(y) + (u || 0)]; rbox([x0, 56, 0], [x0 + 60, 96, 34], 3, { n: 12, co: CON }, '2-', 1, (p) => (p[2] > 20 ? [p[0], p[1], p[2] - dn(p[1])] : p));
+      for (const dx of [16, 34]) { tube([top(x0 + dx + 2, 72, -1), top(x0 + dx + 2, 73, 6), top(x0 + dx + 2, 75, 11)], 1.4, { n: 12, co: '#A9B4BA' }, 10, 2); rbox([x0 + dx - 2.5, 72.5, 39.5], [x0 + dx + 6.5, 77.5, 44.5], 2.2, { n: 12, co: '#E07B2A' }, '', 2); }
+      A([top(x0 + 8, 82, 0.5), top(x0 + 30, 82, 0.5), top(x0 + 30, 93, 0.5), top(x0 + 8, 93, 0.5)], { n: 12, co: SCR, nl: true }); for (let i = 0; i < 5; i++) A([top(x0 + 36 + 4 * i, 85, 0.5), top(x0 + 38.6 + 4 * i, 85, 0.5), top(x0 + 38.6 + 4 * i, 88, 0.5), top(x0 + 36 + 4 * i, 88, 0.5)], { n: 12, co: i % 2 ? '#3FAF7A' : '#F2B33D', nl: true }); }
 
     const ANCH = { 1: [642, 67, 60], 2: [262, 67, 60], 3: [452, 67, 60], 4: [500, 150, 54], 5: [497, 91, 36], 6: [537, 92, 50], 7: [500, 210, RH + 34],
       8: [403, 262, 46], 9: [766, 67, 60], 10: [865, 91, 58], 11: [490, 266, 27], 12: [56, 76, 44], 13: [574, 73, 58], 14: [858, 164, 68], 15: [215, 289, 64],
@@ -673,10 +756,13 @@ const H3D = (() => {
     const EXE = { 2: UP(45), 20: UP(80), 6: OUT(-40, 0) };
     const { polys, add } = builder((o, c) => EXE[o.n] || (!o.n ? [0, 0, 0] : c[2] < -60 ? [0, 0, -45] : c[2] > 60 ? [0, 0, 45] : [0, 0, 0]));
     const A = (pts, o) => add(pts.map((p) => W(p[0], p[1], p[2])), Object.assign({}, o, { ref: o.ref ? W(o.ref[0], o.ref[1], o.ref[2]) : null }));
-    const { rbox, rod, tube } = shapes(A, W);
+    const { rbox, rod: rod0, turned, tube, pipe, art } = shapes(A, W);
+    // thin rods and flat rings need no bevel, thin bars no round edges: they are too small to show them
+    const rod = (c, k, a0, a1, r, o, sg) => (r <= 3.3 || a1 - a0 < r * 0.62 ? turned(c, k, [[a0, r], [a1, r]], o, Math.min(sg || 24, r < 2 ? 8 : 24)) : rod0(c, k, a0, a1, r, o, Math.min(sg || 28, r < 7 ? 18 : 28)));
     const N = '#0B2233', MACH = '#5C6B75', DARK = '#3A4650', STEEL = '#8C979D', PUMP = '#4A7A8C', GEN = '#6C7A84', TANK = '#C9D9E2', HH = 92;
     function box(x0, x1, y0, y1, h0, h1, o, skip) {
-      if (o.n ? o.r !== 0 : o.r) return rbox([x0, y0, h0], [x1, y1, h1], o.r || Math.min(1.4, Math.min(Math.abs(x1 - x0), Math.abs(y1 - y0), Math.abs(h1 - h0)) * 0.25), o, (skip || '').includes('-h') ? '2-' : '');
+      const thin = Math.min(Math.abs(x1 - x0), Math.abs(y1 - y0), Math.abs(h1 - h0)) < 5; if (thin && o.r !== 0) o = Object.assign({ nl: true }, o);
+      if (!thin && (o.n ? o.r !== 0 : o.r)) return rbox([x0, y0, h0], [x1, y1, h1], o.r || Math.min(1.4, Math.min(Math.abs(x1 - x0), Math.abs(y1 - y0), Math.abs(h1 - h0)) * 0.25), o, (skip || '').includes('-h') ? '2-' : '');
       const c = [(x0 + x1) / 2, (y0 + y1) / 2, (h0 + h1) / 2], f = {
         '-x': [[x0, y0, h0], [x0, y1, h0], [x0, y1, h1], [x0, y0, h1]], '+x': [[x1, y0, h0], [x1, y1, h0], [x1, y1, h1], [x1, y0, h1]],
         '-y': [[x0, y0, h0], [x1, y0, h0], [x1, y0, h1], [x0, y0, h1]], '+y': [[x0, y1, h0], [x1, y1, h0], [x1, y1, h1], [x0, y1, h1]],
@@ -720,56 +806,116 @@ const H3D = (() => {
       A([[130, 170 - hb(130), 0], [130, 170 + hb(130), 0], [130, 170 + hb(130), 50], [130, 170 - hb(130), 50]], { co: '#B9C3C8', ref: [200, 170, 25] }); }
     for (let x = 160; x < 960; x += 40) face(x - 0.5, x + 0.5, 170 - hb(x) + 2, 170 + hb(x) - 2, 0, 0, 'top', { co: '#B8B09C' });
 
-    // 1 main engine: bedplate, frame, cylinder block, six cylinder covers with their exhaust valves, the exhaust receiver along the port side
-    box(420, 700, 132, 208, 0, 24, { n: 1, co: DARK }, '-h');
-    box(424, 696, 138, 202, 24, 70, { n: 1, co: MACH }, '-h');
-    for (let i = 0; i < 7; i++) face(426 + 44 * i, 430 + 44 * i, 138, 202, 24, 70, '+y', { n: 1, co: DARK });
-    box(428, 692, 140, 200, 70, 96, { n: 1, co: '#7A8A94' }, '-h');
-    for (let i = 0; i < 6; i++) { const x = 452 + 44 * i; cyl(x, 170, 16, 96, 104, { n: 1, co: '#A9B4BA' }); box(x - 5, x + 5, 165, 175, 104, 114, { n: 1, co: DARK }); }
-    hcyl(436, 684, 124, 96, 9, { n: 1, co: '#B4C8D3' });
-    for (let i = 0; i < 6; i++) { const x = 452 + 44 * i; tube([[x, 164, 109], [x, 152, 110], [x, 138, 109], [x, 127, 104], [x, 124, 97]], 3.6, { n: 1, co: '#B4C8D3' }); }
-    // 2 turbocharger, with the exhaust uptake to the funnel
-    hcyl(560, 620, 109, 96, 15, { n: 2, co: '#E07B2A' }); box(566, 614, 100, 118, 70, 82, { n: 2, co: DARK });
-    cyl(590, 109, 9, 110, 150, { n: 2, co: '#8C979D' });
-    // 3 thrust block, 4 shaft and its bearings, 5 stern tube
-    box(382, 418, 150, 190, 0, 44, { n: 3, co: DARK }, '-h');
+    // the frames of the ship's sides, seen from inside
+    for (const sg of [-1, 1]) for (let x = 180; x < 960; x += 40) { const y = 170 + sg * (hb(x) - 0.5), e = 170 + sg * (hb(x) - 6); A([[x, y, 0], [x, e, 0], [x, e, HH - 1], [x, y, HH - 1]], Object.assign({ co: '#A9B3B8', nl: true }, sg < 0 ? { ex: OUT(0, -90) } : { tag: 1, ex: OUT(0, 90) })); }
+    // small fittings: a dome-ended vessel, a valve with its handwheel, a pressure gauge, a handrail; and the colours of the pipes
+    const SEA = '#3E8E6B', FRESH = '#4F8FBF', FUEL = '#8A5A34', STEAM = '#B7BEC2', YEL = '#F2B33D';
+    const vessel = (cx, cy, rr, h, o, sg) => turned([cx, cy, 0], 2, [[0, rr * 0.8], [rr * 0.12, rr], [h - rr * 0.6, rr], [h - rr * 0.3, rr * 0.86], [h - rr * 0.1, rr * 0.5], [h, 0]], o, sg || 26);
+    const valve = (x, y, h, n, co) => { rod([x, y, 0], 2, h - 2, h + 5, 2.4, { n, co: co || STEEL }, 10); rod([x, y, 0], 2, h + 5, h + 9, 0.7, { n, co: STEEL }, 6); turned([x, y, 0], 2, [[h + 8, 3.2], [h + 8.8, 3.9], [h + 9.6, 3.2]], { n, co: '#C2402F' }, 10); };
+    const rail = (P, h, k) => { const at = (d) => P.map((p) => [p[0], p[1], p[2] + d]); for (const d of [h / 2, h]) for (let i = 1; i < P.length; i++) tube([at(d)[i - 1], at(d)[i]], 0.8, { co: YEL }, 6, 1);
+      for (let i = 1; i < P.length; i++) { const [a, b] = [P[i - 1], P[i]], m = Math.max(1, Math.round(Math.hypot(...sub(a, b)) / (k || 28))); for (let j = i > 1 ? 1 : 0; j <= m; j++) { const q = a.map((v, c) => v + (b[c] - v) * j / m); tube([q, [q[0], q[1], q[2] + h]], 0.8, { co: YEL }, 6, 1); } } };
+
+    // 1 main engine: bedplate, frame with its crankcase doors, cylinder block, six cylinder covers held by studs, each with its exhaust valve; the exhaust receiver along the port side
+    box(420, 700, 132, 208, 0, 24, { n: 1, co: DARK, r: 2.5 }, '-h');
+    box(424, 696, 138, 202, 24, 70, { n: 1, co: MACH, r: 3 }, '-h');
+    for (let i = 0; i < 6; i++) for (const y of [135.6, 199.6]) { const x = 430 + 44 * i; rbox([x, y, 31], [x + 34, y + 4.8, 61], 3.5, { n: 1, co: '#6F7F8A' }, y < 170 ? '1+' : '1-'); rod([x + 17, 0, 46], 1, y < 170 ? y - 1.4 : y + 4, y < 170 ? y + 1 : y + 6.2, 5, { n: 1, co: DARK }, 18); }
+    box(428, 692, 140, 200, 70, 96, { n: 1, co: '#7A8A94', r: 3.5 }, '-h');
+    for (let i = 0; i < 6; i++) {
+      const x = 452 + 44 * i; turned([x, 170, 0], 2, [[96, 18], [99, 18], [100, 16.6], [103.5, 15], [105.5, 8]], { n: 1, co: '#A9B4BA' }, 28);
+      for (let j = 0; j < 8; j++) { const a = (j + 0.5) / 8 * 2 * Math.PI; rod([x + 16.6 * Math.cos(a), 170 + 16.6 * Math.sin(a), 0], 2, 98, 103, 1.3, { n: 1, co: DARK }, 6); }
+      turned([x, 170, 0], 2, [[105, 7], [106, 7.4], [111, 7.4], [112, 5], [118, 5], [119.4, 3.4], [120, 0]], { n: 1, co: DARK }, 14);
+      tube([[x, 164, 109], [x, 152, 110], [x, 138, 109], [x, 127, 104], [x, 124, 97]], 3.6, { n: 1, co: '#B4C8D3' }, 10, 2); rod([x, 0, 110], 1, 151, 153, 5.4, { n: 1, co: STEEL }, 16);
+      tube([[x + 9, 173, 107], [x + 11, 186, 108], [x + 11, 196, 103], [x + 11, 201, 92], [x + 11, 204, 84]], 1.1, { n: 1, co: '#B08D57' }, 6, 2); rbox([x + 5, 200, 76], [x + 17, 209, 86], 2, { n: 1, co: '#4A5A66' });
+    }
+    turned([0, 124, 96], 0, [[432, 0], [433, 5], [436, 8.2], [440, 9.4], [680, 9.4], [684, 8.2], [687, 5], [688, 0]], { n: 1, co: '#B4C8D3' }, 26);
+    for (const x of [474, 518, 562, 606, 650]) rod([0, 124, 96], 0, x - 1.5, x + 1.5, 10.8, { n: 1, co: '#94A6B0' }, 28);
+    // the gallery along the engine, with a grating, handrails and a stair down to the floor plates
+    box(424, 696, 203, 219, 67, 69, { co: '#6B767D', r: 0.6 }); for (let x = 430; x < 694; x += 6) face(x, x + 1.4, 204, 218, 67, 69, '+h', { co: '#3A4650' });
+    rail([[425, 218, 69], [695, 218, 69], [695, 204, 69]], 18, 34);
+    for (const x of [470, 560, 650]) tube([[x, 216, 67], [x, 203, 50]], 1.2, { co: STEEL }, 6, 1);
+    for (let i = 0; i < 9; i++) { const x = 420 - 6 * i, h = 61 - 7.2 * i; box(x - 6, x + 1, 205, 217, h, h + 1.4, { co: '#6B767D', r: 0.4 }); }
+    for (const y of [204, 218]) { A([[424, y, 69], [424, y, 64], [366, y, 0], [370, y, 0]], { co: YEL, nl: true }); for (const d of [9, 18]) tube([[425, y, 69 + d], [370, y, 2 + d]], 0.8, { co: YEL }, 6, 1); tube([[370, y, 0], [370, y, 20]], 0.8, { co: YEL }, 6, 1); }
+
+    // 2 turbocharger: turbine and compressor casings, the air filter, and the exhaust uptake to the funnel
+    turned([0, 109, 96], 0, [[556, 9], [558, 13], [566, 13], [567, 9], [570, 12], [574, 16], [582, 17], [588, 13], [591, 9.5], [597, 9.5], [600, 14], [606, 17.5], [614, 17.5], [619, 14], [622, 9], [623, 0]], { n: 2, co: '#E07B2A', lim: 0.6 }, 28);
+    for (let i = 0; i < 4; i++) rod([0, 109, 96], 0, 557.5 + i * 2.2, 558.6 + i * 2.2, 13.8, { n: 2, co: DARK }, 24);
+    box(566, 614, 100, 118, 68, 82, { n: 2, co: DARK, r: 2.5 }); pipe([[606, 109, 110], [606, 109, 128], [590, 109, 138], [590, 109, 154]], 7.5, { n: 2, co: '#8C979D' }, 9, 20);
+    tube([[610, 122, 96], [610, 128, 90], [606, 134, 84], [600, 142, 80]], 6, { n: 2, co: '#C98A54' }, 14, 3);
+    // 3 thrust block, 4 shaft with its couplings and bearings, 5 stern tube with its seal
+    box(382, 418, 150, 190, 0, 30, { n: 3, co: DARK, r: 2.5 }, '-h'); turned([0, 170, 30], 0, [[382, 14], [384, 17], [416, 17], [418, 14]], { n: 3, co: '#4A5863' }, 28);
+    for (const x of [388, 412]) for (const y of [152, 188]) rod([x, y, 0], 2, 29, 33, 2, { n: 3, co: STEEL }, 8);
     hcyl(160, 382, 170, 30, 7, { n: 4, co: '#A9B4BA' });
-    for (const x of [210, 300]) box(x, x + 18, 156, 184, 0, 34, { n: 4, co: MACH }, '-h');
-    hcyl(20, 160, 170, 30, 11, { n: 5, co: '#7A8A94' }); box(146, 160, 154, 186, 14, 46, { n: 5, co: DARK });
-    // 6 steering gear on its flat: rudder stock, tiller, two rams and the pump unit
-    cyl(62, 170, 10, 50, 86, { n: 6, co: '#7A2E1F' });
-    box(56, 68, 140, 200, 62, 70, { n: 6, co: N });
-    for (const y of [138, 188]) box(46, 78, y, y + 14, 50, 66, { n: 6, co: MACH });
-    box(92, 122, 140, 166, 50, 76, { n: 6, co: '#4A7A8C' }); cyl(107, 186, 8, 50, 72, { n: 6, co: '#4A7A8C' });
-    // 7 generators: an engine and its alternator, three times
-    for (const a of [714, 784, 854]) { box(a, a + 42, 236, 284, 0, 34, { n: 7, co: GEN }, '-h'); box(a + 4, a + 38, 244, 276, 34, 42, { n: 7, co: MACH }); box(a + 42, a + 58, 240, 280, 0, 32, { n: 7, co: '#33505F' }, '-h'); }
+    for (const x of [262, 374]) for (const d of [0, 3.6]) rod([0, 170, 30], 0, x + d, x + d + 3.2, 12, { n: 4, co: '#94A6B0' }, 26);
+    for (const x of [210, 300]) { box(x, x + 18, 154, 186, 0, 24, { n: 4, co: MACH, r: 2 }, '-h'); turned([0, 170, 30], 0, [[x, 11], [x + 1.5, 13], [x + 16.5, 13], [x + 18, 11]], { n: 4, co: MACH }, 26); vessel(x + 9, 170, 2.2, 47, { n: 4, co: YEL }, 10); }
+    hcyl(20, 160, 170, 30, 11, { n: 5, co: '#7A8A94' }); turned([0, 170, 30], 0, [[131, 20], [134, 20], [135, 17], [146, 17], [147, 19], [152, 19], [153, 15], [158, 14]], { n: 5, co: DARK }, 26);
+    for (let j = 0; j < 8; j++) { const a = j / 8 * 2 * Math.PI; rod([0, 170 + 17.4 * Math.cos(a), 30 + 17.4 * Math.sin(a)], 0, 151, 154.5, 1.3, { n: 5, co: STEEL }, 6); }
+    // 6 steering gear on its flat: rudder stock, tiller, two pairs of rams and the pump unit
+    turned([62, 170, 0], 2, [[50, 16], [53, 16], [54, 11], [70, 11], [84, 9], [86, 7]], { n: 6, co: '#7A2E1F' }, 26);
+    rbox([44, 164, 60], [80, 176, 70], 3, { n: 6, co: N });
+    for (const x of [48, 76]) { rod([x, 0, 65], 1, 150, 190, 3, { n: 6, co: '#A9B4BA' }, 16); for (const [a, b] of [[124, 152], [188, 216]]) { rod([x, 0, 65], 1, a, b, 6.5, { n: 6, co: MACH }, 24); box(x - 6, x + 6, a + 8, b - 8, 50, 60, { n: 6, co: DARK }); } }
+    box(96, 122, 138, 166, 50, 66, { n: 6, co: PUMP, r: 2 }); for (const y of [145, 158]) turned([109, y, 0], 2, [[66, 5], [67, 5.6], [77, 5.6], [79, 4], [79.4, 0]], { n: 6, co: '#33505F' }, 18);
+    pipe([[97, 144, 58], [88, 144, 58], [88, 130, 58], [82, 130, 65]], 1.3, { n: 6, co: YEL }, 4, 7, true); pipe([[97, 162, 56], [90, 162, 56], [90, 210, 56], [82, 210, 65]], 1.3, { n: 6, co: YEL }, 4, 7, true); vessel(107, 188, 7, 74, { n: 6, co: PUMP }, 20);
+    // 7 generators: an engine with its cylinder heads and an alternator on one bed, three times
+    for (const a of [714, 784, 854]) {
+      box(a, a + 62, 240, 280, 0, 5, { n: 7, co: DARK, r: 1.2 }, '-h'); box(a + 1, a + 40, 245, 275, 5, 30, { n: 7, co: GEN, r: 3 }, '-h');
+      for (let i = 0; i < 4; i++) { rbox([a + 3 + 9 * i, 250, 29], [a + 10.4 + 9 * i, 270, 38], 2, { n: 7, co: MACH }, '2-'); tube([[a + 6.7 + 9 * i, 251, 34], [a + 6.7 + 9 * i, 246, 36], [a + 6.7 + 9 * i, 243, 40]], 1.4, { n: 7, co: '#B4C8D3' }, 7, 2); }
+      rod([0, 243, 42], 0, a + 2, a + 40, 3.2, { n: 7, co: '#B4C8D3' }, 16); rod([0, 260, 19], 0, a + 39, a + 43, 12, { n: 7, co: DARK }, 24);
+      turned([0, 260, 20], 0, [[a + 42, 13], [a + 43.5, 15.5], [a + 57, 15.5], [a + 58, 13], [a + 62, 11], [a + 63, 7]], { n: 7, co: '#33505F' }, 28); rbox([a + 45, 253, 34], [a + 56, 267, 41], 1.6, { n: 7, co: '#4A6472' }, '2-');
+    }
     // 8 engine control room, open at the top, with its window on the engine; 9 main switchboard
     const ecr = { n: 8, co: '#E8E4DA', ci: '#F3F0E8', r: 0 };
     box(720, 940, 34, 37, 0, 50, ecr); box(720, 723, 37, 117, 0, 50, ecr); box(937, 940, 37, 117, 0, 50, ecr);
     box(720, 940, 117, 120, 0, 20, ecr); box(720, 940, 117, 120, 44, 50, ecr); box(720, 760, 117, 120, 20, 44, ecr); box(900, 940, 117, 120, 20, 44, ecr);
     A([[760, 118.5, 20], [900, 118.5, 20], [900, 118.5, 44], [760, 118.5, 44]], { n: 8, co: '#9CC3D5', a: 0.35, cap: true });
-    box(780, 840, 62, 98, 0, 22, { n: 8, co: MACH }, '-h');
-    for (const [x0, x1] of [[786, 808], [812, 834]]) { box(x0, x1, 64, 70, 22, 40, { n: 8, co: DARK }); face(x0 + 2, x1 - 2, 64, 70, 25, 37, '+y', { n: 8, co: '#16324A' }); }
+    for (const x of [795, 830, 865]) box(x - 1, x + 1, 117.4, 119.6, 20, 44, { n: 8, co: N, r: 0.4 });
+    rbox([772, 58, 0], [858, 84, 24], 2.5, { n: 8, co: MACH }, '2-', 1, (p) => (p[2] > 14 ? [p[0], p[1], p[2] - (p[1] - 58) * 0.2] : p));
+    [776, 804, 832].forEach((x0, i) => { rbox([x0, 60, 25], [x0 + 24, 64, 43], 1.4, { n: 8, co: DARK }); rod([x0 + 12, 62, 0], 2, 21, 26, 1.6, { n: 8, co: DARK }, 8);
+      const { put, line } = art((u, v, l) => [x0 + 1.6 + u, 64.1 + 0.3 * l, 26.6 + v], 8); put([[0, 0], [20.8, 0], [20.8, 14.8], [0, 14.8]], '#16324A', 1);
+      if (i === 1) for (let k = 0; k < 6; k++) put([[2 + 3 * k, 2], [4 + 3 * k, 2], [4 + 3 * k, 7 + 3 * Math.sin(k * 2)], [2 + 3 * k, 7 + 3 * Math.sin(k * 2)]], '#3FAF7A', 2); else { line(Array.from({ length: 9 }, (_, k) => [1.5 + 2.2 * k, 8 + 3 * Math.sin(k * 1.3 + i)]), 0.5, '#F2B33D', 2); line([[1.5, 3], [19, 3]], 0.4, '#7FA8BC', 2); } });
+    for (const x of [796, 832]) { rod([x, 102, 0], 2, 0, 11, 2, { n: 8, co: STEEL }, 10); rod([x, 102, 0], 2, 0, 1.4, 7, { n: 8, co: DARK }, 16); rbox([x - 8, 95, 11], [x + 8, 109, 15], 2, { n: 8, co: '#33505F' }); rbox([x - 8, 107, 16], [x + 8, 110.5, 32], 2, { n: 8, co: '#33505F' }); }
     box(920, 936, 46, 112, 0, 44, { n: 9, co: GEN }, '-h');
-    for (let i = 0; i < 5; i++) face(920, 936, 50 + 12 * i, 58 + 12 * i, 14, 40, '-x', { n: 9, co: i === 2 ? '#3FAF7A' : '#DCE3E6' });
-    // 10 auxiliary boiler with its flue; 11 purifiers; 12 settling and service tanks; 19 workshop
-    cyl(265, 80, 28, 0, 96, { n: 10, co: '#B8432C' }, 18); cyl(265, 80, 9, 96, 140, { n: 10, co: '#8C979D' });
-    for (const x of [330, 362, 394]) { box(x, x + 24, 48, 82, 0, 22, { n: 11, co: PUMP }, '-h'); cyl(x + 12, 60, 9, 22, 40, { n: 11, co: '#B4C8D3' }); }
-    box(440, 560, 34, 78, 0, 82, { n: 12, co: TANK }, '-h'); box(566, 700, 34, 78, 0, 82, { n: 12, co: TANK }, '-h');
-    face(440, 560, 34, 78, 54, 58, '+y', { n: 12, co: '#E07B2A' }); face(566, 700, 34, 78, 54, 58, '+y', { n: 12, co: '#7A2E1F' });
+    for (let i = 0; i < 5; i++) { const y = 48 + 12.8 * i; rbox([918.6, y, 4], [921, y + 11.6, 41], 0.8, { n: 9, co: '#7D8B95' }, '0+'); const { put, ring } = art((u, v, l) => [918.5 - 0.3 * l, y + u, v], 9); for (const u of [3.2, 8.4]) { put([[u - 2, 31], [u + 2, 31], [u + 2, 36], [u - 2, 36]], '#EEF3F5', 1); ring(u, 32, 1.6, 0.4, N, 0.5, 2.6); } put([[2, 24], [4, 24], [4, 26], [2, 26]], i === 2 ? '#E0412A' : '#3FAF7A', 1); put([[7, 24], [9, 24], [9, 26], [7, 26]], '#F2B33D', 1); rbox([916.8, y + 9, 14], [918.6, y + 10.2, 21], 0.4, { n: 9, co: N }); }
+    // 10 auxiliary boiler with its burner, steam pipe and flue; 11 purifiers; 12 settling and service tanks; 19 workshop
+    turned([265, 80, 0], 2, [[0, 25], [5, 25], [6, 28], [78, 28], [86, 25.5], [92, 19], [95, 12], [95.5, 9]], { n: 10, co: '#B8432C' }, 34); for (const h of [24, 50, 76]) rod([265, 80, 0], 2, h - 1, h + 1, 28.8, { n: 10, co: '#8E3423' }, 34);
+    cyl(265, 80, 9, 95, 140, { n: 10, co: '#8C979D' }); rod([265, 80, 0], 2, 138, 141, 11, { n: 10, co: STEEL }, 24);
+    turned([265, 0, 22], 1, [[104, 11], [110, 11], [111, 8], [120, 8], [122, 5]], { n: 10, co: DARK }, 24); rbox([252, 109, 10], [262, 121, 20], 1.5, { n: 10, co: PUMP });
+    pipe([[282, 80, 86], [298, 80, 98], [298, 56, 98], [298, 56, 40]], 2.4, { n: 10, co: STEAM }, 6, 12); valve(298, 56, 98, 10);
+    for (const x of [330, 362, 394]) { box(x, x + 24, 46, 84, 0, 8, { n: 11, co: DARK, r: 1.5 }, '-h'); turned([x + 12, 58, 0], 2, [[8, 7], [12, 7], [15, 11], [28, 11.5], [33, 9.5], [38, 5], [41, 4], [41.4, 0]], { n: 11, co: '#B4C8D3' }, 28); rod([x + 12, 58, 0], 2, 20, 22, 12.4, { n: 11, co: STEEL }, 28);
+      rod([x + 12, 0, 16], 1, 67, 84, 6, { n: 11, co: PUMP }, 20); pipe([[x + 12, 58, 41], [x + 12, 58, 50], [x + 12, 44, 50]], 1.5, { n: 11, co: FUEL }, 4, 7, true); }
+    pipe([[342, 44, 50], [440, 44, 50]], 2, { n: 11, co: FUEL }, 0, 8); valve(428, 44, 51, 11);
+    box(440, 560, 34, 78, 0, 82, { n: 12, co: TANK, r: 2 }, '-h'); box(566, 700, 34, 78, 0, 82, { n: 12, co: TANK, r: 2 }, '-h');
+    for (const [x, co] of [[446, '#E07B2A'], [572, '#7A2E1F']]) { face(x - 4, x + 110, 34, 78, 54, 58, '+y', { n: 12, co }); for (const d of [0, 9]) tube([[x + 2 + d, 81, 2], [x + 2 + d, 81, 82]], 0.8, { n: 12, co: N }, 6, 1); for (let h = 8; h < 82; h += 8) tube([[x + 2, 81, h], [x + 11, 81, h]], 0.6, { n: 12, co: N }, 6, 1);
+      rod([x + 60, 0, 28], 1, 77, 80, 11, { n: 12, co: '#B2C4CE' }, 28); for (let j = 0; j < 8; j++) { const a = j / 8 * 2 * Math.PI; rod([x + 60 + 9 * Math.cos(a), 0, 28 + 9 * Math.sin(a)], 1, 79.5, 81.2, 1, { n: 12, co: STEEL }, 6); }
+      tube([[x + 92, 80, 10], [x + 92, 80, 70]], 1.1, { n: 12, co: '#F2B33D' }, 8, 1); pipe([[x + 104, 78, 8], [x + 104, 88, 8]], 2, { n: 12, co: FUEL }, 0, 8); rod([x + 50, 56, 0], 2, 81, 92, 2, { n: 12, co: STEEL }, 10); }
+    pipe([[538, 88, 8], [676, 88, 8]], 2, { n: 12, co: FUEL }, 0, 8); valve(550, 88, 9, 12); valve(664, 88, 9, 12);
     face(140, 220, 62, 108, 0, 0, 'top', { n: 19, co: '#D8CFB8' });
-    box(148, 188, 70, 84, 0, 22, { n: 19, co: '#C8B48A' }, '-h'); box(194, 212, 70, 100, 0, 18, { n: 19, co: MACH }, '-h'); box(196, 206, 74, 92, 18, 30, { n: 19, co: DARK });
+    box(146, 190, 68, 84, 18, 21, { n: 19, co: '#C8B48A', r: 0.8 }); for (const x of [148, 185]) for (const y of [70, 80]) box(x, x + 3, y, y + 3, 0, 18, { n: 19, co: MACH }, '-h'); rbox([152, 74, 21], [160, 80, 25], 1, { n: 19, co: '#33505F' });
+    box(196, 208, 68, 104, 0, 14, { n: 19, co: MACH, r: 1.5 }, '-h'); box(196, 208, 68, 80, 14, 30, { n: 19, co: '#4A7A8C', r: 2 }); rod([202, 0, 23], 1, 79, 85, 5, { n: 19, co: '#A9B4BA' }, 20); rod([202, 0, 23], 1, 85, 97, 1.6, { n: 19, co: '#A9B4BA' }, 10); box(197, 207, 96, 102, 14, 26, { n: 19, co: DARK });
+    box(168, 178, 92, 104, 0, 4, { n: 19, co: DARK }); rod([173, 100, 0], 2, 4, 36, 1.8, { n: 19, co: STEEL }, 10); rbox([169, 89, 30], [177, 102, 38], 1.6, { n: 19, co: '#4A7A8C' }); rod([173, 92, 0], 2, 20, 31, 1, { n: 19, co: '#A9B4BA' }, 8); rod([173, 93, 0], 2, 14, 16, 5, { n: 19, co: STEEL }, 16);
+
     // starboard side: 13 starting air, 14 sea water pumps, 15 central coolers, 16 oily water separator, 17 fresh water generator, 18 sea chest, 21 bilge pumps
-    cyl(250, 270, 15, 0, 72, { n: 13, co: '#B4C8D3' }); cyl(284, 272, 15, 0, 72, { n: 13, co: '#B4C8D3' }); box(308, 336, 256, 290, 0, 26, { n: 13, co: MACH }, '-h');
-    for (const x of [362, 395, 428]) { cyl(x, 276, 11, 0, 20, { n: 14, co: PUMP }); cyl(x, 276, 7, 20, 40, { n: 14, co: '#33505F' }); }
-    for (const x of [462, 514]) { box(x, x + 40, 250, 294, 0, 62, { n: 15, co: '#9FB7C4' }, '-h'); for (let k = 0; k < 6; k++) face(x + 6 + 5 * k, x + 7 + 5 * k, 250, 294, 4, 58, '-y', { n: 15, co: '#5C6B75' }); }
-    box(580, 636, 258, 294, 0, 30, { n: 16, co: '#C2B59B' }, '-h'); cyl(598, 276, 8, 30, 46, { n: 16, co: PUMP });
-    cyl(675, 274, 20, 0, 48, { n: 17, co: '#B4C8D3' }, 16);
-    box(380, 440, 296, 308, 0, 18, { n: 18, co: '#7A2E1F' }, '-h'); for (let k = 0; k < 5; k++) face(384 + 11 * k, 390 + 11 * k, 296, 308, 2, 16, '-y', { n: 18, co: N });
-    for (const x of [176, 204]) { cyl(x, 262, 10, 0, 18, { n: 21, co: PUMP }); cyl(x, 262, 6, 18, 32, { n: 21, co: '#33505F' }); }
-    // 20 overhead crane: two rails on posts, the bridge girder and its hoist
-    for (const y of [113, 225]) { box(400, 720, y, y + 4, 108, 114, { n: 20, co: '#F2B33D' }); for (const x of [400, 716]) box(x, x + 4, y, y + 4, 0, 108, { n: 20, co: STEEL }, '-h'); }
-    box(636, 646, 113, 229, 114, 122, { n: 20, co: '#F2B33D' }); box(634, 648, 160, 178, 102, 114, { n: 20, co: DARK }); box(640, 642, 168, 170, 86, 102, { n: 20, co: N });
+    for (const x of [250, 284]) { vessel(x, 271, 15, 76, { n: 13, co: '#B4C8D3' }); for (const h of [18, 52]) rod([x, 271, 0], 2, h, h + 2, 15.6, { n: 13, co: STEEL }, 26); valve(x, 271, 77, 13); }
+    pipe([[250, 271, 79], [250, 252, 79], [322, 252, 79], [322, 262, 30]], 1.4, { n: 13, co: STEAM }, 5, 8, true);
+    box(306, 338, 256, 290, 0, 6, { n: 13, co: DARK, r: 1.2 }, '-h'); box(310, 326, 262, 284, 6, 20, { n: 13, co: MACH, r: 2.5 }); for (const y of [266, 278]) { rod([318, y, 0], 2, 19, 30, 4.6, { n: 13, co: '#4A7A8C' }, 16); rod([318, y, 0], 2, 22, 23, 5.6, { n: 13, co: DARK }, 16); rod([318, y, 0], 2, 25, 26, 5.6, { n: 13, co: DARK }, 16); } rod([0, 273, 14], 0, 326, 330, 9, { n: 13, co: N }, 24); rod([0, 273, 14], 0, 330, 338, 5.5, { n: 13, co: '#33505F' }, 18);
+    const pump = (x, y, n, k) => { const h = (v) => v * k; turned([x, y, 0], 2, [[0, h(12)], [h(2), h(12)], [h(3), h(8)], [h(6), h(8)], [h(8), h(11)], [h(14), h(11)], [h(16), h(6)], [h(21), h(7)], [h(37), h(8.4)], [h(41), h(5)]], { n, co: PUMP }, 20); for (let i = 0; i < 3; i++) rod([x, y, 0], 2, h(24 + 4.2 * i), h(25.4 + 4.2 * i), h(9.4), { n, co: '#33505F' }, 16); };
+    for (const x of [362, 395, 428]) { pump(x, 274, 14, 1); pipe([[x, 284, 11], [x, 298, 11]], 2.6, { n: 14, co: SEA }, 0, 9); pipe([[x, 264, 11], [x, 252, 11], [x, 252, 32]], 2.6, { n: 14, co: SEA }, 5, 9); valve(x, 252, 22, 14); }
+    pipe([[356, 298, 11], [446, 298, 11]], 3.6, { n: 14, co: SEA }, 0, 14); pipe([[356, 252, 32], [462, 252, 32]], 3.6, { n: 14, co: SEA }, 0, 14);
+    for (const x of [462, 514]) {
+      for (const d of [0, 36]) box(x + d, x + d + 4, 248, 296, 0, 62, { n: 15, co: '#4F7F96', r: 1 }, '-h'); for (let k = 0; k < 9; k++) box(x + 5 + 3.4 * k, x + 7.4 + 3.4 * k, 252, 292, 5, 57, { n: 15, co: '#A9B4BA', r: 0.8 });
+      for (const y of [250.4, 293.6]) for (const h of [16, 46]) rod([0, y, h], 0, x - 2, x + 44, 1.2, { n: 15, co: STEEL }, 8); box(x + 1, x + 39, 270, 274, 58, 61, { n: 15, co: DARK, r: 0.8 });
+    }
+    pipe([[502, 262, 48], [514, 262, 48]], 3, { n: 15, co: SEA }, 0, 9); pipe([[554, 284, 14], [566, 284, 14], [566, 284, 40], [566, 304, 40]], 3, { n: 15, co: SEA }, 5, 9);
+    pipe([[462, 284, 46], [454, 284, 46], [454, 236, 46], [454, 203, 46]], 3, { n: 15, co: FRESH }, 6, 10); pipe([[554, 262, 48], [562, 262, 48], [562, 236, 48], [562, 205, 48]], 3, { n: 15, co: FRESH }, 6, 10); valve(454, 240, 47, 15); valve(562, 240, 49, 15);
+    box(580, 634, 260, 292, 0, 5, { n: 16, co: DARK, r: 1.2 }, '-h'); vessel(594, 276, 12, 42, { n: 16, co: '#C2B59B' }); vessel(620, 276, 10, 34, { n: 16, co: '#C2B59B' }, 26); pipe([[594, 276, 42], [594, 276, 50], [620, 276, 50], [620, 276, 34]], 1.8, { n: 16, co: FUEL }, 5, 8, true); valve(607, 276, 51, 16); rbox([602, 260, 5], [612, 266, 26], 1, { n: 16, co: PUMP });
+    turned([675, 274, 0], 2, [[0, 17], [3, 20], [36, 20], [42, 17], [47, 10], [49, 0]], { n: 17, co: '#B4C8D3' }, 28); for (const h of [14, 34]) rod([675, 274, 0], 2, h, h + 2, 21.2, { n: 17, co: STEEL }, 28); rod([675, 0, 25], 1, 252, 256, 6, { n: 17, co: '#16324A' }, 22); pipe([[656, 274, 24], [646, 274, 24], [646, 258, 24], [646, 258, 4]], 2, { n: 17, co: FRESH }, 5, 8); pipe([[675, 274, 48], [675, 274, 56], [675, 296, 56]], 2, { n: 17, co: SEA }, 5, 8);
+    box(380, 440, 296, 308, 0, 18, { n: 18, co: '#7A2E1F' }, '-h'); for (let k = 0; k < 5; k++) box(385 + 11 * k, 391 + 11 * k, 294.8, 296.4, 2, 7, { n: 18, co: N, r: 0.4 }); for (const x of [394, 426]) { rod([x, 302, 0], 2, 17, 26, 4.4, { n: 18, co: SEA }, 16); rod([x, 302, 0], 2, 25, 27, 5.8, { n: 18, co: STEEL }, 16); }
+    for (const x of [176, 204]) { pump(x, 260, 21, 0.86); pipe([[x + 9, 260, 9], [x + 14, 260, 9], [x + 14, 244, 9], [x + 14, 244, 2]], 1.8, { n: 21, co: SEA }, 4, 7, true); }
+    pipe([[186, 244, 2.4], [222, 244, 2.4]], 2, { n: 21, co: SEA }, 0, 8);
+    // 20 overhead crane: two I-shaped rails on posts, the bridge girder on its wheels, and the hoist with its hook
+    for (const y of [115, 227]) { box(400, 720, y - 3, y + 3, 112, 114, { n: 20, co: YEL, r: 0.6 }); box(400, 720, y - 0.8, y + 0.8, 106, 112, { n: 20, co: YEL, r: 0.3 }); box(400, 720, y - 3, y + 3, 104, 106, { n: 20, co: YEL, r: 0.6 }); for (const x of [402, 718]) { box(x - 2, x + 2, y - 2, y + 2, 1, 104, { n: 20, co: STEEL }, '-h'); box(x - 5, x + 5, y - 5, y + 5, 0, 2, { n: 20, co: STEEL }, '-h'); } }
+    box(636, 646, 110, 232, 117, 126, { n: 20, co: YEL, r: 1.6 }); for (const y of [115, 227]) { box(626, 656, y - 4, y + 4, 117, 122, { n: 20, co: '#C98F26', r: 1.4 }); for (const x of [630, 652]) rod([x, 0, 117], 1, y - 2, y + 2, 3.2, { n: 20, co: N }, 16); }
+    box(632, 650, 158, 180, 110, 117, { n: 20, co: DARK, r: 1.6 }); rod([641, 0, 108], 1, 160, 174, 4.6, { n: 20, co: '#B08D57' }, 20); rod([641, 0, 108], 1, 174, 182, 5.6, { n: 20, co: '#33505F' }, 18);
+    for (const x of [638, 644]) tube([[x, 168, 106], [x, 168, 92]], 0.5, { n: 20, co: N }, 5, 1); rbox([636, 165, 85], [646, 171, 93], 1.8, { n: 20, co: YEL }); tube([[641, 168, 86], [641, 168, 82], [644, 168, 79], [643, 168, 75.5], [640, 168, 75], [638, 168, 77.5]], 1, { n: 20, co: N }, 8, 3);
 
     const ANCH = { 1: [520, 170, 116], 2: [590, 109, 120], 3: [400, 170, 50], 4: [260, 170, 42], 5: [150, 170, 52], 6: [84, 170, 90], 7: [813, 260, 50],
       8: [790, 80, 30], 9: [928, 80, 52], 10: [265, 80, 104], 11: [374, 64, 46], 12: [630, 56, 88], 13: [267, 271, 80], 14: [395, 276, 46],
@@ -794,7 +940,7 @@ const H3D = (() => {
         case 8: return UP(-40); default: return [0, 0, 0]; } };
     const { polys, add } = builder((o, c) => exn(o.n, c));
     const A = (pts, o) => add(pts.map((p) => W(p[0], p[1], p[2])), Object.assign({}, o, { ref: o.ref ? W(o.ref[0], o.ref[1], o.ref[2]) : null }));
-    const { rbox, rod } = shapes(A, W);
+    const { rbox, rod, turned, tube, pipe, loft, holed } = shapes(A, W);
     const N = '#0B2233', IN = '#C9CFD3', SLOPE = '#B7C0C5', X0 = 280, X1 = 720, BH = [305, 695];
     function box(x0, x1, h0, h1, z0, z1, o) {
       if (o.n && !o.nl) return rbox([x0, h0, z0], [x1, h1, z1], Math.min(1.4, Math.min(Math.abs(x1 - x0), Math.abs(h1 - h0), Math.abs(z1 - z0)) * 0.25), o);
@@ -826,16 +972,20 @@ const H3D = (() => {
         A([[x, 25, s * 150], [x, 100, s * 225], [x, 25, s * 225]], o({ n: 6, co: '#9CC3D5', a: 0.35, cap: true }));
       }
       // 5 side frames with their brackets, on the port side, whose shell stands
-      if (s < 0) for (let x = 318; x <= 684; x += 20) A([[x, 96, s * 225], [x, 108, s * 211], [x, 176, s * 211], [x, 190, s * 225]], o({ n: 5, co: '#8C979D', ref: [x + 5, 140, 0] }));
+      if (s < 0) for (let x = 318; x <= 684; x += 20) { A([[x, 96, s * 224], [x, 108, s * 211], [x, 176, s * 211], [x, 190, s * 224]], { n: 5, co: '#8C979D', nl: true }); for (const [a, b] of [[[96, 224], [108, 211]], [[108, 211], [176, 211]], [[176, 211], [190, 224]]]) A([[x - 2.5, a[0], s * a[1]], [x + 2.5, a[0], s * a[1]], [x + 2.5, b[0], s * b[1]], [x - 2.5, b[0], s * b[1]]], { n: 5, co: '#A3AEB4', nl: true }); }
       // 1 hatch cover, rolled open onto the deck on its rails
       box(372, 628, 272, 284, s * 112, s * 220, o({ n: 1, co: '#2F5D7C' }));
-      for (const x of [378, 614]) box(x, x + 8, 250, 272, s * 108, s * 218, o({ n: 1, co: '#5C6B75' }));
+      for (let x = 404; x < 620; x += 32) box(x, x + 3, 283, 286.5, s * 114, s * 218, o({ n: 1, co: '#3A6A8A' }));
+      for (const x of [380, 616]) { box(x, x + 6, 250, 262, s * 110, s * 222, o({ n: 1, co: '#5C6B75' })); for (const z of [124, 208]) rod([0, 267, s * z], 0, x - 1, x + 7, 5.5, o({ n: 1, co: '#22323D', mt: METAL }), 16); }
+      // stays along the hatch coaming, with its top bar
+      for (let x = 396; x < 620; x += 26) A([[x, 251, s * 109], [x, 268, s * 109], [x, 251, s * 120]], { n: 2, co: '#6C7C88', nl: true });
+      box(370, 630, 270, 273, s * 103, s * 110, { n: 2, co: '#8C9BA4' });
       // 2 hatch coaming, its long sides
       box(372, 628, 250, 272, s * 105, s * 108, { n: 2, co: '#7A8A94' });
     }
     // bottom shell, 8 double bottom: floors and the centre girder; 7 tank top
     run([-200, 0], [200, 0], { co: '#8E3B2E', ci: '#9AA5AB', ref: [500, 125, 0], ex: UP(-60) });
-    for (let x = 294; x <= 706; x += 28) A([[x, 0, -200], [x, 0, 200], [x, 25, 200], [x, 25, -200]], { n: 8, co: '#B9C3C8', ref: [x + 1, 12, 0] });
+    for (let x = 294; x <= 706; x += 28) for (const z of [-167, -100, -33, 33, 100, 167]) holed([[z - 33.4, 0.5], [z + 33.4, 0.5], [z + 33.4, 24.5], [z - 33.4, 24.5]], [z, 12.5, 14, 7], (u, v, d) => [x + d, v, u], { n: 8, co: '#B9C3C8' }, 20, 1);
     run([0, 0], [0, 25], { n: 8, co: '#A7B2B8', ref: [500, 12, 50] });
     for (const x of [X0, X1]) A([[x, 0, -200], [x, 0, 200], [x, 25, 225], [x, 25, -225]], { n: 8, co: '#9CC3D5', a: 0.35, cap: true, ref: [500, 12, 0] });
     run([-150, 25], [150, 25], { n: 7, co: '#8F9796', ref: [500, 0, 0] });
@@ -845,8 +995,10 @@ const H3D = (() => {
     run([-105, 250], [105, 250], { n: 3, co: '#9AA5AB', ci: '#C3CBD0', ref: [500, 125, 0] }, 628, X1);
     // 9 corrugated bulkheads between 10 lower and 11 upper stools
     for (const xb of BH) {
-      const zz = []; for (let z0 = -130; z0 < 130; z0 += 52) zz.push([z0, -9], [z0 + 16, -9], [z0 + 26, 9], [z0 + 42, 9]); zz.push([130, -9]);
-      for (let i = 1; i < zz.length; i++) { const a = zz[i - 1], b = zz[i]; A([[xb + a[1], 81, a[0]], [xb + b[1], 81, b[0]], [xb + b[1], 220, b[0]], [xb + a[1], 220, a[0]]], { n: 9, co: '#A9B4BA', ref: [xb, 150, 0], nl: Math.abs(a[1] - b[1]) > 1 }); }
+      // the folds, bent with a radius as a rolled plate is
+      const zz = [[-130, 0]]; for (let z0 = -130; z0 < 130; z0 += 52) zz.push([z0 + 5, -9], [z0 + 18, -9], [z0 + 31, 9], [z0 + 44, 9]); zz.push([130, 0]);
+      const fold = [zz[0]]; for (let i = 1; i < zz.length - 1; i++) { const [a, c, b] = [zz[i - 1], zz[i], zz[i + 1]], to = (p) => { const l = Math.hypot(p[0] - c[0], p[1] - c[1]), d = Math.min(5, l * 0.45) / l; return [c[0] + (p[0] - c[0]) * d, c[1] + (p[1] - c[1]) * d]; }, p = to(a), q = to(b); for (let j = 0; j <= 5; j++) { const t = j / 5, u = 1 - t; fold.push([0, 1].map((k) => u * u * p[k] + 2 * u * t * c[k] + t * t * q[k])); } } fold.push(zz[zz.length - 1]);
+      loft([81, 220].map((h) => fold.map(([z, x]) => [xb + x, h, z])), { n: 9, co: '#A9B4BA', mt: PAINT });
       for (const s of [-1, 1]) A([[xb, 81, s * 130], [xb, 81, s * 206], [xb, 100, s * 225], [xb, 185, s * 225], [xb, 220, s * 136], [xb, 220, s * 130]], { n: 9, co: '#A9B4BA', ref: [xb + 20, 150, 0] });
       const L = { n: 10, co: '#A7B2B8', ref: [xb, 50, 0] };
       for (const d of [-1, 1]) A([[xb + d * 25, 25, -150], [xb + d * 25, 25, 150], [xb + d * 12, 81, 206], [xb + d * 12, 81, -206]], L);
@@ -858,18 +1010,23 @@ const H3D = (() => {
       for (const s of [-1, 1]) A([[xb - 12, 220, s * 136], [xb + 12, 220, s * 136], [xb + 25, 250, s * 105], [xb - 25, 250, s * 105]], U);
     }
     // 12 the cargo, heaped under the hatch
-    { const G = { n: 12, co: '#D8B46A', ref: [500, 40, 0] };
-      A([[390, 25, 100], [610, 25, 100], [530, 105, 0], [470, 105, 0]], G); A([[390, 25, -100], [610, 25, -100], [530, 105, 0], [470, 105, 0]], G);
-      A([[390, 25, -100], [390, 25, 100], [470, 105, 0]], G); A([[610, 25, -100], [610, 25, 100], [530, 105, 0]], G); }
+    // poured along the hatch, so a ridge with round ends, at the slope loose cargo comes to rest at (about 36 degrees)
+    { const G = { n: 12, co: '#D8B46A', ref: [500, -300, 0], lim: 0.3 }, rows = [];
+      for (let i = 0; i <= 14; i++) { const q = i / 14, row = []; for (let j = 0; j <= 56; j++) { const a = j / 56 * 2 * Math.PI, d = 100 * q * (1 + q * (0.022 * Math.sin(5 * a + 1) + 0.014 * Math.sin(11 * a))); row.push([500 + 26 * Math.max(-1, Math.min(1, Math.cos(a) * 2)) + d * Math.cos(a), 25 + 73 * (Math.sqrt(1.02) - Math.sqrt(q * q + 0.02)) + 0.9 * Math.sin(9 * a + 6 * q) * q * (1 - q), d * Math.sin(a)]); } rows.push(row); }
+      loft(rows, G); }
     // 13 access hatch and ladder, with a resting platform; 14 bilge well; 15 ventilator; 16 air pipe
     box(316, 340, 250, 262, -112, -88, { n: 13, co: '#E07B2A' });
-    for (const z of [-106, -96]) box(322, 325, 58, 228, z, z + 2, { n: 13, co: N });
-    for (let h = 64; h < 228; h += 12) box(322, 325, h, h + 1.5, -104, -96, { n: 13, co: N, nl: true });
-    box(318, 342, 150, 152, -112, -88, { n: 13, co: '#5C6B75' });
+    { const L = { n: 13, co: N }, C = { n: 13, co: '#F2B33D' };
+      for (const z of [-106, -94]) pipe([[337, 26, z], [324, 82, z], [324, 233, z]], 1.1, L, 8, 8, true); // out along the slope of the lower stool
+      for (let h = 34; h < 232; h += 8) { const x = h < 82 ? 337 - 13 * (h - 26) / 56 : 324; tube([[x, h, -106], [x, h, -94]], 0.7, L, 6, 1); }
+      // the cage: hoops and upright straps, open at the bottom and at the resting platform
+      const hoop = (h, m) => Array.from({ length: m }, (_, i) => { const a = -Math.PI / 2 + i / (m - 1) * Math.PI; return [324 + 15 * Math.cos(a), h, -100 + 9 * Math.sin(a)]; });
+      for (const [a, b] of [[92, 140], [174, 232]]) { for (let h = a; h <= b; h += (b - a) / Math.round((b - a) / 15) - 1e-6) tube(hoop(h, 11), 0.8, C, 6, 1); for (const p of hoop(0, 7).slice(1, 6)) tube([[p[0], a, p[2]], [p[0], b, p[2]]], 0.6, C, 6, 1); }
+      box(316, 346, 148, 150, -122, -90, { n: 13, co: '#5C6B75' }); for (const [x, z] of [[345, -121], [345, -106], [345, -91]]) tube([[x, 150, z], [x, 170, z]], 0.8, C, 6, 1); for (const h of [160, 170]) tube([[345, h, -121], [345, h, -91]], 0.8, C, 6, 1); }
     A([[340, 25.6, -146], [360, 25.6, -146], [360, 25.6, -128], [340, 25.6, -128]], { n: 14, co: '#22323D', ref: [350, 0, -137] });
     for (let x = 344; x < 360; x += 4) A([[x, 25.9, -146], [x + 1, 25.9, -146], [x + 1, 25.9, -128], [x, 25.9, -128]], { n: 14, co: '#8C979D', nl: true, ref: [350, 0, -137] });
-    cyl(290, 60, 5, 250, 270, { n: 15, co: '#5C6B75' }); cyl(290, 60, 12, 270, 276, { n: 15, co: '#F3F0E8' });
-    cyl(702, -190, 4, 250, 272, { n: 16, co: '#5C6B75' }); box(696, 708, 272, 280, -196, -184, { n: 16, co: '#5C6B75' });
+    cyl(290, 60, 5, 250, 270, { n: 15, co: '#5C6B75' }); turned([290, 0, 60], 1, [[266, 10], [267, 12.5], [272, 12.5], [276, 9.5], [278, 5], [278.6, 0]], { n: 15, co: '#F3F0E8' });
+    pipe([[702, 250, -190], [702, 276, -190], [702, 276, -179], [702, 266, -179]], 3.6, { n: 16, co: '#5C6B75' }, 5, 14); rod([702, 0, -179], 1, 262, 270, 6, { n: 16, co: '#7A8A94' }, 18);
 
     const ANCH = { 1: [500, 290, -166], 2: [626, 276, 40], 3: [670, 254, -40], 4: [440, 212, -165], 5: [560, 140, -212], 6: [440, 64, -186], 7: [640, 28, 60],
       8: [600, 12, 205], 9: [695, 150, 0], 10: [676, 58, 50], 11: [683, 232, 60], 12: [500, 110, 0], 13: [324, 150, -100], 14: [350, 28, -137],
