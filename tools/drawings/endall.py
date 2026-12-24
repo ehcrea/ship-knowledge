@@ -971,6 +971,12 @@ def cranevessel(face):
 both('cranevessel', cranevessel)
 
 
+# what the drill ship and the pipelay vessel show: the lower half of the thrusters under the hull, the engine casing at the stern, the reels
+THRUSTERS = '<path d="M426 301 A24 24 0 0 0 474 301 M526 301 A24 24 0 0 0 574 301" stroke="#0B2233" stroke-width="9" fill="none"></path><path d="M426 301 A24 24 0 0 0 474 301 M526 301 A24 24 0 0 0 574 301" stroke="#6F7F89" stroke-width="6" fill="none"></path>'
+CASING = '<g><rect x="455" y="160" width="90" height="36" fill="#F3F0E8" stroke="#0B2233" stroke-width="1.5"></rect><rect x="463" y="170" width="9" height="8" fill="#1C3A4F"></rect><rect x="480" y="170" width="9" height="8" fill="#1C3A4F"></rect><rect x="511" y="170" width="9" height="8" fill="#1C3A4F"></rect><rect x="528" y="170" width="9" height="8" fill="#1C3A4F"></rect><rect x="485" y="130" width="30" height="30" fill="#0B2233"></rect><rect x="485" y="138" width="30" height="8" fill="#B8432C"></rect><path d="M493 130 v-7 M501 130 v-9 M508 130 v-6" stroke="#4A5A66" stroke-width="3"></path></g>'
+REELS = '<rect x="396" y="110" width="78" height="82" fill="#C9A34E" stroke="#0B2233" stroke-width="1.4"></rect><path d="M405 111 v80 M413 111 v80 M421 111 v80 M429 111 v80 M437 111 v80 M445 111 v80 M453 111 v80 M461 111 v80 M469 111 v80" stroke="#7A5E22" stroke-width="1.8"></path><rect x="391" y="104" width="7" height="90" rx="2" fill="#4A5A66" stroke="#0B2233" stroke-width="1.2"></rect><rect x="472" y="104" width="7" height="90" rx="2" fill="#4A5A66" stroke="#0B2233" stroke-width="1.2"></rect><rect x="526" y="110" width="78" height="82" fill="#C9A34E" stroke="#0B2233" stroke-width="1.4"></rect><path d="M535 111 v80 M543 111 v80 M551 111 v80 M559 111 v80 M567 111 v80 M575 111 v80 M583 111 v80 M591 111 v80 M599 111 v80" stroke="#7A5E22" stroke-width="1.8"></path><rect x="521" y="104" width="7" height="90" rx="2" fill="#4A5A66" stroke="#0B2233" stroke-width="1.2"></rect><rect x="602" y="104" width="7" height="90" rx="2" fill="#4A5A66" stroke="#0B2233" stroke-width="1.2"></rect>'
+
+
 def drillship(face):
     front = face == 'front'
 
@@ -983,7 +989,7 @@ def drillship(face):
     v, g = std('drl', face, wl=232, half=110, yd=196, yk=300, bilge=16, top='#1C3A4F', aft=not front, hw=180, tiers=4, th=22, whw=150, wing=110,
                fun=None, cross=36, cargo=cargo, bulb=None, thr=((250, 56),), anch=(210, 70), name='DEEP DRILLER',
                props=((-50, 274, 20), (50, 274, 20)), rudders=(), lb='davit')
-    v.add(''.join(nozzle_end(CX + s2 * 50, 274, 20) + f'<rect x="{CX+s2*50-5}" y="250" width="10" height="4" fill="{GREY}"></rect>' for s2 in (-1, 1)))
+    v.add(THRUSTERS if front else CASING + ''.join(nozzle_end(CX + s2 * 50, 274, 20) + f'<rect x="{CX+s2*50-5}" y="250" width="10" height="4" fill="{GREY}"></rect>' for s2 in (-1, 1)))
     if front:
         v.add(helideck_end(CX, g['wtop'] - 10, 170))
     S_(v, (1, CX - 40, 16, 80, 134, [CX - 26, 40]),
@@ -1030,16 +1036,16 @@ def pipelay(face):
         o = ''
         if not front:
             o += f'<path d="M{CX-30} 196 L{CX-20} 20 H{CX+20} L{CX+30} 196" fill="none" stroke="#E2B13C" stroke-width="8"></path><line x1="{CX}" y1="20" x2="{CX}" y2="320" stroke="#4A5A66" stroke-width="4"></line>'
-        o += f'<circle cx="{CX-70*g["sg"]}" cy="150" r="44" fill="#4A5A66" {S} stroke-width="1.6"></circle><circle cx="{CX-70*g["sg"]}" cy="150" r="34" fill="#E2B13C" {S} stroke-width="1"></circle><circle cx="{CX-70*g["sg"]}" cy="150" r="10" fill="#4A5A66"></circle>'
+        o += REELS   # the reels stand upright, so from ahead and astern you see the pipe between two flanges
         o += crane_end(CX + 90 * g['sg'], 196, 130, CX + 150 * g['sg'], 90)
         return o
     v, g = std('ppl', face, wl=232, half=116, yd=196, yk=300, bilge=14, top='#1C3A4F', aft=not front, hw=180, tiers=4, th=22, whw=150, wing=110,
                fun=None, cross=36, cargo=cargo, bulb=None, thr=((250, 60),), anch=(210, 70), name='PIPE LAYER',
                props=((-50, 276, 20), (50, 276, 20)), rudders=(), lb='davit')
-    v.add(''.join(nozzle_end(CX + s2 * 50, 276, 20) for s2 in (-1, 1)))
+    v.add(THRUSTERS if front else ''.join(nozzle_end(CX + s2 * 50, 276, 20) for s2 in (-1, 1)))
     if front:
         v.add(helideck_end(CX, g['wtop'] - 10, 170))
-    S_(v, (2, CX - 70 * g['sg'] - 44, 106, 88, 88, [CX - 70 * g['sg'], 150]),
+    S_(v, (2, CX - 65 * g['sg'] - 44, 104, 88, 90, [CX - 98 * g['sg'], 130]),
        (4, CX + 90 * g['sg'] - (0 if g['sg'] > 0 else 60), 86, 66, 110, [CX + 150 * g['sg'], 126]),
        (1, CX - 32, 16, 64, 180, [CX + 26, 60]) if not front else None,
        (5, CX - 90, g['wtop'] - 14, 180, 196 - g['wtop'] + 14, [CX + 60, g['htop'] + 30]) if front else None)

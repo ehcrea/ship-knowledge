@@ -271,7 +271,8 @@ def drillship(v):
     v.crane(260, C + 52, -20, 90, None, r=12, w=7, lattice=True)
     v.house(818, 144, 66, 5, tiers=3, dot=[870, C + 40])
     v.heli(900, C - 20, 44, None)
-    v.rect(100, C - 60, 120, 120, DECK2, None)
+    v.house(96, 80, 44, None, tiers=1, front=False)   # the engine casing with its funnel
+    v.funnel(118, 34, 16, None)
 
 
 @ship
@@ -326,22 +327,22 @@ def cranevessel(v):
 @ship
 def fpso(v):
     hb = 62
-    v.hull(60, 700, hb, bow='blunt', stern='transom', wake=False)
-    v.circ(124, C, 28, GREY, 1, dot=[124, C])
-    v.circ(124, C, 18, LGREY)
-    v.add(f'<path d="M210 {C-hb} L260 {C-hb-60}" stroke="{N}" stroke-width="5"></path><path d="M210 {C-hb} L260 {C-hb-60}" stroke="{LGREY}" stroke-width="3"></path><circle cx="262" cy="{C-hb-62}" r="7" fill="{ORANGE}"></circle>')
-    v.spot(2, 200, C - hb - 70, 70, 76, dot=[248, C - hb - 40])
-    for i, x in enumerate(range(270, 560, 58)):
+    v.hull(300, 940, hb, bow='blunt', stern='transom', wake=False)
+    v.line(f'M876 {C} L992 {C-110} M876 {C} L992 {C+110} M876 {C} L1000 {C-34} M876 {C} L1000 {C+34}', '#E8E2D4', 2, '6 5')
+    v.circ(876, C, 28, GREY, 1, dot=[876, C])
+    v.circ(876, C, 18, LGREY)
+    v.add(f'<path d="M794 {C-hb} L852 {C-hb-60}" stroke="{N}" stroke-width="5"></path><path d="M794 {C-hb} L852 {C-hb-60}" stroke="{LGREY}" stroke-width="3"></path><circle cx="854" cy="{C-hb-62}" r="7" fill="{ORANGE}"></circle>')
+    v.spot(2, 790, C - hb - 70, 72, 76, dot=[806, C - hb - 40])
+    for i, x in enumerate(range(446, 730, 58)):
         v.rect(x, C - 52, 52, 104, ['#C9D3DA', '#E8E2D4'][i % 2], None, rx=2)
         v.add(f'<circle cx="{x+16}" cy="{C-20}" r="9" fill="{LGREY}" stroke="{N}"></circle><path d="M{x+6} {C+18} H{x+46}" stroke="{YELLOW}" stroke-width="4"></path>')
-    v.spot(3, 266, C - 54, 296, 108, dot=[414, C])
-    v.house(580, 106, 52, 4, tiers=3, dot=[604, C + 30])
-    v.heli(660, C, 30, None)
-    v.line(f'M700 {C} C740 {C} 760 {C-30} 800 {C-20}', '#2F2F2F', 5)
-    v.spot(5, 700, C - 40, 100, 50, dot=[750, C - 30])
-    v.hull(790, 996, 36, cy=C - 20, n=6, wake=False, stern='transom')
-    v.house(800, 34, 26, None, cy=C - 20, tiers=2)
-    v.line(f'M60 {C} L10 {C-90} M60 {C} L10 {C+90} M60 {C} L0 {C}', '#E8E2D4', 2, '6 5')
+    v.spot(3, 442, C - 54, 296, 108, dot=[590, C])
+    v.house(314, 106, 52, 4, tiers=3, dot=[404, C + 30])
+    v.heli(346, C, 30, None)
+    v.line(f'M300 {C} C260 {C} 240 {C-30} 208 {C-20}', '#2F2F2F', 5)
+    v.spot(5, 206, C - 40, 94, 50, dot=[250, C - 30])
+    v.hull(4, 210, 36, cy=C - 20, n=6, wake=False, stern='transom')
+    v.house(16, 40, 26, None, cy=C - 20, tiers=2)
 
 
 @ship
@@ -349,13 +350,14 @@ def pipelay(v):
     hb = 76
     v.hull(40, 976, hb, stern='square')
     v.lattice(90, C - 34, 70, 68, 1, dot=[125, C])
-    v.circ(250, C - 34, 34, '#C9D3DA', 2, dot=[250, C - 34])
-    v.circ(250, C - 34, 14, GREY)
-    v.circ(340, C + 30, 40, '#C9D3DA', None)
-    v.circ(340, C + 30, 16, GREY)
+    for x, y in ((206, C - 66), (316, C + 6)):   # the reels stand upright: from above you see the pipe between two flanges
+        v.rect(x + 6, y, 76, 60, '#C9A34E', None)
+        v.add('<path d="' + ' '.join(f'M{x + 7} {y + d} h74' for d in range(8, 58, 6)) + '" stroke="#7A5E22" stroke-width="1.6"></path>')
+        v.add(''.join(f'<rect x="{x}" y="{y + d}" width="88" height="6" rx="2" fill="{GREY}" stroke="{N}" stroke-width="1"></rect>' for d in (-3, 57)))
+    v.spot(2, 206, C - 69, 198, 138, dot=[250, C - 36])
     v.rect(464, C - 56, 232, 112, '#C9D3DA', 3, dot=[580, C])
     v.add(''.join(f'<path d="M470 {y} H690" stroke="{GREY}" stroke-width="5"></path>' for y in range(C - 48, C + 52, 11)))
-    v.crane(760, C + 50, 180, 100, 4, r=14, w=8, lattice=True)
+    v.crane(760, C - 50, 180, 100, 4, r=14, w=8, lattice=True)
     v.house(778, 140, 66, 5, tiers=3, dot=[820, C - 30])
     v.heli(930, C, 34, None)
 
