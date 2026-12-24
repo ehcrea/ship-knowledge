@@ -487,8 +487,8 @@ def cattle(v):
     hb = 72
     cargo_hull(v, hb, 6, fore=13, bulb=12, prop=9, rudder=10)
     v.funnel(72, 40, 14, 7)
-    v.rect(300, C - 60, 300, 120, '#C9D3DA', 1, dot=[340, C - 30])
-    v.add(''.join(f'<path d="M{x} {C-60} V{C+60}" stroke="{GREY}" stroke-width="2"></path>' for x in range(330, 600, 30)))
+    v.rect(120, C - 60, 580, 120, '#C9D3DA', 1, dot=[340, C - 30])
+    v.add(''.join(f'<path d="M{x} {C-60} V{C+60}" stroke="{GREY}" stroke-width="2"></path>' for x in range(150, 700, 30)))
     v.add(''.join(f'<ellipse cx="{x}" cy="{y}" rx="9" ry="5" fill="{c}" stroke="{N}" stroke-width=".8"></ellipse>'
                   for (x, y, c) in [(345, C - 40, WOOD), (375, C + 30, '#E8E2D4'), (405, C - 10, WOOD), (435, C + 40, '#7A5C30'), (465, C - 44, '#E8E2D4'), (495, C + 10, WOOD), (525, C - 30, '#7A5C30'), (555, C + 36, WOOD)]))
     v.chidden(300, 300, 40, 2, dot=[450, C + 10])
@@ -507,7 +507,7 @@ def cruise(v):
     v.hull(38, 984, hb, stern='round')
     v.house(60, 880, 54, None, tiers=1, front=False)
     v.house(240, 640, 52, 1, tiers=2, front=False, dot=[300, C - 40])
-    v.boats(232, 560, 56, 2, count=8, dot=[400, C + 50])
+    v.boats(232, 560, 56, 2, count=12, dot=[400, C + 50])
     v.rect(420, C - 30, 150, 60, '#59A5C8', 3, rx=10, dot=[495, C])
     v.rect(436, C - 20, 60, 40, '#7CC0DC', None, rx=8)
     v.house(790, 130, 56, 4, tiers=2, wings=hb - 2, dot=[855, C])

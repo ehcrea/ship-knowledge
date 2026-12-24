@@ -358,8 +358,8 @@ def pctc(face):
     def deck(g):
         if g['front']:
             return ''
-        return (f'<rect x="{CX-120}" y="140" width="44" height="90" fill="#8E9CA5" {S} stroke-width="1.4"></rect>'
-                + ''.join(f'<line x1="{CX-120}" y1="{y}" x2="{CX-76}" y2="{y}" stroke="#0B2233" stroke-opacity=".4"></line>' for y in range(150, 230, 12)))
+        return (f'<rect x="{CX+76}" y="140" width="44" height="90" fill="#8E9CA5" {S} stroke-width="1.4"></rect>'
+                + ''.join(f'<line x1="{CX+76}" y1="{y}" x2="{CX+120}" y2="{y}" stroke="#0B2233" stroke-opacity=".4"></line>' for y in range(150, 230, 12)))
     v, g = std('pct', face, wl=244, half=124, yd=60, yk=314, bilge=16, top='#F3F0E8', aft=False, hw=110, tiers=0, th=1, hb=60,
                whw=110, wing=118, whh=22, fun=None, cross=None, bulb=(292, 24), thr=((262, 60),), anch=(220, 80), deck=deck,
                props=((0, 282, 30),), rudders=((0, 250, 316, 11),), lb=None)
@@ -372,7 +372,7 @@ def pctc(face):
        (12, CX - 114, 66, 228, 16, [CX + 100, 74]),
        (14, CX - 60, 252, 120, 20, [CX + 50, 262]) if f_ else None,
        (13, CX - 26, 266, 52, 52, [CX, 292]) if f_ else None,
-       (3, CX - 120, 140, 44, 90, [CX - 98, 186]) if not f_ else None,
+       (3, CX + 76, 140, 44, 90, [CX + 98, 186]) if not f_ else None,
        (9, CX - 56, 36, 32, 24, [CX - 40, 30]) if not f_ else None,
        (10, CX + 40, 20, 40, 40, [CX + 60, 14]) if not f_ else None,
        (2, CX - 32, 250, 64, 64, [CX + 34, 304]) if not f_ else None,

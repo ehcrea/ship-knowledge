@@ -399,10 +399,180 @@ def coasterR():
     return rail(404, 596, 142, 9, PALE)
 
 
-EXTRA = {'vlcc': vlcc, 'capricorn': capricorn, 'lng': lng, 'lpg': lpg, 'reefer': reefer, 'coaster': coaster, 'heavylift': heavylift, 'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso}
-TOP = {'vlccT': vlccT, 'tankerT': tankerT, 'capricornT': capricornT, 'lngT': lngT, 'lpgT': lpgT, 'reeferT': reeferT, 'coasterT': coasterT, 'heavyliftT': heavyliftT}
-OVER = {'capricornT': capricornO, 'lngT': lngO, 'lpgT': lpgO, 'coasterT': coasterO, 'heavyliftT': heavyliftO}      # on top of what stands on deck
-ENDS = {'lngF': lngF, 'lpgF': lpgF, 'lpgR': lpgR, 'reeferF': reeferF, 'coasterF': coasterF, 'heavyliftF': heavyliftF, 'coasterR': coasterR}
+# ---- high-sided ships: ferry, ro-ro carrier, car carrier, cruise ship, cattle ship
+def posts(x0, x1, dx, y0, y1, o=.3, w=1.6):
+    """The pillars between two decks."""
+    return '<path d="' + ' '.join(f'M{x} {y0} V{y1}' for x in range(x0, x1 + 1, dx)) + f'" stroke="{N}" stroke-opacity="{o}" stroke-width="{w}" fill="none"></path>'
+
+
+def dome(x, y, r=6):
+    return f'<path d="M{F(x - r * .6)} {F(y)} v{F(-r)} h{F(r * 1.2)} v{F(r)} Z" fill="{GREY}"></path><circle cx="{F(x)}" cy="{F(y - r * 1.5)}" r="{r}" fill="{W}" stroke="{N}" stroke-width="1"></circle>'
+
+
+def vent(x, y, r=4):
+    return f'<path d="M{F(x - r * .5)} {F(y)} v{F(-r * 1.6)} h{F(r)} v{F(r * 1.6)} Z" fill="{STEEL}"></path><path d="M{F(x - r)} {F(y - r * 1.5)} q{r} {F(-r * 1.3)} {2 * r} 0 Z" fill="{PALE}" stroke="{N}" stroke-width=".9"></path>'
+
+
+def lash(xs, y):
+    """Chains that hold a vehicle to the deck."""
+    return '<path d="' + ' '.join(f'M{x} {y - 9} l-7 9 M{x + 58} {y - 9} l7 9' for x in xs) + f'" stroke="{GOLD}" stroke-width="1.3" fill="none"></path>'
+
+
+def ferry():
+    d = f'<path d="M111 88 H890 M111 113 H897 M111 138 H901" stroke="{N}" stroke-opacity=".22" stroke-width="1.3"></path>'
+    up = ''.join(raft(x, 40) for x in (268, 290, 640, 662)) + vent(340, 41) + vent(362, 41) + vent(600, 41) + dome(560, 40, 7) + dome(706, 40, 5)
+    fun = f'<path d="M206 7 v-7 M216 7 v-7 M226 7 v-7 M236 7 v-7" stroke="{GREY}" stroke-width="4"></path><path d="M202 42 h40 M202 47 h40 M202 52 h40" stroke="{W}" stroke-opacity=".35" stroke-width="1.4"></path>'
+    side = ''.join(door(x, 170, 6, 13) for x in (128, 298, 640)) + ''.join(buoy(x, 163) for x in (142, 312, 654))
+    ramp = f'<path d="M37 194 h9 M37 206 h9 M37 218 h9 M37 230 h9" stroke="{N}" stroke-opacity=".5" stroke-width="1.2"></path><path d="M41 184 L52 168" stroke="{GREY}" stroke-width="1.6"></path>'
+    return {'over': d + up + fun + side + ramp + winch(925, 170) + bitts(944, 168)}
+
+
+def roro():
+    ribs = '<path d="' + ' '.join(f'M{x + q} {y} v20' for y, xs in ((69, range(190, 671, 96)), (161, range(110, 479, 92))) for x in xs for q in range(9, 60, 9)) + f'" stroke="{N}" stroke-opacity=".28" stroke-width="1"></path>'
+    inside = posts(114, 634, 52, 106, 186, .16) + posts(114, 842, 52, 191, 248, .16) + lash(range(112, 480, 92), 187) + '<path d="' + ' '.join(f'M{x} 104 h16' for x in range(100, 640, 60) if not 540 < x < 620) + ' ' + ' '.join(f'M{x} 193 h16' for x in range(100, 820, 60)) + f'" stroke="{GOLD}" stroke-width="2.4"></path>'
+    fans = ''.join(f'<circle cx="{x}" cy="86" r="6.5" fill="{GREY}" stroke="{N}" stroke-width="1"></circle><path d="M{x - 5} 86 h10 M{x} 81 v10" stroke="{W}" stroke-width="1.4"></path>' for x in (131, 171))
+    ho = floors(791, 899, (57, 74)) + door(882, 95, 6, 12) + buoy(796, 88) + vent(880, 34) + dome(812, 34, 5)
+    fun = f'<path d="M97 45 v-6 M104 45 v-8 M110 45 v-6" stroke="{GREY}" stroke-width="3.4"></path>'
+    wires = f'<path d="M46 108 L30 100 M46 108 L30 160" stroke="{GREY}" stroke-width="1.6"></path>'
+    return {'over': ribs + inside + fans + ho + fun + wires + rail(186, 780, 96, 7, GREY)}
+
+
+def pctc():
+    decks = ''.join(posts(222, 740, 74, y - 22, y - 2, .2, 1.8) for y in (115, 140, 165, 190, 215, 240)) + '<path d="' + ' '.join(f'M{x} {y - 22} h14' for y in (115, 140, 165, 190, 215, 240) for x in range(236, 740, 74)) + f'" stroke="{GOLD}" stroke-width="1.8"></path>'
+    roof = rail(150, 826, 60, 7, GREY) + ''.join(vent(x, 60, 5) for x in range(190, 800, 48)) + rail(934, 948, 62, 6, GREY)
+    bow = rows(856, 74, 6, 12, 7, 5) + f'<path d="M946 96 q8 60 14 120" stroke="{N}" stroke-opacity=".3" stroke-width="1.4" fill="none"></path>'
+    side = f'<path d="M782 194 v42 M764 200 h36 M764 208 h36 M764 216 h36" stroke="{N}" stroke-opacity=".45" stroke-width="1.1"></path><path d="M768 192 L772 180 M796 192 L792 180" stroke="{GREY}" stroke-width="1.6"></path>'
+    pilot = f'<path d="M818 238 v-34 M826 238 v-34 M818 234 h8 M818 229 h8 M818 224 h8 M818 219 h8 M818 214 h8 M818 209 h8" stroke="{GREY}" stroke-width="1.3"></path>'
+    ho = door(836, 60, 6, 13) + dome(846, 33, 5) + f'<path d="M880 33 v-22 M870 17 h20 M873 23 h14" stroke="{N}" stroke-width="2"></path>'
+    return {'over': decks + roof + bow + side + pilot + ho}
+
+
+def cruise():
+    pub = rows(132, 52, 50, 13, 9, 8) + rows(236, 126, 38, 14.6, 9, 9) + rows(800, 126, 8, 13, 8, 9, 3, 14) + rows(82, 128, 0, 1, 1, 1)
+    glass = '<path d="' + ' '.join(f'M{x} {y} v10' for y in (78, 98) for x in range(88, 226, 12)) + f'" stroke="{PALE}" stroke-width="1.6"></path>'
+    div = '<path d="' + ' '.join(f'M{x} {y} v12' for y in (79, 99) for x in range(238, 872, 18)) + f'" stroke="{STEEL}" stroke-width="1.6"></path>' + f'<path d="M238 92 H868 M238 112 H868" stroke="{STEEL}" stroke-opacity=".8" stroke-width="1.4"></path>'
+    top = f'<path d="M330 46 C330 18 352 14 352 26 S374 40 374 22 S396 10 396 30 V44" fill="none" stroke="#E07B2A" stroke-width="4.5"></path><path d="M334 46 V24 M396 46 V20" stroke="{GREY}" stroke-width="2"></path>' + ''.join(f'<path d="M{x} 45 v-9 M{x - 7} 37 q7 -8 14 0 Z" stroke="{N}" stroke-width="1" fill="{RED if k % 2 else PALE}"></path>' for k, x in enumerate((426, 446, 548, 568))) + f'<path d="M620 45 v-16 h90 v16 M620 37 h90 M642 29 v16 M665 29 v16 M688 29 v16" stroke="{GREY}" stroke-width="1.3" fill="none"></path>' + dome(290, 45, 8) + dome(746, 45, 8) + dome(774, 45, 6)
+    dav = '<path d="' + ' '.join(f'M{x} 148 v5 M{x + 26} 148 v5' for x in range(243, 750, 46)) + f'" stroke="{N}" stroke-width="2"></path>'
+    fun = f'<path d="M206 0 v-6 M216 0 v-6 M228 0 v-6 M240 0 v-6" stroke="{GREY}" stroke-width="4"></path><path d="M194 32 h60 M193 37 h62" stroke="{N}" stroke-opacity=".3" stroke-width="1.4"></path>'
+    low = f'<path d="M560 214 h16 v15 h-16 Z M566 214 v15" fill="{PALE}" stroke="{N}" stroke-width="1.1"></path>' + rail(890, 914, 120, 8, GREY)
+    return {'over': pub + glass + div + top + dav + fun + low}
+
+
+def cattle():
+    pens = '<path d="' + ' '.join(f'M122 {y} H778 M122 {y + 5} H778' for y in (76, 106, 136)) + ' ' + ' '.join(f'M122 {y} H708 M122 {y + 5} H708' for y in (176, 206, 236)) + f'" stroke="{GREY}" stroke-opacity=".55" stroke-width="1"></path>' + posts(150, 700, 60, 158, 272, .22)
+    trough = ''.join(f'<path d="M{x} {y} h18 l-3 4 h-12 Z" fill="{GOLD}" stroke="{N}" stroke-width=".7"></path>' for y in (82, 112, 142) for x in range(166, 770, 90)) + ''.join(f'<path d="M{x} {y} h14 l-2 4 h-10 Z" fill="#7FB4CF" stroke="{N}" stroke-width=".7"></path>' for y in (182, 212, 242) for x in range(176, 690, 90))
+    roof = rail(122, 778, 56, 7, GREY) + ''.join(vent(x, 56, 5) for x in (150, 260, 310, 450, 500, 620, 660, 760)) + ''.join(f'<circle cx="{x + 15}" cy="48" r="5" fill="{GREY}" stroke="{W}" stroke-width="1"></circle><path d="M{x + 11} 48 h8 M{x + 15} 44 v8" stroke="{W}" stroke-width="1.1"></path>' for x in (190, 370, 550, 700))
+    silo = ''.join(f'<path d="M{x} 176 h40 M{x} 206 h40 M{x} 236 h40 M{x + 30} 162 v116 M{x + 35} 162 v116" stroke="{N}" stroke-opacity=".35" stroke-width="1.2"></path><path d="M{x + 14} 280 l6 5 l6 -5" fill="none" stroke="{N}" stroke-width="1.4"></path>' for x in (722, 774))
+    lift = f'<path d="M712 60 h9 v96 h-9 Z" fill="{STEEL}" stroke="{N}" stroke-width="1"></path><path d="M712 72 h9 M712 84 h9 M712 96 h9 M712 108 h9 M712 120 h9 M712 132 h9 M712 144 h9" stroke="{N}" stroke-opacity=".5"></path>'
+    ho = floors(791, 885, (58, 76, 94, 112, 130)) + door(872, 150, 6, 13) + buoy(796, 144) + dome(800, 30, 5)
+    stair = f'<path d="M118 148 L98 150 M116 118 L100 150 M112 150 v-30 M106 150 v-20" stroke="{GREY}" stroke-width="1.5"></path>'
+    return {'over': pens + trough + roof + silo + lift + ho + stair}
+
+
+def ferryT():
+    return drum(76, 160) + drum(76, 212) + f'<path d="M50 156 v60 M56 156 v60" stroke="{N}" stroke-opacity=".3" stroke-width="1.2"></path>'
+
+
+def rafts2(xs, ys):
+    return ''.join(f'<rect x="{x}" y="{y}" width="14" height="6" rx="3" fill="{W}" stroke="{N}" stroke-width=".9"></rect>' for x in xs for y in ys)
+
+
+def ferryO():
+    sun = '<path d="' + ' '.join(f'M{x} {y} h7' for x in range(286, 470, 12) for y in (156, 163, 209, 216)) + f'" stroke="#2F6E92" stroke-width="3.2"></path>'
+    return (sun + f'<rect x="560" y="152" width="70" height="68" rx="4" fill="#5E7F6A" stroke="{N}" stroke-width="1.2"></rect><circle cx="595" cy="186" r="24" fill="none" stroke="{W}" stroke-width="2.2"></circle><path d="M587 174 v24 M603 174 v24 M587 186 h16" stroke="{W}" stroke-width="3"></path>'
+            + rafts2((270, 520, 660, 690), (138, 228)) + f'<circle cx="500" cy="186" r="7" fill="{W}" stroke="{N}" stroke-width="1.2"></circle><circle cx="660" cy="186" r="5" fill="{W}" stroke="{N}" stroke-width="1"></circle><path d="M206 180 h8 M206 192 h8 M224 180 h8 M224 192 h8" stroke="{STEEL}" stroke-width="5"></path>' + drum(912, 168))
+
+
+def roroT():
+    return '<path d="' + ' '.join(f'M110 {y} H740' for y in (138, 162, 186, 210, 234)) + f'" stroke="{W}" stroke-width="1.6" stroke-dasharray="14 8"></path><path d="M26 140 h20 M26 156 h20 M26 172 h20 M26 188 h20 M26 204 h20 M26 220 h20 M26 232 h20" stroke="{W}" stroke-opacity=".3" stroke-width="1.4"></path>'
+
+
+def roroO():
+    cab = ''.join(f'<rect x="{x + 72}" y="{y + 2}" width="9" height="18" rx="2" fill="{PALE}" stroke="{N}" stroke-width=".8"></rect><path d="M{x + 14} {y} v22 M{x + 28} {y} v22 M{x + 42} {y} v22 M{x + 56} {y} v22" stroke="{N}" stroke-opacity=".25"></path>' for x, y in ((390, 126), (470, 126), (550, 126), (390, 156), (470, 156), (550, 194), (630, 194), (390, 224), (470, 224), (630, 156)))
+    fan = ''.join(f'<circle cx="{x}" cy="{y}" r="7.500" fill="{GREY}" stroke="{N}" stroke-width="1"></circle><path d="M{x - 5} {y} h10 M{x} {y - 5} v10" stroke="{W}" stroke-width="1.4"></path>' for x in (133, 169) for y in (157, 215))
+    fun = f'<rect x="82" y="174" width="30" height="24" rx="8" fill="#1C3A4F" stroke="{N}" stroke-width="1.5"></rect><path d="M88 182 h7 M88 190 h7 M100 182 h7 M100 190 h7" stroke="{STEEL}" stroke-width="4.5"></path>'
+    boats = ''.join(f'<rect x="{x}" y="{y}" width="32" height="9" rx="4.500" fill="#E07B2A" stroke="{N}" stroke-width="1"></rect><path d="M{x + 7} {y + 4.5} h18" stroke="{W}" stroke-opacity=".7" stroke-width="2"></path>' for x in (798, 838) for y in (112, 251))
+    return cab + fan + fun + boats
+
+
+def pctcO():
+    fan = ''.join(f'<rect x="{x - 9}" y="{y - 7}" width="18" height="14" rx="2" fill="#C9D3DA" stroke="{N}" stroke-width="1"></rect><circle cx="{x}" cy="{y}" r="4.600" fill="{GREY}"></circle>' for x in range(210, 800, 58) for y in (132, 240))
+    walk = f'<path d="M160 182 H820 M160 190 H820" stroke="{GREY}" stroke-width="1.5"></path><path d="' + ' '.join(f'M{x} 182 v8' for x in range(166, 820, 11)) + f'" stroke="{GREY}" stroke-width="1"></path>'
+    hatch = ''.join(f'<rect x="{x}" y="{y}" width="16" height="12" rx="1.500" fill="{PALE}" stroke="{N}" stroke-width="1"></rect>' for x, y in ((250, 156), (420, 204), (590, 156), (740, 204)))
+    return fan + walk + hatch + f'<path d="M124 180 h6 M124 192 h6 M137 180 h6 M137 192 h6" stroke="{STEEL}" stroke-width="4"></path><path d="M45 262 L24 298" stroke="{W}" stroke-opacity=".35" stroke-width="10" stroke-dasharray="1.500 6"></path>' + drum(966, 162) + drum(966, 210)
+
+
+def cruiseO():
+    bal = '<path d="' + ' '.join(f'M{x} {y} v5' for x in range(246, 784, 18) for y in (137, 230)) + f'" stroke="{GREY}" stroke-width="1.4"></path>'
+    beds = '<path d="' + ' '.join(f'M{x} {y} h8' for x in list(range(392, 412, 14)) + list(range(580, 616, 14)) for y in range(152, 224, 9)) + f'" stroke="#2F6E92" stroke-width="3.4"></path>'
+    court = f'<rect x="648" y="156" width="100" height="60" rx="2" fill="#5E7F6A" stroke="{N}" stroke-width="1.2"></rect><path d="M654 162 h88 v48 h-88 Z M698 162 v48 M698 176 a10 10 0 1 0 .1 20 a10 10 0 1 0 -.1 -20" fill="none" stroke="{W}" stroke-width="1.6"></path>'
+    slide = f'<path d="M300 160 q34 -14 40 12 t34 18 q18 6 -4 22 q-26 14 -52 -6" fill="none" stroke="#E07B2A" stroke-width="5"></path><circle cx="300" cy="160" r="7" fill="{PALE}" stroke="{N}" stroke-width="1.2"></circle>'
+    domes = ''.join(f'<circle cx="{x}" cy="{y}" r="6" fill="{W}" stroke="{N}" stroke-width="1.1"></circle>' for x in (278, 770) for y in (150, 222))
+    aft = '<path d="' + ' '.join(f'M{x} {y} h8' for x in range(76, 160, 16) for y in (148, 158, 214, 224)) + f'" stroke="#2F6E92" stroke-width="3.2"></path>'
+    return bal + beds + court + slide + domes + aft
+
+
+def cattleO():
+    more = ''.join(f'<ellipse cx="{x}" cy="{y}" rx="9" ry="5" fill="{c}" stroke="{N}" stroke-width=".8"></ellipse>' for x, y, c in ((165, 150, PALE), (195, 214, '#8B5E3C'), (225, 170, '#7A5C30'), (255, 226, PALE), (285, 146, '#8B5E3C'), (315, 196, PALE), (585, 160, PALE), (615, 220, '#7A5C30'), (645, 180, PALE), (675, 146, '#8B5E3C')))
+    fence = f'<path d="M120 166 H700 M120 206 H700" stroke="{GREY}" stroke-width="1.6"></path><path d="M120 184 H700 M120 188 H700" stroke="{GOLD}" stroke-width="1.6"></path>'
+    fan = ''.join(f'<rect x="{x}" y="{y}" width="26" height="12" rx="1.500" fill="#C6BFAF" stroke="{N}" stroke-width="1"></rect><circle cx="{x + 13}" cy="{y + 6}" r="4" fill="{GREY}"></circle>' for x in (190, 370, 672) for y in (119, 241))
+    return fence + more + fan + ''.join(f'<path d="M{x - 14} {y} h28 M{x} {y - 14} v28" stroke="{N}" stroke-opacity=".3" stroke-width="1.3"></path><circle cx="{x}" cy="{y}" r="4" fill="{GOLD}" stroke="{N}" stroke-width="1"></circle>' for x in (730, 778) for y in (160, 212))
+
+
+def bars(x0, x1, dx, ys, h):
+    """Posts in front of long dark bars: balconies, or the fences of the pens."""
+    return '<path d="' + ' '.join(f'M{x} {y} v{h}' for y in ys for x in range(x0, x1, dx)) + f'" stroke="{PALE}" stroke-width="2"></path>'
+
+
+def pctcF():
+    seams = '<path d="' + ' '.join(f'M377 {y} H494 M506 {y} H623' for y in range(92, 226, 22)) + f'" stroke="{N}" stroke-opacity=".12" stroke-width="1.2"></path>'
+    return bow(116, 66, 246).replace(W, N) + seams + rows(408, 78, 5, 14, 9, 6) + rows(526, 78, 5, 14, 9, 6) + rail(430, 482, 62, 7, GREY) + rail(518, 570, 62, 7, GREY)
+
+
+def pctcR():
+    seams = '<path d="' + ' '.join(f'M378 {y} H570' for y in range(118, 226, 22)) + f'" stroke="{N}" stroke-opacity=".12" stroke-width="1.2"></path>'
+    grill = ''.join(f'<rect x="{x}" y="96" width="24" height="12" rx="1.500" fill="{STEEL}" stroke="{N}" stroke-width="1"></rect><path d="M{x + 3} 99.500 h18 M{x + 3} 102 h18 M{x + 3} 104.500 h18" stroke="{N}" stroke-width=".9"></path>' for x in (446, 486, 526, 566))
+    port = ''.join(f'<ellipse cx="{x}" cy="206" rx="8" ry="5" fill="{N}" stroke="{W}" stroke-opacity=".6" stroke-width="1.2"></ellipse>' for x in (410, 470, 530))
+    return seams + grill + port
+
+
+def cruiseE():
+    return bars(404, 602, 14, (72, 86, 100, 114, 127), 7)
+
+
+def head(x, y, c):
+    """A cow or a sheep that looks over the fence."""
+    return f'<ellipse cx="{x}" cy="{y}" rx="4" ry="5" fill="{c}" stroke="{N}" stroke-width=".9"></ellipse><path d="M{x - 4} {y - 3} l-3 -1.500 M{x + 4} {y - 3} l3 -1.500" stroke="{N}" stroke-width="1.6"></path>'
+
+
+def cattleF():
+    return ''.join(head(x, y, c) for y in (136, 160, 184) for x, c in ((416, PALE), (448, '#8B5E3C'), (486, PALE), (530, '#8B5E3C'), (560, PALE), (586, '#8B5E3C'))) + bars(402, 600, 18, (130, 154, 178), 13) + bow(98, 206, 236).replace(W, N)
+
+
+def cattleR():
+    return ''.join(head(x, y, c) for y in (132, 156, 180) for x, c in ((412, PALE), (430, '#8B5E3C'), (572, '#8B5E3C'), (590, PALE)))
+
+
+def roroF():
+    return bow(110, 170, 240).replace(W, N) + rail(396, 484, 166, 7, PALE) + rail(516, 604, 166, 7, PALE)
+
+
+def roroR():
+    return f'<path d="M430 174 L418 150 M570 174 L582 150" stroke="{GREY}" stroke-width="2.4"></path><path d="M432 196 H568 M432 212 H568" stroke="{N}" stroke-opacity=".35" stroke-width="1.6"></path>'
+
+
+def ferryF():
+    return bow(104, 156, 236)
+
+
+def ferryR():
+    return f'<path d="M434 196 H566 M434 206 H566" stroke="{N}" stroke-opacity=".35" stroke-width="1.6"></path><path d="M432 184 L420 166 M568 184 L580 166" stroke="{STEEL}" stroke-width="2.2"></path>'
+
+
+EXTRA = {'vlcc': vlcc, 'capricorn': capricorn, 'lng': lng, 'lpg': lpg, 'reefer': reefer, 'coaster': coaster, 'heavylift': heavylift, 'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso, 'ferry': ferry, 'roro': roro, 'pctc': pctc, 'cruise': cruise, 'cattle': cattle}
+TOP = {'vlccT': vlccT, 'tankerT': tankerT, 'capricornT': capricornT, 'lngT': lngT, 'lpgT': lpgT, 'reeferT': reeferT, 'coasterT': coasterT, 'heavyliftT': heavyliftT, 'ferryT': ferryT, 'roroT': roroT}
+OVER = {'capricornT': capricornO, 'lngT': lngO, 'lpgT': lpgO, 'coasterT': coasterO, 'heavyliftT': heavyliftO, 'ferryT': ferryO, 'roroT': roroO, 'pctcT': pctcO, 'cruiseT': cruiseO, 'cattleT': cattleO}      # on top of what stands on deck
+ENDS = {'lngF': lngF, 'lpgF': lpgF, 'lpgR': lpgR, 'reeferF': reeferF, 'coasterF': coasterF, 'heavyliftF': heavyliftF, 'coasterR': coasterR, 'pctcF': pctcF, 'pctcR': pctcR, 'cruiseF': cruiseE, 'cruiseR': cruiseE, 'cattleF': cattleF, 'cattleR': cattleR, 'roroF': roroF, 'roroR': roroR, 'ferryF': ferryF, 'ferryR': ferryR}
 
 
 def fine(i, g):
