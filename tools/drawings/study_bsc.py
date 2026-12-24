@@ -51,6 +51,9 @@ SYMBOLS = [
     ('s, h_a', 'chain hanging free of the seabed and height of the hawse pipe above the seabed (m)'),
     ('F_h, w_c', 'horizontal pull on the chain (kN) and its weight in water (kN/m)'),
     ('R, β', 'radius of a turn (nautical miles) and drift angle'),
+    ('h_t, h_l', 'height of the tide and height at low water (m)'),
+    ('r_t, D_t, t_l', 'tidal range (m), hours from low to high water, and hours since low water'),
+    ('V_k, c_s', 'speed through the water and speed of the current across the track (knots)'),
     ('H, e', 'energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)'),
 ]
 
@@ -158,6 +161,20 @@ SHEET = [
         ('Width in a bend', ['width = L · sin β + B · cos β'],
          'Seen from above the ship is a rectangle, turned by the drift angle β from the way she moves. Both sides are projected across her path.',
          'turning'),
+    ]),
+    ('Tides and passage planning', [
+        ('Height of the tide', ['h_t = h_l + r_t · (1 − cos(180° · t_l / D_t)) / 2'],
+         'The Moon passes at a steady rate, so to a first approximation the water rises and falls as a cosine wave. From low to high water is half a wave, 180°. The rule of twelfths is this curve in round numbers.',
+         'tides'),
+        ('Squat (Barrass, short formulas)', ['open water: squat = C_B · V_k² / 100', 'narrow channel: squat = C_B · V_k² / 50'],
+         'The pressure under the hull falls with the square of the speed of the water, so squat grows with V². The numbers 100 and 50 come from tests with ships and models in shallow water. They are rough and on the safe side.',
+         'tides'),
+        ('Under-keel clearance', ['clearance = charted depth + h_t − draught − squat'],
+         'Depth of the water minus everything the ship needs. Waves, heel and denser or fresher water also change it.',
+         'tides'),
+        ('Steering across a current', ['sin u = c_s / V_k', 'speed over the ground = √(V_k² − c_s²)'],
+         'Her speed through the water and the current add up as arrows. For a current straight across the track they form a right-angled triangle, with V_k as the longest side. The angle u is how far she must point into the current.',
+         'tides'),
     ]),
     ('Fuel and emissions', [
         ('CO₂ of a voyage', ['CO₂ = m · c', 'heavy fuel oil: c = 3.114', 'LNG: c = 2.750', 'methanol: c = 1.375'],

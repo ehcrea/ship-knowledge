@@ -4422,3 +4422,122 @@ ro2awx	draaisnelheid (° per minuut) = (v / R) · 180 / (60 · π)
 kttfh4	Breedte in een bocht
 1n7w9f2	breedte = L · sin β + B · cos β
 chbyau	Van boven gezien is het schip een rechthoek, gedraaid over de drifthoek β ten opzichte van de bewegingsrichting. Beide zijden worden dwars op de baan geprojecteerd.
+t3iggs	Getij en reisplanning
+1x2b2g4	Waarom de zee stijgt en daalt
+11ubm8m	De maan trekt het hardst aan de kant van de aarde die naar haar toe ligt en het minst aan de andere kant. Het water bolt aan beide kanten op, en de aarde draait onder die bulten door. Op de meeste kusten is het ongeveer elke 12 uur en 25 minuten hoogwater. Trekt de zon langs dezelfde lijn, dan is het getij groter: springtij. Bij halve maan is het kleiner: doodtij.
+23tyre	Hoe hoog staat het water nu?
+14axnnd	Getijtafels geven de tijden en hoogten van hoog- en laagwater. Daartussen stijgt het water eerst langzaam, halverwege het snelst en aan het eind weer langzaam. Een vuistregel verdeelt de stijging in twaalfden: 1, 2, 3, 3, 2 en 1 in de zes uren. Hier is dat samen 4 m, dus 1 m in het derde uur.
+1f6cp8u	Water onder de kiel
+62gfen	Een kaart toont de diepte onder kaartnul, een niveau waar het getij bijna nooit onder komt. Tel de hoogte van het getij erbij op en je hebt de echte diepte: 9,1 + 3,2 = 12,3 m. Dit schip steekt 10,5 m diep, dus er blijft 1,8 m over: de kielspeling.
+36ofi9	Squat
+6mso1l	Een varend schip duwt het water langs de romp naar achteren. Onder de bodem stroomt het sneller, de druk daalt en het schip zakt dieper weg: squat. Dit schip verliest ongeveer 0,8 m bij 10 knopen. Twee keer zo snel geeft vier keer zoveel squat, dus vaart minderen helpt het snelst. In een smalle vaargeul is de squat ongeveer twee keer zo groot.
+1w8r6hw	De tijpoort
+e92jyg	De kapitein wil 1,0 m overhouden. Diepgang, squat en marge zijn samen 12,3 m. De kaart geeft 9,1 m, dus het getij moet er 3,2 m bij doen. De kromme laat zien wanneer: van ongeveer 9 uur ’s ochtends tot 3 uur ’s middags. Het best is passeren vóór hoogwater: raakt het schip dan de bodem, dan tilt het stijgende water het weer los.
+3dtrvz	Het reisplan
+r0yzch	Elke reis wordt van ligplaats tot ligplaats gepland, in vier stappen. 1: verzamel kaarten, getijden, weer en waarschuwingen. 2: teken de route, de gevaren om uit de buurt te blijven en de punten waar de koers verandert. 3: leg tijden en voorwaarden voor de reis vast. 4: controleer de positie vaak en stuur bij als wind of stroom het schip van de lijn duwt.
+a97ed4	Springtij
+1rqyan7	Doodtij
+lk2y6u	Zon en maan op één lijn
+1xltgfo	Zon en maan haaks op elkaar
+oix468	Maan
+10yhgr	Zonlicht
+1nihe6o	Deel van de stijging per uur, van de 12
+yuo3sy	Laagwater 1,2 m
+h1zd36	Hoogwater 5,2 m
+d9m7	Hoogte getij 3,2 m
+1w9i4mo	Kaartnul
+ha0zsu	Kaartdiepte 9,1 m
+6iojmd	Diepgang 10,5 m
+9wl2vv	Speling 1,8 m
+118y86m	Stilliggend
+dhztda	Bij 10 knopen
+d9wmmh	1,8 m
+1jhwkdd	1,0 m
+m25s4j	In een smalle vaargeul: ongeveer twee keer zoveel squat
+1xzgipw	10,5 + 0,8 + 1,0 − 9,1 = 3,2 m getij
+1mp814m	3,2 m nodig
+64urm0	Het schip kan erdoor
+bl2ms	Voorbereiding
+1vvl51g	Planning
+1od8g6t	Uitvoering
+fhjecn	Bewaking
+1cxvke3	SOLAS, hoofdstuk V, voorschrift 34
+q64p91	Elke reis moet gepland zijn voordat het schip vertrekt.
+1c8u29p	IMO-resolutie A.893(21), richtlijnen voor reisplanning
+fy4c9w	De vier stappen: voorbereiding, planning, uitvoering en bewaking.
+1epxeph	Studieboek: squat in open water en in smalle vaargeulen, met de korte formules die hier gebruikt zijn.
+4nsdop	Laagwater is {a} m en hoogwater, {D} uur later, is {b} m. Neem de stijging als een halve cosinusgolf. Hoe hoog is het getij {h} uur na laagwater?
+5eqhkq	Verval = {b} − {a} = {r} m.
+19leteb	{D} uur is een halve golf, dus 180°. Na {h} uur: 180° × {h} ÷ {D} = {u}°.
+q363nq	Hoogte = {a} + {r} × (1 − cos {u}°) ÷ 2 = {a} + {r} × (1 − ({c})) ÷ 2 = {z} m.
+ecvak2	Echte getijden zijn geen perfecte golven, en ook wind en luchtdruk veranderen de hoogte. Gebruik in de praktijk de kromme in de getijtafels van de haven.
+1e8emql	Een schip met een diepgang van {T} m en een blokcoëfficiënt van {C} vaart in open water met {V} knopen over een ondiepte. De kaartdiepte is {d} m en het getij is {h} m hoog. Bereken de speling onder de kiel. Squat in meters = C_B × V² ÷ {k}, met V in knopen.
+1h4sy22	Een schip met een diepgang van {T} m en een blokcoëfficiënt van {C} vaart met {V} knopen door een smalle vaargeul. De kaartdiepte is {d} m en het getij is {h} m hoog. Bereken de speling onder de kiel. Squat in meters = C_B × V² ÷ {k}, met V in knopen.
+1b3ykyz	Waterdiepte = {d} + {h} = {H} m.
+1n931q5	Squat = {C} × {V}² ÷ {k} = {s} m.
+5hrkuy	Speling = {H} − {T} − {s} = {u} m.
+10o4mcr	Door golven en helling steekt het schip nog dieper. Daarom leggen havens en kapiteins een kleinste speling vast.
+turqkx	Een schip heeft {z} m getij nodig om over een drempel te varen. Laagwater is {a} m en hoogwater, {D} uur later, is {b} m. Neem de stijging als een halve cosinusgolf. Hoeveel uur na laagwater kan het op zijn vroegst passeren?
+ujtth0	Hoogte = laagwater + verval × (1 − cos u) ÷ 2, dus cos u = 1 − 2 × ({z} − {a}) ÷ {r} = {c}.
+98wrpm	u = {u}°.
+vfa3ef	Tijd = {u} ÷ 180 × {D} = {h} uur.
+atkssb	De kapitein telt er voor de zekerheid wat tijd bij op, voor als het water lager staat dan voorspeld.
+txf04	uur
+19vk81h	Een schip vaart {V} knopen door het water en wil langs een koers van {k}° gaan. Een stroom van {c} knopen duwt het recht naar links. Welke koers moet het sturen?
+wcecp4	Een schip vaart {V} knopen door het water en wil langs een koers van {k}° gaan. Een stroom van {c} knopen duwt het recht naar rechts. Welke koers moet het sturen?
+1dmeyu4	Een deel van de snelheid moet de stroom opheffen: {V} × sin u = {c}.
+1wqv74s	u = arcsin({c} ÷ {V}) = {u}°.
+16wxlxg	Het schip wijst tegen de stroom in, naar rechts: {k}° + {u}° = {z}°.
+w89gpk	Het schip wijst tegen de stroom in, naar links: {k}° − {u}° = {z}°.
+z02zgh	Over de grond vaart het √({V}² − {c}²) = {g} knopen.
+1kwx0il	Wanneer is het getij het grootst?
+p2n6lc	Als zon en maan langs dezelfde lijn trekken
+76ln1m	Bij halve maan
+gmsjsf	Alleen in de zomer
+659nnq	Bij nieuwe en volle maan trekken beide langs één lijn. Dat is springtij. Met het seizoen heeft het niets te maken.
+1nj2rm9	Een schip heeft weinig water onder de kiel. Wat helpt het snelst?
+1elf3p0	Langzamer varen
+1j916rx	Sneller varen
+1vebhf2	Squat groeit met het kwadraat van de snelheid. Bij de halve snelheid is er nog maar een kwart van over, dus het schip komt weer omhoog.
+wj1ebk	De kaart geeft 8 m aan en het getij is 3 m hoog. Hoe diep is het water?
+11xyumf	5 m
+1upyp20	8 m
+1mwzijs	11 m
+1mss8ad	De kaart geeft de diepte onder kaartnul. De hoogte van het getij komt daar bovenop.
+1ddr7ml	Snel water, lage druk
+1oamxl4	Waar water sneller stroomt, is de druk lager: de wet van Bernoulli. Houd twee vellen papier dicht bij elkaar en blaas ertussen: ze bewegen naar elkaar toe. Zo trekt het snelle water onder een schip het naar beneden.
+1lbqzhs	Het niveau waarvandaan de diepten op een kaart gemeten zijn, dicht bij het laagste getij.
+198uyr6	Verval
+152ug4i	Het verschil in hoogte tussen hoogwater en laagwater.
+12mxxft	Tijpoort
+1nnrx2b	De uren waarin het water hoog genoeg staat voor een schip om te passeren.
+1gk617e	Waypoint
+1nq8gbr	Een punt op de route waar de koers verandert.
+14m61tq	Water dat stroomt. Het neemt het schip mee, waar het ook heen wijst.
+4btmyw	Koers over de grond
+y63sq3	De richting waarin het schip echt beweegt, wind en stroom meegerekend.
+1fa8783	h_t, h_l
+1a19blc	r_t, D_t, t_l
+1l5bdnq	V_k, c_s
+xsjz1a	hoogte van het getij en hoogte bij laagwater (m)
+1dym0r4	verval (m), uren van laag- tot hoogwater, en uren sinds laagwater
+h6tteh	snelheid door het water en snelheid van de stroom dwars op de koerslijn (knopen)
+1bwa0fs	Hoogte van het getij
+13kpcsr	h_t = h_l + r_t · (1 − cos(180° · t_l / D_t)) / 2
+bjbckc	De maan komt in een vast tempo langs, dus in eerste benadering stijgt en daalt het water als een cosinusgolf. Van laag- tot hoogwater is een halve golf, 180°. De twaalfdenregel is deze kromme in ronde getallen.
+it114j	Squat (Barrass, korte formules)
+1febg8g	open water: squat = C_B · V_k² / 100
+13x9vst	smalle vaargeul: squat = C_B · V_k² / 50
+7lmcsq	De druk onder de romp daalt met het kwadraat van de snelheid van het water, dus squat groeit met V². De getallen 100 en 50 komen uit proeven met schepen en modellen in ondiep water. Ze zijn grof en aan de veilige kant.
+bx465n	Kielspeling
+1is9q4j	speling = kaartdiepte + h_t − diepgang − squat
+w8bj6t	De waterdiepte min alles wat het schip nodig heeft. Golven, helling en zouter of zoeter water veranderen haar ook.
+1lxyzrh	Sturen bij dwarsstroom
+rhnx4z	sin u = c_s / V_k
+wcnj61	snelheid over de grond = √(V_k² − c_s²)
+1vuqskz	De snelheid door het water en de stroom tellen op als pijlen. Staat de stroom haaks op de koerslijn, dan vormen ze een rechthoekige driehoek met V_k als langste zijde. De hoek u geeft aan hoever het schip tegen de stroom in moet wijzen.
+1r91nqp	Getij
+h3izto	Het stijgen en dalen van de zee door de aantrekking van de maan en de zon. Op de meeste kusten is het twee keer per dag hoogwater. Het verschil tussen hoog- en laagwater kan een paar centimeter zijn, maar ook meer dan 10 meter.
+3iui52	Het niveau waarvandaan de diepten op een zeekaart gemeten zijn. Het is zo laag gekozen dat het getij er bijna nooit onder komt. De echte diepte is de diepte op de kaart plus de hoogte van het getij.
+nxm152	Het water dat overblijft tussen de bodem van het schip en de zeebodem. Het verandert met het getij, de lading, de snelheid en de golven.
+1jnf3qx	Een schip dat in ondiep water vaart, zakt dieper weg dan wanneer het stilligt, omdat het water eronder sneller stroomt en de druk daalt. Twee keer zo snel geeft vier keer zoveel squat.

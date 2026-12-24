@@ -228,6 +228,19 @@ bdf8bw	Cleaner smoke
 pba4ty	To cut CO₂, ships try other fuels. All of them need bigger tanks for the same energy, even without the insulation. The CO₂ here is only what leaves the funnel. Making ammonia or hydrogen can release a lot of it, unless clean electricity is used. Ammonia is also poisonous, and LNG that escapes unburnt warms the climate strongly.
 vr1zhn	Slower is cleaner
 rjmspj	Sailing 10% slower takes about 27% less power. The trip lasts longer, so about 19% of the fuel and the CO₂ is saved. Most large ships get a rating from A to E each year for the CO₂ they make per tonne they can carry and per mile. After three years with a D, or one with an E, the owner must make a plan to improve.
+t3iggs	Tides and passage planning
+1x2b2g4	Why the sea rises and falls
+11ubm8m	The Moon pulls hardest on the side of the Earth that faces it and least on the far side. The water bulges on both sides, and the Earth turns under the bulges. Most coasts get high water about every 12 hours and 25 minutes. When the Sun pulls along the same line, the tide is larger: spring tide. At half moon it is smaller: neap tide.
+23tyre	How high is the water now?
+14axnnd	Tide tables give the times and heights of high and low water. In between, the water rises slowly at first, fastest halfway and slowly again at the end. A rule of thumb splits the rise into twelfths: 1, 2, 3, 3, 2 and 1 in the six hours. Here it is 4 m in all, so 1 m in the third hour.
+1f6cp8u	Water under the keel
+62gfen	A chart shows the depth below chart datum, a level the tide hardly ever falls below. Add the height of the tide to get the real depth: 9.1 + 3.2 = 12.3 m. This ship reaches 10.5 m down, so 1.8 m is left: the under-keel clearance.
+36ofi9	Squat
+6mso1l	A moving ship pushes the water back past her hull. Under the bottom it speeds up, its pressure falls, and the ship sinks deeper: squat. This ship loses about 0.8 m at 10 knots. Twice the speed gives four times the squat, so slowing down is the quickest cure. In a narrow channel squat is about twice as large.
+1w8r6hw	The tidal window
+e92jyg	The master wants 1.0 m to spare. Draught, squat and margin come to 12.3 m. The chart gives 9.1 m, so the tide must add 3.2 m. The curve shows when: from about 9 in the morning until 3 in the afternoon. Best is to pass before high water: if she touches the ground then, the rising water lifts her off.
+3dtrvz	The passage plan
+r0yzch	Every voyage is planned from berth to berth in four stages. 1: collect charts, tides, weather and warnings. 2: draw the route, the dangers to keep away from and the points where the course changes. 3: set times and conditions for sailing. 4: check the position often, and correct when wind or current pushes her off the line.
 153kggc	Hull materials
 1ea4gpw	Steel
 1yhvnci	Almost every large ship is built of steel. It is strong, cheap and easy to weld, and a shipyard can repair it almost anywhere. Its weak points are its weight and rust: sea water and air attack it, so it must be painted and protected.
@@ -586,6 +599,32 @@ s5wkd0	Yearly CO₂ rating
 1k9mq4r	90%
 cp6r7y	73%
 cdmied	81%
+a97ed4	Spring tide
+1rqyan7	Neap tide
+lk2y6u	Sun and Moon in line
+1xltgfo	Sun and Moon at right angles
+oix468	Moon
+10yhgr	Sunlight
+1nihe6o	Parts of the rise in each hour, out of 12
+yuo3sy	Low water 1.2 m
+h1zd36	High water 5.2 m
+d9m7	Height of tide 3.2 m
+1w9i4mo	Chart datum
+ha0zsu	Charted depth 9.1 m
+6iojmd	Draught 10.5 m
+9wl2vv	Clearance 1.8 m
+118y86m	Stopped
+dhztda	At 10 knots
+d9wmmh	1.8 m
+1jhwkdd	1.0 m
+m25s4j	In a narrow channel: about twice the squat
+1xzgipw	10.5 + 0.8 + 1.0 − 9.1 = 3.2 m of tide
+1mp814m	3.2 m needed
+64urm0	She can pass
+bl2ms	Appraisal
+1vvl51g	Planning
+1od8g6t	Execution
+fhjecn	Monitoring
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -843,6 +882,11 @@ pfpn4m	SOLAS, Chapter II-1, Part B-1 (Regulations 4 to 8-1)
 ewekq5	SOLAS, Chapter II-1, Regulation 12
 1hvxb8w	Where the collision bulkhead must stand, and the bulkheads around the engine room and the shaft.
 szs7mz	Textbook: flooded compartments, permeability, lost buoyancy and added weight.
+1cxvke3	SOLAS, Chapter V, Regulation 34
+q64p91	Every voyage must be planned before the ship leaves.
+1c8u29p	IMO Resolution A.893(21), Guidelines for Voyage Planning
+fy4c9w	The four stages: appraisal, planning, execution and monitoring.
+1epxeph	Textbook: squat in open water and in narrow channels, with the short formulas used here.
 11dl5m5	International Convention for the Prevention of Pollution from Ships (MARPOL), Annexes I to VI
 bv9hzh	The rules for oil, chemicals, packaged goods, sewage, garbage and air pollution.
 1mzeooa	Ballast Water Management Convention (BWM Convention), 2004, Regulation D-2
@@ -1297,6 +1341,44 @@ ysxpbk	Turning speed: ω = 2π × {n} ÷ 60 = {o} radians per second.
 qmxqss	Thrust loading: C = {T} ÷ (½ × {d} × {V}² × {A}) = {C}.
 sz5nvy	Ideal efficiency = 2 ÷ (1 + √(1 + {C})) = {e}.
 1r32tf0	No propeller can do better than this. A real one loses more, to friction and to the turning of the water. A larger propeller has a lower loading, and so a higher limit.
+4nsdop	Low water is {a} m and high water, {D} hours later, is {b} m. Take the rise as half a cosine wave. How high is the tide {h} hours after low water?
+5eqhkq	Range = {b} − {a} = {r} m.
+19leteb	{D} hours is half a wave, or 180°. After {h} hours: 180° × {h} ÷ {D} = {u}°.
+q363nq	Height = {a} + {r} × (1 − cos {u}°) ÷ 2 = {a} + {r} × (1 − ({c})) ÷ 2 = {z} m.
+ecvak2	Real tides are not perfect waves, and wind and air pressure change the height too. For real work, use the curve in the tide tables of the port.
+1e8emql	A ship with a draught of {T} m and a block coefficient of {C} crosses a shallow in open water at {V} knots. The charted depth is {d} m and the tide is {h} m high. Find the clearance under her keel. Squat in metres = C_B × V² ÷ {k}, with V in knots.
+1h4sy22	A ship with a draught of {T} m and a block coefficient of {C} sails through a narrow channel at {V} knots. The charted depth is {d} m and the tide is {h} m high. Find the clearance under her keel. Squat in metres = C_B × V² ÷ {k}, with V in knots.
+1b3ykyz	Depth of the water = {d} + {h} = {H} m.
+1n931q5	Squat = {C} × {V}² ÷ {k} = {s} m.
+5hrkuy	Clearance = {H} − {T} − {s} = {u} m.
+10o4mcr	Waves and heel make her reach deeper still, so harbours and masters set a smallest clearance to keep.
+turqkx	A ship needs {z} m of tide to cross a bar. Low water is {a} m and high water, {D} hours later, is {b} m. Take the rise as half a cosine wave. How many hours after low water can she cross at the earliest?
+ujtth0	Height = low water + range × (1 − cos u) ÷ 2, so cos u = 1 − 2 × ({z} − {a}) ÷ {r} = {c}.
+98wrpm	u = {u}°.
+vfa3ef	Time = {u} ÷ 180 × {D} = {h} hours.
+atkssb	The master adds some time for safety, in case the water is lower than predicted.
+txf04	hours
+19vk81h	A ship sails at {V} knots through the water and wants to move along a course of {k}°. A current of {c} knots pushes her straight to the left. What course must she steer?
+wcecp4	A ship sails at {V} knots through the water and wants to move along a course of {k}°. A current of {c} knots pushes her straight to the right. What course must she steer?
+1dmeyu4	Part of her speed must cancel the current: {V} × sin u = {c}.
+1wqv74s	u = arcsin({c} ÷ {V}) = {u}°.
+16wxlxg	She points into the current, to the right: {k}° + {u}° = {z}°.
+w89gpk	She points into the current, to the left: {k}° − {u}° = {z}°.
+z02zgh	Over the ground she makes √({V}² − {c}²) = {g} knots.
+1kwx0il	When is the tide largest?
+p2n6lc	When Sun and Moon pull along the same line
+76ln1m	At half moon
+gmsjsf	Only in summer
+659nnq	At new moon and full moon both pull along one line. That is the spring tide. It has nothing to do with the season.
+1nj2rm9	A ship has little water under her keel. What helps most quickly?
+1elf3p0	Slow down
+1j916rx	Speed up
+1vebhf2	Squat grows with the square of the speed. At half the speed only a quarter of it is left, so she rises again.
+wj1ebk	The chart shows 8 m and the tide is 3 m high. How deep is the water?
+11xyumf	5 m
+1upyp20	8 m
+1mwzijs	11 m
+1mss8ad	The chart gives the depth below chart datum. The height of the tide comes on top.
 r3s109	A cook wants to throw a plastic bag overboard, 100 miles from land. Is that allowed?
 13tegcc	Yes, beyond 12 miles
 o1rv8j	Yes, if it is cut small
@@ -1715,6 +1797,8 @@ k8ns1l	A flapping luff means the sail is too far out for this course.
 19jk72l	The keel comes out of the water
 10t7b2u	The boom can sweep across fast and hard
 1k63jx9	That is why the sheet is pulled in first and everyone keeps their head down.
+1ddr7ml	Fast water, low pressure
+1oamxl4	Where water flows faster, its pressure is lower: Bernoulli's principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.
 146ds1t	Energy density
 15gnvpl	Fuel stores energy. How much fits in one cubic metre depends on the energy per kilogram and on the density. Hydrogen has three times the energy of oil per kilogram, but it is so light that a cubic metre of it, even as a liquid, holds less than a quarter.
 qrcjkj	Archimedes' principle
@@ -1748,6 +1832,16 @@ n3u72p	Friction and the direction of a force
 g9puu2	Strength, density, stiffness and resistance to corrosion decide which material suits which job. A light, strong material suits a fast boat, a cheap, easy-to-weld one a big cargo ship.
 1pq9a3h	Splitting a force into parts
 1rp8qzo	One slanting force can be split into two at right angles. The pull of the sail has a large sideways part and a small forward part. The keel balances the first, so only the second is left to move the yacht.
+1lbqzhs	The level from which the depths on a chart are measured, close to the lowest tide.
+198uyr6	Range
+152ug4i	The difference in height between high water and low water.
+12mxxft	Tidal window
+1nnrx2b	The hours in which the water is high enough for a ship to pass.
+1gk617e	Waypoint
+1nq8gbr	A point on the route where the course changes.
+14m61tq	Water that flows. It carries the ship along, whatever way she points.
+4btmyw	Course over the ground
+y63sq3	The direction in which the ship really moves, with wind and current included.
 xe6ekx	Pitch
 y46q13	How far a propeller would move in one turn if the water were solid, like a screw in wood.
 1skrc23	Slip
@@ -1925,6 +2019,12 @@ epa21g	chain hanging free of the seabed and height of the hawse pipe above the s
 bq8poa	horizontal pull on the chain (kN) and its weight in water (kN/m)
 emdbvt	R, β
 1xs69w1	radius of a turn (nautical miles) and drift angle
+1fa8783	h_t, h_l
+xsjz1a	height of the tide and height at low water (m)
+1a19blc	r_t, D_t, t_l
+1dym0r4	tidal range (m), hours from low to high water, and hours since low water
+1l5bdnq	V_k, c_s
+h6tteh	speed through the water and speed of the current across the track (knots)
 1idmw6a	H, e
 1f94bda	energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)
 18o0vug	Hydrostatics
@@ -2044,6 +2144,20 @@ ro2awx	rate (° per minute) = (v / R) · 180 / (60 · π)
 kttfh4	Width in a bend
 1n7w9f2	width = L · sin β + B · cos β
 chbyau	Seen from above the ship is a rectangle, turned by the drift angle β from the way she moves. Both sides are projected across her path.
+1bwa0fs	Height of the tide
+13kpcsr	h_t = h_l + r_t · (1 − cos(180° · t_l / D_t)) / 2
+bjbckc	The Moon passes at a steady rate, so to a first approximation the water rises and falls as a cosine wave. From low to high water is half a wave, 180°. The rule of twelfths is this curve in round numbers.
+it114j	Squat (Barrass, short formulas)
+1febg8g	open water: squat = C_B · V_k² / 100
+13x9vst	narrow channel: squat = C_B · V_k² / 50
+7lmcsq	The pressure under the hull falls with the square of the speed of the water, so squat grows with V². The numbers 100 and 50 come from tests with ships and models in shallow water. They are rough and on the safe side.
+bx465n	Under-keel clearance
+1is9q4j	clearance = charted depth + h_t − draught − squat
+w8bj6t	Depth of the water minus everything the ship needs. Waves, heel and denser or fresher water also change it.
+1lxyzrh	Steering across a current
+rhnx4z	sin u = c_s / V_k
+wcnj61	speed over the ground = √(V_k² − c_s²)
+1vuqskz	Her speed through the water and the current add up as arrows. For a current straight across the track they form a right-angled triangle, with V_k as the longest side. The angle u is how far she must point into the current.
 1znnac	Fuel and emissions
 142wmt0	CO₂ of a voyage
 1ke6tlf	CO₂ = m · c
@@ -2757,6 +2871,11 @@ jyxkio	A sea where the rules for smoke are stricter, such as the Baltic Sea, the
 14g03iz	A tower in the funnel that sprays water through the smoke to wash the sulphur out. A closed scrubber cleans and reuses its water, an open one pumps it into the sea.
 b4dsil	The CO₂ a ship makes for the work she does: grams for each tonne and nautical mile. Most ships of 5,000 gross tonnage or more get a yearly rating for it, from A (best) to E.
 1wjcct0	Speed and distance
+1r91nqp	Tide
+h3izto	The rise and fall of the sea, caused by the pull of the Moon and the Sun. On most coasts high water comes twice a day. The difference between high and low water can be a few centimetres or more than 10 metres.
+3iui52	The level from which the depths on a sea chart are measured. It is chosen so low that the tide hardly ever falls below it. The real depth is the depth on the chart plus the height of the tide.
+nxm152	The water left between the bottom of the ship and the seabed. It changes with the tide, the load, the speed and the waves.
+1jnf3qx	A ship under way in shallow water sinks deeper than when she lies still, because the water speeds up under her and its pressure falls. Twice the speed gives four times the squat.
 1xvvato	The unit of speed at sea: one nautical mile per hour, about 1.85 km/h. A ship doing 20 knots goes about 37 km/h.
 vaup49	Nautical mile
 8y9dx1	1,852 metres: the distance of one minute of latitude on the globe, which is why sea charts use it.
