@@ -1,6 +1,6 @@
 # Plan: better 2D drawings and a 3D model for every ship
 
-Written on 24 December 2026. Sessions 1 to 5 are built; the notes under the session list say what each one brought. It continues [PLAN_3D_MODELS.md](PLAN_3D_MODELS.md), whose rules still apply.
+Written on 24 December 2026. Sessions 1 to 6 are built; the notes under the session list say what each one brought. It continues [PLAN_3D_MODELS.md](PLAN_3D_MODELS.md), whose rules still apply.
 
 ## 1. What there is now
 
@@ -44,7 +44,7 @@ All 49 ships were looked at in all four views, side by side.
 | | Limit |
 |---|---|
 | First page | Must become smaller than today (about 60 kB less after session 1) |
-| 2D, all sessions together | 40 kB compressed |
+| 2D, all sessions together | 65 kB compressed (40 kB until session 6) |
 | 3D, one ship | 5 kB compressed on average (the last three took 5.2 kB each) |
 | 3D, all 45 ships | 200 kB compressed, never loaded on the first page |
 | Triangles, one ship | 40,000 |
@@ -86,6 +86,8 @@ the plan is changed before 43 more follow.
 **Session 4 built (24 December 2026).** The five offshore support ships have a 3D model: the anchor handler (80 m), the platform supply vessel (82 m), the diving support vessel (120 m), the emergency response and rescue vessel (62 m) and the seismic survey ship (92 m). These are typical sizes, not those of real ships. Each has 17,000 to 28,000 triangles. The new file is 12.3 kB compressed, about 2.5 kB a ship; the first page grows by about 6 kB, nearly all for the drawings. Corrected in the drawings: the seismic ship is wider aft from above, as in her rear view, and the rescue vessel's fire monitor stands in the middle of the bow in the front view, as from above.
 
 **Session 5 built (24 December 2026).** The five special offshore ships have a 3D model: the drill ship (230 m), the pipelay vessel (200 m), the FPSO (300 m, with the front part of a shuttle tanker), the cable ship (140 m) and the research ship (90 m). The lengths are the typical ones on the site; the other sizes are typical too, not those of real ships. Each has 21,000 to 40,000 triangles. The new file is 14.3 kB compressed, about 2.9 kB a ship; the first page grows by about 7 kB, nearly all for the drawings. Corrected in the drawings: the FPSO looks to the right, like every other ship, with her turret in the bow and her flag at the stern; the pipelay vessel's reels stand upright in every view, and her crane is on the port side from above, as in the views from ahead and astern; the drill ship has an engine casing with a funnel from above and from astern. No new texts were needed.
+
+**Session 6 built (24 December 2026).** The five platforms have a 3D model: the jack-up rig (hull 70 m), the semi-submersible (pontoons 115 m), the crane vessel (200 m), the wind turbine installation vessel (160 m) and the floating dock (200 m, with a ship of 122 m on the blocks). All sizes are typical ones, not those of real units. Each has 19,000 to 40,000 triangles. Four of the five have no ship's hull, so `models.test.mjs` checks the length and breadth of their main body instead. Corrected in the drawings: the jack-up's legs stand in the same places from the side and from above; the semi-submersible has the same colours in every view, and her cranes and house agree; the crane vessel's two cranes are on the right sides from ahead, and the smaller one points aft from above; the installation vessel's crane stands round a leg from above, and her blades and nacelles are on the right sides from astern; the floating dock has its keel blocks under the ship, shores between the walls and the ship, and a propeller and rudder from astern. No new texts were needed. The drawings have now used about 38 kB. The limit for all nine sessions was 40 kB; it was raised to 65 kB after this session, which leaves about 27 kB for sessions 7 to 9.
 
 ### A session is done when
 

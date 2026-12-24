@@ -66,13 +66,12 @@ def ship_hull(k, d, W):
 # ---------- Jack-up rig ----------
 k = 'jku'
 legs = ''
-for x, shade in ((690, .55), (300, 1), (560, 1)):
+for x, shade in ((300, 1), (560, 1)):   # the two legs aft stand side by side, the third in the bow
     legs += f'<g opacity="{shade}">' + lattice(k, f'{x},40 {x+34},40 {x+34},318 {x},318') + f'<path d="M{x-14} 318 L{x+48} 318 L{x+34} 330 L{x} 330 Z" fill="#4A5A66"></path></g>'
 jackup = frame(k, 250, f'''
 {legs}
 <rect x="250" y="170" width="520" height="38" fill="#D9D2C3" stroke="#0B2233" stroke-width="2"></rect>
 <rect x="250" y="190" width="520" height="18" fill="#8E9CA5"></rect>
-<g fill="#4A5A66"><rect x="682" y="148" width="50" height="22" opacity=".7"></rect></g>
 {jackhouse(290, 140, 54, 76)}{jackhouse(550, 140, 54, 76)}
 <rect x="148" y="152" width="170" height="20" fill="#E2B13C" stroke="#0B2233" stroke-width="2"></rect>
 <line x1="210" y1="172" x2="210" y2="320" stroke="#4A5A66" stroke-width="4"></line>
@@ -135,6 +134,8 @@ semisub = frame(k, 228, f'''
 {lattice(k, '456,90 544,90 516,4 484,4')}
 {crane(240, 84, 150, 20)}
 {crane(760, 84, 860, 24)}
+<rect x="584" y="60" width="96" height="38" fill="#F3F0E8" stroke="#0B2233" stroke-width="1.5"></rect>
+{windows(592, 676, [66])}
 {boats([700, 740], 82)}
 {boats([640], 82, 30, "#B8441A")}
 {rails(k, 180, 420, 98)}

@@ -908,30 +908,31 @@ def semisub(face):
     cols = (CX - 130, CX + 130)
     v.hull_d = ' '.join(f'M{x-30} 200 h60 v80 h-60 Z' for x in cols) + f' M{CX-170} 270 h340 v40 h-340 Z'
     for x in cols:
-        v.add(f'<rect x="{x-40}" y="270" width="80" height="40" rx="14" fill="#B8441A" {S} stroke-width="2"></rect>')
-        v.add(f'<rect x="{x-30}" y="140" width="60" height="134" rx="8" fill="#B8441A" {S} stroke-width="2"></rect>')
-        v.add(f'<rect x="{x-36}" y="212" width="72" height="30" rx="8" fill="#B8441A" {S} stroke-width="1.6"></rect>')
-    v.add(f'<rect x="{CX-100}" y="250" width="200" height="12" fill="#B8441A" {S} stroke-width="1.6"></rect>')
-    v.add(f'<path d="M{CX-100} 160 L{CX-40} 250 M{CX+100} 160 L{CX+40} 250" stroke="#B8441A" stroke-width="9"></path><path d="M{CX-100} 160 L{CX-40} 250 M{CX+100} 160 L{CX+40} 250" stroke="#0B2233" stroke-width="1" stroke-opacity=".4"></path>')
-    v.add(f'<rect x="{CX-170}" y="106" width="340" height="40" fill="#F3F0E8" {S} stroke-width="2"></rect><rect x="{CX-170}" y="132" width="340" height="14" fill="#B8441A"></rect>')
-    v.add(derrick_end(CX, 106, 10, 70, 22))
+        v.add(f'<rect x="{x-40}" y="270" width="80" height="40" rx="14" fill="#E2B13C" {S} stroke-width="2"></rect>')
+        v.add(f'<rect x="{x-30}" y="140" width="60" height="134" rx="8" fill="#E2B13C" {S} stroke-width="2"></rect>')
+        v.add(f'<rect x="{x-36}" y="212" width="72" height="30" rx="8" fill="#D49A2A" {S} stroke-width="1.6"></rect>')
+    v.add(f'<rect x="{CX-100}" y="250" width="200" height="12" fill="#C9A34E" {S} stroke-width="1.6"></rect>')
+    v.add(f'<path d="M{CX-100} 160 L{CX-40} 250 M{CX+100} 160 L{CX+40} 250" stroke="#C9A34E" stroke-width="9"></path><path d="M{CX-100} 160 L{CX-40} 250 M{CX+100} 160 L{CX+40} 250" stroke="#0B2233" stroke-width="1" stroke-opacity=".4"></path>')
+    v.add(f'<rect x="{CX-170}" y="106" width="340" height="40" fill="#8E9CA5" {S} stroke-width="2"></rect><rect x="{CX-170}" y="106" width="340" height="9" fill="#C6BFAF"></rect>')
+    house = f'<rect x="{CX-84}" y="70" width="168" height="36" fill="#F3F0E8" {S} stroke-width="1.5"></rect>' + ''.join(f'<rect x="{x}" y="78" width="12" height="8" fill="#1C3A4F"></rect>' for x in range(CX - 76, CX + 76, 20))
+    v.add(derrick_end(CX, 106, 10, 70, 22) + house if front else house + derrick_end(CX, 106, 10, 70, 22))
     v.add(f'<rect x="{CX-182}" y="146" width="18" height="40" fill="#4A5A66" {S} stroke-width="1"></rect><rect x="{CX+164}" y="146" width="18" height="40" fill="#4A5A66" {S} stroke-width="1"></rect>')
     v.add(''.join(f'<rect x="{x-10}" y="96" width="20" height="10" fill="#4A5A66" {S} stroke-width=".8"></rect><circle cx="{x}" cy="96" r="6" fill="#8E9CA5" {S} stroke-width=".8"></circle>' for x in (CX - 154, CX + 154)))
     sg = 1 if front else -1
-    v.add(crane_end(CX - 110 * sg, 106, 70, CX - 170 * sg, 30))
-    v.add(lifeboat_end(CX + 100 * sg, 82, 24, davit=0) + rib_end(CX + 60 * sg, 88, 22))
+    v.add(crane_end(CX - 110, 106, 70, CX - 170, 30))   # from ahead the forward crane (starboard), from astern the after one (port)
+    v.add(lifeboat_end(CX + 124, 82, 24, davit=0) + rib_end(CX + 98 * sg if front else CX - 66, 88, 22))
     v.add(v.sides())
-    S_(v, (1, CX - 35, 10, 70, 96, [CX + 20, 60]),
+    S_(v, (1, CX - 35, 10, 70, 96, [CX + 16, 46]),
        (2, CX - 170, 106, 340, 40, [CX + 60, 120]),
        (3, CX + 100, 140, 60, 72, [CX + 130, 176]),
        (4, CX - 166, 212, 72, 30, [CX - 130, 228]),
        (5, CX - 100, 248, 200, 16, [CX, 256]),
        (6, CX - 104, 156, 70, 96, [CX - 72, 206]),
        (7, CX - 184, 146, 22, 40, [CX - 196, 170]),
-       (8, CX + 144, 88, 22, 18, [CX + 170, 92]),
-       (9, CX + 100 * sg - 14, 78, 28, 26, [CX + 100 * sg, 70]),
-       (10, CX + 60 * sg - 12, 84, 24, 18, [CX + 60 * sg, 76]),
-       (11, min(CX - 110 * sg, CX - 170 * sg) - 6, 26, 72, 80, [CX - 170 * sg, 46]),
+       (8, CX + 144, 88, 22, 18, [CX + 176, 92]),
+       (9, CX + 110, 78, 28, 26, [CX + 126, 66]),
+       (10, (CX + 98 if front else CX - 66) - 12, 84, 24, 18, [CX + 92, 74] if front else [CX - 66, 72]),
+       (11, CX - 176, 26, 72, 80, [CX - 170, 46]),
        (12, CX + 90, 270, 80, 40, [CX + 130, 290]))
     return v
 
@@ -949,7 +950,7 @@ def cranevessel(face):
         v.add(f'<rect x="{x-34}" y="170" width="68" height="104" rx="10" fill="#B8441A" {S} stroke-width="2"></rect>')
     v.add(f'<rect x="{CX-180}" y="130" width="360" height="44" fill="#F3F0E8" {S} stroke-width="2"></rect><rect x="{CX-180}" y="158" width="360" height="16" fill="#B8441A"></rect>')
     sg = 1 if front else -1
-    for s2, lbl in ((-1, '3000t'), (1, '4000t')):
+    for s2, lbl in ((-sg, '4000t'), (sg, '3000t')):   # the large crane stands on the starboard side
         x = CX + s2 * 120
         v.add(f'<rect x="{x-44}" y="84" width="88" height="46" fill="#F3F0E8" {S} stroke-width="2"></rect><text x="{x}" y="113" text-anchor="middle" fill="#B8441A" font-family="Archivo, sans-serif" font-weight="800" font-size="13">{lbl}</text>')
         v.add(f'<path d="M{x-30} 84 L{x} 54 L{x+30} 84" fill="none" stroke="{N}" stroke-width="3"></path>')
@@ -959,10 +960,10 @@ def cranevessel(face):
     else:
         v.add(derrick_end(CX, 130, 10, 40, 22))
     v.add(v.sides())
-    S_(v, (2, CX - 164 * 1, 84, 88, 46, [CX - 150, 100]) if True else None,
-       (3, CX + 76, 84, 88, 46, [CX + 150, 100]),
-       (4, CX + 90, 50, 60, 34, [CX + 120, 64]),
-       (5, CX + 120, 4, 64, 76, [CX + 168, 30]),
+    S_(v, (2, CX + 120 * sg - 44, 84, 88, 46, [CX + 150 * sg, 100]),
+       (3, CX - 120 * sg - 44, 84, 88, 46, [CX - 150 * sg, 100]),
+       (4, CX - 120 * sg - 30, 50, 60, 34, [CX - 120 * sg, 64]),
+       (5, CX - 150 * sg - 32, 4, 64, 76, [CX - 172 * sg, 34]),
        (8, CX - 50, 84, 100, 46, [CX, 114]) if front else None,
        (1, CX - 24, 10, 48, 120, [CX + 20, 50]) if not front else None)
     return v
@@ -1073,8 +1074,8 @@ def wtiv(face):
         v.add(tunnel(CX, 240, 60, 8))
         v.add(foam_bow(CX, 226, 170))
     else:
-        v.add(f'<rect x="{CX-120}" y="120" width="26" height="30" rx="4" fill="#F3F0E8" {S} stroke-width="1.2"></rect><rect x="{CX-90}" y="58" width="22" height="92" fill="#F3F0E8" {S} stroke-width="1.2"></rect>')
-        v.add(''.join(f'<ellipse cx="{CX+10+i*20}" cy="130" rx="8" ry="20" fill="#F3F0E8" {S} stroke-width="1"></ellipse>' for i in range(3)))
+        v.add(f'<rect x="{CX+52}" y="120" width="32" height="30" rx="4" fill="#F3F0E8" {S} stroke-width="1.2"></rect><rect x="{CX-50}" y="58" width="22" height="92" fill="#F3F0E8" {S} stroke-width="1.2"></rect>')
+        v.add(''.join(f'<ellipse cx="{CX-104+i*20}" cy="130" rx="8" ry="20" fill="#F3F0E8" {S} stroke-width="1"></ellipse>' for i in range(3)))
         x = CX - 150
         v.add(f'<rect x="{x-36}" y="86" width="72" height="30" fill="#E2B13C" {S} stroke-width="1.5"></rect><line x1="{x}" y1="96" x2="{x+260}" y2="10" stroke="{N}" stroke-width="9"></line><line x1="{x}" y1="96" x2="{x+260}" y2="10" stroke="#E2B13C" stroke-width="6"></line>')
         v.add(''.join(f'<rect x="{CX+s2*60-14}" y="268" width="28" height="12" rx="6" fill="#6F7F89" {S} stroke-width="1"></rect>' + prop_end(CX + s2 * 60, 288, 10) for s2 in (-1, 1)))
@@ -1087,9 +1088,9 @@ def wtiv(face):
        (9, CX - 95, 30, 190, 22, [CX + 86, 34]) if front else None,
        (11, CX - 60, 230, 120, 20, [CX + 50, 240]) if front else None,
        (4, CX - 186, 10, 300, 106, [CX - 60, 50]) if not front else None,
-       (6, CX - 92, 56, 26, 94, [CX - 79, 80]) if not front else None,
-       (5, CX, 108, 64, 42, [CX + 30, 104]) if not front else None,
-       (7, CX - 122, 118, 30, 32, [CX - 107, 134]) if not front else None,
+       (6, CX - 52, 56, 26, 94, [CX - 39, 104]) if not front else None,
+       (5, CX - 114, 108, 60, 42, [CX - 84, 134]) if not front else None,
+       (7, CX + 50, 118, 36, 32, [CX + 68, 134]) if not front else None,
        (10, CX - 76, 266, 152, 34, [CX + 60, 306]) if not front else None)
     return v
 
