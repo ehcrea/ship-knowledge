@@ -5,7 +5,7 @@ terms of Engine room.
 
 Writes the drawing (<sc-if value="{{is.engineroom}}">) after the bridge plan's drawing, the SHIPS entry after the
 bridge plan's entry, the glossary terms at the end of GLOSS and the drawing's words in SVGT, all between markers,
-so running it again replaces them. The 3D model (engineroom() in hull3d.js) uses the same plan units.
+so running it again replaces them. The 3D model (engineroom() in m3d/structure.js) uses the same plan units.
 """
 import json
 import math

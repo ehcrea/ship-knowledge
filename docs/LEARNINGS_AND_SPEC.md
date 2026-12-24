@@ -42,7 +42,7 @@ Tone and rules for the content:
 ```
 design/project/Main.dc.html   ← the single source: template, data, drawings, logic, translations
         │
-        ├─ tools/drawings/*.py, hull3d.js   generate drawings, entries and 3D models INTO the source, between markers
+        ├─ tools/drawings/*.py, m3d/*.js   generate drawings, entries and 3D models INTO the source, between markers
         ├─ tools/i18n/*                     extract English strings, embed translations INTO the source
         │
         └─ tools/build.py  (+ tools/seo_content.mjs, runs the page logic in Node)
@@ -147,9 +147,11 @@ An SVG `<text>` is translated only if its exact text is listed in `SVGT`. `local
 
 ---
 
-## 4. 3D models (`tools/drawings/hull3d.js`)
+## 4. 3D models (`tools/drawings/m3d/`)
 
-The 3D models use plain WebGL in about 900 lines, with no library. `hull3d.py` inserts the file into the source between the `/*H3D*/` markers.
+The 3D models use plain WebGL in about 900 lines, with no library. `hull3d.py` writes the viewer (`core.js` with the ship builder `kit.js`) and one file per
+family of models to `models/`. Only a small loader goes into the page, between the `/*H3D*/` markers; it fetches the viewer and the family when a
+model is opened. File names carry a version, and `build.py` adds them to the offline copy.
 
 - **Geometry:**
   - Every model is built from flat polygons: `builder(exOf)` returns `{polys, add}`.
@@ -182,8 +184,8 @@ The 3D models use plain WebGL in about 900 lines, with no library. `hull3d.py` i
   - In the page, a peel-name list and an aria label for each model, and the 2D/3D switch label (Section / Plan / Drawing).
 - **The hash** carries `/3d`, for example `#engineroom/3d/10`.
 - **To add a model:**
-  1. Write `fn()` in `hull3d.js`.
-  2. Add it to `MODELS`.
+  1. Write `fn()` in a family file in `m3d/` and return it there. For a merchant ship, start with `form()` and the other parts of `kit.js`.
+  2. For a new family, add its name to `FAMILIES` in `hull3d.py`.
   3. Add its peel names and aria label in `renderVals()`.
   4. Run `python3 tools/drawings/hull3d.py`.
 
@@ -236,7 +238,7 @@ The 3D models use plain WebGL in about 900 lines, with no library. `hull3d.py` i
 | Quiz | Name it, find it, which aircraft, from above, front or rear: unchanged |
 
 ### 6.3 Setting up the new repository
-1. Copy the structure: `dc-runtime.js`, `tools/build.py`, `tools/seo_content.mjs`, `tools/i18n/`, `tools/drawings/hull3d.js` and `hull3d.py` (rename it, for example to `model3d`), `.nojekyll`, `.claude/launch.json`, `LICENSE`, `icons/`, and `make_icons.py`.
+1. Copy the structure: `dc-runtime.js`, `tools/build.py`, `tools/seo_content.mjs`, `tools/i18n/`, `tools/drawings/m3d/` and `hull3d.py` (rename it, for example to `model3d`), `.nojekyll`, `.claude/launch.json`, `LICENSE`, `icons/`, and `make_icons.py`.
 2. Start a new design file with an **empty** `SHIPS` (renamed, for example `CRAFT`), `GLOSS` and lessons, keeping the `Component` class and template. Rename the ship-specific words in the UI.
 3. Change the constants in `build.py`: `SITE`, `OG_IMAGE` and the cache prefix. Make a new `og-image.png` and icon.
 4. Write one generator script per aircraft or structure page, following `bridge_plan.py`, `engine_room.py` and `cargo_hold.py`. Each script has `PARTS`, `TERMS`, `WORDS`, `entry()`, `check()` and the marker-based installer.

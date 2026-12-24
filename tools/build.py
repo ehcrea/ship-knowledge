@@ -228,6 +228,7 @@ files = [f"app.js?v={ver}", "dc-runtime.js", "site.webmanifest", "icons/icon.svg
 pics = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "pics").rglob("*.webp"))   # tools/pictures.py
 fonts = ["fonts/fonts.css"] + sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "fonts").glob("*.woff2"))
 files += pics + fonts
+files += sorted(set(re.findall(r'models/\w+\.js\?v=\w+', app)))   # the 3D models, by tools/drawings/hull3d.py; their versions are part of app.js
 picsum = hashlib.sha1(b"".join((ROOT / p).read_bytes() for p in pics + fonts)).hexdigest()
 pages = ["./"] + [f"{l}/" for l in langs if l != "en"]
 (ROOT / "sw.js").write_text(SW % {"ver": hashlib.sha1((app + "".join(page(l) for l in langs) + "".join((ROOT / f).read_text(encoding="utf-8") for f in ("dc-runtime.js", "site.webmanifest")) + picsum).encode("utf-8")).hexdigest()[:10],
