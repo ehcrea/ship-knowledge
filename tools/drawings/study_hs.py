@@ -257,6 +257,25 @@ PHYS = {
 
 # key words before each lab: (word, plain explanation)
 PREP = {
+    'propulsion': [
+        ('Pitch', 'How far a propeller would move in one turn if the water were solid, like a screw in wood.'),
+        ('Slip', 'The difference between that distance and how far the ship really moves, in percent.'),
+        ('Torque', 'A turning force: force times the length of the arm it works on.'),
+        ('Wake', 'The water that the hull drags along with her. The propeller works in it.'),
+        ('Efficiency', 'The useful part of the power, from 0 to 1.'),
+    ],
+    'anchoring': [
+        ('Shackle', 'A length of anchor chain: 27.5 m. Joining shackles are painted, so the crew can count them as they run out.'),
+        ('Scope', 'The length of chain out, divided by the height from the seabed to the hawse pipe.'),
+        ('Catenary', 'The curve of a chain or rope that hangs by its own weight.'),
+        ('Dragging', 'The anchor slides over the seabed instead of holding.'),
+    ],
+    'turning': [
+        ('Advance', 'How far the ship moves ahead, from rudder over until her heading has changed by 90°.'),
+        ('Wheel-over point', 'The place where the rudder must go over to end up on the new course.'),
+        ('Rate of turn', 'How many degrees the heading changes in a minute.'),
+        ('Drift angle', 'The angle between where the ship points and where she moves.'),
+    ],
     'environment': [
         ('Bilge water', 'Water that collects at the bottom of the engine room, mixed with leaked oil.'),
         ('Special area', 'A sea with stricter rules, because it is nearly closed or has a lot of traffic.'),

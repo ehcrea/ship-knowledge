@@ -93,7 +93,7 @@ Fixed after the review:
 | Step | What | State |
 |---|---|---|
 | 3.1 | Lesson "Ships and the environment": MARPOL, waste, ballast water, sulphur, new fuels, CO₂ | Built 24 December 2026 |
-| 3.2 | Worked examples for anchoring, turning and propulsion | Open |
+| 3.2 | Worked examples for anchoring, turning and propulsion | Built 24 December 2026 |
 | 3.3 | Lesson on tides and passage planning, with squat | Open |
 | 3.4 | Lesson on how a ship moves in waves: the ideas and the simple formulas only | Open |
 | 3.5 | Cavitation and fatigue, added to the lessons on propulsion and on hogging and sagging | Open |
@@ -103,6 +103,13 @@ Fixed after the review:
 - **Checked online:** the sulphur limits, the ballast water date, the waste distances, the CO₂ and energy per tonne of oil, LNG and methanol, and the rating rules. The energy and density of ammonia and hydrogen, and the density of the other fuels, come from general tables.
 - **Goes out of date:** the emission control areas grow, and the world rule on a price for CO₂ (the IMO Net-Zero Framework) was not adopted by December 2026. The lesson does not mention that rule. Look at both once a year.
 - **Test:** `tools/tests/environment.test.mjs`.
+
+3.2 is `tools/drawings/study_handling.py`: nine worked examples (66 in all), seven formulas and key words on the three lessons.
+
+- **Anchoring:** how many shackles, the chain that hangs free (catenary), the swinging circle.
+- **Turning:** the wheel-over point, the rate of turn, the width needed in a bend.
+- **Propulsion:** slip, torque in the shaft, thrust and the ideal efficiency.
+- **Test:** `tools/tests/handling.test.mjs` works out every answer a second way, for the textbook numbers and 400 random sets each.
 
 ## Not planned
 

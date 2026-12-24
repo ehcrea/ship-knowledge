@@ -4315,3 +4315,110 @@ b4dsil	De CO₂ die een schip uitstoot voor het werk dat het doet: gram per ton 
 1k9mq4r	90%
 cp6r7y	73%
 cdmied	81%
+l3qqzu	Een schip ankert in {D} m water. Het kluisgat zit {a} m boven water. De kapitein wil {k} keer zoveel ketting als de hoogte van de bodem tot het kluisgat. Eén lengte ketting is {s} m. Hoeveel hele lengtes moeten er worden gestoken?
+1fbctec	Hoogte van de bodem tot het kluisgat = {D} + {a} = {h} m.
+ef80eg	Ketting = {k} × {h} = {c} m.
+ni9hw6	{c} ÷ {s} = {q}, dus {n} lengtes: rond altijd naar boven af.
+1p2y9j6	Bij harde wind, sterke stroom of een slechte bodem wordt meer ketting gestoken.
+1330zf5	lengtes
+1epofez	Wind en stroom trekken een schip voor anker met {F} kN naar achteren. Het kluisgat zit {h} m boven de bodem en de ketting weegt in water {g} kN per meter. Hoeveel ketting hangt vrij van de bodem?
+14fvnef	Een hangende ketting volgt een kromme die kettinglijn heet. Daarvoor geldt: s² = h² + 2 · h · F ÷ w.
+1i7unr	h² = {h}² = {a} m².
+1ubj5nn	2 × {h} × {F} ÷ {g} = {b} m².
+cupz79	s = √({a} + {b}) = {s} m.
+1lvc9uo	Alle ketting boven deze lengte ligt op de bodem en houdt de trek op het anker vlak. Wordt er minder gestoken, dan trekt de ketting het anker omhoog en kan het gaan krabben.
+f2pvwy	Een schip van {L} m ligt voor anker met {n} lengtes ketting van {s} m. Het kluisgat zit {h} m boven de bodem. Als de wind draait, zwaait het schip rond zijn anker. Bereken de grootste straal die het achterschip kan bereiken, met de ketting strak getrokken.
+16cvhk2	Ketting = {n} × {s} = {c} m.
+1jbhbrt	Van boven gezien beslaat een strakke ketting √({c}² − {h}²) = {x} m.
+4eajn7	Het schip zelf komt daar nog bij: {x} + {L} = {r} m.
+17r9ea0	Officieren tellen er een veiligheidsmarge bij op en controleren of er geen ander schip, ondiepte of kabel binnen de cirkel ligt.
+1jfj48x	Een schip van {L} m moet 90° draaien om een vaargeul in te varen. Uit proefvaarten blijkt een advance van {k} scheepslengtes. Hoeveel zeemijl voor de middellijn van de geul moet het roer om? Eén zeemijl is {n} m.
+1790pxz	Advance = {k} × {L} = {a} m.
+cl8b3r	{a} ÷ {n} = {d} zeemijl.
+1lka7wk	Dit punt heet het wheel-over-punt. De IMO-norm staat met het roer hard aan boord een advance van hoogstens {i} scheepslengtes toe.
+1qdb7ym	zeemijl
+zjcvik	Een schip vaart {V} knopen en moet een bocht met een straal van {r} zeemijl volgen. Welke draaisnelheid moet het aanhouden, in graden per minuut?
+1jt1xn4	Hoek per uur = snelheid ÷ straal = {V} ÷ {r} = {o} radialen.
+xico7t	Per minuut, in graden: {o} ÷ 60 × 180 ÷ π = {p}° per minuut.
+trpbko	De officier leest dit af op de bochtaanwijzer. Verliest het schip in de bocht snelheid, dan moet de draaisnelheid mee omlaag, anders draait het te scherp.
+1s2nbpw	° per minuut
+1a1fqk1	In een bocht glijdt een schip iets opzij: het wijst {b}° verder de bocht in dan het beweegt. Dit is de drifthoek. Het schip is {L} m lang en {B} m breed. Hoe breed is de strook water die het nodig heeft? Beschouw het als een rechthoek.
+c8z4t9	De lengte geeft {L} × sin {b}° = {x} m.
+1gvr1dx	De breedte geeft {B} × cos {b}° = {y} m.
+fwbwfk	Samen {x} + {y} = {W} m.
+1nxyt76	Dat is veel meer dan de eigen breedte, daarom worden vaargeulen in de bochten breder gebaggerd.
+f04ivf	Een schroef heeft een spoed van {P} m: in iets vasts zou hij per omwenteling zo ver vooruitgaan. Hij maakt {n} omwentelingen per minuut en het schip vaart {V} knopen. Bereken de schijnbare slip in procenten. Eén knoop is {c} m/s.
+cumrmb	Zonder slip: {P} × {n} ÷ 60 = {v} m/s.
+1rzua0l	Slip = (1 − {V} ÷ {k}) × 100 = {a}%.
+1qqnwh1	Water geeft mee, dus wat slip is normaal: zonder slip was er geen stuwkracht. Neemt de slip op dezelfde route toe, dan is de romp misschien aangegroeid, of staan wind en stroom tegen.
+1nhbh84	Een motor geeft {P} kW aan de as bij {n} omwentelingen per minuut. Bereken het koppel in de as in kN·m.
+ysxpbk	Draaisnelheid: ω = 2π × {n} ÷ 60 = {o} radialen per seconde.
+6ln81h	Vermogen is koppel maal draaisnelheid, dus Q = {P} ÷ {o} = {q} kN·m.
+1s6asud	Hoe langzamer de as draait, hoe groter het koppel bij hetzelfde vermogen. Daarom zijn de assen van grote schepen zo dik.
+1ojoubs	Een schip vaart {v} m/s met een weerstand van {r} kN. De schroef heeft een diameter van {D} m, het zoggetal t is {u} en het volgstroomgetal w is {q}. Bereken het ideale rendement van de schroef (ρ = {d} t/m³).
+1x29cjc	De schroef zuigt water bij het achterschip weg en moet dus harder duwen dan de weerstand: T = {r} ÷ (1 − {u}) = {T} kN.
+1hnbd5a	De romp sleept water mee, dus stroomt het de schroef langzamer tegemoet: {v} × (1 − {q}) = {V} m/s.
+1no7psx	Oppervlakte van de cirkel: π × {D}² ÷ 4 = {A} m².
+qmxqss	Stuwkrachtbelasting: C = {T} ÷ (½ × {d} × {V}² × {A}) = {C}.
+sz5nvy	Ideaal rendement = 2 ÷ (1 + √(1 + {C})) = {e}.
+1r32tf0	Geen enkele schroef kan beter. Een echte verliest meer, door wrijving en door het draaien van het water. Een grotere schroef is lager belast en heeft dus een hogere grens.
+xe6ekx	Spoed
+y46q13	Hoe ver een schroef per omwenteling zou vooruitgaan als het water vast was, zoals een schroef in hout.
+1skrc23	Slip
+jvf5mb	Het verschil tussen die afstand en hoe ver het schip echt vooruitgaat, in procenten.
+wvoosj	Koppel
+j39o6c	Een draaiende kracht: kracht maal de lengte van de arm waarop ze werkt.
+djyc6l	Volgstroom
+1pcvq71	Het water dat de romp meesleept. De schroef werkt daarin.
+48ep2w	Rendement
+1kd52o2	Het nuttige deel van het vermogen, van 0 tot 1.
+j3eoo	Lengte
+17ashxh	Een stuk ankerketting van 27,5 m. De verbindingsschalmen zijn geverfd, zodat de bemanning ze kan tellen als de ketting uitloopt.
+rpvfkb	Kettingverhouding
+5bist7	De lengte van de gestoken ketting, gedeeld door de hoogte van de bodem tot het kluisgat.
+q76x7a	Kettinglijn
+14p5ae0	De kromme van een ketting of touw dat door het eigen gewicht doorhangt.
+9up4vg	Krabben
+1kdd1o2	Het anker glijdt over de bodem in plaats van te houden.
+s534ut	Hoe ver het schip vooruitgaat, van roer omleggen tot de koers 90° is veranderd.
+1y0ewmz	Wheel-over-punt
+sxdmt2	De plaats waar het roer om moet om op de nieuwe koers uit te komen.
+hqrq5z	Draaisnelheid
+pineil	Hoeveel graden de koers in een minuut verandert.
+se65av	Drifthoek
+1mw9sca	De hoek tussen waar het schip heen wijst en waar het heen beweegt.
+1nb9uk9	P, n_s
+1lk6yts	spoed van de schroef (m) en omwentelingen per seconde
+1vnrtam	Q_p, T_p
+108owrf	koppel in de as (kN·m) en stuwkracht van de schroef (kN)
+1l7rgz8	t, w_a
+23xpj5	zoggetal en volgstroomgetal (zonder eenheid)
+1b461ci	s, h_a
+epa21g	ketting die vrij van de bodem hangt en hoogte van het kluisgat boven de bodem (m)
+1iej27t	F_h, w_c
+bq8poa	horizontale trek op de ketting (kN) en haar gewicht in water (kN/m)
+emdbvt	R, β
+1xs69w1	straal van een bocht (zeemijl) en drifthoek
+1vpku4i	Schijnbare slip
+5iohby	slip = 1 − v / (P · n_s)
+192bceo	In iets vasts zou de schroef per omwenteling één spoed P vooruitgaan, dus P·n_s is de snelheid zonder slip. Het schip vaart langzamer, omdat het water meegeeft. Het deel dat ontbreekt is de slip.
+1gnmxbm	Q_p = vermogen / (2π · n_s)
+x1jqv0	Arbeid is kracht maal weg. In één omwenteling legt een kracht op een arm r een weg 2π·r af, dus de arbeid is 2π·Q_p, en het vermogen is dat maal de omwentelingen per seconde. Met het vermogen in kW komt het resultaat in kN·m.
+1wtrsyg	Stuwkracht en ideaal rendement
+27woef	T_p = R_T / (1 − t)
+1ga9eaq	v_a = v · (1 − w_a)
+320uo8	C = T_p / (½ · ρ · v_a² · A)
+ghla9r	η = 2 / (1 + √(1 + C))
+1imhhck	De schroef wordt gezien als een dunne schijf met oppervlakte A die het doorstromende water versnelt. De helft van de extra snelheid ontstaat voor de schijf en de helft erachter. De energie die in het snellere water achterblijft is verloren, en dat bepaalt de grens η. Een grote, licht belaste schijf verliest het minst.
+1txgnlg	Ankeren en draaien
+k2g74k	Vrij hangende ketting
+1y9ha6f	s² = h_a² + 2 · h_a · F_h / w_c
+1acvxl7	Elk stukje van een hangende ketting is in evenwicht: de horizontale trek blijft F_h, en de trek omhoog groeit per meter met w_c. Dat geeft de kettinglijn. Ze raakt de bodem vlak, en dit is haar lengte tot het kluisgat. De druk van het water op de ketting zelf is weggelaten.
+1mhfno9	Zwaaicirkel
+11seu5	straal = √(ketting² − h_a²) + L
+948tjk	Met de ketting strak getrokken vormen ketting, hoogte en afstand over de bodem een rechthoekige driehoek. De hele lengte van het schip komt daarbij. De ketting is nooit helemaal strak, dus dit is aan de veilige kant.
+ro2awx	draaisnelheid (° per minuut) = (v / R) · 180 / (60 · π)
+1iwfrox	Op een cirkel is de hoek in radialen de afgelegde weg gedeeld door de straal. Met v in knopen en R in zeemijl is v / R de hoek in radialen per uur. Deel door 60 voor minuten en vermenigvuldig met 180 / π voor graden.
+kttfh4	Breedte in een bocht
+1n7w9f2	breedte = L · sin β + B · cos β
+chbyau	Van boven gezien is het schip een rechthoek, gedraaid over de drifthoek β ten opzichte van de bewegingsrichting. Beide zijden worden dwars op de baan geprojecteerd.

@@ -4315,3 +4315,110 @@ b4dsil	Bir geminin yaptığı iş için çıkardığı CO₂: her ton ve deniz m
 1k9mq4r	%90
 cp6r7y	%73
 cdmied	%81
+l3qqzu	Bir gemi {D} m derinlikte demirliyor. Loçası suyun {a} m üstünde. Kaptan, deniz dibinden loçaya kadar olan yüksekliğin {k} katı zincir istiyor. Bir kilit zincir {s} m'dir. Kaç tam kilit verilmelidir?
+1fbctec	Deniz dibinden loçaya yükseklik = {D} + {a} = {h} m.
+ef80eg	Zincir = {k} × {h} = {c} m.
+ni9hw6	{c} ÷ {s} = {q}, yani {n} kilit: her zaman yukarı yuvarla.
+1p2y9j6	Kuvvetli rüzgârda, kuvvetli akıntıda ya da kötü bir dipte daha fazla zincir verilir.
+1330zf5	kilit
+1epofez	Rüzgâr ve akıntı demirli bir gemiyi {F} kN ile geriye çekiyor. Loçası deniz dibinden {h} m yukarıda, zinciri su içinde metre başına {g} kN geliyor. Zincirin ne kadarı dibe değmeden asılı durur?
+14fvnef	Asılı bir zincir, zincir eğrisi (katener) denen bir eğri çizer. Bunun için: s² = h² + 2 · h · F ÷ w.
+1i7unr	h² = {h}² = {a} m².
+1ubj5nn	2 × {h} × {F} ÷ {g} = {b} m².
+cupz79	s = √({a} + {b}) = {s} m.
+1lvc9uo	Bu uzunluktan fazla olan zincir dipte yatar ve çapadaki çekişi yatay tutar. Daha az verilirse zincir çapayı yukarı çeker ve çapa tarayabilir.
+f2pvwy	{L} m boyunda bir gemi, her biri {s} m olan {n} kilit zincirle demirli. Loçası deniz dibinden {h} m yukarıda. Rüzgâr dönünce gemi demirinin çevresinde salar. Zincir gergin kabul edilirse kıçının ulaşabileceği en büyük yarıçapı bul.
+16cvhk2	Zincir = {n} × {s} = {c} m.
+1jbhbrt	Yukarıdan bakınca gergin bir zincir √({c}² − {h}²) = {x} m yer kaplar.
+4eajn7	Buna geminin kendi boyu eklenir: {x} + {L} = {r} m.
+17r9ea0	Zabitler bir güvenlik payı ekler ve dairenin içinde başka gemi, sığlık ya da kablo olmadığını kontrol eder.
+1jfj48x	{L} m boyunda bir gemi 90° dönerek bir kanala girecek. Denemelerine göre ilerleme mesafesi {k} gemi boyu. Dümen, kanalın orta hattından kaç deniz mili önce basılmalıdır? Bir deniz mili {n} m'dir.
+1790pxz	İlerleme mesafesi = {k} × {L} = {a} m.
+cl8b3r	{a} ÷ {n} = {d} deniz mili.
+1lka7wk	Bu noktaya dümen basma noktası denir. IMO standardı, dümen alabandadayken en çok {i} gemi boyu ilerlemeye izin verir.
+1qdb7ym	deniz mili
+zjcvik	Bir gemi {V} knot hızla gidiyor ve yarıçapı {r} deniz mili olan bir dönemeci izlemek zorunda. Dakikada kaç derecelik bir dönüş hızı tutmalıdır?
+1jt1xn4	Saatteki açı = hız ÷ yarıçap = {V} ÷ {r} = {o} radyan.
+xico7t	Dakika başına, derece olarak: {o} ÷ 60 × 180 ÷ π = dakikada {p}°.
+trpbko	Zabit bunu dönüş hızı göstergesinden okur. Gemi dönemeçte yavaşlarsa dönüş hızı da onunla birlikte düşmelidir, yoksa gemi fazla keskin döner.
+1s2nbpw	° / dakika
+1a1fqk1	Dönemeçte gemi biraz yana kayar: gittiği yönden {b}° daha fazla dönüşün içine bakar. Buna sürüklenme açısı denir. Gemi {L} m boyunda ve {B} m genişliğinde. Ne kadar geniş bir su şeridine ihtiyacı var? Gemiyi dikdörtgen kabul et.
+c8z4t9	Boyu {L} × sin {b}° = {x} m ekler.
+1gvr1dx	Genişliği {B} × cos {b}° = {y} m ekler.
+fwbwfk	Toplam {x} + {y} = {W} m.
+1nxyt76	Bu, geminin kendi genişliğinden çok daha fazladır; bu yüzden kanallar dönemeçlerde daha geniş taranır.
+f04ivf	Bir pervanenin hatvesi {P} m: katı bir şeyin içinde bir turda bu kadar ilerlerdi. Dakikada {n} tur dönüyor ve gemi {V} knot hızla gidiyor. Görünen kaymayı yüzde olarak bul. Bir knot {c} m/s'dir.
+cumrmb	Kayma olmasa: {P} × {n} ÷ 60 = {v} m/s.
+1rzua0l	Kayma = (1 − {V} ÷ {k}) × 100 = %{a}.
+1qqnwh1	Su geri çekilir, bu yüzden biraz kayma normaldir: o olmadan itme de olmazdı. Aynı rotada kayma artarsa tekne kirlenmiş olabilir ya da rüzgâr ve akıntı gemiye karşıdır.
+1nhbh84	Bir makine şafta dakikada {n} turda {P} kW veriyor. Şafttaki torku kN·m olarak bul.
+ysxpbk	Dönme hızı: ω = 2π × {n} ÷ 60 = saniyede {o} radyan.
+6ln81h	Güç, tork çarpı dönme hızıdır; yani Q = {P} ÷ {o} = {q} kN·m.
+1s6asud	Şaft ne kadar yavaş dönerse aynı güç için tork o kadar büyür. Büyük gemilerin şaftları bu yüzden bu kadar kalındır.
+1ojoubs	Bir gemi {v} m/s hızla, {r} kN dirençle gidiyor. Pervanesinin çapı {D} m, itme azalması t = {u}, iz katsayısı w = {q}. Pervanenin ideal verimini bul (ρ = {d} t/m³).
+1x29cjc	Pervane kıçtaki suyu emer, bu yüzden dirençten daha büyük bir kuvvetle itmelidir: T = {r} ÷ (1 − {u}) = {T} kN.
+1hnbd5a	Tekne suyu peşinden sürükler, bu yüzden pervane suyla daha yavaş karşılaşır: {v} × (1 − {q}) = {V} m/s.
+1no7psx	Dairenin alanı: π × {D}² ÷ 4 = {A} m².
+qmxqss	İtme yüklemesi: C = {T} ÷ (½ × {d} × {V}² × {A}) = {C}.
+sz5nvy	İdeal verim = 2 ÷ (1 + √(1 + {C})) = {e}.
+1r32tf0	Hiçbir pervane bundan iyisini yapamaz. Gerçek bir pervane, sürtünme ve suyun dönmesi yüzünden daha çok kaybeder. Daha büyük bir pervanenin yüklemesi daha düşük, sınırı ise daha yüksektir.
+xe6ekx	Hatve
+y46q13	Su katı olsaydı pervanenin bir turda ne kadar ilerleyeceği; tahtadaki vida gibi.
+1skrc23	Kayma (slip)
+jvf5mb	Bu mesafe ile geminin gerçekte aldığı yol arasındaki fark, yüzde olarak.
+wvoosj	Tork
+j39o6c	Döndürme kuvveti: kuvvet çarpı etki ettiği kolun uzunluğu.
+djyc6l	Gemi izi
+1pcvq71	Teknenin peşinden sürüklediği su. Pervane bunun içinde çalışır.
+48ep2w	Verim
+1kd52o2	Gücün işe yarayan kısmı, 0 ile 1 arasında.
+j3eoo	Kilit
+17ashxh	Demir zincirinin bir parçası: 27,5 m. Bağlantı kilitleri boyanır, böylece mürettebat zincir akarken onları sayabilir.
+rpvfkb	Zincir oranı
+5bist7	Verilen zincirin uzunluğu bölü deniz dibinden loçaya kadar olan yükseklik.
+q76x7a	Zincir eğrisi (katener)
+14p5ae0	Kendi ağırlığıyla asılı duran bir zincirin ya da halatın eğrisi.
+9up4vg	Demir taraması
+1kdd1o2	Çapa tutmak yerine deniz dibinde sürüklenir.
+s534ut	Dümenin basılmasından rota 90° değişene kadar geminin ne kadar ileri gittiği.
+1y0ewmz	Dümen basma noktası
+sxdmt2	Yeni rotaya oturmak için dümenin basılması gereken yer.
+hqrq5z	Dönüş hızı
+pineil	Pruva yönünün bir dakikada kaç derece değiştiği.
+se65av	Sürüklenme açısı
+1mw9sca	Geminin baktığı yön ile gittiği yön arasındaki açı.
+1nb9uk9	P, n_s
+1lk6yts	pervanenin hatvesi (m) ve saniyedeki devri
+1vnrtam	Q_p, T_p
+108owrf	şafttaki tork (kN·m) ve pervanenin itme kuvveti (kN)
+1l7rgz8	t, w_a
+23xpj5	itme azalması ve iz katsayısı (birimsiz)
+1b461ci	s, h_a
+epa21g	dibe değmeden asılı duran zincir ve loçanın deniz dibinden yüksekliği (m)
+1iej27t	F_h, w_c
+bq8poa	zincirdeki yatay çekiş (kN) ve zincirin su içindeki ağırlığı (kN/m)
+emdbvt	R, β
+1xs69w1	dönüşün yarıçapı (deniz mili) ve sürüklenme açısı
+1vpku4i	Görünen kayma
+5iohby	kayma = 1 − v / (P · n_s)
+192bceo	Katı bir şeyin içinde pervane her turda bir hatve P ilerlerdi; yani P·n_s, kaymasız hızıdır. Su geri çekildiği için gemi daha yavaş gider. Eksik kalan kısım kaymadır.
+1gnmxbm	Q_p = güç / (2π · n_s)
+x1jqv0	İş, kuvvet çarpı yoldur. r kolundaki bir kuvvet bir turda 2π·r yol alır; yani iş 2π·Q_p, güç de bunun saniyedeki tur sayısıyla çarpımıdır. Güç kW ise sonuç kN·m olur.
+1wtrsyg	İtme ve ideal verim
+27woef	T_p = R_T / (1 − t)
+1ga9eaq	v_a = v · (1 − w_a)
+320uo8	C = T_p / (½ · ρ · v_a² · A)
+ghla9r	η = 2 / (1 + √(1 + C))
+1imhhck	Pervane, içinden geçen suyu hızlandıran A alanlı ince bir disk olarak düşünülür. Ek hızın yarısı diskten önce, yarısı arkasında oluşur. Hızlanan suda kalan enerji kayıptır ve η sınırını bu belirler. Büyük ve hafif yüklü bir disk en az kaybeder.
+1txgnlg	Demirleme ve dönüş
+k2g74k	Asılı duran zincir
+1y9ha6f	s² = h_a² + 2 · h_a · F_h / w_c
+1acvxl7	Asılı bir zincirin her parçası dengededir: yatay çekiş F_h aynı kalır, yukarı çekiş ise her metrede w_c kadar artar. Bu, zincir eğrisini verir. Eğri dibe yatay değer ve bu, loçaya kadar olan uzunluğudur. Suyun zincirin kendisine uyguladığı itme hesaba katılmaz.
+1mhfno9	Salma dairesi
+11seu5	yarıçap = √(zincir² − h_a²) + L
+948tjk	Zincir gergin çekildiğinde zincir, yükseklik ve dipteki uzaklık bir dik üçgen oluşturur. Buna geminin bütün boyu eklenir. Zincir hiçbir zaman tam gergin olmaz, bu yüzden sonuç güvenli taraftadır.
+ro2awx	dönüş hızı (° / dakika) = (v / R) · 180 / (60 · π)
+1iwfrox	Bir çember üzerinde radyan olarak açı, yolun yarıçapa bölümüdür. v knot ve R deniz mili ise v / R saatteki radyan olarak açıdır. Dakika için 60'a böl, derece için 180 / π ile çarp.
+kttfh4	Dönemeçte genişlik
+1n7w9f2	genişlik = L · sin β + B · cos β
+chbyau	Yukarıdan bakınca gemi, gittiği yönden sürüklenme açısı β kadar dönmüş bir dikdörtgendir. İki kenarı da yoluna dik doğrultuya izdüşürülür.
