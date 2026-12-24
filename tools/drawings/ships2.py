@@ -1041,7 +1041,6 @@ def floatingdock():
 <rect x="300" y="92" width="14" height="18" fill="#1C3A4F"></rect>
 <path d="M500 150 V60 M730 128 V80" stroke="#0B2233" stroke-width="3"></path>
 <g fill="#4A5A66">''' + ''.join(f'<rect x="{x}" y="238" width="22" height="14"></rect>' for x in range(320, 790, 44)) + f'''</g>
-<path d="M210 200 L232 186 M210 226 L232 236" stroke="#E2B13C" stroke-width="3"></path>
 <rect x="40" y="252" width="920" height="48" fill="#8E9CA5" {STK} stroke-width="1.6"></rect>
 <g clip-path="url(#hc{k})"><rect x="60" y="270" width="880" height="28" fill="#4F7A90" opacity=".75"></rect></g>
 <path d="M60 262 H940 M60 262 V298 M940 262 V298" stroke="#0B2233" stroke-width="1.2" stroke-dasharray="5 4"></path>
@@ -1068,7 +1067,7 @@ def floatingdock():
         ('Control room', 13, 880, 72, 70, 40, 'The dock master controls the pumps from here, keeping the dock level while it sinks and rises.', [915, 64]),
         ('Ballast pumps', 11, 116, 262, 32, 34, 'Big pumps that fill and empty the ballast tanks. Lifting a large ship takes a few hours.', [132, 312]),
         ('Mooring chains', 10, 0, 300, 70, 34, 'Chains and anchors, or piles, that keep the dock in place in the harbour.', [30, 316]),
-        ('Shores', 10, 206, 182, 30, 58, 'Side supports that keep the ship upright on the keel blocks.', [222, 206]),
+        ('Shores', 10, 412, 180, 20, 20, 'Side supports that keep the ship upright on the keel blocks.', [422, 174]),
     ]
 
     def end(face):
@@ -1080,6 +1079,10 @@ def floatingdock():
               f'<path d="M{CX-110} 200 L{CX-110} 208 Q{CX-110} 230 {CX-82} 232 L{CX} 236 L{CX+82} 232 Q{CX+110} 230 {CX+110} 208 V200 Z" fill="#7A2E1F"></path>')
         v.add(f'<rect x="{CX-16}" y="236" width="32" height="14" fill="#4A5A66"></rect><rect x="{CX-80}" y="236" width="24" height="14" fill="#4A5A66"></rect><rect x="{CX+56}" y="236" width="24" height="14" fill="#4A5A66"></rect>'
               f'<path d="M{CX-180} 190 L{CX-110} 196 M{CX+180} 190 L{CX+110} 196" stroke="#E2B13C" stroke-width="4"></path>')
+        if fr:   # the bow: the stem, the anchors
+            v.add(f'<path d="M{CX} 100 V234" stroke="#0B2233" stroke-opacity=".6" stroke-width="2"></path><path d="M{CX-60} 160 v12 m-6 -2 q6 8 12 0 M{CX+60} 160 v12 m-6 -2 q6 8 12 0" stroke="#F3F0E8" stroke-width="2.4" fill="none"></path>')
+        else:    # the stern: propeller and rudder, clear of the water
+            v.add(ek.prop_end(CX, 214, 19) + f'<rect x="{CX-3}" y="186" width="6" height="46" rx="2" fill="#7A2E1F" {ek.S} stroke-width="1.2"></rect>')
         v.add(f'<path d="{v.hull_d}" fill="#8E9CA5" {ek.S} stroke-width="1.6"></path>'
               f'<path d="M{CX-212} 260 H{CX+212} V296 H{CX-212} Z M{CX-212} 80 H{CX-188} V256 H{CX-212} Z M{CX+188} 80 H{CX+212} V256 H{CX+188} Z" fill="#4F7A90" fill-opacity=".55" stroke="#0B2233" stroke-dasharray="5 4"></path>'
               f'<rect x="{CX-226}" y="62" width="52" height="10" fill="#4A5A66"></rect><rect x="{CX+174}" y="62" width="52" height="10" fill="#4A5A66"></rect>')
@@ -1100,15 +1103,15 @@ def floatingdock():
         v.hull(250, 810, 70, bow='ship', stern='transom', wake=False)
         v.spot(4, 250, C - 70, 560, 140, dot=[560, C])
         for x in range(320, 790, 44):
-            v.rect(x, C - 6, 22, 12, tk.GREY, None)
+            v.hidden(x, C - 6, 22, 12, None)   # under the ship
         v.spot(5, 320, C - 8, 470, 16, dot=[380, C - 24])
         for x in (120, 640):
             v.rect(x - 30, C - 136, 60, 46, tk.YELLOW, 6 if x < 300 else None, dot=[120, C - 113])
             v.rect(x - 30, C + 90, 60, 46, tk.YELLOW, None)
         v.rect(880, C + 96, 70, 34, tk.HOUSE, 7, dot=[915, C + 113])
         v.hidden(116, C + 40, 32, 34, 8, dot=[132, C + 57])
-        v.add(f'<path d="M210 {C-40} L250 {C-30} M210 {C+40} L250 {C+30}" stroke="{tk.YELLOW}" stroke-width="4"></path>')
-        v.spot(10, 206, C - 44, 44, 18, dot=[226, C - 52])
+        v.add('<path d="' + ' '.join(f'M{x} {C+s*96} V{C+s*70}' for x in (320, 422, 524, 626) for s in (-1, 1)) + f'" stroke="{tk.YELLOW}" stroke-width="5"></path>')
+        v.spot(10, 412, C + 70, 20, 26, dot=[422, C + 83])
         v.line(f'M40 {C-130} L0 {C-160} M40 {C+130} L0 {C+160} M960 {C-130} L1000 {C-160}', tk.GREY, 3, dash='6 3')
         v.spot(9, 0, C + 100, 40, 60, dot=[22, C + 120])
         return v

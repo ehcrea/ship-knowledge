@@ -61,3 +61,12 @@
   }
   const siderail = (G, F, a, b) => { for (const s of [1, -1]) G.rail(steps(a, b, Math.max(1, Math.round((b - a) / 7))).map((x) => [x, s * (F.Y(x, F.D) - 0.2), F.D]), {}, 4); };
   const aftgear = (G, F, xs) => { for (const x of xs) for (const s of [1, -1]) { G.bollard(x, s * (F.Y(x, F.D) - 0.8), F.D, {}); G.fairlead(x + 2.4, F.D, s, {}); } };
+  // A lattice tower: P(t, i) gives the corner i (0 to 3, going round) at the height t from 0 to 1; n: the number of bays.
+  function lattice(G, P, n, r, o) {
+    for (let k = 0; k < n; k++) for (let i = 0; i < 4; i++) { const a = k / n, b = (k + 1) / n, j = (i + 1) % 4; G.bar(P(a, i), P(b, i), r, o); G.bar(P(b, i), P(b, j), r * 0.55, o); G.bar(P(a, i), P(b, j), r * 0.45, o); G.bar(P(a, j), P(b, i), r * 0.45, o); }
+  }
+  // Racks with pipes along the ship, from xa to xb between the sides ya and yb: rows of pipes, lying in layers between posts.
+  function piperack(S, G, xa, xb, ya, yb, z, rows, r, n, cols) {
+    const m = Math.floor((yb - ya) / (2.15 * r)), g = { n, co: STEEL }; for (const x of steps(xa + 1, xb - 1, 4)) { G.slab([x - 0.25, ya - 0.3, z], [x + 0.25, yb + 0.3, z + 0.35], g); for (const y of [ya - 0.3, (ya + yb) / 2, yb + 0.3]) G.bar([x, y, z], [x, y, z + 0.6 + rows * 2 * r], 0.17, g); }
+    for (let k = 0; k < rows; k++) for (let i = 0; i < m; i++) { const y = ya + (yb - ya) * (i + 0.5) / m; if (Math.abs(y - (ya + yb) / 2) < r + 0.1) continue; S.rod([0, y, z + 0.4 + r + k * 2 * r], 0, xa + (i % 3) * 0.3, xb - ((i + k) % 2) * 0.4, r, { n, co: cols[(i + k) % cols.length], mt: METAL }, 6); }
+  }

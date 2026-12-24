@@ -825,14 +825,146 @@ def researchR():
     return casing(68, 84, 60, INK) + f'<path d="M430 176 V150 M570 176 V150" stroke="{STEEL}" stroke-width="6"></path>' + winch(500, 176)
 
 
-EXTRA = {'vlcc': vlcc, 'capricorn': capricorn, 'lng': lng, 'lpg': lpg, 'reefer': reefer, 'coaster': coaster, 'heavylift': heavylift, 'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso, 'ferry': ferry, 'roro': roro, 'pctc': pctc, 'cruise': cruise, 'cattle': cattle, 'ahts': ahts, 'psv': psv, 'dsv': dsv, 'errv': errv, 'seismic': seismic, 'cableship': cableship, 'research': research}
+# ---- session 6: the platforms. They have no ship's hull, so nothing is added but what is drawn here
+def racks(xs, y0, y1):
+    """The toothed racks along a leg, which the pinions climb."""
+    return '<path d="' + ' '.join(f'M{x} {y0} V{y1}' for x in xs) + f'" stroke="{GREY}" stroke-width="4.500" stroke-dasharray="2 2.500"></path>'
+
+
+def hoist(x, y0, y1, y2):
+    """The hoist in a derrick: lines from the crown, the travelling block, the drill string."""
+    return f'<path d="M{x - 4} {y0} V{y1} M{x + 4} {y0} V{y1}" stroke="{N}"></path><rect x="{x - 6}" y="{y1}" width="12" height="10" rx="2" fill="{GOLD}" stroke="{N}"></rect><path d="M{x} {y1 + 10} V{y2}" stroke="{N}" stroke-width="2.500"></path>'
+
+
+def seams(xs, y0, y1, o=.22):
+    return '<path d="' + ' '.join(f'M{x} {y0} V{y1}' for x in xs) + f'" stroke="{N}" stroke-opacity="{o}" stroke-width="1.2"></path>'
+
+
+def jib(x0, y0, x1, y1, w, n, c):
+    """A lattice jib from its foot to its tip."""
+    L = ((x1 - x0) ** 2 + (y1 - y0) ** 2) ** .5; ux, uy = (x1 - x0) / L, (y1 - y0) / L
+    p = lambda t, s: f'{F(x0 + ux * L * t - uy * w * s)} {F(y0 + uy * L * t + ux * w * s)}'
+    z = 'M' + ' L'.join(p(k / n, 1 - k % 2 * 2) for k in range(n + 1))
+    d = f'M{p(0, 1)} L{p(1, .6)} M{p(0, -1)} L{p(1, -.6)}'
+    return f'<path d="{d}" stroke="{N}" stroke-width="3.400"></path><path d="{d}" stroke="{c}" stroke-width="1.8"></path><path d="{z}" stroke="{c}" stroke-width="1.3" fill="none"></path>'
+
+
+def hook(x, y0, y1):
+    return f'<path d="M{x} {y0} V{y1}" stroke="{N}" stroke-width="1.2"></path><rect x="{x - 4}" y="{y1}" width="8" height="7" rx="1.500" fill="{GOLD}" stroke="{N}"></rect><path d="M{x} {y1 + 7} v3 q0 4 -4 3" stroke="{N}" stroke-width="1.8" fill="none"></path>'
+
+
+def jackup():
+    return dict(over=racks((303, 331, 563, 591), 42, 138) + racks((303, 331, 563, 591), 210, 316) + hoist(210, 36, 88, 136) + seams((360, 420, 480, 540, 620, 680, 730), 171, 207)
+                + floors(612, 748, (130, 146)) + door(738, 169) + raft(716, 169) + dome(632, 100, 5) + door(248, 146, 7, 10) + '<path d="M520 169 h26 M520 163 h26" stroke="#8E6F4E" stroke-width="3"></path>')
+
+
+def semisub():
+    lines = '<path d="M194 196 L120 339 M206 196 L170 339 M806 196 L880 339 M794 196 L830 339" stroke="#E8E2D4" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="6 4"></path>'
+    drums = ''.join(f'<circle cx="{x}" cy="129" r="7" fill="{GOLD}" stroke="{N}"></circle><circle cx="{x}" cy="129" r="2" fill="{N}"></circle>' for x in (191, 809))
+    return dict(over=lines + drums + hoist(500, 8, 42, 88) + seams((236, 276, 724, 764), 146, 220) + ticks(256, 176, 268, 1) + ticks(744, 176, 268, 1) + seams(range(250, 821, 80), 109, 141)
+                + seams((330, 440, 560, 670), 270, 301) + dome(596, 60, 5) + door(666, 97) + hook(150, 56, 60) + hook(860, 60, 64) + bitts(344, 98) + vent(380, 98))
+
+
+def cranevessel():
+    a2 = f'<path d="M622 94 L654 64 L682 94" fill="none" stroke="{N}" stroke-width="3.500"></path><path d="M654 64 L560 6" stroke="{N}" stroke-width="1.2"></path>'
+    cabs = ''.join(f'<rect x="{x}" y="{y}" width="12" height="10" rx="1.500" fill="{INK}" stroke="{W}" stroke-width="1"></rect>' for x, y in ((611, 98), (842, 88)))
+    pipe = f'<path d="M216 132 V338" stroke="{N}" stroke-width="5"></path><path d="M216 14 V338" stroke="{GOLD}" stroke-width="2.600"></path><path d="M206 176 h20 l-3 26 h-14 Z" fill="{GREY}" stroke="{N}"></path>'
+    base = ''.join(f'<path d="M{x} 132 h{w} l-7 -5 h-{w - 14} Z" fill="{GREY}"></path>' for x, w in ((616, 68), (766, 84)))
+    return dict(over=pipe + a2 + base + cabs + jib(648, 94, 560, 6, 5, 11, RED) + jib(812, 84, 930, 4, 6, 13, RED) + hook(560, 6, 58) + hook(930, 58, 62) + seams(range(180, 861, 85), 134, 175)
+                + seams((180, 210, 486, 514, 790, 820), 180, 268) + ticks(236, 184, 268, -1) + ticks(846, 184, 268, -1) + seams(range(230, 800, 114), 272, 303) + floors(272, 398, (106, 122)) + dome(388, 88, 5)
+                + '<path d="M424 112 v20 M490 112 v20 M556 112 v20" stroke="%s" stroke-width="3"></path>' % GREY)
+
+
+def wtiv():
+    x = lambda t: 174 + 404 * t; y = lambda t: 95 - 82.5 * t
+    lat = 'M' + ' L'.join(f'{F(x(k / 20))} {F(y(k / 20) + (3.500 if k % 2 else -3.500))}' for k in range(21))
+    return dict(over=racks((123, 153), 8, 84) + racks((823, 853), 8, 112) + f'<path d="{lat}" stroke="{N}" stroke-opacity=".6" stroke-width="1.2" fill="none"></path>' + seams((643, 675), 58, 150, .3)
+                + f'<path d="M632 82 h22 M632 108 h22 M664 82 h22 M664 108 h22" stroke="{N}" stroke-opacity=".5" stroke-width="1.4"></path>'
+                + ''.join(f'<rect x="246" y="{q}" width="10" height="9" rx="2" fill="{GREY}" stroke="{N}"></rect>' for q in (106, 122, 137)) + floors(868, 950, (98, 114, 131)) + door(944, 150) + raft(872, 150) + dome(944, 56, 4)
+                + f'<path d="M700 150 h118" stroke="{GREY}" stroke-width="3.500"></path>' + rail(190, 245, 150, 8, GREY) + bitts(222, 150) + bitts(606, 150))
+
+
+def floatingdock():
+    prop = f'<path d="M262 200 h7 v34 h-7 Z" fill="#7A2E1F" stroke="{N}" stroke-width="1.2"></path><ellipse cx="277" cy="219" rx="3.500" ry="14" fill="{GOLD}" stroke="{N}"></ellipse><path d="M277 219 h12" stroke="{N}" stroke-width="3"></path>'
+    pads = ''.join(f'<circle cx="{x}" cy="190" r="8" fill="{GOLD}" stroke="{N}" stroke-width="1.4"></circle><circle cx="{x}" cy="190" r="3" fill="{N}"></circle>' for x in (320, 422, 524, 626))
+    ship = ''.join(f'<rect x="{x}" y="144" width="74" height="6" fill="{STEEL}" stroke="{N}"></rect>' for x in (344, 432, 520, 608)) + '<path d="M252 196 H810" stroke="#E9E4D6" stroke-width="2"></path>' + ticks(796, 176, 226, -1) + '<path d="M784 150 v12 m-6 -2 q6 8 12 0" stroke="#F3F0E8" stroke-width="2" fill="none"></path>'
+    wall = ''.join(f'<circle cx="{x}" cy="146" r="4" fill="{INK}" stroke="{W}"></circle>' for x in (72, 100, 128, 156, 872, 900, 928)) + door(108, 252, 9, 17) + door(900, 252, 9, 17) + ticks(46, 160, 250, 1) + ticks(954, 160, 250, -1)
+    ladder = f'<path d="M160 122 V252 M168 122 V252" stroke="{GREY}" stroke-width="1.4"></path><path d="M164 124 V252" stroke="{GREY}" stroke-width="8" stroke-dasharray="1.2 5"></path>'
+    man = f'<g fill="{N}"><circle cx="228" cy="240" r="2"></circle><path d="M226 243 h4 v9 h-4 Z"></path></g>'
+    return dict(over=prop + ship + pads + wall + ladder + man + hook(210, 66, 74) + hook(730, 66, 74) + seams(range(120, 900, 60), 262, 298, .16) + dome(940, 72, 4))
+
+
+def topjib(x, y, a, b):
+    return jib(x, y, a, b, 6, 10, RED)
+
+
+def jackupO():
+    return racks_top((317, 95), (317, 277), (577, 186)) + f'<path d="M268 132 V240 M296 132 V240 M324 132 V240 M352 132 V240 M380 132 V240" stroke="{N}" stroke-opacity=".3"></path>' + ''.join(f'<rect x="{x}" y="{y}" width="26" height="18" rx="2" fill="{c}" stroke="{N}"></rect>' for x, y, c in ((430, 150, STEEL), (462, 150, GOLD), (430, 256, GOLD), (494, 256, STEEL))) + ''.join(f'<path d="M424 {y} H540" stroke="#8E6F4E" stroke-width="3"></path>' for y in (186, 192, 198, 204)) + rafts2((640, 690), (108, 264))
+
+
+def racks_top(*c):
+    """The pinions of the jacking gear at the corners of the legs."""
+    return ''.join(f'<circle cx="{x + a}" cy="{y + b}" r="5" fill="{GOLD}" stroke="{N}"></circle>' for x, y in c for a in (-24, 24) for b in (-24, 24))
+
+
+def semisubO():
+    return ''.join(f'<path d="M{x} 90 h30 M{x} 98 h30" stroke="#8E6F4E" stroke-width="3"></path>' for x in (330, 372, 414)) + ''.join(f'<rect x="{x}" y="{y}" width="30" height="20" rx="2" fill="{c}" stroke="{N}"></rect>' for x, y, c in ((330, 248, STEEL), (372, 248, GOLD), (414, 248, STEEL), (330, 220, GOLD))) + drum(798, 96) + drum(798, 276) + '<path d="M184 82 L150 40 M184 290 L150 332 M816 82 L850 40 M816 290 L850 332" stroke="#E8E2D4" stroke-width="2" stroke-dasharray="6 4"></path>'
+
+
+def cranevesselO():
+    return topjib(616, 116, 560, 116) + topjib(850, 256, 930, 256) + f'<rect x="566" y="300" width="80" height="32" fill="{PALE}" stroke="{N}"></rect><path d="M586 300 v32 M606 300 v32 M626 300 v32" stroke="{STEEL}"></path><rect x="664" y="300" width="68" height="32" fill="{PALE}" stroke="{N}"></rect>' + rafts2((280,), (98, 266)) + f'<circle cx="216" cy="186" r="6" fill="{GOLD}" stroke="{N}"></circle>'
+
+
+def wtivO():
+    return racks_top((138, 94), (138, 278), (838, 94), (838, 278)) + ''.join(f'<circle cx="{x}" cy="{y}" r="9" fill="none" stroke="{N}" stroke-opacity=".4"></circle>' for x in (640, 680) for y in (116, 156)) + f'<path d="M758 217 v32 M708 226 h42 M768 226 h42" stroke="{N}" stroke-opacity=".5"></path>' + f'<path d="M250 98 v66 M420 98 v66 M590 98 v66" stroke="{GREY}" stroke-width="4"></path>'
+
+
+def floatingdockO():
+    ship = ''.join(f'<rect x="{x}" y="154" width="74" height="64" rx="2" fill="#5F7F95" stroke="{N}" stroke-width="1.3"></rect><path d="M{x + 25} 154 v64 M{x + 49} 154 v64" stroke="{N}" stroke-opacity=".45"></path>' for x in (344, 432, 520, 608))
+    house = f'<rect x="268" y="138" width="60" height="96" rx="3" fill="{W}" stroke="{N}" stroke-width="1.4"></rect><rect x="284" y="176" width="20" height="20" rx="3" fill="{INK}" stroke="{N}"></rect>'
+    jibs = ''.join(f'<path d="M{x} {y} l70 {d}" stroke="{N}" stroke-width="6"></path><path d="M{x} {y} l70 {d}" stroke="{GOLD}" stroke-width="3.500"></path>' for x in (150, 670) for y, d in ((79, 34), (293, -34)))
+    return ship + house + jibs + f'<path d="M700 186 h30 M716 176 v20" stroke="{GREY}" stroke-width="4"></path><path d="M44 62 H956 M44 310 H878" stroke="{GREY}" stroke-dasharray="8 3" stroke-width="1.6"></path>'
+
+
+def jackupE(rear=False):
+    o = racks((336, 364, 636, 664), 32, 138) + racks((336, 364, 636, 664), 218, 316) + seams((420, 460, 540, 580), 171, 209)
+    return o + (hoist(500, 42, 92, 130) + bitts(386, 170) if rear else floors(402, 598, (121, 139)) + door(496, 170, 8, 14))
+
+
+def semisubE():
+    return ''.join(ticks(x, 170, 296, d) for x, d in ((370, 1), (630, -1))) + seams((400, 450, 550, 600), 116, 145) + ''.join(f'<path d="M{a} 186 L{b} 338" stroke="#E8E2D4" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="6 4"></path>' for a, b in ((325, 292), (673, 708)))
+
+
+def cranevesselE(rear=False):
+    o = ''
+    for x, d in ((380, -1), (620, 1)):
+        o += jib(x, 80, x + 60 * d, 8, 5, 9, RED) + hook(x + 60 * d, 8, 44) + f'<path d="M{x} 54 L{x + 60 * d} 8" stroke="{N}"></path><rect x="{x + 28 * d - 6}" y="88" width="12" height="10" rx="1.500" fill="{INK}" stroke="{W}"></rect>'
+    o += ''.join(ticks(x, 184, 296, d) for x, d in ((360, 1), (640, -1))) + seams((370, 435, 500, 565, 630), 134, 172)
+    return o + (f'<path d="M500 14 V338" stroke="{GOLD}" stroke-width="2.600"></path><path d="M490 174 h20 l-3 26 h-14 Z" fill="{GREY}" stroke="{N}"></path>' if rear else dome(470, 84, 5) + door(496, 130, 7, 12))
+
+
+def wtivE(rear=False):
+    o = racks((335, 365, 635, 665), 8, 114) + seams((390, 445, 555, 610), 152, 224, .16) + ticks(344, 196, 262, 1) + ticks(656, 196, 262, -1)
+    if rear:
+        lat = 'M' + ' L'.join(f'{F(390 + 216 * k / 14)} {F(82.8 - 71.500 * k / 14 + (3.500 if k % 2 else -3.500))}' for k in range(15))
+        return o + f'<path d="{lat}" stroke="{N}" stroke-opacity=".6" stroke-width="1.2" fill="none"></path>' + hook(608, 12, 84) + f'<path d="M450 86 h22 M450 116 h22" stroke="{N}" stroke-opacity=".5" stroke-width="1.4"></path>'
+    return o + floors(422, 578, (98, 116, 134)) + dome(436, 50, 4) + '<path d="M410 176 v12 m-6 -2 q6 8 12 0 M590 176 v12 m-6 -2 q6 8 12 0" stroke="#F3F0E8" stroke-width="2.4" fill="none"></path>'
+
+
+def floatingdockE():
+    return ''.join(hook(x, 28, 44) + f'<rect x="{x2}" y="22" width="20" height="13" fill="{GOLD}" stroke="{N}"></rect>' for x, x2 in ((376, 290), (624, 690))) + rail(276, 324, 62, 7, GREY) + rail(676, 724, 62, 7, GREY)
+
+
+EXTRA = {'vlcc': vlcc, 'capricorn': capricorn, 'lng': lng, 'lpg': lpg, 'reefer': reefer, 'coaster': coaster, 'heavylift': heavylift, 'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso, 'ferry': ferry, 'roro': roro, 'pctc': pctc, 'cruise': cruise, 'cattle': cattle, 'ahts': ahts, 'psv': psv, 'dsv': dsv, 'errv': errv, 'seismic': seismic, 'cableship': cableship, 'research': research, 'jackup': jackup, 'semisub': semisub, 'cranevessel': cranevessel, 'wtiv': wtiv, 'floatingdock': floatingdock}
 TOP = {'vlccT': vlccT, 'tankerT': tankerT, 'capricornT': capricornT, 'lngT': lngT, 'lpgT': lpgT, 'reeferT': reeferT, 'coasterT': coasterT, 'heavyliftT': heavyliftT, 'ferryT': ferryT, 'roroT': roroT}
-OVER = {'capricornT': capricornO, 'lngT': lngO, 'lpgT': lpgO, 'coasterT': coasterO, 'heavyliftT': heavyliftO, 'ferryT': ferryO, 'roroT': roroO, 'pctcT': pctcO, 'cruiseT': cruiseO, 'cattleT': cattleO, 'ahtsT': ahtsO, 'psvT': psvO, 'dsvT': dsvO, 'errvT': errvO, 'seismicT': seismicO, 'drillshipT': drillshipO, 'pipelayT': pipelayO, 'fpsoT': fpsoO, 'cableshipT': cableshipO, 'researchT': researchO}      # on top of what stands on deck
-ENDS = {'lngF': lngF, 'lpgF': lpgF, 'lpgR': lpgR, 'reeferF': reeferF, 'coasterF': coasterF, 'heavyliftF': heavyliftF, 'coasterR': coasterR, 'pctcF': pctcF, 'pctcR': pctcR, 'cruiseF': cruiseE, 'cruiseR': cruiseE, 'cattleF': cattleF, 'cattleR': cattleR, 'roroF': roroF, 'roroR': roroR, 'ferryF': ferryF, 'ferryR': ferryR, 'ahtsF': ahtsF, 'ahtsR': ahtsR, 'psvF': offF, 'psvR': psvR, 'dsvF': offF, 'dsvR': dsvR, 'errvF': offF, 'errvR': errvR, 'seismicF': seismicF, 'seismicR': seismicR, 'drillshipF': specF, 'pipelayF': specF, 'pipelayR': pipelayR, 'cableshipF': cableF, 'cableshipR': cableR, 'fpsoF': fpsoF, 'fpsoR': fpsoF, 'researchF': researchF, 'researchR': researchR}
+OVER = {'capricornT': capricornO, 'lngT': lngO, 'lpgT': lpgO, 'coasterT': coasterO, 'heavyliftT': heavyliftO, 'ferryT': ferryO, 'roroT': roroO, 'pctcT': pctcO, 'cruiseT': cruiseO, 'cattleT': cattleO, 'ahtsT': ahtsO, 'psvT': psvO, 'dsvT': dsvO, 'errvT': errvO, 'seismicT': seismicO, 'drillshipT': drillshipO, 'pipelayT': pipelayO, 'fpsoT': fpsoO, 'cableshipT': cableshipO, 'researchT': researchO, 'jackupT': jackupO, 'semisubT': semisubO, 'cranevesselT': cranevesselO, 'wtivT': wtivO, 'floatingdockT': floatingdockO}      # on top of what stands on deck
+ENDS = {'lngF': lngF, 'lpgF': lpgF, 'lpgR': lpgR, 'reeferF': reeferF, 'coasterF': coasterF, 'heavyliftF': heavyliftF, 'coasterR': coasterR, 'pctcF': pctcF, 'pctcR': pctcR, 'cruiseF': cruiseE, 'cruiseR': cruiseE, 'cattleF': cattleF, 'cattleR': cattleR, 'roroF': roroF, 'roroR': roroR, 'ferryF': ferryF, 'ferryR': ferryR, 'ahtsF': ahtsF, 'ahtsR': ahtsR, 'psvF': offF, 'psvR': psvR, 'dsvF': offF, 'dsvR': dsvR, 'errvF': offF, 'errvR': errvR, 'seismicF': seismicF, 'seismicR': seismicR, 'drillshipF': specF, 'pipelayF': specF, 'pipelayR': pipelayR, 'cableshipF': cableF, 'cableshipR': cableR, 'fpsoF': fpsoF, 'fpsoR': fpsoF, 'researchF': researchF, 'researchR': researchR, 'jackupF': jackupE, 'jackupR': lambda: jackupE(True), 'semisubF': semisubE, 'semisubR': semisubE, 'cranevesselF': cranevesselE, 'cranevesselR': lambda: cranevesselE(True), 'wtivF': wtivE, 'wtivR': lambda: wtivE(True), 'floatingdockF': floatingdockE, 'floatingdockR': floatingdockE}
 
 
 def fine(i, g):
     m = re.search(r'<clipPath id="hc\w*"><path d="([^"]+)"', g)
+    if i in EXTRA and not m:   # a platform: only what is drawn by hand
+        return g[:g.rindex('</svg>')] + f'<g class="fd-o">{EXTRA[i]()["over"]}</g></svg>', True
     if not m or i in SKIP:
         return g, False
     pts = outline(m.group(1)); wl = float(re.search(r'<rect x="0" y="([\d.]+)" width="1000" height="[\d.]+" fill="url\(#sea', g).group(1))
@@ -894,7 +1026,7 @@ def top(i, g):
     """The view from above: the ship and the things on deck throw a shadow, guard rails, bitts, aerials on the wheelhouse."""
     m = re.search(r'<path d="([^"]+)" fill="[^"]+" stroke="#0B2233" stroke-width="2"></path><path d="([^"]+)" fill="[^"]+"></path><path d="[^"]+" fill="url\(#pl\w+\)" opacity=".6"></path>', g)
     if not m:
-        return g, False
+        return (g[:g.rindex('</svg>')] + f'<g class="fd-o">{OVER[i]()}</g></svg>', True) if i in OVER else (g, False)
     pts = outline(m.group(2)); a, b = min(p[0] for p in pts), max(p[0] for p in pts); L = b - a; rest = g[m.end():]
     out = f'<path d="{m.group(2)}" fill="none" stroke="{W}" stroke-opacity=".75" stroke-width="1.6" stroke-dasharray="1.6 7"></path>'
     if i[:-1] not in ('submarine', 'floatingdock', 'jackup', 'semisub', 'cranevessel', 'yacht', 'tallship'):
@@ -924,7 +1056,11 @@ def top(i, g):
 
 def ends(i, g):
     """The views from ahead and from astern: only the extras made by hand."""
-    return (g[:g.rindex('</svg>')] + f'<g class="fd-o">{ENDS[i]()}</g></svg>', True) if i in ENDS else (g, None)
+    if i not in ENDS:
+        return g, None
+    k = g.find('<g pointer-events="none" transform="translate(221 1)')   # below the label with the name of the view
+    k = k if k > 0 else g.rindex('</svg>')
+    return g[:k] + f'<g class="fd-o">{ENDS[i]()}</g>' + g[k:], True
 
 
 def strip(g):

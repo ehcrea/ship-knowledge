@@ -3,7 +3,7 @@
     python3 tools/drawings/hull3d.py
 
 m3d/core.js is the viewer with the parts every model shares, and kit.js the ship builder that goes into it; each other file in m3d/ is one family of models
-(offkit.js holds what the two offshore families share). They are published as
+(offkit.js holds what the three offshore families share). They are published as
 models/<name>.js, without their comments, and fetched only when a visitor opens a model. m3d/loader.js goes between /*H3D*/ and
 /*end H3D*/ before the Component class of Main.dc.html, so running this again replaces it. Run tools/build.py afterwards.
 The page's template and render values (the Drawing / 3D model switch, the canvas, peel slider and zoom) are in Main.dc.html itself.
@@ -17,7 +17,7 @@ import subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..', '..')
 P = os.path.join(ROOT, 'design', 'project', 'Main.dc.html')
-FAMILIES = ['structure', 'ships', 'tankers', 'gas', 'cargo', 'highside', 'offshore', 'special']
+FAMILIES = ['structure', 'ships', 'tankers', 'gas', 'cargo', 'highside', 'offshore', 'special', 'platforms']
 
 os.makedirs(os.path.join(ROOT, 'models'), exist_ok=True)
 files = {}

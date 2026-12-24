@@ -235,27 +235,26 @@ def fishing(v):
 # ---------------------------------------------------------------- offshore (Chapter 1)
 @ship
 def jackup(v):
-    # triangular-ish hull with three legs, cantilever overhanging aft (left)
+    # a barge with a blunt bow: two legs aft with the cantilever between them, the third leg ahead of them on the centre line
     hb = 118
-    d = f'M330 {C-hb} H760 Q840 {C-hb} 860 {C-60} L880 {C} L860 {C+60} Q840 {C+hb} 760 {C+hb} H330 Q300 {C+hb} 300 {C+hb-30} V{C-hb+30} Q300 {C-hb} 330 {C-hb} Z'
+    d = f'M280 {C-hb} H660 Q756 {C-hb} 770 {C-64} V{C+64} Q756 {C+hb} 660 {C+hb} H280 Q250 {C+hb} 250 {C+hb-30} V{C-hb+30} Q250 {C-hb} 280 {C-hb} Z'
     v.hulls.append(d)
-    v.add(f'<path d="{d}" fill="{HULL}" stroke="{N}" stroke-width="2"></path>')
-    v.add(f'<path d="M334 {C-hb+4} H760 Q834 {C-hb+4} 854 {C-58} L873 {C} L854 {C+58} Q834 {C+hb-4} 760 {C+hb-4} H334 Q304 {C+hb-4} 304 {C+hb-30} V{C-hb+30} Q304 {C-hb+4} 334 {C-hb+4} Z" fill="{DECK}"></path>')
-    v.spot(11, 350, C - 60, 190, 120, dot=[445, C + 30])
-    v.rect(148, C - 60, 262, 120, '#C9D3DA', 12, dot=[260, C + 40])
+    v.add(f'<path d="{d}" fill="{DECK}" stroke="{HULL}" stroke-width="6"></path><path d="{d}" fill="none" stroke="{N}" stroke-width="1.5"></path>')
+    v.spot(11, 430, C + 30, 100, 80, dot=[480, C + 76])
+    v.rect(148, C - 60, 262, 120, '#E2B13C', 12, dot=[330, C + 44])
     v.rect(154, C - 57, 114, 114, LGREY, 5, dot=[190, C - 40])
     v.lattice(176, C - 34, 68, 68, 1, dot=[210, C])
     v.rect(194, C - 16, 32, 32, '#F3F0E8', 3, dot=[210, C + 28])
     v.spot(4, 180, C - 34, 62, 10, dot=[230, C - 22])
     v.spot(2, 192, C - 11, 36, 22, dot=[244, C + 48])
-    for (x, y) in [(556, C - hb + 4), (556, C + hb - 46), (816, C - 21)]:
+    for (x, y) in [(296, C - hb + 6), (296, C + hb - 48), (556, C - 21)]:
         v.lattice(x, y, 42, 42, None, fill='#C9D3DA')
         v.rect(x - 6, y - 6, 54, 54, 'none', None, sw=2)
-    v.spot(7, 556, C + hb - 46, 42, 42, dot=[577, C + hb - 25])
-    v.spot(6, 550, C - hb - 2, 54, 54, dot=[577, C - hb + 25])
-    v.crane(440, C - 80, 140, 60, 8, r=10, w=6, lattice=True)
-    v.house(608, 144, 70, 9, tiers=3, dot=[680, C])
-    v.heli(800, C + 70, 46, 10, square=False, dot=[800, C + 70])
+    v.spot(7, 296, C + hb - 48, 42, 42, dot=[317, C + hb - 27])
+    v.spot(6, 550, C - 27, 54, 54, dot=[577, C])
+    v.crane(470, C - 80, 140, 60, 8, r=10, w=6, lattice=True)
+    v.house(620, 126, 70, 9, tiers=3, dot=[660, C + 40])
+    v.heli(800, C, 46, 10, square=False, dot=[800, C + 28])
 
 
 @ship
@@ -295,13 +294,13 @@ def semisub(v):
     v.rect(784, C - 70, 28, 30, LGREY, 7, dot=[798, C - 55])
     v.boats(696, 82, 112, 9, count=2, dot=[737, C - 106])
     v.rect(636, C - 112, 40, 14, ORANGE, 10, rx=7, dot=[656, C - 105])
-    v.crane(194, C - 92, 0, 110, 11, r=12, w=7, lattice=True)
-    v.crane(194, C + 92, 0, 110, None, r=12, w=7, lattice=True)
+    v.crane(240, C - 92, 180, 90, 11, r=12, w=7, lattice=True)
+    v.crane(752, C + 62, 0, 110, None, r=12, w=7, lattice=True)
     v.hidden(310, C - 10, 160, 20, 5, dot=[390, C + 30])
     v.spot(6, 560, C - 70, 140, 30, dot=[630, C - 55])
     v.line(f'M560 {C-100} L700 {C-40}', LGREY, 6)
     v.spot(4, 206, C - 118, 100, 14, dot=[256, C - 116])
-    v.house(560, 120, 40, None, tiers=3)
+    v.house(584, 96, 56, None, tiers=3)
 
 
 @ship
@@ -313,7 +312,7 @@ def cranevessel(v):
     v.heli(350, C - 40, 40, None)
     v.rect(416, C - 70, 148, 140, '#C9D3DA', 9, dot=[490, C])
     v.add(''.join(f'<path d="M422 {y} H558" stroke="{GREY}" stroke-width="5"></path>' for y in range(C - 62, C + 66, 12)))
-    v.crane(650, C - 70, 0, 230, 2, r=34, w=18, fill='#F3F0E8', lattice=True, dot=[650, C - 70])
+    v.crane(650, C - 70, 180, 90, 2, r=34, w=18, fill='#F3F0E8', lattice=True, dot=[650, C - 70])
     v.crane(810, C + 70, 0, 120, 3, r=40, w=22, fill='#F3F0E8', lattice=True, dot=[810, C + 70])
     v.rect(780, C + 46, 60, 48, 'none', 4, sw=3, dot=[810, C + 98])
     v.spot(5, 900, C + 50, 40, 44, dot=[920, C + 60])
@@ -821,17 +820,20 @@ def wtiv(v):
     v.hull(60, 962, hb, bow='blunt', stern='square')
     legs = [(120, C - hb + 6), (120, C + hb - 42), (820, C - hb + 6), (820, C + hb - 42)]
     for i, (x, y) in enumerate(legs):
-        v.lattice(x, y, 36, 36, 1 if i == 0 else None, fill='#C9D3DA', dot=[138, C - hb + 24])
+        v.lattice(x, y, 36, 36, 1 if i == 3 else None, fill='#C9D3DA', dot=[838, C + hb - 24])
         v.rect(x - 8, y - 8, 52, 52, 'none', 3 if i == 2 else None, sw=2, dot=[838, C - hb + 24])
     v.hidden(112, C + hb - 50, 52, 52, 2, shape='ellipse', dot=[138, C + hb - 24 - 40])
-    v.circ(150, C + 4, 30, YELLOW, 4, dot=[150, C + 4])
-    v.line(f'M150 {C+4} L560 {C+20}', N, 12)
-    v.line(f'M150 {C+4} L560 {C+20}', YELLOW, 8)
     v.rect(250, C - 90, 352, 70, '#E8E2D4', 5, dot=[430, C - 55])
     v.add(''.join(f'<path d="M256 {y} L596 {y+2}" stroke="#C9D3DA" stroke-width="5" stroke-linecap="round"></path>' for y in range(C - 82, C - 26, 12)))
     for x, y in [(640, C - 70), (680, C - 70), (640, C - 30), (680, C - 30)]:
         v.circ(x, y, 16, '#E8E2D4', 6 if (x, y) == (640, C - 70) else None, dot=[660, C - 50])
     v.rect(698, C + 30, 120, 34, '#E8E2D4', 7, dot=[758, C + 47])
+    # the crane stands round the port leg aft; its boom rests forward, over the blades
+    lx, ly = 138, C - hb + 24
+    v.add(f'<circle cx="{lx}" cy="{ly}" r="33" fill="none" stroke="{N}" stroke-width="13"></circle><circle cx="{lx}" cy="{ly}" r="33" fill="none" stroke="{YELLOW}" stroke-width="10"></circle>')
+    v.line(f'M{lx+30} {ly+12} L586 {C+8}', N, 14)
+    v.line(f'M{lx+30} {ly+12} L586 {C+8}', YELLOW, 10)
+    v.spot(4, 105, ly - 33, 90, 66, dot=[180, ly + 18])
     v.house(866, 88, 70, 8, tiers=2, dot=[900, C + 30])
     v.heli(922, C - 40, 46, 9, dot=[922, C - 40])
     v.hidden(160, C - 60, 30, 30, 10, shape='ellipse', dot=[175, C - 45])
