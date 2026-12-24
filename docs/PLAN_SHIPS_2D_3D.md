@@ -1,6 +1,6 @@
 # Plan: better 2D drawings and a 3D model for every ship
 
-Written on 24 December 2026. Sessions 1 to 4 are built; the notes under the session list say what each one brought. It continues [PLAN_3D_MODELS.md](PLAN_3D_MODELS.md), whose rules still apply.
+Written on 24 December 2026. Sessions 1 to 5 are built; the notes under the session list say what each one brought. It continues [PLAN_3D_MODELS.md](PLAN_3D_MODELS.md), whose rules still apply.
 
 ## 1. What there is now
 
@@ -84,6 +84,8 @@ the plan is changed before 43 more follow.
 **Session 3 built (24 December 2026).** The five high-sided ships have a 3D model: the ferry (200 m), the ro-ro carrier (190 m), the car carrier (200 m), the cruise ship (290 m) and the cattle ship (136 m). These are typical sizes, not those of real ships. Each has 23,000 to 39,000 triangles. The new file is 11.9 kB compressed, about 2.4 kB a ship; the first page grows by about 10 kB, nearly all for the drawings. Corrected in the drawings: the car carrier's stern ramp is on the starboard side in the rear view too, the cruise ship has twelve lifeboats a side from above as in the side view, and the cattle ship's pens cover the length of the open decks.
 
 **Session 4 built (24 December 2026).** The five offshore support ships have a 3D model: the anchor handler (80 m), the platform supply vessel (82 m), the diving support vessel (120 m), the emergency response and rescue vessel (62 m) and the seismic survey ship (92 m). These are typical sizes, not those of real ships. Each has 17,000 to 28,000 triangles. The new file is 12.3 kB compressed, about 2.5 kB a ship; the first page grows by about 6 kB, nearly all for the drawings. Corrected in the drawings: the seismic ship is wider aft from above, as in her rear view, and the rescue vessel's fire monitor stands in the middle of the bow in the front view, as from above.
+
+**Session 5 built (24 December 2026).** The five special offshore ships have a 3D model: the drill ship (230 m), the pipelay vessel (200 m), the FPSO (300 m, with the front part of a shuttle tanker), the cable ship (140 m) and the research ship (90 m). The lengths are the typical ones on the site; the other sizes are typical too, not those of real ships. Each has 21,000 to 40,000 triangles. The new file is 14.3 kB compressed, about 2.9 kB a ship; the first page grows by about 7 kB, nearly all for the drawings. Corrected in the drawings: the FPSO looks to the right, like every other ship, with her turret in the bow and her flag at the stern; the pipelay vessel's reels stand upright in every view, and her crane is on the port side from above, as in the views from ahead and astern; the drill ship has an engine casing with a funnel from above and from astern. No new texts were needed.
 
 ### A session is done when
 

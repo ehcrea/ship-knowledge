@@ -4,6 +4,7 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 import sys
 sys.path.insert(0, _HERE)
 from detail import jackhouse, process_module  # noqa: E402
+from mirror import turn  # noqa: E402
 
 def frame(k, W, body, seabed=False):
     waves = ' '.join(f'Q{x+10} {W-4} {x+20} {W} T{x+40} {W}' for x in range(0, 1000, 40))
@@ -176,15 +177,16 @@ k = 'fps'
 W = 222
 fhull = 'M40 140 L700 140 L700 214 Q702 252 670 268 L110 268 Q70 266 54 232 Q40 196 40 140 Z'
 shull = 'M790 176 L990 176 L990 220 Q990 250 960 256 L820 256 Q796 252 790 230 Z'
-fpso = frame(k, W, f'''
+# drawn with the bow on the left and then turned round, so that she looks to the right like every other ship
+fpso = turn(frame(k, W, f'''
 <g stroke="#4A5A66" stroke-width="2.5" fill="none"><path d="M120 250 Q100 300 40 334"></path><path d="M124 250 Q130 300 170 334"></path><path d="M118 250 Q80 290 0 320"></path></g>
 {ship_hull(k, fhull, W)}
 {ship_hull(k + 'b', shull, W)}
 <rect x="104" y="120" width="40" height="20" fill="#4A5A66" stroke="#0B2233" stroke-width="2"></rect>
 <rect x="110" y="140" width="28" height="110" fill="#8E9CA5" opacity=".7"></rect>
 <line x1="124" y1="120" x2="124" y2="96" stroke="#0B2233" stroke-width="3"></line>
-{lattice(k, '196,140 214,140 262,24 248,20')}
-<path d="M255 20 Q246 4 258 -2 Q262 8 270 2 Q270 16 260 22 Z" fill="#E07B2A"></path>
+{lattice(k, '196,140 214,140 152,20 138,24')}
+<path d="M145 20 Q154 4 142 -2 Q138 8 130 2 Q130 16 140 22 Z" fill="#E07B2A"></path>
 {process_module(270, 104, 70, 36, 0)}{process_module(346, 92, 60, 48, 1)}{process_module(412, 106, 70, 34, 0)}{process_module(488, 96, 70, 44, 1)}
 <g stroke="#E2B13C" stroke-width="3" fill="none"><path d="M270 128 H558"></path><path d="M306 106 V92 H520 V100"></path></g>
 <rect x="580" y="72" width="100" height="68" fill="#F3F0E8" stroke="#0B2233" stroke-width="1.5"></rect>
@@ -197,7 +199,7 @@ fpso = frame(k, W, f'''
 {windows(936, 978, [140, 154])}
 <rect x="944" y="116" width="18" height="16" fill="#0B2233"></rect>
 <line x1="800" y1="170" x2="920" y2="170" stroke="#4A5A66" stroke-width="3"></line>
-''')
+'''))
 
 # ---------- Pipelay vessel (reel-lay / J-lay) ----------
 k = 'ply'
