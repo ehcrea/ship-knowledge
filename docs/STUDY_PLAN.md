@@ -88,11 +88,25 @@ Fixed after the review:
 - **Glossary:** 14 more words, with the new topics "Stability" and "Mooring and anchoring".
 - **Privacy:** the fonts come from the site itself (`fonts/`), so nothing is asked from Google.
 
-Still open, for a possible phase 3: lessons on the environment (MARPOL, emissions, new fuels), ship motions, tides and passage planning; worked examples for anchoring, turning and propulsion; squat, cavitation and fatigue.
+## Phase 3: more subjects
+
+| Step | What | State |
+|---|---|---|
+| 3.1 | Lesson "Ships and the environment": MARPOL, waste, ballast water, sulphur, new fuels, CO₂ | Built 24 December 2026 |
+| 3.2 | Worked examples for anchoring, turning and propulsion | Open |
+| 3.3 | Lesson on tides and passage planning, with squat | Open |
+| 3.4 | Lesson on how a ship moves in waves: the ideas and the simple formulas only | Open |
+| 3.5 | Cavitation and fatigue, added to the lessons on propulsion and on hogging and sagging | Open |
+
+3.1 is `tools/drawings/lesson_environment.py`, with two worked examples in `study_environment.py` (CO₂ per tonne-mile, and the tank for another fuel), three formulas, three questions and four glossary words.
+
+- **Checked online:** the sulphur limits, the ballast water date, the waste distances, the CO₂ and energy per tonne of oil, LNG and methanol, and the rating rules. The energy and density of ammonia and hydrogen, and the density of the other fuels, come from general tables.
+- **Goes out of date:** the emission control areas grow, and the world rule on a price for CO₂ (the IMO Net-Zero Framework) was not adopted by December 2026. The lesson does not mention that rule. Look at both once a year.
+- **Test:** `tools/tests/environment.test.mjs`.
 
 ## Not planned
 
-- Seakeeping and ship motions: they need more than a box model to be honest.
+- Calculating the motions of a real ship in waves: it needs more than a box model to be honest. Step 3.4 explains the ideas only.
 - Structural scantlings to class rules: the rules themselves are the source.
 
 ## Before telling students about it

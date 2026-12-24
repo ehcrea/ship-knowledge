@@ -156,7 +156,7 @@ const LESSON_TOPICS = [
   ['Handling a ship', ['mooring', 'docking', 'propulsion', 'resist', 'turning', 'anchoring', 'lights', 'locks', 'pilot']],
   ['Cargo and stability', ['cargo', 'stability', 'hydro', 'damage', 'loadline', 'stowage', 'tankcargo', 'roro']],
   ['Building and upkeep', ['shipbuild', 'hogsag', 'materials', 'corrosion']],
-  ['Work and safety at sea', ['jackup', 'anchorhandling', 'trawl', 'helideck', 'lifeboats']],
+  ['Work and safety at sea', ['jackup', 'anchorhandling', 'trawl', 'helideck', 'lifeboats', 'environment']],
   ['Sailing', ['sailing']]];
 const topicName = (n) => [t('Handling a ship'), t('Cargo and stability'), t('Building and upkeep'), t('Work and safety at sea'), t('Sailing')][n];
 const topicOf = (id) => LESSON_TOPICS.findIndex((x) => x[1].includes(id));

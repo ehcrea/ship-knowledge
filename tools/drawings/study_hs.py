@@ -6,6 +6,14 @@ page shows the options in a fixed shuffled order (see order()), so the right one
 """
 
 CHK = {
+    'environment': [
+        ('A cook wants to throw a plastic bag overboard, 100 miles from land. Is that allowed?', ['No, plastic may never go into the sea', 'Yes, beyond 12 miles', 'Yes, if it is cut small'],
+         'Plastic does not rot. It breaks into ever smaller pieces that animals eat, so no distance is far enough.'),
+        ('Why must ballast water be treated?', ['It carries living things to seas where they do not belong', 'Salt water damages the harbour', 'It is always full of oil'],
+         'Without their natural enemies, new species can spread fast and push out the local ones.'),
+        ('A ship sails 10% slower. About how much fuel does she save on the trip?', ['About 19%', 'About 10%', 'About 27%'],
+         'The power falls by about 27%, but the trip takes 11% longer. Together that leaves about 81% of the fuel.'),
+    ],
     'damage': [
         ('A hole lets the sea into one hold. Why does the ship not fill up completely?', ['Watertight bulkheads keep the water in that hold', 'The air in the ship pushes the water out', 'Steel is lighter than water'],
          'The bulkheads divide the hull into separate watertight spaces, so the others stay dry and keep her afloat.'),
@@ -228,6 +236,7 @@ CHK = {
 
 # one short box per technical lesson: the school topic behind it
 PHYS = {
+    'environment': ('Energy density', 'Fuel stores energy. How much fits in one cubic metre depends on the energy per kilogram and on the density. Hydrogen has three times the energy of oil per kilogram, but it is so light that a cubic metre of it, even as a liquid, holds less than a quarter.'),
     'damage': ('Archimedes\' principle', 'The upward push of the water equals the weight of the water pushed aside. A flooded space pushes no water aside. The ship weighs as much as before, so the rest of the hull must go deeper to push aside the same amount.'),
     'resist': ('Power', 'Power is work per second: force times distance, divided by time, which is force times speed. A cyclist feels the same. Going twice as fast takes far more than twice the effort, because the resistance grows as well.'),
     'hydro': ('Area under a curve', 'The wet area of each slice, drawn along the length of the ship, gives a curve. The area under that curve is the volume. Cutting it into strips and adding them up is integration, the way you find the distance travelled from a graph of speed against time.'),
@@ -248,6 +257,14 @@ PHYS = {
 
 # key words before each lab: (word, plain explanation)
 PREP = {
+    'environment': [
+        ('Bilge water', 'Water that collects at the bottom of the engine room, mixed with leaked oil.'),
+        ('Special area', 'A sea with stricter rules, because it is nearly closed or has a lot of traffic.'),
+        ('Sulphur oxides (SOₓ)', 'Gases from burning sulphur. They harm the lungs and make rain acid.'),
+        ('Nitrogen oxides (NOₓ)', 'Gases that form from the air itself in a hot engine. They cause smog.'),
+        ('Greenhouse gas', 'A gas that keeps heat in the atmosphere, such as CO₂ or methane, the main part of LNG.'),
+        ('Tonne-mile', 'One tonne carried over one nautical mile: a measure of transport work.'),
+    ],
     'damage': [
         ('Compartment', 'A space between two watertight bulkheads.'),
         ('Permeability (μ)', 'The part of a space that water can fill, from 0 to 1. An empty space has almost 1, a space full of stores about 0.6.'),
