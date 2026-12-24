@@ -286,7 +286,7 @@
 
   const MODELS = {}, BUILT = {};
 /*KIT*/
-  const KIT = { form, shell, bulkhead, floor, house, funnel, engine, boat, crane, moor, stern, tanks, lines, manifold, deckrail, fore, thruster, freefall, hatch, box, GLASS, HEX, INK, KEEL, MATS, MATTE, METAL, PAINT, PALE, SEABLUE, builder, clamp, cross, decking, dot, finish, gear, hex, hex0, norm, panes, plating, screw, shapes, soft, steps, sub, wing, yard };
+  const KIT = { form, shell, bulkhead, floor, house, funnel, engine, boat, crane, moor, anchors, twin, stern, tanks, lines, manifold, deckrail, fore, thruster, freefall, hatch, box, GLASS, HEX, INK, KEEL, MATS, MATTE, METAL, PAINT, PALE, SEABLUE, builder, clamp, cross, decking, dot, finish, gear, hex, hex0, norm, panes, plating, screw, shapes, soft, steps, sub, wing, yard };
   const model = (id) => BUILT[id] || (BUILT[id] = finish(MODELS[id]()));
   const V = { yaw: -0.72, pitch: 0.4, zoom: 1, part: 0, hover: 0, numbers: true, peel: 0, spread: 0, spreadTo: 0, cv: null, ui: null, gl: null, M: null, dirty: false, dots: [], cw: 1000, ch: 560, name: String, pick: () => {} };
   const hidden = (n) => V.M.tag[n] && V.M.tag[n] <= V.peel;

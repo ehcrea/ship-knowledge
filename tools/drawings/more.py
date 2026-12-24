@@ -87,7 +87,7 @@ def ship(sid, group, label, title, kicker, intro, facts, parts, svg):
 k, W = 'pct', 244
 d = 'M44 60 L900 60 Q936 60 950 92 L962 200 Q968 232 956 252 Q986 262 964 284 Q928 296 868 294 L156 294 Q112 292 98 268 L54 244 Q40 220 44 60 Z'
 cols = ['#B8441A', '#2F5468', '#E2B13C', '#F3F0E8', '#7FA65A', '#8E9CA5', '#C55A2A']
-cars = ''.join(car(x, y - 13, cols[(x // 30 + y // 25) % 7]) for y in (115, 140, 165, 190, 215, 240) for x in range(196, 740, 30)
+cars = ''.join(car(x, y - 13, cols[(x // 30 + y // 25) % 7]) for y in (115, 140, 165, 190, 215, 240) for x in range(196, 730, 30)
                if not (y == 215 and 596 <= x <= 690) and not (y == 190 and 620 <= x <= 690))
 pct = masked(k, W, d, f'''
 {hull(k, d, W, top='#F3F0E8', bottom='#7A2E1F', boot='#1C3A4F')}

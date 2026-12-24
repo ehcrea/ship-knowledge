@@ -316,9 +316,9 @@
     for (let i = 0; i < k; i++) S.rod([x0 + d * (i + 0.5), 0, 0], 2, z + h * 0.8, z + h, Math.min(d * 0.36, w * 0.6), c('#A9B4BA', METAL), 16);
     S.rod([0, w * 1.35, z + h * 0.86], 0, x0 + 0.4, x1 - 0.2, h * 0.075, c('#B4C8D3', METAL), 16); S.rod([0, 0, zs], 0, xs, x0 + 0.2, h * 0.045, c('#8C979D', METAL), 14);
   }
-  function boat(S, c, len, th, o) {
+  function boat(S, c, len, th, o, nu, nv) { // nu, nv: how many plates along and round it
     const q = len / 7.4, G = (p) => [c[0] + p[0] * Math.cos(th) - p[2] * Math.sin(th), c[1] + p[1], c[2] + p[0] * Math.sin(th) + p[2] * Math.cos(th)], g = Object.assign({ co: '#E8762B' }, o);
-    const rows = steps(0, 1, 12).map((u) => { const k = Math.pow(Math.max(0, 1 - Math.pow(Math.abs(2 * u - 1), 3.2)), 0.55); return steps(0, 18, 18).map((i) => { const a = i / 9 * Math.PI; return G([q * (3.7 - 7.4 * u), 1.4 * q * k * Math.cos(a), q * (Math.sin(a) > 0 ? 1.25 : 1.1) * k * Math.sin(a)]); }); });
+    const rows = steps(0, 1, nu || 12).map((u) => { const k = Math.pow(Math.max(0, 1 - Math.pow(Math.abs(2 * u - 1), 3.2)), 0.55); return steps(0, 1, nv || 18).map((i) => { const a = i * 2 * Math.PI; return G([q * (3.7 - 7.4 * u), 1.4 * q * k * Math.cos(a), q * (Math.sin(a) > 0 ? 1.25 : 1.1) * k * Math.sin(a)]); }); });
     S.loft(rows, g); for (const s of [1, -1]) for (let i = 0; i < 4; i++) { const x = q * (1.9 - i * 1.1), y = s * 1.27 * q, z = 0.45 * q; S.A([[x, y, z], [x - 0.6 * q, y, z], [x - 0.6 * q, y, z + 0.28 * q], [x, y, z + 0.28 * q]].map(G), Object.assign({}, o, { co: INK, nl: true, ref: G([x, 0, z]) })); }
     return G;
   }
@@ -329,13 +329,25 @@
     G.bar(t, [t[0], t[1], t[2] - len * 0.35], 0.05, Object.assign({}, o, { co: '#3A4650' })); S.rbox([t[0] - r * 0.6, t[1] - r * 0.6, t[2] - len * 0.35 - r * 1.4], [t[0] + r * 0.6, t[1] + r * 0.6, t[2] - len * 0.35], r * 0.2, Object.assign({}, o, { co: '#3A4650' }));
     return t;
   }
+  function anchors(S, F, m, o) {
+    const { Y, e } = F, k = (p) => S.tube(p, 0.2 * Math.sqrt(e), Object.assign({ co: INK }, o), 8, 3), u = 1.7 * Math.sqrt(e), xa = F.xf + 0.5 * e;
+    for (const s of [1, -1]) { const q = (dx, z, d) => [xa + dx * u, s * (Y(xa + dx * u, z) + d), z]; k([q(0, m + u, 0.12), q(0, m - u * 0.4, 0.22)]); k([q(-0.75, m + u * 0.1, 0.25), q(-0.45, m - u * 0.45, 0.3), q(0, m - u * 0.62, 0.3), q(0.45, m - u * 0.45, 0.3), q(0.75, m + u * 0.1, 0.25)]); }
+  }
+  function twin(S, F, x, y0, R, len, np, nr, blades) {
+    const { v } = F, z = R + 0.5, e = R / 2.7;
+    for (const s of [1, -1]) {
+      const y = s * y0; S.rod([0, y, z], 0, x + 0.2 * R, x + len, R * 0.15, { n: np, co: '#8C979D', mt: METAL }, 12); screw(S, [x, y, z], R, np, blades || 4);
+      for (const s2 of [0.6, -0.6]) S.loft([0, 1].map((t) => [[x + 1.4 * e, y + s2 * t * 2 * e, z + t * (13.4 * v - z)], [x + 2.8 * e, y + s2 * t * 2 * e + 0.12, z + t * (13.4 * v - z)], [x + 2.8 * e, y + s2 * t * 2 * e - 0.12, z + t * (13.4 * v - z)], [x + 1.4 * e, y + s2 * t * 2 * e, z + t * (13.4 * v - z)]]), { n: np, co: KEEL });
+      wing(S, S.A, [[x - 1.3 * R, 1.6 * R, 0.3 * R, 0.6], [x - 1.2 * R, 1.8 * R, 0.36 * R, 12 * v]], { n: nr, co: KEEL }, y); S.rod([x - 1.8 * R, y, 0], 2, 11.8 * v, 14.4 * v, 0.16 * R, { n: nr, co: '#5C6B75' }, 12);
+    }
+  }
   function moor(S, G, F, fc, o) {
-    const { Y, D, L, e } = F, [fx, fz, nm] = fc, small = e < 0.75, g = Object.assign({}, o), x = (t) => fx + (F.xf - fx) * t, k = (p) => S.tube(p, 0.2 * Math.sqrt(e), Object.assign({ co: INK }, g), 8, 3);
-    if (small) { G.winch(x(0.5), -2.5, fz, 1, g, true); G.winch(5.5 * e + 1.4, -2.5 - (o.aft || 0), D, 1, {}); }
+    const { Y, D, L, e } = F, [fx, fz, nm] = fc, small = e < 0.75, g = Object.assign({}, o), x = (t) => fx + (F.xf - fx) * t;
+    anchors(S, F, o && o.m || (D + F.T) / 2 + (D - F.T) * 0.16, { n: o && o.an || g.n || 0 }); const aft = !(o && o.bare); // bare: no gear on the deck aft
+    if (small) { G.winch(x(0.5), -2.5, fz, 1, g, true); if (aft) G.winch(5.5 * e + 1.4, -2.5 - (o.aft || 0), D, 1, {}); }
     for (const s of [1, -1]) {
       if (!small) G.winch(x(0.78), s * 1.4, fz, s, g, true); if (e > 0.9) G.winch(x(0.3), s * 1.8, fz, s, g); G.bollard(x(0.5), s * Y(x(0.5), fz) * 0.72, fz, g); G.fairlead(x(0.62), fz, s, g); G.fairlead(x(0.2), fz, s, g);
-      G.rail(steps(0.05, 0.85, 5).map((t) => [x(t), s * (Y(x(t), fz + 1) - 0.12), fz]), g, 3); if (!small) G.winch(7 * e, s * 4.6 * e, D, s, {}); G.bollard(3.4 * e, s * Y(3.4 * e, D) * 0.68, D, {}); G.bollard(14 * e, s * (Y(14 * e, D) - 2.4), D, {}); G.fairlead(1.8 * e, D, s, {}); G.fairlead(9 * e, D, s, {});
-      const m = (D + F.T) / 2 + (D - F.T) * 0.16, u = 1.7 * Math.sqrt(e), xa = F.xf + 0.5 * e, q = (dx, z, d) => [xa + dx * u, s * (Y(xa + dx * u, z) + d), z]; k([q(0, m + u, 0.12), q(0, m - u * 0.4, 0.22)]); k([q(-0.75, m + u * 0.1, 0.25), q(-0.45, m - u * 0.45, 0.3), q(0, m - u * 0.62, 0.3), q(0.45, m - u * 0.45, 0.3), q(0.75, m + u * 0.1, 0.25)]);
+      G.rail(steps(0.05, 0.85, 5).map((t) => [x(t), s * (Y(x(t), fz + 1) - 0.12), fz]), g, 3); if (!aft) continue; if (!small) G.winch(7 * e, s * 4.6 * e, D, s, {}); G.bollard(3.4 * e, s * Y(3.4 * e, D) * 0.68, D, {}); G.bollard(14 * e, s * (Y(14 * e, D) - 2.4), D, {}); G.fairlead(1.8 * e, D, s, {}); G.fairlead(9 * e, D, s, {});
     }
     G.rail([[0.3, -(Y(0.4, D) - 0.3), D], [0.3, Y(0.4, D) - 0.3, D]], {}, 3); const xm = x(small ? 0.12 : 0.45), M = nm ? { n: nm } : g; S.turned([xm, 0, 0], 2, [[fz, 0.42], [fz + 7, 0.28], [fz + 10.5, 0.14]], Object.assign({}, M, { co: '#E0A13A' }), 12); G.slab([xm - 0.6, -0.7, fz + 6.6], [xm + 0.8, 0.7, fz + 6.72], Object.assign({}, M, { co: '#5C6B75' }));
   }
@@ -395,7 +407,7 @@
     for (const [k, q] of [['-', y - 0.02], ['+', y + 2.42]]) if (out.includes(k)) for (let i = 1; i < 6; i++) { const a = x + len * i / 6; G.slab([a - 0.1, q - 0.02, z + 0.25], [a + 0.1, q + 0.02, z + 2.3], Object.assign({}, o, { co: '#5C6B75' })); }
     if (cool) { G.slab([x - 0.05, y + 0.25, z + 0.3], [x, y + 2.15, z + 2.3], Object.assign({}, o, { co: '#8C979D' })); G.slab([x - 0.1, y + 0.6, z + 1.3], [x - 0.05, y + 1.8, z + 2.1], Object.assign({}, o, { co: INK })); }
   }
-  const KIT = { form, shell, bulkhead, floor, house, funnel, engine, boat, crane, moor, stern, tanks, lines, manifold, deckrail, fore, thruster, freefall, hatch, box, GLASS, HEX, INK, KEEL, MATS, MATTE, METAL, PAINT, PALE, SEABLUE, builder, clamp, cross, decking, dot, finish, gear, hex, hex0, norm, panes, plating, screw, shapes, soft, steps, sub, wing, yard };
+  const KIT = { form, shell, bulkhead, floor, house, funnel, engine, boat, crane, moor, anchors, twin, stern, tanks, lines, manifold, deckrail, fore, thruster, freefall, hatch, box, GLASS, HEX, INK, KEEL, MATS, MATTE, METAL, PAINT, PALE, SEABLUE, builder, clamp, cross, decking, dot, finish, gear, hex, hex0, norm, panes, plating, screw, shapes, soft, steps, sub, wing, yard };
   const model = (id) => BUILT[id] || (BUILT[id] = finish(MODELS[id]()));
   const V = { yaw: -0.72, pitch: 0.4, zoom: 1, part: 0, hover: 0, numbers: true, peel: 0, spread: 0, spreadTo: 0, cv: null, ui: null, gl: null, M: null, dirty: false, dots: [], cw: 1000, ch: 560, name: String, pick: () => {} };
   const hidden = (n) => V.M.tag[n] && V.M.tag[n] <= V.peel;
