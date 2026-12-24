@@ -4315,3 +4315,110 @@ b4dsil	Das CO₂, das ein Schiff für seine Arbeit ausstößt: Gramm pro Tonne u
 1k9mq4r	90 %
 cp6r7y	73 %
 cdmied	81 %
+l3qqzu	Ein Schiff ankert auf {D} m Wassertiefe. Seine Klüse liegt {a} m über dem Wasser. Der Kapitän will Kette vom {k}-Fachen der Höhe vom Meeresboden bis zur Klüse. Eine Kettenlänge misst {s} m. Wie viele ganze Kettenlängen müssen gesteckt werden?
+1fbctec	Höhe vom Meeresboden bis zur Klüse = {D} + {a} = {h} m.
+ef80eg	Kette = {k} × {h} = {c} m.
+ni9hw6	{c} ÷ {s} = {q}, also {n} Kettenlängen: immer aufrunden.
+1p2y9j6	Bei starkem Wind, starker Strömung oder schlechtem Grund wird mehr gesteckt.
+1330zf5	Kettenlängen
+1epofez	Wind und Strömung ziehen ein Schiff vor Anker mit {F} kN nach hinten. Seine Klüse liegt {h} m über dem Meeresboden, und die Kette wiegt im Wasser {g} kN pro Meter. Wie viel Kette hängt frei über dem Boden?
+14fvnef	Eine hängende Kette folgt einer Kurve, der Kettenlinie. Für sie gilt: s² = h² + 2 · h · F ÷ w.
+1i7unr	h² = {h}² = {a} m².
+1ubj5nn	2 × {h} × {F} ÷ {g} = {b} m².
+cupz79	s = √({a} + {b}) = {s} m.
+1lvc9uo	Alle Kette über diese Länge hinaus liegt auf dem Meeresboden und hält den Zug am Anker flach. Wird weniger gesteckt, zieht die Kette den Anker nach oben, und er kann schlieren.
+f2pvwy	Ein {L} m langes Schiff liegt mit {n} Kettenlängen von je {s} m vor Anker. Seine Klüse liegt {h} m über dem Meeresboden. Dreht der Wind, schwojt es um seinen Anker. Berechne den größten Radius, den das Heck erreichen kann, wenn die Kette straff gezogen ist.
+16cvhk2	Kette = {n} × {s} = {c} m.
+1jbhbrt	Von oben gesehen reicht eine straffe Kette √({c}² − {h}²) = {x} m weit.
+4eajn7	Das Schiff selbst kommt noch dazu: {x} + {L} = {r} m.
+17r9ea0	Offiziere rechnen einen Sicherheitszuschlag dazu und prüfen, dass kein anderes Schiff, keine Untiefe und kein Kabel im Kreis liegt.
+1jfj48x	Ein {L} m langes Schiff muss um 90° in eine Fahrrinne drehen. Bei der Probefahrt betrug der Vorausweg {k} Schiffslängen. Wie viele Seemeilen vor der Mittellinie der Rinne muss das Ruder gelegt werden? Eine Seemeile sind {n} m.
+1790pxz	Vorausweg = {k} × {L} = {a} m.
+cl8b3r	{a} ÷ {n} = {d} Seemeilen.
+1lka7wk	Dieser Punkt heißt Ruderlegepunkt. Der IMO-Standard erlaubt bei Hartruder einen Vorausweg von höchstens {i} Schiffslängen.
+1qdb7ym	Seemeilen
+zjcvik	Ein Schiff fährt {V} Knoten und muss einer Biegung mit einem Radius von {r} Seemeilen folgen. Welche Drehgeschwindigkeit muss es halten, in Grad pro Minute?
+1jt1xn4	Winkel pro Stunde = Geschwindigkeit ÷ Radius = {V} ÷ {r} = {o} Radiant.
+xico7t	Pro Minute, in Grad: {o} ÷ 60 × 180 ÷ π = {p}° pro Minute.
+trpbko	Der Offizier liest das am Wendeanzeiger ab. Wird das Schiff in der Biegung langsamer, muss die Drehgeschwindigkeit mit sinken, sonst dreht es zu eng.
+1s2nbpw	° pro Minute
+1a1fqk1	In einer Kurve rutscht ein Schiff etwas seitwärts: Es zeigt {b}° weiter in die Kurve, als es sich bewegt. Das ist der Driftwinkel. Das Schiff ist {L} m lang und {B} m breit. Wie breit ist der Wasserstreifen, den es braucht? Nimm es als Rechteck an.
+c8z4t9	Die Länge bringt {L} × sin {b}° = {x} m.
+1gvr1dx	Die Breite bringt {B} × cos {b}° = {y} m.
+fwbwfk	Zusammen {x} + {y} = {W} m.
+1nxyt76	Das ist viel mehr als die eigene Breite, deshalb werden Fahrrinnen in den Kurven breiter gebaggert.
+f04ivf	Ein Propeller hat eine Steigung von {P} m: In etwas Festem käme er pro Umdrehung so weit voran. Er macht {n} Umdrehungen pro Minute, und das Schiff fährt {V} Knoten. Berechne den scheinbaren Slip in Prozent. Ein Knoten sind {c} m/s.
+cumrmb	Ohne Slip: {P} × {n} ÷ 60 = {v} m/s.
+1rzua0l	Slip = (1 − {V} ÷ {k}) × 100 = {a} %.
+1qqnwh1	Wasser gibt nach, deshalb ist etwas Slip normal: Ohne ihn gäbe es keinen Schub. Wird der Slip auf derselben Strecke größer, ist vielleicht der Rumpf bewachsen, oder Wind und Strömung stehen dagegen.
+1nhbh84	Eine Maschine gibt bei {n} Umdrehungen pro Minute {P} kW an die Welle ab. Berechne das Drehmoment in der Welle in kN·m.
+ysxpbk	Drehgeschwindigkeit: ω = 2π × {n} ÷ 60 = {o} Radiant pro Sekunde.
+6ln81h	Leistung ist Drehmoment mal Drehgeschwindigkeit, also Q = {P} ÷ {o} = {q} kN·m.
+1s6asud	Je langsamer sich die Welle dreht, desto größer ist das Drehmoment bei gleicher Leistung. Deshalb sind die Wellen großer Schiffe so dick.
+1ojoubs	Ein Schiff fährt {v} m/s mit einem Widerstand von {r} kN. Sein Propeller hat {D} m Durchmesser, die Sogziffer t ist {u} und die Nachstromziffer w ist {q}. Berechne den idealen Wirkungsgrad des Propellers (ρ = {d} t/m³).
+1x29cjc	Der Propeller saugt Wasser vom Heck weg und muss deshalb stärker schieben als der Widerstand: T = {r} ÷ (1 − {u}) = {T} kN.
+1hnbd5a	Der Rumpf zieht Wasser mit, deshalb strömt es dem Propeller langsamer zu: {v} × (1 − {q}) = {V} m/s.
+1no7psx	Fläche des Kreises: π × {D}² ÷ 4 = {A} m².
+qmxqss	Schubbelastung: C = {T} ÷ (½ × {d} × {V}² × {A}) = {C}.
+sz5nvy	Idealer Wirkungsgrad = 2 ÷ (1 + √(1 + {C})) = {e}.
+1r32tf0	Besser kann kein Propeller sein. Ein echter verliert mehr, durch Reibung und durch das Drehen des Wassers. Ein größerer Propeller ist geringer belastet und hat deshalb eine höhere Grenze.
+xe6ekx	Steigung
+y46q13	Wie weit ein Propeller pro Umdrehung käme, wenn das Wasser fest wäre, wie eine Schraube in Holz.
+1skrc23	Slip
+jvf5mb	Der Unterschied zwischen dieser Strecke und dem Weg, den das Schiff wirklich zurücklegt, in Prozent.
+wvoosj	Drehmoment
+j39o6c	Eine drehende Kraft: Kraft mal Länge des Arms, an dem sie wirkt.
+djyc6l	Nachstrom
+1pcvq71	Das Wasser, das der Rumpf mitzieht. Der Propeller arbeitet darin.
+48ep2w	Wirkungsgrad
+1kd52o2	Der nützliche Teil der Leistung, von 0 bis 1.
+j3eoo	Kettenlänge
+17ashxh	Ein Stück Ankerkette von 27,5 m. Die Verbindungsglieder sind bemalt, damit die Besatzung sie beim Auslaufen zählen kann.
+rpvfkb	Kettenverhältnis
+5bist7	Die Länge der gesteckten Kette, geteilt durch die Höhe vom Meeresboden bis zur Klüse.
+q76x7a	Kettenlinie
+14p5ae0	Die Kurve einer Kette oder eines Seils, das unter dem eigenen Gewicht hängt.
+9up4vg	Schlieren
+1kdd1o2	Der Anker rutscht über den Meeresboden, statt zu halten.
+s534ut	Wie weit das Schiff vorausfährt, vom Ruderlegen, bis sich sein Kurs um 90° geändert hat.
+1y0ewmz	Ruderlegepunkt
+sxdmt2	Die Stelle, an der das Ruder gelegt werden muss, um auf dem neuen Kurs herauszukommen.
+hqrq5z	Drehgeschwindigkeit
+pineil	Um wie viel Grad sich der Kurs in einer Minute ändert.
+se65av	Driftwinkel
+1mw9sca	Der Winkel zwischen der Richtung, in die das Schiff zeigt, und der, in die es sich bewegt.
+1nb9uk9	P, n_s
+1lk6yts	Steigung des Propellers (m) und Umdrehungen pro Sekunde
+1vnrtam	Q_p, T_p
+108owrf	Drehmoment in der Welle (kN·m) und Schub des Propellers (kN)
+1l7rgz8	t, w_a
+23xpj5	Sogziffer und Nachstromziffer (ohne Einheit)
+1b461ci	s, h_a
+epa21g	frei hängende Kette und Höhe der Klüse über dem Meeresboden (m)
+1iej27t	F_h, w_c
+bq8poa	waagerechter Zug an der Kette (kN) und ihr Gewicht im Wasser (kN/m)
+emdbvt	R, β
+1xs69w1	Radius einer Kurve (Seemeilen) und Driftwinkel
+1vpku4i	Scheinbarer Slip
+5iohby	Slip = 1 − v / (P · n_s)
+192bceo	In etwas Festem käme der Propeller pro Umdrehung eine Steigung P voran, also ist P·n_s die Geschwindigkeit ohne Slip. Das Schiff fährt langsamer, weil das Wasser nachgibt. Der fehlende Teil ist der Slip.
+1gnmxbm	Q_p = Leistung / (2π · n_s)
+x1jqv0	Arbeit ist Kraft mal Weg. In einer Umdrehung legt eine Kraft am Arm r den Weg 2π·r zurück, die Arbeit ist also 2π·Q_p, und die Leistung ist das mal die Umdrehungen pro Sekunde. Mit der Leistung in kW ergibt sich kN·m.
+1wtrsyg	Schub und idealer Wirkungsgrad
+27woef	T_p = R_T / (1 − t)
+1ga9eaq	v_a = v · (1 − w_a)
+320uo8	C = T_p / (½ · ρ · v_a² · A)
+ghla9r	η = 2 / (1 + √(1 + C))
+1imhhck	Der Propeller wird als dünne Scheibe der Fläche A gesehen, die das durchströmende Wasser beschleunigt. Die Hälfte der zusätzlichen Geschwindigkeit entsteht vor der Scheibe, die andere dahinter. Die Energie, die im schnelleren Wasser bleibt, ist verloren, und das setzt die Grenze η. Eine große, gering belastete Scheibe verliert am wenigsten.
+1txgnlg	Ankern und Drehen
+k2g74k	Frei hängende Kette
+1y9ha6f	s² = h_a² + 2 · h_a · F_h / w_c
+1acvxl7	Jedes Stück einer hängenden Kette ist im Gleichgewicht: Der waagerechte Zug bleibt F_h, und der Zug nach oben wächst pro Meter um w_c. Das ergibt die Kettenlinie. Sie berührt den Meeresboden flach, und dies ist ihre Länge bis zur Klüse. Der Druck des Wassers auf die Kette selbst ist weggelassen.
+1mhfno9	Schwojkreis
+11seu5	Radius = √(Kette² − h_a²) + L
+948tjk	Bei straff gezogener Kette bilden Kette, Höhe und Abstand am Boden ein rechtwinkliges Dreieck. Die ganze Länge des Schiffes kommt dazu. Die Kette ist nie ganz straff, deshalb liegt man damit auf der sicheren Seite.
+ro2awx	Drehgeschwindigkeit (° pro Minute) = (v / R) · 180 / (60 · π)
+1iwfrox	Auf einem Kreis ist der Winkel in Radiant der Weg geteilt durch den Radius. Mit v in Knoten und R in Seemeilen ist v / R der Winkel in Radiant pro Stunde. Teile durch 60 für Minuten und multipliziere mit 180 / π für Grad.
+kttfh4	Breite in einer Kurve
+1n7w9f2	Breite = L · sin β + B · cos β
+chbyau	Von oben gesehen ist das Schiff ein Rechteck, um den Driftwinkel β gegen die Bewegungsrichtung gedreht. Beide Seiten werden quer zur Bahn projiziert.

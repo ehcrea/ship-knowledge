@@ -1250,6 +1250,53 @@ v3evyj	Energy = {m} × {h} = {E} GJ.
 16saj6g	Mass of the new fuel = {E} ÷ {h2} = {m2} t.
 nctw75	Volume = {m2} ÷ {r2} = {V2} m³, about {x} times as much.
 1pta1a1	In practice the tanks take even more room: insulation, empty spaces around the tank for safety, and a tank is never filled to the top. Many ships accept a shorter range instead.
+l3qqzu	A ship anchors in {D} m of water. Her hawse pipe is {a} m above the water. The master wants chain of {k} times the height from the seabed to the hawse pipe. One shackle of chain is {s} m. How many whole shackles must be paid out?
+1fbctec	Height from the seabed to the hawse pipe = {D} + {a} = {h} m.
+ef80eg	Chain = {k} × {h} = {c} m.
+ni9hw6	{c} ÷ {s} = {q}, so {n} shackles: always round up.
+1p2y9j6	With strong wind, a strong current or a poor seabed, more is paid out.
+1330zf5	shackles
+1epofez	Wind and current pull a ship at anchor back with {F} kN. Her hawse pipe is {h} m above the seabed, and her chain weighs {g} kN per metre in water. What length of chain hangs free of the seabed?
+14fvnef	A hanging chain follows a curve called a catenary. For it: s² = h² + 2 · h · F ÷ w.
+1i7unr	h² = {h}² = {a} m².
+1ubj5nn	2 × {h} × {F} ÷ {g} = {b} m².
+cupz79	s = √({a} + {b}) = {s} m.
+1lvc9uo	All chain beyond this length lies on the seabed and keeps the pull on the anchor flat. If less is paid out, the chain pulls the anchor upward and it may drag.
+f2pvwy	A ship {L} m long lies at anchor with {n} shackles out, each {s} m. Her hawse pipe is {h} m above the seabed. When the wind turns, she swings around her anchor. Find the largest radius her stern can reach, with the chain pulled straight.
+16cvhk2	Chain = {n} × {s} = {c} m.
+1jbhbrt	Seen from above, a straight chain covers √({c}² − {h}²) = {x} m.
+4eajn7	The ship herself comes on top: {x} + {L} = {r} m.
+17r9ea0	Officers add a margin for safety, and check that no other ship, shallow or cable lies inside the circle.
+1jfj48x	A ship {L} m long must turn 90° into a channel. Her trials show an advance of {k} ship lengths. How many nautical miles before the middle line of the channel must the rudder go over? One nautical mile is {n} m.
+1790pxz	Advance = {k} × {L} = {a} m.
+cl8b3r	{a} ÷ {n} = {d} nautical miles.
+1lka7wk	This point is called the wheel-over point. The IMO standard allows an advance of at most {i} ship lengths with the rudder hard over.
+1qdb7ym	nautical miles
+zjcvik	A ship sails at {V} knots and must follow a bend with a radius of {r} nautical miles. What rate of turn must she keep, in degrees per minute?
+1jt1xn4	Angle per hour = speed ÷ radius = {V} ÷ {r} = {o} radians.
+xico7t	Per minute, in degrees: {o} ÷ 60 × 180 ÷ π = {p}° per minute.
+trpbko	The officer reads this on the rate of turn indicator. If the ship slows down in the bend, the rate must fall with her speed, or she turns too sharply.
+1s2nbpw	° per minute
+1a1fqk1	In a bend a ship slides a little sideways: she points {b}° further into the turn than she moves. This is the drift angle. The ship is {L} m long and {B} m wide. How wide is the strip of water she needs? Take her as a rectangle.
+c8z4t9	Her length adds {L} × sin {b}° = {x} m.
+1gvr1dx	Her width adds {B} × cos {b}° = {y} m.
+fwbwfk	Together {x} + {y} = {W} m.
+1nxyt76	That is much more than her own width, so channels are dredged wider in the bends.
+f04ivf	A propeller has a pitch of {P} m: in something solid it would move that far in one turn. It makes {n} turns a minute, and the ship sails at {V} knots. Find the apparent slip in percent. One knot is {c} m/s.
+cumrmb	Without slip: {P} × {n} ÷ 60 = {v} m/s.
+1rzua0l	Slip = (1 − {V} ÷ {k}) × 100 = {a}%.
+1qqnwh1	Water gives way, so some slip is normal: without it there would be no thrust. If the slip grows on the same route, the hull may be fouled, or wind and current are against her.
+1nhbh84	An engine gives {P} kW to the shaft at {n} turns a minute. Find the torque in the shaft in kN·m.
+ysxpbk	Turning speed: ω = 2π × {n} ÷ 60 = {o} radians per second.
+6ln81h	Power is torque times turning speed, so Q = {P} ÷ {o} = {q} kN·m.
+1s6asud	The slower the shaft turns, the larger the torque for the same power. That is why the shafts of big ships are so thick.
+1ojoubs	A ship moves at {v} m/s with a resistance of {r} kN. Her propeller is {D} m wide, the thrust deduction t is {u} and the wake fraction w is {q}. Find the ideal efficiency of the propeller (ρ = {d} t/m³).
+1x29cjc	The propeller sucks water away from the stern, so it must push harder than the resistance: T = {r} ÷ (1 − {u}) = {T} kN.
+1hnbd5a	The hull drags water along, so the propeller meets it more slowly: {v} × (1 − {q}) = {V} m/s.
+1no7psx	Area of the circle: π × {D}² ÷ 4 = {A} m².
+qmxqss	Thrust loading: C = {T} ÷ (½ × {d} × {V}² × {A}) = {C}.
+sz5nvy	Ideal efficiency = 2 ÷ (1 + √(1 + {C})) = {e}.
+1r32tf0	No propeller can do better than this. A real one loses more, to friction and to the turning of the water. A larger propeller has a lower loading, and so a higher limit.
 r3s109	A cook wants to throw a plastic bag overboard, 100 miles from land. Is that allowed?
 13tegcc	Yes, beyond 12 miles
 o1rv8j	Yes, if it is cut small
@@ -1701,6 +1748,31 @@ n3u72p	Friction and the direction of a force
 g9puu2	Strength, density, stiffness and resistance to corrosion decide which material suits which job. A light, strong material suits a fast boat, a cheap, easy-to-weld one a big cargo ship.
 1pq9a3h	Splitting a force into parts
 1rp8qzo	One slanting force can be split into two at right angles. The pull of the sail has a large sideways part and a small forward part. The keel balances the first, so only the second is left to move the yacht.
+xe6ekx	Pitch
+y46q13	How far a propeller would move in one turn if the water were solid, like a screw in wood.
+1skrc23	Slip
+jvf5mb	The difference between that distance and how far the ship really moves, in percent.
+wvoosj	Torque
+j39o6c	A turning force: force times the length of the arm it works on.
+djyc6l	Wake
+1pcvq71	The water that the hull drags along with her. The propeller works in it.
+48ep2w	Efficiency
+1kd52o2	The useful part of the power, from 0 to 1.
+j3eoo	Shackle
+17ashxh	A length of anchor chain: 27.5 m. Joining shackles are painted, so the crew can count them as they run out.
+rpvfkb	Scope
+5bist7	The length of chain out, divided by the height from the seabed to the hawse pipe.
+q76x7a	Catenary
+14p5ae0	The curve of a chain or rope that hangs by its own weight.
+9up4vg	Dragging
+1kdd1o2	The anchor slides over the seabed instead of holding.
+s534ut	How far the ship moves ahead, from rudder over until her heading has changed by 90°.
+1y0ewmz	Wheel-over point
+sxdmt2	The place where the rudder must go over to end up on the new course.
+hqrq5z	Rate of turn
+pineil	How many degrees the heading changes in a minute.
+se65av	Drift angle
+1mw9sca	The angle between where the ship points and where she moves.
 18xl4qv	Bilge water
 9e73ch	Water that collects at the bottom of the engine room, mixed with leaked oil.
 14dn5vt	Special area
@@ -1841,6 +1913,18 @@ lu7bk	volume (m³) and mass (t) of a cargo
 11xqj87	number of pumps and the rate of one pump (m³/h)
 r8srjy	c, D
 1l5gfsl	CO₂ per tonne of fuel (t/t) and distance sailed (nautical miles)
+1nb9uk9	P, n_s
+1lk6yts	pitch of the propeller (m) and its turns per second
+1vnrtam	Q_p, T_p
+108owrf	torque in the shaft (kN·m) and thrust of the propeller (kN)
+1l7rgz8	t, w_a
+23xpj5	thrust deduction and wake fraction (no unit)
+1b461ci	s, h_a
+epa21g	chain hanging free of the seabed and height of the hawse pipe above the seabed (m)
+1iej27t	F_h, w_c
+bq8poa	horizontal pull on the chain (kN) and its weight in water (kN/m)
+emdbvt	R, β
+1xs69w1	radius of a turn (nautical miles) and drift angle
 1idmw6a	H, e
 1f94bda	energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)
 18o0vug	Hydrostatics
@@ -1937,6 +2021,29 @@ h4hduf	Work is force times distance, so power is force times speed. With R in kN
 aaqe0i	power ≈ constant · v³
 1ru40hh	fuel for a voyage ≈ constant · v²
 1v4f53n	If the resistance grows with v², the power grows with v³. The voyage takes a time that falls with 1/v, so the fuel, power times time, grows with v². Where waves matter, both grow faster than this.
+1vpku4i	Apparent slip
+5iohby	slip = 1 − v / (P · n_s)
+192bceo	In a solid the propeller would move one pitch P in each turn, so P·n_s is its speed without slip. The ship moves more slowly, because the water gives way. The part that is missing is the slip.
+1gnmxbm	Q_p = power / (2π · n_s)
+x1jqv0	Work is force times distance. In one turn a force on an arm r covers 2π·r, so the work is 2π·Q_p, and the power is that times the turns per second. With power in kW the result is in kN·m.
+1wtrsyg	Thrust and ideal efficiency
+27woef	T_p = R_T / (1 − t)
+1ga9eaq	v_a = v · (1 − w_a)
+320uo8	C = T_p / (½ · ρ · v_a² · A)
+ghla9r	η = 2 / (1 + √(1 + C))
+1imhhck	The propeller is seen as a thin disc of area A that speeds up the water passing through it. Half of the extra speed comes before the disc and half behind it. The energy left in the faster water is lost, and that sets the limit η. A large, lightly loaded disc loses least.
+1txgnlg	Anchoring and turning
+k2g74k	Chain that hangs free
+1y9ha6f	s² = h_a² + 2 · h_a · F_h / w_c
+1acvxl7	Each piece of a hanging chain is in balance: the pull along the water stays F_h, and the upward pull grows by w_c for each metre. That gives the catenary. It touches the seabed flat, and this is its length up to the hawse pipe. The water's push on the chain itself is left out.
+1mhfno9	Swinging circle
+11seu5	radius = √(chain² − h_a²) + L
+948tjk	With the chain pulled straight, chain, height and distance over the seabed form a right-angled triangle. The whole length of the ship comes on top. The chain is never quite straight, so this is on the safe side.
+ro2awx	rate (° per minute) = (v / R) · 180 / (60 · π)
+1iwfrox	On a circle the angle in radians is the distance divided by the radius. With v in knots and R in nautical miles, v / R is the angle in radians per hour. Divide by 60 for minutes, and multiply by 180 / π for degrees.
+kttfh4	Width in a bend
+1n7w9f2	width = L · sin β + B · cos β
+chbyau	Seen from above the ship is a rectangle, turned by the drift angle β from the way she moves. Both sides are projected across her path.
 1znnac	Fuel and emissions
 142wmt0	CO₂ of a voyage
 1ke6tlf	CO₂ = m · c
