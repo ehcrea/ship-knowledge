@@ -705,20 +705,20 @@ def seismic():
         v.wakes = []
         hb = 100
         for i, y in enumerate(range(C - 150, C + 151, 30)):
-            v.add(f'<path d="M222 {C + (y - C) * .45:.0f} Q120 {C + (y - C) * .85:.0f} 0 {y}" fill="none" stroke="#E2B13C" stroke-width="2"></path>')
+            v.add(f'<path d="M222 {C + (y - C) * .65:.0f} Q120 {C + (y - C) * .85:.0f} 0 {y}" fill="none" stroke="#E2B13C" stroke-width="2"></path>')
         v.spot(1, 0, 66, 150, C + 150 - 66, dot=[60, C + 130])  # starts below the TOP VIEW label
         for y in (C - 30, C + 30):
             v.add(f'<path d="M222 {C} L180 {y}" stroke="#0B2233" stroke-width="1.2"></path>')
             v.rect(130, y - 7, 50, 14, tk.ORANGE, None, rx=7)
         v.spot(2, 126, C - 40, 58, 80, dot=[155, C])
-        v.hull(222, 962, hb, bow='ship', stern='square', wake=False)
+        v.hull(222, 962, hb, bow='ship', stern='square', wake=False, wide=(120, 480, 690))  # wide aft, for the reels
         v.add(f'<path d="M222 {C-hb} L330 {C-hb+0}" stroke="none"></path>')
-        v.rect(236, C - 92, 324, 184, '#E9E4D6', None)
+        v.rect(236, C - 112, 324, 224, '#E9E4D6', None)
         for x in (282, 354, 426, 498):
-            for y in (C - 64, C, C + 64):
+            for y in (C - 76, C, C + 76):
                 v.rect(x - 28, y - 24, 56, 48, tk.YELLOW, None, rx=4)
-        v.spot(3, 236, C - 92, 324, 184, dot=[390, C - 64])
-        v.spot(14, 222, C - hb, 20, 2 * hb, dot=[236, C + hb - 20])
+        v.spot(3, 236, C - 112, 324, 224, dot=[390, C - 76])
+        v.spot(14, 222, C - 120, 20, 240, dot=[236, C + 100])
         v.chidden(560, 90, 40, 4, dot=[605, C - 50])
         v.house(652, 248, 86, 5, tiers=3, dot=[700, C + 40], wings=hb - 3)
         v.rect(670, C - 60, 180, 120, tk.ROOF, 6, dot=[760, C - 40])
@@ -883,9 +883,9 @@ def errv():
                    fun=None, cross=52, bulb=None, thr=((264, 96),), anch=(196, 72), props=((0, 268, 26),), rudders=((0, 240, 298, 10),), top='#E07B2A')
         v.add(f'<path d="M{CX-6} 6 h12 l-2 -6 h-8 Z" fill="#FFF6C9" {ek.S} stroke-width=".8"></path>' if False else '')
         if fr:
-            v.add(f'<rect x="{CX-122}" y="76" width="10" height="22" fill="#4A5A66"></rect><path d="M{CX-117} 80 L{CX-136} 66" stroke="#B8441A" stroke-width="6" stroke-linecap="round"></path>')
+            v.add(f'<rect x="{CX-6}" y="148" width="12" height="20" fill="#4A5A66"></rect><path d="M{CX} 152 L{CX+13} 138" stroke="#B8441A" stroke-width="6" stroke-linecap="round"></path>')
             S_(v, (7, CX - 115, 34, 230, 36, [CX - 70, 50]), (6, CX - 105, 98, 210, 72, [CX + 60, 130]), (15, CX - 52, 0, 104, 34, [CX - 44, 14]),
-               (9, CX - 140, 62, 30, 36, [CX - 150, 70]), (14, CX - 96, 254, 192, 20, [CX + 60, 264]))
+               (9, CX - 10, 132, 30, 36, [CX + 34, 146]), (14, CX - 96, 254, 192, 20, [CX + 60, 264]))
         else:
             v.add(f'<path d="M{CX+120} 170 V222" stroke="#2B2A28" stroke-width="10" stroke-dasharray="2 4"></path><path d="M{CX-120} 170 V222" stroke="#2B2A28" stroke-width="10" stroke-dasharray="2 4"></path>'
                   + ek.rib_end(CX - 150, 132, 40) + f'<path d="M{CX-124} 170 V140 Q{CX-124} 128 {CX-140} 128" fill="none" stroke="#4A5A66" stroke-width="4"></path>')

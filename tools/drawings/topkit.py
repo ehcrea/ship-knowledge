@@ -58,7 +58,7 @@ class Top:
         self.spots.append([n, round(x), round(y), round(w), round(h), None, [round(d[0]), round(d[1])]])
 
     # ---------- hull ----------
-    def hull_d(self, x0, x1, hb, bow='ship', stern='transom', cy=None, bowlen=None):
+    def hull_d(self, x0, x1, hb, bow='ship', stern='transom', cy=None, bowlen=None, wide=None):
         c = self.cy if cy is None else cy
         L = x1 - x0
         if bow == 'box':
@@ -84,6 +84,10 @@ class Top:
             sl = L * .14
             st_top = f'M{f(x0)} {f(c)} C{f(x0)} {f(c-hb*.75)} {f(x0+sl*.35)} {f(c-hb)} {f(x0+sl)} {f(c-hb)}'
             st_bot = f'L{f(x0+sl)} {f(c+hb)} C{f(x0+sl*.35)} {f(c+hb)} {f(x0)} {f(c+hb*.75)} {f(x0)} {f(c)} Z'
+        if wide:  # (half breadth aft, x where it starts to narrow, x where it reaches hb)
+            w, xa, xc = wide; m = (xa + xc) / 2
+            st_top = f'M{f(x0)} {f(c-w+8)} Q{f(x0)} {f(c-w)} {f(x0+8)} {f(c-w)} L{f(xa)} {f(c-w)} C{f(m)} {f(c-w)} {f(m)} {f(c-hb)} {f(xc)} {f(c-hb)}'
+            st_bot = f'L{f(xc)} {f(c+hb)} C{f(m)} {f(c+hb)} {f(m)} {f(c+w)} {f(xa)} {f(c+w)} L{f(x0+8)} {f(c+w)} Q{f(x0)} {f(c+w)} {f(x0)} {f(c+w-8)} Z'
         if bow == 'blunt':
             tip = (f'L{f(xb)} {f(c-hb)} C{f(x1)} {f(c-hb)} {f(x1)} {f(c-hb*.6)} {f(x1)} {f(c)} '
                    f'C{f(x1)} {f(c+hb*.6)} {f(x1)} {f(c+hb)} {f(xb)} {f(c+hb)} ')
@@ -98,14 +102,14 @@ class Top:
                    f'C{f(x1-bl*.08)} {f(c+hb*.32)} {f(xb+bl*.55)} {f(c+hb)} {f(xb)} {f(c+hb)} ')
         return st_top + tip + st_bot
 
-    def hull(self, x0, x1, hb, bow='ship', stern='transom', cy=None, n=None, wake=True, bowlen=None, deck=DECK, rail=4):
+    def hull(self, x0, x1, hb, bow='ship', stern='transom', cy=None, n=None, wake=True, bowlen=None, deck=DECK, rail=4, wide=None):
         c = self.cy if cy is None else cy
-        d = self.hull_d(x0, x1, hb, bow, stern, c, bowlen)
+        d = self.hull_d(x0, x1, hb, bow, stern, c, bowlen, wide)
         self.hulls.append(d)
         self.ext.append((c - hb, c + hb))
         if wake:
             self.wakes.append((x0, c, hb))
-        di = self.hull_d(x0 + rail, x1 - rail * 1.6, hb - rail, bow, stern, c, (bowlen - rail) if bowlen else None)
+        di = self.hull_d(x0 + rail, x1 - rail * 1.6, hb - rail, bow, stern, c, (bowlen - rail) if bowlen else None, wide and (wide[0] - rail, wide[1], wide[2]))
         self.add(f'<path d="{d}" fill="{HULL}" {S(2)}></path>',
                  f'<path d="{di}" fill="{deck}"></path>',
                  f'<path d="{di}" fill="url(#pl{self.k})" opacity=".6"></path>')
