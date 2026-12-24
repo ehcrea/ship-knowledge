@@ -79,6 +79,8 @@ the plan is changed before 43 more follow.
 - The 2D side and top views of both tankers have more detail.
 - New checks: the size and fullness of both ships, and that nothing inside comes through the hull.
 
+**Session 2 built (24 December 2026).** Six cargo ships have a 3D model: the LNG carrier (288 m), the LPG carrier (100 m), the multi-purpose ship (118.55 m), the reefer (150 m), the coaster (88 m) and the heavy-lift ship (217 m). Each has 26,000 to 39,000 triangles. The two new files are 11.4 kB compressed, about 2 kB a ship; the shared parts add 2 kB to the viewer; the first page grows by 9 kB for the drawings. All side and top views have more detail, and five ships have a more detailed front view. Corrected in the drawings: the reefer's containers stand on the hatch covers, the heavy-lift ship's windlass stands on the forecastle, and the LPG carrier's tanks are inside the hull in the front and rear views. The sizes of the models, apart from the multi-purpose ship, are typical ones and not on the page.
+
 ### A session is done when
 
 - every ship in it has a corrected 2D drawing where needed, and a 3D model with all her visible parts numbered

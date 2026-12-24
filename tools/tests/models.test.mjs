@@ -1,10 +1,11 @@
-// node tools/tests/models.test.mjs: checks the 3D models of the anatomy pages (tools/drawings/m3d/), as published in models/:
+// node tools/tests/models.test.mjs [ids]: checks the 3D models of the anatomy pages (tools/drawings/m3d/), as published in models/:
 // no broken plates, normals that point outwards, two equal sides, numbers on their own parts, every part to be seen, and the size limits.
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 const read = (p) => fs.readFileSync(new URL('../../' + p, import.meta.url), 'utf8'), app = read('app.js'), block = app.slice(app.indexOf('/*H3D*/'), app.indexOf('/*end H3D*/'));
 const FILES = JSON.parse(/FILES = (\{.*?\})/.exec(block)[1]), IDS = JSON.parse(/IDS = (\{.*?\})/.exec(block)[1]), code = {}; for (const f in FILES) code[f] = new Function('window', read(FILES[f].split('?')[0]));
 const fresh = () => { const w = {}; for (const f in code) code[f](w); const C = w.SK3D.core(); for (const f in code) if (f !== 'core') C.add(w.SK3D[f]); return C; }, H3D = fresh(), { ids, model, meshes, SIZE } = H3D.test;
+const only = process.argv.slice(2), mine = (id) => !only.length || only.includes(id); // name some models to check only those
 let n = 0, bad = 0; const seen = {};
 const ok = (name, c, more) => { n++; if (!c) { bad++; seen[name] = (seen[name] || 0) + 1; if (seen[name] < 4) console.log('FAIL', name, more === undefined ? '' : more); } };
 const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]], dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], len = (a) => Math.hypot(...a);
@@ -33,7 +34,7 @@ const DIRS = []; for (const y of [0.15, 0.5, 1.2, -0.3, 0.03]) for (let a = 0; a
 ok('app.js holds no 3D model', !/gl\.|createShader|H3D = \(\(\) => \{\n  const sub/.test(block) && block.length < 6000, block.length);
 ok('every model is in the loader', Object.keys(IDS).sort().join() === [...ids].sort().join()); for (const id in IDS) ok('peel steps in the loader', IDS[id][1] === H3D.peelMax(id), id);
 { const sw = read('sw.js'); for (const f in FILES) { ok('offline copy has the file', sw.includes('"' + FILES[f] + '"'), f); ok('version fits the file', FILES[f].endsWith(crypto.createHash('sha1').update(read(FILES[f].split('?')[0])).digest('hex').slice(0, 10)), f); } }
-for (const id of ids) {
+for (const id of ids.filter(mine)) {
   // build time: the best of five new starts, so that other work on the computer does not count
   const dt = Math.min(...[1, 2, 3, 4, 5].map(() => { const h = fresh().test, t0 = performance.now(); h.meshes(h.model(id)); return performance.now() - t0; }));
   const M = model(id), ms = meshes(M), tri = ms.fill[1] / 3, parts = [...new Set(M.polys.map((q) => q.n0).filter(Boolean))];
@@ -61,14 +62,14 @@ for (const id of ids) {
   for (let i = 0; i < nz; i++) { const h = (i + 0.5) / nz * T, a = aft(h), b = stem(h), bilge = h < 2.6 ? (16.1 - 2.6 + Math.sqrt(2.6 ** 2 - (2.6 - h) ** 2)) / 16.1 : 1; for (let j = 0; j < nx; j++) V += 2 * bilge * Y(a + (j + 0.5) / nx * (b - a), h) * (b - a) / nx * T / nz; }
   const cb = V / (Lpp * B * T); ok('length about 229 m', Math.abs(L - 229) < 2, L); ok('block coefficient of a bulk carrier', cb > 0.8 && cb < 0.88, cb); console.log(`bulk carrier: ${L.toFixed(1)} m, displacement ${(V * 1.025 / 1000).toFixed(1)} thousand tonnes, block coefficient ${cb.toFixed(3)}`); }
 // the other whole ships: length over all of the hull, beam, and a fullness that fits the type (underwater volume over the box round it)
-for (const [id, k, L0, B0, lo, hi] of [['container', 1, 266, 32.2, 0.55, 0.72], ['tug', 5, 39.6, 13, 0.45, 0.68], ['yacht', 13, 15, 4.3, 0.3, 0.5], ['vlcc', 0.8, 328, 57, 0.76, 0.86], ['tanker', 1.45, 180, 32.2, 0.72, 0.84]]) {
+for (const [id, k, L0, B0, lo, hi] of [['container', 1, 266, 32.2, 0.55, 0.72], ['tug', 5, 39.6, 13, 0.45, 0.68], ['yacht', 13, 15, 4.3, 0.3, 0.5], ['vlcc', 0.8, 328, 57, 0.76, 0.86], ['tanker', 1.45, 180, 32.2, 0.72, 0.84], ['lng', 0.91, 288, 48, 0.68, 0.8], ['lpg', 2.62, 99.9, 17.2, 0.66, 0.8], ['capricorn', 2.2, 118.55, 15.2, 0.68, 0.82], ['reefer', 1.75, 150, 22, 0.5, 0.66], ['coaster', 2.95, 88, 13.4, 0.7, 0.86], ['heavylift', 1.14, 217, 63, 0.68, 0.84]].filter((q) => mine(q[0]))) {
   const M = model(id), { Y, aft, stem, T, B } = M.form, low = id === 'yacht' ? -0.68 : 0, sh = M.polys.filter((q) => /^shell/.test(q.sm || '')).flatMap((q) => q.p.map((p) => p[2] / k)), L = Math.max(...sh) - Math.min(...sh), nz = 60, nx = 300; let V = 0;
   for (let j = 0; j < nz; j++) { const z = low + (T - low) * (j + 0.5) / nz, a = aft(z), b = stem(z); for (let i = 0; i < nx; i++) { const y = Y(a + (b - a) * (i + 0.5) / nx, z); if (y > 0) V += 2 * y * (b - a) / nx * (T - low) / nz; } }
   const cb = V / (L * B * (T - low)); ok(id + ' length', Math.abs(L - L0) < L0 * 0.01, L); ok(id + ' beam', Math.abs(B - B0) < 0.01, B); ok(id + ' fullness', cb > lo && cb < hi, cb); console.log(`${id}: ${L.toFixed(1)} m, displacement ${(V * 1.025).toFixed(0)} t, fullness ${cb.toFixed(2)}`);
 }
 // ships from the ship builder: nothing inside the hull comes through the plating (the anchors at the bow hang outside it)
-for (const id of ids) { const M = model(id), f = M.form; if (!f || !f.hb) continue; let worst = 0, at = null;
-  for (const q of M.polys) { if (/^shell/.test(q.sm || '') || q.sm === 'transom') continue; for (const p of q.p) { const x = p[2] / f.k + f.X0, y = Math.abs(p[0]) / f.k, z = p[1] / f.k; if (z > f.D - 0.3 || z < 0.05 || x < f.aft(z) + 0.2 || x > f.stem(f.D) * 0.94) continue; const over = y - f.hb(x, z); if (over > worst) { worst = over; at = [q.n0, x, y, z].map((v) => +v.toFixed(1)); } } }
+for (const id of ids.filter(mine)) { const M = model(id), f = M.form; if (!f || !f.hb) continue; let worst = 0, at = null;
+  for (const q of M.polys) { if (/^shell/.test(q.sm || '') || q.sm === 'transom' || (id === 'heavylift' && (q.n0 === 9 || q.n0 === 10))) continue; /* her two propellers and rudders hang under the stern */ for (const p of q.p) { const x = p[2] / f.k + f.X0, y = Math.abs(p[0]) / f.k, z = p[1] / f.k; if (z > f.D - 0.3 || z < 0.05 || x < f.aft(z) + 0.2 || x > f.stem(f.D) * 0.94) continue; const over = y - f.hb(x, z); if (over > worst) { worst = over; at = [q.n0, x, y, z].map((v) => +v.toFixed(1)); } } }
   ok(id + ' nothing sticks out of the hull', worst < 0.5, [worst.toFixed(2), at]); }
 console.log(`${n} checks, ${bad} failed`);
 process.exit(bad ? 1 : 0);

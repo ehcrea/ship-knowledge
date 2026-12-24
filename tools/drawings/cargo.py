@@ -221,7 +221,7 @@ for i in range(4):
     reef += f'<rect x="{x+30}" y="126" width="90" height="14" fill="#2F5468" {STK} stroke-width="1.5"></rect>'
     for j in range(2):
         for t in range(2):
-            reef += f'<rect x="{x+28+j*48}" y="{98-t*14}" width="46" height="14" fill="#F3F0E8" {STK} stroke-width="1"></rect><rect x="{x+30+j*48}" y="{101-t*14}" width="8" height="8" fill="#4A5A66"></rect>'
+            reef += f'<rect x="{x+28+j*48}" y="{112-t*14}" width="46" height="14" fill="#F3F0E8" {STK} stroke-width="1"></rect><rect x="{x+30+j*48}" y="{115-t*14}" width="8" height="8" fill="#4A5A66"></rect>'
     reef += f'<rect x="{x+128}" y="122" width="18" height="18" fill="#C6BFAF" {STK} stroke-width="1"></rect><g stroke="#4A5A66" stroke-width="1">' + ''.join(f'<line x1="{x+130}" y1="{yy}" x2="{x+144}" y2="{yy}"></line>' for yy in (126, 130, 134)) + '</g>'
 reefer = masked(k, W, d, f'''
 {hull(k, d, W, top='#F3F0E8', bottom='#7A2E1F', boot='#1C3A4F')}
@@ -320,7 +320,7 @@ heavy = masked(k, W, d, f'''
 {funnel(834, 26, 38, 60)}
 {mast(910, 30, 60)}
 {boats([830, 872], 140)}
-{windlass(940, 146)}
+{windlass(928, 146)}
 {anchor(930, 168)}
 <rect x="896" y="252" width="30" height="16" rx="8" fill="#4A5A66" {STK} stroke-width="1"></rect>
 {prop(96, 272, .85)}{rudder(48, 252, 36)}
