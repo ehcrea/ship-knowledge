@@ -385,8 +385,8 @@ both('pctc', pctc)
 
 def lpg(face):
     def cargo(g):
-        o = ''.join(f'<ellipse cx="{x}" cy="{150}" rx="36" ry="36" fill="#D9D2C3" {S} stroke-width="1.4"></ellipse>' for x in (CX - 40, CX + 40))
-        o += ''.join(f'<rect x="{x-8}" y="104" width="16" height="12" fill="#C9D3DA" {S} stroke-width="1"></rect><rect x="{x-4}" y="96" width="8" height="8" fill="#C2412B" {S} stroke-width=".8"></rect>' for x in (CX - 40, CX + 40))
+        # only the domes stand on deck; the tanks in the hull are drawn as dashed lines (finedetail.py)
+        o = ''.join(f'<rect x="{x-8}" y="158" width="16" height="38" fill="#C9D3DA" {S} stroke-width="1"></rect><rect x="{x-4}" y="150" width="8" height="8" fill="#C2412B" {S} stroke-width=".8"></rect>' for x in (CX - 40, CX + 40))
         o += f'<rect x="{CX+70*g["sg"]-3}" y="70" width="6" height="126" fill="{GREY}" {S} stroke-width=".8"></rect>'
         return o
 
@@ -398,8 +398,8 @@ def lpg(face):
                name='GAS ROYAL', port='SINGAPORE', lb='ff', props=((0, 272, 28),), rudders=((0, 238, 306, 11),))
     f_, sg = g['front'], g['sg']
     S_(v, (10, CX - 55, g['wtop'], 110, 50, [CX + 44, g['wtop'] + 34]),
-       (3, CX - 76, 114, 152, 72, [CX - 40, 150]) if f_ else (3, CX - 100, 114, 50, 72, [CX - 86, 150]),
-       (4, CX + 30, 94, 20, 22, [CX + 40, 88]) if f_ else None,
+       (3, CX - 72, 208, 144, 84, [CX - 44, 254]),
+       (4, CX + 30, 148, 20, 32, [CX + 40, 142]) if f_ else None,
        (8, CX + 70 * sg - 6, 66, 12, 50, [CX + 70 * sg + 14 * sg, 74]),
        (14, CX - 24, 256, 48, 48, [CX, 282]) if f_ else None,
        (12, CX - 24, 140, 48, 56, [CX + 30, 158]) if not f_ else None,

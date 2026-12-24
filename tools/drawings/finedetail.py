@@ -151,6 +151,89 @@ def vlcc():
     return {'over': t + o}                                   # this hull is drawn with its own cut, over anything put inside
 
 
+def bottomfloors(x0, x1, y, h, skip=()):
+    """The floors (upright plates) in a double bottom."""
+    return '<path d="' + ' '.join(f'M{x} {y} v{h}' for x in range(x0, x1, 20) if all(abs(x - k) > 14 for k in skip)) + f'" stroke="{INK}" stroke-opacity=".4" stroke-width="1.5"></path>'
+
+
+def platform(x0, x1, y, sets=()):
+    """A floor in the engine room with its rail and small machines."""
+    return f'<path d="M{x0} {y} H{x1}" stroke="{GREY}" stroke-width="2.4"></path>' + rail(x0, x1, y - 1, 8, GREY) + ''.join(f'<rect x="{x}" y="{y - 12}" width="22" height="11" rx="1.5" fill="#5E7F6A" stroke="{N}" stroke-width=".9"></rect>' for x in sets)
+
+
+def capricorn():
+    boxes = '<path d="' + ' '.join(f'M{x} {y + 3} v18' for y, a, b in ((88, 302, 450), (65, 327, 425)) for x in range(a + 5, b, 7) if abs(x - 375) > 12) + f'" stroke="{N}" stroke-opacity=".28" stroke-width="1.6"></path>'
+    hatch = '<path d="' + ' '.join(f'M{x} 114 V127' for x in range(292, 846, 24) if min(abs(x - 553), abs(x - 749)) > 13) + f'" stroke="{GREY}" stroke-opacity=".6" stroke-width="1.4"></path><path d="M268 119 H540 M566 119 H736 M762 119 H848" stroke="{W}" stroke-opacity=".6" stroke-width="1.6"></path>'
+    hold = ''.join(f'<circle cx="{x}" cy="224" r="{r}" fill="none" stroke="{GREY}" stroke-opacity=".55" stroke-width="1.2"></circle>' for x in (680, 716, 788, 824) for r in (4, 9, 13)) + ''.join(f'<circle cx="{x}" cy="212" r="{r}" fill="{f}" stroke="{STEEL}" stroke-width="1.4"></circle>' for x in (330, 420) for r, f in ((8, 'none'), (3.6, '#E8E2D4')))
+    hold += '<path d="M284 142 V248 M290 142 V248 ' + ' '.join(f'M284 {y} h6' for y in range(148, 248, 7)) + f'" stroke="{STEEL}" stroke-width="1.1"></path>' + bottomfloors(290, 846, 251, 10, (749,)) + f'<path d="M308 244 l10 -10 M432 244 l-10 -10" stroke="{RED}" stroke-width="1.6"></path>'
+    house = floors(120, 240, (70, 91, 112)) + door(124, 126) + door(228, 126) + rows(108, 39, 3, 6, 4.4, 5) + rows(142, 39, 9, 7, 5, 5) + rows(228, 39, 3, 6, 4.4, 5)
+    return {'over': boxes + hatch + hold + house + winch(884, 105) + bitts(942, 104)}
+
+
+def lng():
+    t = ''
+    for x in (300, 455, 610, 765):
+        # the skirt that carries the sphere, the pump tower with its ladder, plates of the cover, the handrail over the top
+        t += '<path d="' + ' '.join(f'M{x + d} {y} V267' for d, y in ((-63, 190), (63, 190), (-50, 212), (50, 212), (-36, 226), (36, 226), (-20, 233), (20, 233))) + f'" stroke="{STEEL}" stroke-width="2.4"></path><path d="M{x - 65} 246 h130" stroke="{STEEL}" stroke-width="1.6"></path>'
+        t += f'<path d="M{x - 4} 106 V221 M{x + 4} 106 V221 ' + ' '.join(f'M{x - 4} {y} h8' for y in range(158, 222, 7)) + f'" stroke="{GREY}" stroke-width="1.1"></path><path d="M{x - 9} 222 h18 v5 h-18 Z" fill="{GREY}"></path>'
+        t += f'<path d="M{x - 34} 150 Q{x - 30} 116 {x - 8} 103 M{x + 34} 150 Q{x + 30} 116 {x + 8} 103 M{x - 57} 134 H{x + 57}" stroke="{N}" stroke-opacity=".2" stroke-width="1.4" fill="none"></path>'
+    walk = ''.join(f'<path d="M{a} 90 h{b - a} M{a} 82 h{b - a} ' + ' '.join(f'M{F(a + (b - a) * k / 9)} 82 v8' for k in range(10)) + f'" stroke="{GREY}" stroke-width="1.5"></path>' for a, b in ((170, 291), (309, 446), (464, 601), (619, 756)))
+    pipes = ''.join(f'<path d="M{x} 97 C{x + 50} 97 {x + 45} 137 {x + 77} 137 C{x + 110} 137 {x + 100} 97 {x + 155} 97" stroke="{STEEL}" stroke-width="3" fill="none"></path>' for x in (300, 610))
+    er = platform(76, 176, 192, (84, 116)) + bottomfloors(246, 846, 269, 16, (740,))
+    h = floors(66, 170, (92, 111, 129)) + door(72, 149) + door(157, 149) + buoy(112, 141) + buoy(128, 141)
+    return {'over': t + pipes + walk + er + h + winch(905, 137) + bitts(936, 136) + bitts(66, 150)}
+
+
+def lpg():
+    t = ''
+    for x in (292, 476, 660):
+        t += '<path d="' + ' '.join(f'M{x + d} 169 V245' for d in (62, 85, 108)) + f' M{x + 18} 184 H{x + 152} M{x + 18} 230 H{x + 152}" stroke="{N}" stroke-opacity=".16" stroke-width="1.4"></path>'
+        t += f'<path d="M{x + 24} 246 h28 M{x + 119} 246 h28" stroke="#8E6F4E" stroke-width="4"></path><circle cx="{x + 14}" cy="207" r="6" fill="#C9D3DA" stroke="{N}" stroke-width="1.1"></circle>'
+        t += f'<path d="M{x + 71} 155 v-8 h14 v8 Z" fill="{RED}" stroke="{N}" stroke-width=".9"></path><path d="M{x + 78} 147 v-6" stroke="{GREY}" stroke-width="2.4"></path>'
+    # a window in the middle tank shows the liquid gas and the pump
+    t += f'<rect x="530" y="180" width="62" height="56" rx="12" fill="#D7E6EE" stroke="{N}" stroke-width="1.6" stroke-dasharray="5 3"></rect><path d="M531 202 H591 V224 Q591 235 580 235 H542 Q531 235 531 224 Z" fill="#7FA9C0"></path><path d="M561 168 V228" stroke="{GREY}" stroke-width="3"></path><path d="M554 228 h14 v5 h-14 Z" fill="{GREY}"></path>'
+    deck = f'<path d="M292 146 H480 M532 146 H838" stroke="{STEEL}" stroke-width="2.4"></path><path d="M292 143 H480 M532 143 H838" stroke="{GOLD}" stroke-width="1.5"></path>' + ''.join(f'<circle cx="{x}" cy="146" r="2.6" fill="{GOLD}" stroke="{N}" stroke-width=".9"></circle>' for x in (320, 402, 440, 590, 676, 760, 800))
+    comp = door(268, 149, 6, 12) + f'<path d="M232 118 h44 M236 114 h10 v-5 h-10 Z M258 114 h10 v-5 h-10 Z" fill="{STEEL}" stroke="{N}" stroke-width="1.2"></path><path d="M276 132 h18 v14" stroke="{STEEL}" stroke-width="3" fill="none"></path>'
+    h = floors(116, 226, (86, 104, 122)) + door(120, 149) + door(214, 149) + buoy(150, 143) + buoy(180, 143)
+    return {'over': t + deck + comp + h + platform(124, 246, 190, (206,)) + bottomfloors(300, 838, 269, 16, (560,)) + winch(890, 150) + bitts(915, 150) + bitts(62, 150)}
+
+
+def reefer():
+    t = ''
+    for i in range(4):
+        x = 214 + i * 158
+        # insulation round the hold, folds of the containers, the edge of the hatch cover, fan blades, the arrows of the cold air
+        t += f'<path d="M{x + 1} 148 H{x + 141} M{x + 1} 266 H{x + 141}" stroke="#E9D9A6" stroke-width="3.4"></path>'
+        t += '<path d="' + ' '.join(f'M{x + 28 + 48 * j + k} {y + 3} v8' for j in (0, 1) for y in (98, 112) for k in range(14, 45, 5)) + f'" stroke="{N}" stroke-opacity=".25" stroke-width="1.3"></path>'
+        t += f'<path d="M{x + 30} 131 h90" stroke="{W}" stroke-opacity=".5" stroke-width="1.4"></path>'
+        t += ''.join(f'<path d="M{x + 146} {y} v9 l-2.500 -3 M{x + 146} {y + 9} l2.500 -3" stroke="{W}" stroke-width="1.3" fill="none"></path>' for y in (154, 210, 240) if not (i == 2 and y == 210)) + ''.join(f'<path d="M{x + 141} {y} h-10 l3 -2.500 M{x + 131} {y} l3 2.500" stroke="#4E8FB3" stroke-width="1.3" fill="none"></path>' for y in (155, 185, 215, 245))
+    h = floors(66, 170, (81, 99, 117)) + door(72, 140) + door(157, 140) + buoy(112, 131) + buoy(128, 131)
+    comp = platform(76, 170, 188, (84, 116)) + f'<path d="M184 186 V152 H214 M202 186 V160 H214" stroke="#4E8FB3" stroke-width="2.4" fill="none"></path>'
+    return {'over': t + h + comp + bottomfloors(230, 846, 270, 14) + winch(906, 126) + bitts(938, 126) + bitts(66, 140)}
+
+
+def coaster():
+    hold = '<path d="' + ' '.join(f'M{x} 152 V278' for x in range(222, 842, 22) if abs(x - 480) > 14) + f'" stroke="{GREY}" stroke-opacity=".22" stroke-width="3"></path>'
+    # a second layer of coils, rings and lashings, straps and ends of the timber
+    coils = ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{f}" stroke="{N}" stroke-width="1"></circle>' for x, y in ((348, 231), (384, 231)) for r, f in ((16, '#A39382'), (6, '#EDE6D6'))) + ''.join(f'<circle cx="{x}" cy="{y}" r="11" fill="none" stroke="{N}" stroke-opacity=".3"></circle>' for x, y in [(222 + 36 * i, 262) for i in range(6)] + [(348, 231), (384, 231)])
+    wood = '<path d="' + ' '.join(f'M{x} {y} v{258 - y}' for a, y in ((440, 192), (536, 192), (632, 192), (728, 214)) for x in (a + 18, a + 74) if not (a == 632 and x == 706)) + f'" stroke="{N}" stroke-width="1.8"></path><path d="' + ' '.join(f'M{a + 4} {y} h84' for a, t in ((440, 0), (536, 0), (632, 0), (728, 1)) for y in (198, 209, 220, 231, 242, 253)[2 * t:] if not (a == 632 and y == 209)) + f'" stroke="#7A5A34" stroke-opacity=".5" stroke-width="1"></path>'
+    lad = '<path d="M824 152 V276 M830 152 V276 ' + ' '.join(f'M824 {y} h6' for y in range(158, 276, 7)) + f'" stroke="{GREY}" stroke-width="1.2"></path>'
+    hatch = '<path d="' + ' '.join(f'M{x} 125 v7' for x in list(range(212, 516, 12)) + list(range(612, 838, 12)) if abs(x - 760) > 13) + f'" stroke="{N}" stroke-opacity=".35" stroke-width="1.3"></path>'
+    h = floors(56, 190, (113,)) + door(60, 139) + buoy(120, 128) + f'<path d="M112 64 h14 M112 72 h14 M112 80 h14 M112 88 h14" stroke="{GREY}" stroke-width="1.4"></path>'
+    return {'over': hold + coils + wood + lad + hatch + h + platform(72, 186, 188, (80,)) + bitts(934, 111) + bitts(58, 140)}
+
+
+def heavylift():
+    # on the rig: a derrick on its drill floor, a helideck, a crane, cabins; in the hull: frames, pumps and pipes; on deck: a grid
+    d = f'<path d="M512 121 h84 v-12 h-84 Z" fill="{GREY}" stroke="{N}" stroke-width="1.2"></path><path d="M530 109 L546 30 H562 L578 109 ' + ' '.join(f'M{F(530 + 16 * k / 5)} {F(109 - 79 * k / 5)} L{F(578 - 16 * (k + 1) / 5)} {F(109 - 79 * (k + 1) / 5)} M{F(578 - 16 * k / 5)} {F(109 - 79 * k / 5)} L{F(530 + 16 * (k + 1) / 5)} {F(109 - 79 * (k + 1) / 5)}' for k in range(5)) + f'" stroke="{RED}" stroke-width="2.2" fill="none"></path><path d="M543 30 h22 v-6 h-22 Z" fill="{N}"></path>'
+    cab = f'<rect x="312" y="92" width="86" height="48" fill="{PALE}" stroke="{N}" stroke-width="1.4"></rect>' + rows(319, 98, 8, 9.4, 5, 5, 3, 14) + f'<path d="M172 108 H236 M184 108 L206 128 M224 108 L206 128" stroke="{GREY}" stroke-width="3.4" fill="none"></path>'
+    crane = f'<path d="M680 140 v-26" stroke="{GOLD}" stroke-width="8"></path><path d="M680 114 L738 78 v20" stroke="{N}" stroke-width="2.6" fill="none"></path><rect x="672" y="106" width="16" height="11" fill="{GOLD}" stroke="{N}" stroke-width="1"></rect>'
+    side = '<path d="' + ' '.join(f'M{x} 153 v31' for x in range(214, 690, 14) if abs(x - 445) > 14) + f'" stroke="{N}" stroke-opacity=".16" stroke-width="1.3"></path>' + rail(296, 414, 140, 7, GREY)
+    tanks = ''.join('<path d="' + ' '.join(f'M{x + k} 207 V281' for k in (21, 42, 62, 83) if abs(x + k - 480) > 13) + f'" stroke="{W}" stroke-opacity=".28" stroke-width="2.6"></path><path d="M{x + 92} 208 V274 M{x + 86} 275 h12" stroke="{GREY}" stroke-width="2.2"></path>' for x in range(116, 740, 110))
+    h = floors(820, 930, (84, 103, 121)) + door(916, 149) + f'<path d="M50 116 h40 M50 150 h40 M50 170 h40" stroke="{N}" stroke-opacity=".3" stroke-width="1.4"></path>' + door(80, 195) + rail(48, 94, 96, 8, GREY)
+    return {'over': d + cab + crane + side + tanks + h + bitts(110, 196) + bitts(750, 196) + bitts(780, 196)}
+
+
 # the same for the view from above, on the deck and below the numbered dots
 def deck(rows, hatch, valve, extra=''):
     """Tank hatches and pressure valves in rows across the deck; rows: x of every row of tanks."""
@@ -222,8 +305,104 @@ def frames(i):
     return ''.join(out)
 
 
-EXTRA = {'vlcc': vlcc, 'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso}
-TOP = {'vlccT': vlccT, 'tankerT': tankerT}
+def grid(x0, x1, y0, y1, dx, dy):
+    return '<path d="' + ' '.join(f'M{x} {y0} V{y1}' for x in range(x0, x1 + 1, dx)) + ' ' + ' '.join(f'M{x0} {y} H{x1}' for y in range(y0, y1 + 1, dy)) + f'" stroke="{N}" stroke-opacity=".2" stroke-width="1.3" fill="none"></path>'
+
+
+def capricornT():
+    return drum(866, 160) + drum(866, 212)
+
+
+def capricornO():
+    # stripes on the hatch covers and folds in the containers
+    return '<path d="' + ' '.join(f'M{x} 138 V234' for x in range(468, 646, 12) if abs(x - 553) > 13) + ' ' + ' '.join(f'M{x} 142 V230' for x in range(670, 838, 12)) + f'" stroke="{N}" stroke-opacity=".22" stroke-width="1.2"></path>'
+
+
+def lngT():
+    return grid(238, 846, 116, 256, 38, 35) + drum(384, 126) + drum(384, 246) + drum(700, 126) + drum(700, 246)
+
+
+def lngO():
+    # the plates of the covers, the walkway over the tanks with stairs, the pipes beside it
+    r = ''.join(''.join(f'<circle cx="{x}" cy="186" r="{q}" fill="none" stroke="{N}" stroke-opacity=".2" stroke-width="1.3"></circle>' for q in (24, 44)) + '<path d="' + ' '.join(f'M{F(x + 14 * c)} {F(186 + 14 * d)} L{F(x + 64 * c)} {F(186 + 64 * d)}' for c, d in ((.71, .71), (-.71, .71), (.71, -.71), (-.71, -.71), (0, 1), (0, -1))) + f'" stroke="{N}" stroke-opacity=".2" stroke-width="1.3"></path>' for x in (310, 460, 610, 760))
+    return r + f'<path d="M196 182 H296 M324 182 H446 M474 182 H596 M624 182 H746 M196 190 H296 M324 190 H446 M474 190 H596 M624 190 H746" stroke="{GREY}" stroke-width="1.6"></path><path d="' + ' '.join(f'M{x} 182 v8' for x in range(200, 746, 9) if all(abs(x - k) > 15 for k in (310, 460, 610, 760))) + f'" stroke="{GREY}" stroke-width="1"></path><path d="M250 196 H296 M324 196 H446 M474 196 H596 M624 196 H746" stroke="{GOLD}" stroke-width="2"></path>'
+
+
+def lpgT():
+    return grid(290, 800, 116, 256, 34, 35) + drum(840, 130) + drum(840, 242)
+
+
+def lpgO():
+    r = ''.join('<path d="' + ' '.join(f'M{x + d} 124 V248' for d in (46, 114)) + f'" stroke="{N}" stroke-opacity=".22" stroke-width="1.4"></path><circle cx="{x + 80}" cy="186" r="5" fill="{RED}" stroke="{N}" stroke-width="1"></circle><circle cx="{x + 100}" cy="180" r="3" fill="{RED}" stroke="{N}" stroke-width=".9"></circle>' for x in (292, 462, 632))
+    return r + f'<path d="M278 196 H360 M384 196 H480 M554 196 H700 M724 196 H790 M278 201 H480 M530 201 H790" stroke="{GOLD}" stroke-width="2"></path>'
+
+
+def reeferT():
+    return drum(216, 116) + drum(216, 256) + drum(850, 140) + drum(850, 232) + ''.join(f'<rect x="{x}" y="{y}" width="12" height="12" rx="1.5" fill="{GREY}" stroke="{N}" stroke-width="1"></rect><circle cx="{x + 6}" cy="{y + 6}" r="4" fill="none" stroke="{W}" stroke-width="1.1"></circle>' for x in (384, 530) for y in (122, 238))
+
+
+def coasterT():
+    return drum(864, 152) + drum(864, 220) + drum(48, 160)
+
+
+def coasterO():
+    return '<path d="' + ' '.join(f'M{x} 120 V252' for x in list(range(212, 500, 14)) + list(range(530, 836, 14)) if abs(x - 360) > 15) + f'" stroke="{N}" stroke-opacity=".2" stroke-width="1.2"></path>'
+
+
+def heavyliftT():
+    return grid(110, 800, 106, 266, 30, 32) + drum(780, 122) + drum(780, 250)
+
+
+def heavyliftO():
+    # the rig from above: helideck, derrick on its floor, crane
+    return (f'<path d="M176 158 l14 -14 h26 l14 14 v26 l-14 14 h-26 l-14 -14 Z" transform="translate(26 14)" fill="#5E7F6A" stroke="{N}" stroke-width="1.4"></path><path d="M224 177 v16 M236 177 v16 M224 185 h12" stroke="{W}" stroke-width="2.6"></path>'
+            f'<rect x="394" y="156" width="52" height="60" fill="{GREY}" stroke="{N}" stroke-width="1.3"></rect><path d="M402 168 h36 v36 h-36 Z M402 168 l36 36 M438 168 l-36 36" fill="none" stroke="{RED}" stroke-width="2.4"></path>'
+            f'<circle cx="670" cy="126" r="7" fill="{GOLD}" stroke="{N}" stroke-width="1.2"></circle><path d="M670 126 L618 142" stroke="{N}" stroke-width="3"></path>')
+
+
+# the views from ahead and from astern: drawn over the ship, below the numbered dots; the middle of the ship is x = 500
+def bow(w, y0, y1):
+    """The curved lines of a flared bow."""
+    return '<path d="' + ' '.join(f'M{500 + s * w * k} {y0} Q{500 + s * w * k * .62} {F(y0 + (y1 - y0) * .55)} {500 + s * 5} {y1}' for k in (.45, .72, .93) for s in (1, -1)) + f'" stroke="{W}" stroke-opacity=".14" stroke-width="1.6" fill="none"></path>'
+
+
+def lngF():
+    dome = '<path d="' + ' '.join(f'M500 81 Q{500 + s * q * 1.05} 96 {500 + s * q} 196' for q in (34, 66) for s in (1, -1)) + f' M418 128 Q500 112 582 128" stroke="{N}" stroke-opacity=".22" stroke-width="1.5" fill="none"></path>'
+    stair = f'<path d="M514 82 Q572 92 590 150 M520 78 Q578 88 596 146" stroke="{GREY}" stroke-width="1.6" fill="none"></path><path d="' + ' '.join(f'M{F(514 + 76 * t ** .8)} {F(82 + 68 * t ** 1.7)} l6 -4' for t in (k / 11 for k in range(1, 11))) + f'" stroke="{GREY}" stroke-width="1.2"></path>'
+    return dome + stair + bow(108, 200, 262)
+
+
+def lpgR():
+    """The tank inside the hull, two round halves side by side: dashed, as everything that is out of sight."""
+    return f'<path d="M500 220.6 A42 42 0 1 0 500 279.4 A42 42 0 1 0 500 220.6 V279.4" fill="none" stroke="{W}" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="6 4"></path>'
+
+
+def lpgF():
+    return lpgR() + bow(98, 200, 262)
+
+
+def reeferF():
+    grille = ''.join('<path d="' + ' '.join(f'M{x} {y} h15' for y in (155, 158, 161, 164)) + f'" stroke="{GREY}" stroke-width="1.2"></path><circle cx="{x + 7.5}" cy="167.500" r="2.400" fill="{GREY}"></circle>' for x in (454, 480, 506, 532))
+    return grille + f'<path d="M397 214 Q450 222 494 240 M603 214 Q550 222 506 240" stroke="#2F5468" stroke-width="4" fill="none"></path>'
+
+
+def coasterF():
+    return bow(98, 150, 246) + rail(428, 484, 112, 8, PALE) + rail(516, 572, 112, 8, PALE)
+
+
+def heavyliftF():
+    d = f'<path d="M484 78 L494 14 H506 L516 78 ' + ' '.join(f'M{F(484 + 2 * k)} {F(78 - 12.8 * k)} L{F(514 - 2 * k)} {F(65.2 - 12.8 * k)}' for k in range(5)) + f'" stroke="{RED}" stroke-width="2" fill="none"></path>'
+    return bow(124, 200, 268) + ''.join(f'<path d="M{x} 172 q9 13 18 0 l-2 -7 q-7 -4 -14 0 Z" fill="#E07B2A" stroke="{N}" stroke-width="1.1"></path>' for x in (366, 616))
+
+
+def coasterR():
+    return rail(404, 596, 142, 9, PALE)
+
+
+EXTRA = {'vlcc': vlcc, 'capricorn': capricorn, 'lng': lng, 'lpg': lpg, 'reefer': reefer, 'coaster': coaster, 'heavylift': heavylift, 'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso}
+TOP = {'vlccT': vlccT, 'tankerT': tankerT, 'capricornT': capricornT, 'lngT': lngT, 'lpgT': lpgT, 'reeferT': reeferT, 'coasterT': coasterT, 'heavyliftT': heavyliftT}
+OVER = {'capricornT': capricornO, 'lngT': lngO, 'lpgT': lpgO, 'coasterT': coasterO, 'heavyliftT': heavyliftO}      # on top of what stands on deck
+ENDS = {'lngF': lngF, 'lpgF': lpgF, 'lpgR': lpgR, 'reeferF': reeferF, 'coasterF': coasterF, 'heavyliftF': heavyliftF, 'coasterR': coasterR}
 
 
 def fine(i, g):
@@ -313,7 +492,13 @@ def top(i, g):
             u = x + w - 15
             roof = f'<g class="fd-r"><path d="M{F(u)} {F(c - 11)} v22" stroke="{GREY}" stroke-width="3" stroke-linecap="round"></path><circle cx="{F(u)}" cy="{F(c)}" r="2.6" fill="{N}"></circle>' + dome(u, c - h * .27, 4.2) + dome(u, c + h * .27, 3) + '</g>'
     g = g[:m.start()] + f'<g class="fd-w"><path d="{m.group(1)}" transform="translate(8 10)" fill="#04121C" fill-opacity=".26"></path></g>' + m.group(0) + f'<g class="fd-m">{out}</g>' + rest
-    return g[:g.rindex('</svg>')] + roof + '</svg>', True
+    more = OVER.get(i, str)()
+    return g[:g.rindex('</svg>')] + (f'<g class="fd-o">{more}</g>' if more else '') + roof + '</svg>', True
+
+
+def ends(i, g):
+    """The views from ahead and from astern: only the extras made by hand."""
+    return (g[:g.rindex('</svg>')] + f'<g class="fd-o">{ENDS[i]()}</g></svg>', True) if i in ENDS else (g, None)
 
 
 def strip(g):
@@ -334,7 +519,7 @@ if __name__ == '__main__':
     s = P.read_text(encoding='utf-8'); done, left, n0 = [], [], len(s)
 
     def one(m):
-        f = m.group(2)[-1]; g, ok = (top if f == 'T' else fine)(m.group(2), strip(m.group(3))) if f not in 'FR' else (m.group(3), None)
+        f = m.group(2)[-1]; g, ok = (top if f == 'T' else fine)(m.group(2), strip(m.group(3))) if f not in 'FR' else ends(m.group(2), strip(m.group(3)))
         (done if ok else left if ok is False else []).append(m.group(2))
         return m.group(1) + g
     s = re.sub(r'(<sc-if value="\{\{is\.(\w+)\}\}"[^>]*>\s*)(<svg.*?</svg>)', one, s, flags=re.S)

@@ -87,16 +87,80 @@
   }
   // Both ends of a ship: windlass, winches, bollards, rollers and rails on the forecastle and aft, the anchors, and the foremast.
   function moor(S, G, F, fc, o) {
-    const { Y, D, L, e } = F, [fx, fz] = fc, g = Object.assign({}, o), x = (t) => fx + (F.xf - fx) * t, k = (p) => S.tube(p, 0.2 * Math.sqrt(e), Object.assign({ co: INK }, g), 8, 3);
+    const { Y, D, L, e } = F, [fx, fz, nm] = fc, small = e < 0.75, g = Object.assign({}, o), x = (t) => fx + (F.xf - fx) * t, k = (p) => S.tube(p, 0.2 * Math.sqrt(e), Object.assign({ co: INK }, g), 8, 3);
+    if (small) { G.winch(x(0.5), -2.5, fz, 1, g, true); G.winch(5.5 * e + 1.4, -2.5 - (o.aft || 0), D, 1, {}); }
     for (const s of [1, -1]) {
-      G.winch(x(0.78), s * 1.4, fz, s, g, true); if (e > 0.9) G.winch(x(0.3), s * 1.8, fz, s, g); G.bollard(x(0.5), s * Y(x(0.5), fz) * 0.72, fz, g); G.fairlead(x(0.62), fz, s, g); G.fairlead(x(0.2), fz, s, g);
-      G.rail(steps(0.05, 0.85, 5).map((t) => [x(t), s * (Y(x(t), fz + 1) - 0.12), fz]), g, 3); G.winch(7 * e, s * 4.6 * e, D, s, {}); G.bollard(3.4 * e, s * Y(3.4 * e, D) * 0.68, D, {}); G.bollard(14 * e, s * (Y(14 * e, D) - 2.4), D, {}); G.fairlead(1.8 * e, D, s, {}); G.fairlead(9 * e, D, s, {});
+      if (!small) G.winch(x(0.78), s * 1.4, fz, s, g, true); if (e > 0.9) G.winch(x(0.3), s * 1.8, fz, s, g); G.bollard(x(0.5), s * Y(x(0.5), fz) * 0.72, fz, g); G.fairlead(x(0.62), fz, s, g); G.fairlead(x(0.2), fz, s, g);
+      G.rail(steps(0.05, 0.85, 5).map((t) => [x(t), s * (Y(x(t), fz + 1) - 0.12), fz]), g, 3); if (!small) G.winch(7 * e, s * 4.6 * e, D, s, {}); G.bollard(3.4 * e, s * Y(3.4 * e, D) * 0.68, D, {}); G.bollard(14 * e, s * (Y(14 * e, D) - 2.4), D, {}); G.fairlead(1.8 * e, D, s, {}); G.fairlead(9 * e, D, s, {});
       const m = (D + F.T) / 2 + (D - F.T) * 0.16, u = 1.7 * Math.sqrt(e), xa = F.xf + 0.5 * e, q = (dx, z, d) => [xa + dx * u, s * (Y(xa + dx * u, z) + d), z]; k([q(0, m + u, 0.12), q(0, m - u * 0.4, 0.22)]); k([q(-0.75, m + u * 0.1, 0.25), q(-0.45, m - u * 0.45, 0.3), q(0, m - u * 0.62, 0.3), q(0.45, m - u * 0.45, 0.3), q(0.75, m + u * 0.1, 0.25)]);
     }
-    G.rail([[0.3, -(Y(0.4, D) - 0.3), D], [0.3, Y(0.4, D) - 0.3, D]], {}, 3); const xm = x(0.45); S.turned([xm, 0, 0], 2, [[fz, 0.42], [fz + 7, 0.28], [fz + 10.5, 0.14]], Object.assign({}, g, { co: '#E0A13A' }), 12); G.slab([xm - 0.6, -0.7, fz + 6.6], [xm + 0.8, 0.7, fz + 6.72], Object.assign({}, g, { co: '#5C6B75' }));
+    G.rail([[0.3, -(Y(0.4, D) - 0.3), D], [0.3, Y(0.4, D) - 0.3, D]], {}, 3); const xm = x(small ? 0.12 : 0.45), M = nm ? { n: nm } : g; S.turned([xm, 0, 0], 2, [[fz, 0.42], [fz + 7, 0.28], [fz + 10.5, 0.14]], Object.assign({}, M, { co: '#E0A13A' }), 12); G.slab([xm - 0.6, -0.7, fz + 6.6], [xm + 0.8, 0.7, fz + 6.72], Object.assign({}, M, { co: '#5C6B75' }));
   }
   // The propeller (radius R) and the rudder behind it.
   function stern(S, F, R, np, nr, blades) {
     const { ap, e, v, zs } = F; screw(S, [ap - 1.6 * e, 0, zs], R, np, blades || 5);
     wing(S, S.A, [[ap - 4.6 * e, 3.8 * e, 0.9 * e, 1.1 * v], [ap - 4.1 * e, 4.7 * e, 1.1 * e, 9.6 * v]], { n: nr, co: KEEL }); wing(S, S.A, [[ap - 3.6 * e, 1.9 * e, 0.7 * e, 6 * v], [ap - 3 * e, 3.2 * e, 1.1 * e, 11.4 * v]], { n: nr, co: KEEL });
+  }
+  const TANK = '#D9D2C1', BALLAST = '#C9D9E2', STEEL = '#5C6B75';
+  // The tanks of a double-hulled ship between the bulkheads xs: inner sides and floor, the space round them, and the cut through the
+  // middle of the ship that shows when the near side is away. w: thickness of the double side, h: of the double bottom.
+  function tanks(S, F, xs, w, h, o) {
+    const { A } = S, { Y, hb, D, H } = F, a = xs[0], b = xs[xs.length - 1], hop = o.hop || 3.2 * F.e, zs = [h, h + hop, D * 0.55, D * 0.8, D], X = [];
+    xs.forEach((x, i) => { if (i) for (let j = 1; j <= 3; j++) X.push(xs[i - 1] + (x - xs[i - 1]) * j / 3); else X.push(x); });
+    const y = (x, z) => Math.max(0.6, Math.min(hb(x, z) - w * 0.7, Math.min(H, Y(x, Math.max(z, h + 1.5))) - w - (z < h + hop ? (h + hop - z) * 0.9 : 0)));
+    for (let i = 1; i < X.length; i++) for (const s of [1, -1]) {
+      const p = X[i - 1], q = X[i], m = (p + q) / 2;
+      for (let k = 1; k < zs.length; k++) A([[p, s * y(p, zs[k - 1]), zs[k - 1]], [q, s * y(q, zs[k - 1]), zs[k - 1]], [q, s * y(q, zs[k]), zs[k]], [p, s * y(p, zs[k]), zs[k]]], { n: o.wall, co: TANK, ci: TANK, cut: true, ref: [m, 90 * s, 10], sm: 'inner', lim: 0.8 });
+      A([[p, 0, h], [q, 0, h], [q, s * y(q, h), h], [p, s * y(p, h), h]], { n: o.top || o.wall, co: TANK, ref: [m, 0, 0], cut: o.open });
+    }
+    // the frames of the double hull, seen where the shell is cut away
+    for (let x = a; x <= b + 0.1; x += (b - a) / o.frames) for (const s of [1, -1]) { const e = (z) => hb(x, z) - 0.6, r = 2.4 * F.e; for (const q of [[[0, 0.1], [e(0.1) - 0.2, 0.1], [e(r), r], [y(x, h), h], [0, h]], [[e(r), r], [e(h + hop), h + hop], [y(x, h + hop), h + hop], [y(x, h), h]], [[e(h + hop), h + hop], [e(D), D], [y(x, D), D], [y(x, h + hop), h + hop]]]) A(q.map(([u, z]) => [x, s * u, z]), { n: o.dh, co: BALLAST, cut: true }); }
+    // the ballast space in the plane of the cut
+    A([[a, 0, 0.05], [b, 0, 0.05], [b, 0, h], [a, 0, h]], { n: o.dh, co: '#7FA9C0', tag: -2, ref: [a, 9, 1] });
+    return y;
+  }
+  // Pipes along the deck on low supports, and the raised walkway with its rails and posts.
+  function lines(S, G, D, xa, xb, ys, r, walk, o) {
+    for (const [i, y] of ys.entries()) S.rod([0, y, D + 1.3], 0, xa, xb, r, { n: o.pipe, co: i % 2 ? '#8A3A24' : '#A9B4BA', tag: 1, mt: i % 2 ? undefined : METAL }, 10);
+    for (let x = xa + 3; x < xb; x += 12) G.slab([x - 0.2, ys[0] - 0.8, D], [x + 0.2, ys[ys.length - 1] + 0.8, D + 1.3 - r], { co: STEEL, tag: 1 });
+    const [y, w, h] = walk, z = D + h; G.slab([xa, y - w, z - 0.12], [xb, y + w, z], { n: o.walk, co: '#7E8F88', tag: 1 }, null, false);
+    for (const s of [1, -1]) G.rail([[xa, y + s * w, z], [xb, y + s * w, z]], { n: o.walk, tag: 1 }, 6); for (let x = xa + 1; x < xb; x += 12) for (const s of [1, -1]) G.bar([x, y + s * w * 0.9, D], [x, y + s * w * 0.9, z], 0.1, { n: o.walk, co: '#5C6B75', tag: 1 });
+  }
+  // The manifold: pipes across the ship that end in flanges at both sides, over a drip tray.
+  function manifold(S, G, F, x, n, gap, r, n0, yi) {
+    const y1 = F.H - 4.2 * F.e, z = F.D + 2.1; for (let i = 0; i < n; i++) { const q = x + (i - (n - 1) / 2) * gap; for (const [a, b] of yi ? [[-y1, -yi], [yi, y1]] : [[-y1, y1]]) S.rod([q, 0, z], 1, a, b, r, { n: n0, co: '#B8441A', tag: 1 }, 14); for (const s of [1, -1]) { S.rod([q, 0, z], 1, Math.min(s * y1, s * (y1 + 0.35)), Math.max(s * y1, s * (y1 + 0.35)), r * 1.7, { n: n0, co: '#A9B4BA', mt: METAL, tag: 1 }, 16); G.bar([q, s * y1 * 0.94, F.D], [q, s * y1 * 0.94, z - r], 0.16, { n: n0, co: STEEL, tag: 1 }); S.rod([q, s * y1 * 0.82, 0], 2, z + r, z + r + 1.1, 0.12, { n: n0, co: STEEL, tag: 1 }, 8); S.rod([q, s * y1 * 0.82, 0], 2, z + r + 1, z + r + 1.15, 0.6, { n: n0, co: '#D9A441', tag: 1 }, 14); } }
+    for (const s of [1, -1]) S.rbox([x - n * gap / 2 - 0.6, Math.min(s * (y1 - 1.6), s * (y1 + 2)), F.D], [x + n * gap / 2 + 0.6, Math.max(s * (y1 - 1.6), s * (y1 + 2)), F.D + 0.5], 0.1, { n: n0, co: '#3A4650', tag: 1 });
+  }
+  function deckrail(G, F, xa, xb) { for (const s of [1, -1]) G.rail(steps(xa, xb, Math.round((xb - xa) / 8)).map((x) => [x, s * (F.Y(x, F.D) - 0.15), F.D]), { cut: true }, 8); }
+  // The forecastle deck fc: [x, height] with its aft wall.
+  function fore(S, F, [x, z], n) {
+    const xe = F.stem(z), y0 = F.Y(x, F.D), y1 = F.Y(x, z); decking(S.A, steps(0, 1, 9).map((u) => x + (xe - x) * (1 - Math.pow(1 - u, 1.5)) * 0.995), () => z, F.Y, { n, co: '#7E8F88' });
+    S.A([[x, y0, F.D], [x, y1, z], [x, -y1, z], [x, -y0, F.D]], { n, co: PALE, ref: [x + 9, 0, z] });
+  }
+  // A bow thruster: the mouths of the tunnel at both sides, radius r, with the propeller in it.
+  function thruster(S, F, x, z, r, n) {
+    const { A } = S, { Y } = F, w = Y(x, z);
+    for (const s of [1, -1]) {
+      const q = (a, r) => [x + r * Math.cos(a), s * (Y(x + r * Math.cos(a), z + r * Math.sin(a)) + 0.07), z + r * Math.sin(a)], m = 20, g = { n, nl: true, ref: [x, 0, z] };
+      for (let i = 0; i < m; i++) { const a = i / m * 2 * Math.PI, b = (i + 1) / m * 2 * Math.PI; A([q(a, r), q(b, r), q(b, r * 1.24), q(a, r * 1.24)], Object.assign({ co: '#D9D6CC' }, g)); A([[x, s * (w + 0.06), z], q(a, r), q(b, r)], Object.assign({ co: '#16232C' }, g)); }
+      for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2 + 0.4, p = (k, d) => { const u = q(a + d, r * k); return [u[0], u[1] + s * 0.05, u[2]]; }; A([p(0.15, -0.4), p(0.9, -0.28), p(0.9, 0.28), p(0.15, 0.4)], Object.assign({ co: '#B08D57', mt: METAL }, g)); }
+    }
+  }
+  // A free-fall lifeboat of length len on its ramp over the stern; z: the deck it stands on.
+  function freefall(S, G, x, z, len, o) {
+    const g = Object.assign({}, o, { co: STEEL }), th = 0.5, w = len * 0.13, c = [x + len * 0.5, 0, z + len * 0.62], at = (d, y) => [c[0] + d * Math.cos(th), y, c[2] + d * Math.sin(th) - len * 0.2]; boat(S, c, len, th, o);
+    for (const s of [1, -1]) { G.bar(at(-len * 0.5, s * w), at(len * 0.55, s * w), 0.14, g); for (const d of [-0.3, 0.5]) { const p = at(d * len, s * w); G.bar([p[0], p[1], z], p, 0.12, g); } }
+  }
+  // A cargo hatch from xa to xb, w to each side, coaming h high, k covers with ribs (part n; m: the part of the coaming). Returns the top.
+  function hatch(S, G, z, xa, xb, w, h, k, n, m, co) {
+    const c = (o) => Object.assign({ n: m, co: STEEL }, o), d = (xb - xa) / k, t = z + h;
+    for (const s of [1, -1]) G.slab([xa, Math.min(s * w, s * (w + 0.25)), z], [xb, Math.max(s * w, s * (w + 0.25)), t], c({ cut: true })); for (const x of [xa - 0.25, xb]) G.slab([x, -w - 0.25, z], [x + 0.25, w + 0.25, t], c());
+    for (let i = 0; i < k; i++) { const a = xa + d * i + 0.06, b = a + d - 0.12, o = { n, co: co || '#3E6480', tag: 1 }; G.slab([a, -w - 0.3, t], [b, w + 0.3, t + 0.5], o); for (const s of [1, -1]) for (let x = a + 1; x < b - 0.4; x += 1.4) G.slab([x, Math.min(s * (w + 0.3), s * (w + 0.42)), t + 0.05], [x + 0.2, Math.max(s * (w + 0.3), s * (w + 0.42)), t + 0.45], o); }
+    return t + 0.5;
+  }
+  // A container, its low corner at p, len long, with folds on the sides named in out ('-' starboard, '+' port); cool: with a cooling unit at the end that looks aft.
+  function box(G, [x, y, z], len, o, out, cool) {
+    o = Object.assign({ mt: MATTE }, o); G.slab([x, y, z], [x + len, y + 2.4, z + 2.55], o);
+    for (const [k, q] of [['-', y - 0.02], ['+', y + 2.42]]) if (out.includes(k)) for (let i = 1; i < 6; i++) { const a = x + len * i / 6; G.slab([a - 0.1, q - 0.02, z + 0.25], [a + 0.1, q + 0.02, z + 2.3], Object.assign({}, o, { co: '#5C6B75' })); }
+    if (cool) { G.slab([x - 0.05, y + 0.25, z + 0.3], [x, y + 2.15, z + 2.3], Object.assign({}, o, { co: '#8C979D' })); G.slab([x - 0.1, y + 0.6, z + 1.3], [x - 0.05, y + 1.8, z + 2.1], Object.assign({}, o, { co: INK })); }
   }
