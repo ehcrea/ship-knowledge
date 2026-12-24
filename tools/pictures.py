@@ -93,6 +93,6 @@ if __name__ == '__main__':
         k = W / 240
         ring = f'<rect x="{x - 2 * k:.1f}" y="{y - 2 * k:.1f}" width="{w + 4 * k:.1f}" height="{h + 4 * k:.1f}" rx="{5 * k:.1f}" fill="#E07B2A" fill-opacity=".10" stroke="#E07B2A" stroke-width="{2.6 * k:.1f}"></rect>'
         d = svg('is.' + ship + {'side': '', 'top': 'T', 'front': 'F', 'rear': 'R'}[view])
-        d = d.replace('viewBox="0 0 1000 340"', f'viewBox="{X:.1f} {Y:.1f} {W:.1f} {H:.1f}"', 1)
+        d = re.sub(r'viewBox="(?:0 0 1000|220 0 560) 340"', f'viewBox="{X:.1f} {Y:.1f} {W:.1f} {H:.1f}"', d, count=1)   # front and rear views have a closer frame
         words.append((g['id'], d[:-6] + ring + '</svg>'))
     shoot(words, 240, 96, 'words')

@@ -129,7 +129,55 @@ def tanker():
     deck = f'<rect x="189" y="132" width="28" height="20" fill="#C9BFA9" stroke="{N}" stroke-width="1"></rect><path d="M193 150 v-8 h20 v8 Z" fill="{GREY}"></path>'
     man = ''.join(f'<path d="M{x} 160 v-7 h10 v7" fill="{GREY}" stroke="{N}" stroke-width="1"></path><path d="M{x + 5} 153 v-4" stroke="{N}" stroke-width="1.6"></path>' for x in (300, 420, 480, 640, 700, 820))
     pipes = f'<path d="M270 156 H862" stroke="{STEEL}" stroke-width="3"></path><path d="M270 152 H862" stroke="{RED}" stroke-width="1.6"></path>' + ''.join(f'<circle cx="{x}" cy="156" r="2.6" fill="{GOLD}" stroke="{N}" stroke-width=".9"></circle>' for x in range(330, 860, 66))
-    return {'over': h + deck + pipes + man + winch(905, 148) + bitts(936, 146) + bitts(66, 160)}
+    er = cut(132, 178, 98, 82, f'<path d="M134 206 H228" stroke="{GREY}" stroke-width="2.4"></path>' + rail(136, 226, 205, 8, GREY) + D.genset(142, 212, 78, 46))
+    return {'in': er, 'over': h + deck + pipes + man + winch(905, 148) + bitts(936, 146) + bitts(66, 160)}
+
+
+def vlcc():
+    # inside: web frames, a ladder, the suction pipe and heating coils in every tank, the floors of the double bottom, levels in the engine room
+    t = ''
+    for i in range(5):
+        x = 236 + i * 122
+        t += '<path d="' + ' '.join(f'M{x + k} 167 V267' for k in (24, 47, 71, 94)) + f'" stroke="{W}" stroke-opacity=".13" stroke-width="3"></path><path d="M{x + 1} 186 h116" stroke="{GOLD}" stroke-opacity=".75" stroke-width="1.6"></path>'
+        t += f'<path d="M{x + 7} 167 V266 M{x + 12} 167 V266 ' + ' '.join(f'M{x + 7} {y} h5' for y in range(172, 266, 6)) + f'" stroke="{STEEL}" stroke-width="1"></path>'
+        t += f'<path d="M{x + 107} 160 V262 M{x + 101} 262 h12 M{x + 98} 266 h18" stroke="{STEEL}" stroke-width="2.6"></path><path d="M{x + 18} 264 ' + ' '.join('q4 -5 8 0' for _ in range(9)) + f'" stroke="{RED}" stroke-width="1.5" fill="none"></path>'
+    t += '<path d="' + ' '.join(f'M{x} 269 V285' for x in range(256, 846, 20) if abs(x - 740) > 14) + f'" stroke="{INK}" stroke-opacity=".45" stroke-width="1.6"></path>'
+    t += f'<path d="M76 196 H172 M98 218 H122 M156 218 H172" stroke="{GREY}" stroke-width="2.4"></path>' + rail(76, 172, 195, 8, GREY) + f'<rect x="82" y="184" width="22" height="11" rx="1.5" fill="#5E7F6A" stroke="{N}" stroke-width=".9"></rect><rect x="134" y="184" width="22" height="11" rx="1.5" fill="#5E7F6A" stroke="{N}" stroke-width=".9"></rect>'
+    # on deck: tank hatches, pressure valves, winches, the gauge on the manifold, doors, radars, a satellite dome
+    o = ''.join(f'<path d="M{x} 160 v-6 h13 v6 Z" fill="{GREY}" stroke="{N}" stroke-width="1"></path><path d="M{x - 2} 154 h17" stroke="{N}" stroke-width="2"></path><path d="M{x + 26} 160 V146" stroke="{PALE}" stroke-width="2.4"></path><circle cx="{x + 26}" cy="145" r="2.8" fill="{RED}" stroke="{N}" stroke-width=".8"></circle>' for x in (262, 384, 640, 780))
+    o += winch(448, 160) + winch(706, 160) + winch(905, 149) + bitts(940, 147) + bitts(66, 160) + rail(856, 890, 150) + floors(64, 164, (102, 120, 139)) + door(70, 159) + door(150, 159) + buoy(118, 150) + buoy(142, 150)
+    o += f'<path d="M84 64 V52 M76 54 h16" stroke="{N}" stroke-width="1.8"></path><circle cx="136" cy="59" r="4.5" fill="{W}" stroke="{N}" stroke-width="1"></circle><path d="M176 160 v-15 h18 v15 Z" fill="{PALE}" stroke="{N}" stroke-width="1.2"></path>' + door(182, 159, 6, 11)
+    o += ''.join(f'<circle cx="{x}" cy="146" r="4.2" fill="none" stroke="{GOLD}" stroke-width="1.6"></circle>' for x in (500, 532))
+    return {'over': t + o}                                   # this hull is drawn with its own cut, over anything put inside
+
+
+# the same for the view from above, on the deck and below the numbered dots
+def deck(rows, hatch, valve, extra=''):
+    """Tank hatches and pressure valves in rows across the deck; rows: x of every row of tanks."""
+    o = ''
+    for x in rows:
+        o += ''.join(f'<circle cx="{F(x + hatch[0])}" cy="{186 + s * y}" r="4.6" fill="{GREY}" stroke="{N}" stroke-width="1"></circle><circle cx="{F(x + hatch[0])}" cy="{186 + s * y}" r="1.8" fill="{STEEL}"></circle>' for y in hatch[1:] for s in (1, -1))
+        o += ''.join(f'<circle cx="{F(x + valve[0])}" cy="{186 + s * y}" r="2.8" fill="{RED}" stroke="{N}" stroke-width=".9"></circle>' for y in valve[1:] for s in (1, -1))
+    return o + extra
+
+
+def drum(x, y):
+    return f'<rect x="{x - 9}" y="{y - 5}" width="18" height="10" rx="2" fill="{GREY}" stroke="{N}" stroke-width="1"></rect><path d="M{x - 4} {y - 5} v10 M{x} {y - 5} v10 M{x + 4} {y - 5} v10" stroke="{GOLD}" stroke-width="1.6"></path>'
+
+
+def flanges(x0, x1, n, y):
+    w = (x1 - x0) / (n - 1)
+    return ''.join(f'<path d="M{F(x0 + w * i)} {186 - y} V{186 + y}" stroke="{RED}" stroke-width="2.2"></path><path d="M{F(x0 + w * i - 2.6)} {186 - y} h5.2 M{F(x0 + w * i - 2.6)} {186 + y} h5.2" stroke="{N}" stroke-width="2.4"></path>' for i in range(n))
+
+
+def vlccT():
+    lines = '<path d="' + ' '.join(f'M{x} 104 V268' for x in (354, 476, 598, 720)) + f' M232 150 H846 M232 222 H846" stroke="{N}" stroke-opacity=".28" stroke-width="1.6" stroke-dasharray="7 5"></path>'
+    return lines + deck((236, 358, 480, 602, 724), (92, 24, 58), (24, 58), drum(290, 117) + drum(290, 255) + drum(412, 117) + drum(412, 255) + drum(662, 117) + drum(662, 255) + drum(778, 117) + drum(778, 255) + flanges(505, 526, 4, 58))
+
+
+def tankerT():
+    lines = '<path d="' + ' '.join(f'M{x} 104 V268' for x in (383, 503, 623, 743)) + f'" stroke="{N}" stroke-opacity=".28" stroke-width="1.6" stroke-dasharray="7 5"></path>'
+    return lines + deck((262, 382, 502, 622, 742), (64, 50), (96, 50), drum(300, 255) + drum(474, 117) + drum(474, 255) + drum(738, 117) + drum(738, 255) + flanges(541, 579, 6, 54))
 
 
 def drillship():
@@ -174,7 +222,8 @@ def frames(i):
     return ''.join(out)
 
 
-EXTRA = {'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso}
+EXTRA = {'vlcc': vlcc, 'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso}
+TOP = {'vlccT': vlccT, 'tankerT': tankerT}
 
 
 def fine(i, g):
@@ -248,6 +297,8 @@ def top(i, g):
             x = a + L * t; c = column(pts, x)
             if c and c[1] - c[0] > 40:
                 out += ''.join(f'<rect x="{F(x - 6)}" y="{F(y - 2)}" width="12" height="4" rx="1" fill="{GREY}"></rect><circle cx="{F(x - 3.5)}" cy="{F(y)}" r="2.3" fill="{N}"></circle><circle cx="{F(x + 3.5)}" cy="{F(y)}" r="2.3" fill="{N}"></circle>' for y in (c[0] + 7, c[1] - 7))
+
+    out += TOP.get(i, str)()
 
     def shade(q):
         w, h = float(q.group(3)), float(q.group(4)); k = 6 if q.group(6) == '1.6' else 3.5

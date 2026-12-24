@@ -1,61 +1,278 @@
-  // ---------------- more whole ships, in metres: x forward from the stern, y to port, z up. Installed inside H3D by hull3d.py.
-  const clamp = (a) => Math.max(0, Math.min(1, a)), soft = (a) => { a = clamp(a); return a * a * (3 - 2 * a); };
-  // the start of a ship: k makes small ships as large in the scene as big ones, X0 is the point the model turns about
-  function yard(X0, k, EX) {
-    const W = (x, y, z) => [y * k, z * k, (x - X0) * k], exOf = (o) => { const d = EX[o.n] || [0, 0, 0]; return [d[1] * k, d[2] * k, d[0] * k]; }, { polys, add } = builder(exOf);
-    const A = (pts, o) => add(pts.map((p) => W(p[0], p[1], p[2])), o, o.ref ? W(o.ref[0], o.ref[1], o.ref[2]) : null);
-    // cut: which plates peel level lv takes away, by the middle of the plate in ship axes. ANCH: where the numbers stand
-    const done = (ANCH, rest) => {
-      const anch = {}, tag = {}, open = {}; for (const n in ANCH) anch[n] = [W(...ANCH[n]), exOf({ n: +n })];
-      for (const q of polys) if (!q.tag) open[q.n0] = 1; else tag[q.n0] = Math.min(tag[q.n0] || 99, q.tag);
-      for (const n in tag) if (open[n]) delete tag[n];
-      return Object.assign({ polys, anch, tag, sp: 0.25 }, rest);
+// The first four whole ships in 3D, in metres: x forward from the stern, y to port, z up.
+(window.SK3D = window.SK3D || {}).ships = (K) => {
+  const { INK, KEEL, MATTE, METAL, PALE, SEABLUE, builder, clamp, cross, decking, gear, norm, panes, plating, screw, shapes, soft, steps, sub, wing, yard } = K;
+  // ---------------- the bulk carrier, in metres: x forward from the transom, y to port, z up from the keel. A Panamax type
+  // ship, 229 m long and 32.2 m wide. Everything in the hull goes through P, so the holds follow the plating at the ends.
+  function bulk() {
+    const DP = 20, FC = 22.8, H = 16.1, HJ = H - 0.1, WLZ = 14.2, X0 = 114, LO = 40, HI = 202, NH = 7, HL = (HI - LO) / NH, XA = 16, XF = 207;
+    const W = (x, y, z) => [y, z, x - X0];
+    // Spread apart: how far each part moves, in ship axes (forward, port, up).
+    const EXB = { 1: [0, 0, 14], 6: [0, 0, 20], 7: [0, 0, 34], 13: [-16, 0, 14], 11: [0, 0, 9], 9: [-14, 0, 0], 10: [-26, 0, 0], 12: [16, 0, 0], 15: [0, 0, 6] };
+    const exOf = (o) => { const d = EXB[o.host || o.n] || [0, 0, 0]; return [d[1], d[2], d[0]]; };
+    const { polys, add } = builder(exOf);
+    const A = (pts, o) => { const w = []; for (const p of pts) w.push([p[1], p[2], p[0] - X0]); add(w, o, o.ref ? W(o.ref[0], o.ref[1], o.ref[2]) : null); };
+    const { rbox, rod, turned, loft, tube } = shapes(A, W);
+    const IN = '#B9C3C8', TANKC = '#C9D9E2', HOLDC = '#D9D2C1', DECK = '#8C979D', WHITE = '#ECEAE3', GL = '#22323D', RED = '#7A2E1F', BLUE = '#1C3A4F', STEEL = '#5C6B75', DARK = '#3A4650', ORANGE = '#E8762B', RAIL = '#D5D2C8';
+    const clamp = (a) => Math.max(0, Math.min(1, a)), sm = (a) => { a = clamp(a); return a * a * (3 - 2 * a); };
+
+    // ---- the hull form: half breadth Y(x, z) between the stern line aft(z) and the stem line stem(z)
+    const ent = (z) => (z < 11 ? 219 + 2.5 * sm(z / 11) : 221.5 + 7.5 * Math.pow((z - 11) / 12.9, 1.9));
+    const be = (z) => 1 - Math.pow((z - 5.7) / (z < 5.7 ? 5.72 : 4.9), 2), stem = (z) => Math.max(ent(z), be(z) > 0 ? 219.5 + 8 * Math.sqrt(be(z)) : 0);
+    const aft = (z) => (z < 9.6 ? 9.5 + 3.5 * Math.pow(1 - Math.min(1, z / 3), 2) : z < 12 ? 9.5 * (1 - (z - 9.6) / 2.4) : 0);
+    const yAft = (z) => (z < 9.6 ? (0.4 + Math.exp(-Math.pow((z - 4.6) / 1.3, 2))) * (1 - sm(z - 8.6)) : z < 12 ? 0 : 13.8 * Math.pow(1 - Math.pow(1 - clamp((z - 12) / 8), 2.4), 0.6));
+    function Y(x, z) {
+      const h = Math.min(1, z / DP), xb = 180 + 10 * h, xr = 80 - 34 * Math.min(1, z / 16);
+      if (x > xb) {
+        const s = clamp((x - xb) / (ent(z) - xb)), m = H * Math.pow(1 - Math.pow(s, 1.9 + 0.8 * h), 0.95 - 0.42 * h);
+        const b = 2.9 * Math.pow(Math.max(0, be(z) - Math.pow(Math.max(0, x - 219.5) / 8, 2)), 0.62) * sm((x - 203) / 12);
+        return Math.cbrt(m * m * m + b * b * b);
+      }
+      if (x < xr) {
+        const s = clamp((x - aft(z)) / (xr - aft(z))), w = sm((z - 2) / 9), a = yAft(z);
+        return a + (H - a) * ((1 - w) * sm(s) + w * (1 - Math.pow(1 - s, 3.2)));
+      }
+      return H;
+    }
+    // a point of the ship at station x, from the point (y, z) of the midship section. The hatches stay straight.
+    const P = (x, y, z) => [x, z >= DP - 1e-6 && Math.abs(y) < 9.1 ? y : y / H * Y(x, z), z];
+    const BASE = [[0, 0], [4.5, 0], [9, 0]]; for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; BASE.push([H - 2.6 + 2.6 * Math.sin(a), 2.6 - 2.6 * Math.cos(a)]); }
+    for (const z of [3.6, 4.6, 5.8, 7, 8.2, 9.1, 9.6, 10, 10.4, 10.8, 11.4, 12, 12.12, 12.5, 13.2, WLZ, WLZ + 0.35, 16, 18, DP]) BASE.push([H, z]);
+    const HB = []; for (let i = 0; i <= NH; i++) HB.push(LO + i * HL);
+    // stations: columns that run out to the stern line and to the stem, closer together towards the ends, and straight ones between
+    const STA = [], NA = 10, NF = 17;
+    for (let i = NA; i > 0; i--) { const u = 1 - Math.pow(1 - i / NA, 1.6); STA.push((z) => XA - u * (XA - aft(z))); }
+    const MID = [XA]; for (let x = XA + 3; x < LO - 1; x += 3) MID.push(x);
+    for (let h = 0; h < NH; h++) { const n = h === 0 ? 6 : h === 1 ? 4 : h === NH - 1 ? 5 : 1; for (let j = 0; j < n; j++) MID.push(HB[h] + HL * j / n); } MID.push(HI, HI + 2.5);
+    for (const x of MID) STA.push(() => x);
+    const F0 = STA.length; for (let i = 0; i <= NF; i++) { const u = 1 - Math.pow(1 - i / NF, 1.7); STA.push((z) => XF + u * (stem(z) - XF)); }
+    const pt = (i, k) => P(STA[i](BASE[k][1]), BASE[k][0], BASE[k][1]), mir = (q) => q.map(([x, y, z]) => [x, -y, z]);
+    // a strip of plating between two stations: port then starboard, outer side by the winding
+    const strip = (q, o) => { A(q.slice().reverse(), o); A(mir(q), o); };
+    const area = (q) => { let s = [0, 0, 0]; for (let i = 1; i < q.length - 1; i++) { const c = cross(sub(q[i], q[0]), sub(q[i + 1], q[0])); s = s.map((v, k) => v + c[k]); } return Math.hypot(...s); };
+
+    // shell, with the bulb as part 12, and the plates that close it aft: the end of the skeg and the transom
+    const shellC = (z) => (z < WLZ - 0.1 ? RED : z < WLZ + 0.2 ? '#D9D6CC' : BLUE), LAST = BASE.length - 1;
+    for (let i = 1; i < STA.length; i++) for (let k = 0; k < LAST; k++) {
+      const q = [pt(i - 1, k), pt(i, k), pt(i, k + 1), pt(i - 1, k + 1)]; if (area(q) < 1e-4) continue;
+      strip(q, { n: i > F0 + 5 && BASE[k][1] < 10.3 ? 12 : 0, co: shellC(BASE[k][1]), ci: IN, cut: true, sm: 'shell', lim: 0.4 });
+    }
+    for (let k = 0; k < LAST; k++) { const a = pt(0, k), b = pt(0, k + 1), q = [a, b, [b[0], -b[1], b[2]], [a[0], -a[1], a[2]]]; if (area(q) > 1e-3) A(q, { co: shellC(BASE[k][1]), ci: IN, ref: [30, 0, 12], sm: 'transom' }); }
+    // decks outside the hold area, in halves
+    const deckHalf = (xa, xb, z, o) => {
+      const a = [xa, Y(xa, z), z], b = [xb, Y(xb, z), z];
+      for (const sg of [1, -1]) { const q = [[xa, 0, z], [xb, 0, z], [xb, b[1] * sg, z], [xa, a[1] * sg, z]]; if (area(q) > 1e-3) A(q, Object.assign({ co: DECK, ci: IN, ref: [(xa + xb) / 2, 0, z - 5] }, o)); }
     };
-    const cut = (lv, f) => { for (const q of polys) if (q.cut && !q.tag && f(q.c[2] / k + X0, q.c[0] / k, q.c[1] / k)) q.tag = lv; };
-    return Object.assign({ W, A, polys, done, cut }, shapes(A, W));
-  }
-  // The plating of a hull. f: Y(x, z) half breadth, aft(z) and stem(z) its ends, XA to XF the part with upright frames, BASE [[y / half breadth, z], ...]
-  // up to a level below the deck, top(x) the upper edge, up: rows from there to the edge, look(x, z): colour and part.
-  function plating(A, f) {
-    const { Y, BASE, XA, XF } = f, NB = BASE.length, zu = BASE[NB - 1][1], up = f.up || 3, K = NB + up, ST = [];
-    for (let i = f.NA; i > 0; i--) { const u = 1 - Math.pow(1 - i / f.NA, 1.6); ST.push((z) => XA - u * (XA - f.aft(z))); }
-    for (let i = 0; i <= f.NM; i++) ST.push(() => XA + (XF - XA) * i / f.NM);
-    for (let i = 1; i <= f.NF; i++) { const u = 1 - Math.pow(1 - i / f.NF, 1.7); ST.push((z) => XF + u * (f.stem(z) - XF)); }
-    const pt = (i, k) => { let z = BASE[Math.min(k, NB - 1)][1], x = ST[i](z); if (k >= NB) for (let n = 0; n < 6; n++) { z = zu + (f.top(x) - zu) * (k - NB + 1) / up; x = ST[i](z); } return [x, Y(x, z) * (k < NB ? BASE[k][0] : 1), z]; };
-    const G = ST.map((_, i) => Array.from({ length: K }, (_, k) => pt(i, k))), big = (q) => { let s = [0, 0, 0]; for (let i = 1; i < 3; i++) { const c = cross(sub(q[i], q[0]), sub(q[i + 1], q[0])); s = s.map((v, k) => v + c[k]); } return Math.hypot(...s) > 1e-5; };
-    for (let i = 1; i < ST.length; i++) for (let k = 1; k < K; k++) {
-      const q = [G[i - 1][k - 1], G[i][k - 1], G[i][k], G[i - 1][k]]; if (!big(q)) continue; const c = q.map((p) => p[0]).reduce((a, b) => a + b) / 4, z = q.map((p) => p[2]).reduce((a, b) => a + b) / 4;
-      const o = Object.assign({ ci: '#B9C3C8', cut: true, sm: 'shell', lim: 0.4 }, f.look(c, z)); A(q.slice().reverse(), o); A(q.map(([x, y, z]) => [x, -y, z]), o);
+    for (let i = 1; i < STA.length; i++) { const a = STA[i - 1](DP), b = STA[i](DP); if (b <= LO + 1e-6 || a >= HI - 1e-6) deckHalf(a, b, DP, {}); }
+    // forecastle: sides, deck, bulwark round the stem and the aft wall with its doors
+    const FCN = { n: 11 }, D11 = '#7E8F88';
+    for (let i = F0 + 1; i < STA.length; i++) {
+      const zs = [DP, 21.4, FC].concat(i > F0 + 4 ? [FC + 1.1] : []), f = (j, z) => { const x = STA[j](z); return [x, Y(x, z), z]; };
+      for (let k = 1; k < zs.length; k++) { const q = [f(i - 1, zs[k - 1]), f(i, zs[k - 1]), f(i, zs[k]), f(i - 1, zs[k])]; if (area(q) > 1e-4) strip(q, { n: 11, co: BLUE, ci: k > 2 ? WHITE : IN, sm: 'shell', lim: 0.4 }); }
+      deckHalf(STA[i - 1](FC), STA[i](FC), FC, { n: 11, co: D11 });
     }
-    for (let k = 1; k < K; k++) { const [a, b] = [G[0][k - 1], G[0][k]], q = [a, b, [b[0], -b[1], b[2]], [a[0], -a[1], a[2]]]; if (big(q)) A(q, Object.assign({ ci: '#B9C3C8', sm: 'transom' }, f.look(a[0], (a[2] + b[2]) / 2), { ref: [XA, 0, (a[2] + b[2]) / 2] })); }
-    return { edge: G.map((g) => g[K - 1]) };
-  }
-  // a deck between stations xs at the height z(x), from inner(x) (an opening round the centre line) out to the side
-  function decking(A, xs, z, Y, o, inner) {
-    for (let i = 1; i < xs.length; i++) for (const s of [1, -1]) {
-      const [a, b] = [xs[i - 1], xs[i]], m = (a + b) / 2, r = inner ? inner(m) : 0, e = (x, y) => [x, s * y, z(x)]; if (Y(a, z(a)) <= r + 1e-3 && Y(b, z(b)) <= r + 1e-3) continue;
-      A([e(a, r), e(b, r), e(b, Math.max(r, Y(b, z(b)))), e(a, Math.max(r, Y(a, z(a))))], Object.assign({ co: '#8C979D', ci: '#B9C3C8', ref: [m, 0, z(m) - 50], sm: 'deck', cut: true }, o));
+    { const a = Y(XF, DP), b = Y(XF, FC); A([[XF, a, DP], [XF, b, FC], [XF, -b, FC], [XF, -a, DP]], { n: 11, co: WHITE, ci: IN, ref: [215, 0, 21] });
+      for (const y of [-6, 6]) A([[XF - 0.05, y - 0.45, DP + 0.2], [XF - 0.05, y + 0.45, DP + 0.2], [XF - 0.05, y + 0.45, DP + 2.1], [XF - 0.05, y - 0.45, DP + 2.1]], { n: 11, co: STEEL, nl: true, ref: [215, y, 21] }); }
+
+    const { bar, cyl, slab, rail, stairs, winch, bollard, fairlead, mushroom } = gear(A, { rbox, turned }, Y);
+    // ---- the cargo area, hold by hold
+    const CUT = { cut: true };
+    for (let h = 0; h < NH; h++) {
+      const a = HB[h], b = HB[h + 1], xm = (a + b) / 2, ha = a + 2.7, hb = b - 2.7, xs = MID.filter((x) => x >= a - 1e-6 && x <= b + 1e-6);
+      for (let i = 1; i < xs.length; i++) {
+        const c = xs[i - 1], d = xs[i], q = (y0, z0, y1, z1) => [P(c, y0, z0), P(d, y0, z0), P(d, y1, z1), P(c, y1, z1)];
+        strip(q(9, DP, H, DP), { co: DECK, ci: IN, ref: [xm, 0, 10], cut: true });
+        // tank top, hopper and topside tank slopes, duct keel
+        strip(q(0, 1.9, 8.6, 1.9), { n: 14, co: '#A9B3B8', ci: TANKC, ref: [xm, 0, 0], cut: true });
+        for (const sg of [1, -1]) {
+          const m = (p) => p.map(([x, y, z]) => [x, y * sg, z]);
+          A(m(q(8.6, 1.9, HJ, 7.6)), { n: 4, co: HOLDC, ci: TANKC, ref: [xm, 15 * sg, 3], cut: true });
+          A(m(q(HJ, 14.8, 9, DP)), { n: 3, co: HOLDC, ci: TANKC, ref: [xm, 15 * sg, 19], cut: true });
+          A(m(q(1, 0, 1, 1.9)), { n: 17, co: '#AEBAC1', ref: [xm, 0, 0.9] });
+        }
+      }
+      for (const [x0, x1] of [[a, ha], [hb, b]]) strip([[x0, 0, DP], [x1, 0, DP], [x1, 9, DP], [x0, 9, DP]], { co: DECK, ci: IN, ref: [xm, 0, 10], cut: true });
+      // hatch coaming with its top bar and brackets
+      const CO = { n: 15, co: STEEL, ci: DECK, ref: [xm, 0, 20.8] }, zc = DP + 1.7;
+      for (const sg of [1, -1]) {
+        A([[ha, 9 * sg, DP], [hb, 9 * sg, DP], [hb, 9 * sg, zc], [ha, 9 * sg, zc]], CO);
+        A([[ha - 0.35, 9 * sg, zc], [hb + 0.35, 9 * sg, zc], [hb + 0.35, 9.35 * sg, zc], [ha - 0.35, 9.35 * sg, zc]], { n: 15, co: DARK, nl: true, ref: [xm, 0, 18] });
+        for (let j = 0; j <= 8; j++) { const x = ha + (hb - ha) * j / 8; A([[x, 9 * sg, DP], [x, 9.7 * sg, DP], [x, 9.3 * sg, zc], [x, 9 * sg, zc]], { n: 15, co: STEEL }); }
+      }
+      for (const x of [ha, hb]) {
+        A([[x, -9, DP], [x, 9, DP], [x, 9, zc], [x, -9, zc]], CO); const e = x < xm ? -1 : 1;
+        for (let j = -4; j <= 4; j++) A([[x, j * 2, DP], [x + e * 0.6, j * 2, DP], [x + e * 0.25, j * 2, zc], [x, j * 2, zc]], { n: 15, co: STEEL });
+      }
+      // hatch cover: two side-rolling panels with stiffeners and wheels
+      const c0 = ha - 0.3, c1 = hb + 0.3, slope = (p) => [p[0], p[1], p[2] - Math.abs(p[1]) * 0.045], CV = { n: 1, co: '#4A5A66', tag: 1 };
+      for (const sg of [1, -1]) {
+        const y0 = sg > 0 ? 0.04 : -9.4, y1 = sg > 0 ? 9.4 : -0.04;
+        rbox([c0, y0, zc + 0.45], [c1, y1, zc + 1.45], 0.14, CV, '2-', 1, slope);
+        for (let j = 0; j < 6; j++) { const x = c0 + (c1 - c0) * (j + 0.5) / 6; slab([x - 0.09, y0 + 0.3, zc + 1.4], [x + 0.09, y1 - 0.3, zc + 1.6], { n: 1, co: '#3F4C56', tag: 1 }, slope); }
+        for (const x of [c0 + 0.9, c1 - 0.9]) for (const y of [2, 8.4]) cyl([0, sg * y, zc + 0.35], 0, (x < xm ? c0 : c1) - 0.14, (x < xm ? c0 : c1) + 0.14, 0.33, { n: 1, co: '#2B353D', tag: 1 }, 9);
+      }
+      // side frames with their brackets
+      for (let j = 0; j < 7; j++) for (const sg of [1, -1]) {
+        const x = a + (j + 0.5) * HL / 7, F = (y, z) => { const p = P(x, y, z); return [p[0], p[1] * sg, z]; }, o = { n: 16, co: '#566672', cut: true };
+        A([F(HJ, 7.6), F(HJ, 9.4), F(H - 0.65, 9.4), F(H - 1.5, 6.46)], o); A([F(HJ, 9.4), F(HJ, 13), F(H - 0.65, 13), F(H - 0.65, 9.4)], o); A([F(HJ, 13), F(HJ, 14.8), F(H - 1.5, 15.9), F(H - 0.65, 13)], o);
+      }
+      // ore in every other hold, as it is loaded at sea
+      if (h % 2) {
+        const N = 8, M = 7, zt = (u, v) => 1.9 + 5.6 * Math.pow(Math.max(0, 1 - Math.pow(Math.abs(u), 2.6)) * Math.max(0, 1 - v * v), 0.8), g = (i, j) => { const u = i / N * 2 - 1, v = j / M; return P(a + 1.3 + (HL - 2.6) * i / N, 8.5 * v, zt(u, v)); };
+        for (let i = 0; i < N; i++) for (let j = 0; j < M; j++) for (const sg of [1, -1]) { const q = [g(i, j), g(i + 1, j), g(i + 1, j + 1), g(i, j + 1)].map(([x, y, z]) => [x, y * sg, z]); A(q, { n: 2, co: '#8A6E4B', ref: [xm, 0, -20], nl: true, cut: true, sm: 'ore' + h }); }
+      }
+      // on deck beside the hatch: air pipes of the wing tanks, access hatches, pipes along the coaming
+      for (const sg of [1, -1]) {
+        for (const x of [a + 1.2, b - 5]) { const y = sg * 14.2 * Math.min(1, Y(x, DP) / H); tube([[x, y, DP], [x, y, DP + 0.75], [x + 0.25, y, DP + 1], [x + 0.5, y, DP + 0.75]], 0.13, Object.assign({ co: RAIL }, CUT), 6, 1); }
+        slab([xm - 0.5, sg * 12.4 - 0.5, DP], [xm + 0.5, sg * 12.4 + 0.5, DP + 0.6], Object.assign({ co: STEEL }, CUT));
+        cyl([0, sg * 10.5, DP + 0.4], 0, a, b, 0.16, Object.assign({ co: sg > 0 ? '#A9B4BA' : '#7F8F6A' }, CUT), 8);
+      }
+      // cross deck: ventilators and the way down into the hold
+      for (const sg of [1, -1]) { mushroom(a + 1.3, sg * 6.5, DP, 0.42, CUT); slab([a + 0.7, sg * 3 - 0.55, DP], [a + 1.8, sg * 3 + 0.55, DP + 0.75], Object.assign({ co: STEEL }, CUT)); }
     }
+    // rails along the main deck, following the deck edge
+    for (const sg of [1, -1]) { const e = (x) => [x, sg * (Y(x, DP) - 0.15), DP]; rail(MID.filter((x) => x >= LO).concat([XF - 0.3]).map(e), CUT, 3.8); rail([0.3, 3, 7, 12, 18, 26, 33, LO].map(e), {}, 2.4); }
+    rail([[0.25, -(Y(0.3, DP) - 0.15), DP], [0.25, Y(0.3, DP) - 0.15, DP]], {}, 2.4);
+    // transverse bulkheads, the ends of the wing tanks, and floors in the double bottom
+    const half = (pts, x, sg) => pts.map(([y, z]) => { const p = P(x, y, z); return [x, p[1] * sg, z]; });
+    for (const x of HB) for (const sg of [1, -1]) {
+      A(half([[0, 1.9], [8.6, 1.9], [HJ, 7.6], [HJ, 9.6], [HJ, 12], [HJ, 14.8], [9, DP], [0, DP]], x, sg), { n: 5, co: '#A7B8C2', cut: true });
+      if (x === LO || x === HI) {
+        A(half([[8.6, 1.9], [HJ, 7.6], [HJ, 4.6], [H - 0.2, 1.9]], x, sg), { n: 4, co: TANKC, cut: true });
+        A(half([[H, 14.8], [9, DP], [H, DP]], x, sg), { n: 3, co: TANKC, cut: true });
+      }
+    }
+    const BIL = BASE.filter((q) => q[1] < 1.9).slice(3), IB = Math.min(...BASE.filter((q) => q[1] >= 1.9).map((q) => q[0]));
+    for (let i = 0; i <= 42; i++) for (const sg of [1, -1]) A(half([[0, 0], ...BIL, [IB - 0.1, 1.9], [0, 1.9]], LO + i * (HI - LO) / 42, sg), { n: 14, co: '#CFD8DC', cut: true });
+
+    // ---- engine room: main engine with its cylinders, and the shaft
+    rbox([27.5, -1.8, 3.4], [38.8, 1.8, 6.4], 0.3, { n: 8, co: '#5C6B75' }); rbox([27.8, -2, 6.4], [38.5, 2, 11.4], 0.3, { n: 8, co: '#6C7A84' });
+    for (let i = 0; i < 5; i++) rod([29.2 + i * 2, 0, 0], 2, 11.4, 13.2, 0.8, { n: 8, co: '#A9B4BA', mt: METAL }, 20);
+    rod([0, 2.6, 12], 0, 28, 38.2, 0.7, { n: 8, co: '#B4C8D3', mt: METAL }, 20);
+    rod([0, 0, 4.6], 0, 9.2, 27.6, 0.4, { n: 8, co: '#8C979D', mt: METAL }, 16);
+
+    // ---- under the stern. Propeller: hub with its cap and four twisted blades
+    turned([0, 0, 4.6], 0, [[5.9, 0], [6.1, 0.35], [6.6, 0.62], [7.2, 0.78], [9.5, 0.95]], { n: 9, co: '#A07F4C' }, 24);
+    for (let i = 0; i < 4; i++) {
+      const a0 = Math.PI / 4 + i * Math.PI / 2, NR = 8, NC = 4;
+      loft(Array.from({ length: NR + 1 }, (_, j) => {
+        const u = j / NR, r = 0.6 + 2.95 * u, th = Math.atan2(4.9, 2 * Math.PI * r), c = (0.75 + 1.75 * Math.pow(Math.sin(Math.PI * Math.min(1, 0.12 + 0.82 * u)), 0.8)) * Math.sqrt(Math.max(0.02, 1 - Math.pow(u, 7)));
+        return Array.from({ length: NC + 1 }, (_, k) => { const s = (k / NC - 0.5) * c + 0.35 * u * u, q = a0 + s * Math.cos(th) / r; return [7.9 + s * Math.sin(th), r * Math.cos(q), 4.6 + r * Math.sin(q)]; });
+      }), { n: 9, co: '#B08D57', ci: '#B08D57' });
+    }
+    // rudder: a wing section on its horn
+    { const sec = (x0, c, w, z) => { const r = []; for (let i = 0; i <= 24; i++) { const a = i / 24 * 2 * Math.PI, s = (1 - Math.cos(a)) / 2, y = w * (1.48 * Math.sqrt(s) - 0.63 * s - 1.76 * s * s + 1.42 * s * s * s - 0.51 * s * s * s * s); r.push([x0 - c * s, a < Math.PI ? y : -y, z]); } return r; };
+      const cap = (r, z, o, k) => A(r.slice(0, -1), Object.assign({ nl: true, ref: [r[0][0] - 1, 0, z + k] }, o)), o = { n: 10, co: RED };
+      const r0 = sec(5.1, 3.7, 0.9, 1.2), r1 = sec(5.5, 4.6, 1.1, 9.3); loft([r0, r1], o); cap(r0, 1.2, o, 1); cap(r1, 9.3, o, -1);
+      const h0 = sec(6, 2, 0.75, 5.6), h1 = sec(6.6, 3.2, 1.15, 10.9); loft([h0, h1], o); cap(h0, 5.6, o, 1); }
+
+    // ---- accommodation: five decks, wheelhouse with wings, windows, rails, stairs and the mast
+    const N6 = { n: 6 }, TW = 2.8, x0 = 20, x1 = 33, yh = 11.5, ZB = DP + 5 * TW, win = (p, ref) => A(p, { n: 6, co: GL, nl: true, ref });
+    const wx = (x, y, z, w, h, s) => win([[x, y - w / 2, z], [x, y + w / 2, z], [x, y + w / 2, z + h], [x, y - w / 2, z + h]], [x - s, y, z]), wy = (x, y, z, w, h, s) => win([[x - w / 2, y, z], [x + w / 2, y, z], [x + w / 2, y, z + h], [x - w / 2, y, z + h]], [x, y - s, z]);
+    for (let t = 0; t < 5; t++) {
+      const z = DP + t * TW, zt = z + TW;
+      rbox([x0, -yh, z], [x1, yh, zt], 0.2, { n: 6, co: WHITE }, '2-2+', 2);
+      slab([x0 - 1.5, -yh - 0.9, zt - 0.09], [x1 + (t < 4 ? 0.25 : 0.9), yh + 0.9, zt + 0.06], { n: 6, co: RAIL }, null, false);
+      for (let i = 0; i < 10; i++) wx(x1 + 0.03, -yh + 1.6 + i * (2 * yh - 3.2) / 9, z + 1.15, 0.8, 0.9, 1);
+      for (const sg of [1, -1]) {
+        for (let i = 0; i < 6; i++) wy(x0 + 2.6 + i * 1.75, sg * (yh + 0.03), z + 1.15, 0.7, 0.9, sg);
+        win([[x0 + 0.7, sg * (yh + 0.03), z + 0.2], [x0 + 1.55, sg * (yh + 0.03), z + 0.2], [x0 + 1.55, sg * (yh + 0.03), z + 2.1], [x0 + 0.7, sg * (yh + 0.03), z + 2.1]], [x0 + 1, 0, z]);
+        for (const y of [5, 7.6]) wx(x0 - 0.03, sg * y, z + 1.15, 0.7, 0.9, -1);
+        const p = zt + 0.06, y = sg * (yh + 0.75);
+        rail([[x1, y, p], [x0 - 1.35, y, p], [x0 - 1.35, sg * 4.6, p]], N6, 3);
+        stairs([x0 - 0.75, sg * (t % 2 ? 10.9 : 7.3), z + (t ? 0.06 : 0)], [x0 - 0.75, sg * (t % 2 ? 7.3 : 10.9), zt + 0.06], 0.8, { n: 6, co: '#8C979D' });
+      }
+    }
+    rbox([x0 + 3, -8.4, ZB], [x1, 8.4, ZB + 3], 0.25, { n: 6, co: WHITE }, '2-', 2); rbox([x0 + 2.5, -8.9, ZB + 2.95], [x1 + 0.6, 8.9, ZB + 3.15], 0.08, { n: 6, co: RAIL });
+    for (let i = 0; i < 11; i++) wx(x1 + 0.03, -7.5 + i * 1.5, ZB + 1.25, 1.28, 1.2, 1);
+    for (const sg of [1, -1]) {
+      for (let i = 0; i < 6; i++) wy(x0 + 4.4 + i * 1.5, sg * 8.43, ZB + 1.25, 1.25, 1.2, sg);
+      for (let i = 0; i < 4; i++) wx(x0 + 2.97, sg * (1.6 + i * 1.7), ZB + 1.25, 1.2, 1.1, -1);
+      // bridge wing: floor, front and side screen, and a strut
+      const lo = (a, b) => [Math.min(a, b), Math.max(a, b)], [ya, yb] = lo(sg * 8.4, sg * H);
+      rbox([x1 - 4, ya, ZB - 0.1], [x1 + 0.6, yb, ZB + 0.1], 0.06, { n: 6, co: RAIL }); rbox([x1 + 0.45, ya, ZB], [x1 + 0.6, yb, ZB + 1.2], 0.05, { n: 6, co: WHITE });
+      const [yc, yd] = lo(sg * (H - 0.15), sg * H); rbox([x1 - 4, yc, ZB], [x1 + 0.6, yd, ZB + 1.2], 0.05, { n: 6, co: WHITE }); rail([[x1 - 3.9, sg * 9.3, ZB + 0.1], [x1 - 3.9, sg * (H - 0.2), ZB + 0.1]], N6);
+      bar([x1 - 1.5, sg * (yh + 0.1), ZB - 2.4], [x1 - 1.5, sg * (H - 0.8), ZB - 0.1], 0.14, { n: 6, co: WHITE });
+    }
+    const ZM = ZB + 3.15; rail([[x1 + 0.4, -8.7, ZM], [x1 + 0.4, 8.7, ZM], [x0 + 2.7, 8.7, ZM], [x0 + 2.7, -8.7, ZM], [x1 + 0.4, -8.7, ZM]], N6, 2.4);
+    turned([27, 0, 0], 2, [[ZM, 0.5], [ZM + 5, 0.32], [ZM + 8.6, 0.16]], { n: 6, co: WHITE }, 14); for (const sg of [1, -1]) bar([25.2, sg * 1.3, ZM], [27, 0, ZM + 5], 0.1, { n: 6, co: WHITE });
+    for (const [z, w] of [[ZM + 3.2, 1.9], [ZM + 5.4, 1.4]]) { rbox([26.8, -1, z], [28.9, 1, z + 0.12], 0.04, { n: 6, co: RAIL }); rod([28.3, 0, 0], 2, z + 0.1, z + 0.6, 0.26, { n: 6, co: STEEL }, 12); rbox([28.15, -w, z + 0.6], [28.45, w, z + 0.9], 0.1, { n: 6, co: WHITE }); }
+    bar([27, -2.4, ZM + 7], [27, 2.4, ZM + 7], 0.07, { n: 6, co: WHITE }); for (const y of [-2.3, 2.3]) rod([27, y, 0], 2, ZM + 7, ZM + 8.3, 0.04, { n: 6, co: STEEL }, 6);
+    turned([29.5, 5.6, 0], 2, [[ZM, 0.3], [ZM + 0.9, 0.3], [ZM + 1, 0.8], [ZM + 1.7, 1], [ZM + 2.4, 0.8], [ZM + 2.8, 0.4], [ZM + 2.9, 0]], { n: 6, co: WHITE }, 20);
+
+    // ---- casing and funnel, with louvres and the exhaust pipes
+    rbox([10.6, -4.2, DP], [18, 4.2, 30], 0.2, { co: WHITE }, '2-', 2);
+    for (const sg of [1, -1]) for (let j = 0; j < 6; j++) A([[12, sg * 4.23, 26 + j * 0.45], [16.6, sg * 4.23, 26 + j * 0.45], [16.6, sg * 4.23, 26.25 + j * 0.45], [12, sg * 4.23, 26.25 + j * 0.45]], { co: STEEL, nl: true, ref: [14, 0, 26] });
+    rail([[10.8, -4, 30], [10.8, 4, 30], [17.8, 4, 30], [17.8, -4, 30], [10.8, -4, 30]], {}, 2);
+    rbox([11.4, -2.9, 30], [17.2, 2.9, 38], 1.4, { n: 7, co: '#B8432C' }, '2-2+', 5); rbox([11.4, -2.9, 38], [17.2, 2.9, 39.6], 1.4, { n: 7, co: '#1E262B' }, '2-2+', 5);
+    { const c = [14.3, 0], m = 20, r = Array.from({ length: m }, (_, i) => { const a = (i + 0.5) / m * 2 * Math.PI, k = 1.4, ux = 2.9 - k, uy = 2.9 - k; return [c[0] + Math.sign(Math.cos(a)) * ux + k * Math.cos(a), Math.sign(Math.sin(a)) * uy + k * Math.sin(a), 39.3]; }); A(r, { n: 7, co: '#2B353D', nl: true, ref: [14, 0, 20] }); }
+    for (const [x, y, r, h] of [[15.3, 0, 0.62, 41], [13.4, -1.1, 0.3, 40.7], [13.4, 1.1, 0.3, 40.7], [12.7, 0, 0.24, 40.5]]) rod([x, y, 0], 2, 39.3, h, r, { n: 7, co: '#5C6B75', mt: METAL }, 18);
+
+    // ---- free-fall lifeboat on its ramp over the stern, bow down
+    { const th = 0.52, C = [4.4, 0, 26.6], G = (p) => [C[0] + p[0] * Math.cos(th) - p[2] * Math.sin(th), C[1] + p[1], C[2] + p[0] * Math.sin(th) + p[2] * Math.cos(th)];
+      // the boat: sections from the stern (forward, high) to the pointed bow (aft, low); then the canopy with the helmsman's cupola
+      const rows = []; for (let i = 0; i <= 14; i++) { const u = i / 14, x = 3.7 - 7.4 * u, k = Math.pow(Math.max(0, 1 - Math.pow(u, 3.4)), 0.62) * (0.84 + 0.16 * sm(u * 4)), lift = 0.35 * Math.pow(u, 3); rows.push(Array.from({ length: 21 }, (_, j) => { const a = j / 20 * 2 * Math.PI, c = Math.cos(a), s = Math.sin(a), q = 0.72; return G([x, 1.35 * k * Math.sign(c) * Math.pow(Math.abs(c), q), 1.3 * k * Math.sign(s) * Math.pow(Math.abs(s), s < 0 ? 0.95 : q) + lift]); })); }
+      const o = { n: 13, co: ORANGE }; loft(rows, o); A(rows[0].slice(0, -1), Object.assign({ nl: true, ref: G([0, 0, 0]) }, o));
+      rbox([1.6, -0.75, 1], [3.3, 0.75, 1.95], 0.3, { n: 13, co: '#F08A3E' }, '2-', 3, G);
+      for (const sg of [1, -1]) { A([[1.95, sg * 0.77, 1.35], [2.95, sg * 0.77, 1.35], [2.95, sg * 0.77, 1.65], [1.95, sg * 0.77, 1.65]].map(G), { n: 13, co: GL, nl: true, ref: G([2.4, 0, 1.5]) }); for (const x of [-1.6, -0.3, 0.9]) A([[x, sg * 1.4, 0.35], [x + 0.55, sg * 1.4, 0.35], [x + 0.55, sg * 1.36, 0.62], [x, sg * 1.36, 0.62]].map(G), { n: 13, co: GL, nl: true, ref: G([x, 0, 0.4]) }); }
+      A([[1.58, -0.5, 1.35], [1.58, 0.5, 1.35], [1.58, 0.5, 1.65], [1.58, -0.5, 1.65]].map(G), { n: 13, co: GL, nl: true, ref: G([2.4, 0, 1.5]) });
+      // the ramp: two rails with cross beams on four legs, and a boarding platform with stairs
+      const st = { n: 13, co: STEEL }; for (const sg of [1, -1]) { bar(G([-4.2, sg * 0.75, -1.4]), G([4.6, sg * 0.75, -1.4]), 0.15, st); for (const x of [-2.6, 3.6]) { const p = G([x, sg * 1.1, -1.5]); bar([p[0], sg * 1.5, DP], p, 0.14, st); } bar([G([3.6, 0, 0])[0], sg * 1.5, DP + 0.3], G([-2.6, sg * 1.1, -1.5]), 0.09, st); }
+      for (const x of [-4, -2.6, -0.8, 1.2, 3.6]) bar(G([x, -1.1, -1.5]), G([x, 1.1, -1.5]), 0.1, st);
+      rbox([7.4, -1.9, 26.9], [10.6, 1.9, 27.05], 0.05, st); rail([[7.6, -1.8, 27.05], [10.4, -1.8, 27.05]], { n: 13 }); rail([[7.6, 1.8, 27.05], [10.4, 1.8, 27.05]], { n: 13 }); }
+
+    // ---- rescue boat with its davit, on the starboard side of the house
+    { const yb = -13.9, zb = DP + 1.5, rows = []; for (let i = 0; i <= 12; i++) { const u = i / 12, x = 22.4 + 5 * u, k = Math.pow(1 - Math.pow(u, 3), 0.7); rows.push(Array.from({ length: 13 }, (_, j) => { const a = Math.PI + j / 12 * Math.PI; return [x, yb + 0.95 * k * Math.cos(a), zb + 0.55 + 0.35 * u * u + 0.85 * k * Math.sin(a) + 0.2 * (1 - k)]; })); }
+      loft(rows, { co: ORANGE, ci: '#B9C3C8' }); A(rows[0], { co: ORANGE, nl: true, ref: [25, yb, zb] }); tube([rows[0][0], rows[4][0], rows[8][0], rows[10][0], rows[12][0], rows[10][12], rows[8][12], rows[4][12], rows[0][12]], 0.16, { co: DARK }, 8, 3); rod([22.2, yb, 0], 2, zb - 0.2, zb + 1.2, 0.18, { co: DARK }, 10);
+      for (const x of [23.4, 26]) slab([x - 0.12, yb - 0.8, DP], [x + 0.12, yb + 0.8, zb - 0.1], { co: STEEL }); rod([28.6, yb + 0.6, 0], 2, DP, DP + 2.4, 0.3, { co: WHITE }, 14); tube([[28.6, yb + 0.6, DP + 2.3], [28.4, yb + 0.55, DP + 4], [27.2, yb + 0.3, DP + 5], [24.9, yb, DP + 5]], 0.2, { co: WHITE }, 10, 4); bar([24.9, yb, DP + 5], [24.9, yb, zb + 0.8], 0.04, { co: DARK }); }
+
+    // ---- mooring gear: aft deck, main deck and forecastle; windlasses with chain, anchors and the foremast
+    for (const sg of [1, -1]) {
+      winch(8, sg * 5.6, DP, sg, {}); bollard(3.4, sg * 8.5, DP, {}); bollard(14, sg * 13.4, DP, {}); fairlead(1.6, DP, sg, {}); fairlead(9, DP, sg, {});
+      for (const x of [HB[2] - 0.2, HB[5] - 0.2]) { bollard(x + 3, sg * 14.6, DP, CUT); fairlead(x + 6, DP, sg, CUT); }
+      winch(210.5, sg * 1.6, FC, sg, FCN); winch(216, sg * 1.4, FC, sg, FCN, true); bollard(213.4, sg * 8.6, FC, FCN); bollard(221.6, sg * 2.6, FC, FCN); fairlead(210.5, FC, sg, FCN); fairlead(212.6, FC, sg, FCN); mushroom(208.6, sg * 9.4, FC, 0.4, FCN);
+      // chain from the windlass to its pipe in the deck: links in turn flat and upright
+      const y = sg * 2.95; turned([219.2, y, 0], 2, [[FC, 0.62], [FC + 0.3, 0.55], [FC + 0.35, 0.36]], { n: 11, co: DARK }, 18);
+      for (let i = 0; i < 9; i++) { const a = i / 9, p = [216.6 + 2.5 * a, y, FC + 1.4 - 1.05 * a], q = [216.6 + 2.5 * (a + 0.13), y, FC + 1.4 - 1.05 * (a + 0.13)], w = 0.13; for (const e of [-1, 1]) { const d = i % 2 ? [0, 0, w * e] : [0, w * e, 0]; bar(p.map((v, k) => v + d[k]), q.map((v, k) => v + d[k]), 0.045, { n: 11, co: '#2B353D' }); } }
+      rail([207.2, 209, 211, 213, STA[F0 + 5](FC)].map((x) => [x, sg * (Y(x, FC) - 0.12), FC]), FCN, 2);
+      stairs([XF - 2.6, sg * 10.4, DP], [XF, sg * 10.4, FC], 0.8, { n: 11, co: '#8C979D' });
+      // the anchor in its pocket: a frame on the plating, u up along it, v along the ship, n outwards
+      const s = (x, z) => [x, sg * Y(x, z), z], c = s(217.2, 18), v = norm(sub(s(217.4, 18), s(217, 18))), u0 = norm(sub(s(217.2, 18.2), s(217.2, 17.8)));
+      let n = norm(cross(v, u0)); if (n[1] * sg < 0) n = n.map((q) => -q); let up = cross(n, v); if (up[2] < 0) up = up.map((q) => -q); const G = (p) => c.map((q, k) => q + p[0] * v[k] + p[1] * n[k] + p[2] * up[k]), an = { n: 11, co: '#2B353D' };
+      const pk = Array.from({ length: 24 }, (_, i) => { const a = i / 24 * 2 * Math.PI, q = s(217.2 + 1.35 * Math.cos(a) * v[0], 17.75 + 1.75 * Math.sin(a)); return q.map((t, k) => t + n[k] * 0.05); });
+      for (let i = 0; i < 24; i++) A([G([0, 0.05, -0.25]), pk[i], pk[(i + 1) % 24]], { n: 11, co: '#122736', nl: true, ref: [205, 0, 17], sm: 'pocket' + sg });
+      rbox([-0.16, 0.08, -1.2], [0.16, 0.42, 1.35], 0.06, an, '', 1, G); rbox([-0.95, 0.05, -1.6], [0.95, 0.6, -1.15], 0.12, an, '', 1, G);
+      for (const e of [-1, 1]) slab([-0.2, 0.1, 0], [0.2, 0.36, 1.35], an, (p) => { const t = p[2] / 1.35; return G([e * (0.78 + 0.12 * t) + p[0] * (1 - 0.75 * t), p[1] + 0.2 * t, -1.4 + p[2]]); });
+    }
+    turned([213.4, 0, 0], 2, [[FC, 0.42], [FC + 6, 0.3], [FC + 10, 0.16]], { n: 11, co: '#E0A13A' }, 16); rbox([212.8, -0.7, FC + 6.4], [214.2, 0.7, FC + 6.5], 0.03, { n: 11, co: STEEL }); rbox([213.75, -0.2, FC + 6.5], [214.1, 0.2, FC + 7], 0.08, { n: 11, co: WHITE }); rbox([213.3, -0.18, FC + 10], [213.65, 0.18, FC + 10.45], 0.08, { n: 11, co: WHITE });
+    for (const sg of [1, -1]) bar([211.6, sg * 1.2, FC], [213.4, 0, FC + 6], 0.07, { n: 11, co: '#E0A13A' });
+
+    // ---- marks on the plating: draught figures at the bow, amidships and aft, and the load line
+    const skin = (x, z, sg) => [x, sg * (Y(x, z) + (x > 60 && x < 190 ? 0.05 : 0.16)), z], MK = { co: '#F0EEE6', nl: true, cut: true }, SEG = { 0: 'abcdef', 1: 'bc', 2: 'abged', 4: 'fgbc', 6: 'afgedc', 8: 'abcdefg' };
+    const patch = (xa, xb, za, zb, sg) => A([skin(xa, za, sg), skin(xb, za, sg), skin(xb, zb, sg), skin(xa, zb, sg)], Object.assign({ ref: [(xa + xb) / 2, 0, za] }, MK));
+    for (const sg of [1, -1]) {
+      for (const x of [211.5, 124, 24]) for (let d = 4; d <= 14; d += 2) String(d).split('').forEach((ch, i) => {
+        const w = 0.75, t = 0.2, h = 1.15, u = (i - (d > 9 ? 1 : 0.5)) * 1.1, X = (a) => x - sg * (u + a); // seen from outside, starboard (y < 0) reads towards the bow
+        for (const c of SEG[ch]) { const [a, b, e, f] = { a: [0, w, h - t, h], g: [0, w, (h - t) / 2, (h + t) / 2], d: [0, w, 0, t], f: [0, t, h / 2, h], b: [w - t, w, h / 2, h], e: [0, t, 0, h / 2], c: [w - t, w, 0, h / 2] }[c]; patch(Math.min(X(a), X(b)), Math.max(X(a), X(b)), d + e, d + f, sg); }
+      });
+      const c = [116, WLZ], R = (r, a) => skin(c[0] + r * Math.cos(a), c[1] + r * Math.sin(a), sg);
+      for (let i = 0; i < 28; i++) { const a = i / 14 * Math.PI, b = (i + 1) / 14 * Math.PI; A([R(1, a), R(1.25, a), R(1.25, b), R(1, b)], Object.assign({ ref: [116, 0, 13] }, MK)); }
+      patch(114.2, 117.8, WLZ + 0.36, WLZ + 0.56, sg); patch(119.3, 119.5, WLZ - 1, WLZ + 1.2, sg); for (const z of [-1, -0.4, 0.4, 1]) patch(119.5, 120.8, WLZ + z, WLZ + z + 0.17, sg);
+    }
+
+    // the side cut away: plating to starboard of the centreline, from the stern to the forward hold
+    for (const q of polys) if (q.cut && !q.tag && q.c[0] < -0.05 && q.c[2] + X0 > XA && q.c[2] + X0 < HI + 0.5) q.tag = 2;
+
+    const ANCH = { 1: [(HB[4] + HB[5]) / 2, 0, 23.2], 2: [HB[3] + HL / 2, 0, 7.6], 3: [51, 12.8, 17.4], 4: [62, 12.3, 4.7], 5: [HB[5], 5, 12], 6: [33, -7, 29],
+      7: [14.3, 0, 40], 8: [33, 0, 10], 9: [7.9, -2.4, 7.1], 10: [3.4, -0.8, 2.2], 11: [212, 0, 23.1], 12: [227.3, 0, 5.7],
+      13: [3.6, 0, 28], 14: [HB[1] + 12, 2, 1.9], 15: [HB[1] + 8, -9, 20.9], 16: [HB[6] + 5.8, 15, 11], 17: [134, -1, 0.9] };
+    const anch = {}; for (const k in ANCH) anch[k] = [W(...ANCH[k]), exOf({ n: +k })];
+    // a part's number goes when all of its plates are peeled away
+    const TAG = {}, open = {}, low = {};
+    for (const q of polys) { if (q.cap) continue; if (!q.tag) open[q.n0] = 1; else low[q.n0] = Math.min(low[q.n0] || 99, q.tag); }
+    for (const k in low) if (!open[k]) TAG[k] = low[k];
+    return { polys, anch, tag: TAG, maxPeel: 2, home: { yaw: 1.0, pitch: 0.33 }, T: W(114, 0, 14), D: 1100, fw: 231, fh: 122, sp: 0.25, form: { Y, aft, stem, T: WLZ, B: 2 * H, L: 229 },
+      narrow: { yaw: 0.62, pitch: 0.42, fw: 180, fh: 172 } };
   }
-  const steps = (a, b, n) => Array.from({ length: n + 1 }, (_, i) => a + (b - a) * i / n);
-  // a screw propeller at c, turning about the ship's length: radius R, pitch p
-  function screw(S, c, R, n, blades, co) {
-    S.turned(c, 0, [[c[0] - R * 0.45, 0], [c[0] - R * 0.4, R * 0.1], [c[0] - R * 0.1, R * 0.2], [c[0] + R * 0.4, R * 0.24]], { n, co: '#A07F4C' }, 18);
-    for (let i = 0; i < blades; i++) S.loft(steps(0.16, 1, 7).map((u) => {
-      const r = R * u, th = Math.atan2(R * 1.45, 2 * Math.PI * r), w = R * (0.2 + 0.5 * Math.pow(Math.sin(Math.PI * Math.min(1, 0.12 + 0.82 * u)), 0.8)) * Math.sqrt(Math.max(0.02, 1 - Math.pow(u, 7)));
-      return steps(-0.5, 0.5, 4).map((k) => { const s = k * w + R * 0.1 * u * u, q = i / blades * 2 * Math.PI + 0.6 + s * Math.cos(th) / r; return [c[0] + s * Math.sin(th), c[1] + r * Math.cos(q), c[2] + r * Math.sin(q)]; });
-    }), { n, co: co || '#B08D57' });
-  }
-  // a wing that stands upright: rudder, keel or skeg. rows: [front x, chord, thickness, z]
-  function wing(S, A, rows, o, y) {
-    const R = rows.map(([x0, c, w, z]) => steps(0, 24, 24).map((i) => { const a = i / 12 * Math.PI, s = (1 - Math.cos(a)) / 2, d = w * (1.48 * Math.sqrt(s) - 0.63 * s - 1.76 * s * s + 1.42 * s * s * s - 0.51 * s * s * s * s); return [x0 - c * s, (y || 0) + (a < Math.PI ? d : -d), z]; }));
-    S.loft(R, o); for (const [r, d] of [[R[0], 1], [R[R.length - 1], -1]]) A(r.slice(0, -1), Object.assign({ nl: true, ref: [r[0][0], y || 0, r[0][2] + d * Math.sign(R[R.length - 1][0][2] - R[0][0][2])] }, o));
-  }
-  // windows in a wall: from p along d (a unit step), n of them, w wide and h high; out: the way they look
-  function panes(A, p, d, n, gap, w, h, out, o) {
-    for (let i = 0; i < n; i++) { const q = p.map((v, k) => v + d[k] * gap * i + out[k] * 0.03); A([q, q.map((v, k) => v + d[k] * w), q.map((v, k) => v + d[k] * w + (k === 2 ? h : 0)), q.map((v, k) => v + (k === 2 ? h : 0))], Object.assign({ co: '#22323D', nl: true, ref: q.map((v, k) => v - out[k]) }, o)); }
-  }
-  const PALE = '#ECEAE3', INK = '#22323D', KEEL = '#7A2E1F', SEABLUE = '#1C3A4F';
 
   // ---------------- the open container ship: 266 m long, 32.2 m wide. Eleven rows stand in the holds, one more on each side deck.
   function container() {
@@ -265,3 +482,5 @@
     return S.done({ 1: [8.7, -0.1, 12], 2: [6.4, 0.7, 8], 3: [10.6, 1.1, 6], 4: [4.6, 0.8, 2.86], 5: [11.8, 0, 10], 6: [8, -1.4, 1.6], 7: [2.4, -1.1, 1.35], 8: [7.6, -0.2, -2.35], 9: [1.3, -0.1, -1.1], 10: [5.2, -0.3, 0], 11: [3.05, -0.1, -0.95], 12: [9.2, -1.3, 0.17] },
       { maxPeel: 2, home: { yaw: 0.98, pitch: 0.2 }, T: S.W(7.5, 0, 8), D: 1500, fw: 250, fh: 310, form: { Y: Yh, aft: () => 0, stem: () => 15, T: 0, B: 4.3 }, narrow: { yaw: 0.8, pitch: 0.24, fw: 200, fh: 316 } });
   }
+  return { bulk, container, tug, yacht };
+};

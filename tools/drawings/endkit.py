@@ -1,4 +1,4 @@
-"""Toolkit for front and rear (end) views, 1000x340, ship centred at x=500."""
+"""Toolkit for front and rear (end) views, drawn on 1000x340 with the ship centred at x=500; the frame shows x 220 to 780 (END in Main.dc.html)."""
 import math
 
 N = '#0B2233'          # navy outline
@@ -31,7 +31,7 @@ class View:
     # ---------------- frame ----------------
     def open(self):
         k, wl = self.k, self.wl
-        return (f'<svg class="sk-turn" viewBox="0 0 1000 340" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0">'
+        return (f'<svg class="sk-turn" viewBox="220 0 560 340" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0">'
                 f'<defs><linearGradient id="sky{k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9DAE3"></stop><stop offset="1" stop-color="#EEF3F2"></stop></linearGradient>'
                 f'<linearGradient id="sea{k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6F93A6"></stop><stop offset="1" stop-color="#2F5468"></stop></linearGradient>'
                 f'<linearGradient id="sh{k}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".22"></stop><stop offset=".22" stop-color="#000" stop-opacity="0"></stop><stop offset=".78" stop-color="#000" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity=".22"></stop></linearGradient>'
@@ -62,7 +62,7 @@ class View:
         arrow = (f'<path d="M{ex} 42 h{-10 if front else 10}" stroke="#B8441A" stroke-width="2"></path>'
                  f'<path d="M{ex-12 if front else ex+12} 42 l{4 if front else -4} -3 v6 Z" fill="#B8441A"></path>'
                  f'<circle cx="{ex+(4 if front else -4)}" cy="42" r="3.4" fill="#F3F0E8" stroke="#0B2233" stroke-width="1"></circle><circle cx="{ex+(4 if front else -4)}" cy="42" r="1.4" fill="#0B2233"></circle>')
-        return ('<g pointer-events="none">'
+        return ('<g pointer-events="none" transform="translate(221 1) scale(.58)">'
                 '<rect x="12" y="12" width="236" height="46" rx="8" fill="#FFFDF8" fill-opacity=".92" stroke="#B9B09C" stroke-width="1"></rect>'
                 f'<g transform="translate(8 0)">{sil}{arrow}</g>'
                 f'<text x="136" y="31" fill="#0B2233" font-family="Archivo, sans-serif" font-weight="800" font-size="12" letter-spacing="1.5">{title}</text>'

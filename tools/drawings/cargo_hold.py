@@ -5,7 +5,7 @@ and its glossary terms.
 
 Writes the drawing (<sc-if value="{{is.cargohold}}">) after the engine room's drawing, the SHIPS entry after the
 engine room's entry, the glossary terms at the end of GLOSS and the drawing's words in SVGT, all between markers,
-so running it again replaces them. The 3D model (cargohold() in hull3d.js) uses the same units along the ship and
+so running it again replaces them. The 3D model (cargohold() in m3d/structure.js) uses the same units along the ship and
 upwards (height = 310 - y); about 14 units are a metre.
 """
 import json

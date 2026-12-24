@@ -1,0 +1,110 @@
+# Plan: better 2D drawings and a 3D model for every ship
+
+Written on 24 December 2026. Nothing in this plan is built yet. It continues [PLAN_3D_MODELS.md](PLAN_3D_MODELS.md), whose rules still apply.
+
+## 1. What there is now
+
+All 49 ships were looked at in all four views, side by side.
+
+| | Now |
+|---|---|
+| Ships with a 3D model | 4 of 49: bulk carrier, container ship, tug, sailing yacht |
+| Ships without one | 45 |
+| Side views | Good on most ships, about 80 to 1,080 shapes each |
+| Top views | Fair, about 40 to 240 shapes |
+| Front and rear views | Weakest, about 35 to 290 shapes; not touched in the last round |
+| 3D code | About 61 kB compressed, inside `app.js` (1,163 kB). Everyone downloads it, also people who never open a model |
+
+### Weak points in 2D
+
+1. **Front and rear views are small.** Most ships fill a quarter of the picture's width or less; the rest is empty sea and sky.
+2. **Front views look alike.** Many are the same white house on a different coloured hull.
+3. **Platforms are plain boxes.** The semi-submersible, the crane vessel and the jack-up rig have flat columns, decks and crane houses.
+4. **Some hull shapes are wrong or borrowed.** The frigate has the blunt bow of a cargo ship. The pilot boat, rescue boat and fire boat share nearly the same long hull.
+5. **A few views are almost empty.** Top views of the submarine, tall ship and sailing yacht; front views of the submarine, push boat, floating dock and split hopper barge; the crane vessel's rear view.
+6. **The large tanker's side view is plain** beside the container ship and the ferry.
+
+## 2. How the work is done
+
+- **By family, 2D and 3D together.** The 3D model follows the 2D drawing, so a ship's drawing is corrected first and her model is built right after it.
+- **One hull builder.** Length, breadth, depth, draught, bow, stern and fullness are settings. Each ship adds only what makes her different.
+- **Shared parts.** Deckhouse, funnel, mast, crane, lifeboat, winch, helideck, thruster and lattice leg are made once and reused.
+- **3D is loaded only when a model is opened.** The 3D code moves out of `app.js` into its own files, one per family. The offline copy still includes them. If a file cannot load, the 2D drawing stays and a short message says so.
+
+## 3. Rules that stay
+
+- No 3D library, downloaded models, textures or pictures. No real brands or ship names.
+- The same parts keep the same numbers, so links, the quiz and the four languages stay valid.
+- "Peel away", "Spread apart", picking a part and the highlight work on every model.
+- Reduced motion, keyboard, mouse and touch as now. New texts in four languages.
+- Sizes and shapes that are not certain are checked against a source first. A detail that cannot be confirmed is left out.
+
+## 4. Limits
+
+| | Limit |
+|---|---|
+| First page | Must become smaller than today (about 60 kB less after session 1) |
+| 2D, all sessions together | 40 kB compressed |
+| 3D, one ship | 5 kB compressed on average (the last three took 5.2 kB each) |
+| 3D, all 45 ships | 200 kB compressed, never loaded on the first page |
+| Triangles, one ship | 40,000 |
+| Time to build a model | 150 ms on a laptop |
+
+If a ship breaks a limit, small details go before smooth shapes.
+
+## 5. Sessions
+
+| # | Family | Ships | Main 2D work |
+|---|---|---|---|
+| 1 | Groundwork and tankers | crude oil tanker, chemical tanker (2) | Front and rear views of **all** ships drawn closer; tanker decks |
+| 2 | Cargo ships | multi-purpose, LNG, LPG, reefer, coaster, heavy-lift (6) | Different houses and bows from the front |
+| 3 | High-sided ships | ferry, ro-ro, car carrier, cruise, cattle (5) | Ramps, balconies, deck openings |
+| 4 | Offshore support | AHTS, PSV, DSV, ERRV, seismic (5) | Working decks and sterns |
+| 5 | Offshore specials | drill ship, pipelay, FPSO, cable ship, research (5) | Towers, reels, process deck |
+| 6 | Platforms | jack-up, semi-submersible, crane vessel, wind turbine installation vessel, floating dock (5) | Redraw columns, legs, cranes and decks |
+| 7 | Dredging, harbour and rescue | dredger, cutter dredger, split hopper barge, push boat, fire boat, pilot boat, rescue boat (7) | Own hull shapes for the small boats |
+| 8 | Navy and ice | frigate, minehunter, icebreaker, aircraft carrier, submarine (5) | Correct frigate bow; submarine views |
+| 9 | Small craft and sail | fishing vessel, motor yacht, CTV, fast ferry, tall ship (5) | Rigging and sails; twin hulls from the front |
+
+The four ships that already have a model get their 2D front and rear views in session 1; the sailing yacht's top view goes with session 9.
+
+**Session 1 is the test.** It moves the 3D code, builds the hull builder and makes two ships with it. If two ships cannot stay inside the limits,
+the plan is changed before 43 more follow.
+
+**Session 1 built (24 December 2026).** The two tankers stay inside the limits, so the plan stays as it is.
+- The first page became about 55 kB lighter; the viewer and one family are fetched when a model is opened.
+- The front and rear views of all ships are drawn about 1.8 times larger.
+- `m3d/kit.js` is the ship builder. The two tankers together take 5.3 kB, have about 36,000 triangles each and build in about 45 ms.
+- The crude oil tanker: 327 m long, fullness 0.82. The chemical tanker: 180 m, fullness 0.78.
+- The 2D side and top views of both tankers have more detail.
+- New checks: the size and fullness of both ships, and that nothing inside comes through the hull.
+
+### A session is done when
+
+- every ship in it has a corrected 2D drawing where needed, and a 3D model with all her visible parts numbered
+- cargo tanks, holds or engine room can be seen by peeling the hull away, where the 2D drawing shows them
+- the checks below pass, and before and after pictures have been compared
+
+## 6. Checks
+
+- `tools/tests/models.test.mjs` for every new model: no broken plates, normals pointing outwards, both sides mirrored where they should be, every number close to its part, triangles and build time.
+- New: the model's length matches the length on the ship's page, and every number in the model exists in the 2D drawing.
+- New: the first page loads no 3D file; opening a model loads only what it needs; offline still works in the file list.
+- 2D: numbers at least 30 units apart, no overlapping labels, phone width in four languages.
+- All other tests still pass.
+- **Needs a person:** a real phone, and a deck officer or lecturer for the shapes.
+
+## 7. Risks
+
+| Risk | Answer |
+|---|---|
+| 45 ships that all look the same | Each ship needs at least three features of her own that show from a distance |
+| Closer front and rear views move the numbers | Only the frame changes; the drawing's own coordinates stay |
+| Wide ships do not fit a closer frame | The frame is set per ship; the aircraft carrier and platforms stay wide |
+| Moving the 3D code breaks the four existing ships or the four structure models | Done first, with all eight compared before and after |
+| Too much for one go | Every session can be published on its own, and the plan can stop after any of them |
+
+## 8. Order
+
+Session 1 must come first. Sessions 2 to 9 do not depend on each other. The suggested order puts the best-known ships early.
+A shorter version is sessions 1, 2, 3, 6 and 8: 23 more ships, and the plainest drawings improved.
