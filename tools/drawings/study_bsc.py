@@ -44,6 +44,8 @@ SYMBOLS = [
     ('η_D, η_S', 'efficiency of the propulsion and of the shaft'),
     ('V, m', 'volume (m³) and mass (t) of a cargo'),
     ('n, Q', 'number of pumps and the rate of one pump (m³/h)'),
+    ('c, D', 'CO₂ per tonne of fuel (t/t) and distance sailed (nautical miles)'),
+    ('H, e', 'energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)'),
 ]
 
 SHEET = [
@@ -125,6 +127,17 @@ SHEET = [
         ('Speed, power and fuel', ['power ≈ constant · v³', 'fuel for a voyage ≈ constant · v²'],
          'If the resistance grows with v², the power grows with v³. The voyage takes a time that falls with 1/v, so the fuel, power times time, grows with v². Where waves matter, both grow faster than this.',
          'resist'),
+    ]),
+    ('Fuel and emissions', [
+        ('CO₂ of a voyage', ['CO₂ = m · c', 'heavy fuel oil: c = 3.114', 'LNG: c = 2.750', 'methanol: c = 1.375'],
+         'All the carbon in the fuel leaves as CO₂. A CO₂ molecule weighs 44 for every 12 of carbon. Heavy fuel oil is 84.93% carbon by mass, so c = 0.8493 × 44 / 12 = 3.114.',
+         'environment'),
+        ('Carbon intensity', ['e = CO₂ · 10⁶ / (cargo · D)', 'yearly rating: CO₂ · 10⁶ / (capacity · D)'],
+         'Emissions divided by transport work, in grams per tonne-mile. The yearly rating uses what the ship can carry, its deadweight or gross tonnage, because the real cargo is not reported for every ship.',
+         'environment'),
+        ('Tank for the same energy', ['V₂ = V₁ · ρ₁ · H₁ / (ρ₂ · H₂)'],
+         'The energy in a tank is V·ρ·H. Set it equal for both fuels and solve for V₂. Insulation and empty safety spaces come on top.',
+         'environment'),
     ]),
     ('Longitudinal strength', [
         ('Load, shear force and bending moment', ['q(x) = b(x) − w(x)', 'F(x) = ∫₀ˣ q dx', 'M(x) = ∫₀ˣ F dx'],

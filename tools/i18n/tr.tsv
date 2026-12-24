@@ -4175,3 +4175,143 @@ m4gwqg	14'e kadar, bir kısmı kaldırılabilir
 n0jfe7	Soğutmalı konteyner
 3jk0hl	Kendi soğutma ünitesi olan konteyner. Geminin elektriğine bağlanır ve yükünü ayarlanan sıcaklıkta tutar. Soğutmalı ambarları olan gemilere de İngilizcede reefer denir.
 1ajk1tw	Gemi ile rıhtım veya iki gemi arasındaki kauçuk ya da hava yastıkları. Çarpmayı karşılar, boyayı ve sacları korurlar.
+1cc9ptf	Gemiler ve çevre
+893a6d	Bütün denizler için tek kurallar bütünü
+15vinto	MARPOL, gemilerden kaynaklanan kirliliğe karşı dünyadaki temel anlaşmadır. Ek denen altı bölümü vardır: petrol, tanklarda taşınan kimyasallar, ambalajlı tehlikeli maddeler, pis su, çöp ve duman. Hemen hemen her ülkenin bayrağını taşıyan gemiler ona uymak zorundadır ve limanlarda denetçiler bunu kontrol eder.
+zod6nm	Denize ne atılabilir?
+sbrp0t	Plastik: asla. Yemek artığı yalnızca karadan uzakta: 12 deniz mili, ince öğütülmüşse 3. Arıtılmamış pis su da 12 mili beklemelidir. Sintine suyu önce milyonda en çok 15 birim yağ kalacak şekilde temizlenir. Baltık Denizi gibi özel alanlarda kurallar daha sıkıdır. Diğer atıklar limanda karaya verilir.
+ydlvie	Balasttaki kaçak yolcular
+1nhbfmi	Balast suyu bir limandan diğerine minik hayvanlar, bitkiler ve bakteriler taşır. Bazıları yerli türlerin yerini alır; Kuzey Amerika'daki Büyük Göller'de zebra midyesi gibi. Eylül 2024'ten beri uluslararası sefer yapan gemilerin neredeyse tamamı bu suyu arıtmak zorundadır, çoğu zaman filtre ve morötesi ışıkla. Bazıları kimyasal kullanır.
+bdf8bw	Daha temiz duman
+15ke5id	Yakıttaki kükürt, akciğerlere zarar veren ve yağmuru asitli yapan bir gaza dönüşür. 2020'den beri yakıtta en çok %0,5 kükürt olabilir; Kuzey Denizi ve Akdeniz gibi emisyon kontrol alanlarında ise %0,1. Scrubber'ı olan bir gemi, su dumanı yıkadığı için daha çok kükürt içeren ucuz yakıtı yakabilir. Bazı limanlar bu suyun denize basılmasını yasaklar.
+1alqst7	Yeni yakıtlar yer ister
+pba4ty	CO₂'yi azaltmak için gemiler başka yakıtlar deniyor. Hepsi aynı enerji için daha büyük tank ister, yalıtım hariç bile. Buradaki CO₂ yalnızca bacadan çıkandır. Temiz elektrik kullanılmazsa amonyak veya hidrojen üretmek çok CO₂ salabilir. Amonyak ayrıca zehirlidir ve yanmadan kaçan LNG iklimi güçlü biçimde ısıtır.
+vr1zhn	Yavaş olan daha temizdir
+rjmspj	%10 daha yavaş gitmek yaklaşık %27 daha az güç ister. Sefer daha uzun sürer, bu yüzden yakıtın ve CO₂'nin yaklaşık %19'u tasarruf edilir. Büyük gemilerin çoğu her yıl, taşıyabildiği ton ve mil başına CO₂ için A ile E arasında bir not alır. Üç yıl üst üste D veya bir kez E alırsa, armatör iyileştirme planı yapmak zorundadır.
+1lhyna	Duman
+13uqpqk	Çöp
+11xezc9	Ambalajlı maddeler
+ah6xnf	Petrol
+1e1j3d5	Pis su
+1qf82ig	Tanklarda kimyasallar
+1c31h8o	3 mil
+1px8clc	12 mil
+en9ygz	Plastik
+1i6w8kf	Yemek artığı
+1w2f044	Öğütülmüş yemek artığı
+svuh0d	Arıtılmamış pis su
+144lan3	Temizlenmiş sintine suyu
+1dny5gp	Asla
+1tzzal4	Küçük canlılı deniz suyu
+1vvvdef	Filtre
+1bdxiii	UV ışık
+xlast4	Filtre daha büyük canlıları geri yollar
+18s1we0	Yakıtta izin verilen en çok kükürt
+11jv33m	%3,5
+1yd9mtx	%0,5
+pyoluh	%0,1
+1ky4d3l	2019'a dek
+1fzttz	2020'den beri
+1vdsrz8	Kontrol alanı
+oyaash	Scrubber
+9ove0f	Su girer
+q2rxjo	Su çıkar
+1u961fw	Aynı enerji için tank boyu
+efwnq4	1
+1vhu9hm	1,8
+byoscc	2,5
+1hwdh0v	3,1
+18fhaj7	4,6
+2lpvx	Fuel oil
+1qr96w8	LNG
+1yr5bt7	Metanol
+1egj3ml	Amonyak
+jn8ohh	Hidrojen
+wxxc3	CO₂: %100
+hgwqwh	CO₂: %74
+13c9op1	CO₂: %89
+17lb2fa	CO₂: %0
+2nf12n	Aynı sefer, %10 daha yavaş
+1lkna9u	Makine gücü
+ocmfjc	Sefer için yakıt
+s5wkd0	Yıllık CO₂ notu
+11dl5m5	Denizlerin Gemiler Tarafından Kirletilmesinin Önlenmesine Ait Uluslararası Sözleşme (MARPOL), Ek I ila VI
+bv9hzh	Petrol, kimyasallar, ambalajlı maddeler, pis su, çöp ve hava kirliliği kuralları.
+1mzeooa	Balast Suyu Yönetimi Sözleşmesi (BWM Sözleşmesi), 2004, Kural D-2
+f8sjhn	Arıtılmış balast suyunun ne kadar temiz olması gerektiği.
+126guhs	MARPOL, Ek VI, Kural 14 ve 28
+n9y19e	Yakıttaki kükürt, emisyon kontrol alanları ve yıllık karbon yoğunluğu notu.
+w76jjr	IMO Kararı MEPC.364(79)
+xkzyad	Fuel oil, LNG ve metanolün tonu başına enerji ve CO₂. Amonyak ve hidrojenin değerleri genel tablolardandır.
+ztn94m	Bir dökme yük gemisi {m} t yükü {V} knot hızla {D} deniz mili taşıyor. Makinesi günde {F} t ağır yakıt yakıyor. Bu yakıtın her tonu {cf} t CO₂ verir. Gemi, bir ton yük ve bir deniz mili başına kaç gram CO₂ çıkarır?
+vig7ag	Süre = {D} ÷ (24 × {V}) = {d} gün.
+1nwychp	Yakıt = {d} × {F} = {q} t.
+vr9wyc	CO₂ = {q} × {cf} = {c} t. Bir ton yakıt yaklaşık üç ton CO₂ verir, çünkü her karbon atomu havadan iki oksijen atomu alır.
+86hhwv	Ton yük ve mil başına = {c} × {M} g ÷ ({m} × {D}) = {e} g.
+11qzalw	Yıllık not, gemideki yüke değil, geminin taşıyabileceği yüke böler; bu yüzden aynı seferde o sayı biraz daha düşüktür.
+44rgd1	g / ton-mil
+1cs8c17	metanol
+10yhegt	amonyak
+losgzt	Bir geminin {V} m³ fuel oil tankı var ({r} t/m³, ton başına {h} GJ). Yeni yakıtı: {n} ({r2} t/m³, ton başına {h2} GJ). Aynı enerji için tanklar ne kadar büyük olmalı?
+1jd6o2v	Yakıtın kütlesi = {V} × {r} = {m} t.
+v3evyj	Enerji = {m} × {h} = {E} GJ.
+16saj6g	Yeni yakıtın kütlesi = {E} ÷ {h2} = {m2} t.
+nctw75	Hacim = {m2} ÷ {r2} = {V2} m³, yaklaşık {x} katı.
+1pta1a1	Gerçekte tanklar daha da çok yer kaplar: yalıtım, güvenlik için tankın çevresinde boş bölmeler vardır ve bir tank hiçbir zaman ağzına kadar doldurulmaz. Birçok gemi bunun yerine daha kısa menzili kabul eder.
+r3s109	Bir aşçı, karadan 100 mil uzakta plastik bir torbayı denize atmak istiyor. Buna izin var mı?
+13tegcc	Evet, 12 milden sonra
+o1rv8j	Evet, küçük parçalara kesilirse
+1o5ie0d	Hayır, plastik asla denize atılamaz
+r858lj	Plastik çürümez. Hayvanların yediği gitgide küçülen parçalara ayrılır; bu yüzden hiçbir uzaklık yeterli değildir.
+tyu3ob	Balast suyu neden arıtılmalıdır?
+1giyndi	Canlıları ait olmadıkları denizlere taşır
+19tvl70	Tuzlu su limana zarar verir
+1luvdyb	Her zaman yağ doludur
+m9nl07	Doğal düşmanları olmayınca yeni türler hızla yayılabilir ve yerli türlerin yerini alabilir.
+19plija	Bir gemi %10 daha yavaş gidiyor. Seferde yaklaşık ne kadar yakıt tasarruf eder?
+1cpv876	Yaklaşık %10
+1g2eqmf	Yaklaşık %19
+1vyq4dk	Yaklaşık %27
+oqkw1y	Güç yaklaşık %27 düşer, ama sefer %11 daha uzun sürer. İkisi birlikte yakıtın yaklaşık %81'ini bırakır.
+146ds1t	Enerji yoğunluğu
+15gnvpl	Yakıt enerji depolar. Bir metreküpe ne kadar sığdığı, kilogram başına enerjiye ve yoğunluğa bağlıdır. Hidrojenin kilogram başına enerjisi petrolün üç katıdır, ama o kadar hafiftir ki bir metreküpü, sıvı hâlde bile, dörtte birinden azını tutar.
+18xl4qv	Sintine suyu
+9e73ch	Makine dairesinin dibinde biriken, sızan yağla karışmış su.
+14dn5vt	Özel alan
+87mwpt	Neredeyse kapalı olduğu ya da trafiği yoğun olduğu için kuralları daha sıkı olan bir deniz.
+7121s4	Kükürt oksitler (SOₓ)
+xr6ygi	Kükürt yanınca çıkan gazlar. Akciğerlere zarar verir ve yağmuru asitli yapar.
+w8hh4	Azot oksitler (NOₓ)
+eqhh9t	Sıcak bir motorda havanın kendisinden oluşan gazlar. Dumanlı sise yol açar.
+1d4qlil	Sera gazı
+1knb8ml	Isıyı atmosferde tutan gaz; CO₂ ya da LNG'nin ana maddesi olan metan gibi.
+smo6ob	Ton-mil
+g0t1k1	Bir ton yükün bir deniz mili taşınması: taşıma işinin ölçüsü.
+r8srjy	c, D
+1l5gfsl	yakıtın tonu başına CO₂ (t/t) ve gidilen yol (deniz mili)
+1idmw6a	H, e
+1f94bda	yakıtın tonu başına enerji (GJ/t) ve ton-mil başına CO₂ (g)
+1znnac	Yakıt ve emisyonlar
+142wmt0	Bir seferin CO₂'si
+1ke6tlf	CO₂ = m · c
+15dlwr5	ağır yakıt: c = 3,114
+4nr2bg	LNG: c = 2,750
+13ouk9d	metanol: c = 1,375
+e0xq0a	Yakıttaki karbonun tamamı CO₂ olarak çıkar. Bir CO₂ molekülü, 12 birim karbon için 44 birim gelir. Ağır yakıtın kütlece %84,93'ü karbondur, yani c = 0,8493 × 44 / 12 = 3,114.
+51ojzx	Karbon yoğunluğu
+1cxlv1a	e = CO₂ · 10⁶ / (yük · D)
+wy22lh	yıllık not: CO₂ · 10⁶ / (kapasite · D)
+162pymd	Emisyonların taşıma işine bölümü, ton-mil başına gram olarak. Yıllık notta geminin taşıyabileceği, yani detveyt ya da gros tonaj kullanılır, çünkü gerçek yük her gemi için bildirilmez.
+aj36bf	Aynı enerji için tank
+19bwfs6	V₂ = V₁ · ρ₁ · H₁ / (ρ₂ · H₂)
+yblafz	Bir tanktaki enerji V·ρ·H'dir. İki yakıt için eşitle ve V₂'yi bul. Yalıtım ve boş güvenlik bölmeleri buna eklenir.
+1zc80q	Çevre
+60auvm	MARPOL
+1p6hmzs	Gemilerden kaynaklanan kirliliğe karşı dünya anlaşması, ilk kez 1973'te imzalandı. Altı eki petrol, dökme kimyasallar, ambalajlı maddeler, pis su, çöp ve hava kirliliğini kapsar.
+17bkwnw	Emisyon kontrol alanı
+jyxkio	Baltık Denizi, Kuzey Denizi ve Akdeniz gibi, duman kurallarının daha sıkı olduğu deniz. Orada yakıtta yalnızca %0,1 kükürt olabilir, dumanı bir scrubber temizlemiyorsa.
+14g03iz	Bacada, kükürdü yıkayıp almak için dumana su püskürten kule. Kapalı scrubber suyunu temizleyip yeniden kullanır, açık olan denize basar.
+b4dsil	Bir geminin yaptığı iş için çıkardığı CO₂: her ton ve deniz mili için gram. 5.000 gros ton ve üzeri gemilerin çoğu bunun için her yıl A (en iyi) ile E arasında bir not alır.
+1k9mq4r	%90
+cp6r7y	%73
+cdmied	%81

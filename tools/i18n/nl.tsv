@@ -4175,3 +4175,143 @@ m4gwqg	tot 14, sommige hijsbaar
 n0jfe7	Koelcontainer
 3jk0hl	Een container met een eigen koelmachine. Hij wordt op de stroom van het schip aangesloten en houdt de lading op een ingestelde temperatuur. Ook een schip met gekoelde ruimen heet een reefer.
 1ajk1tw	Kussens van rubber of lucht tussen het schip en de kade, of tussen twee schepen. Ze vangen de klap op en beschermen de verf en de platen.
+1cc9ptf	Schepen en het milieu
+893a6d	Eén set regels voor alle zeeën
+15vinto	MARPOL is het belangrijkste wereldwijde verdrag tegen vervuiling door schepen. Het heeft zes delen, bijlagen genoemd: olie, chemicaliën in tanks, verpakte gevaarlijke stoffen, sanitair afvalwater, afval en rook. Schepen onder de vlag van bijna elk land moeten zich eraan houden, en inspecteurs in de haven controleren dat.
+zod6nm	Wat mag overboord
+sbrp0t	Plastic: nooit. Voedselresten alleen ver van land: 12 zeemijl, of 3 als ze fijn zijn vermalen. Onbehandeld sanitair afvalwater moet ook tot 12 mijl wachten. Bilgewater wordt eerst gereinigd tot hoogstens 15 delen olie per miljoen. In bijzondere gebieden, zoals de Oostzee, zijn de regels strenger. Ander afval gaat in de haven aan wal.
+ydlvie	Verstekelingen in de ballast
+1nhbfmi	Ballastwater neemt kleine dieren, planten en bacteriën mee van de ene haven naar de andere. Sommige verdringen de inheemse soorten, zoals de driehoeksmossel in de Grote Meren van Noord-Amerika. Sinds september 2024 moeten bijna alle schepen op internationale reizen het water behandelen, vaak met een filter en ultraviolet licht. Andere gebruiken chemicaliën.
+bdf8bw	Schonere rook
+15ke5id	Zwavel in brandstof wordt een gas dat slecht is voor de longen en regen zuur maakt. Sinds 2020 mag er hoogstens 0,5% in de brandstof zitten, en 0,1% in emissiebeheersgebieden zoals de Noordzee en de Middellandse Zee. Een schip met een scrubber mag goedkopere brandstof met meer zwavel stoken, omdat water de rook wast. Sommige havens verbieden het lozen van dat water.
+1alqst7	Nieuwe brandstoffen vragen ruimte
+pba4ty	Om minder CO₂ uit te stoten proberen schepen andere brandstoffen. Ze hebben allemaal grotere tanks nodig voor dezelfde energie, zelfs zonder de isolatie. De CO₂ hier is alleen wat uit de schoorsteen komt. Bij het maken van ammoniak of waterstof kan veel CO₂ vrijkomen, tenzij schone stroom wordt gebruikt. Ammoniak is ook giftig, en LNG dat onverbrand ontsnapt, warmt het klimaat sterk op.
+vr1zhn	Langzamer is schoner
+rjmspj	10% langzamer varen vraagt ongeveer 27% minder vermogen. De reis duurt langer, dus wordt ongeveer 19% van de brandstof en de CO₂ bespaard. De meeste grote schepen krijgen elk jaar een cijfer van A tot E voor hun CO₂ per ton die ze kunnen vervoeren en per mijl. Na drie jaar achter elkaar een D, of één jaar een E, moet de reder een verbeterplan maken.
+1lhyna	Rook
+13uqpqk	Afval
+11xezc9	Verpakte stoffen
+ah6xnf	Olie
+1e1j3d5	Afvalwater
+1qf82ig	Chemicaliën in tanks
+1c31h8o	3 mijl
+1px8clc	12 mijl
+en9ygz	Plastic
+1i6w8kf	Voedselresten
+1w2f044	Vermalen voedselresten
+svuh0d	Onbehandeld afvalwater
+144lan3	Gereinigd bilgewater
+1dny5gp	Nooit
+1tzzal4	Zeewater met klein leven
+1vvvdef	Filter
+1bdxiii	Uv-licht
+xlast4	Het filter stuurt het grotere leven terug
+18s1we0	Hoogste zwavelgehalte in brandstof
+11jv33m	3,5%
+1yd9mtx	0,5%
+pyoluh	0,1%
+1ky4d3l	Tot en met 2019
+1fzttz	Sinds 2020
+1vdsrz8	Beheersgebied
+oyaash	Scrubber
+9ove0f	Water in
+q2rxjo	Water uit
+1u961fw	Tankgrootte voor dezelfde energie
+efwnq4	1
+1vhu9hm	1,8
+byoscc	2,5
+1hwdh0v	3,1
+18fhaj7	4,6
+2lpvx	Stookolie
+1qr96w8	LNG
+1yr5bt7	Methanol
+1egj3ml	Ammoniak
+jn8ohh	Waterstof
+wxxc3	CO₂: 100%
+hgwqwh	CO₂: 74%
+13c9op1	CO₂: 89%
+17lb2fa	CO₂: 0%
+2nf12n	Dezelfde reis, 10% langzamer
+1lkna9u	Motorvermogen
+ocmfjc	Brandstof voor de reis
+s5wkd0	Jaarlijks CO₂-cijfer
+11dl5m5	Internationaal Verdrag ter voorkoming van verontreiniging door schepen (MARPOL), bijlagen I tot en met VI
+bv9hzh	De regels voor olie, chemicaliën, verpakte stoffen, sanitair afvalwater, afval en luchtverontreiniging.
+1mzeooa	Ballastwaterverdrag (BWM-verdrag), 2004, voorschrift D-2
+f8sjhn	Hoe schoon behandeld ballastwater moet zijn.
+126guhs	MARPOL, bijlage VI, voorschriften 14 en 28
+n9y19e	Zwavel in brandstof, emissiebeheersgebieden en het jaarlijkse cijfer voor de koolstofintensiteit.
+w76jjr	IMO-resolutie MEPC.364(79)
+xkzyad	Energie en CO₂ per ton stookolie, LNG en methanol. De waarden voor ammoniak en waterstof komen uit algemene tabellen.
+ztn94m	Een bulkcarrier vervoert {m} t lading over {D} zeemijl met {V} knopen. Haar motor verbruikt {F} t zware stookolie per dag. Elke ton daarvan geeft {cf} t CO₂. Hoeveel gram CO₂ stoot ze uit per ton lading en zeemijl?
+vig7ag	Tijd = {D} ÷ (24 × {V}) = {d} dagen.
+1nwychp	Brandstof = {d} × {F} = {q} t.
+vr9wyc	CO₂ = {q} × {cf} = {c} t. Een ton brandstof geeft ongeveer drie ton CO₂, omdat elk koolstofatoom twee zuurstofatomen uit de lucht opneemt.
+86hhwv	Per ton lading en mijl = {c} × {M} g ÷ ({m} × {D}) = {e} g.
+11qzalw	Het jaarlijkse cijfer deelt door wat het schip kan vervoeren, niet door de lading aan boord. Daarom is dat getal voor dezelfde reis iets lager.
+44rgd1	g per tonmijl
+1cs8c17	methanol
+10yhegt	ammoniak
+losgzt	Een schip heeft tanks voor {V} m³ stookolie ({r} t/m³, {h} GJ per ton). Het stapt over op {n} ({r2} t/m³, {h2} GJ per ton). Hoe groot moeten de tanks zijn voor dezelfde energie?
+1jd6o2v	Massa van de olie = {V} × {r} = {m} t.
+v3evyj	Energie = {m} × {h} = {E} GJ.
+16saj6g	Massa van de nieuwe brandstof = {E} ÷ {h2} = {m2} t.
+nctw75	Volume = {m2} ÷ {r2} = {V2} m³, ongeveer {x} keer zoveel.
+1pta1a1	In de praktijk nemen de tanks nog meer ruimte in: isolatie, lege ruimten rond de tank voor de veiligheid, en een tank wordt nooit tot de rand gevuld. Veel schepen nemen in plaats daarvan genoegen met een kleiner bereik.
+r3s109	Een kok wil 100 mijl uit de kust een plastic zak overboord gooien. Mag dat?
+13tegcc	Ja, voorbij 12 mijl
+o1rv8j	Ja, als hij klein is gesneden
+1o5ie0d	Nee, plastic mag nooit in zee
+r858lj	Plastic rot niet. Het valt uiteen in steeds kleinere stukjes die dieren opeten, dus geen enkele afstand is ver genoeg.
+tyu3ob	Waarom moet ballastwater worden behandeld?
+1giyndi	Het brengt levende wezens naar zeeën waar ze niet thuishoren
+19tvl70	Zout water beschadigt de haven
+1luvdyb	Het zit altijd vol olie
+m9nl07	Zonder hun natuurlijke vijanden kunnen nieuwe soorten zich snel verspreiden en de inheemse verdringen.
+19plija	Een schip vaart 10% langzamer. Hoeveel brandstof bespaart het ongeveer op de reis?
+1cpv876	Ongeveer 10%
+1g2eqmf	Ongeveer 19%
+1vyq4dk	Ongeveer 27%
+oqkw1y	Het vermogen daalt met ongeveer 27%, maar de reis duurt 11% langer. Samen blijft er ongeveer 81% van de brandstof over.
+146ds1t	Energiedichtheid
+15gnvpl	Brandstof slaat energie op. Hoeveel er in een kubieke meter past, hangt af van de energie per kilogram en van de dichtheid. Waterstof heeft per kilogram drie keer de energie van olie, maar is zo licht dat een kubieke meter, zelfs vloeibaar, minder dan een kwart bevat.
+18xl4qv	Bilgewater
+9e73ch	Water dat zich onder in de machinekamer verzamelt, vermengd met gelekte olie.
+14dn5vt	Bijzonder gebied
+87mwpt	Een zee met strengere regels, omdat ze bijna gesloten is of veel verkeer heeft.
+7121s4	Zwaveloxiden (SOₓ)
+xr6ygi	Gassen uit de verbranding van zwavel. Ze zijn slecht voor de longen en maken regen zuur.
+w8hh4	Stikstofoxiden (NOₓ)
+eqhh9t	Gassen die in een hete motor uit de lucht zelf ontstaan. Ze veroorzaken smog.
+1d4qlil	Broeikasgas
+1knb8ml	Een gas dat warmte in de atmosfeer vasthoudt, zoals CO₂ of methaan, het hoofdbestanddeel van LNG.
+smo6ob	Tonmijl
+g0t1k1	Eén ton vervoerd over één zeemijl: een maat voor vervoerswerk.
+r8srjy	c, D
+1l5gfsl	CO₂ per ton brandstof (t/t) en afgelegde afstand (zeemijl)
+1idmw6a	H, e
+1f94bda	energie per ton brandstof (GJ/t) en CO₂ per tonmijl (g)
+1znnac	Brandstof en emissies
+142wmt0	CO₂ van een reis
+1ke6tlf	CO₂ = m · c
+15dlwr5	zware stookolie: c = 3,114
+4nr2bg	LNG: c = 2,750
+13ouk9d	methanol: c = 1,375
+e0xq0a	Alle koolstof in de brandstof verdwijnt als CO₂. Een CO₂-molecuul weegt 44 op elke 12 koolstof. Zware stookolie bestaat voor 84,93% van de massa uit koolstof, dus c = 0,8493 × 44 / 12 = 3,114.
+51ojzx	Koolstofintensiteit
+1cxlv1a	e = CO₂ · 10⁶ / (lading · D)
+wy22lh	jaarlijks cijfer: CO₂ · 10⁶ / (capaciteit · D)
+162pymd	Uitstoot gedeeld door vervoerswerk, in gram per tonmijl. Het jaarlijkse cijfer gebruikt wat het schip kan vervoeren, het draagvermogen of de brutotonnage, omdat de werkelijke lading niet voor elk schip wordt gemeld.
+aj36bf	Tank voor dezelfde energie
+19bwfs6	V₂ = V₁ · ρ₁ · H₁ / (ρ₂ · H₂)
+yblafz	De energie in een tank is V·ρ·H. Stel die voor beide brandstoffen gelijk en los V₂ op. Isolatie en lege veiligheidsruimten komen daar nog bij.
+1zc80q	Milieu
+60auvm	MARPOL
+1p6hmzs	Het wereldwijde verdrag tegen vervuiling door schepen, voor het eerst ondertekend in 1973. De zes bijlagen gaan over olie, chemicaliën in bulk, verpakte stoffen, sanitair afvalwater, afval en luchtverontreiniging.
+17bkwnw	Emissiebeheersgebied
+jyxkio	Een zee waar de regels voor rook strenger zijn, zoals de Oostzee, de Noordzee en de Middellandse Zee. Brandstof mag daar maar 0,1% zwavel bevatten, tenzij een scrubber de rook reinigt.
+14g03iz	Een toren in de schoorsteen die water door de rook sproeit om de zwavel eruit te wassen. Een gesloten scrubber reinigt en hergebruikt het water, een open scrubber pompt het in zee.
+b4dsil	De CO₂ die een schip uitstoot voor het werk dat het doet: gram per ton en zeemijl. De meeste schepen van 5.000 brutoton of meer krijgen er elk jaar een cijfer voor, van A (het beste) tot E.
+1k9mq4r	90%
+cp6r7y	73%
+cdmied	81%

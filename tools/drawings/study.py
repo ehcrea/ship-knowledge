@@ -16,6 +16,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from study_hs import CHK, PHYS, PREP, order  # noqa: E402
 from study_damage import DMG_EX, DMG_EX_COUNT
+from study_environment import ENV_EX, ENV_EX_COUNT
 from study_resist import RSL_CODE, RSL_EX, RSL_EX_COUNT, RSL_TPL
 from study_hydro import HYD_CODE, HYD_EX, HYD_EX_COUNT, HYD_TPL
 from study_prog import PROG_CODE
@@ -70,6 +71,12 @@ REFS = {
         ('SOLAS, Chapter II-1, Part B-1 (Regulations 4 to 8-1)', 'Damage stability: many possible damages are weighed by how likely they are. Regulation 7-3 gives the permeabilities.'),
         ('SOLAS, Chapter II-1, Regulation 12', 'Where the collision bulkhead must stand, and the bulkheads around the engine room and the shaft.'),
         ('B. Barrass and D. R. Derrett, Ship Stability for Masters and Mates (Butterworth-Heinemann)', 'Textbook: flooded compartments, permeability, lost buoyancy and added weight.'),
+    ],
+    'environment': [
+        ('International Convention for the Prevention of Pollution from Ships (MARPOL), Annexes I to VI', 'The rules for oil, chemicals, packaged goods, sewage, garbage and air pollution.'),
+        ('Ballast Water Management Convention (BWM Convention), 2004, Regulation D-2', 'How clean treated ballast water must be.'),
+        ('MARPOL, Annex VI, Regulations 14 and 28', 'Sulphur in fuel, emission control areas, and the yearly carbon intensity rating.'),
+        ('IMO Resolution MEPC.364(79)', 'Energy and CO₂ per tonne of fuel oil, LNG and methanol. The figures for ammonia and hydrogen come from general tables.'),
     ],
     'resist': [
         ('J. Holtrop and G. G. J. Mennen, An approximate power prediction method, International Shipbuilding Progress 29 (1982)', 'The method behind the lab: resistance worked out from the main sizes of a ship.'),
@@ -371,16 +378,16 @@ function exOf(id) {
             t('Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.')], ans: m, dec: 0, unit: 't' }; }
     ]
   };
-  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id));
+  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id));
 }
 """
 
-EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist']
-EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT
+EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment']
+EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT
 
 
 def ex_js():
-    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n'
+    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n'
 
 
 def hs_js():
@@ -451,7 +458,7 @@ function hsBlock(comp, s) {
       all, score: tf('You got {n} of {m} right.', { n: nRight, m: qs.length }), scoreTip: nRight === qs.length ? t('Well done.') : t('Go through the steps of the lesson again, then try once more.'),
       retry: () => comp.setState((p) => ({ chk: Object.assign({}, p.chk, { [L.id]: [] }) })), retryLabel: t('Try again'),
       prog: progNote(L.id), print: () => hsPrint(L, qs, phys), printLabel: t('Print a worksheet'), printTip: t('Lesson, questions and a page of answers for the teacher.') },
-    prepOn: prep.length > 0, prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
+    prepOn: prep.length > 0, prepAlone: ['damage', 'environment'].includes(L.id), prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
 }
 """
 
@@ -510,6 +517,9 @@ PREP_TPL = """<sc-if value="{{hs.prepOn}}" hint-placeholder-val="{{ false }}">
 </details>
 </sc-if>
 """
+
+# lessons without a lab show their key words above the worked examples
+PREP_ALONE_TPL = '<!--SRC:prep--><sc-if value="{{hs.prepAlone}}" hint-placeholder-val="{{ false }}">\n' + PREP_TPL + '</sc-if><!--end SRC:prep-->'
 
 
 CODE = r"""
@@ -987,7 +997,7 @@ if __name__ == '__main__':
     a = s.index('/*H3D*/')
     s = s[:a] + code + s[a:]
     # templates
-    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex|lsl|hyd|rsl|phys|chk|study)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
+    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex|lsl|hyd|rsl|phys|chk|prep|study)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
     det = '{{f.v}}</dd></div>\n</sc-for>\n</dl>\n'
     assert s.count(det) == 1
     s = s.replace(det, det + SRC_SHIP + '\n')
@@ -996,7 +1006,7 @@ if __name__ == '__main__':
     s = s[:i] + SRC_LESSON + '\n' + s[i:]
     note = '<p style="margin: 0; font-size: 13px; color: #4A5A66">{{an.note}}</p>\n'
     assert s.count(note) == 1
-    s = s.replace(note, PHYS_TPL + '\n' + CHK_TPL + '\n' + LAB_TPL + '\n' + LSL_TPL + '\n' + HYD_TPL.replace('@PREP@', PREP_TPL) + '\n' + RSL_TPL.replace('@PREP@', PREP_TPL) + '\n' + EX_TPL + '\n' + note)
+    s = s.replace(note, PHYS_TPL + '\n' + CHK_TPL + '\n' + LAB_TPL + '\n' + LSL_TPL + '\n' + HYD_TPL.replace('@PREP@', PREP_TPL) + '\n' + RSL_TPL.replace('@PREP@', PREP_TPL) + '\n' + PREP_ALONE_TPL + '\n' + EX_TPL + '\n' + note)
     # hooks
     s = re.sub(r', lab: \{[^\n]*?/\*STUDY\*/', '', s)
     s = re.sub(r' refs: [^\n]*?//STUDY', '', s)

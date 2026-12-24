@@ -215,6 +215,19 @@ n8uyoq	Trim and heel
 1nebkxt	Water amidships makes her sink level. Water at one end tips her: here a flooded space of only 10 m takes the bow from 6 m to 9.5 m. Water at one side makes her heel. If the sea reaches the top of a bulkhead or an open door, the next space floods too. That is how the Titanic was lost in 1912.
 j41l00	Why the bulkheads are where they are
 58wvrl	The bow is hit most often, so the collision bulkhead stands close behind it, at about 5 to 8% of the length. The aft peak bulkhead guards the place where the propeller shaft leaves the hull. The engine room has a bulkhead at each end. The others keep each hold short enough that the ship can float with a space flooded.
+1cc9ptf	Ships and the environment
+893a6d	One set of rules for all seas
+15vinto	MARPOL is the main world agreement against pollution from ships. It has six parts, called annexes: oil, chemicals in tanks, dangerous goods in packages, sewage, garbage and smoke. Ships under the flag of almost every country must follow it, and inspectors in port check them.
+zod6nm	What may go overboard
+sbrp0t	Plastic: never. Food waste only far from land: 12 nautical miles, or 3 if it is ground small. Untreated sewage must wait for 12 miles too. Bilge water is first cleaned to 15 parts of oil in a million or less. In special areas, such as the Baltic Sea, the rules are stricter. Other waste goes ashore in port.
+ydlvie	Stowaways in the ballast
+1nhbfmi	Ballast water carries tiny animals, plants and bacteria from one port to the next. Some push out the local species, like the zebra mussel in the Great Lakes of North America. Since September 2024 almost all ships on international voyages must treat the water, often with a filter and ultraviolet light. Others use chemicals.
+bdf8bw	Cleaner smoke
+15ke5id	Sulphur in fuel becomes a gas that harms the lungs and makes rain acid. Since 2020 fuel may hold at most 0.5% of it, and 0.1% in emission control areas such as the North Sea and the Mediterranean. A ship with a scrubber may burn cheaper fuel with more sulphur, because water washes the smoke. Some ports forbid pumping that water overboard.
+1alqst7	New fuels need room
+pba4ty	To cut CO₂, ships try other fuels. All of them need bigger tanks for the same energy, even without the insulation. The CO₂ here is only what leaves the funnel. Making ammonia or hydrogen can release a lot of it, unless clean electricity is used. Ammonia is also poisonous, and LNG that escapes unburnt warms the climate strongly.
+vr1zhn	Slower is cleaner
+rjmspj	Sailing 10% slower takes about 27% less power. The trip lasts longer, so about 19% of the fuel and the CO₂ is saved. Most large ships get a rating from A to E each year for the CO₂ they make per tonne they can carry and per mile. After three years with a D, or one with an E, the owner must make a plan to improve.
 153kggc	Hull materials
 1ea4gpw	Steel
 1yhvnci	Almost every large ship is built of steel. It is strong, cheap and easy to weld, and a shipyard can repair it almost anywhere. Its weak points are its weight and rust: sea water and air attack it, so it must be painted and protected.
@@ -521,6 +534,58 @@ ll732a	Hold with dry cargo, fully loaded ship
 1f3owjn	Collision bulkhead
 wq0xyx	Aft peak bulkhead
 o8yd9x	Bulkheads between the holds
+1lhyna	Smoke
+13uqpqk	Garbage
+11xezc9	Goods in packages
+ah6xnf	Oil
+1e1j3d5	Sewage
+1qf82ig	Chemicals in tanks
+1c31h8o	3 miles
+1px8clc	12 miles
+en9ygz	Plastic
+1i6w8kf	Food waste
+1w2f044	Food waste, ground
+svuh0d	Untreated sewage
+144lan3	Cleaned bilge water
+1dny5gp	Never
+1tzzal4	Sea water with small life
+1vvvdef	Filter
+1bdxiii	UV light
+u4cwfk	Ballast tank
+xlast4	The filter sends the larger life back
+18s1we0	Most sulphur allowed in fuel
+11jv33m	3.5%
+1yd9mtx	0.5%
+pyoluh	0.1%
+1ky4d3l	Until 2019
+1fzttz	Since 2020
+1vdsrz8	Control areas
+oyaash	Scrubber
+9ove0f	Water in
+q2rxjo	Water out
+1u961fw	Tank size for the same energy
+efwnq4	1
+1vhu9hm	1.8
+byoscc	2.5
+1hwdh0v	3.1
+18fhaj7	4.6
+2lpvx	Fuel oil
+1qr96w8	LNG
+1yr5bt7	Methanol
+1egj3ml	Ammonia
+jn8ohh	Hydrogen
+wxxc3	CO₂: 100%
+hgwqwh	CO₂: 74%
+13c9op1	CO₂: 89%
+17lb2fa	CO₂: 0%
+2nf12n	The same trip, 10% slower
+2w2xwg	Speed
+1lkna9u	Engine power
+ocmfjc	Fuel for the trip
+s5wkd0	Yearly CO₂ rating
+1k9mq4r	90%
+cp6r7y	73%
+cdmied	81%
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -778,6 +843,14 @@ pfpn4m	SOLAS, Chapter II-1, Part B-1 (Regulations 4 to 8-1)
 ewekq5	SOLAS, Chapter II-1, Regulation 12
 1hvxb8w	Where the collision bulkhead must stand, and the bulkheads around the engine room and the shaft.
 szs7mz	Textbook: flooded compartments, permeability, lost buoyancy and added weight.
+11dl5m5	International Convention for the Prevention of Pollution from Ships (MARPOL), Annexes I to VI
+bv9hzh	The rules for oil, chemicals, packaged goods, sewage, garbage and air pollution.
+1mzeooa	Ballast Water Management Convention (BWM Convention), 2004, Regulation D-2
+f8sjhn	How clean treated ballast water must be.
+126guhs	MARPOL, Annex VI, Regulations 14 and 28
+n9y19e	Sulphur in fuel, emission control areas, and the yearly carbon intensity rating.
+w76jjr	IMO Resolution MEPC.364(79)
+xkzyad	Energy and CO₂ per tonne of fuel oil, LNG and methanol. The figures for ammonia and hydrogen come from general tables.
 1gfswu8	J. Holtrop and G. G. J. Mennen, An approximate power prediction method, International Shipbuilding Progress 29 (1982)
 ibcl7k	The method behind the lab: resistance worked out from the main sizes of a ship.
 8fyfxe	ITTC Recommended Procedure 7.5-02-02-01, Resistance Test
@@ -1162,6 +1235,36 @@ xxd0mk	knots
 8zyahx	The waterplane has lost the flooded part: I = {e} × {B}³ ÷ 12 = {I} m⁴. BM = {I} ÷ {V} = {BM} m.
 11y89x5	KM = {KB} + {BM} = {KM} m. G has not moved, so GM = {KM} − {KG} = {GM} m.
 d0suyt	B rises because she floats deeper, but BM falls because the waterplane is smaller. The two work against each other.
+ztn94m	A bulk carrier carries {m} t of cargo over {D} nautical miles at {V} knots. Her engine burns {F} t of heavy fuel oil a day. Each tonne of it gives {cf} t of CO₂. How many grams of CO₂ does she make per tonne of cargo and nautical mile?
+vig7ag	Time = {D} ÷ (24 × {V}) = {d} days.
+1nwychp	Fuel = {d} × {F} = {q} t.
+vr9wyc	CO₂ = {q} × {cf} = {c} t. A tonne of fuel gives about three tonnes of CO₂, because each carbon atom takes two oxygen atoms from the air.
+86hhwv	Per tonne of cargo and mile = {c} × {M} g ÷ ({m} × {D}) = {e} g.
+11qzalw	The yearly rating divides by what the ship can carry, not by the cargo on board, so that figure is a little lower for the same voyage.
+44rgd1	g per tonne-mile
+1cs8c17	methanol
+10yhegt	ammonia
+losgzt	A ship has tanks for {V} m³ of fuel oil ({r} t/m³, {h} GJ per tonne). She changes to {n} ({r2} t/m³, {h2} GJ per tonne). How large must the tanks be for the same energy?
+1jd6o2v	Mass of the oil = {V} × {r} = {m} t.
+v3evyj	Energy = {m} × {h} = {E} GJ.
+16saj6g	Mass of the new fuel = {E} ÷ {h2} = {m2} t.
+nctw75	Volume = {m2} ÷ {r2} = {V2} m³, about {x} times as much.
+1pta1a1	In practice the tanks take even more room: insulation, empty spaces around the tank for safety, and a tank is never filled to the top. Many ships accept a shorter range instead.
+r3s109	A cook wants to throw a plastic bag overboard, 100 miles from land. Is that allowed?
+13tegcc	Yes, beyond 12 miles
+o1rv8j	Yes, if it is cut small
+1o5ie0d	No, plastic may never go into the sea
+r858lj	Plastic does not rot. It breaks into ever smaller pieces that animals eat, so no distance is far enough.
+tyu3ob	Why must ballast water be treated?
+1giyndi	It carries living things to seas where they do not belong
+19tvl70	Salt water damages the harbour
+1luvdyb	It is always full of oil
+m9nl07	Without their natural enemies, new species can spread fast and push out the local ones.
+19plija	A ship sails 10% slower. About how much fuel does she save on the trip?
+1cpv876	About 10%
+1g2eqmf	About 19%
+1vyq4dk	About 27%
+oqkw1y	The power falls by about 27%, but the trip takes 11% longer. Together that leaves about 81% of the fuel.
 a6ha9f	A hole lets the sea into one hold. Why does the ship not fill up completely?
 13u6xhy	The air in the ship pushes the water out
 ypaqhd	Watertight bulkheads keep the water in that hold
@@ -1565,6 +1668,8 @@ k8ns1l	A flapping luff means the sail is too far out for this course.
 19jk72l	The keel comes out of the water
 10t7b2u	The boom can sweep across fast and hard
 1k63jx9	That is why the sheet is pulled in first and everyone keeps their head down.
+146ds1t	Energy density
+15gnvpl	Fuel stores energy. How much fits in one cubic metre depends on the energy per kilogram and on the density. Hydrogen has three times the energy of oil per kilogram, but it is so light that a cubic metre of it, even as a liquid, holds less than a quarter.
 qrcjkj	Archimedes' principle
 1vjdl8a	The upward push of the water equals the weight of the water pushed aside. A flooded space pushes no water aside. The ship weighs as much as before, so the rest of the hull must go deeper to push aside the same amount.
 1jamndy	Power
@@ -1596,6 +1701,18 @@ n3u72p	Friction and the direction of a force
 g9puu2	Strength, density, stiffness and resistance to corrosion decide which material suits which job. A light, strong material suits a fast boat, a cheap, easy-to-weld one a big cargo ship.
 1pq9a3h	Splitting a force into parts
 1rp8qzo	One slanting force can be split into two at right angles. The pull of the sail has a large sideways part and a small forward part. The keel balances the first, so only the second is left to move the yacht.
+18xl4qv	Bilge water
+9e73ch	Water that collects at the bottom of the engine room, mixed with leaked oil.
+14dn5vt	Special area
+87mwpt	A sea with stricter rules, because it is nearly closed or has a lot of traffic.
+7121s4	Sulphur oxides (SOₓ)
+xr6ygi	Gases from burning sulphur. They harm the lungs and make rain acid.
+w8hh4	Nitrogen oxides (NOₓ)
+eqhh9t	Gases that form from the air itself in a hot engine. They cause smog.
+1d4qlil	Greenhouse gas
+1knb8ml	A gas that keeps heat in the atmosphere, such as CO₂ or methane, the main part of LNG.
+smo6ob	Tonne-mile
+g0t1k1	One tonne carried over one nautical mile: a measure of transport work.
 d6qs4b	Compartment
 1o99mmg	A space between two watertight bulkheads.
 a3m8m7	Permeability (μ)
@@ -1722,6 +1839,10 @@ douxz9	effective power, which moves the hull, and power of the engine (kW)
 lu7bk	volume (m³) and mass (t) of a cargo
 1kjb3r0	n, Q
 11xqj87	number of pumps and the rate of one pump (m³/h)
+r8srjy	c, D
+1l5gfsl	CO₂ per tonne of fuel (t/t) and distance sailed (nautical miles)
+1idmw6a	H, e
+1f94bda	energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)
 18o0vug	Hydrostatics
 2uu5xz	Δ = ρ · ∇
 1vi8b6z	Water pressure grows with depth, ρ·g·depth. Added up over the hull, the upward push equals the weight of the water the hull pushes aside. A floating ship sinks until that push equals her weight, so her mass equals the mass of the water she displaces.
@@ -1816,6 +1937,20 @@ h4hduf	Work is force times distance, so power is force times speed. With R in kN
 aaqe0i	power ≈ constant · v³
 1ru40hh	fuel for a voyage ≈ constant · v²
 1v4f53n	If the resistance grows with v², the power grows with v³. The voyage takes a time that falls with 1/v, so the fuel, power times time, grows with v². Where waves matter, both grow faster than this.
+1znnac	Fuel and emissions
+142wmt0	CO₂ of a voyage
+1ke6tlf	CO₂ = m · c
+15dlwr5	heavy fuel oil: c = 3.114
+4nr2bg	LNG: c = 2.750
+13ouk9d	methanol: c = 1.375
+e0xq0a	All the carbon in the fuel leaves as CO₂. A CO₂ molecule weighs 44 for every 12 of carbon. Heavy fuel oil is 84.93% carbon by mass, so c = 0.8493 × 44 / 12 = 3.114.
+51ojzx	Carbon intensity
+1cxlv1a	e = CO₂ · 10⁶ / (cargo · D)
+wy22lh	yearly rating: CO₂ · 10⁶ / (capacity · D)
+162pymd	Emissions divided by transport work, in grams per tonne-mile. The yearly rating uses what the ship can carry, its deadweight or gross tonnage, because the real cargo is not reported for every ship.
+aj36bf	Tank for the same energy
+19bwfs6	V₂ = V₁ · ρ₁ · H₁ / (ρ₂ · H₂)
+yblafz	The energy in a tank is V·ρ·H. Set it equal for both fuels and solve for V₂. Insulation and empty safety spaces come on top.
 2w9yzy	Longitudinal strength
 y5yqyb	Load, shear force and bending moment
 16lvo4l	q(x) = b(x) − w(x)
@@ -2068,7 +2203,6 @@ z65pks	Roughness and air
 18b8w0s	Resistance against speed, stacked: friction, shape of the hull, roughness and air, waves
 1aoiswu	Power of the engine against speed
 1ngjpzs	{d} days
-2w2xwg	Speed
 60nusa	Power of the engine
 kqba9g	Fuel a day
 o62mh9	Time for the voyage
@@ -2508,6 +2642,13 @@ zprh8i	Mooring and anchoring
 bhzm8k	The anchor holds the ship in place on the sea bed. The windlass is the winch that lets the anchor chain out and heaves it back in.
 1ajk1tw	Cushions of rubber or air between the ship and the quay, or between two ships. They take the bump and protect the paint and the plates.
 1csd3c9	A small ship with very strong engines that pushes or pulls big ships. Its strength is given as bollard pull: how hard it can pull while standing still.
+1zc80q	Environment
+60auvm	MARPOL
+1p6hmzs	The world agreement against pollution from ships, first signed in 1973. Its six annexes cover oil, chemicals in bulk, packaged goods, sewage, garbage and air pollution.
+17bkwnw	Emission control area
+jyxkio	A sea where the rules for smoke are stricter, such as the Baltic Sea, the North Sea and the Mediterranean. Fuel may hold only 0.1% sulphur there, unless a scrubber cleans the smoke.
+14g03iz	A tower in the funnel that sprays water through the smoke to wash the sulphur out. A closed scrubber cleans and reuses its water, an open one pumps it into the sea.
+b4dsil	The CO₂ a ship makes for the work she does: grams for each tonne and nautical mile. Most ships of 5,000 gross tonnage or more get a yearly rating for it, from A (best) to E.
 1wjcct0	Speed and distance
 1xvvato	The unit of speed at sea: one nautical mile per hour, about 1.85 km/h. A ship doing 20 knots goes about 37 km/h.
 vaup49	Nautical mile
@@ -2678,7 +2819,6 @@ wosqrl	A rudder with a hinged flap on its trailing edge. The flap gives much mor
 1fw71av	Controllable pitch propeller
 hedfpl	A propeller whose blades can be turned to change their pitch, so speed and even astern thrust are set without changing engine speed.
 2wktgz	Sterntube
-u4cwfk	Ballast tank
 1d42kg1	Aft engine room with gearbox
 136pxny	The aft engine room, with the gearbox that connects the main engines to the propeller shafts.
 1sj23tm	Seawater inlet chest
