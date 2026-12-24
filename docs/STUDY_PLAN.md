@@ -95,7 +95,7 @@ Fixed after the review:
 | 3.1 | Lesson "Ships and the environment": MARPOL, waste, ballast water, sulphur, new fuels, CO₂ | Built 24 December 2026 |
 | 3.2 | Worked examples for anchoring, turning and propulsion | Built 24 December 2026 |
 | 3.3 | Lesson on tides and passage planning, with squat | Built 24 December 2026 |
-| 3.4 | Lesson on how a ship moves in waves: the ideas and the simple formulas only | Open |
+| 3.4 | Lesson on how a ship moves in waves: the ideas and the simple formulas only | Built 24 December 2026 |
 | 3.5 | Cavitation and fatigue, added to the lessons on propulsion and on hogging and sagging | Open |
 
 3.1 is `tools/drawings/lesson_environment.py`, with two worked examples in `study_environment.py` (CO₂ per tonne-mile, and the tank for another fuel), three formulas, three questions and four glossary words.
@@ -117,6 +117,13 @@ Fixed after the review:
 - **Checked online:** the short squat formulas of Barrass, the four stages of the IMO guidelines, chart datum and the times between high waters.
 - **Simplified:** the tide is one cosine wave, and the squat formulas are rough and on the safe side. The lesson says so.
 - **Test:** `tools/tests/tides.test.mjs`.
+
+3.4 is `tools/drawings/lesson_motions.py`: six steps that follow one ship and one wave, with five worked examples in `study_motions.py` (75 in all), four formulas, three questions and four glossary words.
+
+- **Worked examples:** length of a wave, the roll period, how often she meets the waves, the speed at which waves and roll are in step, acceleration at the bow.
+- **Checked online:** the IMO formula for the period of encounter (MSC.1/Circ.1228) and the speed of waves in deep water, both through search summaries. The circular itself could not be read here.
+- **Simplified:** the roll period uses 0.8 × B ÷ √GM. The IMO stability code has a more exact number that depends on length, breadth and draught.
+- **Test:** `tools/tests/motions.test.mjs`.
 
 ## Not planned
 

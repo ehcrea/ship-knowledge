@@ -4541,3 +4541,127 @@ h3izto	Das Steigen und Fallen des Meeres durch die Anziehung von Mond und Sonne.
 3iui52	Das Niveau, von dem aus die Tiefen auf einer Seekarte gemessen sind. Es ist so niedrig gewählt, dass die Tide fast nie darunter fällt. Die echte Tiefe ist die Tiefe auf der Karte plus die Höhe der Tide.
 nxm152	Das Wasser, das zwischen dem Schiffsboden und dem Meeresboden bleibt. Es ändert sich mit Tide, Ladung, Geschwindigkeit und Wellen.
 1jnf3qx	Ein Schiff in Fahrt taucht in flachem Wasser tiefer ein als im Stillstand, weil das Wasser darunter schneller strömt und sein Druck sinkt. Doppelte Geschwindigkeit gibt vierfachen Squat.
+1dp9sxz	Wie sich ein Schiff in Wellen bewegt
+13l4t60	Sechs Bewegungen
+18z9n8a	Ein Schiff auf See bewegt sich auf sechs Arten. Es dreht sich um drei Achsen: Rollen von Seite zu Seite, Stampfen mit dem Bug auf und ab und Gieren nach links und rechts. Es bewegt sich auch entlang dieser Achsen: auf und ab heißt Tauchen, seitwärts Schwojen, vor und zurück Wogen. Rollen ist am stärksten, denn ein Rumpf ist lang, aber schmal.
+vaxk14	Eine Welle misst man an ihrer Periode: den Sekunden zwischen zwei Kämmen. In tiefem Wasser ist ihre Länge etwa 1,56 × Periode im Quadrat. Eine Welle von 5 Sekunden ist 39 m lang, eine von 10 Sekunden 156 m. Lange Wellen laufen auch schneller. Das Wasser selbst wandert kaum: Es bewegt sich im Kreis, wie der orange Ball.
+1fpe2de	Ein eigener Rhythmus
+9anbnv	Drück ein Schiff in ruhigem Wasser zur Seite und lass los: Es rollt in seinem eigenen Rhythmus hin und her. Eine Faustregel gibt die Zeit für eine ganze Rollbewegung: 0,8 × Breite ÷ √GM. Mit 30 m und einem GM von 2,25 m sind das 16 Sekunden: steif und schnell. Mit einem GM von 1,0 m sind es 24 Sekunden: rank und langsam.
+plzzlb	Den Wellen begegnen
+1ccfdup	Entscheidend ist, wie oft das Schiff einem Kamm begegnet. Hier kommen die Wellen alle 10 Sekunden, und das Schiff fährt 16 Knoten. Gegen die Wellen trifft es alle 6,5 Sekunden auf einen. Kommen die Wellen von hinten, dauert es 21 Sekunden, weil sie das Schiff erst einholen müssen. Jede Änderung von Geschwindigkeit oder Kurs ändert diesen Rhythmus.
+1wwmr8u	Wenn die Rhythmen übereinstimmen
+tnd5ts	Kommen die Wellen im Takt der eigenen Rollperiode, gibt jede ein wenig dazu, und das Rollen wächst: Resonanz. Bei 16 Knoten mit diesen Wellen schräg von hinten passiert genau das: 16 Sekunden. Die Lösung ist, den Rhythmus zu brechen. Bei 8 Knoten kommt alle 12 Sekunden eine Welle, und den Wellen zugedreht alle 7.
+1af861f	Was hilft
+rw9fhd	Schlingerkiele, lange Flossen an den unteren Kanten, bremsen das Rollen bei jeder Geschwindigkeit. Stabilisatorflossen wirken wie kleine Flügel und brauchen deshalb Fahrt. In einem Schlingertank strömt Wasser etwas verspätet von Seite zu Seite und drückt gegen das Rollen. In hohen Wellen von vorn kann der Bug aus dem Wasser kommen und aufschlagen: Dann fährt der Kapitän langsamer.
+1grpvf1	Von der Seite
+1o929k4	Von vorn
+1nbxlv8	Tauchen
+1k6fcgf	Stampfen
+1pmi2qx	Schwojen
+s8md1c	Gieren
+o7v34p	Wogen
+1n0st02	5 s: 39 m lang
+1kewbnc	10 s: 156 m lang
+d4lfo7	Das Wasser bewegt sich im Kreis
+jav1on	Steif: GM 2,25 m
+9la4nj	Rank: GM 1,0 m
+snshwu	Einmal rollen: 16 s
+1l22qw7	Einmal rollen: 24 s
+1mwkvre	Wellen von vorn
+1sfby45	Wellen von hinten
+ibovei	Alle 6,5 s ein Kamm
+xlwr6o	Alle 21 s ein Kamm
+14sbwm2	Wie weit das Schiff rollt
+huib5t	Zeit zwischen zwei Kämmen am Schiff
+9lzrcs	Im Takt: 16 s
+uxda0v	Bei 8 Knoten: 12 s
+tdwy47	Gedreht: 7 s
+1q5bq5h	Schlingertank
+1b2zmcm	Stabilisator
+1dm11e2	Schlingerkiele
+c17mzh	Slamming
+1k396r3	IMO MSC.1/Circ.1228, überarbeitete Anleitung für den Kapitän zur Vermeidung gefährlicher Situationen bei schlechtem Wetter und schwerer See
+feywe4	Wie oft ein Schiff den Wellen begegnet und welche Rhythmen man meidet.
+1ly6tot	Internationaler Code über Intaktstabilität, 2008 (2008 IS Code)
+1mhbjdf	Lehrbuch: die Rollperiode und steife und ranke Schiffe.
+1so801h	In tiefem Wasser ziehen die Wellenkämme alle {T} Sekunden an einer festen Tonne vorbei. Wie lang sind die Wellen?
+9580tw	In tiefem Wasser ist die Länge in Metern g × T² ÷ 2π = 1,56 × T².
+iu9oiv	Länge = 1,56 × {T}² = {l} m.
+1wjvyl	Geschwindigkeit = Länge ÷ Periode = 1,56 × {T} = {c} m/s, etwa {k} Knoten.
+1ilo9kg	Tief heißt tiefer als die halbe Wellenlänge. In flacherem Wasser werden Wellen kürzer, langsamer und steiler.
+g3z6yc	Ein Schiff ist {B} m breit und hat eine metazentrische Höhe GM von {G} m. Schätze seine eigene Rollperiode mit 0,8 × B ÷ √GM.
+1nkc7mv	√GM = √{G} = {s}.
+fkczcr	Rollperiode = 0,8 × {B} ÷ {s} = {T} s.
+4ju66i	Die Zahl 0,8 steht dafür, wie das Gewicht über die Breite verteilt ist. Sie ist von Schiff zu Schiff etwas anders.
+sskfvc	Offiziere nutzen es auch umgekehrt: Sie stoppen das Rollen und berechnen GM.
+shzd2i	Sekunden
+1uzv2l9	Ein Schiff fährt mit {V} Knoten in Wellen mit einer Periode von {T} Sekunden. Der Winkel zwischen seinem Bug und der Richtung, aus der die Wellen kommen, ist {a}°: 0° ist von vorn, 180° von hinten. Wie viele Sekunden liegen zwischen zwei Kämmen, denen es begegnet? Nimm T_e = 3 × T_w² ÷ (3 × T_w + V × cos α).
+1h9g1rz	cos {a}° = {c}.
+19ulost	T_e = {n} ÷ {d} = {z} s.
+10fiqxa	3 × {T}² = {n}, und 3 × {T} + {V} × ({c}) = {d}.
+c5p9ji	Vergleich das mit der eigenen Rollperiode. Liegen beide nah beieinander, ändere Geschwindigkeit oder Kurs.
+1pi63q6	Ein Schiff hat eine Rollperiode von {r} Sekunden. Die Wellen haben eine Periode von {T} Sekunden und kommen aus {a}° vom Bug, also teils von hinten. Bei welcher Geschwindigkeit kommen sie im Takt mit seinem Rollen?
+30dutb	Im Takt heißt T_e = Rollperiode. Also 3 × T_w + V × cos α = 3 × T_w² ÷ Rollperiode.
+1crc0kx	V × cos α = 3 × {T}² ÷ {r} − 3 × {T} = {d}.
+o3biql	V = {d} ÷ ({c}) = {z} Knoten.
+1h6xffw	Der Kapitän bleibt weit weg von dieser Geschwindigkeit oder wählt einen anderen Kurs.
+1d56h1i	In Wellen von vorn geht der Bug eines Schiffs einmal alle {T} Sekunden aus seiner Mittellage {z} m nach oben und {z} m nach unten. Nimm das als Sinuswelle. Wie groß ist die größte Beschleunigung am Bug?
+5ih4qj	ω = 2π ÷ {T} = {o} pro Sekunde.
+r8avqo	Beschleunigung = ω² × {z} = {o}² × {z} = {a} m/s².
+1i47cms	Das sind {p} % der Erdanziehung. Laschungen an Deck und Mägen spüren das zusätzlich zum normalen Gewicht.
+g9d9af	In der Mitte des Schiffs ist die Bewegung viel kleiner. Das ist der beste Platz, wenn du seekrank wirst.
+12bivg1	Welches Schiff rollt am schnellsten hin und her?
+seuv47	Eins mit großem GM
+7vpm8j	Eins mit kleinem GM
+mmkbpo	GM macht keinen Unterschied
+1huifrz	Ein großes GM richtet das Schiff kräftig auf, also schnellt es zurück: ein steifes Schiff. Mit kleinem GM rollt es langsam: ein rankes Schiff.
+t6fte0	Ein Schiff rollt immer stärker, weil die Wellen im Takt kommen. Was soll der Kapitän tun?
+1bgyrkr	Geschwindigkeit und Kurs halten
+1k0lqds	Die Besatzung auf eine Seite schicken
+4ezowc	Geschwindigkeit oder Kurs ändern
+1sd248h	Geschwindigkeit und Kurs bestimmen, wie oft das Schiff einer Welle begegnet. Ändert man eins davon, bricht der Rhythmus.
+4o336b	Ein Schiff fährt gegen die Wellen. Wie oft begegnet es ihnen, verglichen mit einem stillliegenden Schiff?
+12tdu6g	Seltener
+m0j6c0	Öfter
+3pifxd	Genauso oft
+1l82ke2	Das Schiff fährt den Wellen entgegen, also folgen die Kämme schneller aufeinander. Kommen die Wellen von hinten, ist es umgekehrt.
+4cfiqr	Wie eine Schaukel
+3yy0m7	Stoß eine Schaukel jedes Mal an, wenn sie zu dir zurückkommt, und kleine Stöße bringen sie hoch hinauf. Stößt du im falschen Moment, wird sie langsamer. Das ist Resonanz. Die Wellen sind die Stöße, und das Schiff ist die Schaukel.
+1pvpe92	Wellenkamm und Wellental
+261dcg	Der höchste und der tiefste Teil einer Welle.
+11hwh7o	Periode
+16iqcl8	Die Zeit für eine ganze Bewegung, hin und zurück.
+lajvg6	Steif und rank
+19jtb3r	Ein steifes Schiff hat ein großes GM und rollt schnell. Ein rankes Schiff hat ein kleines GM und rollt langsam.
+pzwr3z	Resonanz
+1vd5lt9	Kleine Stöße im Takt des eigenen Rhythmus lassen eine Bewegung wachsen.
+1qxt8hu	Parametrisches Rollen
+slrrn	Plötzliches schweres Rollen in Wellen von vorn oder hinten. Die Stabilität nimmt zu und ab, während jeder Kamm am Rumpf entlangläuft. Containerschiffe sind dafür bekannt.
+6x4kr5	Surfen auf der Welle (Surf-riding)
+rz4h9e	Eine hohe Welle von hinten trägt das Schiff mit. Es kann seine Steuerung verlieren und quer zu den Wellen drehen.
+23nahk	T_w, T_e, T_r
+1dyhsik	α
+1ll7j4l	z_a, a_z
+c6dqiq	Periode der Wellen, Zeit zwischen zwei Kämmen am Schiff und eigene Rollperiode (s)
+tu1gar	Winkel zwischen dem Bug und der Richtung, aus der die Wellen kommen; 0° ist von vorn
+1y5hflx	Höhe einer Bewegung zu beiden Seiten der Mitte (m) und ihre größte Beschleunigung (m/s²)
+uz0h7p	Wellen und Schiffsbewegungen
+8foks4	Länge und Geschwindigkeit einer Welle in tiefem Wasser
+15h03bf	λ = g · T_w² / (2π) = 1,56 · T_w²
+iu76md	Geschwindigkeit = λ / T_w = 1,56 · T_w
+h22q6o	In tiefem Wasser zieht allein die Schwerkraft die Kämme zurück, und die Geschwindigkeit einer Welle folgt aus ihrer Länge: √(g · λ / 2π). Mit Geschwindigkeit = λ / T_w ergibt das beide Formeln. Sie gelten, wo das Wasser tiefer als eine halbe Wellenlänge ist.
+nmcwkj	Eigene Rollperiode
+1u145yb	T_r = 2π · k / √(g · GM) ≈ 0,8 · B / √GM
+19vw6vy	Bei kleinen Winkeln schwingt das Schiff wie ein Pendel: Das aufrichtende Moment ist Δ · g · GM · φ, und k sagt, wie weit seine Masse von der Achse entfernt liegt. Mit k etwa 0,4 · B und 2π / √g etwa 2 ergibt das 0,8 · B / √GM.
+r27ly8	T_e = 3 · T_w² / (3 · T_w + V_k · cos α)
+zrtcfi	Eine Welle läuft 1,56 · T_w Meter pro Sekunde, das sind etwa 3 · T_w Knoten. Der Teil der Schiffsgeschwindigkeit, der zu den Wellen zeigt, V_k · cos α, kommt dazu. Die Zeit zwischen zwei Kämmen ist die Wellenlänge geteilt durch diese Summe. Die IMO gibt Kapitänen diese Formel.
+belkql	Beschleunigung einer Bewegung
+y9cf2p	a_z = (2π / T_e)² · z_a
+4k0wvc	Eine Bewegung wie eine Sinuswelle hat ihre größte Beschleunigung an den Enden. Die halbe Periode gibt die vierfache Beschleunigung, also sind schnelle Bewegungen für Ladung und Besatzung am härtesten.
+vhadp3	Rollen und Stampfen
+1nc8187	Rollen ist das Schwingen eines Schiffs von Seite zu Seite, Stampfen das Auf und Ab des Bugs. Beides kommt von den Wellen.
+1o977sr	Rollperiode
+1jclxop	Die Zeit, die ein Schiff für eine ganze Rollbewegung braucht, von einer Seite zur anderen und zurück. Ein großes GM macht sie kurz, ein kleines GM lang.
+1noirb0	Begegnungsperiode
+ryge0d	Die Zeit zwischen zwei Wellenkämmen, denen das Schiff begegnet. Sie hängt von den Wellen und von Geschwindigkeit und Kurs des Schiffs ab.
+1ezkqru	Der Schlag, wenn der Bug aus dem Wasser gekommen ist und wieder darauf fällt. Er erschüttert das ganze Schiff und kann die Bodenplatten eindrücken.

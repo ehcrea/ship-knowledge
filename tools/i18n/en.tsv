@@ -241,6 +241,19 @@ t3iggs	Tides and passage planning
 e92jyg	The master wants 1.0 m to spare. Draught, squat and margin come to 12.3 m. The chart gives 9.1 m, so the tide must add 3.2 m. The curve shows when: from about 9 in the morning until 3 in the afternoon. Best is to pass before high water: if she touches the ground then, the rising water lifts her off.
 3dtrvz	The passage plan
 r0yzch	Every voyage is planned from berth to berth in four stages. 1: collect charts, tides, weather and warnings. 2: draw the route, the dangers to keep away from and the points where the course changes. 3: set times and conditions for sailing. 4: check the position often, and correct when wind or current pushes her off the line.
+1dp9sxz	How a ship moves in waves
+13l4t60	Six motions
+18z9n8a	A ship at sea moves in six ways. She turns about three axes: rolling from side to side, pitching bow up and bow down, and yawing left and right. She also moves along them: up and down is heave, sideways is sway, forward and back is surge. Rolling is the largest, because a hull is long but narrow.
+1f5tpqd	Waves
+vaxk14	A wave is measured by its period: the seconds between two crests. In deep water its length is about 1.56 × the period squared. A wave of 5 seconds is 39 m long, one of 10 seconds 156 m. Long waves also travel faster. The water itself hardly travels: it goes round in circles, like the orange ball.
+1fpe2de	A rhythm of her own
+9anbnv	Push a ship over in calm water and let go: she rolls back and forth in her own rhythm. A rule of thumb gives the time for one full roll: 0.8 × breadth ÷ √GM. With 30 m and a GM of 2.25 m that is 16 seconds: stiff and quick. With a GM of 1.0 m it is 24 seconds: tender and slow.
+plzzlb	Meeting the waves
+1ccfdup	What counts is how often the ship meets a crest. Here the waves come every 10 seconds and she sails at 16 knots. Heading into them she meets one every 6.5 seconds. With the waves from behind it takes 21 seconds, because they have to catch up with her. Each change of speed or course changes this rhythm.
+1wwmr8u	When the rhythms match
+tnd5ts	If the waves come in step with her own roll period, each one adds a little and the rolling grows: resonance. At 16 knots with these waves at an angle from behind, that is just what happens: 16 seconds. The cure is to break the rhythm. At 8 knots she meets them every 12 seconds, and turned into them every 7.
+1af861f	What helps
+rw9fhd	Bilge keels, long fins along the bottom corners, brake the rolling at any speed. Stabiliser fins work like small wings, so they need speed. In an anti-roll tank, water flows from side to side a little late and pushes against the roll. In high waves from ahead the bow can rise out of the water and slam down: then the master slows down.
 153kggc	Hull materials
 1ea4gpw	Steel
 1yhvnci	Almost every large ship is built of steel. It is strong, cheap and easy to weld, and a shipyard can repair it almost anywhere. Its weak points are its weight and rust: sea water and air attack it, so it must be painted and protected.
@@ -625,6 +638,35 @@ bl2ms	Appraisal
 1vvl51g	Planning
 1od8g6t	Execution
 fhjecn	Monitoring
+1grpvf1	From the side
+1o929k4	From ahead
+t19wic	From above
+1nbxlv8	Heave
+1k6fcgf	Pitching
+fu5v9u	Rolling
+1pmi2qx	Sway
+s8md1c	Yawing
+o7v34p	Surge
+1n0st02	5 s: 39 m long
+1kewbnc	10 s: 156 m long
+d4lfo7	The water goes round in circles
+jav1on	Stiff: GM 2.25 m
+9la4nj	Tender: GM 1.0 m
+snshwu	One roll: 16 s
+1l22qw7	One roll: 24 s
+1mwkvre	Waves from ahead
+1sfby45	Waves from behind
+ibovei	A crest every 6.5 s
+xlwr6o	A crest every 21 s
+14sbwm2	How far she rolls
+huib5t	Time between two crests that meet the ship
+9lzrcs	In step: 16 s
+uxda0v	At 8 knots: 12 s
+tdwy47	Turned: 7 s
+1q5bq5h	Anti-roll tank
+1b2zmcm	Stabiliser fin
+1dm11e2	Bilge keels
+c17mzh	Slamming
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -882,6 +924,11 @@ pfpn4m	SOLAS, Chapter II-1, Part B-1 (Regulations 4 to 8-1)
 ewekq5	SOLAS, Chapter II-1, Regulation 12
 1hvxb8w	Where the collision bulkhead must stand, and the bulkheads around the engine room and the shaft.
 szs7mz	Textbook: flooded compartments, permeability, lost buoyancy and added weight.
+1k396r3	IMO MSC.1/Circ.1228, Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions
+feywe4	How often a ship meets the waves, and which rhythms to avoid.
+1ly6tot	International Code on Intact Stability, 2008 (2008 IS Code)
+eqaqf8	The weather criterion: wind from the side and rolling in waves.
+1mhbjdf	Textbook: the roll period and stiff and tender ships.
 1cxvke3	SOLAS, Chapter V, Regulation 34
 q64p91	Every voyage must be planned before the ship leaves.
 1c8u29p	IMO Resolution A.893(21), Guidelines for Voyage Planning
@@ -1017,7 +1064,6 @@ yqzm0r	Textbook: stability, strength and design of ships, warships included.
 ypniv1	R. Burcher and L. Rydill, Concepts in Submarine Design (Cambridge University Press)
 2w48zy	Textbook: hull, buoyancy, propulsion and layout of submarines.
 luc46k	IMO Intact Stability Code 2008 (IS Code), Part A, 2.3
-eqaqf8	The weather criterion: wind from the side and rolling in waves.
 14zdd80	HSC Code 2000
 1ol6mw	International Code of Safety for High-Speed Craft.
 8y4pzh	IMO Special Purpose Ships Code 2008 (SPS Code)
@@ -1365,6 +1411,47 @@ wcecp4	A ship sails at {V} knots through the water and wants to move along a cou
 16wxlxg	She points into the current, to the right: {k}° + {u}° = {z}°.
 w89gpk	She points into the current, to the left: {k}° − {u}° = {z}°.
 z02zgh	Over the ground she makes √({V}² − {c}²) = {g} knots.
+1so801h	In deep water the crests of the waves pass a fixed buoy every {T} seconds. How long are the waves?
+9580tw	In deep water the length in metres is g × T² ÷ 2π = 1.56 × T².
+iu9oiv	Length = 1.56 × {T}² = {l} m.
+1wjvyl	Speed = length ÷ period = 1.56 × {T} = {c} m/s, about {k} knots.
+1ilo9kg	Deep means deeper than half the length of the wave. In shallower water waves become shorter, slower and steeper.
+g3z6yc	A ship is {B} m wide and has a metacentric height GM of {G} m. Estimate her own roll period with 0.8 × B ÷ √GM.
+1nkc7mv	√GM = √{G} = {s}.
+fkczcr	Roll period = 0.8 × {B} ÷ {s} = {T} s.
+4ju66i	The number 0.8 stands for how the weight is spread over the breadth. It differs a little from ship to ship.
+sskfvc	Officers also use it the other way round: they time the rolling and work out GM.
+shzd2i	seconds
+1uzv2l9	A ship sails at {V} knots in waves with a period of {T} seconds. The angle between her bow and the direction the waves come from is {a}°, so 0° is from ahead and 180° from behind. How many seconds pass between two crests that meet her? Use T_e = 3 × T_w² ÷ (3 × T_w + V × cos α).
+1h9g1rz	cos {a}° = {c}.
+10fiqxa	3 × {T}² = {n}, and 3 × {T} + {V} × ({c}) = {d}.
+19ulost	T_e = {n} ÷ {d} = {z} s.
+c5p9ji	Compare this with her own roll period. If the two are close, change speed or course.
+1pi63q6	A ship has a roll period of {r} seconds. The waves have a period of {T} seconds and come from {a}° off the bow, so partly from behind. At what speed do they arrive in step with her rolling?
+30dutb	In step means T_e = roll period. So 3 × T_w + V × cos α = 3 × T_w² ÷ roll period.
+1crc0kx	V × cos α = 3 × {T}² ÷ {r} − 3 × {T} = {d}.
+o3biql	V = {d} ÷ ({c}) = {z} knots.
+1h6xffw	The master stays well away from this speed, or chooses another course.
+1d56h1i	In waves from ahead the bow of a ship goes {z} m up and {z} m down from its middle position, once every {T} seconds. Take this as a sine wave. What is the greatest acceleration at the bow?
+5ih4qj	ω = 2π ÷ {T} = {o} per second.
+r8avqo	Acceleration = ω² × {z} = {o}² × {z} = {a} m/s².
+1i47cms	That is {p}% of gravity. Lashings on deck and stomachs feel it on top of the normal weight.
+g9d9af	Near the middle of the ship the motion is much smaller. That is the best place if you get seasick.
+12bivg1	Which ship rolls back and forth most quickly?
+seuv47	One with a large GM
+7vpm8j	One with a small GM
+mmkbpo	GM makes no difference
+1huifrz	A large GM pulls her upright strongly, so she snaps back: a stiff ship. With a small GM she rolls slowly: a tender ship.
+t6fte0	A ship rolls more and more because the waves come in step with her. What should the master do?
+1bgyrkr	Keep speed and course
+1k0lqds	Move the crew to one side
+4ezowc	Change speed or course
+1sd248h	Speed and course decide how often she meets a wave. Changing either breaks the rhythm.
+4o336b	A ship sails into the waves. How often does she meet them, compared with a ship lying still?
+12tdu6g	Less often
+m0j6c0	More often
+3pifxd	Just as often
+1l82ke2	She moves towards the waves, so the crests follow each other faster. With the waves from behind it is the other way round.
 1kwx0il	When is the tide largest?
 p2n6lc	When Sun and Moon pull along the same line
 76ln1m	At half moon
@@ -1797,6 +1884,8 @@ k8ns1l	A flapping luff means the sail is too far out for this course.
 19jk72l	The keel comes out of the water
 10t7b2u	The boom can sweep across fast and hard
 1k63jx9	That is why the sheet is pulled in first and everyone keeps their head down.
+4cfiqr	Like a swing
+3yy0m7	Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.
 1ddr7ml	Fast water, low pressure
 1oamxl4	Where water flows faster, its pressure is lower: Bernoulli's principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.
 146ds1t	Energy density
@@ -1832,6 +1921,18 @@ n3u72p	Friction and the direction of a force
 g9puu2	Strength, density, stiffness and resistance to corrosion decide which material suits which job. A light, strong material suits a fast boat, a cheap, easy-to-weld one a big cargo ship.
 1pq9a3h	Splitting a force into parts
 1rp8qzo	One slanting force can be split into two at right angles. The pull of the sail has a large sideways part and a small forward part. The keel balances the first, so only the second is left to move the yacht.
+1pvpe92	Crest and trough
+261dcg	The highest and the lowest part of a wave.
+11hwh7o	Period
+16iqcl8	The time for one full movement, there and back.
+lajvg6	Stiff and tender
+19jtb3r	A stiff ship has a large GM and rolls quickly. A tender ship has a small GM and rolls slowly.
+pzwr3z	Resonance
+1vd5lt9	Small pushes in step with the own rhythm of something make its movement grow.
+1qxt8hu	Parametric rolling
+slrrn	Sudden heavy rolling in waves from ahead or behind. Her stability grows and shrinks as each crest passes along the hull. Container ships are known for it.
+6x4kr5	Surf-riding
+rz4h9e	A high wave from behind carries the ship along. She can lose her steering and swing across the waves.
 1lbqzhs	The level from which the depths on a chart are measured, close to the lowest tide.
 198uyr6	Range
 152ug4i	The difference in height between high water and low water.
@@ -2025,6 +2126,12 @@ xsjz1a	height of the tide and height at low water (m)
 1dym0r4	tidal range (m), hours from low to high water, and hours since low water
 1l5bdnq	V_k, c_s
 h6tteh	speed through the water and speed of the current across the track (knots)
+23nahk	T_w, T_e, T_r
+c6dqiq	period of the waves, time between two crests that meet the ship, and her own roll period (s)
+1dyhsik	α
+tu1gar	angle between the bow and the direction the waves come from; 0° is from ahead
+1ll7j4l	z_a, a_z
+1y5hflx	height of a motion to each side of its middle (m) and its greatest acceleration (m/s²)
 1idmw6a	H, e
 1f94bda	energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)
 18o0vug	Hydrostatics
@@ -2158,6 +2265,19 @@ w8bj6t	Depth of the water minus everything the ship needs. Waves, heel and dense
 rhnx4z	sin u = c_s / V_k
 wcnj61	speed over the ground = √(V_k² − c_s²)
 1vuqskz	Her speed through the water and the current add up as arrows. For a current straight across the track they form a right-angled triangle, with V_k as the longest side. The angle u is how far she must point into the current.
+uz0h7p	Waves and ship motions
+8foks4	Length and speed of a wave in deep water
+15h03bf	λ = g · T_w² / (2π) = 1.56 · T_w²
+iu76md	speed = λ / T_w = 1.56 · T_w
+h22q6o	In deep water gravity alone pulls the crests back, and the speed of a wave follows from its length: √(g · λ / 2π). With speed = λ / T_w this gives both formulas. They hold where the water is deeper than half a wave length.
+nmcwkj	Own roll period
+1u145yb	T_r = 2π · k / √(g · GM) ≈ 0.8 · B / √GM
+19vw6vy	For small angles the ship swings like a pendulum: the moment that rights her is Δ · g · GM · φ, and k tells how far her mass lies from the axis. With k at about 0.4 · B, and 2π / √g about 2, this gives 0.8 · B / √GM.
+r27ly8	T_e = 3 · T_w² / (3 · T_w + V_k · cos α)
+zrtcfi	A wave runs at 1.56 · T_w metres a second, which is about 3 · T_w knots. The part of the ship's speed towards the waves, V_k · cos α, comes on top. The time between two crests is the wave length divided by that sum. IMO gives this formula to masters.
+belkql	Acceleration of a motion
+y9cf2p	a_z = (2π / T_e)² · z_a
+4k0wvc	A motion like a sine wave has its greatest acceleration at its ends. Half the period gives four times the acceleration, so quick motions are hardest on cargo and crew.
 1znnac	Fuel and emissions
 142wmt0	CO₂ of a voyage
 1ke6tlf	CO₂ = m · c
@@ -2418,7 +2538,6 @@ a6ewbk	Largest GZ
 hwk5qd	The ship from the side with the waves she makes, {l} m long; the ship is {s} m long
 8bapcv	Shape of the hull
 z65pks	Roughness and air
-1f5tpqd	Waves
 1p53lb8	Resistance (kN)
 18tbomy	exactly the cube of the speed
 18b8w0s	Resistance against speed, stacked: friction, shape of the hull, roughness and air, waves
@@ -2520,7 +2639,6 @@ laeovc	Second try
 122bklr	Name it
 1pkraxv	Find it
 ppvqvt	Which ship?
-t19wic	From above
 wrxa2m	Front or rear?
 1tb0hlc	Correct!
 lhrdqo	Not quite
@@ -2876,6 +2994,13 @@ h3izto	The rise and fall of the sea, caused by the pull of the Moon and the Sun.
 3iui52	The level from which the depths on a sea chart are measured. It is chosen so low that the tide hardly ever falls below it. The real depth is the depth on the chart plus the height of the tide.
 nxm152	The water left between the bottom of the ship and the seabed. It changes with the tide, the load, the speed and the waves.
 1jnf3qx	A ship under way in shallow water sinks deeper than when she lies still, because the water speeds up under her and its pressure falls. Twice the speed gives four times the squat.
+vhadp3	Rolling and pitching
+1nc8187	Rolling is the swing of a ship from side to side, pitching the swing of the bow up and down. Both come from the waves.
+1o977sr	Roll period
+1jclxop	The time a ship needs for one full roll, from one side to the other and back. A large GM makes it short, a small GM makes it long.
+1noirb0	Period of encounter
+ryge0d	The time between two wave crests that meet the ship. It depends on the waves and on her speed and course.
+1ezkqru	The blow when the bow has come out of the water and falls back onto it. It shakes the whole ship and can dent the bottom plates.
 1xvvato	The unit of speed at sea: one nautical mile per hour, about 1.85 km/h. A ship doing 20 knots goes about 37 km/h.
 vaup49	Nautical mile
 8y9dx1	1,852 metres: the distance of one minute of latitude on the globe, which is why sea charts use it.
@@ -3547,7 +3672,6 @@ upctdz	People on board
 1ha8xk5	up to about 10,000 on the largest
 634tco	Crew
 bcf74e	about one for every two or three passengers
-fu5v9u	Rolling
 17ml3ew	limited to 2°, at most 4°
 1rr0akt	Passenger cabins with balconies
 pi55d7	Rows of outside cabins with private balconies. Their number, size, luxury and position on the ship set the price of a cruise.

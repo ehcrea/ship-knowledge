@@ -54,6 +54,9 @@ SYMBOLS = [
     ('h_t, h_l', 'height of the tide and height at low water (m)'),
     ('r_t, D_t, t_l', 'tidal range (m), hours from low to high water, and hours since low water'),
     ('V_k, c_s', 'speed through the water and speed of the current across the track (knots)'),
+    ('T_w, T_e, T_r', 'period of the waves, time between two crests that meet the ship, and her own roll period (s)'),
+    ('α', 'angle between the bow and the direction the waves come from; 0° is from ahead'),
+    ('z_a, a_z', 'height of a motion to each side of its middle (m) and its greatest acceleration (m/s²)'),
     ('H, e', 'energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)'),
 ]
 
@@ -175,6 +178,20 @@ SHEET = [
         ('Steering across a current', ['sin u = c_s / V_k', 'speed over the ground = √(V_k² − c_s²)'],
          'Her speed through the water and the current add up as arrows. For a current straight across the track they form a right-angled triangle, with V_k as the longest side. The angle u is how far she must point into the current.',
          'tides'),
+    ]),
+    ('Waves and ship motions', [
+        ('Length and speed of a wave in deep water', ['λ = g · T_w² / (2π) = 1.56 · T_w²', 'speed = λ / T_w = 1.56 · T_w'],
+         'In deep water gravity alone pulls the crests back, and the speed of a wave follows from its length: √(g · λ / 2π). With speed = λ / T_w this gives both formulas. They hold where the water is deeper than half a wave length.',
+         'motions'),
+        ('Own roll period', ['T_r = 2π · k / √(g · GM) ≈ 0.8 · B / √GM'],
+         'For small angles the ship swings like a pendulum: the moment that rights her is Δ · g · GM · φ, and k tells how far her mass lies from the axis. With k at about 0.4 · B, and 2π / √g about 2, this gives 0.8 · B / √GM.',
+         'motions'),
+        ('Meeting the waves', ['T_e = 3 · T_w² / (3 · T_w + V_k · cos α)'],
+         'A wave runs at 1.56 · T_w metres a second, which is about 3 · T_w knots. The part of the ship\'s speed towards the waves, V_k · cos α, comes on top. The time between two crests is the wave length divided by that sum. IMO gives this formula to masters.',
+         'motions'),
+        ('Acceleration of a motion', ['a_z = (2π / T_e)² · z_a'],
+         'A motion like a sine wave has its greatest acceleration at its ends. Half the period gives four times the acceleration, so quick motions are hardest on cargo and crew.',
+         'motions'),
     ]),
     ('Fuel and emissions', [
         ('CO₂ of a voyage', ['CO₂ = m · c', 'heavy fuel oil: c = 3.114', 'LNG: c = 2.750', 'methanol: c = 1.375'],

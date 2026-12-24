@@ -4541,3 +4541,127 @@ h3izto	Het stijgen en dalen van de zee door de aantrekking van de maan en de zon
 3iui52	Het niveau waarvandaan de diepten op een zeekaart gemeten zijn. Het is zo laag gekozen dat het getij er bijna nooit onder komt. De echte diepte is de diepte op de kaart plus de hoogte van het getij.
 nxm152	Het water dat overblijft tussen de bodem van het schip en de zeebodem. Het verandert met het getij, de lading, de snelheid en de golven.
 1jnf3qx	Een schip dat in ondiep water vaart, zakt dieper weg dan wanneer het stilligt, omdat het water eronder sneller stroomt en de druk daalt. Twee keer zo snel geeft vier keer zoveel squat.
+1dp9sxz	Hoe een schip in golven beweegt
+13l4t60	Zes bewegingen
+18z9n8a	Een schip op zee beweegt op zes manieren. Het draait om drie assen: slingeren van kant naar kant, stampen met de boeg op en neer, en gieren naar links en rechts. Het beweegt ook langs die assen: op en neer heet dompen, zijwaarts verzetten, naar voren en achteren schrikken. Slingeren is het grootst, want een romp is lang maar smal.
+vaxk14	Een golf meet je met de periode: de seconden tussen twee toppen. In diep water is de lengte ongeveer 1,56 × de periode in het kwadraat. Een golf van 5 seconden is 39 m lang, een van 10 seconden 156 m. Lange golven lopen ook sneller. Het water zelf verplaatst zich nauwelijks: het draait in cirkels, zoals de oranje bal.
+1fpe2de	Een eigen ritme
+9anbnv	Duw een schip in vlak water opzij en laat los: het slingert heen en weer in zijn eigen ritme. Een vuistregel geeft de tijd voor één hele slingering: 0,8 × breedte ÷ √GM. Met 30 m en een GM van 2,25 m is dat 16 seconden: stijf en snel. Met een GM van 1,0 m is het 24 seconden: rank en langzaam.
+plzzlb	De golven ontmoeten
+1ccfdup	Het gaat erom hoe vaak het schip een golftop ontmoet. Hier komen de golven elke 10 seconden en vaart het schip 16 knopen. Tegen de golven in ontmoet het er elke 6,5 seconden een. Met de golven van achteren duurt het 21 seconden, omdat ze het schip moeten inhalen. Elke verandering van snelheid of koers verandert dit ritme.
+1wwmr8u	Als de ritmes gelijk lopen
+tnd5ts	Komen de golven in de maat met de eigen slingerperiode, dan doet elke golf er een beetje bij en groeit het slingeren: resonantie. Bij 16 knopen met deze golven schuin van achteren gebeurt precies dat: 16 seconden. De oplossing is het ritme breken. Bij 8 knopen komt er elke 12 seconden een golf, en met de boeg naar de golven gedraaid elke 7.
+1af861f	Wat helpt
+rw9fhd	Slingerkielen, lange vinnen langs de onderhoeken, remmen het slingeren bij elke snelheid. Stabilisatorvinnen werken als kleine vleugels en hebben dus vaart nodig. In een slingertank stroomt water iets te laat van kant naar kant en duwt het tegen het slingeren in. In hoge golven van voren kan de boeg uit het water komen en neerklappen: dan mindert de kapitein vaart.
+1grpvf1	Van opzij
+1o929k4	Van voren
+1nbxlv8	Dompen
+1k6fcgf	Stampen
+1pmi2qx	Verzetten
+s8md1c	Gieren
+o7v34p	Schrikken
+1n0st02	5 s: 39 m lang
+1kewbnc	10 s: 156 m lang
+d4lfo7	Het water draait in cirkels
+jav1on	Stijf: GM 2,25 m
+9la4nj	Rank: GM 1,0 m
+snshwu	Eén slingering: 16 s
+1l22qw7	Eén slingering: 24 s
+1mwkvre	Golven van voren
+1sfby45	Golven van achteren
+ibovei	Elke 6,5 s een top
+xlwr6o	Elke 21 s een top
+14sbwm2	Hoe ver het schip slingert
+huib5t	Tijd tussen twee toppen die het schip ontmoet
+9lzrcs	In de maat: 16 s
+uxda0v	Bij 8 knopen: 12 s
+tdwy47	Gedraaid: 7 s
+1q5bq5h	Slingertank
+1b2zmcm	Stabilisator
+1dm11e2	Slingerkielen
+c17mzh	Paaltjespikken
+1k396r3	IMO MSC.1/Circ.1228, herziene richtlijnen voor de kapitein om gevaarlijke situaties bij slecht weer en zware zee te vermijden
+feywe4	Hoe vaak een schip de golven ontmoet, en welke ritmes je moet vermijden.
+1ly6tot	Internationale code voor intacte stabiliteit, 2008 (2008 IS Code)
+1mhbjdf	Studieboek: de slingerperiode en stijve en ranke schepen.
+1so801h	In diep water komen de golftoppen elke {T} seconden langs een vaste boei. Hoe lang zijn de golven?
+9580tw	In diep water is de lengte in meters g × T² ÷ 2π = 1,56 × T².
+iu9oiv	Lengte = 1,56 × {T}² = {l} m.
+1wjvyl	Snelheid = lengte ÷ periode = 1,56 × {T} = {c} m/s, ongeveer {k} knopen.
+1ilo9kg	Diep betekent dieper dan de halve golflengte. In ondieper water worden golven korter, langzamer en steiler.
+g3z6yc	Een schip is {B} m breed en heeft een metacentrische hoogte GM van {G} m. Schat de eigen slingerperiode met 0,8 × B ÷ √GM.
+1nkc7mv	√GM = √{G} = {s}.
+fkczcr	Slingerperiode = 0,8 × {B} ÷ {s} = {T} s.
+4ju66i	Het getal 0,8 staat voor hoe het gewicht over de breedte verdeeld is. Het verschilt een beetje per schip.
+sskfvc	Officieren gebruiken het ook andersom: ze klokken het slingeren en berekenen GM.
+shzd2i	seconden
+1uzv2l9	Een schip vaart {V} knopen in golven met een periode van {T} seconden. De hoek tussen de boeg en de richting waar de golven vandaan komen is {a}°: 0° is van voren en 180° van achteren. Hoeveel seconden zitten er tussen twee toppen die het schip ontmoet? Gebruik T_e = 3 × T_w² ÷ (3 × T_w + V × cos α).
+1h9g1rz	cos {a}° = {c}.
+19ulost	T_e = {n} ÷ {d} = {z} s.
+10fiqxa	3 × {T}² = {n}, en 3 × {T} + {V} × ({c}) = {d}.
+c5p9ji	Vergelijk dit met de eigen slingerperiode. Liggen ze dicht bij elkaar, verander dan snelheid of koers.
+1pi63q6	Een schip heeft een slingerperiode van {r} seconden. De golven hebben een periode van {T} seconden en komen onder {a}° van de boeg, dus deels van achteren. Bij welke snelheid komen ze in de maat met het slingeren?
+30dutb	In de maat betekent T_e = slingerperiode. Dus 3 × T_w + V × cos α = 3 × T_w² ÷ slingerperiode.
+1crc0kx	V × cos α = 3 × {T}² ÷ {r} − 3 × {T} = {d}.
+o3biql	V = {d} ÷ ({c}) = {z} knopen.
+1h6xffw	De kapitein blijft ruim bij deze snelheid vandaan, of kiest een andere koers.
+1d56h1i	In golven van voren gaat de boeg van een schip eens per {T} seconden {z} m omhoog en {z} m omlaag vanuit de middenstand. Neem dit als een sinusgolf. Wat is de grootste versnelling bij de boeg?
+5ih4qj	ω = 2π ÷ {T} = {o} per seconde.
+r8avqo	Versnelling = ω² × {z} = {o}² × {z} = {a} m/s².
+1i47cms	Dat is {p}% van de zwaartekracht. Sjorringen aan dek en magen voelen het boven op het gewone gewicht.
+g9d9af	Bij het midden van het schip is de beweging veel kleiner. Dat is de beste plek als je zeeziek wordt.
+12bivg1	Welk schip slingert het snelst heen en weer?
+seuv47	Een met een grote GM
+7vpm8j	Een met een kleine GM
+mmkbpo	GM maakt niet uit
+1huifrz	Een grote GM trekt het schip krachtig rechtop, dus het schiet terug: een stijf schip. Met een kleine GM slingert het langzaam: een rank schip.
+t6fte0	Een schip slingert steeds meer omdat de golven in de maat komen. Wat moet de kapitein doen?
+1bgyrkr	Snelheid en koers houden
+1k0lqds	De bemanning naar één kant sturen
+4ezowc	Snelheid of koers veranderen
+1sd248h	Snelheid en koers bepalen hoe vaak het schip een golf ontmoet. Verander je een van beide, dan breek je het ritme.
+4o336b	Een schip vaart tegen de golven in. Hoe vaak ontmoet het ze, vergeleken met een schip dat stilligt?
+12tdu6g	Minder vaak
+m0j6c0	Vaker
+3pifxd	Even vaak
+1l82ke2	Het schip gaat de golven tegemoet, dus de toppen volgen elkaar sneller op. Met de golven van achteren is het andersom.
+4cfiqr	Net als een schommel
+3yy0m7	Duw een schommel elke keer als hij bij je terugkomt, en kleine duwtjes laten hem hoog gaan. Duw je op het verkeerde moment, dan gaat hij langzamer. Dat is resonantie. De golven zijn de duwtjes, en het schip is de schommel.
+1pvpe92	Golftop en golfdal
+261dcg	Het hoogste en het laagste deel van een golf.
+11hwh7o	Periode
+16iqcl8	De tijd voor één hele beweging, heen en terug.
+lajvg6	Stijf en rank
+19jtb3r	Een stijf schip heeft een grote GM en slingert snel. Een rank schip heeft een kleine GM en slingert langzaam.
+pzwr3z	Resonantie
+1vd5lt9	Kleine duwtjes in de maat van het eigen ritme laten een beweging groeien.
+1qxt8hu	Parametrisch slingeren
+slrrn	Plotseling zwaar slingeren in golven van voren of van achteren. De stabiliteit wordt groter en kleiner terwijl elke top langs de romp loopt. Containerschepen staan erom bekend.
+6x4kr5	Surfen op een golf (surf-riding)
+rz4h9e	Een hoge golf van achteren neemt het schip mee. Het kan zijn stuur kwijtraken en dwars op de golven draaien.
+23nahk	T_w, T_e, T_r
+1dyhsik	α
+1ll7j4l	z_a, a_z
+c6dqiq	periode van de golven, tijd tussen twee toppen die het schip ontmoet, en de eigen slingerperiode (s)
+tu1gar	hoek tussen de boeg en de richting waar de golven vandaan komen; 0° is van voren
+1y5hflx	hoogte van een beweging aan weerszijden van het midden (m) en de grootste versnelling ervan (m/s²)
+uz0h7p	Golven en scheepsbewegingen
+8foks4	Lengte en snelheid van een golf in diep water
+15h03bf	λ = g · T_w² / (2π) = 1,56 · T_w²
+iu76md	snelheid = λ / T_w = 1,56 · T_w
+h22q6o	In diep water trekt alleen de zwaartekracht de toppen terug, en de snelheid van een golf volgt uit de lengte: √(g · λ / 2π). Met snelheid = λ / T_w geeft dat beide formules. Ze gelden waar het water dieper is dan een halve golflengte.
+nmcwkj	Eigen slingerperiode
+1u145yb	T_r = 2π · k / √(g · GM) ≈ 0,8 · B / √GM
+19vw6vy	Bij kleine hoeken slingert het schip als een slinger: het moment dat het opricht is Δ · g · GM · φ, en k zegt hoe ver de massa van de as ligt. Met k ongeveer 0,4 · B, en 2π / √g ongeveer 2, geeft dat 0,8 · B / √GM.
+r27ly8	T_e = 3 · T_w² / (3 · T_w + V_k · cos α)
+zrtcfi	Een golf loopt 1,56 · T_w meter per seconde, ongeveer 3 · T_w knopen. Het deel van de scheepssnelheid dat naar de golven toe gericht is, V_k · cos α, komt daarbij. De tijd tussen twee toppen is de golflengte gedeeld door die som. De IMO geeft deze formule aan kapiteins.
+belkql	Versnelling van een beweging
+y9cf2p	a_z = (2π / T_e)² · z_a
+4k0wvc	Een beweging als een sinusgolf heeft de grootste versnelling aan de uiteinden. Een half zo lange periode geeft vier keer de versnelling, dus snelle bewegingen zijn het zwaarst voor lading en bemanning.
+vhadp3	Slingeren en stampen
+1nc8187	Slingeren is het zwaaien van een schip van kant naar kant, stampen het op en neer gaan van de boeg. Beide komen door de golven.
+1o977sr	Slingerperiode
+1jclxop	De tijd die een schip nodig heeft voor één hele slingering, van de ene kant naar de andere en terug. Een grote GM maakt die kort, een kleine GM lang.
+1noirb0	Ontmoetingsperiode
+ryge0d	De tijd tussen twee golftoppen die het schip ontmoet. Die hangt af van de golven en van de snelheid en koers van het schip.
+1ezkqru	De klap als de boeg uit het water is gekomen en er weer op valt. Het hele schip trilt ervan en de bodemplaten kunnen indeuken.

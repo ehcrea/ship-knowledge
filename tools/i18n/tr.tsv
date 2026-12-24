@@ -4541,3 +4541,127 @@ h3izto	Denizin, Ay'ın ve Güneş'in çekimiyle yükselip alçalması. Kıyılar
 3iui52	Deniz haritasındaki derinliklerin ölçüldüğü seviye. O kadar alçak seçilir ki gelgit neredeyse hiç altına inmez. Gerçek derinlik, haritadaki derinlik artı gelgit yüksekliğidir.
 nxm152	Geminin dibi ile deniz dibi arasında kalan su. Gelgit, yük, hız ve dalgalarla değişir.
 1jnf3qx	Sığ suda yol alan gemi, durduğu zamankinden daha derine çöker; çünkü su altında hızlanır ve basıncı düşer. Hız iki katına çıkarsa squat dört katına çıkar.
+1dp9sxz	Gemi dalgalarda nasıl hareket eder
+13l4t60	Altı hareket
+18z9n8a	Denizdeki bir gemi altı şekilde hareket eder. Üç eksen etrafında döner: yalpada bir yandan öbür yana yatar, baş-kıç vurmada başı kalkar ve iner, savrulmada sağa ve sola döner. Bu eksenler boyunca da kayar: aşağı yukarı dalıp çıkma, yana ötelenme, ileri geri ötelenme. En büyüğü yalpadır, çünkü tekne uzun ama dardır.
+vaxk14	Dalga, periyoduyla ölçülür: iki tepe arasındaki saniye. Derin suda uzunluğu yaklaşık 1,56 × periyodun karesidir. 5 saniyelik dalga 39 m, 10 saniyelik dalga 156 m uzunluğundadır. Uzun dalgalar daha hızlı da ilerler. Suyun kendisi neredeyse hiç ilerlemez: turuncu top gibi daireler çizer.
+1fpe2de	Kendi ritmi
+9anbnv	Bir gemiyi durgun suda yana it ve bırak: kendi ritminde yalpalar. Pratik bir kural tam bir yalpanın süresini verir: 0,8 × genişlik ÷ √GM. 30 m genişlik ve 2,25 m GM ile bu 16 saniyedir: sert ve çabuk. 1,0 m GM ile 24 saniyedir: yumuşak ve yavaş.
+plzzlb	Dalgalarla karşılaşma
+1ccfdup	Önemli olan, geminin ne sıklıkta bir tepeyle karşılaştığıdır. Burada dalgalar 10 saniyede bir gelir ve gemi 16 knot gider. Dalgalara karşı giderken 6,5 saniyede bir tepeyle karşılaşır. Dalgalar arkadan gelince bu 21 saniye sürer, çünkü gemiye yetişmeleri gerekir. Hız veya rota değişince bu ritim de değişir.
+1wwmr8u	Ritimler çakışınca
+tnd5ts	Dalgalar geminin kendi yalpa periyoduna uyarsa her biri biraz ekler ve yalpa büyür: rezonans. 16 knot hızda, bu dalgalar arkadan açıyla gelince tam da bu olur: 16 saniye. Çare, ritmi bozmaktır. 8 knot hızda dalgalarla 12 saniyede bir, dalgalara doğru dönünce 7 saniyede bir karşılaşır.
+1af861f	Ne yardımcı olur
+rw9fhd	Yalpa omurgaları, alt köşeler boyunca uzanan uzun kanatçıklardır ve yalpayı her hızda frenler. Stabilizatör kanatları küçük uçak kanatları gibi çalışır, bu yüzden hız ister. Yalpa tankında su biraz gecikerek bir yandan öbür yana akar ve yalpaya karşı iter. Baştan gelen yüksek dalgalarda baş sudan çıkıp suya çarpabilir: o zaman kaptan yavaşlar.
+1grpvf1	Yandan
+1o929k4	Önden
+1nbxlv8	Dalıp çıkma
+1k6fcgf	Baş-kıç vurma
+1pmi2qx	Yana ötelenme
+s8md1c	Savrulma
+o7v34p	İleri geri ötelenme
+1n0st02	5 s: 39 m uzun
+1kewbnc	10 s: 156 m uzun
+d4lfo7	Su daireler çizer
+jav1on	Sert: GM 2,25 m
+9la4nj	Yumuşak: GM 1,0 m
+snshwu	Bir yalpa: 16 s
+1l22qw7	Bir yalpa: 24 s
+1mwkvre	Dalgalar baştan
+1sfby45	Dalgalar arkadan
+ibovei	Her 6,5 s bir tepe
+xlwr6o	Her 21 s bir tepe
+14sbwm2	Ne kadar yalpalar
+huib5t	Gemiyle karşılaşan iki tepe arasındaki süre
+9lzrcs	Aynı ritim: 16 s
+uxda0v	8 knot hızda: 12 s
+tdwy47	Dönünce: 7 s
+1q5bq5h	Yalpa tankı
+1b2zmcm	Stabilizatör
+1dm11e2	Yalpa omurgaları
+c17mzh	Dövünme
+1k396r3	IMO MSC.1/Circ.1228, kötü hava ve deniz koşullarında tehlikeli durumlardan kaçınmak için kaptana kılavuz (gözden geçirilmiş)
+feywe4	Bir geminin dalgalarla ne sıklıkta karşılaştığı ve hangi ritimlerden kaçınılacağı.
+1ly6tot	Uluslararası Hasarsız Stabilite Kodu, 2008 (2008 IS Code)
+1mhbjdf	Ders kitabı: yalpa periyodu, sert ve yumuşak gemiler.
+1so801h	Derin suda dalga tepeleri sabit bir şamandıradan her {T} saniyede bir geçiyor. Dalgalar ne kadar uzun?
+9580tw	Derin suda metre cinsinden uzunluk g × T² ÷ 2π = 1,56 × T² olur.
+iu9oiv	Uzunluk = 1,56 × {T}² = {l} m.
+1wjvyl	Hız = uzunluk ÷ periyot = 1,56 × {T} = {c} m/s, yani yaklaşık {k} knot.
+1ilo9kg	Derin, dalga boyunun yarısından daha derin demektir. Daha sığ suda dalgalar kısalır, yavaşlar ve dikleşir.
+g3z6yc	Bir gemi {B} m genişliğinde ve metasantr yüksekliği GM {G} m. Kendi yalpa periyodunu 0,8 × B ÷ √GM ile tahmin et.
+1nkc7mv	√GM = √{G} = {s}.
+fkczcr	Yalpa periyodu = 0,8 × {B} ÷ {s} = {T} s.
+4ju66i	0,8 sayısı, ağırlığın genişlik boyunca nasıl dağıldığını anlatır. Gemiden gemiye biraz değişir.
+sskfvc	Zabitler bunu tersine de kullanır: yalpanın süresini ölçer ve GM değerini hesaplarlar.
+shzd2i	saniye
+1uzv2l9	Bir gemi, periyodu {T} saniye olan dalgalarda {V} knot hızla gidiyor. Pruvası ile dalgaların geldiği yön arasındaki açı {a}°; yani 0° baştan, 180° arkadan demektir. Gemiyle karşılaşan iki tepe arasında kaç saniye geçer? T_e = 3 × T_w² ÷ (3 × T_w + V × cos α) kullan.
+1h9g1rz	cos {a}° = {c}.
+19ulost	T_e = {n} ÷ {d} = {z} s.
+10fiqxa	3 × {T}² = {n} ve 3 × {T} + {V} × ({c}) = {d}.
+c5p9ji	Bunu geminin kendi yalpa periyoduyla karşılaştır. İkisi yakınsa hızı veya rotayı değiştir.
+1pi63q6	Bir geminin yalpa periyodu {r} saniye. Dalgaların periyodu {T} saniye ve pruvadan {a}° açıyla, yani kısmen arkadan geliyorlar. Dalgalar hangi hızda geminin yalpasıyla aynı ritimde gelir?
+30dutb	Aynı ritim, T_e = yalpa periyodu demektir. Yani 3 × T_w + V × cos α = 3 × T_w² ÷ yalpa periyodu.
+1crc0kx	V × cos α = 3 × {T}² ÷ {r} − 3 × {T} = {d}.
+o3biql	V = {d} ÷ ({c}) = {z} knot.
+1h6xffw	Kaptan bu hızdan iyice uzak durur veya başka bir rota seçer.
+1d56h1i	Baştan gelen dalgalarda bir geminin başı her {T} saniyede bir kez, orta konumundan {z} m yukarı ve {z} m aşağı gidiyor. Bunu bir sinüs dalgası olarak al. Baştaki en büyük ivme nedir?
+5ih4qj	ω = 2π ÷ {T} = {o} (saniyede).
+r8avqo	İvme = ω² × {z} = {o}² × {z} = {a} m/s².
+1i47cms	Bu, yerçekiminin %{p} kadarıdır. Güvertedeki bağlar ve mideler bunu normal ağırlığa ek olarak hisseder.
+g9d9af	Geminin ortasında hareket çok daha küçüktür. Deniz tutuyorsa en iyi yer orasıdır.
+12bivg1	Hangi gemi en çabuk yalpalar?
+seuv47	GM değeri büyük olan
+7vpm8j	GM değeri küçük olan
+mmkbpo	GM fark etmez
+1huifrz	Büyük GM gemiyi güçlü biçimde doğrultur, bu yüzden hızla geri gelir: sert gemi. Küçük GM ile yavaş yalpalar: yumuşak gemi.
+t6fte0	Dalgalar geminin yalpasıyla aynı ritimde geldiği için gemi gittikçe daha çok yalpalıyor. Kaptan ne yapmalı?
+1bgyrkr	Hızı ve rotayı korumalı
+1k0lqds	Mürettebatı bir tarafa toplamalı
+4ezowc	Hızı veya rotayı değiştirmeli
+1sd248h	Geminin dalgalarla ne sıklıkta karşılaşacağını hız ve rota belirler. Birini değiştirmek ritmi bozar.
+4o336b	Bir gemi dalgalara karşı gidiyor. Duran bir gemiye göre onlarla ne sıklıkta karşılaşır?
+12tdu6g	Daha seyrek
+m0j6c0	Daha sık
+3pifxd	Aynı sıklıkta
+1l82ke2	Gemi dalgalara doğru gider, bu yüzden tepeler daha hızlı art arda gelir. Dalgalar arkadan gelince tersi olur.
+4cfiqr	Salıncak gibi
+3yy0m7	Salıncağı sana her geri geldiğinde it: küçük itişler onu yükseğe çıkarır. Yanlış anda itersen yavaşlar. Buna rezonans denir. Dalgalar itişlerdir, gemi de salıncaktır.
+1pvpe92	Dalga tepesi ve çukuru
+261dcg	Bir dalganın en yüksek ve en alçak yeri.
+11hwh7o	Periyot
+16iqcl8	Tam bir gidiş dönüş hareketinin süresi.
+lajvg6	Sert ve yumuşak gemi
+19jtb3r	Sert geminin GM değeri büyüktür ve çabuk yalpalar. Yumuşak geminin GM değeri küçüktür ve yavaş yalpalar.
+pzwr3z	Rezonans
+1vd5lt9	Bir şeyin kendi ritmine uyan küçük itişler onun hareketini büyütür.
+1qxt8hu	Parametrik yalpa
+slrrn	Baştan veya arkadan gelen dalgalarda aniden başlayan ağır yalpa. Her tepe tekne boyunca geçerken geminin stabilitesi artar ve azalır. Konteyner gemileri bununla bilinir.
+6x4kr5	Dalga sörfü (surf-riding)
+rz4h9e	Arkadan gelen yüksek bir dalga gemiyi birlikte sürükler. Gemi dümen dinlemez olabilir ve dalgalara yan dönebilir.
+23nahk	T_w, T_e, T_r
+1dyhsik	α
+1ll7j4l	z_a, a_z
+c6dqiq	dalga periyodu, gemiyle karşılaşan iki tepe arasındaki süre ve geminin kendi yalpa periyodu (s)
+tu1gar	pruva ile dalgaların geldiği yön arasındaki açı; 0° baştan demektir
+1y5hflx	bir hareketin orta konumun her iki yanındaki yüksekliği (m) ve en büyük ivmesi (m/s²)
+uz0h7p	Dalgalar ve gemi hareketleri
+8foks4	Derin suda dalganın uzunluğu ve hızı
+15h03bf	λ = g · T_w² / (2π) = 1,56 · T_w²
+iu76md	hız = λ / T_w = 1,56 · T_w
+h22q6o	Derin suda tepeleri yalnızca yerçekimi geri çeker ve dalganın hızı uzunluğundan çıkar: √(g · λ / 2π). Hız = λ / T_w ile birlikte bu iki formülü verir. Su, dalga boyunun yarısından derinse geçerlidirler.
+nmcwkj	Kendi yalpa periyodu
+1u145yb	T_r = 2π · k / √(g · GM) ≈ 0,8 · B / √GM
+19vw6vy	Küçük açılarda gemi bir sarkaç gibi salınır: onu doğrultan moment Δ · g · GM · φ olur; k ise kütlesinin eksenden ne kadar uzakta olduğunu söyler. k yaklaşık 0,4 · B ve 2π / √g yaklaşık 2 alınınca 0,8 · B / √GM çıkar.
+r27ly8	T_e = 3 · T_w² / (3 · T_w + V_k · cos α)
+zrtcfi	Bir dalga saniyede 1,56 · T_w metre, yani yaklaşık 3 · T_w knot ilerler. Gemi hızının dalgalara doğru olan kısmı, V_k · cos α, buna eklenir. İki tepe arasındaki süre, dalga boyunun bu toplama bölümüdür. IMO bu formülü kaptanlara verir.
+belkql	Bir hareketin ivmesi
+y9cf2p	a_z = (2π / T_e)² · z_a
+4k0wvc	Sinüs dalgası gibi bir hareketin ivmesi uçlarda en büyüktür. Periyot yarıya inince ivme dört katına çıkar; bu yüzden çabuk hareketler yükü ve mürettebatı en çok zorlar.
+vhadp3	Yalpa ve baş-kıç vurma
+1nc8187	Yalpa, geminin bir yandan öbür yana sallanmasıdır; baş-kıç vurma ise başın yukarı aşağı sallanmasıdır. İkisi de dalgalardan gelir.
+1o977sr	Yalpa periyodu
+1jclxop	Bir geminin tam bir yalpa için, yani bir yandan öbür yana ve geri, harcadığı süre. Büyük GM bunu kısaltır, küçük GM uzatır.
+1noirb0	Karşılaşma periyodu
+ryge0d	Gemiyle karşılaşan iki dalga tepesi arasındaki süre. Dalgalara, geminin hızına ve rotasına bağlıdır.
+1ezkqru	Sudan çıkan başın yeniden suya düşerken yediği darbe. Bütün gemiyi sarsar ve dip saclarını ezebilir.

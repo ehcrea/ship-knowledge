@@ -6,6 +6,14 @@ page shows the options in a fixed shuffled order (see order()), so the right one
 """
 
 CHK = {
+    'motions': [
+        ('Which ship rolls back and forth most quickly?', ['One with a large GM', 'One with a small GM', 'GM makes no difference'],
+         'A large GM pulls her upright strongly, so she snaps back: a stiff ship. With a small GM she rolls slowly: a tender ship.'),
+        ('A ship rolls more and more because the waves come in step with her. What should the master do?', ['Change speed or course', 'Keep speed and course', 'Move the crew to one side'],
+         'Speed and course decide how often she meets a wave. Changing either breaks the rhythm.'),
+        ('A ship sails into the waves. How often does she meet them, compared with a ship lying still?', ['More often', 'Less often', 'Just as often'],
+         'She moves towards the waves, so the crests follow each other faster. With the waves from behind it is the other way round.'),
+    ],
     'tides': [
         ('When is the tide largest?', ['When Sun and Moon pull along the same line', 'At half moon', 'Only in summer'],
          'At new moon and full moon both pull along one line. That is the spring tide. It has nothing to do with the season.'),
@@ -244,6 +252,7 @@ CHK = {
 
 # one short box per technical lesson: the school topic behind it
 PHYS = {
+    'motions': ('Like a swing', 'Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.'),
     'tides': ('Fast water, low pressure', 'Where water flows faster, its pressure is lower: Bernoulli\'s principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.'),
     'environment': ('Energy density', 'Fuel stores energy. How much fits in one cubic metre depends on the energy per kilogram and on the density. Hydrogen has three times the energy of oil per kilogram, but it is so light that a cubic metre of it, even as a liquid, holds less than a quarter.'),
     'damage': ('Archimedes\' principle', 'The upward push of the water equals the weight of the water pushed aside. A flooded space pushes no water aside. The ship weighs as much as before, so the rest of the hull must go deeper to push aside the same amount.'),
@@ -266,6 +275,14 @@ PHYS = {
 
 # key words before each lab: (word, plain explanation)
 PREP = {
+    'motions': [
+        ('Crest and trough', 'The highest and the lowest part of a wave.'),
+        ('Period', 'The time for one full movement, there and back.'),
+        ('Stiff and tender', 'A stiff ship has a large GM and rolls quickly. A tender ship has a small GM and rolls slowly.'),
+        ('Resonance', 'Small pushes in step with the own rhythm of something make its movement grow.'),
+        ('Parametric rolling', 'Sudden heavy rolling in waves from ahead or behind. Her stability grows and shrinks as each crest passes along the hull. Container ships are known for it.'),
+        ('Surf-riding', 'A high wave from behind carries the ship along. She can lose her steering and swing across the waves.'),
+    ],
     'tides': [
         ('Chart datum', 'The level from which the depths on a chart are measured, close to the lowest tide.'),
         ('Range', 'The difference in height between high water and low water.'),
