@@ -4422,3 +4422,122 @@ ro2awx	dönüş hızı (° / dakika) = (v / R) · 180 / (60 · π)
 kttfh4	Dönemeçte genişlik
 1n7w9f2	genişlik = L · sin β + B · cos β
 chbyau	Yukarıdan bakınca gemi, gittiği yönden sürüklenme açısı β kadar dönmüş bir dikdörtgendir. İki kenarı da yoluna dik doğrultuya izdüşürülür.
+t3iggs	Gelgit ve seyir planı
+1x2b2g4	Deniz neden yükselir ve alçalır
+11ubm8m	Ay, Dünya'nın kendisine bakan yüzünü en güçlü, uzak yüzünü en zayıf çeker. Su iki yanda kabarır ve Dünya bu kabarıkların altında döner. Kıyıların çoğunda yaklaşık her 12 saat 25 dakikada bir yüksek su olur. Güneş aynı doğrultuda çekince gelgit büyür: sizigi gelgiti. Yarım ayda küçülür: kuadratür gelgiti.
+23tyre	Su şimdi ne kadar yüksek?
+14axnnd	Gelgit tabloları yüksek ve alçak suyun saatini ve yüksekliğini verir. Arada su önce yavaş, ortada en hızlı, sonunda yine yavaş yükselir. Pratik bir kural yükselmeyi on ikiye böler: altı saatte 1, 2, 3, 3, 2 ve 1. Burada toplam 4 m yükselir, yani üçüncü saatte 1 m.
+1f6cp8u	Omurganın altındaki su
+62gfen	Harita, derinliği harita datumundan aşağı doğru gösterir. Gelgit bu seviyenin altına neredeyse hiç inmez. Gerçek derinlik için gelgit yüksekliğini ekle: 9,1 + 3,2 = 12,3 m. Bu geminin draftı 10,5 m, yani 1,8 m kalır: omurga altı açıklığı.
+36ofi9	Squat
+6mso1l	Yol alan gemi suyu teknesi boyunca geriye iter. Su, dibin altında hızlanır, basıncı düşer ve gemi daha derine çöker: squat. Bu gemi 10 knot hızda yaklaşık 0,8 m kaybeder. Hız iki katına çıkarsa squat dört katına çıkar, bu yüzden en çabuk çare yavaşlamaktır. Dar bir kanalda squat yaklaşık iki kat büyüktür.
+1w8r6hw	Gelgit penceresi
+e92jyg	Kaptan 1,0 m pay istiyor. Draft, squat ve pay birlikte 12,3 m eder. Haritada 9,1 m var, yani gelgit 3,2 m eklemeli. Eğri bunun ne zaman olduğunu gösterir: sabah 9 civarından öğleden sonra 3 civarına kadar. En iyisi yüksek sudan önce geçmektir: gemi o sırada dibe dokunursa yükselen su onu kaldırır.
+3dtrvz	Seyir planı
+r0yzch	Her sefer, rıhtımdan rıhtıma dört aşamada planlanır. 1: haritaları, gelgitleri, hava durumunu ve uyarıları topla. 2: rotayı, uzak durulacak tehlikeleri ve rotanın değiştiği noktaları çiz. 3: kalkış için saatleri ve koşulları belirle. 4: mevkiyi sık sık kontrol et; rüzgâr veya akıntı gemiyi hattan çıkarırsa düzelt.
+a97ed4	Sizigi gelgiti
+1rqyan7	Kuadratür gelgiti
+lk2y6u	Güneş ve Ay aynı doğrultuda
+1xltgfo	Güneş ve Ay dik açıda
+oix468	Ay
+10yhgr	Güneş ışığı
+1nihe6o	Yükselmenin her saatteki payı, 12'de
+yuo3sy	Alçak su 1,2 m
+h1zd36	Yüksek su 5,2 m
+d9m7	Gelgit yüksekliği 3,2 m
+1w9i4mo	Harita datumu
+ha0zsu	Harita derinliği 9,1 m
+6iojmd	Draft 10,5 m
+9wl2vv	Açıklık 1,8 m
+118y86m	Dururken
+dhztda	10 knot hızda
+d9wmmh	1,8 m
+1jhwkdd	1,0 m
+m25s4j	Dar kanalda: squat yaklaşık iki kat
+1xzgipw	10,5 + 0,8 + 1,0 − 9,1 = 3,2 m gelgit
+1mp814m	3,2 m gerekli
+64urm0	Gemi geçebilir
+bl2ms	Bilgi toplama
+1vvl51g	Planlama
+1od8g6t	Uygulama
+fhjecn	İzleme
+1cxvke3	SOLAS, Bölüm V, Kural 34
+q64p91	Her sefer, gemi kalkmadan önce planlanmalıdır.
+1c8u29p	IMO Kararı A.893(21), Sefer Planlaması Kılavuzu
+fy4c9w	Dört aşama: bilgi toplama, planlama, uygulama ve izleme.
+1epxeph	Ders kitabı: açık suda ve dar kanallarda squat, burada kullanılan kısa formüllerle.
+4nsdop	Alçak su {a} m, {D} saat sonraki yüksek su {b} m. Yükselmeyi yarım bir kosinüs dalgası olarak al. Alçak sudan {h} saat sonra gelgit ne kadar yüksektir?
+5eqhkq	Gelgit farkı = {b} − {a} = {r} m.
+19leteb	{D} saat yarım dalgadır, yani 180°. {h} saat sonra: 180° × {h} ÷ {D} = {u}°.
+q363nq	Yükseklik = {a} + {r} × (1 − cos {u}°) ÷ 2 = {a} + {r} × (1 − ({c})) ÷ 2 = {z} m.
+ecvak2	Gerçek gelgitler kusursuz dalgalar değildir; rüzgâr ve hava basıncı da yüksekliği değiştirir. Gerçek seyirde limanın gelgit tablolarındaki eğriyi kullan.
+1e8emql	Draftı {T} m ve blok katsayısı {C} olan bir gemi, açık suda bir sığlığı {V} knot hızla geçiyor. Harita derinliği {d} m, gelgit yüksekliği {h} m. Omurga altı açıklığını bul. Metre cinsinden squat = C_B × V² ÷ {k}, V knot cinsinden.
+1h4sy22	Draftı {T} m ve blok katsayısı {C} olan bir gemi, dar bir kanaldan {V} knot hızla geçiyor. Harita derinliği {d} m, gelgit yüksekliği {h} m. Omurga altı açıklığını bul. Metre cinsinden squat = C_B × V² ÷ {k}, V knot cinsinden.
+1b3ykyz	Su derinliği = {d} + {h} = {H} m.
+1n931q5	Squat = {C} × {V}² ÷ {k} = {s} m.
+5hrkuy	Açıklık = {H} − {T} − {s} = {u} m.
+10o4mcr	Dalgalar ve meyil gemiyi daha da derine indirir. Bu yüzden limanlar ve kaptanlar korunması gereken en küçük açıklığı belirler.
+turqkx	Bir geminin bir kum eşiğini geçmek için {z} m gelgite ihtiyacı var. Alçak su {a} m, {D} saat sonraki yüksek su {b} m. Yükselmeyi yarım bir kosinüs dalgası olarak al. Gemi alçak sudan en erken kaç saat sonra geçebilir?
+ujtth0	Yükseklik = alçak su + gelgit farkı × (1 − cos u) ÷ 2, yani cos u = 1 − 2 × ({z} − {a}) ÷ {r} = {c}.
+98wrpm	u = {u}°.
+vfa3ef	Süre = {u} ÷ 180 × {D} = {h} saat.
+atkssb	Su tahmin edilenden alçak olabilir diye kaptan güvenlik için biraz süre ekler.
+txf04	saat
+19vk81h	Bir gemi suya göre {V} knot hızla gidiyor ve {k}° rotası boyunca ilerlemek istiyor. {c} knotluk bir akıntı onu tam sola itiyor. Hangi rotayı dümenlemelidir?
+wcecp4	Bir gemi suya göre {V} knot hızla gidiyor ve {k}° rotası boyunca ilerlemek istiyor. {c} knotluk bir akıntı onu tam sağa itiyor. Hangi rotayı dümenlemelidir?
+1dmeyu4	Hızının bir kısmı akıntıyı karşılamalıdır: {V} × sin u = {c}.
+1wqv74s	u = arcsin({c} ÷ {V}) = {u}°.
+16wxlxg	Gemi pruvasını akıntıya, sağa çevirir: {k}° + {u}° = {z}°.
+w89gpk	Gemi pruvasını akıntıya, sola çevirir: {k}° − {u}° = {z}°.
+z02zgh	Yere göre hızı √({V}² − {c}²) = {g} knottur.
+1kwx0il	Gelgit ne zaman en büyüktür?
+p2n6lc	Güneş ve Ay aynı doğrultuda çektiğinde
+76ln1m	Yarım ayda
+gmsjsf	Yalnızca yazın
+659nnq	Yeni ayda ve dolunayda ikisi aynı doğrultuda çeker. Buna sizigi gelgiti denir. Mevsimle ilgisi yoktur.
+1nj2rm9	Bir geminin omurgasının altında az su var. En çabuk ne yardımcı olur?
+1elf3p0	Yavaşlamak
+1j916rx	Hızlanmak
+1vebhf2	Squat, hızın karesiyle büyür. Hız yarıya inince yalnızca dörtte biri kalır ve gemi yeniden yükselir.
+wj1ebk	Haritada 8 m yazıyor ve gelgit yüksekliği 3 m. Su ne kadar derin?
+11xyumf	5 m
+1upyp20	8 m
+1mwzijs	11 m
+1mss8ad	Harita, harita datumunun altındaki derinliği verir. Gelgit yüksekliği bunun üstüne eklenir.
+1ddr7ml	Hızlı su, düşük basınç
+1oamxl4	Suyun daha hızlı aktığı yerde basıncı daha düşüktür: Bernoulli ilkesi. İki kâğıdı birbirine yakın tut ve aralarına üfle: birbirlerine yaklaşırlar. Geminin altındaki hızlı su da onu aynı şekilde aşağı çeker.
+1lbqzhs	Haritadaki derinliklerin ölçüldüğü seviye; en alçak gelgite yakındır.
+198uyr6	Gelgit farkı
+152ug4i	Yüksek su ile alçak su arasındaki yükseklik farkı.
+12mxxft	Gelgit penceresi
+1nnrx2b	Suyun, geminin geçmesine yetecek kadar yüksek olduğu saatler.
+1gk617e	Dönüş noktası
+1nq8gbr	Rota üzerinde yönün değiştiği nokta.
+14m61tq	Akan su. Gemi hangi yöne bakarsa baksın onu da birlikte taşır.
+4btmyw	Yere göre rota
+y63sq3	Rüzgâr ve akıntı dahil, geminin gerçekte ilerlediği yön.
+1fa8783	h_t, h_l
+1a19blc	r_t, D_t, t_l
+1l5bdnq	V_k, c_s
+xsjz1a	gelgit yüksekliği ve alçak sudaki yükseklik (m)
+1dym0r4	gelgit farkı (m), alçak sudan yüksek suya saat ve alçak sudan bu yana saat
+h6tteh	suya göre hız ve rotaya dik akıntının hızı (knot)
+1bwa0fs	Gelgit yüksekliği
+13kpcsr	h_t = h_l + r_t · (1 − cos(180° · t_l / D_t)) / 2
+bjbckc	Ay düzenli bir hızla geçer; bu yüzden su, ilk yaklaşımla bir kosinüs dalgası gibi yükselir ve alçalır. Alçak sudan yüksek suya yarım dalga, yani 180° vardır. On ikide bir kuralı bu eğrinin yuvarlak sayılarla halidir.
+it114j	Squat (Barrass, kısa formüller)
+1febg8g	açık su: squat = C_B · V_k² / 100
+13x9vst	dar kanal: squat = C_B · V_k² / 50
+7lmcsq	Teknenin altındaki basınç, suyun hızının karesiyle düşer; bu yüzden squat V² ile büyür. 100 ve 50 sayıları, sığ suda gemilerle ve modellerle yapılan denemelerden gelir. Kabadırlar ve güvenli tarafta kalırlar.
+bx465n	Omurga altı açıklığı
+1is9q4j	açıklık = harita derinliği + h_t − draft − squat
+w8bj6t	Su derinliği eksi geminin ihtiyaç duyduğu her şey. Dalgalar, meyil ve suyun daha tuzlu veya daha tatlı olması da sonucu değiştirir.
+1lxyzrh	Akıntıya karşı dümen tutmak
+rhnx4z	sin u = c_s / V_k
+wcnj61	yere göre hız = √(V_k² − c_s²)
+1vuqskz	Geminin suya göre hızı ile akıntı oklar gibi toplanır. Akıntı rotaya tam dikse, en uzun kenarı V_k olan bir dik üçgen oluştururlar. u açısı, geminin akıntıya doğru ne kadar dönmesi gerektiğidir.
+1r91nqp	Gelgit
+h3izto	Denizin, Ay'ın ve Güneş'in çekimiyle yükselip alçalması. Kıyıların çoğunda günde iki kez yüksek su olur. Yüksek ve alçak su arasındaki fark birkaç santimetre de olabilir, 10 metreden fazla da.
+3iui52	Deniz haritasındaki derinliklerin ölçüldüğü seviye. O kadar alçak seçilir ki gelgit neredeyse hiç altına inmez. Gerçek derinlik, haritadaki derinlik artı gelgit yüksekliğidir.
+nxm152	Geminin dibi ile deniz dibi arasında kalan su. Gelgit, yük, hız ve dalgalarla değişir.
+1jnf3qx	Sığ suda yol alan gemi, durduğu zamankinden daha derine çöker; çünkü su altında hızlanır ve basıncı düşer. Hız iki katına çıkarsa squat dört katına çıkar.

@@ -4422,3 +4422,122 @@ ro2awx	Drehgeschwindigkeit (° pro Minute) = (v / R) · 180 / (60 · π)
 kttfh4	Breite in einer Kurve
 1n7w9f2	Breite = L · sin β + B · cos β
 chbyau	Von oben gesehen ist das Schiff ein Rechteck, um den Driftwinkel β gegen die Bewegungsrichtung gedreht. Beide Seiten werden quer zur Bahn projiziert.
+t3iggs	Gezeiten und Reiseplanung
+1x2b2g4	Warum das Meer steigt und fällt
+11ubm8m	Der Mond zieht am stärksten an der Seite der Erde, die ihm zugewandt ist, und am schwächsten an der abgewandten. Das Wasser wölbt sich auf beiden Seiten, und die Erde dreht sich unter den Wölbungen. An den meisten Küsten ist etwa alle 12 Stunden und 25 Minuten Hochwasser. Zieht die Sonne in derselben Linie, ist die Tide größer: Springtide. Bei Halbmond ist sie kleiner: Nipptide.
+23tyre	Wie hoch steht das Wasser jetzt?
+14axnnd	Gezeitentafeln geben Zeiten und Höhen von Hoch- und Niedrigwasser an. Dazwischen steigt das Wasser erst langsam, in der Mitte am schnellsten und am Ende wieder langsam. Eine Faustregel teilt den Anstieg in Zwölftel: 1, 2, 3, 3, 2 und 1 in den sechs Stunden. Hier sind es zusammen 4 m, also 1 m in der dritten Stunde.
+1f6cp8u	Wasser unter dem Kiel
+62gfen	Eine Seekarte zeigt die Tiefe unter Kartennull, einem Niveau, unter das die Tide fast nie fällt. Zähl die Höhe der Tide dazu, dann hast du die echte Tiefe: 9,1 + 3,2 = 12,3 m. Dieses Schiff reicht 10,5 m tief, also bleiben 1,8 m: die Kielfreiheit.
+36ofi9	Squat
+6mso1l	Ein fahrendes Schiff drückt das Wasser am Rumpf entlang nach hinten. Unter dem Boden strömt es schneller, der Druck sinkt, und das Schiff taucht tiefer ein: Squat. Dieses Schiff verliert bei 10 Knoten etwa 0,8 m. Doppelte Geschwindigkeit gibt vierfachen Squat, also hilft Langsamerfahren am schnellsten. In einer engen Fahrrinne ist der Squat etwa doppelt so groß.
+1w8r6hw	Das Tidefenster
+e92jyg	Der Kapitän will 1,0 m Reserve. Tiefgang, Squat und Reserve sind zusammen 12,3 m. Die Karte gibt 9,1 m an, also muss die Tide 3,2 m dazugeben. Die Kurve zeigt, wann: von etwa 9 Uhr morgens bis 3 Uhr nachmittags. Am besten ist es vor Hochwasser: Berührt das Schiff dann den Grund, hebt das steigende Wasser es wieder an.
+3dtrvz	Der Reiseplan
+r0yzch	Jede Reise wird von Liegeplatz zu Liegeplatz geplant, in vier Schritten. 1: Karten, Gezeiten, Wetter und Warnungen sammeln. 2: die Route einzeichnen, dazu die Gefahren, von denen man fernbleibt, und die Punkte, an denen sich der Kurs ändert. 3: Zeiten und Bedingungen für die Fahrt festlegen. 4: die Position oft prüfen und korrigieren, wenn Wind oder Strom das Schiff von der Linie drückt.
+a97ed4	Springtide
+1rqyan7	Nipptide
+lk2y6u	Sonne und Mond in einer Linie
+1xltgfo	Sonne und Mond im rechten Winkel
+oix468	Mond
+10yhgr	Sonnenlicht
+1nihe6o	Anteil des Anstiegs pro Stunde, von 12
+yuo3sy	Niedrigwasser 1,2 m
+h1zd36	Hochwasser 5,2 m
+d9m7	Höhe der Tide 3,2 m
+1w9i4mo	Kartennull
+ha0zsu	Kartentiefe 9,1 m
+6iojmd	Tiefgang 10,5 m
+9wl2vv	Freiheit 1,8 m
+118y86m	Gestoppt
+dhztda	Bei 10 Knoten
+d9wmmh	1,8 m
+1jhwkdd	1,0 m
+m25s4j	In einer engen Fahrrinne: etwa doppelter Squat
+1xzgipw	10,5 + 0,8 + 1,0 − 9,1 = 3,2 m Tide
+1mp814m	3,2 m nötig
+64urm0	Das Schiff kann durch
+bl2ms	Vorbereitung
+1vvl51g	Planung
+1od8g6t	Durchführung
+fhjecn	Überwachung
+1cxvke3	SOLAS, Kapitel V, Regel 34
+q64p91	Jede Reise muss geplant sein, bevor das Schiff ausläuft.
+1c8u29p	IMO-Entschließung A.893(21), Richtlinien für die Reiseplanung
+fy4c9w	Die vier Schritte: Vorbereitung, Planung, Durchführung und Überwachung.
+1epxeph	Lehrbuch: Squat in offenem Wasser und in engen Fahrrinnen, mit den kurzen Formeln, die hier verwendet werden.
+4nsdop	Niedrigwasser ist {a} m und Hochwasser, {D} Stunden später, {b} m. Nimm den Anstieg als halbe Kosinuswelle. Wie hoch ist die Tide {h} Stunden nach Niedrigwasser?
+5eqhkq	Tidenhub = {b} − {a} = {r} m.
+19leteb	{D} Stunden sind eine halbe Welle, also 180°. Nach {h} Stunden: 180° × {h} ÷ {D} = {u}°.
+q363nq	Höhe = {a} + {r} × (1 − cos {u}°) ÷ 2 = {a} + {r} × (1 − ({c})) ÷ 2 = {z} m.
+ecvak2	Echte Gezeiten sind keine perfekten Wellen, und auch Wind und Luftdruck ändern die Höhe. Nimm in der Praxis die Kurve in den Gezeitentafeln des Hafens.
+1e8emql	Ein Schiff mit {T} m Tiefgang und einem Blockkoeffizienten von {C} fährt in offenem Wasser mit {V} Knoten über eine Untiefe. Die Kartentiefe ist {d} m, und die Tide ist {h} m hoch. Berechne die Freiheit unter dem Kiel. Squat in Metern = C_B × V² ÷ {k}, mit V in Knoten.
+1h4sy22	Ein Schiff mit {T} m Tiefgang und einem Blockkoeffizienten von {C} fährt mit {V} Knoten durch eine enge Fahrrinne. Die Kartentiefe ist {d} m, und die Tide ist {h} m hoch. Berechne die Freiheit unter dem Kiel. Squat in Metern = C_B × V² ÷ {k}, mit V in Knoten.
+1b3ykyz	Wassertiefe = {d} + {h} = {H} m.
+1n931q5	Squat = {C} × {V}² ÷ {k} = {s} m.
+5hrkuy	Freiheit = {H} − {T} − {s} = {u} m.
+10o4mcr	Durch Wellen und Krängung reicht das Schiff noch tiefer. Deshalb legen Häfen und Kapitäne eine kleinste Kielfreiheit fest.
+turqkx	Ein Schiff braucht {z} m Tide, um über eine Barre zu fahren. Niedrigwasser ist {a} m und Hochwasser, {D} Stunden später, {b} m. Nimm den Anstieg als halbe Kosinuswelle. Wie viele Stunden nach Niedrigwasser kann es frühestens passieren?
+ujtth0	Höhe = Niedrigwasser + Tidenhub × (1 − cos u) ÷ 2, also cos u = 1 − 2 × ({z} − {a}) ÷ {r} = {c}.
+98wrpm	u = {u}°.
+vfa3ef	Zeit = {u} ÷ 180 × {D} = {h} Stunden.
+atkssb	Der Kapitän rechnet zur Sicherheit etwas Zeit dazu, falls das Wasser niedriger steht als vorhergesagt.
+txf04	Stunden
+19vk81h	Ein Schiff fährt {V} Knoten durchs Wasser und will sich auf einem Kurs von {k}° bewegen. Ein Strom von {c} Knoten drückt es genau nach links. Welchen Kurs muss es steuern?
+wcecp4	Ein Schiff fährt {V} Knoten durchs Wasser und will sich auf einem Kurs von {k}° bewegen. Ein Strom von {c} Knoten drückt es genau nach rechts. Welchen Kurs muss es steuern?
+1dmeyu4	Ein Teil der Geschwindigkeit muss den Strom ausgleichen: {V} × sin u = {c}.
+1wqv74s	u = arcsin({c} ÷ {V}) = {u}°.
+16wxlxg	Das Schiff zeigt gegen den Strom, nach rechts: {k}° + {u}° = {z}°.
+w89gpk	Das Schiff zeigt gegen den Strom, nach links: {k}° − {u}° = {z}°.
+z02zgh	Über Grund macht es √({V}² − {c}²) = {g} Knoten.
+1kwx0il	Wann ist die Tide am größten?
+p2n6lc	Wenn Sonne und Mond in derselben Linie ziehen
+76ln1m	Bei Halbmond
+gmsjsf	Nur im Sommer
+659nnq	Bei Neumond und Vollmond ziehen beide in einer Linie. Das ist die Springtide. Mit der Jahreszeit hat sie nichts zu tun.
+1nj2rm9	Ein Schiff hat wenig Wasser unter dem Kiel. Was hilft am schnellsten?
+1elf3p0	Langsamer fahren
+1j916rx	Schneller fahren
+1vebhf2	Squat wächst mit dem Quadrat der Geschwindigkeit. Bei halber Geschwindigkeit bleibt nur ein Viertel davon, also hebt sich das Schiff wieder.
+wj1ebk	Die Karte zeigt 8 m, und die Tide ist 3 m hoch. Wie tief ist das Wasser?
+11xyumf	5 m
+1upyp20	8 m
+1mwzijs	11 m
+1mss8ad	Die Karte gibt die Tiefe unter Kartennull an. Die Höhe der Tide kommt dazu.
+1ddr7ml	Schnelles Wasser, niedriger Druck
+1oamxl4	Wo Wasser schneller strömt, ist sein Druck niedriger: das Gesetz von Bernoulli. Halt zwei Blätter Papier dicht nebeneinander und blas dazwischen: Sie bewegen sich aufeinander zu. Genauso zieht das schnelle Wasser unter einem Schiff es nach unten.
+1lbqzhs	Das Niveau, von dem aus die Tiefen auf einer Karte gemessen sind, nahe der niedrigsten Tide.
+198uyr6	Tidenhub
+152ug4i	Der Höhenunterschied zwischen Hochwasser und Niedrigwasser.
+12mxxft	Tidefenster
+1nnrx2b	Die Stunden, in denen das Wasser hoch genug steht, damit ein Schiff passieren kann.
+1gk617e	Wegpunkt
+1nq8gbr	Ein Punkt auf der Route, an dem sich der Kurs ändert.
+14m61tq	Wasser, das strömt. Es nimmt das Schiff mit, egal wohin es zeigt.
+4btmyw	Kurs über Grund
+y63sq3	Die Richtung, in die sich das Schiff wirklich bewegt, Wind und Strom eingerechnet.
+1fa8783	h_t, h_l
+1a19blc	r_t, D_t, t_l
+1l5bdnq	V_k, c_s
+xsjz1a	Höhe der Tide und Höhe bei Niedrigwasser (m)
+1dym0r4	Tidenhub (m), Stunden von Niedrig- bis Hochwasser und Stunden seit Niedrigwasser
+h6tteh	Geschwindigkeit durchs Wasser und Geschwindigkeit des Stroms quer zur Kurslinie (Knoten)
+1bwa0fs	Höhe der Tide
+13kpcsr	h_t = h_l + r_t · (1 − cos(180° · t_l / D_t)) / 2
+bjbckc	Der Mond zieht gleichmäßig vorbei, also steigt und fällt das Wasser in erster Näherung wie eine Kosinuswelle. Von Niedrig- bis Hochwasser ist es eine halbe Welle, 180°. Die Zwölftelregel ist diese Kurve in runden Zahlen.
+it114j	Squat (Barrass, kurze Formeln)
+1febg8g	offenes Wasser: Squat = C_B · V_k² / 100
+13x9vst	enge Fahrrinne: Squat = C_B · V_k² / 50
+7lmcsq	Der Druck unter dem Rumpf sinkt mit dem Quadrat der Wassergeschwindigkeit, also wächst der Squat mit V². Die Zahlen 100 und 50 stammen aus Versuchen mit Schiffen und Modellen in flachem Wasser. Sie sind grob und liegen auf der sicheren Seite.
+bx465n	Kielfreiheit
+1is9q4j	Freiheit = Kartentiefe + h_t − Tiefgang − Squat
+w8bj6t	Die Wassertiefe minus alles, was das Schiff braucht. Auch Wellen, Krängung und salzigeres oder süßeres Wasser ändern sie.
+1lxyzrh	Steuern bei Querstrom
+rhnx4z	sin u = c_s / V_k
+wcnj61	Geschwindigkeit über Grund = √(V_k² − c_s²)
+1vuqskz	Die Geschwindigkeit durchs Wasser und der Strom addieren sich wie Pfeile. Steht der Strom quer zur Kurslinie, bilden sie ein rechtwinkliges Dreieck mit V_k als längster Seite. Der Winkel u sagt, wie weit das Schiff gegen den Strom zeigen muss.
+1r91nqp	Tide
+h3izto	Das Steigen und Fallen des Meeres durch die Anziehung von Mond und Sonne. An den meisten Küsten ist zweimal am Tag Hochwasser. Der Unterschied zwischen Hoch- und Niedrigwasser kann wenige Zentimeter oder mehr als 10 Meter betragen.
+3iui52	Das Niveau, von dem aus die Tiefen auf einer Seekarte gemessen sind. Es ist so niedrig gewählt, dass die Tide fast nie darunter fällt. Die echte Tiefe ist die Tiefe auf der Karte plus die Höhe der Tide.
+nxm152	Das Wasser, das zwischen dem Schiffsboden und dem Meeresboden bleibt. Es ändert sich mit Tide, Ladung, Geschwindigkeit und Wellen.
+1jnf3qx	Ein Schiff in Fahrt taucht in flachem Wasser tiefer ein als im Stillstand, weil das Wasser darunter schneller strömt und sein Druck sinkt. Doppelte Geschwindigkeit gibt vierfachen Squat.

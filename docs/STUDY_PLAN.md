@@ -94,7 +94,7 @@ Fixed after the review:
 |---|---|---|
 | 3.1 | Lesson "Ships and the environment": MARPOL, waste, ballast water, sulphur, new fuels, CO₂ | Built 24 December 2026 |
 | 3.2 | Worked examples for anchoring, turning and propulsion | Built 24 December 2026 |
-| 3.3 | Lesson on tides and passage planning, with squat | Open |
+| 3.3 | Lesson on tides and passage planning, with squat | Built 24 December 2026 |
 | 3.4 | Lesson on how a ship moves in waves: the ideas and the simple formulas only | Open |
 | 3.5 | Cavitation and fatigue, added to the lessons on propulsion and on hogging and sagging | Open |
 
@@ -110,6 +110,13 @@ Fixed after the review:
 - **Turning:** the wheel-over point, the rate of turn, the width needed in a bend.
 - **Propulsion:** slip, torque in the shaft, thrust and the ideal efficiency.
 - **Test:** `tools/tests/handling.test.mjs` works out every answer a second way, for the textbook numbers and 400 random sets each.
+
+3.3 is `tools/drawings/lesson_tides.py`: six steps that follow one ship through one tide, with four worked examples in `study_tides.py` (70 in all), four formulas, three questions and four glossary words.
+
+- **Worked examples:** the height of the tide, squat and under-keel clearance, the earliest time to pass, the course to steer across a current.
+- **Checked online:** the short squat formulas of Barrass, the four stages of the IMO guidelines, chart datum and the times between high waters.
+- **Simplified:** the tide is one cosine wave, and the squat formulas are rough and on the safe side. The lesson says so.
+- **Test:** `tools/tests/tides.test.mjs`.
 
 ## Not planned
 

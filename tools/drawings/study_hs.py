@@ -6,6 +6,14 @@ page shows the options in a fixed shuffled order (see order()), so the right one
 """
 
 CHK = {
+    'tides': [
+        ('When is the tide largest?', ['When Sun and Moon pull along the same line', 'At half moon', 'Only in summer'],
+         'At new moon and full moon both pull along one line. That is the spring tide. It has nothing to do with the season.'),
+        ('A ship has little water under her keel. What helps most quickly?', ['Slow down', 'Speed up', 'Drop the anchor'],
+         'Squat grows with the square of the speed. At half the speed only a quarter of it is left, so she rises again.'),
+        ('The chart shows 8 m and the tide is 3 m high. How deep is the water?', ['11 m', '5 m', '8 m'],
+         'The chart gives the depth below chart datum. The height of the tide comes on top.'),
+    ],
     'environment': [
         ('A cook wants to throw a plastic bag overboard, 100 miles from land. Is that allowed?', ['No, plastic may never go into the sea', 'Yes, beyond 12 miles', 'Yes, if it is cut small'],
          'Plastic does not rot. It breaks into ever smaller pieces that animals eat, so no distance is far enough.'),
@@ -236,6 +244,7 @@ CHK = {
 
 # one short box per technical lesson: the school topic behind it
 PHYS = {
+    'tides': ('Fast water, low pressure', 'Where water flows faster, its pressure is lower: Bernoulli\'s principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.'),
     'environment': ('Energy density', 'Fuel stores energy. How much fits in one cubic metre depends on the energy per kilogram and on the density. Hydrogen has three times the energy of oil per kilogram, but it is so light that a cubic metre of it, even as a liquid, holds less than a quarter.'),
     'damage': ('Archimedes\' principle', 'The upward push of the water equals the weight of the water pushed aside. A flooded space pushes no water aside. The ship weighs as much as before, so the rest of the hull must go deeper to push aside the same amount.'),
     'resist': ('Power', 'Power is work per second: force times distance, divided by time, which is force times speed. A cyclist feels the same. Going twice as fast takes far more than twice the effort, because the resistance grows as well.'),
@@ -257,6 +266,14 @@ PHYS = {
 
 # key words before each lab: (word, plain explanation)
 PREP = {
+    'tides': [
+        ('Chart datum', 'The level from which the depths on a chart are measured, close to the lowest tide.'),
+        ('Range', 'The difference in height between high water and low water.'),
+        ('Tidal window', 'The hours in which the water is high enough for a ship to pass.'),
+        ('Waypoint', 'A point on the route where the course changes.'),
+        ('Current', 'Water that flows. It carries the ship along, whatever way she points.'),
+        ('Course over the ground', 'The direction in which the ship really moves, with wind and current included.'),
+    ],
     'propulsion': [
         ('Pitch', 'How far a propeller would move in one turn if the water were solid, like a screw in wood.'),
         ('Slip', 'The difference between that distance and how far the ship really moves, in percent.'),
