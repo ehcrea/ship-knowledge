@@ -5473,3 +5473,171 @@ lr6alx	Ziehe seitwärts auf dem Bild, um zu steuern. Lass los, und sie bleibt au
 1toi05f	Controller: Der linke Stick steuert, hoch und runter auf dem Steuerkreuz bedienen die Maschine.
 nvj5k0	Tasten: ← und → steuern, ↑ und ↓ lassen die Maschine voraus und zurück laufen, 0 stoppt sie, C wechselt die Ansicht, U das Wetter, J die Tageszeit, X beschleunigt die Zeit, F ist Vollbild, O ist Ton, E zeigt die Übungen, G zeigt, wie eine Übung geht, P macht Pause, die Rücktaste beginnt neu. Klicke zuerst auf das Bild.
 fzsubk	Eine Segeljacht, ein schweres Kümo, ein Hafenschlepper und ein Tanker auf offenem Wasser, in 3D. Es gibt keine Punkte: Übernimm das Steuer und sieh, was sie tun.
+1eiyfeh	Brandbekämpfung an Bord
+6tf8o5	Was ein Feuer braucht
+1fv17yf	Ein Feuer braucht drei Dinge: etwas, das brennt, Sauerstoff aus der Luft und Wärme. Nimm eines weg, und es geht aus. Wasser nimmt die Wärme weg. Schaum und CO₂ halten den Sauerstoff fern. Ein geschlossenes Kraftstoffventil hungert das Feuer aus. Auf See kommt keine Feuerwehr. Die Besatzung ist die Feuerwehr, und sie übt das oft.
+1x2zhha	Wie es entsteht und sich ausbreitet
+r0glle	Mehr als die Hälfte aller Schiffsbrände beginnt im Maschinenraum. Meist spritzt Kraftstoff oder Öl aus einer undichten Leitung auf etwas Heißes, zum Beispiel ein Abgasrohr. Stahl brennt nicht, aber er leitet Wärme. Ein Feuer kann im Nebenraum etwas entzünden, ohne dass eine einzige Flamme durch die Wand geht. Rauch breitet sich noch schneller aus, und er tötet mehr Menschen als die Flammen.
+poijz4	Wände, die ein Feuer aufhalten
+1wy9xx4	Schiffe sind durch Brandwände unterteilt. Die stärkste Art, A-60, ist Stahl mit Isolierung. Im Test erreicht die Feuerseite in einer Stunde etwa 945 °C. Die andere Seite darf dann im Mittel höchstens 140 °C wärmer sein. Feuertüren schließen von selbst, und Brandklappen schließen die Luftkanäle. Eine offen festgebundene Feuertür ist ein Loch in der Wand.
+pw6kf6	Wie es entdeckt wird
+zzn245	Melder an der Decke spüren Rauch, Wärme oder das Flackern von Flammen. Eine Tafel auf der Brücke zeigt, wo. Wer ein Feuer sieht, drückt zuerst den nächsten Alarmknopf und versucht erst danach zu löschen. Ein kleines Feuer kann in wenigen Minuten einen Raum füllen. Ein später Alarm kostet deshalb mehr als ein falscher.
+chriiz	Die ersten Minuten
+g55kad	Der Alarm ruft alle auf ihre Stationen. Der Kapitän oder die Kapitänin nimmt Fahrt weg und dreht das Schiff so, dass der Wind den Rauch von den Menschen wegbläst. Die Besatzung wird gezählt, denn fehlt jemand, ändert sich der Plan. Lüfter und Kraftstoffpumpen werden gestoppt. Schläuche kühlen die Wände und Decks rund um das Feuer, damit es sich nicht ausbreitet. Das heißt Grenzflächenkühlung.
+za0rv3	Was löscht was
+82eqfa	Wasser ist am besten für Holz, Stoff und Papier. Ein Wasserstrahl auf brennendes Öl schleudert es umher, und Wasser leitet Strom. Schaum schwimmt auf Öl und deckt es ab. CO₂ und Pulver eignen sich für Öl und Elektrik, aber sie kühlen kaum, und das Feuer kann wiederkommen. Brennendes Metall braucht ein besonderes Pulver. Die Welle bedeutet: nur ein wenig oder nur eine besondere Sorte.
+bthudt	Der Löschtrupp
+115pv10	Zwei Leute gehen zusammen hinein, mit einem Schlauch, einer Rettungsleine und Luft auf dem Rücken. Die Flasche reicht etwa 30 Minuten, bei schwerer Arbeit kürzer, und bevor sie leer ist, ertönt ein Alarm. Sie bleiben unten, wo es kühler ist und sie mehr sehen. Ein breiter Wassernebel schützt sie und kühlt den heißen Rauch. Ein zweiter Trupp wartet draußen, bereit zu helfen.
+120ilq9	CO₂: das letzte Mittel
+f6cqpj	Ist der Maschinenraum mit Schläuchen nicht zu retten, wird er mit CO₂ geflutet: etwa 40 % des Raums, das meiste davon in 2 Minuten. Darin kann kein Feuer brennen und kein Mensch atmen. Also müssen zuerst alle draußen und gezählt sein. Alle Öffnungen werden geschlossen. Dann bleibt der Raum viele Stunden zu, denn frische Luft könnte das Feuer wieder entfachen.
+10imrbg	Wasser kann das Schiff versenken
+1sbinbs	Ein großer Schlauch bringt über 20 Tonnen Wasser pro Stunde ins Schiff. Weit oben macht dieses Gewicht das Schiff weniger stabil, und das Wasser läuft zur tiefen Seite, sodass es sich noch stärker neigt. 1942 brannte in New York ein Passagierschiff. So viel Wasser wurde hineingepumpt, dass es am Kai umkippte. Deshalb nimmt die Besatzung nur so viel wie nötig und lässt das Wasser ablaufen.
+1942f8z	Wärme
+1nd5qdt	Sauerstoff
+1ikwtdm	Kühlen: Wasser
+1oddry8	Luft weg: Schaum, CO₂
+1q5scsv	Kraftstoff zu: Ventile
+iu6txi	Undichte Leitung
+eolucu	Heißes Abgas
+m7ghh3	Wird auch heiß
+18wyc4g	Der Nebenraum
+15kp9wv	Feuerseite: 945 °C
+s41ghh	nach einer Stunde
+15zn6bt	Stahl und Isolierung
+121umh	Andere Seite:
+bf7j12	höchstens 140 °C mehr
+fwuz6o	Tür schließt von selbst
+1jksfrm	Brandklappe: zu
+foz9k9	Flammen
+o6r	Brandmeldetafel
+1o0ndjl	Sie zeigt, wo
+1x7wdu6	Alarmknopf
+1ylcjdz	Zuerst drücken
+4x85cy	Alarm geben
+1t7y104	Fahrt weg und drehen
+1li08al	Alle zählen
+94k9m0	Lüfter, Kraftstoff aus
+1p6jnwy	Wände kühlen
+rqppqj	Sind alle da?
+1pmkooe	Rauch zieht ab
+cyqkfz	Wasserstrahl
+1hdrk58	Schaum
+uusfkv	CO₂
+1d7twf4	Pulver
+1pggmu6	Holz, Stoff, Papier
+d6dcce	Öl und Kraftstoff
+b6rq9r	Elektrik unter Strom
+1s7a3ff	Brennendes Metall
+15n77gg	Restluft
+kco5jc	etwa 30 Minuten
+pb40kp	Zu zweit
+65xs7x	Wassernebel
+17mppwd	Rettungsleine
+ddfo8k	Unten bleiben: kühler, klarer
+z45f3a	CO₂-Flaschen
+ljsekw	40 % des Raums
+12f7ty1	in 2 Minuten
+3lsdr6	Luft zu
+69mdmt	Alle draußen
+4ld4cl	Zu lassen
+qhnuih	Ein großer Schlauch:
+1olrvno	über 20 t pro Stunde
+1c5f15h	Es läuft zur tiefen Seite
+10oy0p1	Das Schiff neigt sich mehr
+1yfq6b5	Wasser ablaufen lassen
+198k3y3	SOLAS, Kapitel II-2
+qwx1fb	Regeln für Brandschutz, Branderkennung und Brandbekämpfung: Brandwände, Klappen, Schläuche, Pumpen und Löschtrupps.
+5jcl6e	FSS Code, Kapitel 5
+1euepnv	Wie viel CO₂ ein Schiff für seinen Maschinenraum mitführen muss und wie schnell es einströmen muss.
+1iefbvo	MCA, Marine Guidance Note 354
+wo2aok	Sicherer Umgang mit CO₂-Anlagen: die Gefahr für Menschen und was zu tun ist, bevor jemand wieder hineingeht.
+1q62usl	Ein Maschinenraum hat ein Volumen von {V} m³. Das CO₂-Gas muss {p} % davon füllen. Ein Kilogramm CO₂ ergibt {s} m³ Gas, und eine Flasche enthält {b} kg. Wie viele Flaschen sind nötig?
+wlimie	Benötigtes Gas: {V} × {p} ÷ 100 = {G} m³.
+1n5x8c	Masse: {G} ÷ {s} = {m} kg.
+1fldbjg	Flaschen: {m} ÷ {b} = {r}, also {n} Flaschen.
+4jz38t	Runde immer auf: Mit einer Flasche zu wenig kann das Feuer weiterbrennen.
+15zifm6	Flaschen
+t51cb	Eine Einsatzkraft trägt eine {V}-Liter-Flasche mit Luft bei {p} bar und muss draußen sein, wenn noch {r} bar übrig sind. Bei schwerer Arbeit verbraucht ein Mensch {u} Liter Luft pro Minute. Wie viele Minuten bleiben für Hinweg, Arbeit und Rückweg zusammen?
+6uj33w	Nutzbarer Druck: {p} − {r} = {d} bar.
+26rxsm	Luft bei normalem Druck: {V} × {d} = {A} Liter.
+ccceq7	Zeit: {A} ÷ {u} = {T} Minuten.
+1uqv2ux	Der Rückweg zählt mit, und im Rauch dauert er länger. Deshalb kehrt ein Trupp deutlich vor der Hälfte dieser Zeit um.
+1jxbmtz	min
+soo0w2	Ein Feuerlöschschlauch hat ein Strahlrohr mit einer Öffnung von {d} mm. Der Druck kurz davor beträgt {p} bar. Wie viele Tonnen Wasser kommen pro Stunde heraus? Die Geschwindigkeit in m/s ist die Wurzel aus {k} mal dem Druck in bar.
+1ex9opr	Öffnung: π × {d}² ÷ 4 = {A} mm².
+7nxod7	Geschwindigkeit: √({k} × {p}) = {v} m/s.
+sr41ex	Durchfluss: {A} × {v} ÷ 1000 = {q} Liter, also {q} kg, pro Sekunde.
+bwdpk3	In einer Stunde: {q} × {s} = {h} t.
+uhk4h0	All dieses Wasser muss wieder aus dem Schiff heraus. Ein echtes Strahlrohr liefert ein paar Prozent weniger.
+16zncvg	Ein Wassernebel bringt jede Sekunde {q} kg Wasser von {T} °C in ein Feuer. Nur {e} % davon werden zu Dampf, der Rest läuft weg. Wie viel Megawatt Wärme nimmt der Dampf mit? 1 kg um 1 °C zu erwärmen kostet {c} kJ, es zu Dampf zu machen noch einmal {L} kJ.
+26w7dp	1 kg auf 100 °C erwärmen: {c} × (100 − {T}) = {a} kJ.
+fds3pc	Mit dem Dampf: {a} + {L} = {b} kJ je Kilogramm.
+17rt6h9	Wasser, das zu Dampf wird: {q} × {e} ÷ 100 = {m} kg pro Sekunde.
+4zbfxi	Wärme: {m} × {b} ÷ 1000 = {P} MW.
+160dowv	Die meiste Kühlung kommt vom Verdampfen. Deshalb bewirkt ein feiner Nebel, der leicht verdampft, mehr als das gleiche Wasser als Strahl.
+jetxv6	Ein Schiff von {D} t hat eine GM von {G} m. Seewasser aus den Schläuchen bedeckt das Deck eines Raums von {l} m Länge und {b} m Breite und kann von Seite zu Seite laufen. Wie viel Meter GM bleiben übrig? Betrachte nur die Bewegung des Wassers, nicht sein Gewicht.
+at741e	Flächenträgheitsmoment der Wasseroberfläche: {l} × {b}³ ÷ 12 = {I} m⁴.
+n6pwn9	Verlust an GM: {I} × {r} ÷ {D} = {g} m.
+w3701i	Übrig: {G} − {g} = {N} m.
+wonmb8	Die Breite zählt dreifach. Das Gewicht des Wassers hoch im Schiff nimmt noch mehr weg.
+uxdoq2	Du siehst ein Feuer in einem Lagerraum. Was tust du zuerst?
+1uiaxhi	Den Alarmknopf drücken
+1ytgctd	Einen Feuerlöscher suchen
+1d7ck0k	Die Tür öffnen, damit der Rauch abzieht
+1anmp37	Nach dem Alarm hilft die ganze Besatzung. Kämpfst du allein und verlierst, weiß es niemand. Eine offene Tür gibt dem Feuer frische Luft.
+1ff85dy	Brennendes Öl liegt auf dem Boden des Maschinenraums. Was deckt es am besten ab?
+1h7apa3	Ein kräftiger Wasserstrahl
+1o2w0i4	Frische Luft aus den Lüftern
+1rbdgl9	Schaum schwimmt auf dem Öl und hält die Luft fern. Ein Wasserstrahl schleudert das brennende Öl umher.
+1lw8gwn	Warum müssen alle gezählt sein, bevor CO₂ in den Maschinenraum strömt?
+1c9gnuo	In diesem Gas kann niemand atmen
+60350j	Das Gas ist so heiß, dass es die Haut verbrennt
+77zwnv	Die Türen gehen nie wieder auf
+1b1ce2t	Bei 40 % in der Luft tötet CO₂ in wenigen Minuten. Deshalb müssen alle draußen und gezählt sein, bevor das Gas freigesetzt wird.
+1wd4q6u	Warum kann das Wasser aus den Schläuchen dem Schiff gefährlich werden?
+5b572c	Es macht das Schiff weniger stabil
+rs838k	Der Rumpf rostet davon in Stunden durch
+rafmbt	Der Stahl brennt dadurch schneller
+1nn4fyx	Wasser hoch im Schiff hebt den Schwerpunkt an, und es läuft zur tiefen Seite. Beides neigt das Schiff stärker, und es kann kentern.
+ubk8eh	Warum Dampf so gut kühlt
+16dd5qr	Ein Kilogramm Wasser von 20 auf 100 °C zu erwärmen kostet etwa 335 kJ. Es zu Dampf zu machen kostet noch einmal etwa 2.260 kJ, fast siebenmal so viel. Wasser kühlt ein Feuer also am besten, wenn es zu Dampf wird.
+m9t0h3	Branddreieck
+tygnvj	Brennstoff, Sauerstoff und Wärme. Ein Feuer braucht alle drei.
+192723j	Brandwand
+1blguab	Eine Wand, die Flammen, Rauch und Wärme eine bestimmte Zeit aufhält. A-60 ist die stärkste Art auf Schiffen.
+76fcu7	Musterung
+xszwe1	Alle an einen festen Platz rufen und zählen.
+1ywk45w	Schnellschlussventil
+avxm7v	Ein Ventil an einem Kraftstofftank, das von außerhalb des Maschinenraums geschlossen werden kann.
+wvnsyw	Rückzündung
+170zbav	Ein Feuer, das neu beginnt, weil noch etwas heiß ist, wenn frische Luft dazukommt.
+wxvfn	V_g, f_g, v_g
+14dy97s	V_b, p_f, p_r, u_b
+1kwcwv3	d_n, p_n
+tuh3x8	q_s, T_s
+adds6z	Volumen des Raums (m³), Anteil, den das Gas füllen muss, und Volumen von 1 kg CO₂-Gas (0,56 m³/kg)
+1rohbyz	Volumen einer Luftflasche (Liter), ihr Druck am Anfang und am Ende (bar) und Luftverbrauch pro Minute (Liter)
+nlbs95	Öffnung eines Strahlrohrs (m) und Druck kurz davor (Pa)
+bzbqe3	Wasser, das zu Dampf wird (kg/s), und seine Anfangstemperatur (°C)
+448v09	Feuer
+1stnlof	CO₂ für einen geschlossenen Raum
+b0lrbm	Masse = V_g · f_g / v_g
+16fuvgk	Das Gas muss einen festen Anteil des Raums füllen: 40 % beim Maschinenraum. Teile dieses Volumen durch das Volumen von einem Kilogramm Gas.
+1gt2wns	Zeit unter Atemschutz
+1n2wevb	Zeit = V_b · (p_f − p_r) / u_b
+1wk4rip	Bei gleicher Temperatur bleibt p · V gleich. Ein Liter bei 300 bar ergibt also etwa 300 Liter bei normalem Druck, und der beträgt etwa 1 bar. Teile durch das, was ein Mensch pro Minute verbraucht.
+s5pcql	Wasser aus einem Strahlrohr
+1mbm2ls	Geschwindigkeit = √(2 · p_n / ρ)
+1f6hd6b	Durchfluss = π · d_n² / 4 · Geschwindigkeit
+1nfid10	Der Druck wird zu Geschwindigkeit: p_n = ½ · ρ · Geschwindigkeit². Löse nach der Geschwindigkeit auf und multipliziere mit der Fläche der Öffnung. Verwende SI-Einheiten, mit ρ in kg/m³.
+1hnq4in	Wärme, die der Dampf mitnimmt
+fub2lk	Wärme (kW) = q_s · (4,2 · (100 − T_s) + 2257)
+171q42c	Jedes Kilogramm nimmt für jedes Grad bis 100 °C 4,2 kJ auf und dann 2257 kJ, um zu Dampf zu werden. Dieser letzte Teil ist bei Weitem der größte.
+6lusnx	Brandschutz
+1cptjgc	Atemschutzgerät
+1l7exl9	Eine Maske mit einer Pressluftflasche auf dem Rücken, damit ein Mensch im Rauch atmen kann. Die Flasche reicht etwa 30 Minuten.
+1y90llo	Grenzflächenkühlung
+1y447y0	Wasser auf die Wände und Decks rund um ein Feuer sprühen, damit die Wärme im Nebenraum nichts entzündet.
+1nfl1q2	Brandklappe
+1b8p0iz	Eine Klappe in einem Luftkanal, die bei einem Brand schließt. So ziehen Rauch und Flammen nicht durch den Kanal, und keine frische Luft erreicht das Feuer.
+15bd9b3	Brennbarer Stoff

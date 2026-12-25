@@ -5473,3 +5473,171 @@ lr6alx	Dümen tutmak için resmin üzerinde yana sürükle. Bırakınca römork�
 1toi05f	Oyun kumandası: sol çubuk dümen tutar, yön tuşlarının yukarısı ve aşağısı makineyi çalıştırır.
 nvj5k0	Tuşlar: ← ve → dümen tutar, ↑ ve ↓ makineyi ileri ve geri çalıştırır, 0 durdurur, C görünümü, U havayı, J günün saatini değiştirir, X zamanı hızlandırır, F tam ekran, O ses, E alıştırmaları açar, G alıştırmanın nasıl yapıldığını gösterir, P duraklatır, Backspace yeniden başlatır. Önce resme tıkla.
 fzsubk	Açık suda bir yelkenli yat, ağır bir koster, bir liman römorkörü ve bir tanker, 3D olarak. Puan yok: dümene geç ve nasıl davrandıklarını gör.
+1eiyfeh	Gemide yangınla mücadele
+6tf8o5	Yangının ihtiyaç duyduğu şeyler
+1fv17yf	Yangın için üç şey gerekir: yanan bir madde, havadaki oksijen ve ısı. Birini ortadan kaldırırsan yangın söner. Su ısıyı alır. Köpük ve CO₂ oksijeni uzak tutar. Kapatılan bir yakıt valfi yangını yakıtsız bırakır. Denizde itfaiye gelmez; itfaiye mürettebatın kendisidir ve bunun için sık sık eğitim yapar.
+1x2zhha	Nasıl başlar ve yayılır
+r0glle	Gemi yangınlarının yarısından fazlası makine dairesinde başlar. Çoğu zaman sızdıran bir borudan püsküren yakıt ya da yağ, egzoz borusu gibi sıcak bir yere gelir. Çelik yanmaz ama ısıyı iletir. Yangın, duvardan tek bir alev geçmeden yandaki bölmede bir şeyleri tutuşturabilir. Duman daha da hızlı yayılır ve alevlerden daha çok insan öldürür.
+poijz4	Yangını tutan duvarlar
+1wy9xx4	Gemiler yangın perdeleriyle bölünür. En güçlü tür olan A-60, yalıtımlı çeliktir. Testte yangın tarafı bir saatte yaklaşık 945 °C olur. Öbür taraf bu sırada ortalama en çok 140 °C ısınabilir. Yangın kapıları kendiliğinden kapanır, yangın damperleri de hava kanallarını kapatır. Açık bağlanmış bir yangın kapısı, duvarda bir deliktir.
+pw6kf6	Nasıl fark edilir
+zzn245	Tavandaki dedektörler dumanı, ısıyı ya da alevlerin titreşimini algılar. Köprüüstündeki bir panel yerini gösterir. Yangını gören kişi önce en yakın alarm düğmesine basar, ancak ondan sonra söndürmeyi dener. Küçük bir yangın dakikalar içinde bir odayı doldurabilir; bu yüzden geç gelen alarm, yanlış alarmdan pahalıya mal olur.
+chriiz	İlk dakikalar
+g55kad	Alarm herkesi görev yerine çağırır. Kaptan yavaşlar ve gemiyi, rüzgâr dumanı insanlardan uzağa üfleyecek şekilde döndürür. Mürettebat sayılır, çünkü eksik bir kişi planı değiştirir. Fanlar ve yakıt pompaları durdurulur. Yangın yayılmasın diye çevresindeki duvarlar ve güverteler hortumlarla soğutulur. Buna sınır soğutması denir.
+za0rv3	Neyi ne söndürür
+82eqfa	Odun, kumaş ve kâğıt için en iyisi sudur. Yanan yağa sıkılan su jeti yağı etrafa saçar; su elektriği de iletir. Köpük yağın üstünde yüzer ve onu örter. CO₂ ve toz, yağ ve elektrik yangınlarına uygundur ama pek soğutmaz; bu yüzden yangın geri gelebilir. Yanan metal özel bir toz ister. Dalgalı işaretin anlamı: yalnızca biraz ya da yalnızca özel bir türü.
+bthudt	Yangın ekibi
+115pv10	İki kişi birlikte girer: yanlarında bir hortum ve bir can halatı, sırtlarında hava vardır. Tüp yaklaşık 30 dakika, ağır işte daha az dayanır ve boşalmadan önce bir alarm çalar. Alçakta kalırlar; orası daha serindir ve daha iyi görürler. Geniş bir su sisi onları korur ve sıcak dumanı soğutur. İkinci bir ekip yardıma hazır, dışarıda bekler.
+120ilq9	CO₂: son çare
+f6cqpj	Makine dairesi hortumlarla kurtarılamıyorsa içine CO₂ basılır: hacmin yaklaşık %40'ı kadar, çoğu 2 dakika içinde. Bunun içinde ateş yanamaz, insan da nefes alamaz. Bu yüzden önce herkes dışarıda olmalı ve sayılmalıdır. Bütün açıklıklar kapatılır. Sonra bölme saatlerce kapalı kalır, çünkü taze hava yangını yeniden başlatabilir.
+10imrbg	Su gemiyi batırabilir
+1sbinbs	Büyük bir hortum saatte 20 tondan fazla su getirir. Geminin üst kısmındaki bu ağırlık stabiliteyi azaltır; su alçak tarafa akar ve gemiyi daha çok yatırır. 1942'de New York'ta bir yolcu gemisinde yangın çıktı. İçine o kadar çok su basıldı ki gemi rıhtımda yan devrildi. Bu yüzden mürettebat yalnızca gerektiği kadar su kullanır ve suyun akıp gitmesini sağlar.
+1942f8z	Isı
+1nd5qdt	Oksijen
+1ikwtdm	Soğut: su
+1oddry8	Havayı kes: köpük, CO₂
+1q5scsv	Yakıtı kes: valfler
+iu6txi	Sızdıran yakıt borusu
+eolucu	Sıcak egzoz
+m7ghh3	Burası da ısınır
+18wyc4g	Yandaki bölme
+15kp9wv	Yangın tarafı: 945 °C
+s41ghh	bir saat sonra
+15zn6bt	Çelik ve yalıtım
+121umh	Öbür taraf:
+bf7j12	en çok 140 °C artış
+fwuz6o	Kapı kendi kapanır
+1jksfrm	Yangın damperi: kapalı
+foz9k9	Alev
+o6r	Yangın paneli
+1o0ndjl	Yerini gösterir
+1x7wdu6	Alarm düğmesi
+1ylcjdz	Önce buna bas
+4x85cy	Alarm ver
+1t7y104	Yavaşla ve dön
+1li08al	Herkesi say
+94k9m0	Fanları, yakıtı durdur
+1p6jnwy	Duvarları soğut
+rqppqj	Herkes burada mı?
+1pmkooe	Duman uzağa gider
+cyqkfz	Su jeti
+1hdrk58	Köpük
+uusfkv	CO₂
+1d7twf4	Toz
+1pggmu6	Odun, kumaş, kâğıt
+d6dcce	Yağ ve yakıt
+b6rq9r	Elektrikli cihazlar
+1s7a3ff	Yanan metal
+15n77gg	Kalan hava
+kco5jc	yaklaşık 30 dakika
+pb40kp	İki kişi birlikte
+65xs7x	Su sisi
+17mppwd	Can halatı
+ddfo8k	Alçakta kal: daha serin, daha net
+z45f3a	CO₂ tüpleri
+ljsekw	hacmin %40'ı
+12f7ty1	2 dakikada
+3lsdr6	Hava kapalı
+69mdmt	Herkes dışarıda
+4ld4cl	Kapalı tut
+qhnuih	Büyük bir hortum:
+1olrvno	saatte 20 tondan fazla
+1c5f15h	Su alçak tarafa akar
+10oy0p1	Gemi daha çok yatar
+1yfq6b5	Suyu akıt
+198k3y3	SOLAS, Bölüm II-2
+qwx1fb	Yangından korunma, algılama ve söndürme kuralları: yangın perdeleri, damperler, hortumlar, pompalar ve yangın ekipleri.
+5jcl6e	FSS Code, Bölüm 5
+1euepnv	Bir geminin makine dairesi için ne kadar CO₂ taşıması ve gazın ne kadar hızlı dolması gerektiği.
+1iefbvo	MCA, Marine Guidance Note 354
+wo2aok	CO₂ sistemlerinin güvenli kullanımı: insanlar için tehlikesi ve yeniden içeri girmeden önce yapılacaklar.
+1q62usl	Bir makine dairesinin hacmi {V} m³. CO₂ gazı bunun %{p} kadarını doldurmalı. Bir kilogram CO₂ {s} m³ gaz verir ve bir tüp {b} kg alır. Kaç tüp gerekir?
+wlimie	Gereken gaz: {V} × {p} ÷ 100 = {G} m³.
+1n5x8c	Kütle: {G} ÷ {s} = {m} kg.
+1fldbjg	Tüpler: {m} ÷ {b} = {r}, yani {n} tüp.
+4jz38t	Her zaman yukarı yuvarla: bir tüp eksik olursa yangın sürebilir.
+15zifm6	tüp
+t51cb	Bir yangıncı, içinde {p} bar basınçta hava olan {V} litrelik bir tüp taşıyor ve {r} bar kaldığında dışarıda olmalı. Ağır işte bir insan dakikada {u} litre hava kullanır. Giriş, iş ve çıkış için toplam kaç dakika var?
+6uj33w	Kullanılabilecek basınç: {p} − {r} = {d} bar.
+26rxsm	Normal basınçta hava: {V} × {d} = {A} litre.
+ccceq7	Süre: {A} ÷ {u} = {T} dakika.
+1uqv2ux	Çıkış yolu da sayılır ve dumanda daha uzun sürer. Bu yüzden ekip, bu sürenin yarısı dolmadan epey önce geri döner.
+1jxbmtz	dk
+soo0w2	Bir yangın hortumunun nozul ağzı {d} mm. Hemen önündeki basınç {p} bar. Saatte kaç ton su çıkar? Hız (m/s), bar cinsinden basıncın {k} katının kareköküdür.
+1ex9opr	Ağız alanı: π × {d}² ÷ 4 = {A} mm².
+7nxod7	Hız: √({k} × {p}) = {v} m/s.
+sr41ex	Debi: saniyede {A} × {v} ÷ 1000 = {q} litre, yani {q} kg.
+bwdpk3	Bir saatte: {q} × {s} = {h} t.
+uhk4h0	Bu suyun hepsi gemiden geri çıkmalı. Gerçek bir nozul yüzde birkaç daha az verir.
+16zncvg	Bir su sisi yangına her saniye {T} °C sıcaklıkta {q} kg su getiriyor. Bunun yalnızca %{e} kadarı buharlaşıyor, gerisi akıp gidiyor. Buhar kaç megavat ısı alır? 1 kg suyu 1 °C ısıtmak için {c} kJ, buharlaştırmak için {L} kJ daha gerekir.
+26w7dp	1 kg suyu 100 °C'ye ısıtmak: {c} × (100 − {T}) = {a} kJ.
+fds3pc	Buharlaşmayla birlikte: kilogram başına {a} + {L} = {b} kJ.
+17rt6h9	Buharlaşan su: saniyede {q} × {e} ÷ 100 = {m} kg.
+4zbfxi	Isı: {m} × {b} ÷ 1000 = {P} MW.
+160dowv	Soğutmanın çoğu buharlaşmadan gelir. Bu yüzden kolayca buharlaşan ince bir sis, aynı miktarda suyun jetinden daha çok iş görür.
+jetxv6	{D} t ağırlığındaki bir geminin GM'i {G} m. Hortumlardan gelen deniz suyu, {l} m uzunluğunda ve {b} m genişliğinde bir bölmenin zeminini kaplıyor ve bir yandan öbür yana akabiliyor. Geriye kaç metre GM kalır? Suyun ağırlığına değil, yalnızca hareketine bak.
+at741e	Su yüzeyinin atalet momenti: {l} × {b}³ ÷ 12 = {I} m⁴.
+n6pwn9	GM kaybı: {I} × {r} ÷ {D} = {g} m.
+w3701i	Kalan: {G} − {g} = {N} m.
+wonmb8	Genişlik üç kez çarpılır. Geminin üst kısmındaki suyun ağırlığı daha da fazlasını götürür.
+uxdoq2	Bir depoda yangın görüyorsun. Önce ne yaparsın?
+1uiaxhi	Alarm düğmesine basarım
+1ytgctd	Yangın söndürücü ararım
+1d7ck0k	Duman çıksın diye kapıyı açarım
+1anmp37	Alarmla birlikte bütün mürettebat yardıma başlar. Yangınla tek başına uğraşır ve yenilirsen kimsenin haberi olmaz. Açık kapı da yangına taze hava verir.
+1ff85dy	Makine dairesinin zemininde yanan yağ var. Onu en iyi ne örter?
+1h7apa3	Güçlü bir su jeti
+1o2w0i4	Fanlardan gelen taze hava
+1rbdgl9	Köpük yağın üstünde yüzer ve havayı uzak tutar. Su jeti yanan yağı etrafa saçar.
+1lw8gwn	Makine dairesine CO₂ verilmeden önce neden herkes sayılmalı?
+1c9gnuo	O gazın içinde insan nefes alamaz
+60350j	Gaz deriyi yakacak kadar sıcaktır
+77zwnv	Kapılar bir daha hiç açılamaz
+1b1ce2t	Havada %40 oranındaki CO₂ dakikalar içinde öldürür. Bu yüzden gaz verilmeden önce herkes dışarıda olmalı ve sayılmalıdır.
+1wd4q6u	Yangın hortumlarından gelen su neden gemi için tehlikeli olabilir?
+5b572c	Geminin stabilitesini azaltır
+rs838k	Gövdeyi birkaç saatte paslandırıp deler
+rafmbt	Çeliğin daha hızlı yanmasına yol açar
+1nn4fyx	Geminin üst kısmındaki su ağırlık merkezini yükseltir ve alçak tarafa akar. İkisi de gemiyi daha çok yatırır ve gemi devrilebilir.
+ubk8eh	Buhar neden bu kadar iyi soğutur
+16dd5qr	Bir kilogram suyu 20'den 100 °C'ye ısıtmak yaklaşık 335 kJ ister. Buharlaştırmak ise yaklaşık 2.260 kJ daha, yani neredeyse yedi katını ister. Bu yüzden su yangını en iyi buharlaşırken soğutur.
+m9t0h3	Yangın üçgeni
+tygnvj	Yakıt, oksijen ve ısı. Yangın için üçü de gerekir.
+192723j	Yangın perdesi
+1blguab	Alevleri, dumanı ve ısıyı belirli bir süre tutan duvar. A-60, gemilerdeki en güçlü türdür.
+76fcu7	Toplanma
+xszwe1	Herkesi belirlenmiş bir yere çağırıp saymak.
+1ywk45w	Çabuk kapanan valf
+avxm7v	Bir yakıt tankında bulunan ve makine dairesinin dışından kapatılabilen valf.
+wvnsyw	Yeniden tutuşma
+170zbav	Taze hava girdiğinde hâlâ sıcak olan bir şey yüzünden yeniden başlayan yangın.
+wxvfn	V_g, f_g, v_g
+14dy97s	V_b, p_f, p_r, u_b
+1kwcwv3	d_n, p_n
+tuh3x8	q_s, T_s
+adds6z	bölmenin hacmi (m³), gazın doldurması gereken pay ve 1 kg CO₂ gazının hacmi (0,56 m³/kg)
+1rohbyz	bir hava tüpünün hacmi (litre), baştaki ve sondaki basıncı (bar) ve dakikada kullanılan hava (litre)
+nlbs95	nozul ağzının çapı (m) ve hemen önündeki basınç (Pa)
+bzbqe3	buharlaşan su (kg/s) ve başlangıç sıcaklığı (°C)
+448v09	Yangın
+1stnlof	Kapalı bir bölme için CO₂
+b0lrbm	kütle = V_g · f_g / v_g
+16fuvgk	Gaz, bölmenin belirli bir payını doldurmalıdır: makine dairesi için %40. Bu hacmi bir kilogram gazın hacmine böl.
+1gt2wns	Solunum cihazıyla süre
+1n2wevb	süre = V_b · (p_f − p_r) / u_b
+1wk4rip	Sabit sıcaklıkta p · V aynı kalır. Bu yüzden 300 bar basınçtaki bir litre, yaklaşık 1 bar olan normal basınçta yaklaşık 300 litre verir. Bunu bir insanın dakikada kullandığı havaya böl.
+s5pcql	Nozuldan çıkan su
+1mbm2ls	hız = √(2 · p_n / ρ)
+1f6hd6b	debi = π · d_n² / 4 · hız
+1nfid10	Basınç hıza dönüşür: p_n = ½ · ρ · hız². Buradan hızı bul ve ağzın alanıyla çarp. SI birimleri kullan; ρ kg/m³ cinsindendir.
+1hnq4in	Buharın aldığı ısı
+fub2lk	ısı (kW) = q_s · (4,2 · (100 − T_s) + 2257)
+171q42c	Her kilogram, 100 °C'ye kadar her derece için 4,2 kJ, sonra da buharlaşmak için 2257 kJ alır. Bu son pay açık ara en büyüğüdür.
+6lusnx	Yangın güvenliği
+1cptjgc	Solunum cihazı
+1l7exl9	Dumanda nefes alabilmek için kullanılan, sırtta basınçlı hava tüpü olan maske. Tüp yaklaşık 30 dakika dayanır.
+1y90llo	Sınır soğutması
+1y447y0	Isı yandaki bölmede bir şeyleri tutuşturmasın diye yangının çevresindeki duvarlara ve güvertelere su püskürtmek.
+1nfl1q2	Yangın damperi
+1b8p0iz	Hava kanalında, yangında kapanan bir kapak. Böylece duman ve alevler kanaldan geçemez ve yangına taze hava ulaşmaz.
+15bd9b3	Yanıcı madde
