@@ -5649,3 +5649,164 @@ zyy234	Teknede
 12bghr0	Halatlar
 hwzf3r	İki okla dümen tut ya da resmin üzerinde yana sürükle. Sağdaki kol makineyi çalıştırır.
 ksivam	K D G B
+mhr9wb	Denizde yardım çağırmak
+powy3d	Suda telsiz
+tz9xqa	Gemiler VHF telsizle konuşur. Dalgaları neredeyse düz gider, bu yüzden çok uzakta olanı denizin eğriliği gizler. Antenler ne kadar yüksekse telsiz o kadar uzağa ulaşır. Bir gemi çoğu zaman 20 ila 30 mil uzaktaki bir kıyı istasyonuyla konuşabilir. Kanal 16 çağrı ve acil durumlar içindir; gemiler ve birçok kıyı istasyonu onu sürekli dinler.
+1apqzvp	Acil anlamına gelen üç söz
+1uyxf6m	Mayday şu demektir: Bir gemi veya bir insan ağır tehlikededir ve hemen yardım gerekir. Pan-Pan şu demektir: Durum acildir ama henüz kimse ağır tehlikede değildir, örneğin makine arızalandığında. Sécurité, fırtına veya sürüklenen bir konteyner gibi bir konuda başkalarını uyarmadan önce söylenir. Mayday duyan herkes konuşmayı bırakır ve dinler.
+1kqqvcd	Kırmızı düğme
+rwkpu1	Gemi telsizinde kapak altında kırmızı bir düğme vardır. Kapağı kaldır ve düğmeyi yaklaşık 5 saniye basılı tut; bazı telsizlerde daha azı yeter. Telsiz o zaman kendi kendine dijital bir alarm gönderir: geminin numarası, saat ve GPS'ten gelen konumu. Yakındaki gemilerde ve kıyıda alarm çalar. Bu sisteme DSC denir. Ondan sonra sen konuşursun.
+4wo8u7	Ne söylemeli?
+16bvrj8	Kanal 16'da yavaş konuş, hep aynı sırayla. Üç kez Mayday de ve geminin adını üç kez söyle. Sonra nerede olduğunu, ne olduğunu, nasıl bir yardım gerektiğini ve gemide kaç kişi bulunduğunu söyle. “Over” diyerek bitir, düğmeyi bırak ve dinle. Yalnızca tek bir şey duyulacaksa, bu senin konumun olmalı.
+uxyxyg	Yardım seni ne kadar uzaktan duyar?
+au39e1	Deniz, kıyıya neyle ulaşılabildiğine göre dört bölgeye ayrılır. A1'de, kıyıya yakın yerde, VHF yeter. A2'de, yaklaşık 150 mile kadar, gemiler orta dalga kullanır. A3'te çağrıyı uydular taşır. A4 geriye kalandır, çoğunlukla kutupların çevresi; orada kısa dalga veya kutupların üzerinden geçen uydular kullanılır. Gemiler, sefer yaptıkları bölgelerin telsizlerini taşımak zorundadır.
+1s3ndx8	Kendi kendine çağıran verici
+ntpzv4	Gemi çağrı yapamadan batarsa, bunu bir verici yapar: EPIRB. Kendiliğinden kurtulup yüzer, suda çalışmaya başlar ve numarasını, çoğu zaman konumuyla birlikte, uydulara gönderir. Bir yer istasyonu mesajı kurtarma merkezine iletir. Verici en az 48 saat çalışmak zorundadır. Sahibi onu kaydettirir, böylece kurtarıcılar hangi gemiyi aradıklarını bilir.
+1boj2e4	Can salını bulmak
+zesgue	Uydular kurtarıcıları yakına getirir, ama dalgalar arasında bir can salını görmek zordur. Radar transponderi, kendisine ulaşan her radara yanıt verir. Kurtarıcılar ekranlarında 12 noktalık bir çizgi görür; kendilerine en yakın nokta can salını gösterir. Denizden en az 1 m yukarıda tutulursa, bir gemi onu 5 mil veya daha uzaktan görür. Yeni modeller bunun yerine AIS ekranında görünür.
+p1sdya	Yardıma kim gelir?
+1azrpco	Aramayı kıyıdaki bir kurtarma merkezi yönetir. Helikopter ve kurtarma botları gönderir, yakındaki gemileri çağırır. Yardım edebilecek kaptan yardım etmek zorundadır. Bu, denizin en eski kurallarından biridir ve tehlikedeki herkes için geçerlidir. Olay yerinde bir gemi diğerlerini yönetir. En olası yerden başlar ve büyüyen karelerle ararlar, çünkü rüzgâr ve akıntı can salını sürükler.
+17hij8o	Dinle, yanlış alarmı iptal et
+a1vl3w	Geminin anteni:
+1p8f9ib	16 m yüksek
+1bwxb51	Kıyı istasyonu:
+1hxkr0v	81 m yüksek
+tx0nqt	yaklaşık 29 mil
+1ncj2u5	Deniz eğridir
+lsk8t0	MAYDAY
+wtt9a6	Ağır tehlike: hemen yardım
+1dwa67m	PAN-PAN
+76l4sq	Acil, ama ağır tehlike yok
+1de20o7	SÉCURITÉ
+ihottu	Başkalarına uyarı
+j6mykg	Kapağı kaldır
+owkcpp	ve basılı tut: yaklaşık 5 saniye
+g5wx0i	kim, nerede
+ab972y	ve ne zaman
+zm9oz1	Sonra kanal 16'da konuş
+bnsklj	Yakın gemilerde alarm
+hp4w4a	Kıyıda alarm
+1izj69q	Üç kez Mayday
+kdjzxx	Üç kez adın
+1ovew0h	Neredesin
+15eeafc	Ne oldu
+1y4wyjj	Nasıl bir yardım gerekiyor
+cnijeb	Kaç kişisiniz. Over.
+odoqdf	Kanal 16
+19u3df5	Yavaş konuş
+178lefb	A1
+594lpr	VHF
+ek1i3l	30 mile kadar
+17il04a	A2
+15vvemb	Orta dalga
+151rt08	150 mile kadar
+17sklt9	A3
+15undyg	A4
+1iwy7mf	Kutuplar
+1aml3j	Kendiliğinden yüzer
+1f0zew9	ve 48 saat sinyal gönderir
+1k1p022	Uydu
+1h1bgom	Yer istasyonu
+1lv1g4n	Kurtarma merkezi
+okrji5	Radar transponderi
+1dy6cp6	en az 1 m yukarıda
+fc0nqk	Radara yanıt verir
+pbq3j6	12 nokta
+1grqnt	Sarı: can salı
+x4ryrl	Büyüyen karelerle ara
+1xxc343	Başlangıç: en olası yer
+1bywxik	Gemiler yardım etmeli
+bhzo0f	Uyuyor
+oghlq1	Yanlışlıkla mı gönderdin?
+ik78yk	Alarmı durdur
+16y2ytu	Kanal 16'ya geç
+a49w9f	Yanlış olduğunu söyle
+42ybsc	Gemilerin her deniz bölgesinde taşıması gereken telsizler ve tutmaları gereken dinleme nöbeti.
+1afohl1	Denizde arama ve kurtarmanın nasıl düzenlendiği: kurtarma merkezleri, olay yerinde yönetim ve arama düzenleri.
+1nlfz6k	ITU-R M.628 Tavsiyesi
+5vci21	Bir radar transponderinin yapması gerekenler: radardaki noktaları, yüksekliği ve pili.
+5uyhvy	Bir geminin VHF anteni denizden {a} m, kıyı istasyonunun anteni {b} m yüksektedir. Aralarında yaklaşık kaç deniz mili varken hâlâ konuşabilirler? Her anten için, metre olarak yüksekliğin karekökünü {k} ile çarp ve ikisini topla.
+pybyi8	Karekökler: √{a} = {p} ve √{b} = {q}.
+p7dfq5	Toplam: {p} + {q} = {s}.
+ccnjlr	Menzil: {k} × {s} = {D} deniz mili.
+1xaqcvz	Bu, arada kara olmayan sakin bir deniz için tahmindir. El telsizi daha zayıftır ve alçakta tutulur, bu yüzden yalnızca birkaç mile ulaşır.
+1c8kw14	Bir kurtarma helikopterinin {E} saatlik yakıtı vardır ve {r} saatlik yedekle inmek zorundadır. Tehlikedeki gemi üsten {d} deniz mili uzaktadır. Helikopter rüzgârsız havada {v} knot ile uçar. Geminin yanında kaç dakika kalabilir?
+1dym13e	Gidiş ve dönüş: 2 × {d} ÷ {v} = {g} saat.
+1l8o419	Kalan süre: {E} − {r} − {g} = {h} saat.
+vw4me0	Dakika olarak: {h} × 60 = {m}.
+4cgk1x	Her fazla mil iki kez sayılır. Bu yüzden gemilerden helikoptere doğru gitmeleri istenir.
+1wszics	Bir can salı, rüzgâr hızının %{k} kadarı bir hızla rüzgârla sürüklenir. Rüzgâr doğuya doğru {W} knot eser, bir akıntı kuzeye doğru {c} knot akar. Can salı {T} saat sonra başlangıçtan kaç deniz mili uzaktadır?
+1r3ield	Rüzgârla sürüklenme: {W} × {k} ÷ 100 = doğuya {l} knot.
+oe0dh9	Dik açıyla gelen akıntıyla birlikte: √({l}² + {c}²) = {V} knot.
+kc9x79	Uzaklık: {V} × {T} = {D} deniz mili.
+obbnnw	Bu yüzden arama son konumdan değil, can salının şimdi bulunması gereken yerden başlar.
+ycw4zq	Bir gemi büyüyen karelerle arama yapar. İlk iki kenar {s} deniz mili uzunluğundadır, sonraki ikisi iki katı, sonraki ikisi üç katı ve böyle devam eder. Gemi {v} knot ile {n} kenar gider. Bu kaç dakika sürer?
+4fxkl1	{k} çift kenar vardır. Toplam uzunlukları {s} × {k} × {j} = {L} deniz milidir.
+18hud6f	Süre: {L} ÷ {v} × 60 = {m} dakika.
+vcmdy9	Yol, kenar sayısının karesiyle büyür. Bu yüzden ilk konum her şeyden önemlidir.
+1yzn07n	Bir acil durum vericisi {P} W güçle her yöne eşit yayın yapar. Uydu {d} km uzaktadır. Orada her metrekareye kaç pikowatt (watt'ın milyonda birinin milyonda biri) ulaşır?
+kmvbuh	Güç bir küreye yayılır: 4 × π × {d}² ÷ 1.000.000 = {A} milyon km².
+1ll2k46	Bir milyon km², bir milyon kere milyon m² eder. Yani {P} W ÷ {A} = her metrekareye {I} pikowatt.
+pvj2mf	İki kat uzakta yalnızca dörtte biri ulaşır. Bu yeter, çünkü verici yalnızca bu iş için boş tutulan sessiz bir kanalda yayın yapar.
+1hh5q66	Sis bastırıyor ve makinen arızalandı, ama henüz kimse tehlikede değil. Hangi çağrı uygundur?
+yma08k	Mayday
+wghpl3	Sécurité
+1tce8s2	Pan-Pan
+10xcmgm	Durum acil, ama henüz ağır tehlike yok. Gemi kayalıklara sürüklenirse çağrı Mayday olur.
+lxhia0	VHF neden yüksek bir direkten daha uzağa ulaşır?
+1luuuwr	Hava daha incedir, dalgalar hızlanır
+1sm2gxm	Direğe giden kablo onu güçlendirir
+pazt7u	Eğri denizin daha ötesini görür
+3rm29t	VHF dalgaları neredeyse düz gider. Daha yüksekten bakınca ufuk daha uzaktadır.
+7ker3l	Tehlike çağrısında yalnızca tek bir şey duyulacaksa en önemlisi nedir?
+7lhbbf	Geminin adı
+9oncho	Sorunun nedeni
+q61w8p	Konumun
+1y9tjg8	Konumu bilen kurtarıcılar hemen yola çıkabilir. Konum olmadan nereye bakacaklarını bilemezler.
+1v7hl8t	Yanlışlıkla tehlike alarmı gönderdin. Şimdi ne yaparsın?
+wwis75	Durdur, kanal 16'da yanlış olduğunu söyle
+xdc0gc	Telsizi kapat, kimse fark etmemiştir diye um
+1531r23	Kıyı istasyonu seni arayana kadar bekle
+nnne3z	Başkaları çoktan yola çıkmış olabilir. Telsizi kapatmak, batmış bir gemi gibi görünür.
+15shdw7	Radyo dalgaları ve ışık
+1ailn7e	Radyo dalgaları ve ışık aynı tür dalgadır ve aynı hızla gider. Deniz VHF dalgaları yaklaşık 2 m uzunluğundadır. Bu kadar kısa dalgalar Dünya'nın çevresinde neredeyse hiç bükülmez. Uzun dalgalar yeri çok daha uzağa kadar izler; orta dalga bu yüzden ufkun ötesine ulaşır.
+1fm8rvo	Very high frequency (çok yüksek frekans): gemilerin kısa menzilli telsizi, taksi telsizi gibi kanalları vardır.
+5eykkw	Anten
+uk4uo0	Radyo dalgalarını gönderen ve alan çubuk veya tel.
+1ren8x3	MMSI
+mvv06x	Bir geminin telsizinin telefon numarası gibi dokuz haneli numarası.
+kh9vpi	Kendi deniz bölgesindeki arama ve kurtarmayı yöneten kıyıdaki merkez.
+rombev	Sürüklenmek
+1ga2wr7	Rüzgâr ve akıntıyla taşınmak.
+1g8som9	h_s, h_c
+1pjmdft	gemi ve kıyı istasyonu antenlerinin denizden yüksekliği (m)
+16t85m3	R_e, h_a
+n1zd7y	Dünya'nın yarıçapı (m) ve bir antenin yüksekliği (m)
+1np13ou	v_w, k_w, v_c
+1yzot5x	rüzgâr hızı (knot), can salının bu hızla sürüklendiği pay ve akıntı hızı (knot)
+2bavmi	s_t, n_l
+1o6r3hw	arama hatlarının aralığı (deniz mili) ve kenar sayısı (çift sayı)
+d0r1fz	P_s, r_s
+1gp5h2v	vericinin gücü (W) ve ona uzaklık (m)
+auz97u	Telsiz ve kurtarma
+9pzh67	VHF menzili
+tqdz1y	menzil (deniz mili) = 2,2 · (√h_s + √h_c)
+yvuboc	h_a yüksekliğinden ufuk √(2 · R_e · h_a) uzaklıktadır. Hava radyo dalgalarını biraz büker, sanki Dünya üçte bir daha büyükmüş gibi. Bu, deniz mili olarak 2,2 · √h_a verir ve her anten kendi ufkuna kadar görür.
+11p4m11	Can salının sürüklenmesi
+164p3nm	hız = √((k_w · v_w)² + v_c²)
+n540df	Rüzgâr bir yöne, akıntı başka yöne iter. Aralarında dik açı varsa sürüklenme hızını Pisagor verir.
+1pzu3f9	Büyüyen kare aramanın uzunluğu
+jahj2p	uzunluk = s_t · n_l / 2 · (n_l / 2 + 1)
+sweqhc	Her kenar çifti bir öncekinden bir hat aralığı daha uzundur: 2 · s_t · (1 + 2 + 3 + …). İlk k sayının toplamı k · (k + 1) / 2 eder.
+12q0tia	Sinyalin gücü
+15k3ged	güç yoğunluğu (W/m²) = P_s / (4 · π · r_s²)
+1jkp8gv	Güç, alanı 4 · π · r_s² olan bir küreye eşit yayılır. İki kat uzakta dörtte biri kalır.
+1e5u2tf	Sesli tehlike çağrısı: Bir gemi veya bir insan ağır tehlikededir ve hemen yardım gerekir. Üç kez söylenir.
+1wdni1	DSC
+13k1ryq	Dijital seçmeli çağrı: Telsiz kendi kendine kısa bir dijital mesaj gönderir. Kırmızı düğme, geminin numarasını, konumunu ve saati menzildeki herkese gönderir.
+9wfycr	EPIRB
+evd9ea	Gemi batınca kendiliğinden yüzen ve geminin numarasını uydulara gönderen acil durum vericisi. Böylece kurtarma merkezi kimin nerede yardıma ihtiyacı olduğunu bilir.
+tocfkq	Radar transponderi (SART)
+jps4nn	Can salı için küçük bir cihaz. Bir radar ona ulaştığında yanıt verir ve o radarın ekranında 12 noktalık bir çizgi can salını gösterir.
+1do51ed	1912: yakın gemi çağrıyı duymaz
+ehwfca	1912'de büyük bir yolcu gemisi buza çarptı ve telsizle yardım istedi. Çok uzakta olmayan bir gemi onu duymadı: tek telsizcisi uyuyordu. Bugün gemiler gece gündüz dinlemek zorundadır. Alarmların çoğu yanlış çıkar. Yanlışlıkla alarm gönderirsen telsizi kapatıp geçme. Alarmı durdur ve kanal 16'da yanlış olduğunu söyle, yoksa insanlar boş yere hayatını tehlikeye atar. Alarmı bir verici gönderdiyse kurtarma merkezine haber ver.

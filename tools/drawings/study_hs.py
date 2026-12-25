@@ -22,6 +22,16 @@ CHK = {
         ('A ship sails into the waves. How often does she meet them, compared with a ship lying still?', ['More often', 'Less often', 'Just as often'],
          'She moves towards the waves, so the crests follow each other faster. With the waves from behind it is the other way round.'),
     ],
+    'radio': [
+        ('Fog is closing in and your engine has failed, but nobody is in danger yet. Which call fits?', ['Pan-Pan', 'Mayday', 'Sécurité'],
+         'It is urgent, but there is no grave danger yet. If the ship drifts towards rocks, it becomes a Mayday.'),
+        ('Why does VHF reach farther from a high mast?', ['It can see farther round the curved sea', 'The air is thinner, so waves go faster', 'The cable to the mast makes it stronger'],
+         'VHF waves travel almost in a straight line. From higher up, the horizon is farther away.'),
+        ('What matters most in a distress call, if only one thing gets through?', ['Your position', 'The name of the ship', 'The cause of the trouble'],
+         'With a position, rescuers can set out at once. Without it, they do not know where to look.'),
+        ('You sent a distress alert by accident. What now?', ['Stop it and say on channel 16 that it was false', 'Switch the radio off and hope nobody noticed', 'Wait until the coast station calls you about it'],
+         'Others may already be on their way. Switching off looks like a ship that has sunk.'),
+    ],
     'fire': [
         ('You see a fire in a store room. What do you do first?', ['Press the alarm button', 'Look for a fire extinguisher', 'Open the door to let the smoke out'],
          'With the alarm, the whole crew starts to help. If you fight the fire alone and it wins, nobody knows. An open door gives it fresh air.'),
@@ -306,6 +316,7 @@ CHK = {
 PHYS = {
     'magnet': ('Electromagnets', 'A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.'),
     'motions': ('Like a swing', 'Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.'),
+    'radio': ('Radio waves and light', 'Radio waves and light are the same kind of wave and travel equally fast. The waves of marine VHF are about 2 m long. Such short waves hardly bend round the Earth. Long waves follow the ground much farther, which is why medium wave reaches beyond the horizon.'),
     'fire': ('Why steam cools so well', 'Warming a kilogram of water from 20 to 100 °C takes about 335 kJ. Turning it into steam takes about 2,260 kJ more, almost seven times as much. So water cools a fire best when it turns into steam.'),
     'engine': ('Energy and efficiency', 'Energy is never lost, it only changes form. The energy in the fuel becomes heat, and the engine turns part of that heat into work. Efficiency is the useful part divided by all of it: about 50% here, and roughly 25 to 40% in a car.'),
     'navigation': ('Distance from speed and time', 'Light and radio waves travel 300,000 km in one second. Time how long a signal takes, multiply by the speed, and you know the distance. Radar does it with an echo, and GPS with the time a signal needs from a satellite.'),
@@ -359,6 +370,13 @@ PREP = {
         ('Resonance', 'Small pushes in step with the own rhythm of something make its movement grow.'),
         ('Parametric rolling', 'Sudden heavy rolling in waves from ahead or behind. Her stability grows and shrinks as each crest passes along the hull. Container ships are known for it.'),
         ('Surf-riding', 'A high wave from behind carries the ship along. She can lose her steering and swing across the waves.'),
+    ],
+    'radio': [
+        ('VHF', 'Very high frequency: the short-range radio of ships, with channels like a taxi radio.'),
+        ('Antenna', 'The rod or wire that sends out radio waves and picks them up.'),
+        ('MMSI', 'The nine-digit number of a ship\'s radio, like a telephone number.'),
+        ('Rescue centre', 'The office ashore that leads searches and rescues in its part of the sea.'),
+        ('To drift', 'To be carried along by wind and current.'),
     ],
     'fire': [
         ('Fire triangle', 'Fuel, oxygen and heat. A fire needs all three.'),

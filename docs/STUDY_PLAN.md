@@ -148,7 +148,7 @@ Built 25 December 2026, after a review of the content that day (hobbyists 9, hig
 - **The problem:** in 64 of the 98 check questions the right answer was the longest one, where chance would give about 33. Some wrong answers were silly.
 - **The change:** 149 answers in 72 questions are new. Wrong answers are now common mistakes, close to the right one in length. The questions, their order and the explanations are the same, so saved progress stays valid.
 - **Test:** `tools/tests/questions.test.mjs` checks this in all four languages.
-- **Still open from the review:** a check by a lecturer, a deck officer and native speakers; radio and distress calls. More rules of the road, a lesson on navigation, one on the engine and one on firefighting were added next, see below.
+- **Still open from the review:** a check by a lecturer, a deck officer and native speakers. More rules of the road and lessons on navigation, the engine, firefighting and distress calls were added next, see below.
 
 ## Added after the plan: more rules of the road
 
@@ -188,6 +188,16 @@ Built 25 December 2026, from the same review. A new lesson of nine steps: what a
 - **Simplified:** the order of the first minutes differs from ship to ship. Left out are fixed water mist and sprinklers, foam on tankers, fires in containers and batteries, fire pumps, drills and shore help.
 - **Test:** `tools/tests/fire.test.mjs`.
 - **Still open:** a ship's officer or fire instructor should read the lesson; native speakers should read the terms, above all boundary cooling, fire damper and re-ignition.
+
+## Added after the plan: calling for help at sea
+
+Built 26 December 2026, the last topic from the same review. A new lesson of nine steps: VHF and the horizon, Mayday, Pan-Pan and Sécurité, the red button, what to say, the four sea areas, the emergency beacon, the radar transponder, who comes to help, and false alarms. With five worked examples (104 in all), four formulas, four check questions (117 in all), five key words, four glossary words (130 in all) and three sources.
+
+- **Checked online, in search summaries only:** the order of the spoken call and holding the button for 3 to 5 seconds, depending on the radio; the beacon's 48 hours; the transponder's 12 dots, 1 m height and 5 miles; the range formula with 2.2; the first two legs of an expanding square; cancelling a false DSC alert on channel 16, and reporting a beacon's false alarm to a rescue centre; the sleeping operator of 1912.
+- **From general knowledge:** what the four sea areas mean and the reach of about 30 and 150 miles, the duty to help (SOLAS V/33), most alerts being false, satellites over the poles for A4, the beacon's power of 5 W, and a raft drifting at about 4% of the wind speed. The searches gave no source for these. SOLAS IV, the IAMSAR Manual and ITU-R M.628 are named as sources but were not read in full.
+- **Simplified:** the exact words of the call differ a little from country to country (call sign and MMSI are left out), and which satellites count for A3 depends on the ship's equipment. Left out are Mayday Relay, NAVTEX, flares, hoisting by helicopter and personal beacons.
+- **Test:** `tools/tests/radio.test.mjs`.
+- **Still open:** a radio instructor or deck officer should read the lesson; native speakers should read the terms, above all emergency beacon, sea areas and medium wave.
 
 ## Not planned
 
