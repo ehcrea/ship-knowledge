@@ -17,7 +17,7 @@ import subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..', '..')
 P = os.path.join(ROOT, 'design', 'project', 'Main.dc.html')
-FAMILIES = ['structure', 'ships', 'tankers', 'gas', 'cargo', 'highside', 'offshore', 'special', 'platforms']
+FAMILIES = ['structure', 'ships', 'tankers', 'gas', 'cargo', 'highside', 'offshore', 'special', 'platforms', 'harbour']
 
 os.makedirs(os.path.join(ROOT, 'models'), exist_ok=True)
 files = {}

@@ -591,8 +591,8 @@ def icebreaker(v):
 def dredger(v):
     hb = 86
     v.hull(40, 985, hb)
-    v.rect(500, C - 70, 240, 140, '#7A6A4F', 1, dot=[620, C])
-    v.add(f'<ellipse cx="620" cy="{C}" rx="100" ry="46" fill="#9A8660" stroke="#5E5038" stroke-width="1.4"></ellipse>')
+    v.rect(300, C - 62, 440, 124, '#7A6A4F', 1, dot=[620, C])
+    v.add(f'<ellipse cx="620" cy="{C}" rx="100" ry="44" fill="#9A8660" stroke="#5E5038" stroke-width="1.4"></ellipse><ellipse cx="406" cy="{C}" rx="90" ry="44" fill="#9A8660" stroke="#5E5038" stroke-width="1.4"></ellipse>')
     v.rect(516, C - 30, 16, 60, GREY, 7, rx=8, dot=[524, C - 52])
     v.spot(8, 316, C - 12, 400, 24, dot=[380, C + 40])
     v.line(f'M450 {C+hb} L350 {C+hb+20} L258 {C+hb+20}', '#4A5A66', 10)
@@ -870,7 +870,7 @@ def sarboat(v):
     v.house(470, 270, 84, 3, tiers=1, front=False, fill=ORANGE, dot=[520, C + 50])
     v.house(500, 154, 60, 6, tiers=2, dot=[577, C - 20])
     v.rect(540, C + 26, 124, 30, ROOF, 4, dot=[602, C + 41])
-    v.circ(531, C - 46, 7, '#FFFFFF', 7, dot=[531, C - 46])
+    v.circ(531, C + 16, 7, '#FFFFFF', 7, dot=[515, C + 16])
     v.radar(560, C + 6, 36, 8, dot=[640, C + 10])
     v.circ(560, C - 6, 6, '#3F78D0', 9, dot=[612, C - 40])
     v.rect(240, C - 50, 60, 100, '#C9D3DA', 5, dot=[270, C])
@@ -904,8 +904,8 @@ def motoryacht(v):
 @ship
 def fireboat(v):
     hb = 108
-    v.hull(70, 962, hb, bow='fine', stern='square')
-    v.add(f'<path d="{v.hull_d(70, 962, hb, "fine", "square")}" fill="none" stroke="{RED}" stroke-width="10"></path>')
+    v.hull(70, 962, hb, bow='ship', stern='square')
+    v.add(f'<path d="{v.hull_d(70, 962, hb, "ship", "square")}" fill="none" stroke="{RED}" stroke-width="10"></path>')
     v.lattice(296, C - 20, 40, 40, 1, fill=RED, dot=[316, C])
     v.line(f'M316 {C} L380 {C-30}', N, 7)
     v.circ(810, C, 12, RED, 2, dot=[810, C])
@@ -935,9 +935,13 @@ def pushboat(v):
     v.circ(328, C + 30, 10, GREY, 4, dot=[328, C + 30])
     v.radar(346, C - 6, 36, 5, dot=[370, C + 4])
     v.chidden(120, 200, 40, 9, dot=[220, C - 50])
-    v.rudder(150, 30, n=6, twin=50, dot=[165, C - 74])
-    v.rudder(82, 30, n=7, twin=26, dot=[96, C + 56])
-    v.prop(132, n=8, twin=36, r=13, dot=[120, C])
+    for y in (-32, 12, 56):                                    # two flanking rudders ahead of each propeller, one behind it
+        v.rudder(150, 30, cy=C + y - 12, twin=12)
+    v.spot(6, 150, C - 64, 30, 128, dot=[165, C - 74])
+    v.rudder(82, 30)
+    v.rudder(82, 30, n=7, twin=44, dot=[96, C + 64])
+    v.prop(132, n=8, twin=44, r=13, dot=[120, C + 22])
+    v.prop(132, r=13)
     # barge
     v.hull(520, 990, 90, bow='box', stern='square', n=11, wake=False, deck='#3A3A3A', rail=6)
     v.add(''.join(f'<ellipse cx="{x}" cy="{C}" rx="40" ry="60" fill="#2A2A2A" stroke="#1A1A1A"></ellipse>' for x in range(600, 960, 70)))

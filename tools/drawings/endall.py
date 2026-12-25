@@ -622,7 +622,7 @@ both('icebreaker', icebreaker)
 
 def dredger(face):
     def cargo(g):
-        sg = g['sg']
+        sg = -g['sg']
         o = (f'<rect x="{CX+sg*104-6}" y="150" width="12" height="46" fill="#E2B13C" {S} stroke-width="1"></rect><rect x="{CX+sg*104-14}" y="146" width="28" height="8" fill="#E2B13C" {S} stroke-width="1"></rect>'
              f'<path d="M{CX+sg*110} 156 L{CX+sg*124} 156 L{CX+sg*124} 300" fill="none" stroke="#4A5A66" stroke-width="8"></path>'
              f'<rect x="{CX+sg*124-12}" y="298" width="24" height="16" rx="3" fill="#4A5A66" {S} stroke-width="1"></rect>')
@@ -634,7 +634,7 @@ def dredger(face):
     v, g = std('drg', face, wl=226, half=110, yd=196, yk=300, bilge=16, top='#B8441A', aft=False, hw=120, tiers=3, th=24, whw=140, wing=100,
                fun=(40, 26, '#F3F0E8'), cross=36, cargo=cargo, bulb=None, thr=((244, 56),), anch=(206, 66), name='DREDGE KING',
                props=((-44, 266, 22), (44, 266, 22)), rudders=((-44, 236, 296, 9), (44, 236, 296, 9)))
-    f_, sg = g['front'], g['sg']
+    f_, sg = g['front'], -g['sg']
     S_(v, (10, CX - 70, g['wtop'], 140, 196 - g['wtop'], [CX - 40, g['wtop'] + 30]),
        (4, CX + sg * 104 - 14, 144, 28, 52, [CX + sg * 104, 140]),
        (2, CX + sg * 118, 150, 14, 150, [CX + sg * 138, 230]) if sg > 0 else (2, CX + sg * 132, 150, 14, 150, [CX + sg * 138, 230]),
@@ -766,7 +766,7 @@ def cutterdredger(face):
                     f'<rect x="{CX-24}" y="236" width="48" height="16" fill="#4A5A66" {S} stroke-width="1.2"></rect>'
                     f'<circle cx="{CX}" cy="300" r="22" fill="#C9A34E" {S} stroke-width="1.5"></circle>'
                     + ''.join(f'<path d="M{CX} 300 L{CX+20*c} {300+20*s_}" stroke="#7A5E22" stroke-width="2"></path>' for c, s_ in ((1, 0), (-1, 0), (0, 1), (0, -1), (.7, .7), (-.7, .7), (.7, -.7), (-.7, -.7))))
-        return (''.join(f'<rect x="{x-6}" y="{y}" width="12" height="{330-y}" fill="#4A5A66" {S} stroke-width="1"></rect>' for x, y in ((CX - 40, 40), (CX + 40, 70)))
+        return (''.join(f'<rect x="{x-6}" y="{y}" width="12" height="{330-y}" fill="#4A5A66" {S} stroke-width="1"></rect>' for x, y in ((CX - 40, 56),)) + f'<rect x="{CX+34}" y="24" width="12" height="230" fill="#4A5A66" {S} stroke-width="1"></rect>'
                 + ''.join(f'<ellipse cx="{x}" cy="224" rx="12" ry="6" fill="#E07B2A" {S} stroke-width=".8"></ellipse>' for x in (CX - 220, CX - 190, CX - 160, CX - 130))
                 + f'<path d="M{CX-240} 220 H{CX-120}" stroke="#4A5A66" stroke-width="5"></path>')
     v, g = std('csd', face, wl=226, half=120, yd=196, yk=260, bilge=6, top='#E2B13C', aft=True, hw=150, tiers=2, th=26, whw=120, wing=70, whh=30,
@@ -779,8 +779,8 @@ def cutterdredger(face):
        (1, CX - 24, 278, 48, 44, [CX + 30, 300]) if front else None,
        (3, CX - 42, 92, 84, 104, [CX - 30, 150]) if front else None,
        (4, CX - 24, 232, 48, 22, [CX + 36, 244]) if front else None,
-       (5, CX - 46, 40, 12, 290, [CX - 60, 60]) if not front else None,
-       (6, CX + 34, 70, 12, 260, [CX + 56, 90]) if not front else None,
+       (5, CX - 46, 56, 12, 274, [CX - 60, 76]) if not front else None,
+       (6, CX + 34, 24, 12, 230, [CX + 56, 60]) if not front else None,
        (10, CX - 240, 212, 180, 20, [CX - 200, 206]) if not front else None)
     return v
 
@@ -1199,19 +1199,19 @@ def fireboat(face):
         return (f'<path d="M{x} {y} Q{x+dx*.5} {y-h} {x+dx} {y+80}" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".85" stroke-dasharray="14 6"></path>'
                 f'<path d="M{x} {y} Q{x+dx*.5} {y-h} {x+dx} {y+80}" fill="none" stroke="#BFE0EE" stroke-width="2" stroke-linecap="round"></path>')
     v, g = std('fib', face, wl=240, half=86, yd=176, yk=272, bilge=26, dr=20, top='#B8241A', bottom='#1C3A4F', hw=130, tiers=2, th=22, whw=120, wing=70, whh=28,
-               fun=None, cross=34, bulb=None, anch=(192, 50), name='FIREFLY', props=((0, 260, 14),), rudders=((0, 246, 276, 7),))
+               fun=None, cross=34, bulb=None, anch=(192, 50), name='FIREFLY', props=((-32, 260, 13), (32, 260, 13)), rudders=((-32, 246, 276, 6), (32, 246, 276, 6)))
     v.add(f'<g fill="#7FB8D9">' + ''.join(f'<circle cx="{x}" cy="{g["htop"]-2}" r="2"></circle>' for x in range(CX - 60, CX + 64, 16)) + '</g>')
-    tx = CX - 40 * g['sg']
+    tx = CX
     v.add(f'<path d="M{tx-12} {g["wtop"]} L{tx-8} 50 H{tx+8} L{tx+12} {g["wtop"]} Z" fill="#B8241A" {S} stroke-width="1.2"></path>' if False else '')
     v.add(f'<rect x="{tx-6}" y="30" width="12" height="{g["wtop"]-30}" fill="#B8241A" {S} stroke-width="1"></rect><path d="M{tx} 30 L{tx+30*g["sg"]*-1} 20" stroke="#C9A34E" stroke-width="5"></path>' + spray(tx - 30 * g['sg'], 20, -260 * g['sg'], 40))
     if front:
         v.add(f'<path d="M{CX+30} 176 V164 L{CX+44} 156" stroke="#C9A34E" stroke-width="5" fill="none"></path>' + spray(CX + 44, 156, 220, 20))
     S_(v, (11, CX - 60, g['wtop'], 120, 28, [CX + 40, g['wtop'] + 14]),
-       (1, tx - 36, 14, 48, g['wtop'] - 14, [tx, 56]),
+       (1, tx - 24, 14, 48, g['wtop'] - 14, [tx - 24 * g['sg'], 62]),
        (7, CX - 65, g['htop'] - 6, 130, 8, [CX + 70, g['htop'] - 2]),
        (2, CX + 24, 150, 26, 28, [CX + 30, 186]) if front else None,
-       (9, CX - 20, 244, 40, 34, [CX + 24, 270]) if not front else None,
-       (10, CX - 4, 244, 8, 32, [CX, 290]) if not front else None)
+       (9, CX + 16, 244, 32, 32, [CX + 62, 272]) if not front else None,
+       (10, CX - 36, 244, 8, 32, [CX - 32, 292]) if not front else None)
     return v
 
 

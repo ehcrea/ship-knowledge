@@ -955,10 +955,159 @@ def floatingdockE():
     return ''.join(hook(x, 28, 44) + f'<rect x="{x2}" y="22" width="20" height="13" fill="{GOLD}" stroke="{N}"></rect>' for x, x2 in ((376, 290), (624, 690))) + rail(276, 324, 62, 7, GREY) + rail(676, 724, 62, 7, GREY)
 
 
+# ---- session 7: dredging, harbour and rescue
+def tyres(xs, y, r=6):
+    """Tyres that hang over the side."""
+    return ''.join(f'<path d="M{x} {y - r} v-9" stroke="{GREY}" stroke-width="1.4"></path><circle cx="{x}" cy="{y}" r="{r - 1.5}" fill="none" stroke="#1E262B" stroke-width="3.8"></circle>' for x in xs)
+
+
+def line(d, c=GREY, w=3):
+    return f'<path d="{d}" stroke="{c}" stroke-width="{w}" fill="none" stroke-linejoin="round"></path>'
+
+
+def reelh(x, y):
+    """A reel with a fire hose."""
+    return f'<circle cx="{x}" cy="{y}" r="6" fill="{RED}" stroke="{N}" stroke-width="1"></circle><circle cx="{x}" cy="{y}" r="2.4" fill="{GOLD}"></circle>'
+
+
+def dredger():
+    pipes = line('M270 150 V140 H740 V150', RED, 4) + line('M350 140 v10 M430 140 v10 M560 140 v10 M600 140 v10', RED, 3) + ''.join(f'<rect x="{x - 4}" y="137" width="8" height="6" fill="{GOLD}" stroke="{N}" stroke-width=".9"></rect>' for x in (350, 430, 560, 600))
+    hoist = winch(596, 150) + winch(440, 150) + winch(278, 150) + line('M646 100 L604 142 M475 104 L448 142 M313 108 L286 142', N, 1.2)
+    joint = ''.join(f'<circle cx="{x}" cy="{y}" r="6" fill="{STEEL}" stroke="{N}" stroke-width="1.2"></circle>' for x, y in ((640, 186), (470, 214))) + line('M300 326 v5 M282 326 v5 M316 324 v5', N, 2)
+    ho = floors(762, 868, (69, 87, 105, 123)) + door(764, 136, 7, 13) + buoy(842, 133) + dome(790, 46, 5) + rail(886, 944, 139, 8, GREY) + rail(48, 262, 150, 8, GREY) + vent(150, 150) + vent(180, 150)
+    return {'over': pipes + hoist + joint + ho + uptake(738, 118, 12, 32)}
+
+
+def cutterdredger():
+    wire = line('M846 92 L742 188 M846 92 L770 182', N, 1.5) + line('M768 178 L800 176 L812 330', N, 1.2)
+    ladder = line('M812 226 L944 290', GOLD, 3) + ''.join(f'<path d="M{x} {y} l5 -11" stroke="{GOLD}" stroke-width="1.6"></path>' for x, y in ((830, 238), (890, 266), (914, 278)))
+    ho = floors(432, 578, (158, 174)) + door(432, 177, 6, 12) + door(602, 177, 6, 12) + buoy(566, 178) + dome(690, 96, 4) + rail(432, 578, 140, 8, GREY) + rail(236, 426, 190, 8, GREY) + vent(300, 190) + vent(330, 190) + uptake(408, 158, 13, 32)
+    frame = line('M232 178 H262 V190 M160 190 V160 H168 M224 168 V150', STEEL, 3) + line('M530 176 H560 M530 176 V168', GREY, 5)
+    return {'in': fender(146, 820, 200) + seams((560, 640, 720), 200, 226), 'over': wire + ladder + ho + frame}
+
+
+def hopper():
+    walk = rail(312, 832, 130, 9, GREY) + ''.join(f'<path d="M{x} 142 v8" stroke="{GREY}" stroke-width="2"></path>' for x in range(270, 850, 40)) + line('M256 146 H846', RED, 2)
+    ho = floors(66, 210, (116,)) + door(66, 126, 6, 13) + buoy(190, 126) + door(180, 78, 6, 13) + dome(104, 52, 4) + rail(150, 206, 96, 8, GREY) + raft(168, 96) + reelh(886, 132)
+    ram = ''.join(f'<circle cx="{x}" cy="{y}" r="3.4" fill="{GREY}" stroke="{N}"></circle>' for x, y in ((262, 128), (302, 96), (800, 128), (840, 96)))
+    return {'in': fender(54, 246, 158) + fender(854, 946, 158), 'over': walk + ho + ram}
+
+
+def pushboat():
+    barge = seams(range(580, 1000, 70), 214, 262) + line('M500 214 H1000', N, 1.2) + bitts(516, 190) + bitts(990, 190) + line('M552 190 v-5 M640 190 v-5 M730 190 v-5 M820 190 v-5 M910 190 v-5', GREY, 3)
+    ho = floors(154, 296, (174,)) + door(154, 186, 6, 13) + door(284, 186, 6, 13) + buoy(230, 190) + rail(152, 298, 152, 8, GREY) + vent(180, 152) + uptake(196, 126, 14, 26) + raft(236, 152) + ''.join(f'<path d="M337 {y} h5" stroke="{GREY}" stroke-width="1.4"></path>' for y in range(100, 198, 7)) + line('M342 98 V198', GREY, 1.4)
+    wh = door(274, 80, 7, 14) + dome(288, 56, 4) + line('M372 56 v-14', N, 1.6) + rail(262, 398, 98, 7, GREY)
+    return {'in': fender(64, 466, 210), 'over': barge + ho + wh + tyres((350, 385, 420, 455), 218) + bitts(400, 200)}
+
+
+def fireboat():
+    main = line('M316 176 V70', GOLD, 3) + line('M340 170 H446 V176 M806 170 H700 V176', RED, 4) + ''.join(f'<path d="M340 {y} h6" stroke="{GREY}" stroke-width="1.4"></path>' for y in range(80, 176, 8)) + line('M346 78 V176', GREY, 1.4) + rail(290, 340, 62, 8, GREY)
+    ho = floors(384, 676, (143,)) + door(384, 161, 7, 14) + door(560, 161, 7, 14) + buoy(620, 164) + buoy(430, 164) + reelh(500, 166) + reelh(530, 166) + reelh(228, 168) + rail(384, 456, 110, 8, GREY) + dome(500, 76, 5) + raft(400, 110) + raft(420, 110) + vent(350, 176)
+    gun = line('M668 104 l14 -9', GOLD, 4) + f'<rect x="661" y="100" width="8" height="9" fill="{GREY}"></rect>'
+    return {'in': fender(78, 780, 186), 'over': main + ho + gun + tyres((110, *range(480, 760, 54)), 198) + bitts(120, 176) + bitts(690, 176)}
+
+
+def pilotboat():
+    strop = '<path d="' + ' '.join(f'M{x} 164 v12' for x in range(120, 700, 36)) + f'" stroke="{STEEL}" stroke-width="2"></path>'
+    grab = line('M446 134 H736 M446 134 v5 M540 134 v5 M640 134 v5 M736 134 v5', PALE, 1.6) + line('M700 90 L752 160', PALE, 1.8)
+    gear = raft(400, 170) + vent(350, 170) + vent(320, 170) + buoy(404, 150) + door(424, 142, 10, 27) + dome(610, 82, 5) + line('M480 82 V44 M500 82 V50', N, 1.6) + bitts(120, 164) + bitts(700, 160)
+    wiper = line('M712 104 l10 16 M690 101 v12', PALE, 1.4)
+    lamps = f'<circle cx="560" cy="31" r="3.4" fill="{W}" stroke="{N}"></circle><circle cx="560" cy="24" r="3.4" fill="#C2412B" stroke="{N}"></circle>'
+    return {'in': line('M130 250 Q500 252 880 240', '#C9D0D3', 1.2), 'over': strop + grab + gear + wiper + lamps}
+
+
+def sarboat():
+    grab = line('M480 140 H700 M480 140 v4 M590 140 v4 M700 140 v4', PALE, 1.6) + line('M760 152 Q800 140 846 139 M770 152 v8 M808 143 v8 M846 139 v8', PALE, 1.8)
+    gear = raft(376, 180) + buoy(388, 156) + vent(330, 180) + dome(420, 98, 5) + line('M440 98 V50 M456 98 V60', N, 1.6) + rail(520, 640, 74, 9, PALE) + bitts(110, 176) + bitts(330, 176)
+    boat = f'<path d="M196 172 H240 L248 162 H200 Z" fill="{GOLD}" stroke="{N}" stroke-width="1"></path>' + line('M206 162 V146 H222', GREY, 2.4)
+    win = line('M520 110 V132 M570 110 V132 M620 110 V132', '#E07B2A', 3)
+    return {'in': line('M96 226 Q560 230 930 196', '#C9D0D3', 1.6), 'over': grab + gear + boat + win}
+
+
+def oval(x, y, r, c=GREY):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" stroke="{N}" stroke-width="1.1"></circle>'
+
+
+def raftT(x, y):
+    return f'<rect x="{x}" y="{y}" width="16" height="8" rx="4" fill="{W}" stroke="{N}" stroke-width="1"></rect>'
+
+
+def dredgerO():
+    pipe = line('M258 160 H300 M740 160 H754 M876 160 H886 V180 H900 M258 160 V170', RED, 5) + line('M300 160 H740 M360 124 V248 M450 124 V248 M570 124 V248 M660 124 V248', RED, 4) + ''.join(oval(x, 160, 5, GOLD) for x in (280, 360, 450, 570, 660))
+    gan = ''.join(f'<path d="M{x} 254 h44 v17 h-44 Z" stroke="{GOLD}" stroke-width="4" fill="none"></path>' + drum(x + 60, 261) for x in (290, 454))
+    return pipe + gan + line('M300 120 H740 M300 252 H740', GREY, 2) + ''.join(oval(x, y, 4) for x in (180, 200) for y in (130, 240)) + raftT(744, 108) + raftT(744, 256)
+
+
+def cutterdredgerO():
+    well = f'<path d="M812 168 H880 M812 204 H880" stroke="{N}" stroke-width="2.4"></path>' + line('M830 172 l20 28 l20 -28 l20 28 l20 -28', N, 1.6) + ''.join(line(f'M950 186 L{950 + 22 * a} {186 + 22 * b}', '#7A5E22', 2) for a, b in ((1, 0), (0, 1), (0, -1), (.7, .7), (.7, -.7)))
+    swing = line('M812 132 L880 60 M812 240 L880 312', N, 1.4)
+    return well + swing + line('M240 186 H258 M390 186 H404', RED, 5) + oval(290, 130, 5) + oval(320, 130, 5) + raftT(590, 124) + raftT(590, 240) + stack(404, 236)
+
+
+def hopperO():
+    return ''.join(line(f'M262 {y} H838', RED, 2) for y in (112, 260)) + '<path d="' + ' '.join(f'M{x} 110 v6 M{x} 256 v6' for x in range(280, 850, 30)) + f'" stroke="{N}" stroke-width="2"></path>' + raftT(222, 116) + raftT(222, 132) + oval(890, 150, 6, RED) + line('M906 186 H940', N, 3) + drum(920, 158)
+
+
+def pushboatO():
+    hatch = '<path d="' + ' '.join(f'M{x} 100 V272' for x in range(600, 980, 70)) + f'" stroke="{STEEL}" stroke-opacity=".5" stroke-width="2"></path>'
+    wires = line('M441 136 L534 106 M441 236 L534 266 M441 136 L560 266 M441 236 L560 106', N, 1.4)
+    knees = ''.join(f'<rect x="474" y="{y}" width="20" height="22" rx="3" fill="#1E262B" stroke="{N}"></rect>' for y in (122, 228))
+    return hatch + wires + knees + stack(196, 136) + raftT(236, 252) + oval(76, 130, 4) + oval(76, 242, 4)
+
+
+def fireboatO():
+    m = line('M316 186 H366 V100 H700 V186 H798', RED, 4) + ''.join(reelh(x, y) for x, y in ((420, 108), (420, 264), (720, 120), (720, 252)))
+    return m + raftT(392, 150) + raftT(392, 214) + f'<circle cx="890" cy="186" r="9" fill="{GREY}" stroke="{N}"></circle>' + line('M880 186 h20', GOLD, 3) + '<path d="' + ' '.join(f'M{x} 80 a5 5 0 1 0 .1 0 M{x} 282 a5 5 0 1 0 .1 0' for x in range(110, 380, 54)) + f'" fill="none" stroke="#1E262B" stroke-width="3.6"></path>'
+
+
+def pilotboatO():
+    r = line('M430 100 H740 L770 146 M430 272 H740 L770 226 M890 146 V226', PALE, 2) + '<path d="' + ' '.join(f'M{x} 96 v8 M{x} 268 v8' for x in range(440, 740, 50)) + f'" stroke="{PALE}" stroke-width="2.4"></path>'
+    return r + raftT(400, 140) + raftT(400, 224) + oval(330, 150, 5) + oval(330, 222, 5) + line('M770 160 H880 M770 173 H880 M770 199 H880 M770 212 H880', GREY, 1) + drum(900, 186)
+
+
+def sarboatO():
+    whale = f'<path d="M752 104 Q880 130 940 186 Q880 242 752 268 Q776 186 752 104 Z" fill="#2F5468" stroke="{N}" stroke-width="1.6"></path>' + line('M790 134 Q850 152 890 186 Q850 220 790 238', PALE, 2)
+    return whale + f'<path d="M196 236 h46 q12 9 0 18 h-46 Z" fill="{GOLD}" stroke="{N}"></path>' + raftT(380, 120) + raftT(380, 244) + oval(330, 140, 5) + oval(330, 232, 5) + drum(860, 186) + line('M80 96 H236 M306 96 H460 M80 276 H236 M306 276 H460', PALE, 1.8)
+
+
+def dredgerE(s):   # s: where starboard is, -1 to the left
+    x = 500 + s * 104
+    return line(f'M{x} 146 V128 H{500 + s * 124} V156', GOLD, 5) + line(f'M{500 + s * 124} 164 V292', RED, 2) + ''.join(line(f'M{500 + s * 112} {y} h{s * 24}', N, 2) for y in (190, 230, 270)) + rail(400, 440, 196, 8, GREY)
+
+
+def cutterdredgerE(f):
+    o = rail(384, 424, 196, 8, GREY) + rail(576, 616, 196, 8, GREY) + tyres((392, 608), 216)
+    return o + (line('M462 196 L500 236 M538 196 L500 236', N, 1.6) + line('M392 206 L330 336 M608 206 L670 336', N, 1.4) if f else ''.join(f'<rect x="{x}" y="184" width="28" height="16" fill="{STEEL}" stroke="{N}" stroke-width="1.2"></rect>' for x in (446, 526)))
+
+
+def pushboatE(f):
+    return line('M440 74 V80 M560 74 V80', GREY, 3) + dome(456, 36, 4) + (line('M400 196 V262 M460 196 V262 M540 196 V262 M600 196 V262', N, 1) + bitts(396, 190) + bitts(604, 190) if f else tyres((412, 588), 216) + door(496, 186, 8, 13) + uptake(446, 126, 14, 24))
+
+
+def fireboatE(f):
+    return tyres((408, 592), 196) + reelh(446, 168) + reelh(554, 168) + rail(474, 526, 34, 7, GREY) + ('' if f else door(494, 160, 10, 15))
+
+
+def pilotboatE(f):
+    o = dome(470, 116, 5) + line('M540 116 V84', N, 1.6)
+    return o + (line('M482 130 l8 18 M518 130 l-8 18', PALE, 1.4) + line('M424 206 Q500 262 576 206', PALE, 1.4) if f else door(494, 152, 12, 23) + raft(440, 176) + raft(560, 176))
+
+
+def sarboatE(f):
+    o = dome(474, 84, 5) + line('M526 84 V56', N, 1.6) + rail(472, 528, 84, 8, PALE)
+    return o + (f'<path d="M430 180 Q440 154 500 152 Q560 154 570 180 Z" fill="#2F5468" stroke="{N}" stroke-width="1.4"></path>' + line('M452 168 Q500 156 548 168', PALE, 1.8) if f else door(494, 160, 12, 20) + raft(446, 180) + raft(554, 180))
+
+
 EXTRA = {'vlcc': vlcc, 'capricorn': capricorn, 'lng': lng, 'lpg': lpg, 'reefer': reefer, 'coaster': coaster, 'heavylift': heavylift, 'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso, 'ferry': ferry, 'roro': roro, 'pctc': pctc, 'cruise': cruise, 'cattle': cattle, 'ahts': ahts, 'psv': psv, 'dsv': dsv, 'errv': errv, 'seismic': seismic, 'cableship': cableship, 'research': research, 'jackup': jackup, 'semisub': semisub, 'cranevessel': cranevessel, 'wtiv': wtiv, 'floatingdock': floatingdock}
 TOP = {'vlccT': vlccT, 'tankerT': tankerT, 'capricornT': capricornT, 'lngT': lngT, 'lpgT': lpgT, 'reeferT': reeferT, 'coasterT': coasterT, 'heavyliftT': heavyliftT, 'ferryT': ferryT, 'roroT': roroT}
 OVER = {'capricornT': capricornO, 'lngT': lngO, 'lpgT': lpgO, 'coasterT': coasterO, 'heavyliftT': heavyliftO, 'ferryT': ferryO, 'roroT': roroO, 'pctcT': pctcO, 'cruiseT': cruiseO, 'cattleT': cattleO, 'ahtsT': ahtsO, 'psvT': psvO, 'dsvT': dsvO, 'errvT': errvO, 'seismicT': seismicO, 'drillshipT': drillshipO, 'pipelayT': pipelayO, 'fpsoT': fpsoO, 'cableshipT': cableshipO, 'researchT': researchO, 'jackupT': jackupO, 'semisubT': semisubO, 'cranevesselT': cranevesselO, 'wtivT': wtivO, 'floatingdockT': floatingdockO}      # on top of what stands on deck
 ENDS = {'lngF': lngF, 'lpgF': lpgF, 'lpgR': lpgR, 'reeferF': reeferF, 'coasterF': coasterF, 'heavyliftF': heavyliftF, 'coasterR': coasterR, 'pctcF': pctcF, 'pctcR': pctcR, 'cruiseF': cruiseE, 'cruiseR': cruiseE, 'cattleF': cattleF, 'cattleR': cattleR, 'roroF': roroF, 'roroR': roroR, 'ferryF': ferryF, 'ferryR': ferryR, 'ahtsF': ahtsF, 'ahtsR': ahtsR, 'psvF': offF, 'psvR': psvR, 'dsvF': offF, 'dsvR': dsvR, 'errvF': offF, 'errvR': errvR, 'seismicF': seismicF, 'seismicR': seismicR, 'drillshipF': specF, 'pipelayF': specF, 'pipelayR': pipelayR, 'cableshipF': cableF, 'cableshipR': cableR, 'fpsoF': fpsoF, 'fpsoR': fpsoF, 'researchF': researchF, 'researchR': researchR, 'jackupF': jackupE, 'jackupR': lambda: jackupE(True), 'semisubF': semisubE, 'semisubR': semisubE, 'cranevesselF': cranevesselE, 'cranevesselR': lambda: cranevesselE(True), 'wtivF': wtivE, 'wtivR': lambda: wtivE(True), 'floatingdockF': floatingdockE, 'floatingdockR': floatingdockE}
+
+for _k in ('dredger', 'cutterdredger', 'hopper', 'pushboat', 'fireboat', 'pilotboat', 'sarboat'):
+    EXTRA[_k], OVER[_k + 'T'] = globals()[_k], globals()[_k + 'O']
+    if _k != 'hopper':
+        for _f in 'FR':
+            ENDS[_k + _f] = (lambda e, a: lambda: e(a))(globals()[_k + 'E'], (-1 if _f == 'F' else 1) if _k == 'dredger' else _f == 'F')
 
 
 def fine(i, g):
