@@ -40,6 +40,7 @@ The ship drawings in `design/project/Main.dc.html` are generated SVG. These scri
 | `study_cavfat.py`, `lesson_cavitation.py` | The worked examples on cavitation and fatigue, and steps 5 and 6 of the propulsion lesson, whose first four steps are written by hand in `Main.dc.html`. The fatigue steps are in `lesson_hogsag.py` |
 | `study_protect.py`, `lesson_magnet.py` | The worked examples on cathodic protection and degaussing, and the lesson on a ship's magnetic field. The cathodic protection steps (5 to 7) are in `lesson_corrosion.py` |
 | `study_prog.py` | Progress tracking: what the visitor has done, kept only on their device, and the page "My progress" in the Study tab |
+| `study_road.py`, `lesson_rules.py` | "What would you do?" (twelve situations, `SIT`) and steps 5 to 9 of the lesson on the rules of the road, whose first four steps are written by hand in `Main.dc.html`. `tools/tests/road.test.mjs` works out the answers again from the positions, so change a situation and run it |
 | `study_resist.py`, `lesson_resist.py` | The speed and power lab, its five worked examples and its lesson. The resistance follows Holtrop and Mennen (1982) for three ships of typical size (`RS.SHIPS`). The lesson repeats some of the lab's results for the container ship (`POWER` and the texts of step 5); `tools/tests/resist.test.mjs` checks them, and the method against the example ship in the paper |
 | `gloss_structure.py`, `gloss_sailing.py` | The 18 glossary terms of Hull and structure, and the 14 of Sailing |
 | `trucks.py` | Ferry vehicle deck |

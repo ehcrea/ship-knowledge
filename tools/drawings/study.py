@@ -25,6 +25,7 @@ from study_protect import PRO_EX, PRO_EX_COUNT
 from study_resist import RSL_CODE, RSL_EX, RSL_EX_COUNT, RSL_TPL
 from study_hydro import HYD_CODE, HYD_EX, HYD_EX_COUNT, HYD_TPL
 from study_prog import PROG_CODE
+from study_road import ROAD_CODE, ROAD_TPL, road_js
 from study_ex2 import EX_MORE, EX_MORE_COUNT  # noqa: E402
 from study_bsc import bsc_js, BSC_CODE, STUDY_TPL, S2_HOOKS  # noqa: E402
 
@@ -117,7 +118,8 @@ REFS = {
     ],
     'lights': [
         ('COLREGs 1972, Part C, Rules 20 to 31', 'Lights and shapes.'),
-        ('COLREGs 1972, Part B, Rules 13 to 15', 'Overtaking, head-on and crossing situations.'),
+        ('COLREGs 1972, Part B, Rules 5 to 19', 'Look-out, risk of collision, narrow channels, who gives way, and sailing in fog.'),
+        ('COLREGs 1972, Part D, Rules 32 to 37', 'Sound and light signals.'),
     ],
     'mooring': [
         ('OCIMF, Mooring Equipment Guidelines (MEG4)', 'Design and safe use of mooring lines, winches and fittings.'),
@@ -478,11 +480,11 @@ function hsBlock(comp, s) {
   const nDone = items.filter((x) => x.done).length, nRight = qs.filter((q, i) => picks[i] === q[2]).length, all = qs.length > 0 && nDone === qs.length;
   return { on: true,
     phys: phys ? { on: true, label: t('Link to school physics'), h: phys[0], p: phys[1] } : { on: false },
-    chk: { on: qs.length > 0, h: t('Check yourself'), intro: t('Three quick questions on this lesson. Pick an answer to see whether it is right, and why.'), items,
+    chk: { on: qs.length > 0, h: t('Check yourself'), intro: t('Quick questions on this lesson. Pick an answer to see whether it is right, and why.'), items,
       all, score: tf('You got {n} of {m} right.', { n: nRight, m: qs.length }), scoreTip: nRight === qs.length ? t('Well done.') : t('Go through the steps of the lesson again, then try once more.'),
       retry: () => comp.setState((p) => ({ chk: Object.assign({}, p.chk, { [L.id]: [] }) })), retryLabel: t('Try again'),
       prog: progNote(L.id), print: () => hsPrint(L, qs, phys), printLabel: t('Print a worksheet'), printTip: t('Lesson, questions and a page of answers for the teacher.') },
-    prepOn: prep.length > 0, prepAlone: ['damage', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet'].includes(L.id), prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
+    prepOn: prep.length > 0, prepAlone: ['lights', 'damage', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet'].includes(L.id), prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
 }
 """
 
@@ -1007,9 +1009,9 @@ LSL_TPL = """<!--SRC:lsl--><sc-if value="{{lsl.on}}" hint-placeholder-val="{{ fa
 # one-line hooks into the Component, each with a //STUDY tag and an anchor it goes after
 HOOKS = [
     ("wordsLabel: t('Words in this lesson:'),", " refs: refsOf(L.id), hasRefs: refsOf(L.id).length > 0, //STUDY"),
-    ("details: det, hasDetails: det.length > 0,", " refs: refsOf(S.id), hasRefs: refsOf(S.id).length > 0, lab: stabLab(this, s), ex: exBlock(this, s), lsl: strengthLab(this, s), hyd: hydroLab(this, s), rsl: speedLab(this, s), hs: hsBlock(this, s), //STUDY"),
+    ("details: det, hasDetails: det.length > 0,", " refs: refsOf(S.id), hasRefs: refsOf(S.id).length > 0, lab: stabLab(this, s), ex: exBlock(this, s), lsl: strengthLab(this, s), hyd: hydroLab(this, s), rsl: speedLab(this, s), hs: hsBlock(this, s), road: roadBlock(this, s), //STUDY"),
     ("details: t('Vessel details'), close: t('Close'),", " refs: t('Sources and rules'), refsNote: t('The main rules and books behind this page. The guide simplifies them: for study or work, read the source itself.'), //STUDY"),
-    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {}, lsl: { h: [8000, 8000, 8000, 8000, 8000, 8000, 8000], db: 0, fp: 0, ap: 0 }, hyd: { T: 10, KG: 10.5 }, rsl: { ship: 'bulk', v: { bulk: 14, box: 21, coaster: 11 }, foul: 0, nm: 5000 }, chk: {}, sTab: 'formulas', exam: null /*STUDY*/"),
+    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {}, lsl: { h: [8000, 8000, 8000, 8000, 8000, 8000, 8000], db: 0, fp: 0, ap: 0 }, hyd: { T: 10, KG: 10.5 }, rsl: { ship: 'bulk', v: { bulk: 14, box: 21, coaster: 11 }, foul: 0, nm: 5000 }, chk: {}, road: { i: 0, p: [] }, sTab: 'formulas', exam: null /*STUDY*/"),
 ]
 
 
@@ -1017,11 +1019,11 @@ if __name__ == '__main__':
     s = open(P, encoding='utf-8').read()
     # code
     s = re.sub(r'/\*STUDY\*/\n.*?/\*end STUDY\*/\n', '', s, flags=re.S)
-    code = '/*STUDY*/\n' + refs_js() + ex_js() + hs_js() + bsc_js(js, EX_LESSONS) + PROG_CODE.strip() + '\n' + HS_CODE.strip() + '\n' + BSC_CODE.strip() + '\n' + CODE.strip() + '\n' + HYD_CODE.strip() + '\n' + RSL_CODE.strip() + '\n/*end STUDY*/\n'
+    code = '/*STUDY*/\n' + refs_js() + ex_js() + hs_js() + road_js(js, order) + bsc_js(js, EX_LESSONS) + PROG_CODE.strip() + '\n' + HS_CODE.strip() + '\n' + ROAD_CODE.strip() + '\n' + BSC_CODE.strip() + '\n' + CODE.strip() + '\n' + HYD_CODE.strip() + '\n' + RSL_CODE.strip() + '\n/*end STUDY*/\n'
     a = s.index('/*H3D*/')
     s = s[:a] + code + s[a:]
     # templates
-    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex|lsl|hyd|rsl|phys|chk|prep|study)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
+    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex|lsl|hyd|rsl|phys|chk|road|prep|study)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
     det = '{{f.v}}</dd></div>\n</sc-for>\n</dl>\n'
     assert s.count(det) == 1
     s = s.replace(det, det + SRC_SHIP + '\n')
@@ -1030,7 +1032,7 @@ if __name__ == '__main__':
     s = s[:i] + SRC_LESSON + '\n' + s[i:]
     note = '<p style="margin: 0; font-size: 13px; color: #4A5A66">{{an.note}}</p>\n'
     assert s.count(note) == 1
-    s = s.replace(note, PHYS_TPL + '\n' + CHK_TPL + '\n' + LAB_TPL + '\n' + LSL_TPL + '\n' + HYD_TPL.replace('@PREP@', PREP_TPL) + '\n' + RSL_TPL.replace('@PREP@', PREP_TPL) + '\n' + PREP_ALONE_TPL + '\n' + EX_TPL + '\n' + note)
+    s = s.replace(note, PHYS_TPL + '\n' + ROAD_TPL + '\n' + CHK_TPL + '\n' + LAB_TPL + '\n' + LSL_TPL + '\n' + HYD_TPL.replace('@PREP@', PREP_TPL) + '\n' + RSL_TPL.replace('@PREP@', PREP_TPL) + '\n' + PREP_ALONE_TPL + '\n' + EX_TPL + '\n' + note)
     # hooks
     s = re.sub(r', lab: \{[^\n]*?/\*STUDY\*/', '', s)
     s = re.sub(r' refs: [^\n]*?//STUDY', '', s)

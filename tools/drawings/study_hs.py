@@ -85,6 +85,12 @@ CHK = {
          'Both alter course to starboard, so they pass port side to port side.'),
         ('Two power-driven ships are crossing. Which one gives way?', ['The one that has the other on her starboard side', 'The one that has the other on her port side', 'The one that is smaller and can turn more easily'],
          'She sees the other ship\'s red light, turns to starboard and passes astern.'),
+        ('Another ship comes closer, and her compass bearing stays the same. What does that mean?', ['You will collide if nobody acts', 'She sails the same course as you', 'She will pass in front of you'],
+         'A steady bearing and a shrinking distance are the sign of a collision course.'),
+        ('You hear one short blast from a ship that you can see. What is she doing?', ['Turning to starboard', 'Sailing astern with her engines', 'Turning to port, away from you'],
+         'One short blast: to starboard. Two: to port. Three: her engines are going astern.'),
+        ('Two ships are close to each other in thick fog. Which one has right of way?', ['Neither: both go slowly and take care', 'The one on the other\'s starboard side', 'The one that sounds her signal first'],
+         'The order of who gives way counts only for ships that can see each other.'),
     ],
     'propulsion': [
         ('Why does a ship move forward when the propeller pushes water aft?', ['The water pushes the propeller forward with an equal force', 'The water closes in behind the stern and pushes her along', 'The water thrown aft pushes on the water behind her'],
@@ -292,6 +298,14 @@ PHYS = {
 
 # key words before each lab: (word, plain explanation)
 PREP = {
+    'lights': [
+        ('Give-way and stand-on', 'The give-way ship keeps clear. The stand-on ship keeps her course and speed.'),
+        ('Under way', 'Not at anchor, not tied up and not aground. A ship that drifts with her engine stopped is under way too.'),
+        ('Not under command', 'Unable to keep clear of others because something is broken, such as the engine or the rudder.'),
+        ('Restricted in her ability to manoeuvre', 'Held by her work, for example while dredging, laying a cable or handing over cargo at sea.'),
+        ('Constrained by her draught', 'So deep that she can hardly leave her course. Others avoid hindering her. She may show three red lights or a black cylinder.'),
+        ('Bearing', 'The direction in which you see something, read from the compass.'),
+    ],
     'corrosion': [
         ('Electron', 'A tiny part of an atom with a negative charge. Moving electrons are an electric current.'),
         ('Anode and cathode', 'The two sides of a battery in water. Metal dissolves at the anode, and the cathode stays whole.'),

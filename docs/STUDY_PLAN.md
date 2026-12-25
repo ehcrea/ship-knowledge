@@ -148,7 +148,16 @@ Built 25 December 2026, after a review of the content that day (hobbyists 9, hig
 - **The problem:** in 64 of the 98 check questions the right answer was the longest one, where chance would give about 33. Some wrong answers were silly.
 - **The change:** 149 answers in 72 questions are new. Wrong answers are now common mistakes, close to the right one in length. The questions, their order and the explanations are the same, so saved progress stays valid.
 - **Test:** `tools/tests/questions.test.mjs` checks this in all four languages.
-- **Still open from the review:** a check by a lecturer, a deck officer and native speakers; more rules of the road; lessons on navigation and the engine.
+- **Still open from the review:** a check by a lecturer, a deck officer and native speakers; lessons on navigation and the engine. More rules of the road were added next, see below.
+
+## Added after the plan: more rules of the road
+
+Built 25 December 2026, from the same review. "Lights and rules of the road" went from four steps to nine: the steady bearing, who gives way to whom, a narrow channel, whistle signals, and fog. Below the steps there is a new practice block, "What would you do?", with twelve situations seen from above. There are three more check questions (101 in all), six key words and two more sources.
+
+- **Read in the source:** Rules 5 to 19, 25 to 30, 34 and 35 in the text of COLREGs 1972 on Wikisource. That copy is not backed by a scan of the official text, and the page of the US Coast Guard could not be opened, so the wording still has to be compared with an official edition.
+- **Simplified:** only the common cases are shown. Left out are two sailing vessels meeting (Rule 12), traffic separation schemes (Rule 10), the signals for overtaking in a narrow channel, the lights by ship length, the gong of ships of 100 m or more, and most exceptions. Local rules in ports and rivers can differ.
+- **Test:** `tools/tests/road.test.mjs` works out from the drawn positions, courses and speeds whether the ships would collide and who gives way, and compares that with the marked answer.
+- **Still open:** a deck officer should read the steps and the twelve situations; native speakers should read the terms.
 
 ## Not planned
 
