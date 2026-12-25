@@ -2616,32 +2616,22 @@ extlan	Tiefgang vorn
 1t08tto	Diese Beladung hält den Rumpf innerhalb der zulässigen Festigkeit: Das Schiff darf auslaufen.
 vzop4j	Diese Beladung überlastet den Rumpf oder lädt das Schiff zu tief: Ändere sie vor dem Auslaufen.
 1du1zqr	Wozu dienen Fender, wenn ein Schiff anlegt?
-1yr958q	Sie ziehen das Schiff an die Kaimauer
-5nzzsr	Sie halten das Schiff davon ab, vorauszulaufen
 ubk9gr	Sie fangen den Stoß ab und halten den Rumpf von der Kaimauer fern
 6er1iv	Fender sitzen zwischen Rumpf und Kaikante, fangen den Stoß ab und halten den Stahl auseinander.
 1dpxstu	Welche Leinen verhindern, dass das Schiff an der Kaimauer voraus- oder zurückläuft?
 3fxx8v	Nur Vor- und Achterleine
 ki7cmz	Springs laufen längs der Bordwand und halten das Schiff deshalb gegen Bewegungen nach vorn und achtern.
 4kc080	Warum prüft die Besatzung im Hafen ständig die Leinen?
-oah58t	Leinen werden kürzer, wenn sie nass werden
 1h4japd	Das Schiff hebt und senkt sich mit der Tide und beim Laden
-yqejzz	Das Gesetz verlangt jede Stunde neue Leinen
 d2isl0	Wenn das Schiff steigt und sinkt, werden die Leinen lose oder zu straff, also müssen sie nachgestellt werden.
 1ashd56	Warum braucht ein großes Schiff Hilfe, um seitwärts an einen Liegeplatz zu kommen?
-3vcswk	Seine Maschine kann nicht zurück
 iebxaf	Sein Ruder kann es nicht seitwärts schieben
-1ertv0v	Liegeplätze sind zu flach für es
 164srpq	Ein großes Schiff kann sich mit dem eigenen Ruder nicht seitwärts bewegen, also schieben es ein Schlepper und das Bugstrahlruder.
 4c9ut4	Was ist ein Bugstrahlruder?
-xg93gy	Ein kleiner Anker am Bug
 6pt3d9	Ein Propeller in einem Tunnel quer durch den Bug
-1y8jkk9	Eine Leine, die den Bug heranzieht
 i32r47	Es wirft Wasser zu einer Seite, also bewegt sich der Bug zur anderen.
 clj28r	Wann wirft der Schlepper los?
-1mobypm	Sobald das Schiff stillliegt
 11i23ht	Sobald das Schiff von seinen Leinen gehalten wird
-sox8i0	Bevor das Schiff den Liegeplatz erreicht
 k2miqq	Die ersten Leinen gehen an Land, und der Schlepper wirft los, sobald das Schiff gehalten wird.
 1tj52a8	Nachts siehst du von einem anderen Schiff nur das rote Licht. Auf welche Seite des Schiffs schaust du?
 2e2usm	Seine Backbordseite
@@ -2651,54 +2641,34 @@ k2miqq	Die ersten Leinen gehen an Land, und der Schlepper wirft los, sobald das 
 g00chp	Zwei Maschinenfahrzeuge kommen sich genau entgegen. Was tun beide?
 4hdt6e	Nach Steuerbord drehen und Backbord an Backbord passieren
 hquqzx	Nach Backbord drehen und Steuerbord an Steuerbord passieren
-1szpb5a	Beide stoppen
 bnrf9o	Beide ändern den Kurs nach Steuerbord und passieren sich Backbord an Backbord.
-3j4h9c	Das größere
-1r4nqx9	Das schnellere
 1r698lt	Das Schiff, das das andere an seiner eigenen Steuerbordseite hat
 l63juh	Es sieht das rote Licht des anderen Schiffs, dreht nach Steuerbord und geht hinter ihm durch.
 1rz8qj6	Warum fährt ein Schiff voraus, wenn der Propeller Wasser nach achtern drückt?
-194dh7	Das Wasser zieht das Schiff mit
 4sp5hg	Das Wasser drückt den Propeller mit gleich großer Kraft nach vorn
-1iq1fbc	Die Welle drückt gegen den Meeresboden
 1h4m8x	Zu jedem Druck gehört ein gleich großer Gegendruck: diese Reaktion ist der Schub.
 131ms4w	Welches Bauteil leitet den Schub von der Welle in den Rumpf?
-1qgjzeu	Das Ruder
-9f9ujo	Das Stevenrohr
 7smivk	Das Drucklager
 9fsu7j	Das Drucklager nimmt den Druck der Welle auf und leitet ihn in den Rumpf.
 1axfmwt	Warum wirkt das Ruder bei sehr geringer Fahrt kaum?
-6pagv1	Es ist zu klein
 xkvsjq	Es strömt wenig Wasser daran vorbei
-bxvcla	Die Maschine ist aus
 97fjpv	Das Ruder wirkt, indem es den Wasserstrom umlenkt; bei wenig Strömung gibt es wenig Kraft.
 11l4msj	Wie viel Kette wird gewöhnlich gesteckt?
-1qhwiym	Genau die Wassertiefe
 1h65w5o	Ein Mehrfaches der Wassertiefe
-b9lpc3	Die halbe Wassertiefe
 1s2m59d	Der größte Teil der Kette soll auf dem Grund liegen, also braucht man ein Mehrfaches der Tiefe.
 134xe79	Was bewirkt die Kette, die auf dem Meeresboden liegt?
-1t0hdwv	Sie verhindert, dass das Schiff mit dem Wind schwojt
 ncmnaw	Sie hält den Zug am Anker flach, sodass er sich eingräbt
-1pr5lb6	Sie hält den Bug unten
 1ot3f47	Ein flacher Zug lässt den Anker sich eingraben; ein Zug nach oben würde ihn herausheben.
 pezm48	In welche Richtung liegt das Schiff, wenn es ankert?
 dlnftp	Gegen den Strom oder den Wind
-1sjylvm	Quer zum Strom
-17jr7hn	Mit dem Wind von achtern
 1bpsvdo	Mit dem Bug gegen Strom oder Wind kann es über der Stelle stoppen und zurücktreiben, um die Kette auszulegen.
 4y1y2v	Warum nimmt ein leeres Schiff Ballastwasser auf?
-197abgo	Um tiefer und ruhiger zu liegen, mit dem Propeller unter Wasser
-vbw53v	Um seine Tanks zu reinigen
-xjokmu	Um schneller zu fahren
 1yoxdon	Ein leeres Schiff liegt hoch; Ballast bringt es tiefer, sodass es ruhig liegt und Propeller und Ruder arbeiten.
 ujcbyd	Zu viel Ladung in der Schiffsmitte biegt den Rumpf durch. Wie heißt das?
 1nrbkxl	Krängung
 1nc68gb	Die Mitte sinkt durch: Sagging. Zu viel Gewicht an den Enden gibt Hogging.
 5a639s	Warum wird Ballastwasser aus einem anderen Hafen behandelt, bevor es abgepumpt wird?
-rtklma	Damit es weniger wiegt
 eegm35	Damit es keine Meereslebewesen an einen neuen Ort trägt
-140j00u	Damit die Pumpen länger halten
 h79kmc	Tiere und Pflanzen aus einem Meer können in einem anderen Schaden anrichten, deshalb wird Ballastwasser behandelt.
 t68933	Durch welchen Punkt wirkt das ganze Gewicht des Schiffs?
 1snnf0w	Der Auftriebsschwerpunkt, B
@@ -2707,13 +2677,10 @@ t68933	Durch welchen Punkt wirkt das ganze Gewicht des Schiffs?
 kxmysx	Das gesamte Gewicht an Bord wirkt senkrecht nach unten durch G.
 194r89z	Warum wandert der Auftriebsschwerpunkt B, wenn das Schiff krängt?
 1dkqp35	Die Form unter Wasser ändert sich
-yqmwui	Die Ladung verrutscht
-20x7pb	Das Schiff wird schwerer
 ftmj65	Auf der tiefen Seite taucht mehr vom Rumpf ein, also wandert B dorthin.
 1tx23n4	Was kann passieren, wenn G über M steigt?
 17pm9rl	Das Schiff krängt weiter und kann kentern
 1o8k1nj	Das Schiff richtet sich schneller auf
-13jaez	Nichts ändert sich
 16ewdp9	Mit G über M drehen Gewicht und Auftrieb das Schiff weiter über statt zurück.
 fh41aj	Wie kommt eine Hubinsel zu einem neuen Bohrplatz?
 cz40ku	Sie fährt mit eigenen Maschinen
@@ -2721,48 +2688,31 @@ p4f8ke	Sie läuft auf ihren Beinen
 120jnb3	Schlepper ziehen sie
 2hrigo	Sie hat keine Maschinen für weite Fahrten, also schleppen Schlepper sie wie eine Schute.
 w24b7h	Warum nimmt der Rumpf Ballast auf, bevor er aufgejackt wird?
-9mva5j	Um den Rumpf leichter zu machen
-bxjugb	Um die Beine zu reinigen
 142g97d	Um die Beine fest in den Meeresboden zu drücken
 p8anyu	Das zusätzliche Gewicht, die Vorbelastung, prüft und setzt die Beine, bevor der Rumpf angehoben wird.
 1sfu66v	Was ist der Luftspalt (Air Gap)?
 pd3qyo	Der Abstand zwischen den Wellen und dem Rumpf
-1wbh26	Der Raum in den Beinen
-pabww1	Der Abstand zwischen zwei Plattformen
 1qq56j5	Der Rumpf wird so hoch angehoben, dass die größten Wellen darunter hindurchlaufen.
 5wdu2k	Was füllt die Schleusenkammer, wenn ein Schiff aufwärts fährt?
-16u0rxa	Große Pumpen
 vjkim5	Wasser, das aus dem oberen Kanal herabfließt
-3m703l	Regen und Flüsse
 1qbia39	Pumpen sind nicht nötig: Das Wasser fließt von selbst durch Kanäle bergab.
 9q0q8p	Warum wird das Untertor geschlossen, bevor die Kammer gefüllt wird?
 w3gmrh	Damit das Wasser nicht in den unteren Kanal abläuft
-dbnjwf	Damit keine anderen Schiffe hereinkommen
-hk1w8y	Um das Schiff ruhig zu halten
 rpqjlf	Auf beiden Seiten geschlossen kann sich die Kammer bis zum oberen Wasserstand füllen.
 14i5tk9	Wie fährt ein Schiff durch eine Schleuse abwärts?
-ku32zv	Das Schiff wird mit Kränen abgesenkt
 32kqe9	Die Kammer wird in den unteren Kanal entleert
-1s76as8	Die Kammer wird leergepumpt
 1ixbj0h	Es geht umgekehrt: Das Wasser fließt in den unteren Kanal ab, und das Schiff sinkt schwimmend mit.
 zhzf5s	Warum haben viele schwimmende Bohrinseln acht oder mehr Anker?
 15y2fpt	Um in jeder Richtung auf Position gehalten zu werden
-xk27ph	Weil ein einzelner Anker zu schwer ist
-tzluq4	Damit die Plattform nicht sinkt
 bxdy8c	Rundherum ausgelegte Anker halten die Plattform gegen Wind und Strom aus jeder Richtung.
 10y00u6	Wo trägt der Ankerziehschlepper den Anker?
 lor7lq	Am Bug hängend
-18d6w9v	In seinem Laderaum
 1ohqkvx	Auf seinem offenen Achterdeck
 1pev952	Der Kran der Plattform reicht den Anker auf das offene Achterdeck des AHTS hinunter.
 1mxycrg	Wie wird die Ankerleine am Ende straff gezogen?
-1fptdw2	Der Schlepper zieht stärker
 1s05g8k	Die Winde der Plattform holt die Kette ein
-pat7zo	Taucher ziehen sie straff
 k8750v	Die Plattform holt ein, bis sich der Anker eingräbt und die Leine straff ist.
 buljp8	Warum wird Inertgas in die Ladetanks eines Tankers geblasen?
-18ybzn0	Um das Öl schneller hinauszudrücken
-1o7ozyf	Um das Öl warm zu halten
 d97x2k	Öldampf mit Luft gemischt kann explodieren
 lnn51m	Inertgas enthält sehr wenig Sauerstoff, also kann der Dampf über dem Öl nicht brennen.
 zmgm1x	Wessen Pumpen drücken das Öl an Land, wenn ein Tanker löscht?
@@ -2771,8 +2721,6 @@ zmgm1x	Wessen Pumpen drücken das Öl an Land, wenn ein Tanker löscht?
 c83b63	Keine Pumpen: Es fließt von selbst
 pkjngz	Beim Löschen drücken die Pumpen des Schiffs das Öl an Land; beim Laden drücken die Pumpen an Land es an Bord.
 sh8ok3	Warum nimmt ein leerer Tanker für die nächste Reise Ballast auf?
-1itu4v7	Um die Ladetanks zu reinigen
-1czxg0i	Um Wasser zum nächsten Hafen zu bringen
 1w9iybb	Leer schwimmt er viel höher
 1uqagrl	Ballast bringt ihn für die Reise auf einen sicheren Tiefgang.
 1hzlgq8	Was befördert ein Ro-Ro-Schiff?
@@ -2782,37 +2730,22 @@ gwv5s4	Ladung auf Rädern
 12waqvt	Ro-Ro heißt Roll-on, Roll-off: Autos, Lastwagen und Auflieger fahren auf und ab.
 1c8rlyb	Warum wird jedes Fahrzeug an Deck gelascht?
 w8ishs	Damit es nicht verrutscht, wenn das Schiff rollt
-1qfis1z	Damit es nicht gestohlen wird
-1g4ossb	Um es sauber zu halten
 16uodao	Ladung, die auf See verrutscht, kann das Schiff beschädigen und krängen lassen.
 1ewhyea	Warum lassen sich manche Decks heben oder senken?
-1yr20l2	Um das Schiff leichter zu machen
 1wbhoqu	Um Platz für hohe Lastwagen und Maschinen zu schaffen
-1m4vort	Um schneller zu laden
 tp70df	Werden die Decks verschoben, ändert sich die Höhe dazwischen.
 xphwj7	Wenn das Ruder hart übergelegt wird, wohin schwenkt das Heck zuerst?
-6qw64n	In die Kurve hinein
 17o0lmf	Nach außen, weg von der Kurve
-1cxkeml	Es bewegt sich nicht
 qkr9lz	Das Wasser am Ruder drückt das Heck seitwärts, weg von der Kurve.
 flmz4a	Um welchen Punkt dreht sich ein Schiff in Vorausfahrt?
 1dr4gvm	Einen Punkt etwa ein Drittel seiner Länge hinter dem Bug
-19fjfpd	Seine Mitte
 1lwkudu	Dieser Punkt ist der Drehpunkt: Der Bug schwenkt hinein, das Heck schwenkt weit aus.
 14akfs5	Was ist der Vorausweg?
-lp11jb	Wie weit es seitwärts versetzt
-luu2z7	Seine Höchstgeschwindigkeit in einer Kurve
-13ray70	Wie weit es vorausläuft, bis sich sein Kurs um 90° geändert hat
 1hdw392	Der seitliche Abstand ist der Querversatz; nach 180° ist es der taktische Durchmesser.
 6arvl5	Was ist der Freibord?
-2lnfxc	Wie tief das Schiff unter Wasser liegt
-16ez7kr	Die Breite des Decks
-1807wm5	Die Höhe der Bordwand von der Decklinie bis zum Wasser
 1pbnamm	Freibord ist Rumpf, der als Reserve über Wasser gehalten wird.
 1r7ca1v	Warum darf ein Schiff im Süßwasser tiefer abladen?
 oef5tj	Süßwasser hat eine geringere Dichte, also hebt es sich im Meer wieder
-jkru6x	Flüsse haben keine Wellen
-ub43v8	Süßwasser ist schwerer
 13yu98q	Im dichteren Seewasser schwimmt es höher, zurück bis zu seiner Seewassermarke.
 1mgidtm	Das Wasser berührt gerade die Unterkante der Tiefgangsziffer für 8,40 m. Wie groß ist der Tiefgang?
 14fu0oo	8,40 m
@@ -2820,9 +2753,7 @@ ub43v8	Süßwasser ist schwerer
 16glc7p	8,50 m
 1xhkqco	Wo das Wasser die Unterkante einer Ziffer berührt, ist der Tiefgang diese Ziffer. Die Ziffern sind 10 cm hoch und stehen 20 cm auseinander.
 1nppvw8	Was ist der Generalalarm?
-1j0b07x	Ein langer Ton
 1gxrg4	Sieben oder mehr kurze Töne und ein langer
-1hwc98g	Drei kurze Töne
 1f2w6k7	Alle ziehen warme Kleidung und eine Rettungsweste an und gehen zur Musterstation.
 13xsskk	In welche Richtung sitzen alle in einem Freifall-Rettungsboot?
 ttusnm	Nach vorn
@@ -2830,29 +2761,18 @@ ttusnm	Nach vorn
 1x86uiu	Nach achtern
 qom0cv	Nach achtern sitzend werden sie in ihre Sitze gedrückt, wenn das Boot aufs Wasser schlägt.
 4jpi51	Was macht eine Rettungsinsel frei, wenn das Schiff sinkt, bevor sie über Bord geworfen wurde?
-o4aw1p	Das Funkgerät des Kapitäns
-1dquo9h	Ein Zeitschalter
 753xit	Eine hydrostatische Auslösung
 15yuq1a	Einige Meter unter Wasser gibt sie den Behälter frei, und die Insel steigt auf und bläst sich auf.
 6exj03	Warum landet ein Hubschrauber gegen den Wind?
-1m4duuf	Der Pilot sieht besser
-y37znn	Er verbraucht auf dem Rückweg weniger Treibstoff
-677i60	Der Rotor bekommt bei geringer Geschwindigkeit über Grund zusätzlichen Auftrieb
 1678a9r	Luft, die über den Rotor strömt, erzeugt Auftrieb, also hilft Gegenwind bei geringer Geschwindigkeit über Grund.
 zon0nv	Wie sollen Passagiere den Hubschrauber verlassen?
-1940o4o	Am Heck vorbei
 1twc6r4	Nach vorn, wo der Pilot sie sehen kann
-1gu14v7	Auf dem kürzesten Weg
 126u2at	Sie gehen nie zum Heckrotor.
 1onzhu4	Was zeigt dem Piloten, woher der Wind weht?
-nmr9ec	Das H
 142w0w2	Der Windsack
-1otx57t	Das Sicherheitsnetz
 8v1eh1	Der Windsack zeigt in die Richtung, in die der Wind weht.
 6ox2om	Warum dreht das Schiff so, dass die Lotsenleiter in Lee hängt?
-18sofkf	Sie ist näher an der Brücke
 1txlzav	Sie liegt geschützt vor Wind und Wellen
-1trf30e	Das Lotsenboot muss von vorn kommen
 2208fr	In Lee ist das Wasser ruhiger für das Lotsenboot und den Aufstieg.
 qy6zb0	Was bedeutet Flagge H?
 90z4mt	Ich brauche einen Lotsen
@@ -2865,8 +2785,6 @@ hpqhyo	Der Kapitän
 h267ab	Der Hafenmeister
 1srb6ul	Der Lotse berät; der Kapitän behält das Kommando.
 1e85mpt	Was hält die Öffnung eines Schleppnetzes offen?
-4d9c5e	Ein Stahlrahmen
-1pf2mc3	Allein die Geschwindigkeit des Trawlers
 7ab71s	Wasser, das gegen die schräg stehenden Scherbretter drückt
 bo2g11	Das Wasser drückt die Bretter auseinander; Schwimmer heben die Oberseite des Netzes an.
 1aeck0w	Wie schnell schleppt ein Trawler sein Netz ungefähr?
@@ -2881,12 +2799,9 @@ amp3li	In den Scherbrettern
 19hzips	Der Steert ist das enge Ende des Netzes.
 oiybdn	Was ist 84 in der Stellplatznummer 140384?
 1awo5je	Die Lage, an Deck
-qy4wf4	Die Bay
-14iqdxs	Die Reihe
 194t51t	Bay 14, Reihe 03, Lage 84: Lagen ab 82 stehen an Deck.
 1dt0vph	Warum müssen Container im Laderaum nicht gelascht werden?
 hl9nau	Die Zellführungen halten die Stapel
-1ilsuve	Sie sind zu schwer, um sich zu bewegen
 wpbcir	Die Lukendeckel drücken sie nach unten
 1d659jx	Senkrechte Stahlschienen teilen den Laderaum in Zellen, die jeden Stapel halten.
 1b789oh	Wohin kommen schwere Container im Stauplan?
@@ -2895,14 +2810,10 @@ wpbcir	Die Lukendeckel drücken sie nach unten
 1decxxz	Auf die Lukendeckel
 w3esr	Schwere Container unten und leichte oben halten das Schiff stabil.
 99b7yc	Was ist eine Sektion?
-ptovl5	Eine Holzstütze unter dem Kiel
-10sqiwr	Eine einzelne Stahlplatte
 oaqyiv	Ein großes Rumpfstück, aus Paneelen geschweißt
 4gi0wu	Paneele werden zu kastenförmigen Sektionen verschweißt, in denen Rohre und Kabel schon eingebaut sind.
 1jb17x0	Was ist die Kiellegung?
-23r2p3	Das Streichen des Kiels
 volv06	Das Aufsetzen der ersten Sektion im Baudock
-x3hpuz	Die erste Reise des Schiffs
 laa0ym	Sie wird oft mit einer Zeremonie und einer Münze unter der Sektion gefeiert.
 627jdg	Wie kommt ein im Dock gebautes Schiff zum ersten Mal zum Schwimmen?
 xcy9cj	Kräne heben es ins Meer
@@ -2915,18 +2826,10 @@ xcy9cj	Kräne heben es ins Meer
 1owte3d	Die Enden verlieren ihre Stütze und sinken, also biegt sich die Mitte nach oben.
 1jjfuk4	Was passiert mit dem Deck, wenn ein Schiff im Hogging ist?
 1tfzm5c	Es wird auseinandergezogen
-2z3xd4	Es wird zusammengedrückt
-cgn86i	Nichts
 17qm4fl	Das Deck liegt an der Außenseite der Biegung, also wird es gedehnt; der Boden wird gestaucht.
 lhw3ha	Warum bekommen Deck und Boden die dicksten Platten?
-m3hwtm	Sie werden am meisten nass
-5ry1oz	Wie die Gurte eines I-Trägers tragen sie den größten Teil der Biegung
-mjefcs	Man läuft darauf
 jrhvp9	Der Rumpf wirkt als ein langer Kastenträger; die Teile, die am weitesten von der Mitte entfernt sind, tragen den größten Teil der Biegung.
 2w9zan	Warum bestehen schnelle Fähren oft aus Aluminium?
-ls2cag	Es wiegt bei gleicher Festigkeit etwa halb so viel wie Stahl
-1w0wda0	Es ist billiger als Stahl
-12hhw5i	Es lässt sich leichter schweißen
 17o45q7	Weniger Gewicht heißt mehr Geschwindigkeit; Aluminium kostet mehr und ist schwerer zu schweißen.
 1lfj4sa	Warum werden Minenjagdboote aus Verbundwerkstoff gebaut?
 1xywdrb	Es ist der festeste Werkstoff
@@ -2934,24 +2837,15 @@ d6fd0d	Es brennt nicht
 1wma059	Es ist nicht magnetisch
 1ym73qa	Ein Stahlrumpf würde Magnetminen auslösen.
 kk2xx4	Warum werden Stahl und Aluminium mit einem besonderen Übergangsstreifen verbunden?
-ujc3c1	Sie lassen sich nicht einfach verschweißen und korrodieren, wenn sie sich im Seewasser berühren
-15wcu4k	Damit die Verbindung ordentlich aussieht
-1cjdc7b	Um Gewicht zu sparen
 or497f	Mit dem Übergangsstreifen kann jedes Metall an seinesgleichen geschweißt werden.
 19ovym9	Was braucht Stahl, um zu rosten?
-8f0a2r	Nur Wärme
-197agu3	Nur Sonnenlicht
 1d8cp0b	Wasser und Sauerstoff
 auuyr3	Salziges Seewasser lässt ihn viel schneller rosten.
 nzcwdi	Was macht eine Opferanode?
 xclzas	Sie korrodiert anstelle des Stahls
-1f1ng1w	Sie lässt die Farbe haften
-umsmr4	Sie hält Seepocken fern
 1p30x2y	Zink oder Aluminium korrodiert leichter als Stahl und wird deshalb geopfert.
 17td1ix	Warum kostet ein bewachsener Rumpf Geld?
-mwrnw4	Er ist im Dock schwerer anzuheben
 f63mpw	Er ist rau, also braucht das Schiff mehr Treibstoff
-1x2okr6	Er verändert die Farbe des Schiffs
 hqmqjh	Ein bewachsener Rumpf kann für dieselbe Geschwindigkeit ein Drittel mehr Treibstoff brauchen.
 u9hdll	Momente und Schwerpunkt
 r5gxdx	Eine Kraft, die in einem Abstand von einem Drehpunkt wirkt, erzeugt eine Drehwirkung, ein Moment: Kraft mal Abstand. Das aufrichtende Moment ist das Gewicht des Schiffs mal GZ. Es ist dieselbe Idee wie bei einer Wippe.
@@ -3510,12 +3404,9 @@ tem3rh	Nur das Ruder
 vja9zz	Der Baum
 hy3u8	Der Kiel wirkt wie ein Flügel im Wasser und hält gegen den seitlichen Zug der Segel.
 lzjbg6	Die Vorderkante des Segels killt. Was macht die Crew?
-i6amoo	Die Schot weiter fieren
 tjjdjd	Die Schot dichtholen, bis es gerade aufhört
 k8ns1l	Ein killendes Vorliek heißt, dass das Segel für diesen Kurs zu weit offen ist.
 1xqxwx7	Warum kann eine Halse gefährlich sein?
-1b77eq4	Die Yacht bleibt plötzlich stehen
-19jk72l	Der Kiel kommt aus dem Wasser
 10t7b2u	Der Baum kann schnell und hart überschlagen
 1k63jx9	Deshalb wird zuerst die Schot dichtgeholt, und alle halten den Kopf unten.
 1pq9a3h	Eine Kraft zerlegen
@@ -3644,11 +3535,8 @@ t5lkp9	Der größte liegt bei {m}°. Der IS-Code verlangt 25° oder mehr. Um den
 mazbu0	Was sagt dir der TPC?
 nd377k	Wie viele Tonnen das leere Schiff wiegt
 iwu53l	Wie viele Tonnen das Schiff einen Zentimeter tiefer sinken lassen
-d023a	Wie viele Zentimeter das Schiff vertrimmt ist
 k4x91i	TPC heißt Tonnen je Zentimeter: die Ladung, die einen weiteren Zentimeter Rumpf unter Wasser bringt.
 1w6jtro	Um welchen Punkt trimmt ein Schiff?
-12vh1w3	G, der Gewichtsschwerpunkt
-12o6rmv	Der Propeller
 bh65ku	F, der Schwerpunkt der Wasserlinienfläche
 19uzl9w	Wandert ein Gewicht nach vorn, dreht sich das Schiff um F: Ein Ende sinkt, das andere hebt sich.
 4zx3s3	Zwei Schiffe haben das gleiche Unterwasservolumen. Welches hat das größere BM?
@@ -3793,19 +3681,11 @@ h3r5au	Setze λ = L: v = √(g · L / 2π) = √({g} × {L} ÷ 2π) = {v} m/s.
 1lfvbrj	Frachtschiffe bleiben weit unter dieser Geschwindigkeit. Nur schnelle Schiffe mit schlankem oder gleitendem Rumpf fahren schneller.
 xxd0mk	Knoten
 qqjvnz	Was bremst ein großes Frachtschiff bei normaler Geschwindigkeit am meisten?
-1r7l88z	Der Wind auf das Deckshaus
-1fcffmr	Die Wellen, die es macht
 lofw11	Die Reibung des Wassers am Rumpf
 xgj6he	Bei normalen Geschwindigkeiten ist Reibung der größte Teil. Die Wellen überwiegen erst, wenn das Schiff schneller fährt.
 urx5hw	Ein Schiff verdoppelt seine Geschwindigkeit. Wie viel Leistung braucht es ungefähr?
-1drktae	Doppelt so viel
-n2ya82	Etwa achtmal so viel
-1gb575	Etwa viermal so viel
 ljm9rv	Die Leistung wächst ungefähr mit der dritten Potenz der Geschwindigkeit: 2 × 2 × 2 = 8. Macht das Schiff große Wellen, ist es noch mehr.
 58fh0z	Warum verbraucht ein langsameres Schiff auf derselben Reise weniger Brennstoff?
-7d37k2	Seine Maschine läuft kürzer
-1cn9tk2	Es liegt höher im Wasser
-p59d4s	Es braucht viel weniger Leistung, und das überwiegt die längere Zeit
 dnnvd0	Es fährt länger, aber die Leistung sinkt viel schneller, als die Zeit zunimmt. Der Brennstoff sinkt ungefähr mit dem Quadrat der Geschwindigkeit.
 1jamndy	Leistung
 anepsy	Leistung ist Arbeit pro Sekunde: Kraft mal Weg geteilt durch Zeit, also Kraft mal Geschwindigkeit. Auf dem Fahrrad spürst du dasselbe. Doppelt so schnell zu fahren kostet viel mehr als die doppelte Anstrengung, weil auch der Widerstand wächst.
@@ -3943,9 +3823,7 @@ szs7mz	Lehrbuch: geflutete Abteilungen, Flutbarkeit, verlorener Auftrieb und zus
 11y89x5	KM = {KB} + {BM} = {KM} m. G hat sich nicht bewegt, also GM = {KM} − {KG} = {GM} m.
 d0suyt	B steigt, weil das Schiff tiefer liegt, aber BM sinkt, weil die Wasserlinienfläche kleiner ist. Beides wirkt gegeneinander.
 a6ha9f	Durch ein Loch strömt das Meer in einen Laderaum. Warum läuft das Schiff nicht ganz voll?
-13u6xhy	Die Luft im Schiff drückt das Wasser hinaus
 ypaqhd	Wasserdichte Schotten halten das Wasser in diesem Raum
-5xcny1	Stahl ist leichter als Wasser
 1oyb62x	Die Schotten teilen den Rumpf in getrennte wasserdichte Räume, also bleiben die anderen trocken und halten das Schiff über Wasser.
 5zdlng	Derselbe Laderaum läuft zweimal voll: einmal leer, einmal mit Ladung. Wann sinkt das Schiff tiefer?
 16ebc6n	Wenn Ladung im Raum ist
@@ -3953,9 +3831,6 @@ ypaqhd	Wasserdichte Schotten halten das Wasser in diesem Raum
 1o2ypft	Es macht keinen Unterschied
 bl1por	Ladung braucht Platz, also passt weniger Wasser hinein. Beim leeren Raum geht mehr Auftrieb verloren.
 1nteqrx	Warum steht das Kollisionsschott dicht hinter dem Bug?
-atnta3	Um die Ankerkette trocken zu halten
-n70sg3	Der Bug wird am häufigsten getroffen, und dann läuft nur ein kleiner Raum voll
-1gqe1na	Um das Schiff schneller zu machen
 1ntghbw	Bei einer Kollision wird zuerst der Bug beschädigt. Steht das Schott dicht dahinter, geht wenig Auftrieb verloren, und das Schiff trimmt nur wenig.
 1vjdl8a	Der Auftrieb ist so groß wie das Gewicht des verdrängten Wassers. Ein gefluteter Raum verdrängt kein Wasser. Das Schiff wiegt so viel wie vorher, also muss der übrige Rumpf tiefer sinken, um gleich viel Wasser zu verdrängen.
 d6qs4b	Abteilung
@@ -4259,14 +4134,10 @@ v3evyj	Energie = {m} × {h} = {E} GJ.
 nctw75	Volumen = {m2} ÷ {r2} = {V2} m³, etwa {x}-mal so viel.
 1pta1a1	In der Praxis brauchen die Tanks noch mehr Platz: Isolierung, leere Räume um den Tank zur Sicherheit, und ein Tank wird nie ganz voll gemacht. Viele Schiffe nehmen stattdessen eine kürzere Reichweite in Kauf.
 r3s109	Ein Koch will 100 Meilen vor der Küste eine Plastiktüte über Bord werfen. Ist das erlaubt?
-13tegcc	Ja, jenseits von 12 Meilen
-o1rv8j	Ja, wenn sie klein geschnitten ist
 1o5ie0d	Nein, Plastik darf nie ins Meer
 r858lj	Plastik verrottet nicht. Es zerfällt in immer kleinere Stücke, die Tiere fressen, deshalb ist keine Entfernung weit genug.
 tyu3ob	Warum muss Ballastwasser behandelt werden?
 1giyndi	Es trägt Lebewesen in Meere, in die sie nicht gehören
-19tvl70	Salzwasser beschädigt den Hafen
-1luvdyb	Es ist immer voller Öl
 m9nl07	Ohne ihre natürlichen Feinde können sich neue Arten schnell ausbreiten und die heimischen verdrängen.
 19plija	Ein Schiff fährt 10 % langsamer. Wie viel Brennstoff spart es ungefähr auf der Reise?
 1cpv876	Etwa 10 %
@@ -4492,12 +4363,9 @@ w89gpk	Das Schiff zeigt gegen den Strom, nach links: {k}° − {u}° = {z}°.
 z02zgh	Über Grund macht es √({V}² − {c}²) = {g} Knoten.
 1kwx0il	Wann ist die Tide am größten?
 p2n6lc	Wenn Sonne und Mond in derselben Linie ziehen
-76ln1m	Bei Halbmond
-gmsjsf	Nur im Sommer
 659nnq	Bei Neumond und Vollmond ziehen beide in einer Linie. Das ist die Springtide. Mit der Jahreszeit hat sie nichts zu tun.
 1nj2rm9	Ein Schiff hat wenig Wasser unter dem Kiel. Was hilft am schnellsten?
 1elf3p0	Langsamer fahren
-1j916rx	Schneller fahren
 1vebhf2	Squat wächst mit dem Quadrat der Geschwindigkeit. Bei halber Geschwindigkeit bleibt nur ein Viertel davon, also hebt sich das Schiff wieder.
 wj1ebk	Die Karte zeigt 8 m, und die Tide ist 3 m hoch. Wie tief ist das Wasser?
 11xyumf	5 m
@@ -4616,8 +4484,6 @@ seuv47	Eins mit großem GM
 mmkbpo	GM macht keinen Unterschied
 1huifrz	Ein großes GM richtet das Schiff kräftig auf, also schnellt es zurück: ein steifes Schiff. Mit kleinem GM rollt es langsam: ein rankes Schiff.
 t6fte0	Ein Schiff rollt immer stärker, weil die Wellen im Takt kommen. Was soll der Kapitän tun?
-1bgyrkr	Geschwindigkeit und Kurs halten
-1k0lqds	Die Besatzung auf eine Seite schicken
 4ezowc	Geschwindigkeit oder Kurs ändern
 1sd248h	Geschwindigkeit und Kurs bestimmen, wie oft das Schiff einer Welle begegnet. Ändert man eins davon, bricht der Rhythmus.
 4o336b	Ein Schiff fährt gegen die Wellen. Wie oft begegnet es ihnen, verglichen mit einem stillliegenden Schiff?
@@ -4735,13 +4601,8 @@ bwk7ar	Stürme verbrauchen {m} ÷ {B} = {y}.
 99n4xp	Jahre
 18k70q5	Woraus bestehen die Blasen bei Kavitation?
 7z11zf	Aus Wasserdampf, weil der Druck sehr niedrig ist
-18pdmmm	Aus Luft, die von der Oberfläche angesaugt wird
-xew87r	Aus Abgas des Motors
 1h405dd	Wo der Druck weit genug fällt, kocht Wasser sogar, wenn es kalt ist.
 1bxsq48	Warum sind die Ecken einer Luke gerundet?
-8ijj1q	An einer scharfen Ecke sammelt sich Spannung, und dort beginnen Risse
-w5shp3	Damit sich die Besatzung nicht verletzt
-1gwcml8	Um die Luke leichter zu machen
 1qlvbs8	Jede Welle ändert die Spannung. Wo sie sich an einer scharfen Ecke sammelt, kann ein Ermüdungsriss beginnen.
 6tb9rx	Dampfdruck
 l2wtqt	Der Druck, bei dem Wasser kocht. Er ist niedriger, wenn das Wasser kälter ist: etwa 1,7 kPa bei 15 °C.
@@ -4873,18 +4734,12 @@ g8yo0b	In {a} m Entfernung von einem kleinen Stahlschiff beträgt sein eigenes F
 1vs7qnb	{F} ÷ {m}³ = {F} ÷ {c} = {G} nT.
 1s3qd8u	Darum bemerkt eine Mine ein Schiff erst, wenn es nahe vorbeifährt. Näher als etwa eine Schiffslänge gilt diese einfache Regel nicht mehr.
 uo9vtz	Warum ändert sich das Feld eines Stahlschiffs, wenn es dreht?
-u1jaf6	Die Maschine läuft anders
 ae1xv4	Der Teil, den die Erde verursacht, hängt vom Kurs ab
-l4tnfi	Der Stahl verliert seinen Magnetismus
 5om54g	Das Erdfeld behält seine Richtung, während das Schiff dreht, darum magnetisiert es das Schiff längs oder quer.
 1ceq16u	Was machen Entmagnetisierungsspulen?
-1418gwz	Sie machen das Schiff zu einem stärkeren Magneten
-js88f9	Sie verhindern, dass der Rumpf rostet
 2rnswn	Sie erzeugen ein Feld, das dem des Schiffs entgegengesetzt ist
 bjqwn5	Die beiden Felder heben sich fast auf, darum merkt eine Magnetmine wenig.
 82aaqb	Was ist Deperming?
-vyz6jh	Den Rumpf neu streichen
-3wjbwm	Die Spulen ausbauen
 14x0ez7	Den dauerhaften Magnetismus mit starken Stößen verkleinern
 slwoo3	Die Stöße gehen hin und her und werden schwächer. Um den Rest kümmern sich die Spulen.
 1fv334b	Stahl und Bronze berühren sich im Meerwasser. Was löst sich auf?
@@ -4893,9 +4748,7 @@ a3n9fd	Keines von beiden
 1jh82t7	Der Stahl
 1q1ko9z	Stahl gibt seine Elektronen leichter ab als Bronze. Zink tut das noch leichter, darum schützt es den Stahl.
 1bghflu	Was passiert, wenn der Schutz viel zu stark ist?
-ow9tra	Der Rumpf wird glatter
 1l83b07	Wasserstoff hebt die Farbe ab und kann hochfesten Stahl reißen lassen
-ka0464	Nichts, mehr ist immer besser
 1eoyei8	Darum misst die Referenzelektrode ständig, und das Steuergerät regelt ständig nach.
 1yo1acu	Elektromagnete
 yo7lyh	Strom in einer Spule erzeugt ein Magnetfeld, und kehrst du den Strom um, kehrt sich auch das Feld um. Zwei gleich starke, entgegengesetzte Felder heben sich auf. Entmagnetisieren ist genau das, im Maßstab eines Schiffs.
@@ -4997,3 +4850,152 @@ amfx9j	Das Schiff von oben, mit dem Bug nach oben: sein Ruder, der Schub des Bug
 qp96f1	Tasten: ← und → steuern, ↑ und ↓ lassen die Maschine voraus und zurück laufen, 0 stoppt sie, 1 und 2 drücken den Bug nach Backbord und nach Steuerbord, C wechselt die Ansicht, U das Wetter, J die Tageszeit, X beschleunigt die Zeit, F ist Vollbild, O ist Ton, E zeigt die Übungen, G zeigt, wie eine Übung geht, P macht Pause, die Rücktaste beginnt neu. Klicke zuerst auf das Bild.
 48ukam	Eine 15 m lange Segelyacht und ein schweres Kümo auf offenem Wasser, in 3D. Es gibt keine Punkte: Übernimm das Ruder und sieh, was sie tun.
 e4c6zg	°/min
+v690pt	Das Wasser nimmt auf einer Seite den Magnetismus weg
+k5u5st	Der dauerhafte Teil dreht sich im Stahl um
+1jasg40	Sie nehmen dem Stahlrumpf den Magnetismus für immer
+fbd8c9	Sie schirmen den Kompass von Maschine und Generatoren ab
+11fxxha	Das Feld mit Sensoren am Meeresboden messen
+1g0bzqn	Den Strom in den Spulen an den Kurs anpassen
+19qmjsx	Tempo und Kurs halten, bis es vorbei ist
+11ru7yy	Die Besatzung auf die hohe Seite schicken
+ksu7x7	Wenn der Mond halb voll ist und hoch am Himmel steht
+4tqbcj	Im Sommer, wenn die Sonne am höchsten steht
+ojgdmu	Schneller fahren, um früher vorbei zu sein
+7wlyn2	Das Ruder hin und her legen
+1mxbtg	Ja, weiter als 12 Seemeilen vom Land
+48zk37	Ja, wenn sie in kleine Stücke zermahlen ist
+8spzcr	Es ist salziger als das Wasser in den meisten Häfen
+13zzj88	Es hat in den Tanks seinen Sauerstoff verloren, und Fische ersticken darin
+ayvvbj	Die Luft im Laderaum hält das Wasser draußen
+gslc5	Die Pumpen halten mit dem Wasser Schritt
+1o7gx3z	Damit ein Stoß am Bug nur einen kleinen Raum flutet
+1vz79tw	Damit die Ankerkette daran hängen kann
+1co77ft	Damit der Bug stark genug ist, um Eis zu brechen
+80q5ui	Der Wind auf Rumpf und Deckshaus
+13sfajg	Die Wellen, die sie an Bug und Heck macht
+lt1m51	Etwa 8-mal so viel
+1a9n083	Etwa 2-mal so viel
+8elr0x	Etwa 4-mal so viel
+lve3oh	Die Leistung sinkt stärker, als die Zeit wächst
+6nta2d	Ihre Maschine verbrennt den Kraftstoff bei kleinem Tempo vollständiger
+19k9vaa	Die Strömung trägt sie über einen größeren Teil des Weges
+1d5plff	Um wie viele Zentimeter der Bug tiefer liegt als das Heck
+1wjbj3z	G, der Schwerpunkt des Schiffes
+1wzvbui	B, der Mittelpunkt des Volumens unter Wasser
+9yk2iz	Verhindern, dass das Schiff am Kai nach vorn wandert
+1lzhynm	Sie festhalten, wenn der Wind sie wegdrückt
+ivxoql	Jede Leine darf nur wenige Stunden auf demselben Poller bleiben
+fzipd6	Der Propeller dreht weiter und schiebt sie am Kai entlang
+1gjcf6b	Ihre Maschine kann nahe am Kai nicht rückwärts laufen
+1his24w	Ihre Anker würden sie davon wegziehen
+1qvhd4d	Ein kleines Ruder unter dem Bug für langsame Fahrt
+1wy4f9z	Eine Winde am Bug, die sie an den Kai zieht
+1v7cbxy	Sobald das Schiff die Fender berührt
+mq35ns	Wenn der Lotse von Bord ist
+1x7idju	Beide halten ihren Kurs und werden langsamer
+3aoe5s	Das Schiff, das das andere an Backbord hat
+1q3i2s9	Das Schiff, das kleiner ist und leichter drehen kann
+1l6vmjp	Das Wasser schließt sich hinter dem Heck und schiebt sie voran
+bxuaqu	Das Wasser stößt sich vom Wasser hinter ihr ab
+4fb890	Der Ruderschaft
+rodvli	Das Lager im Stevenrohr
+1dov7iv	Das Wasser ist zu ruhig, um darauf zu drücken
+s6hl7r	Es dreht sich langsamer, wenn das Schiff langsam ist
+9m89g1	Luft, die die Flügel ansaugen
+ecdu0g	Wasserdampf, weil die Flügel sehr heiß werden
+5td60o	Gerade genug, um den Meeresboden zu erreichen
+148qnnl	Etwa das Anderthalbfache der Wassertiefe
+1yr4sa6	Hält den Bug unten, damit das Schiff weniger stampft
+lk3wfm	Verhindert das Schwojen, wenn der Wind dreht
+176zkym	Quer zur Strömung, um schneller zu stoppen
+1hqiul	Vom Wind weg, mit der Strömung im Rücken
+17pz0yk	Um Propeller und Ruder unter Wasser zu bringen
+10yv72w	Um die Reste der Ladung aus den Laderäumen zu spülen
+lri661	Um Rumpf und Maschine zu kühlen
+t9c2gl	Damit das Wasser im Hafen nicht salziger wird
+1kv5dhq	Damit Pumpen und Rohre nicht rosten
+110ajsd	Die Ladung rutscht zur tiefen Seite
+aag8wk	Das Schiff wird auf der tiefen Seite schwerer
+1oxfycf	Das Schiff sinkt tiefer, bleibt aber aufrecht
+1l1plim	Um die Hubwerke bei der Arbeit zu kühlen
+15mkekm	Um den Rumpf ruhig zu halten, während die Beine sinken
+8wzv4n	Der leere Raum in den Beinen
+calor6	Der Raum zwischen Rumpf und Bohrturm
+1ygijtl	Wasser, das aus dem unteren Kanal hochgepumpt wird
+1j9tly6	Wasser, das das Schiff hineindrückt
+1jvcqgi	Damit das nächste Schiff davor warten kann
+1ly6e2r	Damit das Schiff nicht aus der Kammer zurücktreiben kann
+up3c6c	Das obere Tor wird nach und nach geöffnet
+1f0oz0r	Die Kammer wird in den oberen Kanal leergepumpt
+1usfgzk	Um das Gewicht des Bohrstrangs zu verteilen
+1men0w5	Damit sich die Plattform in den Wellen nicht auf und ab bewegt
+1ey5diw	Im Laderaum unter ihrem Deck
+13o6iqk	Der Schlepper fährt weg, bis die Leine straff ist
+o8gwmj	Taucher kürzen die Kette am Meeresboden
+1p3mcy1	Das Gas drückt das Öl hinaus, Pumpen sind nicht nötig
+lwkxkb	Das Gas hält das Öl warm und leicht pumpbar
+culsnc	Die Tanks müssen unterwegs gewaschen werden
+zby5b2	Das Seewasser hält die Tanks frei von Gas
+56r8ua	Damit es Rampen und Türen nicht blockiert
+nip7u	Damit die Reifen auf dem Stahldeck nicht verschleißen
+4h7n86	Damit die Rampen auf See wasserdicht schließen
+1dr7cz1	Damit Regenwasser von den Decks abläuft
+14goc86	Nach innen, zur Innenseite der Drehung
+1yhdvgg	Es bleibt stehen, nur der Bug bewegt sich
+1ja3bgl	Um einen Punkt genau zwischen Bug und Heck
+19vg6u7	Um einen Punkt am Heck, neben dem Ruder
+174jx5p	Wie weit sie vorausfährt, bis sie 90° gedreht hat
+w544ql	Wie weit sie seitlich liegt, wenn sie 90° gedreht hat
+povios	Wie breit ihr Kreis ist, wenn sie 360° gedreht hat
+1yce919	Die Höhe vom Wasser bis zur Decklinie
+1kexlge	Die Tiefe vom Wasser bis zum Kiel
+1k2gr4x	Der Abstand vom Deck bis zur Luke
+gvpeu6	Flüsse haben keine hohen Wellen, darum reicht dort weniger Freibord
+16e7r7q	Süßwasser ist dichter, darum trägt es mehr Gewicht
+lihhyn	Ein langer Ton, alle zwei Minuten wiederholt
+u9pz8s	Drei kurze und drei lange Töne
+14ra0dg	Ein Signal von der Brücke
+102e3ig	Eine Zeituhr im Behälter
+vk3e2	Der Wind gibt dem Rotor zusätzlichen Auftrieb
+1yeqemw	Der Wind hilft, die Triebwerke zu kühlen
+1xz5nup	Der Pilot kann dann den Bug des Schiffes sehen
+1s9pfko	Zum Heck hin, weg vom Hauptrotor
+1c5ij0z	Direkt zur Treppe, der kürzeste Weg
+1mqa0ml	Das große H auf dem Deck
+10azep7	Die grünen Lichter am Rand
+ag0e0s	Sie ist näher an der Brücke und beim Kapitän
+gx4035	Das Lotsenboot muss immer von Backbord kommen
+f9ldq9	Die zwei Kurrleinen, die in verschiedene Richtungen ziehen
+1xs618w	Das Gewicht der Fische im Netz
+12i1p9d	Die Bay, nahe am Bug
+1ogon2o	Die Reihe, an Backbord
+4adv	Sie sind schwerer als die an Deck
+838jwq	Eine Holzstütze, auf der der Kiel ruht
+l2t0am	Ein Stapel Stahlplatten, noch nicht geschnitten
+dmwq8g	Die letzte Platte in den Boden schweißen
+zthy5i	Das Schiff zum ersten Mal aufschwimmen lassen
+1ap46ga	Es wird zusammengedrückt
+1l2kmm9	Es rutscht zum Bug
+17gsolm	Sie tragen den größten Teil der Biegung
+pmowq	Sie müssen Regen und See draußen halten
+qf3vgs	Sie rosten schneller als die Seiten
+z72wac	An einer scharfen Ecke entstehen leicht Risse
+h0hoo6	Runde Platten sind billiger zu schneiden
+1dtej6z	Regenwasser läuft leichter ab
+1yhvjpd	Es wiegt bei gleicher Festigkeit weniger
+1n6y10r	Es ist billiger und leichter zu schweißen als Stahl
+1pocae4	Es ist bei einem Brand fester als Stahl
+1uvahr	Die zwei Metalle kann man nicht aneinanderschweißen
+1muz6pv	Der Streifen hält den Lärm der Maschinen auf
+7382qw	Durch den Streifen kann sich der Aufbau biegen
+p82k6n	Wärme und trockene Luft
+10fzzjq	Salz und Sonnenlicht
+1a0ydq6	Sie lässt die Farbe besser haften
+13fx2ca	Sie hält Seepocken vom Rumpf fern
+75yg5z	Er rostet, darum müssen die Platten jedes Jahr erneuert werden
+9sjcfx	Er ist rutschig, darum können die Schlepper das Schiff nicht halten
+1tbsc3q	Statt des Stahls löst sich der Bronzepropeller auf
+1df7vyu	Der Stahl beginnt zu rosten, schneller als ohne Schutz
+yn1twj	Die Schot fieren, bis das ganze Segel killt
+xar6j4	Die Yacht stoppt und treibt zurück
+19omel2	Der Kiel kann aus dem Wasser kommen

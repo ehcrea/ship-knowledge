@@ -2616,32 +2616,22 @@ extlan	Diepgang voor
 1t08tto	Deze belading houdt de romp binnen de toegestane sterkte: het schip mag vertrekken.
 vzop4j	Deze belading overbelast de romp of laadt het schip te diep: pas haar aan voordat het schip vertrekt.
 1du1zqr	Wat doen stootwillen als een schip langszij komt?
-1yr958q	Ze trekken het schip naar de kade
-5nzzsr	Ze houden het schip tegen als het vooruit wil
 ubk9gr	Ze vangen de stoot op en houden de romp van de kade af
 6er1iv	Stootwillen zitten tussen de romp en de kaderand, vangen de stoot op en houden het staal uit elkaar.
 1dpxstu	Welke lijnen houden het schip tegen als het langs de kade vooruit of achteruit wil?
 3fxx8v	Alleen de voor- en achterlijn
 ki7cmz	Springen lopen langs de zijkant van het schip, dus houden ze het tegen als het vooruit of achteruit wil.
 4kc080	Waarom controleert de bemanning de lijnen in de haven steeds?
-oah58t	Lijnen worden korter als ze nat worden
 1h4japd	Het schip gaat op en neer met het getij en met het laden
-yqejzz	De wet vraagt elk uur nieuwe lijnen
 d2isl0	Als het schip op en neer gaat, worden de lijnen slap of te strak, dus moeten ze bijgesteld worden.
 1ashd56	Waarom heeft een groot schip hulp nodig om zijwaarts aan een ligplaats te komen?
-3vcswk	Haar motor kan niet achteruit
 iebxaf	Haar roer kan haar niet zijwaarts duwen
-1ertv0v	Ligplaatsen zijn te ondiep voor haar
 164srpq	Een groot schip kan niet zijwaarts varen op zijn eigen roer, dus duwen een sleepboot en de boegschroef het.
 4c9ut4	Wat is een boegschroef?
-xg93gy	Een klein anker op de boeg
 6pt3d9	Een schroef in een tunnel dwars door de boeg
-1y8jkk9	Een lijn die de boeg binnentrekt
 i32r47	Ze werpt water naar één kant, dus beweegt de boeg de andere kant op.
 clj28r	Wanneer gooit de sleepboot los?
-1mobypm	Zodra het schip stilligt
 11i23ht	Zodra het schip door zijn lijnen wordt vastgehouden
-sox8i0	Voordat het schip de ligplaats bereikt
 k2miqq	De eerste lijnen gaan aan wal, en de sleepboot gooit los zodra het schip vastligt.
 1tj52a8	Het is nacht en je ziet van een ander schip alleen het rode licht. Naar welke kant van dat schip kijk je?
 2e2usm	Haar bakboordzijde
@@ -2651,54 +2641,34 @@ k2miqq	De eerste lijnen gaan aan wal, en de sleepboot gooit los zodra het schip 
 g00chp	Twee motorschepen komen recht op elkaar af. Wat doen ze allebei?
 4hdt6e	Naar stuurboord draaien en bakboord aan bakboord passeren
 hquqzx	Naar bakboord draaien en stuurboord aan stuurboord passeren
-1szpb5a	Allebei stoppen
 bnrf9o	Allebei wijken ze uit naar stuurboord, zodat ze bakboord aan bakboord passeren.
-3j4h9c	Het grootste
-1r4nqx9	Het snelste
 1r698lt	Het schip dat het andere aan zijn eigen stuurboordzijde heeft
 l63juh	Het ziet het rode licht van het andere schip, draait naar stuurboord en gaat achter het andere langs.
 1rz8qj6	Waarom gaat een schip vooruit als de schroef water naar achteren duwt?
-194dh7	Het water trekt het schip mee
 4sp5hg	Het water duwt de schroef met een even grote kracht naar voren
-1iq1fbc	De as duwt tegen de zeebodem
 1h4m8x	Elke duw heeft een even grote duw terug: die reactie is de stuwkracht.
 131ms4w	Welk onderdeel geeft de stuwkracht van de as door aan de romp?
-1qgjzeu	Het roer
-9f9ujo	De schroefaskoker
 7smivk	Het druklager
 9fsu7j	Het druklager vangt de duw van de as op en geeft die door aan de romp.
 1axfmwt	Waarom doet het roer weinig bij heel lage snelheid?
-6pagv1	Het is te klein
 xkvsjq	Er stroomt weinig water langs
-bxvcla	De motor staat uit
 97fjpv	Het roer werkt door de waterstroom af te buigen; met weinig stroming is er weinig kracht.
 11l4msj	Hoeveel ketting wordt er meestal gevierd?
-1qhwiym	Precies de waterdiepte
 1h65w5o	Een paar keer de waterdiepte
-b9lpc3	De helft van de waterdiepte
 1s2m59d	Het grootste deel van de ketting hoort op de bodem te liggen, dus is er een paar keer de diepte nodig.
 134xe79	Wat doet de ketting die op de zeebodem ligt?
-1t0hdwv	Ze voorkomt dat het schip met de wind meedraait
 ncmnaw	Ze houdt de trek op het anker vlak, zodat het zich ingraaft
-1pr5lb6	Ze houdt de boeg omlaag
 1ot3f47	Een vlakke trek laat het anker zich ingraven; een trek omhoog zou het eruit lichten.
 pezm48	Welke kant stuurt het schip op als het ankert?
 dlnftp	Tegen de stroom of de wind in
-1sjylvm	Dwars op de stroom
-17jr7hn	Met de wind van achteren
 1bpsvdo	Met de kop in de stroom of de wind kan het boven de plek stoppen en terugdrijven om de ketting uit te leggen.
 4y1y2v	Waarom neemt een leeg schip ballastwater in?
-197abgo	Om dieper en stabieler te liggen, met de schroef onder water
-vbw53v	Om haar tanks schoon te maken
-xjokmu	Om sneller te varen
 1yoxdon	Een leeg schip ligt hoog; ballast brengt het omlaag, zodat het stabiel ligt en de schroef en het roer werken.
 ujcbyd	Te veel lading in het midden van het schip buigt de romp door. Hoe heet dat?
 1nrbkxl	Slagzij
 1nc68gb	Het midden zakt: doorbuigen (sagging). Te veel gewicht aan de uiteinden geeft opbuigen (hogging).
 5a639s	Waarom wordt ballastwater uit een andere haven behandeld voor het wordt uitgepompt?
-rtklma	Zodat het minder weegt
 eegm35	Zodat het geen zeeleven naar een nieuwe plek meeneemt
-140j00u	Zodat de pompen langer meegaan
 h79kmc	Dieren en planten uit de ene zee kunnen in een andere schade doen, dus wordt ballastwater behandeld.
 t68933	Door welk punt werkt het hele gewicht van het schip?
 1snnf0w	Het drukkingspunt, B
@@ -2707,13 +2677,10 @@ t68933	Door welk punt werkt het hele gewicht van het schip?
 kxmysx	Al het gewicht aan boord werkt recht omlaag door G.
 194r89z	Waarom verschuift het drukkingspunt B als het schip slagzij maakt?
 1dkqp35	De vorm onder water verandert
-yqmwui	De lading verschuift
-20x7pb	Het schip wordt zwaarder
 ftmj65	Aan de lage kant komt meer van de romp onder water, dus verschuift B die kant op.
 1tx23n4	Wat kan er gebeuren als G boven M komt?
 17pm9rl	Het schip helt verder over en kan kapseizen
 1o8k1nj	Het schip komt sneller rechtop
-13jaez	Er verandert niets
 16ewdp9	Met G boven M draaien gewicht en opwaartse kracht het schip verder om in plaats van terug.
 fh41aj	Hoe komt een jack-up-platform op een nieuwe boorlocatie?
 cz40ku	Het vaart op eigen motoren
@@ -2721,48 +2688,31 @@ p4f8ke	Het loopt op zijn poten
 120jnb3	Sleepboten slepen het
 2hrigo	Het heeft geen motoren om ver te varen, dus slepen sleepboten het als een bak.
 w24b7h	Waarom neemt de romp ballast in voor hij wordt opgevijzeld?
-9mva5j	Om de romp lichter te maken
-bxjugb	Om de poten schoon te maken
 142g97d	Om de poten stevig in de zeebodem te drukken
 p8anyu	Het extra gewicht, de voorbelasting, test de poten en zet ze vast voor de romp wordt opgetild.
 1sfu66v	Wat is de air gap?
 pd3qyo	De ruimte tussen de golven en de romp
-1wbh26	De ruimte in de poten
-pabww1	De afstand tussen twee platforms
 1qq56j5	De romp wordt zo hoog opgetild dat de grootste golven eronderdoor gaan.
 5wdu2k	Wat vult de sluiskolk als een schip omhoog gaat?
-16u0rxa	Grote pompen
 vjkim5	Water dat uit het hogere kanaal naar beneden stroomt
-3m703l	Regen en rivieren
 1qbia39	Er zijn geen pompen nodig: het water stroomt vanzelf naar beneden door tunnels.
 9q0q8p	Waarom gaat de benedendeur dicht voor de kolk vol loopt?
 w3gmrh	Zodat het water niet naar het lagere kanaal wegloopt
-dbnjwf	Om andere schepen tegen te houden
-hk1w8y	Om het schip stil te houden
 rpqjlf	Aan beide kanten dicht kan de kolk vollopen tot het hogere peil.
 14i5tk9	Hoe gaat een schip omlaag door een sluis?
-ku32zv	Het schip wordt met kranen neergelaten
 32kqe9	De kolk loopt leeg naar het lagere kanaal
-1s76as8	De kolk wordt leeggepompt
 1ixbj0h	Het werkt andersom: het water stroomt naar het lagere kanaal en het schip zakt drijvend mee.
 zhzf5s	Waarom gebruiken veel drijvende boorplatforms acht of meer ankers?
 15y2fpt	Om in elke richting op hun plek te blijven
-xk27ph	Omdat één anker te zwaar is
-tzluq4	Om te voorkomen dat het platform zinkt
 bxdy8c	Ankers die rondom zijn uitgelegd, houden het platform tegen wind en stroom van elke kant.
 10y00u6	Waar vervoert de ankerbehandelingssleepboot het anker?
 lor7lq	Hangend aan haar boeg
-18d6w9v	In haar ruim
 1ohqkvx	Op haar open achterdek
 1pev952	De kraan van het platform geeft het anker aan op het open achterdek van de AHTS.
 1mxycrg	Hoe wordt de ankerlijn aan het eind strak getrokken?
-1fptdw2	De sleepboot trekt harder
 1s05g8k	De lier van het platform haalt de ketting in
-pat7zo	Duikers trekken haar aan
 k8750v	Het platform haalt in tot het anker zich ingraaft en de lijn strak staat.
 buljp8	Waarom wordt er inert gas in de ladingtanks van een tanker geblazen?
-18ybzn0	Om de olie sneller weg te duwen
-1o7ozyf	Om de olie warm te houden
 d97x2k	Oliedamp gemengd met lucht kan ontploffen
 lnn51m	Inert gas bevat heel weinig zuurstof, dus de damp boven de olie kan niet branden.
 zmgm1x	Wiens pompen duwen de olie aan wal als een tanker lost?
@@ -2771,8 +2721,6 @@ zmgm1x	Wiens pompen duwen de olie aan wal als een tanker lost?
 c83b63	Geen pompen: het stroomt vanzelf
 pkjngz	Bij het lossen duwen de pompen van het schip de olie aan wal; bij het laden duwen de pompen aan wal haar aan boord.
 sh8ok3	Waarom neemt een lege tanker ballast in voor de volgende reis?
-1itu4v7	Om de ladingtanks schoon te maken
-1czxg0i	Om water naar de volgende haven te brengen
 1w9iybb	Leeg drijft ze veel hoger
 1uqagrl	Ballast brengt haar naar een veilige diepgang voor de reis.
 1hzlgq8	Wat vervoert een roroschip?
@@ -2782,37 +2730,22 @@ gwv5s4	Lading op wielen
 12waqvt	Ro-ro betekent roll-on, roll-off: auto's, vrachtwagens en opleggers rijden op en af.
 1c8rlyb	Waarom wordt elk voertuig aan het dek gesjord?
 w8ishs	Zodat het niet kan verschuiven als het schip rolt
-1qfis1z	Zodat het niet gestolen kan worden
-1g4ossb	Om het schoon te houden
 16uodao	Lading die op zee verschuift, kan het schip beschadigen en het slagzij laten maken.
 1ewhyea	Waarom kunnen sommige dekken omhoog of omlaag?
-1yr20l2	Om het schip lichter te maken
 1wbhoqu	Om ruimte te maken voor hoge vrachtwagens en machines
-1m4vort	Om sneller te laden
 tp70df	Door de dekken te verplaatsen verandert de hoogte ertussen.
 xphwj7	Als het roer hard over gaat, welke kant zwaait het achterschip eerst op?
-6qw64n	De bocht in
 17o0lmf	Naar buiten, van de bocht af
-1cxkeml	Het beweegt niet
 qkr9lz	Het water op het roer duwt het achterschip zijwaarts, van de bocht af.
 flmz4a	Om welk punt draait een schip dat vooruit vaart?
 1dr4gvm	Een punt op ongeveer een derde van haar lengte vanaf de boeg
-19fjfpd	Haar midden
 1lwkudu	Dat punt is het draaipunt: de boeg zwaait naar binnen en het achterschip zwaait wijd uit.
 14akfs5	Wat is de advance?
-lp11jb	Hoe ver ze zijwaarts gaat
-luu2z7	Haar topsnelheid in een bocht
-13ray70	Hoe ver ze vooruitgaat tot haar koers 90° is veranderd
 1hdw392	De zijwaartse afstand is de transfer; na 180° is het de tactische diameter.
 6arvl5	Wat is het vrijboord?
-2lnfxc	Hoe diep het schip onder water steekt
-16ez7kr	De breedte van het dek
-1807wm5	De hoogte van de zijkant van de dekslijn tot het water
 1pbnamm	Vrijboord is romp die als reserve boven water wordt gehouden.
 1r7ca1v	Waarom mag een schip in zoet water dieper laden?
 oef5tj	Zoet water is minder dicht, dus komt ze in zee weer omhoog
-jkru6x	Rivieren hebben geen golven
-ub43v8	Zoet water is zwaarder
 13yu98q	In het dichtere zeewater drijft ze hoger, terug tot haar zeewatermerk.
 1mgidtm	Het water raakt net de onderkant van het diepgangcijfer voor 8,40 m. Wat is de diepgang?
 14fu0oo	8,40 m
@@ -2820,9 +2753,7 @@ ub43v8	Zoet water is zwaarder
 16glc7p	8,50 m
 1xhkqco	Waar het water de onderkant van een cijfer raakt, is de diepgang dat cijfer. De cijfers zijn 10 cm hoog en staan 20 cm uit elkaar.
 1nppvw8	Wat is het algemeen alarm?
-1j0b07x	Eén lange stoot
 1gxrg4	Zeven of meer korte stoten en één lange
-1hwc98g	Drie korte stoten
 1f2w6k7	Iedereen trekt warme kleren en een reddingsvest aan en gaat naar de verzamelplaats.
 13xsskk	Welke kant kijkt iedereen op in een vrijevalsloep?
 ttusnm	Naar voren
@@ -2830,29 +2761,18 @@ ttusnm	Naar voren
 1x86uiu	Naar achteren
 qom0cv	Naar achteren kijkend worden ze in hun stoel gedrukt als de sloep het water raakt.
 4jpi51	Wat maakt een reddingsvlot los als het schip zinkt voor het vlot overboord is gegooid?
-o4aw1p	De radio van de kapitein
-1dquo9h	Een tijdschakelaar
 753xit	Een hydrostatische ontkoppeling
 15yuq1a	Een paar meter onder water laat ze de container los, en het vlot drijft op en blaast zich op.
 6exj03	Waarom landt een helikopter tegen de wind in?
-1m4duuf	De piloot kan beter zien
-y37znn	Hij verbruikt minder brandstof op de terugweg
-677i60	De rotor krijgt extra lift bij lage snelheid over de grond
 1678a9r	Lucht die over de rotor stroomt geeft lift, dus helpt tegenwind bij lage grondsnelheid.
 zon0nv	Hoe moeten passagiers de helikopter verlaten?
-1940o4o	Langs de staart
 1twc6r4	Naar voren, waar de piloot ze kan zien
-1gu14v7	Langs de kortste weg
 126u2at	Ze lopen nooit naar de staartrotor.
 1onzhu4	Wat laat de piloot zien uit welke richting de wind waait?
-nmr9ec	De H
 142w0w2	De windzak
-1otx57t	Het veiligheidsnet
 8v1eh1	De windzak wijst met de wind mee.
 6ox2om	Waarom draait het schip zo dat de loodsladder aan lijzijde hangt?
-18sofkf	Die kant ligt dichter bij de brug
 1txlzav	Die kant ligt uit de wind en de golven
-1trf30e	De loodsboot moet van voren komen
 2208fr	Aan lijzijde is het water rustiger voor de loodsboot en de klim.
 qy6zb0	Wat betekent vlag H?
 90z4mt	Ik heb een loods nodig
@@ -2865,8 +2785,6 @@ hpqhyo	De kapitein
 h267ab	De havenmeester
 1srb6ul	De loods adviseert; de kapitein houdt het bevel.
 1e85mpt	Wat houdt de opening van een sleepnet open?
-4d9c5e	Een stalen frame
-1pf2mc3	Alleen de snelheid van de trawler
 7ab71s	Water dat op de schuin staande borden duwt
 bo2g11	Het water duwt de borden uit elkaar; drijvers tillen de bovenkant van het net op.
 1aeck0w	Hoe snel sleept een trawler zijn net ongeveer?
@@ -2881,12 +2799,9 @@ amp3li	In de borden
 19hzips	De kuil is het nauwe uiteinde van het net.
 oiybdn	Wat is 84 in plaatsnummer 140384?
 1awo5je	De laag, aan dek
-qy4wf4	De bay
-14iqdxs	De rij
 194t51t	Bay 14, rij 03, laag 84: lagen vanaf 82 staan aan dek.
 1dt0vph	Waarom hoeven containers in het ruim niet gesjord te worden?
 hl9nau	De celgeleiders houden de stapels op hun plek
-1ilsuve	Ze zijn te zwaar om te bewegen
 wpbcir	De luiken drukken ze omlaag
 1d659jx	Staande stalen rails verdelen het ruim in cellen die elke stapel vasthouden.
 1b789oh	Waar komen zware containers in het stuwplan?
@@ -2895,14 +2810,10 @@ wpbcir	De luiken drukken ze omlaag
 1decxxz	Op de luiken
 w3esr	Zware containers laag en lichte hoog houden het schip stabiel.
 99b7yc	Wat is een blok?
-ptovl5	Een houten steun onder de kiel
-10sqiwr	Eén stalen plaat
 oaqyiv	Een groot stuk romp, gelast uit panelen
 4gi0wu	Panelen worden gelast tot doosvormige blokken, waarin de leidingen en kabels al zitten.
 1jb17x0	Wat is de kiellegging?
-23r2p3	De kiel schilderen
 volv06	Het eerste blok in het bouwdok plaatsen
-x3hpuz	De eerste reis van het schip
 laa0ym	Het wordt vaak gevierd met een ceremonie en een munt onder het blok.
 627jdg	Hoe gaat een schip dat in een dok is gebouwd voor het eerst drijven?
 xcy9cj	Kranen tillen het in zee
@@ -2915,18 +2826,10 @@ xcy9cj	Kranen tillen het in zee
 1owte3d	De uiteinden verliezen steun en zakken, dus buigt het midden omhoog.
 1jjfuk4	Wat gebeurt er met het dek als een schip opbuigt?
 1tfzm5c	Het wordt uit elkaar getrokken
-2z3xd4	Het wordt samengedrukt
-cgn86i	Niets
 17qm4fl	Het dek zit aan de buitenkant van de bocht, dus wordt het uitgerekt; de bodem wordt samengedrukt.
 lhw3ha	Waarom krijgen het dek en de bodem de dikste platen?
-m3hwtm	Ze worden het natst
-5ry1oz	Net als de flenzen van een I-balk dragen ze het grootste deel van de buiging
-mjefcs	Er wordt over gelopen
 jrhvp9	De romp werkt als één lange kokerbalk; de delen die het verst van het midden liggen, dragen het meeste van de buiging.
 2w9zan	Waarom gebruiken snelle veerboten vaak aluminium?
-ls2cag	Het weegt ongeveer half zoveel als staal voor dezelfde sterkte
-1w0wda0	Het is goedkoper dan staal
-12hhw5i	Het is makkelijker te lassen
 17o45q7	Minder gewicht betekent meer snelheid; aluminium kost meer en is moeilijker te lassen.
 1lfj4sa	Waarom worden mijnenjagers van composiet gebouwd?
 1xywdrb	Het is het sterkste materiaal
@@ -2934,24 +2837,15 @@ d6fd0d	Het brandt niet
 1wma059	Het is niet magnetisch
 1ym73qa	Een stalen romp zou magnetische mijnen laten afgaan.
 kk2xx4	Waarom worden staal en aluminium verbonden met een speciale overgangsstrip?
-ujc3c1	Ze zijn niet zomaar te lassen en corroderen als ze elkaar in zeewater raken
-15wcu4k	Zodat de verbinding er netjes uitziet
-1cjdc7b	Om gewicht te besparen
 or497f	Met de overgangsstrip kan elk metaal aan zijn eigen soort worden gelast.
 19ovym9	Wat heeft staal nodig om te roesten?
-8f0a2r	Alleen warmte
-197agu3	Alleen zonlicht
 1d8cp0b	Water en zuurstof
 auuyr3	Zout zeewater laat het veel sneller roesten.
 nzcwdi	Wat doet een opofferingsanode?
 xclzas	Ze corrodeert in plaats van het staal
-1f1ng1w	Ze laat de verf hechten
-umsmr4	Ze houdt zeepokken weg
 1p30x2y	Zink of aluminium corrodeert makkelijker dan staal en wordt dus opgeofferd.
 17td1ix	Waarom kost een begroeide romp geld?
-mwrnw4	Hij is zwaarder om in het dok op te tillen
 f63mpw	Hij is ruw, dus heeft het schip meer brandstof nodig
-1x2okr6	Hij verandert de kleur van het schip
 hqmqjh	Een begroeide romp kan voor dezelfde snelheid een derde meer brandstof nodig hebben.
 u9hdll	Momenten en zwaartepunt
 r5gxdx	Een kracht die op een afstand van een draaipunt werkt, geeft een draaiend effect, een moment: kracht maal afstand. Het oprichtend moment is het gewicht van het schip maal GZ. Het is hetzelfde idee als een wip.
@@ -3510,12 +3404,9 @@ tem3rh	Alleen het roer
 vja9zz	De giek
 hy3u8	De kiel werkt als een vleugel in het water en houdt de zijwaartse trek van de zeilen tegen.
 lzjbg6	De voorkant van het zeil klappert. Wat doet de bemanning?
-i6amoo	De schoot verder vieren
 tjjdjd	De schoot aantrekken tot het net ophoudt
 k8ns1l	Een klapperend voorlijk betekent dat het zeil te ver uit staat voor deze koers.
 1xqxwx7	Waarom kan een gijp gevaarlijk zijn?
-1b77eq4	Het jacht ligt ineens stil
-19jk72l	De kiel komt uit het water
 10t7b2u	De giek kan snel en hard overzwaaien
 1k63jx9	Daarom gaat eerst de schoot aan en houdt iedereen het hoofd laag.
 1pq9a3h	Een kracht ontbinden
@@ -3644,11 +3535,8 @@ t5lkp9	De grootste ligt bij {m}°. De IS Code vraagt 25° of meer. Teken de krom
 mazbu0	Wat zegt de TPC je?
 nd377k	Hoeveel ton het schip leeg weegt
 iwu53l	Hoeveel ton het schip één centimeter laat zakken
-d023a	Hoeveel centimeter het schip getrimd ligt
 k4x91i	TPC is ton per centimeter: de lading die nog één centimeter romp onder water brengt.
 1w6jtro	Om welk punt trimt een schip?
-12vh1w3	G, het gewichtszwaartepunt
-12o6rmv	De schroef
 bh65ku	F, het zwaartepunt van het waterlijnvlak
 19uzl9w	Als een gewicht naar voren verschuift, draait het schip om F: het ene einde zakt en het andere komt omhoog.
 4zx3s3	Twee schepen hebben hetzelfde onderwatervolume. Welk schip heeft de grootste BM?
@@ -3793,19 +3681,11 @@ h3r5au	Stel λ = L: v = √(g · L / 2π) = √({g} × {L} ÷ 2π) = {v} m/s.
 1lfvbrj	Vrachtschepen blijven ruim onder deze snelheid. Alleen snelle schepen met een slanke of planerende romp gaan erboven.
 xxd0mk	knopen
 qqjvnz	Wat remt een groot vrachtschip bij normale snelheid het meest?
-1r7l88z	De wind op het dekhuis
-1fcffmr	De golven die het maakt
 lofw11	De wrijving van het water langs de romp
 xgj6he	Bij normale snelheden is wrijving het grootste deel. De golven nemen het pas over als het schip harder vaart.
 urx5hw	Een schip verdubbelt zijn snelheid. Hoeveel vermogen heeft het ongeveer nodig?
-1drktae	Twee keer zoveel
-n2ya82	Ongeveer acht keer zoveel
-1gb575	Ongeveer vier keer zoveel
 ljm9rv	Vermogen groeit ruwweg met de derde macht van de snelheid: 2 × 2 × 2 = 8. Maakt het schip grote golven, dan is het nog meer.
 58fh0z	Waarom verbruikt een langzamer schip op dezelfde reis minder brandstof?
-7d37k2	De motor draait korter
-1cn9tk2	Het ligt hoger in het water
-p59d4s	Het heeft veel minder vermogen nodig, en dat weegt zwaarder dan de langere tijd
 dnnvd0	Het vaart langer, maar het vermogen daalt veel sneller dan de tijd toeneemt. De brandstof daalt ruwweg met het kwadraat van de snelheid.
 1jamndy	Vermogen
 anepsy	Vermogen is arbeid per seconde: kracht maal afstand gedeeld door tijd, dus kracht maal snelheid. Op de fiets voel je hetzelfde. Twee keer zo hard rijden kost veel meer dan twee keer zoveel inspanning, omdat de weerstand ook groeit.
@@ -3943,9 +3823,7 @@ szs7mz	Studieboek: volgelopen compartimenten, permeabiliteit, verloren drijfverm
 11y89x5	KM = {KB} + {BM} = {KM} m. G is niet verplaatst, dus GM = {KM} − {KG} = {GM} m.
 d0suyt	B komt hoger omdat ze dieper ligt, maar BM wordt kleiner omdat het waterlijnvlak kleiner is. De twee werken elkaar tegen.
 a6ha9f	Door een gat loopt de zee één ruim in. Waarom loopt het schip niet helemaal vol?
-13u6xhy	De lucht in het schip duwt het water naar buiten
 ypaqhd	Waterdichte schotten houden het water in dat ruim
-5xcny1	Staal is lichter dan water
 1oyb62x	De schotten verdelen de romp in aparte waterdichte ruimten, dus de andere blijven droog en houden haar drijvend.
 5zdlng	Hetzelfde ruim loopt twee keer vol: één keer leeg, één keer met lading erin. Wanneer zakt het schip dieper?
 16ebc6n	Als er lading in het ruim ligt
@@ -3953,9 +3831,6 @@ ypaqhd	Waterdichte schotten houden het water in dat ruim
 1o2ypft	Het maakt geen verschil
 bl1por	Lading neemt plaats in, dus er past minder water in. Bij het lege ruim gaat meer drijfvermogen verloren.
 1nteqrx	Waarom staat het aanvaringsschot vlak achter de boeg?
-atnta3	Om de ankerketting droog te houden
-n70sg3	De boeg wordt het vaakst geraakt, en dan loopt maar een kleine ruimte vol
-1gqe1na	Om het schip sneller te maken
 1ntghbw	Bij een aanvaring raakt de boeg het eerst beschadigd. Met het schot er vlak achter gaat weinig drijfvermogen verloren en trimt ze maar een beetje.
 1vjdl8a	De opwaartse kracht van het water is gelijk aan het gewicht van het verplaatste water. Een volgelopen ruimte verplaatst geen water. Het schip weegt evenveel als eerst, dus de rest van de romp moet dieper om evenveel water te verplaatsen.
 d6qs4b	Compartiment
@@ -4259,14 +4134,10 @@ v3evyj	Energie = {m} × {h} = {E} GJ.
 nctw75	Volume = {m2} ÷ {r2} = {V2} m³, ongeveer {x} keer zoveel.
 1pta1a1	In de praktijk nemen de tanks nog meer ruimte in: isolatie, lege ruimten rond de tank voor de veiligheid, en een tank wordt nooit tot de rand gevuld. Veel schepen nemen in plaats daarvan genoegen met een kleiner bereik.
 r3s109	Een kok wil 100 mijl uit de kust een plastic zak overboord gooien. Mag dat?
-13tegcc	Ja, voorbij 12 mijl
-o1rv8j	Ja, als hij klein is gesneden
 1o5ie0d	Nee, plastic mag nooit in zee
 r858lj	Plastic rot niet. Het valt uiteen in steeds kleinere stukjes die dieren opeten, dus geen enkele afstand is ver genoeg.
 tyu3ob	Waarom moet ballastwater worden behandeld?
 1giyndi	Het brengt levende wezens naar zeeën waar ze niet thuishoren
-19tvl70	Zout water beschadigt de haven
-1luvdyb	Het zit altijd vol olie
 m9nl07	Zonder hun natuurlijke vijanden kunnen nieuwe soorten zich snel verspreiden en de inheemse verdringen.
 19plija	Een schip vaart 10% langzamer. Hoeveel brandstof bespaart het ongeveer op de reis?
 1cpv876	Ongeveer 10%
@@ -4492,12 +4363,9 @@ w89gpk	Het schip wijst tegen de stroom in, naar links: {k}° − {u}° = {z}°.
 z02zgh	Over de grond vaart het √({V}² − {c}²) = {g} knopen.
 1kwx0il	Wanneer is het getij het grootst?
 p2n6lc	Als zon en maan langs dezelfde lijn trekken
-76ln1m	Bij halve maan
-gmsjsf	Alleen in de zomer
 659nnq	Bij nieuwe en volle maan trekken beide langs één lijn. Dat is springtij. Met het seizoen heeft het niets te maken.
 1nj2rm9	Een schip heeft weinig water onder de kiel. Wat helpt het snelst?
 1elf3p0	Langzamer varen
-1j916rx	Sneller varen
 1vebhf2	Squat groeit met het kwadraat van de snelheid. Bij de halve snelheid is er nog maar een kwart van over, dus het schip komt weer omhoog.
 wj1ebk	De kaart geeft 8 m aan en het getij is 3 m hoog. Hoe diep is het water?
 11xyumf	5 m
@@ -4616,8 +4484,6 @@ seuv47	Een met een grote GM
 mmkbpo	GM maakt niet uit
 1huifrz	Een grote GM trekt het schip krachtig rechtop, dus het schiet terug: een stijf schip. Met een kleine GM slingert het langzaam: een rank schip.
 t6fte0	Een schip slingert steeds meer omdat de golven in de maat komen. Wat moet de kapitein doen?
-1bgyrkr	Snelheid en koers houden
-1k0lqds	De bemanning naar één kant sturen
 4ezowc	Snelheid of koers veranderen
 1sd248h	Snelheid en koers bepalen hoe vaak het schip een golf ontmoet. Verander je een van beide, dan breek je het ritme.
 4o336b	Een schip vaart tegen de golven in. Hoe vaak ontmoet het ze, vergeleken met een schip dat stilligt?
@@ -4735,13 +4601,8 @@ bwk7ar	Stormen gebruiken {m} ÷ {B} = {y}.
 99n4xp	jaar
 18k70q5	Waaruit bestaan de bellen bij cavitatie?
 7z11zf	Waterdamp, omdat de druk heel laag is
-18pdmmm	Lucht die van het oppervlak wordt aangezogen
-xew87r	Uitlaatgas van de motor
 1h405dd	Waar de druk laag genoeg wordt, kookt water zelfs als het koud is.
 1bxsq48	Waarom zijn de hoeken van een luik rond?
-8ijj1q	In een scherpe hoek hoopt spanning zich op, en daar beginnen scheuren
-w5shp3	Zodat de bemanning zich niet bezeert
-1gwcml8	Om het luik lichter te maken
 1qlvbs8	Elke golf verandert de spanning. Waar die zich ophoopt in een scherpe hoek, kan een vermoeiingsscheur beginnen.
 6tb9rx	Dampdruk
 l2wtqt	De druk waarbij water kookt. Die is lager als het water kouder is: ongeveer 1,7 kPa bij 15 °C.
@@ -4873,18 +4734,12 @@ g8yo0b	Op {a} m van een klein stalen schip is het eigen veld van het schip {F} n
 1vs7qnb	{F} ÷ {m}³ = {F} ÷ {c} = {G} nT.
 1s3qd8u	Daarom merkt een mijn een schip pas als het dichtbij langskomt. Dichterbij dan ongeveer één scheepslengte klopt deze eenvoudige regel niet meer.
 uo9vtz	Waarom verandert het veld van een stalen schip als het draait?
-u1jaf6	De motor loopt anders
 ae1xv4	Het deel dat door de aarde komt, hangt af van de koers
-l4tnfi	Het staal verliest zijn magnetisme
 5om54g	Het aardveld houdt zijn richting terwijl het schip draait, dus het magnetiseert het schip in de lengte of dwars.
 1ceq16u	Wat doen demagnetiseringsspoelen?
-1418gwz	Ze maken van het schip een sterkere magneet
-js88f9	Ze zorgen dat de romp niet roest
 2rnswn	Ze maken een veld dat tegengesteld is aan dat van het schip
 bjqwn5	De twee velden heffen elkaar bijna op, dus een magnetische mijn merkt weinig.
 82aaqb	Wat is deperming?
-vyz6jh	De romp opnieuw verven
-3wjbwm	De spoelen eruit halen
 14x0ez7	Het blijvende magnetisme kleiner maken met sterke stoten
 slwoo3	De stoten gaan heen en weer en worden zwakker. De spoelen pakken aan wat er overblijft.
 1fv334b	Staal en brons raken elkaar in zeewater. Welk metaal lost op?
@@ -4893,9 +4748,7 @@ a3n9fd	Geen van beide
 1jh82t7	Het staal
 1q1ko9z	Staal staat zijn elektronen makkelijker af dan brons. Zink doet dat nog makkelijker, dus het beschermt het staal.
 1bghflu	Wat gebeurt er als de bescherming veel te sterk is?
-ow9tra	De romp wordt gladder
 1l83b07	Waterstof tilt de verf op en kan sterk staal laten scheuren
-ka0464	Niets, meer is altijd beter
 1eoyei8	Daarom blijft de referentie-elektrode meten en de regelkast bijstellen.
 1yo1acu	Elektromagneten
 yo7lyh	Stroom in een spoel maakt een magneetveld, en als je de stroom omdraait, draait het veld ook om. Twee even sterke velden in tegengestelde richting heffen elkaar op. Demagnetiseren is precies dat, op de schaal van een schip.
@@ -4997,3 +4850,152 @@ amfx9j	Het schip van boven, met de boeg omhoog: haar roer, de duw van de boegsch
 qp96f1	Toetsen: ← en → sturen, ↑ en ↓ laten de motor vooruit en achteruit draaien, 0 stopt hem, 1 en 2 duwen de boeg naar bakboord en naar stuurboord, C verandert het beeld, U het weer, J het tijdstip, X versnelt de tijd, F is volledig scherm, O is geluid, E toont de oefeningen, G laat zien hoe een oefening gaat, P pauzeert, Backspace begint opnieuw. Klik eerst op het beeld.
 48ukam	Een zeiljacht van 15 m en een zware kustvaarder op open water, in 3D. Er zijn geen punten: neem het roer en kijk wat ze doen.
 e4c6zg	°/min
+v690pt	Het water neemt aan één kant het magnetisme weg
+k5u5st	Het blijvende deel draait om in het staal
+1jasg40	Ze halen het magnetisme voorgoed uit de stalen romp
+fbd8c9	Ze schermen het kompas af van de motor en de generatoren
+11fxxha	Het veld meten met sensoren op de zeebodem
+1g0bzqn	De stroom in de spoelen aanpassen aan de koers
+19qmjsx	Snelheid en koers houden tot het overgaat
+11ru7yy	De bemanning naar de hoge kant sturen
+ksu7x7	Als de maan half is en hoog aan de hemel staat
+4tqbcj	In de zomer, als de zon het hoogst staat
+ojgdmu	Sneller varen om er eerder voorbij te zijn
+7wlyn2	Het roer heen en weer draaien
+1mxbtg	Ja, verder dan 12 zeemijl uit de kust
+48zk37	Ja, als hij in kleine stukjes is gemalen
+8spzcr	Het is zouter dan het water in de meeste havens
+13zzj88	Het heeft in de tanks zijn zuurstof verloren, dus vissen stikken erin
+ayvvbj	De lucht in het ruim houdt het water buiten
+gslc5	De pompen houden het water bij
+1o7gx3z	Zodat bij een klap op de boeg maar een kleine ruimte volloopt
+1vz79tw	Zodat de ankerketting eraan kan hangen
+1co77ft	Zodat de boeg sterk genoeg is om ijs te breken
+80q5ui	De wind op de romp en het dekhuis
+13sfajg	De golven die ze bij boeg en hek maakt
+lt1m51	Ongeveer 8 keer zoveel
+1a9n083	Ongeveer 2 keer zoveel
+8elr0x	Ongeveer 4 keer zoveel
+lve3oh	Het vermogen daalt meer dan de tijd toeneemt
+6nta2d	Haar motor verbrandt de brandstof vollediger bij lage snelheid
+19k9vaa	De stroming draagt haar over een groter deel van de weg
+1d5plff	Hoeveel centimeter de boeg dieper ligt
+1wjbj3z	G, het zwaartepunt van het schip
+1wzvbui	B, het middelpunt van het volume onder water
+9yk2iz	Voorkomen dat het schip langs de kade naar voren schuift
+1lzhynm	Haar vasthouden als de wind haar wegblaast
+ivxoql	Elke lijn mag maar een paar uur op dezelfde bolder blijven
+fzipd6	De schroef blijft draaien en duwt haar langs de kade
+1gjcf6b	Haar motor kan vlak bij een kade niet achteruit
+1his24w	Haar ankers zouden haar ervan wegtrekken
+1qvhd4d	Een klein roer onder de boeg, voor lage snelheid
+1wy4f9z	Een lier op de boeg die haar naar de kade trekt
+1v7cbxy	Zodra het schip de stootwillen raakt
+mq35ns	Als de loods van boord is
+1x7idju	Beide houden hun koers en minderen vaart
+3aoe5s	Het schip dat het andere aan bakboord heeft
+1q3i2s9	Het schip dat kleiner is en makkelijker kan draaien
+1l6vmjp	Het water sluit zich achter het hek en duwt haar vooruit
+bxuaqu	Het weggeworpen water duwt tegen het water achter haar
+4fb890	De roerkoning
+rodvli	Het lager in de schroefaskoker
+1dov7iv	Het water is te kalm om ertegen te duwen
+s6hl7r	Het draait langzamer als het schip langzaam vaart
+9m89g1	Lucht die de bladen omlaag zuigen
+ecdu0g	Waterdamp, omdat de bladen heel heet worden
+5td60o	Net genoeg om de zeebodem te raken
+148qnnl	Ongeveer anderhalf keer de diepte van het water
+1yr4sa6	Houdt de boeg omlaag, zodat het schip minder stampt
+lk3wfm	Voorkomt zwaaien als de wind draait
+176zkym	Dwars op de stroom, om sneller te stoppen
+1hqiul	Van de wind af, met de stroom achter zich
+17pz0yk	Om de schroef en het roer onder water te brengen
+10yv72w	Om de resten van de lading uit de ruimen te spoelen
+lri661	Om de romp en de motor te koelen
+t9c2gl	Zodat het de haven niet zout maakt
+1kv5dhq	Zodat de pompen en leidingen niet roesten
+110ajsd	De lading schuift naar de lage kant
+aag8wk	Het schip wordt aan de lage kant zwaarder
+1oxfycf	Het schip zakt dieper maar blijft rechtop
+1l1plim	Om de vijzels tijdens het werk te koelen
+15mkekm	Om de romp stil te houden terwijl de poten zakken
+8wzv4n	De lege ruimte in de poten
+calor6	De ruimte tussen romp en boortoren
+1ygijtl	Water dat uit het lagere kanaal omhoog wordt gepompt
+1j9tly6	Water dat het schip naar binnen duwt
+1jvcqgi	Zodat het volgende schip ervoor kan wachten
+1ly6e2r	Zodat het schip niet uit de kolk terug kan drijven
+up3c6c	De bovenste deur gaat beetje bij beetje open
+1f0oz0r	De kolk wordt leeggepompt in het hogere kanaal
+1usfgzk	Om het gewicht van de boorstreng te verdelen
+1men0w5	Om te voorkomen dat het platform op de golven op en neer gaat
+1ey5diw	In het ruim onder haar dek
+13o6iqk	De sleper vaart weg tot de lijn strak staat
+o8gwmj	Duikers maken de ketting op de zeebodem korter
+1p3mcy1	Het gas duwt de olie eruit, dus pompen zijn niet nodig
+lwkxkb	Het gas houdt de olie warm en goed te verpompen
+culsnc	De tanks moeten onderweg worden gewassen
+zby5b2	Het zeewater houdt de tanks vrij van gas
+56r8ua	Zodat het uit de buurt van hellingen en deuren blijft
+nip7u	Zodat de banden niet slijten op het stalen dek
+4h7n86	Om de hellingen op zee waterdicht te kunnen sluiten
+1dr7cz1	Om regenwater van de dekken te laten lopen
+14goc86	Naar binnen, naar de binnenkant van de draai
+1yhdvgg	Het blijft stil, alleen de boeg beweegt
+1ja3bgl	Een punt precies halverwege boeg en hek
+19vg6u7	Een punt helemaal achteraan, vlak naast het roer
+174jx5p	Hoe ver ze vooruitgaat voordat ze 90° is gedraaid
+w544ql	Hoe ver ze opzij ligt nadat ze 90° is gedraaid
+povios	Hoe breed haar cirkel is nadat ze 360° is gedraaid
+1yce919	De hoogte van het water tot aan de dekslijn
+1kexlge	De diepte van het water tot aan de kiel
+1k2gr4x	De afstand van het dek tot het luik
+gvpeu6	Rivieren hebben geen hoge golven, dus minder vrijboord is daar genoeg
+16e7r7q	Zoet water is dichter, dus het draagt meer gewicht
+lihhyn	Eén lange stoot, elke twee minuten herhaald
+u9pz8s	Drie korte en drie lange stoten
+14ra0dg	Een signaal van de brug
+102e3ig	Een tijdklok in de container
+vk3e2	De wind geeft de rotor extra draagkracht
+1yeqemw	De wind helpt de motoren te koelen
+1xz5nup	De piloot kan dan de boeg van het schip zien
+1s9pfko	Naar de staart, weg van de hoofdrotor
+1c5ij0z	Meteen naar de trap, de kortste weg
+1mqa0ml	De grote H op het dek
+10azep7	De groene lichten aan de rand
+ag0e0s	Die is dichter bij de brug en de kapitein
+gx4035	De loodsboot moet altijd van bakboord komen
+f9ldq9	De twee kabels, die elk een andere kant op trekken
+1xs618w	Het gewicht van de vis in het net
+12i1p9d	De bay, dicht bij de boeg
+1ogon2o	De rij, aan bakboord
+4adv	Ze zijn zwaarder dan die aan dek
+838jwq	Een houten steun waar de kiel op rust
+l2t0am	Een stapel stalen platen, nog niet gesneden
+dmwq8g	De laatste plaat in de bodem lassen
+zthy5i	Het schip voor het eerst laten drijven
+1ap46ga	Het wordt samengedrukt
+1l2kmm9	Het schuift naar de boeg
+17gsolm	Ze dragen het grootste deel van de buiging
+pmowq	Ze moeten de regen en de zee buiten houden
+qf3vgs	Ze roesten sneller dan de zijden
+z72wac	Bij een scherpe hoek ontstaan makkelijk scheuren
+h0hoo6	Ronde platen zijn goedkoper te snijden
+1dtej6z	Regenwater loopt makkelijker weg
+1yhvjpd	Het weegt minder bij dezelfde sterkte
+1n6y10r	Het is goedkoper en makkelijker te lassen dan staal
+1pocae4	Het is bij brand sterker dan staal
+1uvahr	De twee metalen kun je niet aan elkaar lassen
+1muz6pv	De strip houdt het lawaai van de motoren tegen
+7382qw	Door de strip kan de opbouw buigen
+p82k6n	Warmte en droge lucht
+10fzzjq	Zout en zonlicht
+1a0ydq6	Ze laat de verf beter hechten
+13fx2ca	Ze houdt zeepokken van de romp
+75yg5z	Hij roest, dus de platen moeten elk jaar nieuw
+9sjcfx	Hij is glad, dus de slepers kunnen het schip niet houden
+1tbsc3q	De bronzen schroef lost op in plaats van het staal
+1df7vyu	Het staal gaat roesten, sneller dan zonder bescherming
+yn1twj	De schoot vieren tot het hele zeil klappert
+xar6j4	Het jacht stopt en drijft achteruit
+19omel2	De kiel kan uit het water komen

@@ -1641,18 +1641,18 @@ g8yo0b	At {a} m from a small steel ship her own field is {F} nT. How large is it
 1vs7qnb	{F} ÷ {m}³ = {F} ÷ {c} = {G} nT.
 1s3qd8u	That is why a mine notices a ship only when she passes close by. Nearer than about the length of the ship this simple rule no longer works.
 uo9vtz	Why does the field of a steel ship change when she turns?
-u1jaf6	The engine runs differently
+v690pt	The water takes away the magnetism on one side
 ae1xv4	The part caused by the Earth depends on her course
-l4tnfi	The steel loses its magnetism
+k5u5st	The permanent part turns round inside the steel
 5om54g	The Earth's field keeps its direction while the ship turns, so it magnetises her along or across.
 1ceq16u	What do degaussing coils do?
-1418gwz	They make the ship a stronger magnet
-js88f9	They stop the hull from rusting
+1jasg40	They make the steel hull lose its magnetism for good
+fbd8c9	They shield the compass from the engine and generators
 2rnswn	They make a field opposite to the ship's own
 bjqwn5	The two fields nearly cancel, so a magnetic mine notices little.
 82aaqb	What is deperming?
-vyz6jh	Painting the hull again
-3wjbwm	Taking the coils out
+11fxxha	Measuring the field with sensors on the seabed
+1g0bzqn	Adjusting the current in the coils to the course
 14x0ez7	Making the permanent magnetism smaller with strong pulses
 slwoo3	The pulses go back and forth and get weaker. Coils then deal with what is left.
 12bivg1	Which ship rolls back and forth most quickly?
@@ -1661,8 +1661,8 @@ seuv47	One with a large GM
 mmkbpo	GM makes no difference
 1huifrz	A large GM pulls her upright strongly, so she snaps back: a stiff ship. With a small GM she rolls slowly: a tender ship.
 t6fte0	A ship rolls more and more because the waves come in step with her. What should the master do?
-1bgyrkr	Keep speed and course
-1k0lqds	Move the crew to one side
+19qmjsx	Keep speed and course until it passes
+11ru7yy	Send the crew to the high side
 4ezowc	Change speed or course
 1sd248h	Speed and course decide how often she meets a wave. Changing either breaks the rhythm.
 4o336b	A ship sails into the waves. How often does she meet them, compared with a ship lying still?
@@ -1672,12 +1672,13 @@ m0j6c0	More often
 1l82ke2	She moves towards the waves, so the crests follow each other faster. With the waves from behind it is the other way round.
 1kwx0il	When is the tide largest?
 p2n6lc	When Sun and Moon pull along the same line
-76ln1m	At half moon
-gmsjsf	Only in summer
+ksu7x7	When the Moon is half full and high in the sky
+4tqbcj	In summer, when the Sun stands highest
 659nnq	At new moon and full moon both pull along one line. That is the spring tide. It has nothing to do with the season.
 1nj2rm9	A ship has little water under her keel. What helps most quickly?
 1elf3p0	Slow down
-1j916rx	Speed up
+ojgdmu	Speed up to get past sooner
+7wlyn2	Turn the rudder from side to side
 1vebhf2	Squat grows with the square of the speed. At half the speed only a quarter of it is left, so she rises again.
 wj1ebk	The chart shows 8 m and the tide is 3 m high. How deep is the water?
 11xyumf	5 m
@@ -1685,14 +1686,14 @@ wj1ebk	The chart shows 8 m and the tide is 3 m high. How deep is the water?
 1mwzijs	11 m
 1mss8ad	The chart gives the depth below chart datum. The height of the tide comes on top.
 r3s109	A cook wants to throw a plastic bag overboard, 100 miles from land. Is that allowed?
-13tegcc	Yes, beyond 12 miles
-o1rv8j	Yes, if it is cut small
+1mxbtg	Yes, beyond 12 nautical miles from land
+48zk37	Yes, if it is ground into small pieces
 1o5ie0d	No, plastic may never go into the sea
 r858lj	Plastic does not rot. It breaks into ever smaller pieces that animals eat, so no distance is far enough.
 tyu3ob	Why must ballast water be treated?
 1giyndi	It carries living things to seas where they do not belong
-19tvl70	Salt water damages the harbour
-1luvdyb	It is always full of oil
+8spzcr	It is saltier than the water in most harbours
+13zzj88	It has lost its oxygen in the tanks, so fish would suffocate in it
 m9nl07	Without their natural enemies, new species can spread fast and push out the local ones.
 19plija	A ship sails 10% slower. About how much fuel does she save on the trip?
 1cpv876	About 10%
@@ -1700,9 +1701,9 @@ m9nl07	Without their natural enemies, new species can spread fast and push out t
 1vyq4dk	About 27%
 oqkw1y	The power falls by about 27%, but the trip takes 11% longer. Together that leaves about 81% of the fuel.
 a6ha9f	A hole lets the sea into one hold. Why does the ship not fill up completely?
-13u6xhy	The air in the ship pushes the water out
+ayvvbj	The air trapped in the hold keeps the water out
 ypaqhd	Watertight bulkheads keep the water in that hold
-5xcny1	Steel is lighter than water
+gslc5	The pumps keep up with the water coming in
 1oyb62x	The bulkheads divide the hull into separate watertight spaces, so the others stay dry and keep her afloat.
 5zdlng	The same hold floods twice: once empty, once with cargo in it. When does the ship sink deeper?
 16ebc6n	When the hold has cargo in it
@@ -1710,33 +1711,33 @@ ypaqhd	Watertight bulkheads keep the water in that hold
 1o2ypft	It makes no difference
 bl1por	Cargo takes up room, so less water fits in. Of the empty hold, more buoyancy is lost.
 1nteqrx	Why does the collision bulkhead stand close behind the bow?
-atnta3	To keep the anchor chain dry
-n70sg3	The bow is hit most often, and only a small space then floods
-1gqe1na	To make the ship faster
+1vz79tw	So that the anchor chain can hang from it
+1o7gx3z	So that a hit on the bow floods only a small space
+1co77ft	So that the bow is strong enough to break ice
 1ntghbw	In a collision the bow is damaged first. With the bulkhead close behind it, little buoyancy is lost and she trims only a little.
 qqjvnz	What holds a big cargo ship back most at her normal speed?
-1r7l88z	The wind on the deckhouse
-1fcffmr	The waves she makes
+80q5ui	The wind on the hull and the deckhouse
+13sfajg	The waves she makes at the bow and stern
 lofw11	Friction of the water along the hull
 xgj6he	At normal speeds friction is the largest part. The waves take over only when she goes faster.
 urx5hw	A ship doubles her speed. About how much more power does she need?
-1drktae	Twice as much
-n2ya82	About eight times as much
-1gb575	About four times as much
+1a9n083	About 2 times as much
+lt1m51	About 8 times as much
+8elr0x	About 4 times as much
 ljm9rv	Power grows roughly with the cube of the speed: 2 × 2 × 2 = 8. When she makes big waves, it is even more.
 58fh0z	Why does a slower ship burn less fuel on the same voyage?
-7d37k2	Her engine runs for a shorter time
-1cn9tk2	She floats higher in the water
-p59d4s	She needs far less power, which outweighs the longer time
+6nta2d	Her engine burns fuel more completely at low speed
+19k9vaa	The current carries her for a larger part of the way
+lve3oh	The power falls more than the time grows
 dnnvd0	She sails longer, but the power falls much faster than the time grows. The fuel falls roughly with the square of the speed.
 mazbu0	What does TPC tell you?
 nd377k	How many tonnes the ship weighs empty
 iwu53l	How many tonnes sink the ship one centimetre
-d023a	How many centimetres the ship is trimmed
+1d5plff	How many centimetres she is down by the bow
 k4x91i	TPC is tonnes per centimetre: the load that puts one more centimetre of hull under water.
 1w6jtro	About which point does a ship trim?
-12vh1w3	G, the centre of gravity
-12o6rmv	The propeller
+1wjbj3z	G, the centre of gravity of the ship
+1wzvbui	B, the centre of the underwater volume
 bh65ku	F, the centre of the waterplane
 19uzl9w	When a weight moves forward, the ship turns about F, so one end goes down and the other comes up.
 4zx3s3	Two ships have the same underwater volume. Which one has the larger BM?
@@ -1745,32 +1746,32 @@ de3e1o	The one with the narrower waterplane
 17lvb9f	The one with the wider waterplane
 mnijbm	BM = I / ∇, and in I the breadth counts cubed. A wider waterplane moves the buoyancy further when she heels.
 1du1zqr	What do fenders do when a ship comes alongside?
-1yr958q	Pull the ship towards the quay
-5nzzsr	Stop the ship moving ahead
+9yk2iz	Stop the ship moving ahead along the quay
+1lzhynm	Hold her in when the wind blows her off
 ubk9gr	Take the bump and keep the hull off the quay
 6er1iv	Fenders sit between the hull and the quay edge, take the bump and keep the steel apart.
 1dpxstu	Which lines stop the ship moving ahead or astern along the quay?
 3fxx8v	Head and stern lines only
 ki7cmz	Springs run along the ship's side, so they hold her against moving forward or back.
 4kc080	Why do the crew keep checking the lines in port?
-oah58t	Lines get shorter when they are wet
+ivxoql	Each line may stay on the same bollard for only a few hours
 1h4japd	The ship rises and falls with the tide and with loading
-yqejzz	The law asks for new lines every hour
+fzipd6	The propeller keeps turning and pushes her along the quay
 d2isl0	As the ship moves up and down, lines go slack or too tight, so they must be tended.
 1ashd56	Why does a big ship need help to move sideways onto a berth?
-3vcswk	Her engine cannot go astern
+1gjcf6b	Her engine cannot go astern near a quay
 iebxaf	Her rudder cannot push her sideways
-1ertv0v	Berths are too shallow for her
+1his24w	Her anchors would pull her away from it
 164srpq	A big ship cannot move sideways on her own rudder, so a tug and the bow thruster push her.
 4c9ut4	What is a bow thruster?
-xg93gy	A small anchor at the bow
+1qvhd4d	A small rudder under the bow, used at low speed
 6pt3d9	A propeller in a tunnel across the bow
-1y8jkk9	A rope that pulls the bow in
+1wy4f9z	A winch on the bow that pulls her to the quay
 i32r47	It throws water out to one side, so the bow moves the other way.
 clj28r	When does the tug let go?
-1mobypm	As soon as the ship stops
+1v7cbxy	As soon as the ship touches the fenders
 11i23ht	Once the ship is held by her lines
-sox8i0	Before the ship reaches the berth
+mq35ns	When the pilot has left the ship
 k2miqq	The first lines go ashore, and the tug lets go once the ship is held.
 1tj52a8	At night you see only another ship's red light. Which side of her are you looking at?
 2e2usm	Her port side
@@ -1780,60 +1781,60 @@ k2miqq	The first lines go ashore, and the tug lets go once the ship is held.
 g00chp	Two power-driven ships meet head-on. What do they both do?
 4hdt6e	Turn to starboard and pass port to port
 hquqzx	Turn to port and pass starboard to starboard
-1szpb5a	Both stop
+1x7idju	Both keep their course and slow down
 bnrf9o	Both alter course to starboard, so they pass port side to port side.
 b8y40v	Two power-driven ships are crossing. Which one gives way?
 1r698lt	The one that has the other on her starboard side
-3j4h9c	The bigger one
-1r4nqx9	The faster one
+3aoe5s	The one that has the other on her port side
+1q3i2s9	The one that is smaller and can turn more easily
 l63juh	She sees the other ship's red light, turns to starboard and passes astern.
 1rz8qj6	Why does a ship move forward when the propeller pushes water aft?
-194dh7	The water pulls the ship along
+1l6vmjp	The water closes in behind the stern and pushes her along
 4sp5hg	The water pushes the propeller forward with an equal force
-1iq1fbc	The shaft pushes on the seabed
+bxuaqu	The water thrown aft pushes on the water behind her
 1h4m8x	Every push has an equal and opposite push back: that reaction is the thrust.
 131ms4w	Which part passes the thrust from the shaft to the hull?
-1qgjzeu	The rudder
-9f9ujo	The stern tube
+4fb890	The rudder stock
+rodvli	The bearing in the stern tube
 7smivk	The thrust bearing
 9fsu7j	The thrust bearing takes the push of the shaft and passes it to the hull.
 1axfmwt	Why does the rudder do little at very low speed?
-6pagv1	It is too small
+1dov7iv	The water is too calm to push on it
 xkvsjq	Little water flows past it
-bxvcla	The engine is switched off
+s6hl7r	It turns more slowly when the ship is slow
 97fjpv	The rudder works by bending the stream of water; with little flow there is little force.
 18k70q5	What are the bubbles of cavitation made of?
 7z11zf	Water vapour, because the pressure is very low
-18pdmmm	Air sucked down from the surface
-xew87r	Exhaust gas from the engine
+9m89g1	Air, sucked down by the blades
+ecdu0g	Water vapour, because the blades get very hot
 1h405dd	Where the pressure falls low enough, water boils even when it is cold.
 11l4msj	How much chain is usually paid out?
-1qhwiym	Exactly the depth of the water
+5td60o	Just enough to reach the seabed
 1h65w5o	Several times the depth of the water
-b9lpc3	Half the depth of the water
+148qnnl	About half as much again as the depth of the water
 1s2m59d	Most of the chain should lie on the seabed, so it takes several times the depth.
 134xe79	What does the chain lying on the seabed do?
-1t0hdwv	Stops the ship turning with the wind
+1yr4sa6	Holds the bow down, so the ship pitches less
 ncmnaw	Keeps the pull on the anchor flat, so it digs in
-1pr5lb6	Holds the bow down
+lk3wfm	Stops the ship swinging as the wind turns
 1ot3f47	A flat pull makes the anchor dig in; an upward pull would lift it out.
 pezm48	Which way does the ship head when she anchors?
 dlnftp	Into the current or the wind
-1sjylvm	Across the current
-17jr7hn	With the wind behind her
+176zkym	Across the current, to stop more quickly
+1hqiul	Away from the wind, with the current behind her
 1bpsvdo	Heading into the current or the wind, she can stop over the spot and drift back to lay out the chain.
 4y1y2v	Why does an empty ship take on ballast water?
-197abgo	To sit deeper and steadier, with the propeller under water
-vbw53v	To clean her tanks
-xjokmu	To make her faster
+17pz0yk	To bring the propeller and rudder under water
+10yv72w	To wash the last cargo out of the holds
+lri661	To cool the hull and engine on the voyage
 1yoxdon	An empty ship floats high; ballast brings her down so she is steady and the propeller and rudder work.
 ujcbyd	Too much cargo in the middle of the ship bends the hull. What is this called?
 1nrbkxl	Heeling
 1nc68gb	The middle goes down: sagging. Too much weight at the ends gives hogging.
 5a639s	Why is ballast water from another port treated before it is pumped out?
-rtklma	So it weighs less
+t9c2gl	So it does not make the harbour salty
 eegm35	So it does not carry sea life to a new place
-140j00u	So the pumps last longer
+1kv5dhq	So that the pumps and pipes do not rust
 h79kmc	Animals and plants from one sea can do harm in another, so ballast water is treated.
 t68933	Through which point does the whole weight of the ship act?
 1snnf0w	The centre of buoyancy, B
@@ -1842,13 +1843,13 @@ t68933	Through which point does the whole weight of the ship act?
 kxmysx	All the weight on board acts straight down through G.
 194r89z	When the ship heels, why does the centre of buoyancy B move?
 1dkqp35	The underwater shape changes
-yqmwui	The cargo slides
-20x7pb	The ship gets heavier
+110ajsd	The cargo slides to the low side
+aag8wk	The ship gets heavier on the low side
 ftmj65	More of the hull goes under water on the low side, so B moves that way.
 1tx23n4	What can happen if G rises above M?
 17pm9rl	The ship heels further over and can capsize
 1o8k1nj	The ship comes upright faster
-13jaez	Nothing changes
+1oxfycf	The ship sinks deeper but stays upright
 16ewdp9	With G above M, weight and buoyancy turn the ship further over instead of back.
 fh41aj	How does a jack-up rig get to a new drilling site?
 cz40ku	It sails on its own engines
@@ -1856,48 +1857,48 @@ p4f8ke	It walks on its legs
 120jnb3	Tugs tow it
 2hrigo	It has no engines to sail far, so tugs tow it like a barge.
 w24b7h	Why does the hull take on ballast before it jacks up?
-9mva5j	To make the hull lighter
-bxjugb	To clean the legs
+1l1plim	To cool the jacking units while they work
+15mkekm	To keep the hull steady while the legs go down
 142g97d	To press the legs firmly into the seabed
 p8anyu	The extra weight, the preload, tests and sets the legs before the hull is lifted.
 1sfu66v	What is the air gap?
 pd3qyo	The clearance between the waves and the hull
-1wbh26	The space inside the legs
-pabww1	The gap between two rigs
+8wzv4n	The empty space inside the legs
+calor6	The gap between hull and derrick
 1qq56j5	The hull is raised high enough that the biggest waves pass underneath.
 5wdu2k	What fills the lock chamber when a ship goes up?
-16u0rxa	Big pumps
+1ygijtl	Water pumped up from the lower canal
 vjkim5	Water flowing down from the higher canal
-3m703l	Rain and rivers
+1j9tly6	Water pushed in by the entering ship
 1qbia39	No pumps are needed: the water runs downhill by itself through tunnels.
 9q0q8p	Why is the lower gate closed before the chamber fills?
 w3gmrh	So the water cannot run out to the lower canal
-dbnjwf	To stop other ships coming in
-hk1w8y	To hold the ship still
+1jvcqgi	So the next ship can wait in front of it
+1ly6e2r	So the ship cannot drift back out of the chamber
 rpqjlf	Shut on both sides, the chamber can fill up to the higher level.
 14i5tk9	How does a ship go down through a lock?
-ku32zv	The ship is lowered by cranes
+up3c6c	The upper gate is opened a little at a time
 32kqe9	The chamber is emptied into the lower canal
-1s76as8	The chamber is pumped dry
+1f0oz0r	The chamber is pumped empty into the higher canal
 1ixbj0h	It works the other way round: water flows out to the lower canal and the ship floats down.
 zhzf5s	Why do many floating drilling rigs use eight or more anchors?
 15y2fpt	To be held in place in every direction
-xk27ph	Because one anchor is too heavy
-tzluq4	To stop the rig sinking
+1usfgzk	To share the weight of the drill string
+1men0w5	To stop the rig moving up and down in the waves
 bxdy8c	Anchors spread out all around hold the rig against wind and current from any side.
 10y00u6	Where does the anchor handling tug carry the anchor?
 lor7lq	Hanging from her bow
-18d6w9v	Inside her hold
+1ey5diw	In the hold under her deck
 1ohqkvx	On her open aft deck
 1pev952	The rig's crane passes the anchor down to the AHTS's open aft deck.
 1mxycrg	How is the mooring line made tight at the end?
-1fptdw2	The tug pulls harder
+13o6iqk	The tug steams away until the line is tight
 1s05g8k	The rig's winch heaves in the chain
-pat7zo	Divers tighten it
+o8gwmj	Divers shorten the chain on the seabed
 k8750v	The rig heaves in until the anchor digs in and the line is tight.
 buljp8	Why is inert gas blown into a tanker's cargo tanks?
-18ybzn0	To push the oil out faster
-1o7ozyf	To keep the oil warm
+1p3mcy1	The gas pushes the oil out, so no pumps are needed
+lwkxkb	The gas keeps the oil warm and easy to pump
 d97x2k	Oil vapour mixed with air can explode
 lnn51m	Inert gas has very little oxygen, so the vapour above the oil cannot burn.
 zmgm1x	Whose pumps push the oil ashore when a tanker discharges?
@@ -1906,8 +1907,8 @@ zmgm1x	Whose pumps push the oil ashore when a tanker discharges?
 c83b63	No pumps: it flows by itself
 pkjngz	To discharge, the ship's pumps push the oil ashore; to load, the pumps ashore push it on board.
 sh8ok3	Why does an empty tanker take on ballast for her next voyage?
-1itu4v7	To clean the cargo tanks
-1czxg0i	To carry water to the next port
+culsnc	The tanks must be washed on the way
+zby5b2	The sea water keeps the tanks free of gas
 1w9iybb	Empty, she floats much higher
 1uqagrl	Ballast brings her down to a safe draught for the voyage.
 1hzlgq8	What does a ro-ro ship carry?
@@ -1917,37 +1918,38 @@ gwv5s4	Cargo on wheels
 12waqvt	Ro-ro means roll-on, roll-off: cars, trucks and trailers drive on and off.
 1c8rlyb	Why is every vehicle lashed to the deck?
 w8ishs	So it cannot shift when the ship rolls
-1qfis1z	So it cannot be stolen
-1g4ossb	To keep it clean
+56r8ua	So it stays clear of the ramps and doors
+nip7u	So the tyres do not wear on the steel deck
 16uodao	A load that shifts at sea can damage the ship and make her heel.
 1ewhyea	Why can some decks be raised or lowered?
-1yr20l2	To make the ship lighter
+4h7n86	To let the ramps close watertight at sea
 1wbhoqu	To make room for tall trucks and machinery
-1m4vort	To load faster
+1dr7cz1	To let rainwater run off the decks
 tp70df	Moving the decks changes the height between them.
 xphwj7	When the rudder is put hard over, which way does the stern first swing?
-6qw64n	Into the turn
+14goc86	In, towards the inside of the turn
 17o0lmf	Out, away from the turn
-1cxkeml	It does not move
+1yhdvgg	It stays still, and only the bow moves
 qkr9lz	The water on the rudder pushes the stern sideways, away from the turn.
 flmz4a	About which point does a ship going ahead turn?
 1dr4gvm	A point about a third of her length from the bow
-19fjfpd	Her middle
+1ja3bgl	A point exactly halfway between bow and stern
+19vg6u7	A point at the stern, beside the rudder
 1lwkudu	That point is the pivot point: the bow swings in and the stern swings wide.
 14akfs5	What is the advance?
-lp11jb	How far she moves sideways
-luu2z7	Her top speed in a turn
-13ray70	How far she goes ahead by the time her heading has changed 90°
+w544ql	How far to the side she is after turning 90°
+povios	How wide her circle is after she has turned 360°
+174jx5p	How far ahead she goes before she has turned 90°
 1hdw392	The sideways distance is the transfer; after 180° it is the tactical diameter.
 6arvl5	What is the freeboard?
-2lnfxc	The depth of the ship under water
-16ez7kr	The width of the deck
-1807wm5	The height of the side from the deck line down to the water
+1kexlge	The depth from the water down to the keel
+1k2gr4x	The distance from the deck to the hatch
+1yce919	The height from the water up to the deck line
 1pbnamm	Freeboard is hull kept above the water, as a reserve.
 1r7ca1v	Why may a ship load deeper in fresh water?
 oef5tj	Fresh water is less dense, so she rises again in the sea
-jkru6x	Rivers have no waves
-ub43v8	Fresh water is heavier
+gvpeu6	Rivers have no high waves, so less freeboard is enough there
+16e7r7q	Fresh water is denser, so it carries more weight
 13yu98q	In the denser sea water she floats higher, back to her sea water mark.
 1mgidtm	The water just touches the bottom of the draught figure for 8.40 m. What is the draught?
 14fu0oo	8.40 m
@@ -1955,9 +1957,9 @@ ub43v8	Fresh water is heavier
 16glc7p	8.50 m
 1xhkqco	Where the water touches the bottom of a figure, the draught is that figure. The figures are 10 cm high and 20 cm apart.
 1nppvw8	What is the general alarm?
-1j0b07x	One long blast
+lihhyn	One long blast, repeated every two minutes
 1gxrg4	Seven or more short blasts and one long blast
-1hwc98g	Three short blasts
+u9pz8s	Three short blasts and three long blasts
 1f2w6k7	Everyone puts on warm clothes and a lifejacket and goes to the muster station.
 13xsskk	Which way does everyone sit in a free-fall lifeboat?
 ttusnm	Facing forward
@@ -1965,29 +1967,29 @@ ttusnm	Facing forward
 1x86uiu	Facing aft
 qom0cv	Facing aft, they are pressed into their seats when the boat hits the water.
 4jpi51	What sets a liferaft free if the ship sinks before it is thrown over?
-o4aw1p	The captain's radio
-1dquo9h	A timer
+14ra0dg	A signal from the bridge
+102e3ig	A timer in the canister
 753xit	A hydrostatic release
 15yuq1a	A few metres under water it lets the canister go, and the raft floats up and inflates.
 6exj03	Why does a helicopter land into the wind?
-1m4duuf	The pilot can see better
-y37znn	It uses less fuel on the way back
-677i60	The rotor gets extra lift at low speed over the ground
+1yeqemw	The wind helps to cool the engines
+1xz5nup	The pilot can then see the ship's bow
+vk3e2	The wind gives the rotor extra lift
 1678a9r	Air flowing over the rotor gives lift, so a headwind helps at low ground speed.
 zon0nv	How should passengers leave the helicopter?
-1940o4o	Past the tail
+1s9pfko	Towards the tail, away from the main rotor
 1twc6r4	Towards the front, where the pilot can see them
-1gu14v7	Whichever way is shortest
+1c5ij0z	Straight to the stairs, the shortest way
 126u2at	They never walk towards the tail rotor.
 1onzhu4	What shows the pilot which way the wind is blowing?
-nmr9ec	The H
+1mqa0ml	The big H on the deck
 142w0w2	The windsock
-1otx57t	The safety net
+10azep7	The green lights at the edge
 8v1eh1	The windsock points downwind.
 6ox2om	Why does the ship turn so that the pilot ladder is on the lee side?
-18sofkf	It is nearer the bridge
+ag0e0s	It is nearer to the bridge and the captain
 1txlzav	It is out of the wind and waves
-1trf30e	The pilot boat must come from the bow
+gx4035	The pilot boat must always come from port
 2208fr	On the lee side the water is calmer for the pilot boat and the climb.
 qy6zb0	What does flag H mean?
 90z4mt	I need a pilot
@@ -2000,8 +2002,8 @@ hpqhyo	The captain
 h267ab	The harbour master
 1srb6ul	The pilot advises; the captain stays in command.
 1e85mpt	What holds the mouth of a trawl net open?
-4d9c5e	A steel frame
-1pf2mc3	The trawler's speed alone
+f9ldq9	The two warps, which pull in different directions
+1xs618w	The weight of the fish inside the net
 7ab71s	Water pushing on the angled trawl doors
 bo2g11	The water spreads the doors apart; floats lift the top of the net.
 1aeck0w	About how fast does a trawler tow her net?
@@ -2016,12 +2018,12 @@ amp3li	In the trawl doors
 19hzips	The cod-end is the narrow end of the net.
 oiybdn	In the slot number 140384, what is 84?
 1awo5je	The tier, on deck
-qy4wf4	The bay
-14iqdxs	The row
+12i1p9d	The bay, near the bow
+1ogon2o	The row, on the port side
 194t51t	Bay 14, row 03, tier 84: tiers from 82 up are on deck.
 1dt0vph	Why do containers in the hold need no lashing?
 hl9nau	The cell guides hold the stacks
-1ilsuve	They are too heavy to move
+4adv	They are heavier than those on deck
 wpbcir	The hatch covers press them down
 1d659jx	Upright steel rails divide the hold into cells that hold each stack.
 1b789oh	Where do heavy containers go in the stow plan?
@@ -2030,14 +2032,14 @@ wpbcir	The hatch covers press them down
 1decxxz	On the hatch covers
 w3esr	Heavy containers low and light ones high keep the ship stable.
 99b7yc	What is a block?
-ptovl5	A wooden support under the keel
-10sqiwr	A single steel plate
+838jwq	A wooden support that the keel rests on
+l2t0am	A pile of steel plates, not yet cut
 oaqyiv	A big piece of the hull, welded from panels
 4gi0wu	Panels are welded into box-shaped blocks, already fitted with pipes and cables.
 1jb17x0	What is the keel laying?
-23r2p3	Painting the keel
+dmwq8g	Welding the last plate into the bottom
 volv06	Placing the first block in the building dock
-x3hpuz	The ship's first voyage
+zthy5i	Letting the ship float for the first time
 laa0ym	It is often marked with a ceremony and a coin under the block.
 627jdg	How does a ship built in a dock float for the first time?
 xcy9cj	Cranes lift her into the sea
@@ -2050,23 +2052,23 @@ xcy9cj	Cranes lift her into the sea
 1owte3d	The ends lose support and drop, so the middle bends up.
 1jjfuk4	When a ship hogs, what happens to the deck?
 1tfzm5c	It is pulled apart
-2z3xd4	It is squeezed
-cgn86i	Nothing
+1ap46ga	It is squeezed together
+1l2kmm9	It slides towards the bow
 17qm4fl	The deck is on the outside of the bend, so it is stretched; the bottom is squeezed.
 lhw3ha	Why do the deck and bottom get the thickest plates?
-m3hwtm	They get wet most
-5ry1oz	Like the flanges of an I-beam, they carry most of the bending
-mjefcs	They are walked on
+pmowq	They must keep the rain and sea out
+17gsolm	They carry most of the bending
+qf3vgs	They rust faster than the sides
 jrhvp9	The hull works as one long box girder; the parts furthest from the middle carry most of the bending.
 1bxsq48	Why are the corners of a hatch rounded?
-8ijj1q	A sharp corner collects stress, and cracks start there
-w5shp3	So that the crew do not hurt themselves
-1gwcml8	To make the hatch lighter
+z72wac	Cracks start easily at a sharp corner
+h0hoo6	Rounded plates are cheaper to cut
+1dtej6z	Rainwater runs off more easily
 1qlvbs8	Each wave changes the stress. Where it piles up at a sharp corner, a fatigue crack can start.
 2w9zan	Why do fast ferries often use aluminium?
-ls2cag	It weighs about half as much as steel for the same strength
-1w0wda0	It is cheaper than steel
-12hhw5i	It is easier to weld
+1yhvjpd	It weighs less for the same strength
+1n6y10r	It is cheaper and easier to weld than steel
+1pocae4	It is stronger than steel in a fire
 17o45q7	Less weight means more speed; aluminium costs more and is harder to weld.
 1lfj4sa	Why are minehunters built of composite?
 1xywdrb	It is the strongest material
@@ -2074,24 +2076,24 @@ d6fd0d	It does not burn
 1wma059	It is not magnetic
 1ym73qa	A steel hull would set off magnetic mines.
 kk2xx4	Why are steel and aluminium joined with a special bonded strip?
-ujc3c1	They cannot simply be welded and corrode when touching in sea water
-15wcu4k	To make the joint look neat
-1cjdc7b	To save weight
+1uvahr	The two metals cannot be welded to each other
+1muz6pv	The strip stops the noise of the engines
+7382qw	The strip lets the superstructure bend
 or497f	The bonded strip lets each metal be welded to its own kind.
 19ovym9	What does steel need to rust?
-8f0a2r	Only heat
-197agu3	Only sunlight
+p82k6n	Heat and dry air
+10fzzjq	Salt and sunlight
 1d8cp0b	Water and oxygen
 auuyr3	Salty sea water makes rusting much faster.
 nzcwdi	What does a sacrificial anode do?
 xclzas	It corrodes instead of the steel
-1f1ng1w	It makes the paint stick
-umsmr4	It keeps barnacles off
+1a0ydq6	It makes the paint stick better
+13fx2ca	It keeps barnacles off the hull
 1p30x2y	Zinc or aluminium corrodes more easily than steel, so it is sacrificed.
 17td1ix	Why does a fouled hull cost money?
-mwrnw4	It is heavier to lift in dock
+75yg5z	It rusts, so the plates must be renewed each year
 f63mpw	It is rough, so the ship needs more fuel
-1x2okr6	It changes the ship's colour
+9sjcfx	It is slippery, so the tugs cannot hold the ship
 hqmqjh	A fouled hull may need a third more fuel for the same speed.
 1fv334b	Steel and bronze touch in sea water. Which one dissolves?
 1ns1fv8	The bronze
@@ -2099,9 +2101,9 @@ a3n9fd	Neither of them
 1jh82t7	The steel
 1q1ko9z	Steel gives up its electrons more easily than bronze. Zinc does so even more easily, so it protects the steel.
 1bghflu	What happens if the protection is much too strong?
-ow9tra	The hull becomes smoother
+1tbsc3q	The bronze propeller dissolves instead of the steel
 1l83b07	Hydrogen lifts the paint and can crack strong steel
-ka0464	Nothing, more is always better
+1df7vyu	The steel starts to rust, faster than it would without it
 1eoyei8	That is why the reference electrode keeps measuring and the control unit keeps adjusting.
 co9goj	Where can a sailing boat not sail?
 1bg19xu	With the wind from the side
@@ -2114,12 +2116,12 @@ tem3rh	The rudder alone
 vja9zz	The boom
 hy3u8	The keel works like a wing in the water and holds against the sideways pull of the sails.
 lzjbg6	The front edge of the sail flaps. What does the crew do?
-i6amoo	Let the sheet out further
+yn1twj	Let the sheet out until the whole sail flaps
 tjjdjd	Pull the sheet in until it just stops
 k8ns1l	A flapping luff means the sail is too far out for this course.
 1xqxwx7	Why can a gybe be dangerous?
-1b77eq4	The yacht stops dead
-19jk72l	The keel comes out of the water
+xar6j4	The yacht stops and drifts astern
+19omel2	The keel can come out of the water
 10t7b2u	The boom can sweep across fast and hard
 1k63jx9	That is why the sheet is pulled in first and everyone keeps their head down.
 1yo1acu	Electromagnets

@@ -141,6 +141,15 @@ Built 25 December 2026, at the user's request. "Rust, paint and anodes" has thre
 - **Simplified:** a ship's coil is taken as a flat circle without steel, and the field falls with the third power of the distance only from about one ship length away. No figures of real naval ships are given.
 - **Test:** `tools/tests/protect.test.mjs`.
 
+## Added after the plan: fairer check questions
+
+Built 25 December 2026, after a review of the content that day (hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claude, not by an independent expert).
+
+- **The problem:** in 64 of the 98 check questions the right answer was the longest one, where chance would give about 33. Some wrong answers were silly.
+- **The change:** 149 answers in 72 questions are new. Wrong answers are now common mistakes, close to the right one in length. The questions, their order and the explanations are the same, so saved progress stays valid.
+- **Test:** `tools/tests/questions.test.mjs` checks this in all four languages.
+- **Still open from the review:** a check by a lecturer, a deck officer and native speakers; more rules of the road; lessons on navigation and the engine.
+
 ## Not planned
 
 - Calculating the motions of a real ship in waves: it needs more than a box model to be honest. Step 3.4 explains the ideas only.
