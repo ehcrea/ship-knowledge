@@ -21,7 +21,7 @@ An interactive, illustrated guide for curious beginners and students: pick a ves
 | **Glossary** | Plain-language terms grouped by topic, each with a button to the drawing where you can see it. |
 | **How it works** | Animated SVG lessons in 4 or 5 captioned steps (mooring, docking, stability, locks and so on). They play on their own or can be stepped through. |
 | **Quiz** | Name it, find it, which ship, from above, front or rear. Missed questions come back two questions later. There is an easy mode, a streak and a best streak. |
-| **Set sail!** | A 3D sailing game with the yacht from the Anatomy tab: twelve exercises, "Show me", weather and time of day. No scores. See `docs/PLAN_SET_SAIL.md`. |
+| **Set sail!** | A 3D sailing game with the yacht from the Anatomy tab and a heavy coaster: fifteen exercises, "Show me", weather and time of day. No scores. See `docs/PLAN_SET_SAIL.md`. |
 | **Study** | Formula sheet, exam mode, worked examples, labs, and questions under every lesson. |
 | **Search** | Searches part names, descriptions and the glossary. |
 | **Links** | The address follows the state (`#ferry/12`, `#tanker/front/3`, `#hull/3d/5`, `#learn/mooring/3`, `#glossary/ballast`, `#quiz`, `#sail/tack`, `#study`), so anything can be shared. |
