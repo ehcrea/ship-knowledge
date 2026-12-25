@@ -199,6 +199,12 @@ Built 26 December 2026, the last topic from the same review. A new lesson of nin
 - **Test:** `tools/tests/radio.test.mjs`.
 - **Still open:** a radio instructor or deck officer should read the lesson; native speakers should read the terms, above all emergency beacon, sea areas and medium wave.
 
+## Content review of 26 December 2026
+
+Hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claude, not by an independent expert. Four statements were wrong or misleading and are corrected: a radar transponder answers X-band radar only; fishing vessels must not hinder anyone in a narrow channel (Rule 9 (c)); the 7 seconds between waves belong to 16 knots, not 8; VHF reaches about 15 to 20 miles between two large ships, not 20 to 30. The tests now check all four.
+
+- **Still open:** a lesson on enclosed spaces; more depth in the 18 lessons with only four steps, above all lifeboats and stability; crew fatigue, weather and safety management; a check by a ship's officer or lecturer and by native speakers.
+
 ## Not planned
 
 - Calculating the motions of a real ship in waves: it needs more than a box model to be honest. Step 3.4 explains the ideas only.

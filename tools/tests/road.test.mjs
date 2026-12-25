@@ -55,4 +55,5 @@ for (const lang of ['en', 'tr', 'nl', 'de']) {
 { const css = PAGE.slice(PAGE.indexOf('@media (prefers-reduced-motion:reduce){.an *')).slice(0, 900), most = Math.max(...[...cut('const LESSON_N', '}').matchAll(/: ?(\d+)/g)].map((m) => +m[1]));
   ok(most >= 9, 'the longest lesson'); for (let k = 1; k <= most; k++) ok(css.includes(`.an.c${k} .o${k}`), `reduced motion shows step ${k}`); }
 ok(new Set(L.map((x) => x.right)).size === 3, 'all three places are used');
+ok(PAGE.includes('Boats shorter than 20 m and sailing vessels must not hinder a ship that can sail safely only inside the channel. Vessels that are fishing must not hinder anyone who sails in it.'), 'Rule 9 (b) and (c)');
 console.log(n + ' checks passed');
