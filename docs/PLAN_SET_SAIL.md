@@ -230,6 +230,8 @@ Each has a **"Show me"** button: an autopilot sails it while the wheel and sheet
 | 13 | Stop a heavy ship | Coaster: full ahead to 10 knots, then full astern until she lies still | `propulsion` |
 | 14 | Turn a heavy ship | Coaster: rudder hard over through 180° | `turning` |
 | 15 | Use the bow thruster | Coaster: turn her at rest, stop the turn, then feel how little it does at speed | `docking` |
+| 16 | Drive a harbour tug | Tug: turn right round on the spot, full ahead to 10 knots, then full astern until she lies still | `docking` |
+| 17 | Stop a tanker in time | Tanker: stop the engine early enough to lie still within 150 m of a marker 1,600 m ahead | `propulsion` |
 
 Free sailing is always available, from the berth, in the bay, or at anchor.
 
@@ -407,3 +409,19 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
 - **Picture:** one mesh of 9,646 triangles, made when she is first chosen; propeller and rudder move and are seen under water. Two white masthead
   lights at night, because she is longer than 50 m. Drawing time on an Apple M3 (`SAIL.bench`), yacht and coaster: 3.6 and 3.8 ms at 2880×1800 High,
   2.3 and 2.1 ms at 1170×2532 Medium, 0.8 and 0.6 ms at 844×390 Low. A phone was not measured.
+
+### Session 10 (25 December 2026): the harbour tug and the tanker
+
+- **The fleet:** `FLEET` in `tools/game/sail.js` holds one entry per ship: size, forces, outline, mesh, eye, cameras, lights and dial. `S.ship` is
+  now the ship's name; `true` still means the coaster, and her numbers and tests are unchanged.
+- **The tug:** 32 m long, 12 m wide, 4.6 m draught, about 800 tonnes, 690 kN ahead at rest (70 tonnes of pull). Two propellers under her stern turn
+  with the wheel (up to 60°), and keys 1 and 2 turn her on the spot. In the trials: 13.0 knots at full ahead, a full turn in about 25 seconds while
+  moving 2 m, and 34 to 41 m to stop from 10 knots.
+- **The tanker:** 180 m long, 32.2 m wide, 11 m draught, about 50,000 tonnes, 1,250 kN ahead. One propeller, one rudder, no bow thruster, so those
+  buttons are hidden. In the trials: 14.2 knots at full ahead, about 1,000 m (5.6 lengths, 6 minutes) to stop from 10 knots, turning circle with an
+  advance of 4.0 and a tactical diameter of 2.8 lengths. These are inside the IMO limits.
+- **What is simplified:** all figures are typical values, not those of real ships. The tug's propellers turn together under the wheel, although real
+  ones can be set one by one. No ship tows or pushes another. The bay is 16 m deep, so a real tanker would feel the bottom; the game leaves that out.
+- **Exercises 16 and 17**, with "Show me", linked from `docking` and `propulsion`. The tanker's takes over nine minutes, so "Show me" runs it at ×4.
+- **Picture:** 6,944 triangles for the tug and 11,504 for the tanker, made when she is first chosen. Drawing time on an Apple M3 (`SAIL.bench`), yacht,
+  coaster, tug and tanker: 3.5, 3.8, 3.8 and 3.8 ms at 2880×1800 High. A phone was not measured.

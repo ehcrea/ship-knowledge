@@ -5445,3 +5445,31 @@ uf93il	Ein Kilogramm Süßwasser um ein Grad zu erwärmen kostet 4,19 kJ. Durchf
 18pgrdb	Das verbrannte Gas mit frischer Luft aus einem Zylinder blasen. In einem großen Zweitaktmotor kommt die Luft durch Schlitze unten herein und geht durch das Auslassventil oben hinaus.
 15gq5ps	Das Lager, das den Schub des Propellers von der Welle aufnimmt und in den Rumpf leitet.
 rqq2c2	Wie ein Schiffsmotor funktioniert
+1ffdupl	In Fahrt. Ein Schlepper reagiert sofort: Seine Propeller drehen sich und schieben dorthin, wohin du steuerst.
+g2p6cy	Die Maschinen stehen. Ihre Propeller steuern noch ein wenig, wie Ruder.
+13v2cqq	Ihre Propeller ziehen fast mit voller Kraft zurück, darum stoppt sie auf etwa ihrer eigenen Länge.
+1gznlvy	Sie fährt rückwärts. Ein Schlepper steuert so genauso gut.
+1itmnov	Sie liegt still. Drehe sie auf der Stelle oder starte die Maschinen.
+8btppe	Ihre zwei Propeller schieben in verschiedene Richtungen, darum dreht sie auf der Stelle.
+1o3xyzo	Sie liegt still. Sie hat kein Bugstrahlruder: Im Hafen drehen Schlepper sie.
+d2gdgq	Das Wasser wird flach. Dieses Schiff braucht {n} m, und der Hafen ist nicht tief genug für sie: Drehe zum dunkleren Wasser.
+owg6cv	Einen Hafenschlepper fahren
+g27ljb	Sie liegt still. Drücke ihren Bug herum, immer zur selben Seite, bis sie sich ganz gedreht hat.
+1d19naw	Stelle jetzt die Maschinen auf voll voraus, bis sie 10 Knoten läuft.
+102gvak	Stelle die Maschinen auf voll zurück, bis sie still liegt.
+ren95i	Sie drehte sich in {a} Sekunden ganz herum und bewegte sich dabei nur {b} m von der Stelle. Aus {v} Knoten stoppte sie auf {c} m, dem {d}-Fachen ihrer eigenen Länge. Ein Schlepper ist klein, aber seine Maschinen sind sehr stark. Seine zwei Propeller hängen unter dem Heck und lassen sich ganz herumdrehen, darum kann er in jede Richtung schieben. So drehen und stoppen Schlepper große Schiffe im Hafen.
+kquiy1	Einen Tanker rechtzeitig stoppen
+wu0ekj	Dieser beladene Tanker wiegt etwa 50.000 Tonnen. Die Markierung liegt 1.600 m voraus. Halte den Kurs und stoppe die Maschine rechtzeitig.
+i9wi1h	Bringe sie höchstens 150 m von der Markierung entfernt zum Stehen. Lass die Maschine zurück laufen, wenn du es brauchst. Zeit ×4 verkürzt das Warten.
+10yskz9	Du hast die Maschine {a} m vor der Markierung bei {v} Knoten gestoppt, und {c} Minuten später lag sie still. Sie wiegt etwa zehnmal so viel wie das Kümo, aber ihre Maschine ist nur etwa fünfmal so stark. Selbst mit der Maschine voll zurück braucht sie aus 10 Knoten etwa 1.000 m zum Stoppen. Darum plant ihre Besatzung jeden Stopp lange im Voraus, und im Hafen helfen ihr Schlepper.
+1sfzt4e	Ein 3D-Bild eines Hafenschleppers auf See. Klicke darauf und steuere dann mit den Pfeiltasten.
+14hsk74	Ein 3D-Bild eines Tankers auf See. Klicke darauf und steuere dann mit den Pfeiltasten.
+19wckv0	Drehen im Stand
+19jjcte	Der Schlepper von oben, mit dem Bug nach oben: die Stellung seiner zwei Propeller, ihr Schub zur Seite und wie schnell er dreht. Der volle Pfeil ist der wahre Wind.
+15qjyrw	Hafenschlepper
+1oi1r36	Tanker
+lr6alx	Ziehe seitwärts auf dem Bild, um zu steuern. Lass los, und sie bleibt auf ihrem Kurs. Sie wiegt nur etwa 800 Tonnen und ihre Maschinen sind sehr stark, darum reagiert sie sofort.
+186zhvo	Ziehe seitwärts auf dem Bild, um zu steuern. Lass los, und sie bleibt auf ihrem Kurs. Sie wiegt etwa 50.000 Tonnen, darum dauert jede Kurve und jeder Stopp Minuten. Zeit ×4 hilft dir beim Warten.
+1toi05f	Controller: Der linke Stick steuert, hoch und runter auf dem Steuerkreuz bedienen die Maschine.
+nvj5k0	Tasten: ← und → steuern, ↑ und ↓ lassen die Maschine voraus und zurück laufen, 0 stoppt sie, C wechselt die Ansicht, U das Wetter, J die Tageszeit, X beschleunigt die Zeit, F ist Vollbild, O ist Ton, E zeigt die Übungen, G zeigt, wie eine Übung geht, P macht Pause, die Rücktaste beginnt neu. Klicke zuerst auf das Bild.
+fzsubk	Eine Segeljacht, ein schweres Kümo, ein Hafenschlepper und ein Tanker auf offenem Wasser, in 3D. Es gibt keine Punkte: Übernimm das Steuer und sieh, was sie tun.
