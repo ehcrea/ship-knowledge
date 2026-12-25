@@ -33,6 +33,16 @@ yp8z0z	When two power-driven ships meet head-on, both alter course to starboard,
 1srxj2a	When two power-driven ships cross, the one that has the other on her own starboard side gives way: she sees the other ship's red light. She turns to starboard and passes astern. The other ship keeps her course and speed.
 1qax8en	Overtaking
 1qlp1a6	A ship that overtakes another must keep out of her way until she is well past and clear. You are overtaking when you come up from behind and see only the other ship's white stern light.
+1wnp6eg	Is there a risk?
+1j62ta7	Take the compass bearing of the other ship a few times. If it hardly changes while she comes closer, you will collide. If you are not sure, act as if there is a risk. The ship that gives way acts early and with one large turn that the other can see. The other keeps her course and speed, but if nothing happens she must act herself.
+1pjkdkm	Who gives way to whom
+cx7a0n	The ship that can move most freely keeps clear. A power-driven ship gives way to a sailing vessel, both give way to a vessel that is fishing, and all three to a ship that cannot steer or is held by her work, such as laying a cable. Between those last two there is no order. Shapes by day and lights at night tell you which is which. Two rules go first: whoever overtakes keeps clear, and in a narrow channel step 7 counts.
+3156xb	In a narrow channel
+1ilxsdb	Every ship keeps close to the edge on her own starboard side. Boats shorter than 20 m, sailing vessels and fishing vessels must not hinder a ship that can sail safely only inside the channel. So here the yacht waits, even under sail. At a bend where you cannot see round the corner, sound one long blast. A ship coming the other way answers with one.
+hzuibu	Talking with the whistle
+1gevi5b	Ships that can see each other tell with the whistle what they are doing. A short blast lasts about one second, a long one four to six seconds. Five or more short, quick blasts mean: I do not understand you, or I doubt that you are doing enough to avoid a collision.
+1gjo7w2	In fog
+100dfal	In fog ships cannot see each other, and then the order of step 6 does not count: everybody is careful. All sail at a safe speed, with the engine ready, and sound a signal. If you hear one from ahead, slow down until you can only just steer. If you see a ship ahead only on the radar, do not turn to port for her, unless you are overtaking her.
 1bgcnf4	Propulsion and steering
 u91z12	Engine and shaft
 snj9hc	On many large ships a big, slow-running diesel engine turns a long steel shaft. The shaft runs aft through the stern tube and turns the propeller, often at about 60 to 130 revolutions per minute.
@@ -764,6 +774,35 @@ ssrben	−0.95 V
 s108ap	−1.10 V
 11zigx	Steel and paint stay whole
 1s93s94	Paint comes loose
+i44gpv	The bearing stays the same
+w68nwv	The bearing changes
+nyy4w3	They will collide
+1hby1of	She passes ahead
+1efd4xo	You
+dp6ndv	Cannot steer
+s2c4j1	Held by her work
+1ifmbx1	Fishing
+1ivo8n8	Sailing
+8oyn3d	Under engine
+uxcagm	By day
+5ql5vi	At night
+26zyrb	These three give way to everyone further left
+1qrws59	Keep to starboard
+1y2qc1t	The yacht waits
+1u8o39u	Red buoys
+xbvlv6	Green buoys
+x3m6nm	Ships in sight of each other
+14r8byk	I am turning to starboard
+1izsx1z	I am turning to port
+v0fi1j	My engines are going astern
+1x5dkoy	I doubt what you are doing
+x0opbk	Dot: 1 second. Bar: 4 to 6 seconds.
+174oare	Ships that cannot see each other
+1gkbyg3	Under engine, moving: every 2 minutes
+o4kar0	Under engine, stopped: every 2 minutes
+gizodn	Sailing, fishing or towing: every 2 minutes
+1zqlta	At anchor: bell for 5 seconds, every minute
+1erxn6r	In fog nobody has right of way
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -1101,8 +1140,10 @@ m4ihco	Treating ballast water so it does not carry living organisms to other sea
 178n39k	Textbook: shipyards, blocks, welding and launching.
 rhip1p	COLREGs 1972, Part C, Rules 20 to 31
 1qw9n4l	Lights and shapes.
-x3fk0a	COLREGs 1972, Part B, Rules 13 to 15
-dehi79	Overtaking, head-on and crossing situations.
+1fcoa2n	COLREGs 1972, Part B, Rules 5 to 19
+1yx1if4	Look-out, risk of collision, narrow channels, who gives way, and sailing in fog.
+1c0uma5	COLREGs 1972, Part D, Rules 32 to 37
+loxwa2	Sound and light signals.
 1j4znk1	OCIMF, Mooring Equipment Guidelines (MEG4)
 mnuinh	Design and safe use of mooring lines, winches and fittings.
 utch6f	SOLAS, Chapter III
@@ -1788,6 +1829,21 @@ b8y40v	Two power-driven ships are crossing. Which one gives way?
 3aoe5s	The one that has the other on her port side
 1q3i2s9	The one that is smaller and can turn more easily
 l63juh	She sees the other ship's red light, turns to starboard and passes astern.
+ly7jbu	Another ship comes closer, and her compass bearing stays the same. What does that mean?
+13fufz6	She sails the same course as you
+11hj459	You will collide if nobody acts
+qiywvm	She will pass in front of you
+kvjwuh	A steady bearing and a shrinking distance are the sign of a collision course.
+6kag9g	You hear one short blast from a ship that you can see. What is she doing?
+1u209z3	Turning to starboard
+112simh	Sailing astern with her engines
+1earsuz	Turning to port, away from you
+1u74yqt	One short blast: to starboard. Two: to port. Three: her engines are going astern.
+1mkfr94	Two ships are close to each other in thick fog. Which one has right of way?
+tspkto	Neither: both go slowly and take care
+18301jd	The one on the other's starboard side
+1k0tkpe	The one that sounds her signal first
+1rq45et	The order of who gives way counts only for ships that can see each other.
 1rz8qj6	Why does a ship move forward when the propeller pushes water aft?
 1l6vmjp	The water closes in behind the stern and pushes her along
 4sp5hg	The water pushes the propeller forward with an equal force
@@ -1994,7 +2050,6 @@ gx4035	The pilot boat must always come from port
 qy6zb0	What does flag H mean?
 90z4mt	I need a pilot
 1pqc6bw	I have a pilot on board
-14r8byk	I am turning to starboard
 1pxpyg8	Flag G means "I need a pilot"; flag H that the pilot is on board.
 1bugeop	Who is in command of the ship while the pilot is on board?
 11afxw2	The pilot
@@ -2163,6 +2218,18 @@ n3u72p	Friction and the direction of a force
 g9puu2	Strength, density, stiffness and resistance to corrosion decide which material suits which job. A light, strong material suits a fast boat, a cheap, easy-to-weld one a big cargo ship.
 1pq9a3h	Splitting a force into parts
 1rp8qzo	One slanting force can be split into two at right angles. The pull of the sail has a large sideways part and a small forward part. The keel balances the first, so only the second is left to move the yacht.
+1exu84z	Give-way and stand-on
+cuw68f	The give-way ship keeps clear. The stand-on ship keeps her course and speed.
+1xbnovy	Under way
+wdok1d	Not at anchor, not tied up and not aground. A ship that drifts with her engine stopped is under way too.
+1i1f6y9	Not under command
+1jfy9ci	Unable to keep clear of others because something is broken, such as the engine or the rudder.
+1uhw0hl	Restricted in her ability to manoeuvre
+1db3vrh	Held by her work, for example while dredging, laying a cable or handing over cargo at sea.
+x0s24e	Constrained by her draught
+1636ojp	So deep that she can hardly leave her course. Others avoid hindering her. She may show three red lights or a black cylinder.
+1vcbmp1	Bearing
+15fahaq	The direction in which you see something, read from the compass.
 106symr	Electron
 1bd85ui	A tiny part of an atom with a negative charge. Moving electrons are an electric current.
 13r6umr	Anode and cathode
@@ -2296,6 +2363,68 @@ zmrp9r	Allowed values
 q0odtw	Meganewtons and meganewton metres. 1 MN is about the weight of 100 tonnes.
 1p877mc	Stress range
 1gr0peu	The whole step from the lowest to the highest stress in one cycle, in MPa.
+171qogv	Cargo ship
+pezvgy	You are under engine. A cargo ship comes from your right, and her bearing stays the same. What do you do?
+1ylkide	Turn to starboard and pass behind her
+s0ftua	Keep your course and speed
+1mb8hqq	Turn to port and pass in front of her
+16f5m9r	She is on your starboard side, so you give way. Do not pass in front of her if you can avoid it (Rule 15).
+cq4al5	You are under engine. A cargo ship comes from your left, and her bearing stays the same. What do you do?
+17vwcgr	Turn to port and pass behind her
+1tewe0a	Slow down and let her pass in front of you
+1hm8bd2	Keep your course and speed, and keep watching her
+kcshwa	You are on her starboard side, so she gives way. She must be able to count on your course and speed (Rules 15 and 17).
+x93t73	A cargo ship under engine comes straight towards you, almost dead ahead. What do you do?
+14pgwl6	Turn to port
+1129lyj	Keep your course, she gives way
+byxw77	Turn to starboard
+6l4k4m	Both ships turn to starboard and pass port side to port side. If you are not sure that it is head-on, act as if it is (Rule 14).
+1ab0cle	Slow ship
+1i6b6ty	You are faster than the ship ahead and come up from behind. Who keeps clear?
+9rf4ro	She does, because you are faster
+1lizvz5	You do, until you are well past her
+tz1spu	Whoever overtakes keeps clear until she is past and clear, whatever kind of ship she is (Rule 13).
+i6uaif	Fast ship
+1fmgy8r	A fast ship comes up from behind, on your starboard side. What do you do?
+1ge5og	Give way, she is on your starboard side
+1y9fc6y	Turn to port to make room for her
+44f598	She comes from more than 22.5° behind your beam, so she is overtaking and must keep clear of you (Rule 13).
+6fx38w	You are under engine in open water. A yacht under sail comes from your left. What do you do?
+rr3qkm	Keep your course and speed: she comes from your port side
+dueuej	Sound two long blasts so that she turns away from you
+wn2yr	Keep clear of her, for example by passing behind her
+21cnng	Under engine you give way to a sailing vessel, from whichever side she comes (Rule 18).
+160duf1	The same yacht, but now she shows a black cone with its point down. What do you do?
+966fdz	Give way, she has her sails up
+qb1ipe	Stop: she has a problem and needs help
+z7mvtl	The cone says that her engine is running too. Then she counts as a power-driven ship, and she has you on her starboard side (Rules 15 and 25).
+1pyxsum	Trawler
+18laamk	You are sailing without an engine. A trawler shows two black cones with their points together. What do you do?
+1b3f5uk	Keep your course: sail goes before engine
+1g2zqg7	Keep clear of her: she is fishing
+uunrwm	Keep your course: she is at anchor
+1y0ee1j	A vessel that is fishing with nets or lines that hold her back cannot turn easily. A sailing vessel gives way to her (Rules 18 and 26).
+4o1v9i	Large ship
+s62y27	You want to cross a narrow channel in a boat of 10 m. A large ship that can sail only in the channel comes from your left. What do you do?
+1k0door	Cross: she has you on her starboard side
+1p76rqi	Wait until she has passed
+4mn2iz	Cross quickly, just in front of her
+14n3ros	A small boat must not hinder a ship that can sail safely only in the channel, and nobody may cross if that hinders her (Rule 9).
+16tljdd	This ship should give way to you, but she comes closer and does nothing. What do you do first?
+1ukvfsx	Sound at least five short blasts
+1sairn3	Sound one long blast and hold on
+4b0frj	Turn to port, towards her stern
+dmjh6i	Five short blasts say that you doubt what she is doing. If she still does nothing, act yourself, but do not turn to port for a ship on your port side (Rules 17 and 34).
+bcjc3v	Thick fog. You hear one long blast from somewhere ahead, and there is nothing on the radar yet. What do you do?
+1l1dd8c	Turn to port, away from the sound
+17tyfwb	Keep your speed and sound five short blasts
+lq19sc	Slow down until you can only just steer
+19pkdo7	You do not know where she is or where she is going. Slow down, stop if you must, and go on with great care until the danger is over (Rule 19).
+uszo1t	At night you see two red lights ahead, one above the other. What do you do?
+196q7v	Pass close by: it is the port side of a ship
+1dso2e6	Keep well clear: that ship cannot steer
+1sd2j07	Keep your course: that ship is at anchor
+vtqk3l	Two red lights in a vertical line mean "not under command": she cannot keep out of your way. A ship at anchor shows white lights (Rules 27 and 30).
 148vp8j	Δ
 1cos5e5	displacement: the mass of the ship and everything on board (t)
 mjply	∇
@@ -2675,7 +2804,7 @@ l262dj	Explain the most important idea of this lesson to someone who has never b
 1l5ooj1	Question {n} of {m}
 1psklkh	Right.
 14oshoa	Not quite: the answer is {a}.
-14ql3l3	Three quick questions on this lesson. Pick an answer to see whether it is right, and why.
+pu4ah7	Quick questions on this lesson. Pick an answer to see whether it is right, and why.
 oz00e4	You got {n} of {m} right.
 ul7ubf	Well done.
 1y9eubq	Go through the steps of the lesson again, then try once more.
@@ -2683,6 +2812,12 @@ ul7ubf	Well done.
 omflbj	Print a worksheet
 11qbvtd	Lesson, questions and a page of answers for the teacher.
 2w8uxz	Before you start: key words
+12d29un	You see:
+xw3u9f	What would you do?
+tw1sn6	Twelve situations at sea, seen from above. You steer the orange vessel. Each arrow shows where a vessel is heading: the longer it is, the faster she goes. After your answer, a green line shows a good way to go, if there is one to draw.
+1666zun	Situation {n} of {m}
+1v0k560	Previous situation
+1cfydm0	Next situation
 152lspa	Study
 ple90q	Formula sheet
 6cvt25	Exam mode
@@ -2894,7 +3029,6 @@ qsectb	Handling a ship
 9q2gnl	Cargo and stability
 1c643yw	Building and upkeep
 83i2jh	Work and safety at sea
-1ivo8n8	Sailing
 oc6u0c	about {m} m long
 twhpxu	Drawing and 3D model
 1itxx3z	Why does a ship made of steel float?
