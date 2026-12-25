@@ -1175,8 +1175,8 @@ h4k3yt	down
 ihgmv8	no wind
 nlclkm	behind the mainsail
 e4c6zg	°/min
-ugqrbw	over 15 m
 9erw0c	{n} m
+ksivam	N E S W
 1kc6fv5	N
 1aeugy	Clear
 w4v2n9	Cloudy
@@ -1190,8 +1190,6 @@ iz6qh4	Dusk
 2xnnkw	Moderate
 3sm2ze	Strong
 foszvb	Change the view
-sk09wz	Weather
-v92qmr	Time of day
 jteckl	Show wind and forces
 1q4eyv8	Time
 18zom7d	Wind, weather and more
@@ -1199,7 +1197,6 @@ cruavq	Steer to port
 12b62zz	Steer to starboard
 n5qi7e	Push the bow to port
 1ghq67n	Push the bow to starboard
-1gslb2z	Vessel
 1dvvwok	Sound
 1engc7w	Go on
 j4z771	Pause
@@ -1216,7 +1213,19 @@ vlizn8	Take in a reef
 1bgea4	Let go the lines
 zskltr	Make the lines fast
 3ywr4q	Show me
+1gslb2z	Vessel
+sk09wz	Weather
+v92qmr	Time of day
+k361qr	From behind
+zyy234	On board
+28zzfa	Under water
+1yfqacl	Sails
+4zezbm	Reef in
+2dmu17	Reef out
+12bghr0	Lines
+19wckv0	Turn on the spot
 1f8z21e	Take the wheel
+hwzf3r	Steer with the two arrows, or drag sideways on the picture. The lever on the right works the engine.
 ptuyb7	Steer with the two arrows, or drag sideways on the picture. The crew trims the sails until you take over.
 1u3khl0	Learn step by step
 3kpdjc	Watch a demonstration
@@ -1234,7 +1243,6 @@ ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the
 1xz14fp	Heading
 vix7q5	Propellers
 hqrq5z	Rate of turn
-19wckv0	Turn on the spot
 16vqs3j	Heel
 16kq6y1	True wind
 w2227k	Wind on board
@@ -1259,7 +1267,6 @@ zqwyuu	Coaster
 fh0g2u	All controls
 6nj4eg	Keys and controller
 18nz86k	To look around, drag with the right mouse button, or with two fingers in full screen. There the mouse wheel zooms too. Changing the view turns the picture straight again.
-1yfqacl	Sails
 ky4lc5	Stop
 d99kfm	Anchor and lines
 6qqtkh	Less chain
