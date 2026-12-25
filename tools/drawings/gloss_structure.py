@@ -24,7 +24,11 @@ TERMS = [
     ('aluminium', 'Aluminium', 'A light metal used for fast ferries, patrol boats and superstructures. An aluminium structure weighs roughly half as much as the same structure in steel, but costs more and loses strength sooner in a fire.', None, ['aluminium']),
     ('composite', 'Composite (GRP)', 'Glass or carbon fibre set in resin, also called fibreglass or GRP. It is light, does not rust and can be moulded into any shape; yachts, lifeboats and minehunters are made of it.', None, ['composite', 'composites', 'GRP', 'fibreglass', 'glass fibre', 'carbon fibre']),
     ('antifouling', 'Antifouling', 'Special paint on the underwater hull that stops weed, shells and barnacles from growing on it. A fouled hull is rough and needs much more fuel.', None, ['antifouling']),
-    ('anode', 'Anode', 'A block of zinc or aluminium fixed to the hull. In sea water it corrodes instead of the steel, so it is “sacrificed” and renewed in dry dock. Big ships may use a small electric current instead.', None, ['anode', 'anodes', 'cathodic protection']),
+    ('anode', 'Anode', 'A block of zinc or aluminium fixed to the hull. In sea water it corrodes instead of the steel, so it is “sacrificed” and renewed in dry dock. Most big ships use a small electric current instead.', None, ['anode', 'anodes']),
+    ('cathodic-protection', 'Cathodic protection', 'Keeping steel from rusting in sea water by feeding it electrons, so that it becomes the cathode of a battery. The electrons come from sacrificial anodes or from a power unit.', None, ['cathodic protection']),
+    ('impressed-current', 'Impressed current', 'Cathodic protection with a power unit, also called ICCP. Anodes that hardly wear send a small direct current through the water to the hull, and reference electrodes measure whether it is enough.', None, ['impressed current', 'ICCP']),
+    ('degaussing', 'Degaussing', 'Making the magnetic field of a ship smaller with electric cables in large loops. Their current makes a field opposite to the ship\'s own, so magnetic mines do not notice her.', None, ['degaussing', 'deperming']),
+    ('magnetic-signature', 'Magnetic signature', 'The change in the Earth\'s field that a ship causes around her. It can be measured on a range with sensors on the seabed.', None, ['magnetic signature']),
 ]
 
 

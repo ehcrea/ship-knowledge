@@ -277,9 +277,26 @@ glzqhp	Composite, or GRP, is glass or carbon fibre set in resin, often around a 
 ymtz91	Antifouling
 bg64bk	Under water, weed, shells and barnacles settle on the hull. A fouled hull is rough, and the ship may need a third more fuel for the same speed. Antifouling paint on the underwater hull keeps it smooth and clean.
 j06t4h	Sacrificial anodes
-1rzrq3y	Where the paint is damaged, the steel would still corrode. Blocks of zinc or aluminium, the anodes, are fixed to the hull, the rudder and near the propeller. In sea water they corrode instead of the steel: they are sacrificed. Big ships may use a small electric current instead.
+1qm69si	Where the paint is damaged, the steel would still corrode. Blocks of zinc or aluminium, the anodes, are fixed to the hull, the rudder and near the propeller. In sea water they corrode instead of the steel: they are sacrificed. Most big ships use a small electric current instead.
 19lozse	In dry dock
 nhfn17	Every few years the ship goes into dry dock. The water is pumped out and the ship settles on keel blocks. The hull is cleaned and repainted, worn anodes are replaced, and the propeller, rudder and valves are checked.
+1ge4d48	A battery in sea water
+4mgeml	Two different metals that touch in sea water form a battery. Electrons flow from the steel hull to the bronze propeller, and the steel dissolves. Zinc gives up its electrons even more easily. Join zinc to the steel and the zinc dissolves, while the steel stays whole. The protected metal is then the cathode, so this is called cathodic protection.
+1ygmwl2	Impressed current
+16fh324	Most big ships make the current themselves. A power unit sends a low, steady voltage to a few anodes that hardly wear. A reference electrode measures how well the hull is protected, and the control unit turns the current up when she sails faster. Brushes on the shaft and a cable to the rudder protect them too. Closed ballast tanks get only sacrificial anodes, because this system could make too much explosive hydrogen there.
+1e0yv30	Not too little, not too much
+1l6ei1r	Divers and sensors measure the potential of the hull in volts, against a silver electrode in the water. Bare steel shows about −0.65 V and rusts. Between −0.80 and −1.10 V it is protected. Beyond that, hydrogen forms: it lifts the paint and can crack strong steel. In port, a welding cable connected the wrong way can send current out through the hull and eat into it.
+5ptc5a	A ship's magnetic field
+1s6vdz0	A steel ship is a magnet
+3zhsj1	The Earth is a large, weak magnet. Steel draws its field lines together, so a steel ship bends the field around her and becomes a magnet herself. Part of this is permanent: it was hammered and welded into the steel in the shipyard. The other part is induced: it is there only because the ship lies in the Earth's field now.
+6sbtmv	Course and place matter
+1nk6zo8	The induced part changes all the time. Heading north, the ship is magnetised along her length. Heading east, she is magnetised across. The Earth's field, 30 to 60 microtesla, also changes from place to place: it points down in the north, lies level near the equator and points up in the south.
+1w7wpeg	Why it matters
+1ycpqwj	The ship's own field pulls the magnetic compass off north. Small magnets and pieces of iron near the compass correct that. For a navy it can be deadly: a magnetic mine on the seabed senses how the field changes when a steel ship passes above it. That is why many minehunters have a hull that is not magnetic.
+1b4bdz9	Degaussing coils
+m5sk13	Naval ships carry electric cables in large loops inside the hull. The current in them makes a field that is opposite to the ship's own, so little is left to notice. Three sets work in three directions: the M coil up and down, the L coil along the ship and the A coil across. A computer changes the current with the course and the place.
+wc2sjb	Wiping and measuring
+tfpsn2	The permanent part can be made smaller. Cables are wound around the whole ship, and strong pulses of current go through them, back and forth and ever weaker. This is deperming. Then the ship sails over a range: a row of sensors on the seabed that measures the field she still has. With the result, the crew sets the coils.
 nv4eqv	How a yacht sails
 16jzujy	The wind and the no-go zone
 sy6psc	A sailing boat cannot sail straight into the wind. Within about 40° to 45° of it, on either side, the sails only flap: that is the no-go zone. Close-hauled, she sails as close to the wind as she can. With the wind from the side she is usually fastest. Running, she has it behind her.
@@ -481,16 +498,6 @@ kw5o81	Pivot point
 5bvlr3	Tactical diameter
 1nd6i8a	Turning circle
 znv1if	The ship slows down in the turn
-sesiy9	Bare steel rusts
-1luwpbw	Primer and coats of paint
-1nrnies	Rust needs water and oxygen
-1sz6yth	Fouled: rough and slow
-ztnze6	Antifouling keeps it smooth
-iz0ls9	Zinc anodes
-1cer1vy	They corrode instead of the steel
-jrpso1	In dry dock every few years
-1455b98	Cleaned and repainted
-bwkfw3	New anodes
 1d1rhjf	No-go zone
 1rqi0v9	Close-hauled
 12t8yb9	Beam reach
@@ -700,6 +707,63 @@ zguvke	At sea level, 101 kPa: at 100 °C
 16scsig	Pits in the blades
 mykm0r	More blade area
 7g0do	Swept-back tips
+zxezxf	Field of the Earth
+1nhdy4x	The lines gather in the steel
+otj80j	The ship becomes a magnet
+1i4632	Heading north
+g3n0qy	Heading east
+12axzid	Along the ship
+1z8iav	Across the ship
+1l6s5h8	In the north: down
+2umoui	Equator: level
+15lkcln	In the south: up
+10wszv6	Magnetic mine
+qs9ho8	It senses the field change
+1216hn8	Compass is off
+1a6dxxq	Small magnets correct it
+11v8e7	M coil
+1x7hwj2	L coil
+efhfh7	A coil
+1kzxxtj	Up and down
+1bn74f1	Each coil works against the field of the ship
+axp2o7	Cables around the ship
+36y5b6	Pulses get weaker
+1x9aqnh	Measuring range
+1pq77lk	Sensors on the seabed
+afxo4e	Before
+1akqxyh	After
+sesiy9	Bare steel rusts
+1luwpbw	Primer and coats of paint
+1nrnies	Rust needs water and oxygen
+1sz6yth	Fouled: rough and slow
+ztnze6	Antifouling keeps it smooth
+iz0ls9	Zinc anodes
+1cer1vy	They corrode instead of the steel
+jrpso1	In dry dock every few years
+1455b98	Cleaned and repainted
+bwkfw3	New anodes
+125nwmg	Steel and bronze touch
+8xq5tr	With zinc added
+m0hefl	Bronze
+es7c9r	Zinc
+vpr04g	Electrons
+1reez8n	The steel dissolves
+wctdc2	Only the zinc dissolves
+19y7jp8	Control unit
+wpwyzt	Anode with shield
+qc2uol	Reference electrode
+1nilnq9	Brush and rudder cable
+k75io6	Faster ship, more current
+1lxwwc0	Potential of the hull
+g6bgmf	Too little
+1lunb4t	Protected
+w2rm3q	Too much
+e3g6us	−0.65 V
+1db8th9	−0.80 V
+ssrben	−0.95 V
+s108ap	−1.10 V
+11zigx	Steel and paint stay whole
+1s93s94	Paint comes loose
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -1018,6 +1082,14 @@ cl8h0r	SOLAS, Chapter V, Regulation 23
 mslh1n	Pilot transfer arrangements: pilot ladders and how they are rigged.
 1njkd1s	IMO Resolution MSC.215(82), PSPC
 1syd7sv	Performance standard for protective coatings in ballast tanks.
+1cmi3au	ABS Guidance Notes on Cathodic Protection of Ships (2017)
+56dojc	Protection potentials, current densities, anodes and impressed current.
+17yfxgv	J. J. Holmes, Reduction of a Ship's Magnetic Field Signatures (Morgan & Claypool)
+12yfz8q	Textbook: where the field of a ship comes from, and how coils and deperming make it smaller.
+ok4723	Federation of American Scientists, Military Analysis Network: Degaussing
+6wqiic	Short description of the coils and what each one does.
+s6qp1z	NOAA, World Magnetic Model
+aeg2su	Strength and direction of the Earth's field at any place.
 792lpk	C. A. Marchaj, Aero-Hydrodynamics of Sailing (Adlard Coles)
 1xibxrg	Textbook: the forces on sails, keel and hull.
 10o8rpp	Stowing and securing cargo so it cannot shift at sea.
@@ -1501,6 +1573,48 @@ bwk7ar	Storms use up {m} ÷ {B} = {y}.
 1sa79c2	Together {s} a year, so the life is 1 ÷ {s} = {Y} years.
 1m9136g	Storms bring few cycles but much damage. A designer wants at least 25 years. If the answer is less, the joint gets a better shape or thicker plates.
 99n4xp	years
+i9fgb8	A ship has {S} m² of painted steel under water. Bare steel would need {j} mA/m² at her speed. The paint starts with {o}% damage, and {b}% is added each year. What current does the hull need after {y} years?
+1s8z7fm	Damaged part of the paint: {o} + {b} × {y} = {c}%.
+1rsgvld	Current per square metre: {j} × {c} ÷ 100 = {i} mA/m².
+1gy2tg1	Whole hull: {S} × {i} ÷ 1,000 = {I} A.
+4r3l29	Paint does most of the work: without it the current would be many times larger. The propeller has no paint and needs its own share on top.
+y5vx49	A small ship has {S} m² of painted steel under water and needs {i} mA/m² on average. Her next docking is in {T} years. Aluminium anodes give {Q} A·h per kg, and {u} of each block can be used. How many kilograms of anode does she need?
+y00gvv	Average current: {S} × {i} ÷ 1,000 = {I} A.
+1331sjz	Charge until the docking: {I} × {T} × {h} hours = {A} A·h.
+14ynncv	Mass: {A} ÷ ({Q} × {u}) = {m} kg.
+1iq6kjg	With blocks of {g} kg that is at least {k} blocks, spread over the hull.
+hwlz4	Zinc gives only about 780 A·h per kg, so more than three times the mass would be needed.
+1obyyy	In northern Europe the Earth's field is {B} µT and points down at {d}° below the horizontal. A ship sails {a}° away from magnetic north. How large is the part of the field along the ship?
+1r162hy	Straight down: {B} × sin {d}° = {z} µT. This is the part for the M coil.
+16w5det	Level, towards the north: {B} × cos {d}° = {h} µT.
+pa1zbl	Along the ship: {h} × cos {a}° = {x} µT. This is the part for the L coil.
+1p27ols	Across the ship: {h} × sin {a}° = {y} µT, for the A coil.
+1g11qe3	When the ship turns, the part straight down stays the same. The other two change, so the current in their coils must follow the course.
+9j68va	A flat round coil with a radius of {r} m has {n} turns of cable. What current gives a field of {B} µT in its centre?
+51nv2t	Field in the centre of a round coil: B = µ₀ × turns × current ÷ (2 × radius), with µ₀ = 4π × 10⁻⁷ T·m/A.
+1xmgq1b	Turns × current = 2 × {r} × {B} ÷ ({k} × π) = {A} A. The {k} × π is µ₀ in microtesla.
+1tey3di	Current = {A} ÷ {n} = {I} A.
+80945f	A real ship's coil is long and narrow, and the steel around it changes the field. So the current is not only worked out but also set on a measuring range.
+g8yo0b	At {a} m from a small steel ship her own field is {F} nT. How large is it at {b} m?
+1qdyyj2	The distance is {b} ÷ {a} = {m} times as large.
+1ondvp4	Far from a magnet the field falls with the third power of the distance.
+1vs7qnb	{F} ÷ {m}³ = {F} ÷ {c} = {G} nT.
+1s3qd8u	That is why a mine notices a ship only when she passes close by. Nearer than about the length of the ship this simple rule no longer works.
+uo9vtz	Why does the field of a steel ship change when she turns?
+u1jaf6	The engine runs differently
+ae1xv4	The part caused by the Earth depends on her course
+l4tnfi	The steel loses its magnetism
+5om54g	The Earth's field keeps its direction while the ship turns, so it magnetises her along or across.
+1ceq16u	What do degaussing coils do?
+1418gwz	They make the ship a stronger magnet
+js88f9	They stop the hull from rusting
+2rnswn	They make a field opposite to the ship's own
+bjqwn5	The two fields nearly cancel, so a magnetic mine notices little.
+82aaqb	What is deperming?
+vyz6jh	Painting the hull again
+3wjbwm	Taking the coils out
+14x0ez7	Making the permanent magnetism smaller with strong pulses
+slwoo3	The pulses go back and forth and get weaker. Coils then deal with what is left.
 12bivg1	Which ship rolls back and forth most quickly?
 seuv47	One with a large GM
 7vpm8j	One with a small GM
@@ -1939,6 +2053,16 @@ mwrnw4	It is heavier to lift in dock
 f63mpw	It is rough, so the ship needs more fuel
 1x2okr6	It changes the ship's colour
 hqmqjh	A fouled hull may need a third more fuel for the same speed.
+1fv334b	Steel and bronze touch in sea water. Which one dissolves?
+1ns1fv8	The bronze
+a3n9fd	Neither of them
+1jh82t7	The steel
+1q1ko9z	Steel gives up its electrons more easily than bronze. Zinc does so even more easily, so it protects the steel.
+1bghflu	What happens if the protection is much too strong?
+ow9tra	The hull becomes smoother
+1l83b07	Hydrogen lifts the paint and can crack strong steel
+ka0464	Nothing, more is always better
+1eoyei8	That is why the reference electrode keeps measuring and the control unit keeps adjusting.
 co9goj	Where can a sailing boat not sail?
 1bg19xu	With the wind from the side
 nt7hro	With the wind from behind
@@ -1958,6 +2082,8 @@ k8ns1l	A flapping luff means the sail is too far out for this course.
 19jk72l	The keel comes out of the water
 10t7b2u	The boom can sweep across fast and hard
 1k63jx9	That is why the sheet is pulled in first and everyone keeps their head down.
+1yo1acu	Electromagnets
+yo7lyh	A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.
 4cfiqr	Like a swing
 3yy0m7	Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.
 1ddr7ml	Fast water, low pressure
@@ -1982,7 +2108,7 @@ o8crd7	A plank resting on two supports bends down in the middle: its top is sque
 5hy00o	Water finds its own level
 1plf4bh	Connected water flows from high to low until both levels are equal. That is why the chamber fills from the higher canal with no pump.
 676aun	Oxidation and the reactivity series
-8p3jgj	Rust forms when iron reacts with oxygen and water. Zinc is higher in the reactivity series than iron, so it reacts first and protects the steel.
+1sj8gok	Rust forms when iron reacts with oxygen and water. Zinc is higher in the reactivity series than iron, so it reacts first and protects the steel. Two metals in salt water also form a simple battery, like a lemon with a nail and a copper coin in it.
 x08joc	Lift
 zfy7vj	A rotor blade makes lift from the air flowing over it. Lift grows with the speed of that air, so a headwind gives more lift at the same speed over the ground.
 1261hxe	Circular motion
@@ -1995,6 +2121,24 @@ n3u72p	Friction and the direction of a force
 g9puu2	Strength, density, stiffness and resistance to corrosion decide which material suits which job. A light, strong material suits a fast boat, a cheap, easy-to-weld one a big cargo ship.
 1pq9a3h	Splitting a force into parts
 1rp8qzo	One slanting force can be split into two at right angles. The pull of the sail has a large sideways part and a small forward part. The keel balances the first, so only the second is left to move the yacht.
+106symr	Electron
+1bd85ui	A tiny part of an atom with a negative charge. Moving electrons are an electric current.
+13r6umr	Anode and cathode
+1slmwgw	The two sides of a battery in water. Metal dissolves at the anode, and the cathode stays whole.
+121iqvp	Potential
+15kf28c	How strongly a metal holds on to its electrons, in volts, compared with a fixed electrode.
+tpmf8q	Current density
+1aklk79	The current for each square metre of steel, in milliamperes per square metre.
+nkzhwe	Ampere-hour
+1wlf4dv	The charge that passes when 1 ampere flows for 1 hour. It says how much an anode can give.
+1s9ywuf	Field line
+1q2j1d0	A line that shows which way a compass needle points. Close lines mean a strong field.
+1lpdvyf	Induced
+7oa1bk	Caused by something nearby. Induced magnetism goes away or changes when the outside field changes.
+up2kki	Microtesla
+1lrg41y	A unit for weak magnetic fields. A fridge magnet is about a hundred times as strong as the Earth's field.
+1d4jwiw	Magnetic north
+85l9cy	The direction a compass needle points. It differs a little from true north.
 1pvpe92	Crest and trough
 261dcg	The highest and the lowest part of a wave.
 11hwh7o	Period
@@ -2220,6 +2364,18 @@ c6dqiq	period of the waves, time between two crests that meet the ship, and her 
 tu1gar	angle between the bow and the direction the waves come from; 0° is from ahead
 1ll7j4l	z_a, a_z
 1y5hflx	height of a motion to each side of its middle (m) and its greatest acceleration (m/s²)
+18qazr7	S_c, j_b
+12o6nzr	painted steel under water (m²) and current density for bare steel (mA/m²)
+pdkpmb	f_c, f_s, r_c
+k4jn6x	damaged part of the paint, its value at the start, and what is added each year
+tm3jsk	I_c, I_m, T_d
+bzd5ap	current for the hull, its average (A), and time between dockings (years)
+1uxfnbj	Q_a, u_a
+t88ejs	charge that an anode gives (A·h/kg) and the part of it that can be used
+zumuil	B_e, δ, ψ
+13wf9jm	strength of the Earth's field (µT), its angle below the horizontal, and course from magnetic north
+y00y1i	B_c, R_c, N_c, I
+y5cx8m	field in the centre of a coil (T), its radius (m), its turns and its current (A)
 1idmw6a	H, e
 1f94bda	energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)
 18o0vug	Hydrostatics
@@ -2373,6 +2529,26 @@ zrtcfi	A wave runs at 1.56 · T_w metres a second, which is about 3 · T_w knots
 belkql	Acceleration of a motion
 y9cf2p	a_z = (2π / T_e)² · z_a
 4k0wvc	A motion like a sine wave has its greatest acceleration at its ends. Half the period gives four times the acceleration, so quick motions are hardest on cargo and crew.
+13qhhed	Corrosion and magnetism
+1gmea5e	Current for a painted hull
+1oavda	f_c = f_s + r_c · years
+1mqni99	I_c = S_c · j_b · f_c / 1000
+83d5uy	Only the places where the paint is damaged need current, so the value for bare steel is multiplied by the damaged part. A faster ship brings more oxygen to the steel, so j_b grows with speed.
+1y1ukkz	Mass of the anodes
+c5sjrn	m = I_m · T_d · 8760 / (Q_a · u_a)
+1nm6v6n	Current times time is charge; a year has 8,760 hours. Divide by the charge that one kilogram gives. The factor u_a, 0.7 to 0.95, is there because the last part of a block no longer gives enough current.
+11j6u9f	Parts of the Earth's field
+1y4ud7b	down = B_e · sin δ
+1l0m2xv	along = B_e · cos δ · cos ψ
+13lbc6w	across = B_e · cos δ · sin ψ
+jffam5	Split the field into a part straight down and a level part, then split the level part along and across the ship. Each part has its own coil.
+1dvd1wa	Field of a round coil
+1816qzw	B_c = μ₀ · N_c · I / (2 · R_c)
+1ftp7wq	μ₀ = 4π · 10⁻⁷ T·m/A
+kp72i	Each short piece of cable adds a little field, and all pieces are at the same distance R_c from the centre. Adding them around the circle gives this formula.
+1swbz15	Field far from a ship
+qgeimm	B₂ = B₁ · (r₁ / r₂)³
+n96kie	From far away a ship looks like one small magnet with two poles. Their fields nearly cancel, and what is left falls with the third power of the distance. It holds from about one ship length away.
 1znnac	Fuel and emissions
 142wmt0	CO₂ of a voyage
 1ke6tlf	CO₂ = m · c
@@ -3003,7 +3179,14 @@ b2iife	Joining steel by melting the edges together. Welded hulls replaced rivete
 1hzcuhz	Glass or carbon fibre set in resin, also called fibreglass or GRP. It is light, does not rust and can be moulded into any shape; yachts, lifeboats and minehunters are made of it.
 1m3neo1	Special paint on the underwater hull that stops weed, shells and barnacles from growing on it. A fouled hull is rough and needs much more fuel.
 1hcl64o	Anode
-t31bdn	A block of zinc or aluminium fixed to the hull. In sea water it corrodes instead of the steel, so it is “sacrificed” and renewed in dry dock. Big ships may use a small electric current instead.
+sjwmzh	A block of zinc or aluminium fixed to the hull. In sea water it corrodes instead of the steel, so it is “sacrificed” and renewed in dry dock. Most big ships use a small electric current instead.
+gp9pul	Cathodic protection
+f53bo	Keeping steel from rusting in sea water by feeding it electrons, so that it becomes the cathode of a battery. The electrons come from sacrificial anodes or from a power unit.
+zf8s46	Cathodic protection with a power unit, also called ICCP. Anodes that hardly wear send a small direct current through the water to the hull, and reference electrodes measure whether it is enough.
+kw2c59	Degaussing
+uk8ebs	Making the magnetic field of a ship smaller with electric cables in large loops. Their current makes a field opposite to the ship's own, so magnetic mines do not notice her.
+5o3wm9	Magnetic signature
+1nlybf2	The change in the Earth's field that a ship causes around her. It can be measured on a range with sensors on the seabed.
 14g0orn	Forecastle
 mt58l6	The raised deck right at the bow, where the anchors and mooring winches are. Sailors say “foc’sle”.
 1hz8j2x	Superstructure

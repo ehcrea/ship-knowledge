@@ -6,6 +6,14 @@ page shows the options in a fixed shuffled order (see order()), so the right one
 """
 
 CHK = {
+    'magnet': [
+        ('Why does the field of a steel ship change when she turns?', ['The part caused by the Earth depends on her course', 'The engine runs differently', 'The steel loses its magnetism'],
+         'The Earth\'s field keeps its direction while the ship turns, so it magnetises her along or across.'),
+        ('What do degaussing coils do?', ['They make a field opposite to the ship\'s own', 'They make the ship a stronger magnet', 'They stop the hull from rusting'],
+         'The two fields nearly cancel, so a magnetic mine notices little.'),
+        ('What is deperming?', ['Making the permanent magnetism smaller with strong pulses', 'Painting the hull again', 'Taking the coils out'],
+         'The pulses go back and forth and get weaker. Coils then deal with what is left.'),
+    ],
     'motions': [
         ('Which ship rolls back and forth most quickly?', ['One with a large GM', 'One with a small GM', 'GM makes no difference'],
          'A large GM pulls her upright strongly, so she snaps back: a stiff ship. With a small GM she rolls slowly: a tender ship.'),
@@ -241,6 +249,10 @@ CHK = {
          'Zinc or aluminium corrodes more easily than steel, so it is sacrificed.'),
         ('Why does a fouled hull cost money?', ['It is rough, so the ship needs more fuel', 'It is heavier to lift in dock', 'It changes the ship\'s colour'],
          'A fouled hull may need a third more fuel for the same speed.'),
+        ('Steel and bronze touch in sea water. Which one dissolves?', ['The steel', 'The bronze', 'Neither of them'],
+         'Steel gives up its electrons more easily than bronze. Zinc does so even more easily, so it protects the steel.'),
+        ('What happens if the protection is much too strong?', ['Hydrogen lifts the paint and can crack strong steel', 'The hull becomes smoother', 'Nothing, more is always better'],
+         'That is why the reference electrode keeps measuring and the control unit keeps adjusting.'),
     ],
     'sailing': [
         ('Where can a sailing boat not sail?', ['Straight into the wind', 'With the wind from the side', 'With the wind from behind'],
@@ -256,6 +268,7 @@ CHK = {
 
 # one short box per technical lesson: the school topic behind it
 PHYS = {
+    'magnet': ('Electromagnets', 'A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.'),
     'motions': ('Like a swing', 'Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.'),
     'tides': ('Fast water, low pressure', 'Where water flows faster, its pressure is lower: Bernoulli\'s principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.'),
     'environment': ('Energy density', 'Fuel stores energy. How much fits in one cubic metre depends on the energy per kilogram and on the density. Hydrogen has three times the energy of oil per kilogram, but it is so light that a cubic metre of it, even as a liquid, holds less than a quarter.'),
@@ -268,7 +281,7 @@ PHYS = {
     'hogsag': ('Forces on a beam', 'A plank resting on two supports bends down in the middle: its top is squeezed and its bottom stretched. A hull bends the same way, with the water as the support.'),
     'propulsion': ('Newton\'s third law', 'Every force has an equal and opposite force. The propeller pushes water back, and the water pushes the propeller, and the ship, forward.'),
     'locks': ('Water finds its own level', 'Connected water flows from high to low until both levels are equal. That is why the chamber fills from the higher canal with no pump.'),
-    'corrosion': ('Oxidation and the reactivity series', 'Rust forms when iron reacts with oxygen and water. Zinc is higher in the reactivity series than iron, so it reacts first and protects the steel.'),
+    'corrosion': ('Oxidation and the reactivity series', 'Rust forms when iron reacts with oxygen and water. Zinc is higher in the reactivity series than iron, so it reacts first and protects the steel. Two metals in salt water also form a simple battery, like a lemon with a nail and a copper coin in it.'),
     'helideck': ('Lift', 'A rotor blade makes lift from the air flowing over it. Lift grows with the speed of that air, so a headwind gives more lift at the same speed over the ground.'),
     'turning': ('Circular motion', 'To move in a circle, a body needs a force towards the centre. For a ship that force comes from the water pushing on her side as she slides through the turn.'),
     'anchoring': ('Friction and the direction of a force', 'A pull along the seabed makes the anchor dig in; a pull upward lifts it out. The chain\'s own weight keeps the pull low and flat.'),
@@ -279,6 +292,19 @@ PHYS = {
 
 # key words before each lab: (word, plain explanation)
 PREP = {
+    'corrosion': [
+        ('Electron', 'A tiny part of an atom with a negative charge. Moving electrons are an electric current.'),
+        ('Anode and cathode', 'The two sides of a battery in water. Metal dissolves at the anode, and the cathode stays whole.'),
+        ('Potential', 'How strongly a metal holds on to its electrons, in volts, compared with a fixed electrode.'),
+        ('Current density', 'The current for each square metre of steel, in milliamperes per square metre.'),
+        ('Ampere-hour', 'The charge that passes when 1 ampere flows for 1 hour. It says how much an anode can give.'),
+    ],
+    'magnet': [
+        ('Field line', 'A line that shows which way a compass needle points. Close lines mean a strong field.'),
+        ('Induced', 'Caused by something nearby. Induced magnetism goes away or changes when the outside field changes.'),
+        ('Microtesla', 'A unit for weak magnetic fields. A fridge magnet is about a hundred times as strong as the Earth\'s field.'),
+        ('Magnetic north', 'The direction a compass needle points. It differs a little from true north.'),
+    ],
     'motions': [
         ('Crest and trough', 'The highest and the lowest part of a wave.'),
         ('Period', 'The time for one full movement, there and back.'),

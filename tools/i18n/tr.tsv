@@ -4772,3 +4772,189 @@ ainsb8	Bir bağlantı bir büyüklükteki N_i çevrime dayanıyorsa, n_i tanesi 
 1jdoui5	A_E, A_c
 2omlx4	bütün pervane kanatlarının ve tam dairenin alanı (m²)
 bdpob4	A_E / A_c = (1,3 + 0,3 · z) · T_p / ((p − p_v) · D_p²) + 0,2
+1qm69si	Boyanın hasar gördüğü yerde çelik yine de paslanır. Çinko ya da alüminyum bloklar, yani anotlar, tekneye, dümene ve pervanenin yakınına takılır. Deniz suyunda çeliğin yerine onlar aşınır: kurban edilirler. Büyük gemilerin çoğu bunun yerine küçük bir elektrik akımı kullanır.
+1ge4d48	Deniz suyunda bir pil
+4mgeml	Deniz suyunda birbirine değen iki farklı metal bir pil oluşturur. Elektronlar çelik tekneden bronz pervaneye akar ve çelik çözünür. Çinko elektronlarını daha da kolay verir. Çeliğe çinko bağlarsan çinko çözünür, çelik ise sağlam kalır. Korunan metal o zaman katottur; bu yüzden buna katodik koruma denir.
+1ygmwl2	Dış akım
+16fh324	Büyük gemilerin çoğu akımı kendisi üretir. Bir güç ünitesi, çok az aşınan birkaç anoda düşük ve sabit bir gerilim verir. Bir referans elektrot teknenin ne kadar iyi korunduğunu ölçer; kontrol ünitesi de gemi hızlanınca akımı artırır. Şafttaki fırçalar ve dümene giden bir kablo onları da korur. Kapalı balast tanklarında yalnızca kurban anotlar kullanılır, çünkü bu sistem orada çok fazla patlayıcı hidrojen oluşturabilir.
+1e0yv30	Ne az ne çok
+1l6ei1r	Dalgıçlar ve sensörler, teknenin potansiyelini sudaki gümüş bir elektroda göre volt olarak ölçer. Çıplak çelik yaklaşık −0,65 V gösterir ve paslanır. −0,80 ile −1,10 V arasında korunur. Bunun ötesinde hidrojen oluşur: boyayı kaldırır ve yüksek dayanımlı çeliği çatlatabilir. Limanda yanlış bağlanan bir kaynak kablosu, tekneden dışarı akım geçirip onu oyabilir.
+5ptc5a	Geminin manyetik alanı
+1s6vdz0	Çelik gemi bir mıknatıstır
+3zhsj1	Dünya büyük ama zayıf bir mıknatıstır. Çelik, alan çizgilerini kendine toplar; bu yüzden çelik bir gemi çevresindeki alanı büker ve kendisi de mıknatıs olur. Bunun bir kısmı kalıcıdır: tersanede çekiç ve kaynakla çeliğe işlemiştir. Öteki kısmı indüklenmiştir: yalnızca gemi şu anda Dünya'nın alanında durduğu için vardır.
+6sbtmv	Rota ve yer önemlidir
+1nk6zo8	İndüklenmiş kısım sürekli değişir. Gemi kuzeye giderken boyuna, doğuya giderken enine mıknatıslanır. Dünya'nın 30 ile 60 mikrotesla arasındaki alanı da yerden yere değişir: kuzeyde aşağıyı gösterir, ekvatorun yakınında yataydır, güneyde yukarıyı gösterir.
+1w7wpeg	Neden önemli
+1ycpqwj	Geminin kendi alanı manyetik pusulayı kuzeyden saptırır. Pusulanın yanındaki küçük mıknatıslar ve demir parçaları bunu düzeltir. Donanma için ise ölümcül olabilir: deniz tabanındaki manyetik mayın, üzerinden çelik bir gemi geçerken alanın nasıl değiştiğini algılar. Bu yüzden birçok mayın avlama gemisinin teknesi manyetik değildir.
+1b4bdz9	Demanyetizasyon bobinleri
+m5sk13	Savaş gemilerinin içinde büyük halkalar hâlinde elektrik kabloları vardır. İçlerindeki akım, geminin kendi alanına ters bir alan oluşturur; böylece fark edilecek pek bir şey kalmaz. Üç takım üç yönde çalışır: M bobini aşağı yukarı, L bobini gemi boyunca, A bobini enine. Bir bilgisayar akımı rotaya ve yere göre değiştirir.
+wc2sjb	Silmek ve ölçmek
+tfpsn2	Kalıcı kısım küçültülebilir. Bütün geminin çevresine kablolar sarılır ve içlerinden güçlü akım darbeleri geçirilir: bir ileri bir geri, giderek zayıflayarak. Buna deperming denir. Sonra gemi bir ölçüm sahasından geçer: deniz tabanındaki bir sıra sensör, geriye kalan alanı ölçer. Mürettebat bobinleri bu sonuca göre ayarlar.
+125nwmg	Çelik bronza değiyor
+8xq5tr	Çinko eklenince
+m0hefl	Bronz
+es7c9r	Çinko
+vpr04g	Elektronlar
+1reez8n	Çelik çözünüyor
+wctdc2	Yalnızca çinko çözünüyor
+19y7jp8	Kontrol ünitesi
+wpwyzt	Kalkanlı anot
+qc2uol	Referans elektrot
+1nilnq9	Fırça, dümen kablosu
+k75io6	Hız artar, akım artar
+1lxwwc0	Teknenin potansiyeli
+g6bgmf	Çok az
+1lunb4t	Korunuyor
+w2rm3q	Çok fazla
+e3g6us	−0,65 V
+1db8th9	−0,80 V
+ssrben	−0,95 V
+s108ap	−1,10 V
+11zigx	Çelik ve boya sağlam
+1s93s94	Boya kalkıyor
+zxezxf	Dünya'nın alanı
+1nhdy4x	Çizgiler çelikte toplanır
+otj80j	Gemi mıknatıs olur
+1i4632	Kuzeye gidiyor
+g3n0qy	Doğuya gidiyor
+12axzid	Gemi boyunca
+1z8iav	Enine
+1l6s5h8	Kuzeyde: aşağı
+2umoui	Ekvator: yatay
+15lkcln	Güneyde: yukarı
+10wszv6	Manyetik mayın
+qs9ho8	Alan değişimini algılar
+1216hn8	Pusula sapıyor
+1a6dxxq	Küçük mıknatıslar düzeltir
+11v8e7	M bobini
+1x7hwj2	L bobini
+efhfh7	A bobini
+1kzxxtj	Aşağı yukarı
+1bn74f1	Her bobin geminin alanına karşı çalışır
+axp2o7	Geminin çevresinde kablolar
+36y5b6	Darbeler zayıflar
+1x9aqnh	Ölçüm sahası
+1pq77lk	Deniz tabanında sensörler
+afxo4e	Önce
+1akqxyh	Sonra
+1cmi3au	ABS Guidance Notes on Cathodic Protection of Ships (2017)
+56dojc	Koruma potansiyelleri, akım yoğunlukları, anotlar ve dış akım.
+17yfxgv	J. J. Holmes, Reduction of a Ship's Magnetic Field Signatures (Morgan & Claypool)
+12yfz8q	Ders kitabı: geminin alanı nereden gelir, bobinler ve deperming onu nasıl küçültür.
+ok4723	Federation of American Scientists, Military Analysis Network: Degaussing
+6wqiic	Bobinlerin ve her birinin görevinin kısa açıklaması.
+s6qp1z	NOAA, World Magnetic Model
+aeg2su	Dünya'nın alanının herhangi bir yerdeki gücü ve yönü.
+i9fgb8	Bir geminin su altında {S} m² boyalı çeliği var. Bu hızda çıplak çeliğe {j} mA/m² gerekirdi. Boya %{o} hasarla başlıyor ve her yıl %{b} ekleniyor. {y} yıl sonra teknenin ihtiyacı olan akım ne kadardır?
+1s8z7fm	Boyanın hasarlı kısmı: {o} + {b} × {y} = %{c}.
+1rsgvld	Metrekare başına akım: {j} × {c} ÷ 100 = {i} mA/m².
+1gy2tg1	Bütün tekne: {S} × {i} ÷ 1.000 = {I} A.
+4r3l29	İşin çoğunu boya yapar: boya olmasaydı akım kat kat büyük olurdu. Pervanenin boyası yoktur; onun payı ayrıca eklenir.
+y5vx49	Küçük bir geminin su altında {S} m² boyalı çeliği var ve ortalama {i} mA/m² gerekiyor. Bir sonraki havuzlama {T} yıl sonra. Alüminyum anotlar kilogram başına {Q} A·h verir ve her bloğun {u} kadarı kullanılabilir. Kaç kilogram anot gerekir?
+y00gvv	Ortalama akım: {S} × {i} ÷ 1.000 = {I} A.
+1331sjz	Havuzlamaya kadar yük: {I} × {T} × {h} saat = {A} A·h.
+14ynncv	Kütle: {A} ÷ ({Q} × {u}) = {m} kg.
+1iq6kjg	{g} kg'lık bloklarla bu, tekneye dağıtılmış en az {k} blok eder.
+hwlz4	Çinko kilogram başına yalnızca yaklaşık 780 A·h verir; yani üç katından fazla kütle gerekirdi.
+1obyyy	Kuzey Avrupa'da Dünya'nın alanı {B} µT'dir ve yatayın {d}° altını gösterir. Bir gemi manyetik kuzeyden {a}° sapan bir rotada gidiyor. Alanın gemi boyunca olan kısmı ne kadardır?
+1r162hy	Dik aşağı: {B} × sin {d}° = {z} µT. Bu kısım M bobini içindir.
+16w5det	Yatay, kuzeye doğru: {B} × cos {d}° = {h} µT.
+pa1zbl	Gemi boyunca: {h} × cos {a}° = {x} µT. Bu kısım L bobini içindir.
+1p27ols	Enine: {h} × sin {a}° = {y} µT, A bobini için.
+1g11qe3	Gemi dönünce dik aşağı olan kısım aynı kalır. Öteki ikisi değişir; bu yüzden onların bobinlerindeki akım rotayı izlemelidir.
+9j68va	Yarıçapı {r} m olan düz, yuvarlak bir bobinde {n} tur kablo var. Merkezinde {B} µT'lik bir alanı hangi akım oluşturur?
+51nv2t	Yuvarlak bobinin merkezindeki alan: B = µ₀ × tur sayısı × akım ÷ (2 × yarıçap); µ₀ = 4π × 10⁻⁷ T·m/A.
+1xmgq1b	Tur sayısı × akım = 2 × {r} × {B} ÷ ({k} × π) = {A} A. {k} × π, mikrotesla cinsinden µ₀'dır.
+1tey3di	Akım = {A} ÷ {n} = {I} A.
+80945f	Gerçek bir geminin bobini uzun ve dardır, çevresindeki çelik de alanı değiştirir. Bu yüzden akım yalnızca hesaplanmaz, ölçüm sahasında da ayarlanır.
+g8yo0b	Küçük bir çelik gemiden {a} m uzakta, geminin kendi alanı {F} nT'dir. {b} m uzakta ne kadardır?
+1qdyyj2	Uzaklık {b} ÷ {a} = {m} katına çıktı.
+1ondvp4	Mıknatıstan uzakta alan, uzaklığın üçüncü kuvvetiyle azalır.
+1vs7qnb	{F} ÷ {m}³ = {F} ÷ {c} = {G} nT.
+1s3qd8u	Bu yüzden mayın bir gemiyi ancak yakından geçerse fark eder. Yaklaşık bir gemi boyundan daha yakında bu basit kural artık geçerli değildir.
+uo9vtz	Çelik bir geminin alanı dönünce neden değişir?
+u1jaf6	Makine farklı çalışır
+ae1xv4	Dünya'nın yol açtığı kısım rotaya bağlıdır
+l4tnfi	Çelik mıknatıslığını yitirir
+5om54g	Gemi dönerken Dünya'nın alanı yönünü korur; bu yüzden gemiyi boyuna ya da enine mıknatıslar.
+1ceq16u	Demanyetizasyon bobinleri ne yapar?
+1418gwz	Gemiyi daha güçlü bir mıknatıs yapar
+js88f9	Teknenin paslanmasını önler
+2rnswn	Geminin alanına ters bir alan oluşturur
+bjqwn5	İki alan birbirini neredeyse yok eder; manyetik mayın pek bir şey fark etmez.
+82aaqb	Deperming nedir?
+vyz6jh	Tekneyi yeniden boyamak
+3wjbwm	Bobinleri sökmek
+14x0ez7	Kalıcı mıknatıslığı güçlü darbelerle küçültmek
+slwoo3	Darbeler bir ileri bir geri gider ve zayıflar. Kalanla bobinler ilgilenir.
+1fv334b	Deniz suyunda çelik bronza değiyor. Hangisi çözünür?
+1ns1fv8	Bronz
+a3n9fd	Hiçbiri
+1jh82t7	Çelik
+1q1ko9z	Çelik elektronlarını bronzdan daha kolay verir. Çinko daha da kolay verir, bu yüzden çeliği korur.
+1bghflu	Koruma çok fazla güçlü olursa ne olur?
+ow9tra	Tekne daha pürüzsüz olur
+1l83b07	Hidrojen boyayı kaldırır ve yüksek dayanımlı çeliği çatlatabilir
+ka0464	Hiçbir şey, çok her zaman iyidir
+1eoyei8	Bu yüzden referans elektrot sürekli ölçer, kontrol ünitesi de sürekli ayarlar.
+1yo1acu	Elektromıknatıslar
+yo7lyh	Bobindeki akım manyetik alan oluşturur; akımı ters çevirirsen alan da ters döner. Zıt yönlü iki eşit alan birbirini yok eder. Demanyetizasyon tam olarak budur, ama gemi ölçeğinde.
+1sj8gok	Demir, oksijen ve suyla tepkimeye girince pas oluşur. Çinko aktiflik sırasında demirin üstündedir; bu yüzden önce o tepkimeye girer ve çeliği korur. Tuzlu suda iki metal basit bir pil de oluşturur: içine bir çivi ve bir bakır para batırılmış limon gibi.
+106symr	Elektron
+1bd85ui	Atomun eksi yüklü küçücük bir parçası. Hareket eden elektronlar elektrik akımıdır.
+13r6umr	Anot ve katot
+1slmwgw	Sudaki bir pilin iki tarafı. Metal anotta çözünür, katot sağlam kalır.
+121iqvp	Potansiyel
+15kf28c	Bir metalin elektronlarını ne kadar güçlü tuttuğu; sabit bir elektroda göre, volt olarak.
+tpmf8q	Akım yoğunluğu
+1aklk79	Çeliğin her metrekaresi için akım; metrekare başına miliamper olarak.
+nkzhwe	Amper-saat
+1wlf4dv	1 amper 1 saat aktığında geçen yük. Bir anodun ne kadar verebileceğini gösterir.
+1s9ywuf	Alan çizgisi
+1q2j1d0	Pusula iğnesinin hangi yönü göstereceğini belirten çizgi. Sık çizgiler güçlü alan demektir.
+1lpdvyf	İndüklenmiş
+7oa1bk	Yakındaki bir şeyin yol açtığı. Dış alan değişince indüklenmiş mıknatıslık da değişir ya da kaybolur.
+up2kki	Mikrotesla
+1lrg41y	Zayıf manyetik alanların birimi. Buzdolabı mıknatısı Dünya'nın alanından yaklaşık yüz kat güçlüdür.
+1d4jwiw	Manyetik kuzey
+85l9cy	Pusula iğnesinin gösterdiği yön. Gerçek kuzeyden biraz farklıdır.
+18qazr7	S_c, j_b
+tm3jsk	I_c, I_m, T_d
+1uxfnbj	Q_a, u_a
+zumuil	B_e, δ, ψ
+y00y1i	B_c, R_c, N_c, I
+12o6nzr	su altındaki boyalı çelik (m²) ve çıplak çelik için akım yoğunluğu (mA/m²)
+k4jn6x	boyanın hasarlı kısmı, başlangıçtaki değeri ve her yıl eklenen
+bzd5ap	tekne için akım, ortalaması (A) ve havuzlamalar arasındaki süre (yıl)
+t88ejs	bir anodun verdiği yük (A·h/kg) ve bunun kullanılabilen kısmı
+13wf9jm	Dünya'nın alanının gücü (µT), yatayın altındaki açısı ve manyetik kuzeye göre rota
+y5cx8m	bobinin merkezindeki alan (T), yarıçapı (m), tur sayısı ve akımı (A)
+13qhhed	Korozyon ve manyetizma
+1gmea5e	Boyalı tekne için akım
+1mqni99	I_c = S_c · j_b · f_c / 1000
+83d5uy	Yalnızca boyanın hasarlı olduğu yerler akım ister; bu yüzden çıplak çeliğin değeri hasarlı kısımla çarpılır. Hızlı gemi çeliğe daha çok oksijen getirir, yani j_b hızla artar.
+1y1ukkz	Anotların kütlesi
+c5sjrn	m = I_m · T_d · 8760 / (Q_a · u_a)
+1nm6v6n	Akım çarpı zaman yüktür; bir yılda 8.760 saat vardır. Bir kilogramın verdiği yüke böl. 0,7 ile 0,95 arasındaki u_a, bloğun son parçası artık yeterli akım vermediği için vardır.
+11j6u9f	Dünya'nın alanının parçaları
+1y4ud7b	aşağı = B_e · sin δ
+1l0m2xv	boyuna = B_e · cos δ · cos ψ
+13lbc6w	enine = B_e · cos δ · sin ψ
+jffam5	Alanı dik aşağı ve yatay kısma ayır; sonra yatay kısmı gemi boyunca ve enine ayır. Her parçanın kendi bobini vardır.
+1dvd1wa	Yuvarlak bobinin alanı
+1816qzw	B_c = μ₀ · N_c · I / (2 · R_c)
+1ftp7wq	μ₀ = 4π · 10⁻⁷ T·m/A
+kp72i	Kablonun her kısa parçası biraz alan ekler ve hepsi merkeze aynı R_c uzaklığındadır. Çember boyunca toplayınca bu formül çıkar.
+1swbz15	Gemiden uzaktaki alan
+qgeimm	B₂ = B₁ · (r₁ / r₂)³
+n96kie	Uzaktan bakınca gemi iki kutuplu küçük bir mıknatıs gibidir. Kutupların alanları birbirini neredeyse yok eder; kalan ise uzaklığın üçüncü kuvvetiyle azalır. Yaklaşık bir gemi boyundan sonra geçerlidir.
+sjwmzh	Tekneye takılan çinko ya da alüminyum blok. Deniz suyunda çeliğin yerine o aşınır; yani “kurban edilir” ve kuru havuzda yenilenir. Büyük gemilerin çoğu bunun yerine küçük bir elektrik akımı kullanır.
+gp9pul	Katodik koruma
+f53bo	Çeliğe elektron vererek deniz suyunda paslanmasını önlemek; çelik böylece bir pilin katodu olur. Elektronlar kurban anotlardan ya da bir güç ünitesinden gelir.
+zf8s46	Güç üniteli katodik koruma; ICCP de denir. Çok az aşınan anotlar, sudan tekneye küçük bir doğru akım gönderir; referans elektrotlar da bunun yetip yetmediğini ölçer.
+kw2c59	Demanyetizasyon (degaussing)
+uk8ebs	Büyük halkalar hâlindeki elektrik kablolarıyla geminin manyetik alanını küçültmek. Kablolardaki akım geminin alanına ters bir alan oluşturur; böylece manyetik mayınlar gemiyi fark etmez.
+5o3wm9	Manyetik iz
+1nlybf2	Geminin çevresinde Dünya'nın alanında yol açtığı değişim. Deniz tabanında sensörler bulunan bir ölçüm sahasında ölçülebilir.
+pdkpmb	f_c, f_s, r_c
+1oavda	f_c = f_s + r_c · yıl

@@ -132,6 +132,15 @@ Fixed after the review:
 - **Simplified:** the life of a weld follows one straight line, which is on the safe side for small stress ranges. The 80 million waves assume 85% of the time at sea and one wave every 8 seconds.
 - **Test:** `tools/tests/cavfat.test.mjs`.
 
+## Added after the plan: cathodic protection and degaussing
+
+Built 25 December 2026, at the user's request. "Rust, paint and anodes" has three more steps (a battery in sea water, impressed current, the protection potential), and there is a new lesson of five steps, "A ship's magnetic field". There are five worked examples in `tools/drawings/study_protect.py` (84 in all), five formulas, five questions, key words, four glossary words and four sources.
+
+- **Read in the source:** the protection potentials, current densities, paint damage, anode formula and capacities, shaft grounding, the ban on impressed current in ballast tanks and stray current, all in the ABS Guidance Notes on Cathodic Protection of Ships (2017). The coils come from the Federation of American Scientists page of 1998, and the Earth's field, deperming and the range from Wikipedia.
+- **From general knowledge:** the potential of bare steel (about -0.65 V), the correction of the compass, the L coil's name, and the formulas for the field of a coil and far from a ship. The book by J. J. Holmes is named as a source but was not read.
+- **Simplified:** a ship's coil is taken as a flat circle without steel, and the field falls with the third power of the distance only from about one ship length away. No figures of real naval ships are given.
+- **Test:** `tools/tests/protect.test.mjs`.
+
 ## Not planned
 
 - Calculating the motions of a real ship in waves: it needs more than a box model to be honest. Step 3.4 explains the ideas only.
