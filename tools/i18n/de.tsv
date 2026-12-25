@@ -4772,3 +4772,189 @@ ainsb8	Hält eine Verbindung N_i Zyklen einer Größe aus, verbrauchen n_i davon
 1jdoui5	A_E, A_c
 2omlx4	Fläche aller Propellerflügel und des vollen Kreises (m²)
 bdpob4	A_E / A_c = (1,3 + 0,3 · z) · T_p / ((p − p_v) · D_p²) + 0,2
+1qm69si	Wo die Farbe beschädigt ist, würde der Stahl trotzdem rosten. Blöcke aus Zink oder Aluminium, die Anoden, sitzen am Rumpf, am Ruder und nahe beim Propeller. Im Meerwasser lösen sie sich anstelle des Stahls auf: Sie werden geopfert. Die meisten großen Schiffe nutzen stattdessen einen kleinen elektrischen Strom.
+1ge4d48	Eine Batterie im Meerwasser
+4mgeml	Zwei verschiedene Metalle, die sich im Meerwasser berühren, bilden eine Batterie. Elektronen fließen vom Stahlrumpf zum Bronzepropeller, und der Stahl löst sich auf. Zink gibt seine Elektronen noch leichter ab. Verbinde Zink mit dem Stahl, und das Zink löst sich auf, während der Stahl heil bleibt. Das geschützte Metall ist dann die Kathode, darum heißt das kathodischer Schutz.
+1ygmwl2	Fremdstrom
+16fh324	Die meisten großen Schiffe erzeugen den Strom selbst. Ein Netzgerät legt eine niedrige, gleichmäßige Spannung an wenige Anoden, die sich kaum abnutzen. Eine Referenzelektrode misst, wie gut der Rumpf geschützt ist, und das Steuergerät gibt mehr Strom, wenn das Schiff schneller fährt. Bürsten an der Welle und ein Kabel zum Ruder schützen auch diese. In geschlossenen Ballasttanks sitzen nur Opferanoden, weil dieses System dort zu viel explosiven Wasserstoff bilden könnte.
+1e0yv30	Nicht zu wenig, nicht zu viel
+1l6ei1r	Taucher und Sensoren messen das Potenzial des Rumpfs in Volt, gegen eine Silberelektrode im Wasser. Blanker Stahl zeigt etwa −0,65 V und rostet. Zwischen −0,80 und −1,10 V ist er geschützt. Darüber hinaus entsteht Wasserstoff: Er hebt die Farbe ab und kann hochfesten Stahl reißen lassen. Im Hafen kann ein falsch angeschlossenes Schweißkabel Strom durch den Rumpf nach außen schicken und ihn zerfressen.
+5ptc5a	Das Magnetfeld eines Schiffs
+1s6vdz0	Ein Stahlschiff ist ein Magnet
+3zhsj1	Die Erde ist ein großer, schwacher Magnet. Stahl zieht die Feldlinien zusammen, darum verbiegt ein Stahlschiff das Feld um sich herum und wird selbst zum Magneten. Ein Teil davon ist dauerhaft: Er wurde auf der Werft in den Stahl gehämmert und geschweißt. Der andere Teil ist induziert: Es gibt ihn nur, weil das Schiff gerade im Erdfeld liegt.
+6sbtmv	Kurs und Ort zählen
+1nk6zo8	Der induzierte Teil ändert sich ständig. Auf Nordkurs ist das Schiff der Länge nach magnetisiert, auf Ostkurs quer. Auch das Erdfeld, 30 bis 60 Mikrotesla, ist von Ort zu Ort anders: Im Norden zeigt es nach unten, nahe dem Äquator liegt es waagerecht, und im Süden zeigt es nach oben.
+1w7wpeg	Warum es wichtig ist
+1ycpqwj	Das eigene Feld des Schiffs zieht den Magnetkompass von Norden weg. Kleine Magnete und Eisenstücke am Kompass gleichen das aus. Für eine Marine kann es tödlich sein: Eine Magnetmine am Meeresgrund spürt, wie sich das Feld ändert, wenn ein Stahlschiff über sie fährt. Darum haben viele Minenjagdboote einen Rumpf, der nicht magnetisch ist.
+1b4bdz9	Entmagnetisierungsspulen
+m5sk13	Marineschiffe haben elektrische Kabel in großen Schleifen im Rumpf. Der Strom darin erzeugt ein Feld, das dem des Schiffs entgegengesetzt ist, sodass kaum etwas zu merken bleibt. Drei Sätze wirken in drei Richtungen: die M-Spule auf und ab, die L-Spule längs und die A-Spule quer. Ein Computer passt den Strom an Kurs und Ort an.
+wc2sjb	Löschen und messen
+tfpsn2	Der dauerhafte Teil lässt sich verkleinern. Um das ganze Schiff werden Kabel gewickelt, und starke Stromstöße laufen hindurch, hin und her und immer schwächer. Das heißt Deperming. Danach fährt das Schiff über eine Messstrecke: eine Reihe von Sensoren am Meeresgrund, die das übrige Feld misst. Mit dem Ergebnis stellt die Besatzung die Spulen ein.
+125nwmg	Stahl berührt Bronze
+8xq5tr	Mit Zink dazu
+m0hefl	Bronze
+es7c9r	Zink
+vpr04g	Elektronen
+1reez8n	Der Stahl löst sich auf
+wctdc2	Nur das Zink löst sich auf
+19y7jp8	Steuergerät
+wpwyzt	Anode mit Schild
+qc2uol	Referenzelektrode
+1nilnq9	Bürste, Ruderkabel
+k75io6	Mehr Fahrt, mehr Strom
+1lxwwc0	Potenzial des Rumpfs
+g6bgmf	Zu wenig
+1lunb4t	Geschützt
+w2rm3q	Zu viel
+e3g6us	−0,65 V
+1db8th9	−0,80 V
+ssrben	−0,95 V
+s108ap	−1,10 V
+11zigx	Stahl und Farbe heil
+1s93s94	Farbe löst sich
+zxezxf	Erdfeld
+1nhdy4x	Die Linien sammeln sich im Stahl
+otj80j	Das Schiff wird zum Magneten
+1i4632	Kurs Nord
+g3n0qy	Kurs Ost
+12axzid	Längs
+1z8iav	Quer
+1l6s5h8	Im Norden: abwärts
+2umoui	Äquator: flach
+15lkcln	Im Süden: aufwärts
+10wszv6	Magnetmine
+qs9ho8	Spürt die Feldänderung
+1216hn8	Kompass weicht ab
+1a6dxxq	Kleine Magnete helfen
+11v8e7	M-Spule
+1x7hwj2	L-Spule
+efhfh7	A-Spule
+1kzxxtj	Auf und ab
+1bn74f1	Jede Spule wirkt gegen das Feld des Schiffs
+axp2o7	Kabel um das Schiff
+36y5b6	Stöße werden schwächer
+1x9aqnh	Messstrecke
+1pq77lk	Sensoren am Meeresgrund
+afxo4e	Vorher
+1akqxyh	Nachher
+1cmi3au	ABS Guidance Notes on Cathodic Protection of Ships (2017)
+56dojc	Schutzpotenziale, Stromdichten, Anoden und Fremdstrom.
+17yfxgv	J. J. Holmes, Reduction of a Ship's Magnetic Field Signatures (Morgan & Claypool)
+12yfz8q	Lehrbuch: woher das Feld eines Schiffs kommt und wie Spulen und Deperming es verkleinern.
+ok4723	Federation of American Scientists, Military Analysis Network: Degaussing
+6wqiic	Kurze Beschreibung der Spulen und ihrer Aufgaben.
+s6qp1z	NOAA, World Magnetic Model
+aeg2su	Stärke und Richtung des Erdfelds an jedem Ort.
+i9fgb8	Ein Schiff hat {S} m² gestrichenen Stahl unter Wasser. Blanker Stahl bräuchte bei dieser Fahrt {j} mA/m². Die Farbe beginnt mit {o} % Schaden, und jedes Jahr kommen {b} % dazu. Welchen Strom braucht der Rumpf nach {y} Jahren?
+1s8z7fm	Beschädigter Teil der Farbe: {o} + {b} × {y} = {c} %.
+1rsgvld	Strom pro Quadratmeter: {j} × {c} ÷ 100 = {i} mA/m².
+1gy2tg1	Ganzer Rumpf: {S} × {i} ÷ 1.000 = {I} A.
+4r3l29	Die meiste Arbeit macht die Farbe: Ohne sie wäre der Strom um ein Vielfaches größer. Der Propeller hat keine Farbe und braucht zusätzlich seinen eigenen Anteil.
+y5vx49	Ein kleines Schiff hat {S} m² gestrichenen Stahl unter Wasser und braucht im Mittel {i} mA/m². Das nächste Docken ist in {T} Jahren. Aluminiumanoden liefern {Q} A·h pro kg, und {u} jedes Blocks sind nutzbar. Wie viele Kilogramm Anode braucht es?
+y00gvv	Mittlerer Strom: {S} × {i} ÷ 1.000 = {I} A.
+1331sjz	Ladung bis zum Docken: {I} × {T} × {h} Stunden = {A} A·h.
+14ynncv	Masse: {A} ÷ ({Q} × {u}) = {m} kg.
+1iq6kjg	Mit Blöcken von {g} kg sind das mindestens {k} Stück, über den Rumpf verteilt.
+hwlz4	Zink liefert nur etwa 780 A·h pro kg, es bräuchte also mehr als die dreifache Masse.
+1obyyy	In Nordeuropa hat das Erdfeld {B} µT und zeigt {d}° unter die Waagerechte. Ein Schiff fährt {a}° neben magnetisch Nord. Wie groß ist der Teil des Felds längs des Schiffs?
+1r162hy	Senkrecht nach unten: {B} × sin {d}° = {z} µT. Dieser Teil ist für die M-Spule.
+16w5det	Waagerecht, nach Norden: {B} × cos {d}° = {h} µT.
+pa1zbl	Längs: {h} × cos {a}° = {x} µT. Dieser Teil ist für die L-Spule.
+1p27ols	Quer: {h} × sin {a}° = {y} µT, für die A-Spule.
+1g11qe3	Wenn das Schiff dreht, bleibt der senkrechte Teil gleich. Die anderen beiden ändern sich, darum muss der Strom in ihren Spulen dem Kurs folgen.
+9j68va	Eine flache runde Spule mit {r} m Radius hat {n} Windungen. Welcher Strom ergibt in der Mitte ein Feld von {B} µT?
+51nv2t	Feld in der Mitte einer runden Spule: B = µ₀ × Windungen × Strom ÷ (2 × Radius), mit µ₀ = 4π × 10⁻⁷ T·m/A.
+1xmgq1b	Windungen × Strom = 2 × {r} × {B} ÷ ({k} × π) = {A} A. Das {k} × π ist µ₀ in Mikrotesla.
+1tey3di	Strom = {A} ÷ {n} = {I} A.
+80945f	Die Spule eines echten Schiffs ist lang und schmal, und der Stahl ringsum verändert das Feld. Darum wird der Strom nicht nur berechnet, sondern auch auf einer Messstrecke eingestellt.
+g8yo0b	In {a} m Entfernung von einem kleinen Stahlschiff beträgt sein eigenes Feld {F} nT. Wie groß ist es in {b} m?
+1qdyyj2	Die Entfernung ist {b} ÷ {a} = {m}-mal so groß.
+1ondvp4	Weit weg von einem Magneten nimmt das Feld mit der dritten Potenz der Entfernung ab.
+1vs7qnb	{F} ÷ {m}³ = {F} ÷ {c} = {G} nT.
+1s3qd8u	Darum bemerkt eine Mine ein Schiff erst, wenn es nahe vorbeifährt. Näher als etwa eine Schiffslänge gilt diese einfache Regel nicht mehr.
+uo9vtz	Warum ändert sich das Feld eines Stahlschiffs, wenn es dreht?
+u1jaf6	Die Maschine läuft anders
+ae1xv4	Der Teil, den die Erde verursacht, hängt vom Kurs ab
+l4tnfi	Der Stahl verliert seinen Magnetismus
+5om54g	Das Erdfeld behält seine Richtung, während das Schiff dreht, darum magnetisiert es das Schiff längs oder quer.
+1ceq16u	Was machen Entmagnetisierungsspulen?
+1418gwz	Sie machen das Schiff zu einem stärkeren Magneten
+js88f9	Sie verhindern, dass der Rumpf rostet
+2rnswn	Sie erzeugen ein Feld, das dem des Schiffs entgegengesetzt ist
+bjqwn5	Die beiden Felder heben sich fast auf, darum merkt eine Magnetmine wenig.
+82aaqb	Was ist Deperming?
+vyz6jh	Den Rumpf neu streichen
+3wjbwm	Die Spulen ausbauen
+14x0ez7	Den dauerhaften Magnetismus mit starken Stößen verkleinern
+slwoo3	Die Stöße gehen hin und her und werden schwächer. Um den Rest kümmern sich die Spulen.
+1fv334b	Stahl und Bronze berühren sich im Meerwasser. Was löst sich auf?
+1ns1fv8	Die Bronze
+a3n9fd	Keines von beiden
+1jh82t7	Der Stahl
+1q1ko9z	Stahl gibt seine Elektronen leichter ab als Bronze. Zink tut das noch leichter, darum schützt es den Stahl.
+1bghflu	Was passiert, wenn der Schutz viel zu stark ist?
+ow9tra	Der Rumpf wird glatter
+1l83b07	Wasserstoff hebt die Farbe ab und kann hochfesten Stahl reißen lassen
+ka0464	Nichts, mehr ist immer besser
+1eoyei8	Darum misst die Referenzelektrode ständig, und das Steuergerät regelt ständig nach.
+1yo1acu	Elektromagnete
+yo7lyh	Strom in einer Spule erzeugt ein Magnetfeld, und kehrst du den Strom um, kehrt sich auch das Feld um. Zwei gleich starke, entgegengesetzte Felder heben sich auf. Entmagnetisieren ist genau das, im Maßstab eines Schiffs.
+1sj8gok	Rost entsteht, wenn Eisen mit Sauerstoff und Wasser reagiert. Zink ist unedler als Eisen, steht also in der Spannungsreihe vor ihm. Darum reagiert es zuerst und schützt den Stahl. Zwei Metalle in Salzwasser bilden auch eine einfache Batterie, wie eine Zitrone mit einem Nagel und einer Kupfermünze darin.
+106symr	Elektron
+1bd85ui	Ein winziger Teil eines Atoms mit negativer Ladung. Bewegte Elektronen sind ein elektrischer Strom.
+13r6umr	Anode und Kathode
+1slmwgw	Die zwei Seiten einer Batterie im Wasser. An der Anode löst sich Metall auf, die Kathode bleibt heil.
+121iqvp	Potenzial
+15kf28c	Wie stark ein Metall seine Elektronen festhält, in Volt, verglichen mit einer festen Elektrode.
+tpmf8q	Stromdichte
+1aklk79	Der Strom für jeden Quadratmeter Stahl, in Milliampere pro Quadratmeter.
+nkzhwe	Amperestunde
+1wlf4dv	Die Ladung, die fließt, wenn 1 Stunde lang 1 Ampere fließt. Sie sagt, wie viel eine Anode liefern kann.
+1s9ywuf	Feldlinie
+1q2j1d0	Eine Linie, die zeigt, wohin eine Kompassnadel weist. Dichte Linien bedeuten ein starkes Feld.
+1lpdvyf	Induziert
+7oa1bk	Von etwas in der Nähe verursacht. Induzierter Magnetismus verschwindet oder ändert sich, wenn sich das äußere Feld ändert.
+up2kki	Mikrotesla
+1lrg41y	Eine Einheit für schwache Magnetfelder. Ein Kühlschrankmagnet ist etwa hundertmal so stark wie das Erdfeld.
+1d4jwiw	Magnetisch Nord
+85l9cy	Die Richtung, in die eine Kompassnadel zeigt. Sie weicht etwas von rechtweisend Nord ab.
+18qazr7	S_c, j_b
+tm3jsk	I_c, I_m, T_d
+1uxfnbj	Q_a, u_a
+zumuil	B_e, δ, ψ
+y00y1i	B_c, R_c, N_c, I
+12o6nzr	gestrichener Stahl unter Wasser (m²) und Stromdichte für blanken Stahl (mA/m²)
+k4jn6x	beschädigter Teil der Farbe, sein Wert am Anfang und was jedes Jahr dazukommt
+bzd5ap	Strom für den Rumpf, sein Mittelwert (A) und die Zeit zwischen dem Docken (Jahre)
+t88ejs	Ladung, die eine Anode liefert (A·h/kg), und der nutzbare Teil davon
+13wf9jm	Stärke des Erdfelds (µT), sein Winkel unter der Waagerechten und Kurs gegen magnetisch Nord
+y5cx8m	Feld in der Mitte einer Spule (T), ihr Radius (m), ihre Windungen und ihr Strom (A)
+13qhhed	Korrosion und Magnetismus
+1gmea5e	Strom für einen gestrichenen Rumpf
+1mqni99	I_c = S_c · j_b · f_c / 1000
+83d5uy	Nur wo die Farbe beschädigt ist, wird Strom gebraucht. Darum wird der Wert für blanken Stahl mit dem beschädigten Teil malgenommen. Ein schnelleres Schiff bringt mehr Sauerstoff an den Stahl, also wächst j_b mit der Fahrt.
+1y1ukkz	Masse der Anoden
+c5sjrn	m = I_m · T_d · 8760 / (Q_a · u_a)
+1nm6v6n	Strom mal Zeit ist Ladung; ein Jahr hat 8.760 Stunden. Teile durch die Ladung, die ein Kilogramm liefert. Den Faktor u_a, 0,7 bis 0,95, gibt es, weil der letzte Rest eines Blocks nicht mehr genug Strom liefert.
+11j6u9f	Teile des Erdfelds
+1y4ud7b	abwärts = B_e · sin δ
+1l0m2xv	längs = B_e · cos δ · cos ψ
+13lbc6w	quer = B_e · cos δ · sin ψ
+jffam5	Zerlege das Feld in einen senkrechten und einen waagerechten Teil, dann den waagerechten längs und quer zum Schiff. Jeder Teil hat seine eigene Spule.
+1dvd1wa	Feld einer runden Spule
+1816qzw	B_c = μ₀ · N_c · I / (2 · R_c)
+1ftp7wq	μ₀ = 4π · 10⁻⁷ T·m/A
+kp72i	Jedes kurze Kabelstück fügt etwas Feld hinzu, und alle Stücke haben denselben Abstand R_c zur Mitte. Um den Kreis herum addiert ergibt sich diese Formel.
+1swbz15	Feld weit weg vom Schiff
+qgeimm	B₂ = B₁ · (r₁ / r₂)³
+n96kie	Von weitem wirkt ein Schiff wie ein kleiner Magnet mit zwei Polen. Ihre Felder heben sich fast auf, und der Rest nimmt mit der dritten Potenz der Entfernung ab. Das gilt ab etwa einer Schiffslänge.
+sjwmzh	Ein Block aus Zink oder Aluminium am Rumpf. Im Meerwasser löst er sich anstelle des Stahls auf, er wird also „geopfert“ und im Trockendock erneuert. Die meisten großen Schiffe nutzen stattdessen einen kleinen elektrischen Strom.
+gp9pul	Kathodischer Schutz
+f53bo	Stahl im Meerwasser vor Rost schützen, indem man ihm Elektronen zuführt, sodass er die Kathode einer Batterie wird. Die Elektronen kommen von Opferanoden oder von einem Netzgerät.
+zf8s46	Kathodischer Schutz mit einem Netzgerät, auch ICCP genannt. Anoden, die sich kaum abnutzen, schicken einen kleinen Gleichstrom durch das Wasser zum Rumpf, und Referenzelektroden messen, ob er reicht.
+kw2c59	Entmagnetisierung (Degaussing)
+uk8ebs	Das Magnetfeld eines Schiffs mit elektrischen Kabeln in großen Schleifen verkleinern. Ihr Strom erzeugt ein Feld, das dem des Schiffs entgegengesetzt ist, sodass Magnetminen es nicht bemerken.
+5o3wm9	Magnetische Signatur
+1nlybf2	Die Änderung im Erdfeld, die ein Schiff um sich herum verursacht. Sie lässt sich auf einer Messstrecke mit Sensoren am Meeresgrund messen.
+pdkpmb	f_c, f_s, r_c
+1oavda	f_c = f_s + r_c · Jahre

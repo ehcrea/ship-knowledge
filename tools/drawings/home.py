@@ -155,7 +155,7 @@ const picOf = (kind, id) => (typeof window !== 'undefined' && window.SK_BASE || 
 const LESSON_TOPICS = [
   ['Handling a ship', ['mooring', 'docking', 'propulsion', 'resist', 'turning', 'anchoring', 'lights', 'locks', 'pilot', 'tides', 'motions']],
   ['Cargo and stability', ['cargo', 'stability', 'hydro', 'damage', 'loadline', 'stowage', 'tankcargo', 'roro']],
-  ['Building and upkeep', ['shipbuild', 'hogsag', 'materials', 'corrosion']],
+  ['Building and upkeep', ['shipbuild', 'hogsag', 'materials', 'corrosion', 'magnet']],
   ['Work and safety at sea', ['jackup', 'anchorhandling', 'trawl', 'helideck', 'lifeboats', 'environment']],
   ['Sailing', ['sailing']]];
 const topicName = (n) => [t('Handling a ship'), t('Cargo and stability'), t('Building and upkeep'), t('Work and safety at sea'), t('Sailing')][n];

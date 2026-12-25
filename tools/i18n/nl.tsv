@@ -4683,8 +4683,8 @@ yqqs7t	Een scheur in een scherpe hoek
 1y6wgmu	De scheur groeit met elke golf een beetje
 182mxca	Een ronde hoek spreidt de spanning
 1hulqas	Aantal wisselingen tot een las scheurt
-gj6aik	100 MPa: 1,5 miljoen
-y8g8c5	50 MPa: 12 miljoen
+gj6aik	100 MPa: 1,5 mln
+y8g8c5	50 MPa: 12 mln
 wmoqmy	Halve spanningswisseling: acht keer de levensduur
 1aa1ick	Inspecteurs zoeken op tijd naar scheuren
 a60134	Zuigzijde: lage druk
@@ -4772,3 +4772,189 @@ ainsb8	Kan een verbinding N_i wisselingen van één grootte hebben, dan gebruike
 1jdoui5	A_E, A_c
 2omlx4	oppervlak van alle schroefbladen en van de volle cirkel (m²)
 bdpob4	A_E / A_c = (1,3 + 0,3 · z) · T_p / ((p − p_v) · D_p²) + 0,2
+1qm69si	Waar de verf beschadigd is, zou het staal toch corroderen. Blokken zink of aluminium, de anodes, zitten op de romp, het roer en bij de schroef. In zeewater corroderen zij in plaats van het staal: ze worden opgeofferd. De meeste grote schepen gebruiken in plaats daarvan een kleine elektrische stroom.
+1ge4d48	Een batterij in zeewater
+4mgeml	Twee verschillende metalen die elkaar in zeewater raken, vormen een batterij. Elektronen stromen van de stalen romp naar de bronzen schroef, en het staal lost op. Zink staat zijn elektronen nog makkelijker af. Verbind zink met het staal en het zink lost op, terwijl het staal heel blijft. Het beschermde metaal is dan de kathode, en daarom heet dit kathodische bescherming.
+1ygmwl2	Opgedrukte stroom
+16fh324	De meeste grote schepen maken de stroom zelf. Een voeding zet een lage, constante spanning op een paar anodes die nauwelijks slijten. Een referentie-elektrode meet hoe goed de romp beschermd is, en de regelkast geeft meer stroom als het schip sneller vaart. Borstels op de as en een kabel naar het roer beschermen die ook. In gesloten ballasttanks zitten alleen opofferingsanodes, omdat dit systeem daar te veel explosief waterstofgas kan maken.
+1e0yv30	Niet te weinig, niet te veel
+1l6ei1r	Duikers en sensoren meten de potentiaal van de romp in volt, ten opzichte van een zilverelektrode in het water. Kaal staal geeft ongeveer −0,65 V en roest. Tussen −0,80 en −1,10 V is het beschermd. Daarna ontstaat waterstof: dat tilt de verf op en kan sterk staal laten scheuren. In de haven kan een verkeerd aangesloten laskabel stroom door de romp naar buiten sturen en er gaten in vreten.
+5ptc5a	Het magneetveld van een schip
+1s6vdz0	Een stalen schip is een magneet
+3zhsj1	De aarde is een grote, zwakke magneet. Staal trekt de veldlijnen naar zich toe, dus een stalen schip buigt het veld om zich heen en wordt zelf een magneet. Een deel daarvan is blijvend: het is er op de werf in gehamerd en gelast. Het andere deel is geïnduceerd: het is er alleen omdat het schip nu in het aardveld ligt.
+6sbtmv	Koers en plaats tellen mee
+1nk6zo8	Het geïnduceerde deel verandert steeds. Vaart het schip naar het noorden, dan is het in de lengte gemagnetiseerd. Naar het oosten is dat dwarsscheeps. Het aardveld, 30 tot 60 microtesla, verschilt ook van plaats tot plaats: in het noorden wijst het omlaag, bij de evenaar ligt het vlak en in het zuiden wijst het omhoog.
+1w7wpeg	Waarom het telt
+1ycpqwj	Het eigen veld van het schip trekt het magnetische kompas van het noorden weg. Kleine magneten en stukken ijzer bij het kompas corrigeren dat. Voor een marine kan het dodelijk zijn: een magnetische mijn op de zeebodem voelt hoe het veld verandert als er een stalen schip overheen vaart. Daarom hebben veel mijnenjagers een romp die niet magnetisch is.
+1b4bdz9	Demagnetiseringsspoelen
+m5sk13	Marineschepen hebben elektrische kabels in grote lussen binnen de romp. De stroom daarin maakt een veld dat tegengesteld is aan dat van het schip, zodat er weinig te merken overblijft. Drie stellen werken in drie richtingen: de M-spoel op en neer, de L-spoel in de lengte en de A-spoel dwars. Een computer past de stroom aan de koers en de plaats aan.
+wc2sjb	Wissen en meten
+tfpsn2	Het blijvende deel kan kleiner worden gemaakt. Er worden kabels om het hele schip gewikkeld, en daar gaan sterke stroomstoten doorheen, heen en weer en steeds zwakker. Dit heet deperming. Daarna vaart het schip over een meetbaan: een rij sensoren op de zeebodem die meet welk veld er nog over is. Met die uitkomst stelt de bemanning de spoelen in.
+125nwmg	Staal en brons raken elkaar
+8xq5tr	Met zink erbij
+m0hefl	Brons
+es7c9r	Zink
+vpr04g	Elektronen
+1reez8n	Het staal lost op
+wctdc2	Alleen het zink lost op
+19y7jp8	Regelkast
+wpwyzt	Anode met schild
+qc2uol	Referentie-elektrode
+1nilnq9	Borstel en roerkabel
+k75io6	Sneller schip, meer stroom
+1lxwwc0	Potentiaal van de romp
+g6bgmf	Te weinig
+1lunb4t	Beschermd
+w2rm3q	Te veel
+e3g6us	−0,65 V
+1db8th9	−0,80 V
+ssrben	−0,95 V
+s108ap	−1,10 V
+11zigx	Staal en verf blijven heel
+1s93s94	Verf laat los
+zxezxf	Aardveld
+1nhdy4x	De lijnen komen samen in het staal
+otj80j	Het schip wordt een magneet
+1i4632	Koers noord
+g3n0qy	Koers oost
+12axzid	In de lengte
+1z8iav	Dwars
+1l6s5h8	Noorden: omlaag
+2umoui	Evenaar: vlak
+15lkcln	Zuiden: omhoog
+10wszv6	Magnetische mijn
+qs9ho8	Voelt het veld veranderen
+1216hn8	Kompas wijkt af
+1a6dxxq	Kleine magneten helpen
+11v8e7	M-spoel
+1x7hwj2	L-spoel
+efhfh7	A-spoel
+1kzxxtj	Op en neer
+1bn74f1	Elke spoel werkt tegen het veld van het schip in
+axp2o7	Kabels om het schip
+36y5b6	Stoten worden zwakker
+1x9aqnh	Meetbaan
+1pq77lk	Sensoren op de zeebodem
+afxo4e	Voor
+1akqxyh	Na
+1cmi3au	ABS Guidance Notes on Cathodic Protection of Ships (2017)
+56dojc	Beschermingspotentialen, stroomdichtheden, anodes en opgedrukte stroom.
+17yfxgv	J. J. Holmes, Reduction of a Ship's Magnetic Field Signatures (Morgan & Claypool)
+12yfz8q	Leerboek: waar het veld van een schip vandaan komt, en hoe spoelen en deperming het kleiner maken.
+ok4723	Federation of American Scientists, Military Analysis Network: Degaussing
+6wqiic	Korte beschrijving van de spoelen en wat elke spoel doet.
+s6qp1z	NOAA, World Magnetic Model
+aeg2su	Sterkte en richting van het aardveld op elke plaats.
+i9fgb8	Een schip heeft {S} m² geverfd staal onder water. Kaal staal zou bij deze snelheid {j} mA/m² nodig hebben. De verf begint met {o}% schade en elk jaar komt er {b}% bij. Welke stroom heeft de romp na {y} jaar nodig?
+1s8z7fm	Beschadigd deel van de verf: {o} + {b} × {y} = {c}%.
+1rsgvld	Stroom per vierkante meter: {j} × {c} ÷ 100 = {i} mA/m².
+1gy2tg1	Hele romp: {S} × {i} ÷ 1.000 = {I} A.
+4r3l29	Verf doet het meeste werk: zonder verf zou de stroom vele malen groter zijn. De schroef heeft geen verf en krijgt daar bovenop een eigen deel.
+y5vx49	Een klein schip heeft {S} m² geverfd staal onder water en heeft gemiddeld {i} mA/m² nodig. Het volgende droogdok is over {T} jaar. Aluminium anodes geven {Q} A·h per kg, en {u} van elk blok is bruikbaar. Hoeveel kilogram anode is er nodig?
+y00gvv	Gemiddelde stroom: {S} × {i} ÷ 1.000 = {I} A.
+1331sjz	Lading tot het droogdok: {I} × {T} × {h} uur = {A} A·h.
+14ynncv	Massa: {A} ÷ ({Q} × {u}) = {m} kg.
+1iq6kjg	Met blokken van {g} kg zijn dat er minstens {k}, verdeeld over de romp.
+hwlz4	Zink geeft maar ongeveer 780 A·h per kg, dus dan zou er ruim drie keer zoveel massa nodig zijn.
+1obyyy	In Noord-Europa is het aardveld {B} µT en wijst het {d}° onder de horizontaal. Een schip vaart {a}° van het magnetische noorden af. Hoe groot is het deel van het veld in de lengte van het schip?
+1r162hy	Recht omlaag: {B} × sin {d}° = {z} µT. Dit deel is voor de M-spoel.
+16w5det	Vlak, naar het noorden: {B} × cos {d}° = {h} µT.
+pa1zbl	In de lengte: {h} × cos {a}° = {x} µT. Dit deel is voor de L-spoel.
+1p27ols	Dwars: {h} × sin {a}° = {y} µT, voor de A-spoel.
+1g11qe3	Als het schip draait, blijft het deel recht omlaag gelijk. De andere twee veranderen, dus de stroom in hun spoelen moet de koers volgen.
+9j68va	Een platte ronde spoel met een straal van {r} m heeft {n} windingen. Welke stroom geeft een veld van {B} µT in het midden?
+51nv2t	Veld in het midden van een ronde spoel: B = µ₀ × windingen × stroom ÷ (2 × straal), met µ₀ = 4π × 10⁻⁷ T·m/A.
+1xmgq1b	Windingen × stroom = 2 × {r} × {B} ÷ ({k} × π) = {A} A. De {k} × π is µ₀ in microtesla.
+1tey3di	Stroom = {A} ÷ {n} = {I} A.
+80945f	De spoel van een echt schip is lang en smal, en het staal eromheen verandert het veld. Daarom wordt de stroom niet alleen berekend, maar ook op een meetbaan ingesteld.
+g8yo0b	Op {a} m van een klein stalen schip is het eigen veld van het schip {F} nT. Hoe groot is het op {b} m?
+1qdyyj2	De afstand is {b} ÷ {a} = {m} keer zo groot.
+1ondvp4	Ver van een magneet neemt het veld af met de derde macht van de afstand.
+1vs7qnb	{F} ÷ {m}³ = {F} ÷ {c} = {G} nT.
+1s3qd8u	Daarom merkt een mijn een schip pas als het dichtbij langskomt. Dichterbij dan ongeveer één scheepslengte klopt deze eenvoudige regel niet meer.
+uo9vtz	Waarom verandert het veld van een stalen schip als het draait?
+u1jaf6	De motor loopt anders
+ae1xv4	Het deel dat door de aarde komt, hangt af van de koers
+l4tnfi	Het staal verliest zijn magnetisme
+5om54g	Het aardveld houdt zijn richting terwijl het schip draait, dus het magnetiseert het schip in de lengte of dwars.
+1ceq16u	Wat doen demagnetiseringsspoelen?
+1418gwz	Ze maken van het schip een sterkere magneet
+js88f9	Ze zorgen dat de romp niet roest
+2rnswn	Ze maken een veld dat tegengesteld is aan dat van het schip
+bjqwn5	De twee velden heffen elkaar bijna op, dus een magnetische mijn merkt weinig.
+82aaqb	Wat is deperming?
+vyz6jh	De romp opnieuw verven
+3wjbwm	De spoelen eruit halen
+14x0ez7	Het blijvende magnetisme kleiner maken met sterke stoten
+slwoo3	De stoten gaan heen en weer en worden zwakker. De spoelen pakken aan wat er overblijft.
+1fv334b	Staal en brons raken elkaar in zeewater. Welk metaal lost op?
+1ns1fv8	Het brons
+a3n9fd	Geen van beide
+1jh82t7	Het staal
+1q1ko9z	Staal staat zijn elektronen makkelijker af dan brons. Zink doet dat nog makkelijker, dus het beschermt het staal.
+1bghflu	Wat gebeurt er als de bescherming veel te sterk is?
+ow9tra	De romp wordt gladder
+1l83b07	Waterstof tilt de verf op en kan sterk staal laten scheuren
+ka0464	Niets, meer is altijd beter
+1eoyei8	Daarom blijft de referentie-elektrode meten en de regelkast bijstellen.
+1yo1acu	Elektromagneten
+yo7lyh	Stroom in een spoel maakt een magneetveld, en als je de stroom omdraait, draait het veld ook om. Twee even sterke velden in tegengestelde richting heffen elkaar op. Demagnetiseren is precies dat, op de schaal van een schip.
+1sj8gok	Roest ontstaat als ijzer reageert met zuurstof en water. Zink staat hoger in de verdringingsreeks dan ijzer, dus het reageert eerst en beschermt het staal. Twee metalen in zout water vormen ook een eenvoudige batterij, zoals een citroen met een spijker en een koperen munt erin.
+106symr	Elektron
+1bd85ui	Een piepklein deel van een atoom met een negatieve lading. Bewegende elektronen zijn een elektrische stroom.
+13r6umr	Anode en kathode
+1slmwgw	De twee kanten van een batterij in water. Bij de anode lost metaal op, de kathode blijft heel.
+121iqvp	Potentiaal
+15kf28c	Hoe sterk een metaal zijn elektronen vasthoudt, in volt, vergeleken met een vaste elektrode.
+tpmf8q	Stroomdichtheid
+1aklk79	De stroom voor elke vierkante meter staal, in milliampère per vierkante meter.
+nkzhwe	Ampère-uur
+1wlf4dv	De lading die passeert als er 1 uur lang 1 ampère loopt. Het zegt hoeveel een anode kan geven.
+1s9ywuf	Veldlijn
+1q2j1d0	Een lijn die laat zien welke kant een kompasnaald op wijst. Lijnen dicht bij elkaar betekenen een sterk veld.
+1lpdvyf	Geïnduceerd
+7oa1bk	Veroorzaakt door iets in de buurt. Geïnduceerd magnetisme verdwijnt of verandert als het veld van buiten verandert.
+up2kki	Microtesla
+1lrg41y	Een eenheid voor zwakke magneetvelden. Een koelkastmagneet is ongeveer honderd keer zo sterk als het aardveld.
+1d4jwiw	Magnetische noorden
+85l9cy	De richting waarin een kompasnaald wijst. Die wijkt iets af van het ware noorden.
+18qazr7	S_c, j_b
+tm3jsk	I_c, I_m, T_d
+1uxfnbj	Q_a, u_a
+zumuil	B_e, δ, ψ
+y00y1i	B_c, R_c, N_c, I
+12o6nzr	geverfd staal onder water (m²) en stroomdichtheid voor kaal staal (mA/m²)
+k4jn6x	beschadigd deel van de verf, de waarde aan het begin en wat er elk jaar bij komt
+bzd5ap	stroom voor de romp, het gemiddelde ervan (A) en de tijd tussen droogdokken (jaar)
+t88ejs	lading die een anode geeft (A·h/kg) en het bruikbare deel ervan
+13wf9jm	sterkte van het aardveld (µT), de hoek onder de horizontaal en de koers ten opzichte van het magnetische noorden
+y5cx8m	veld in het midden van een spoel (T), de straal (m), de windingen en de stroom (A)
+13qhhed	Corrosie en magnetisme
+1gmea5e	Stroom voor een geverfde romp
+1mqni99	I_c = S_c · j_b · f_c / 1000
+83d5uy	Alleen waar de verf beschadigd is, is stroom nodig, dus de waarde voor kaal staal wordt vermenigvuldigd met het beschadigde deel. Een sneller schip brengt meer zuurstof bij het staal, dus j_b neemt toe met de snelheid.
+1y1ukkz	Massa van de anodes
+c5sjrn	m = I_m · T_d · 8760 / (Q_a · u_a)
+1nm6v6n	Stroom maal tijd is lading; een jaar heeft 8.760 uur. Deel door de lading die één kilogram geeft. De factor u_a, 0,7 tot 0,95, is er omdat het laatste stuk van een blok niet genoeg stroom meer geeft.
+11j6u9f	Delen van het aardveld
+1y4ud7b	omlaag = B_e · sin δ
+1l0m2xv	langs = B_e · cos δ · cos ψ
+13lbc6w	dwars = B_e · cos δ · sin ψ
+jffam5	Splits het veld in een deel recht omlaag en een vlak deel, en splits het vlakke deel in de lengte en dwars. Elk deel heeft een eigen spoel.
+1dvd1wa	Veld van een ronde spoel
+1816qzw	B_c = μ₀ · N_c · I / (2 · R_c)
+1ftp7wq	μ₀ = 4π · 10⁻⁷ T·m/A
+kp72i	Elk kort stukje kabel voegt een beetje veld toe, en alle stukjes liggen op dezelfde afstand R_c van het midden. Tel ze rond de cirkel op en je krijgt deze formule.
+1swbz15	Veld ver van een schip
+qgeimm	B₂ = B₁ · (r₁ / r₂)³
+n96kie	Van ver weg lijkt een schip op één kleine magneet met twee polen. Hun velden heffen elkaar bijna op, en wat overblijft neemt af met de derde macht van de afstand. Het geldt vanaf ongeveer één scheepslengte.
+sjwmzh	Een blok zink of aluminium op de romp. In zeewater corrodeert het in plaats van het staal: het wordt “opgeofferd” en in het droogdok vernieuwd. De meeste grote schepen gebruiken in plaats daarvan een kleine elektrische stroom.
+gp9pul	Kathodische bescherming
+f53bo	Staal in zeewater tegen roest beschermen door het elektronen te geven, zodat het de kathode van een batterij wordt. De elektronen komen van opofferingsanodes of van een voeding.
+zf8s46	Kathodische bescherming met een voeding, ook ICCP genoemd. Anodes die nauwelijks slijten sturen een kleine gelijkstroom door het water naar de romp, en referentie-elektroden meten of het genoeg is.
+kw2c59	Demagnetiseren (degaussing)
+uk8ebs	Het magneetveld van een schip kleiner maken met elektrische kabels in grote lussen. De stroom erin maakt een veld dat tegengesteld is aan dat van het schip, zodat magnetische mijnen het niet opmerken.
+5o3wm9	Magnetische signatuur
+1nlybf2	De verandering in het aardveld die een schip om zich heen veroorzaakt. Die is te meten op een meetbaan met sensoren op de zeebodem.
+pdkpmb	f_c, f_s, r_c
+1oavda	f_c = f_s + r_c · jaren
