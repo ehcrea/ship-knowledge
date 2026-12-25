@@ -148,7 +148,7 @@ Built 25 December 2026, after a review of the content that day (hobbyists 9, hig
 - **The problem:** in 64 of the 98 check questions the right answer was the longest one, where chance would give about 33. Some wrong answers were silly.
 - **The change:** 149 answers in 72 questions are new. Wrong answers are now common mistakes, close to the right one in length. The questions, their order and the explanations are the same, so saved progress stays valid.
 - **Test:** `tools/tests/questions.test.mjs` checks this in all four languages.
-- **Still open from the review:** a check by a lecturer, a deck officer and native speakers; a lesson on the engine. More rules of the road and a lesson on navigation were added next, see below.
+- **Still open from the review:** a check by a lecturer, a deck officer and native speakers; firefighting, and radio and distress calls. More rules of the road, a lesson on navigation and one on the engine were added next, see below.
 
 ## Added after the plan: more rules of the road
 
@@ -168,6 +168,16 @@ Built 25 December 2026, from the same review. A new lesson of eight steps: latit
 - **Simplified:** the chart is made up, and the angles between the three norths are drawn larger than they are. Distances are worked out on a flat sea. Left out are great circle sailing, position lines from stars and Sun, running fixes in a current, and the settings of ECDIS.
 - **Test:** `tools/tests/navigation.test.mjs`.
 - **Still open:** a deck officer or teacher should read the lesson; native speakers should read the terms, above all the Turkish and German names for variation, deviation and dead reckoning.
+
+## Added after the plan: how a ship's engine works
+
+Built 25 December 2026, from the same review. A new lesson of nine steps on the large two-stroke diesel: engine to propeller, inside one cylinder, compression, the power stroke, changing the air and the turbocharger, fuel, where the heat goes, starting and going astern, and what the engineers watch. With five worked examples (94 in all), four formulas, four check questions (109 in all), five key words, three glossary words (123 in all) and three sources.
+
+- **Checked online, in search summaries only:** an efficiency of about 50%, with the exhaust as the largest loss; how the air sweeps the cylinder and what the crosshead does; heating heavy fuel to 140 to 155 °C for injection; a mean effective pressure of about 20 bar; at least twelve starts for a reversible engine (IACS UR M61); slowing down on an oil mist alarm.
+- **From general knowledge:** the pressures of about 4 and 160 bar, starting air at about 30 bar (also used elsewhere on the site), the fuel path, the cooling circuits, and what a hot cylinder can mean. Taylor, SOLAS II-1 and UR M61 are named as sources but were not read in full.
+- **Simplified:** the cylinder is drawn wider than it is, the pressure curve is worked out from simple formulas, and the parts of the heat are not exact. Left out are four-stroke engines, gas and methanol injection, cylinder oil, waste heat systems and electric propulsion.
+- **Test:** `tools/tests/engine.test.mjs`.
+- **Still open:** a marine engineer or teacher should read the lesson; native speakers should read the terms, above all crosshead, scavenging and mean effective pressure.
 
 ## Not planned
 

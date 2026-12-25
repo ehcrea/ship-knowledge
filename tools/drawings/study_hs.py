@@ -22,6 +22,16 @@ CHK = {
         ('A ship sails into the waves. How often does she meet them, compared with a ship lying still?', ['More often', 'Less often', 'Just as often'],
          'She moves towards the waves, so the crests follow each other faster. With the waves from behind it is the other way round.'),
     ],
+    'engine': [
+        ('How does the fuel in a diesel engine catch fire?', ['The squeezed air is hot enough', 'A spark plug lights it', 'The exhaust gas heats it'],
+         'Squeezing the air to about 160 bar heats it to well over 500 °C. The fuel lights as soon as it is sprayed in.'),
+        ('What does the crosshead do?', ['It takes the sideways force', 'It opens the exhaust valve', 'It joins two cylinders'],
+         'The connecting rod pushes at an angle. The crosshead slides between guides and takes that sideways push, so that the piston does not.'),
+        ('How does a ship with a large two-stroke and a fixed propeller go astern?', ['The engine runs the other way', 'The gearbox shifts to reverse', 'The rudder turns right round'],
+         'There is no gearbox. The engine is stopped and started again in the other direction with compressed air.'),
+        ('The oil mist alarm of the engine sounds. What must happen first?', ['Slow the engine down', 'Open the crankcase and look', 'Add more cooling water'],
+         'Oil mist often comes from a hot bearing, and it can explode. Slowing down lets the bearing cool. Opening the crankcase too soon lets in air and can cause the explosion.'),
+    ],
     'navigation': [
         ('You take the bearing of one lighthouse. What do you know?', ['You are somewhere on one line', 'You know exactly where you are', 'You know how far away it is'],
          'One bearing gives one line. A second line, or a distance, is needed to find the place on it.'),
@@ -286,6 +296,7 @@ CHK = {
 PHYS = {
     'magnet': ('Electromagnets', 'A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.'),
     'motions': ('Like a swing', 'Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.'),
+    'engine': ('Energy and efficiency', 'Energy is never lost, it only changes form. The energy in the fuel becomes heat, and the engine turns part of that heat into work. Efficiency is the useful part divided by all of it: about 50% here, and roughly 25 to 40% in a car.'),
     'navigation': ('Distance from speed and time', 'Light and radio waves travel 300,000 km in one second. Time how long a signal takes, multiply by the speed, and you know the distance. Radar does it with an echo, and GPS with the time a signal needs from a satellite.'),
     'tides': ('Fast water, low pressure', 'Where water flows faster, its pressure is lower: Bernoulli\'s principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.'),
     'environment': ('Energy density', 'Fuel stores energy. How much fits in one cubic metre depends on the energy per kilogram and on the density. Hydrogen has three times the energy of oil per kilogram, but it is so light that a cubic metre of it, even as a liquid, holds less than a quarter.'),
@@ -337,6 +348,13 @@ PREP = {
         ('Resonance', 'Small pushes in step with the own rhythm of something make its movement grow.'),
         ('Parametric rolling', 'Sudden heavy rolling in waves from ahead or behind. Her stability grows and shrinks as each crest passes along the hull. Container ships are known for it.'),
         ('Surf-riding', 'A high wave from behind carries the ship along. She can lose her steering and swing across the waves.'),
+    ],
+    'engine': [
+        ('Bore', 'The inside width of a cylinder.'),
+        ('Stroke', 'The distance a piston moves from one end to the other. Also one such movement.'),
+        ('Bar', 'A unit of pressure. The air around us presses with about 1 bar.'),
+        ('Mean effective pressure', 'The steady pressure that would give the same work in one stroke as the real, changing pressure.'),
+        ('Crankcase', 'The closed space around the crankshaft at the bottom of the engine.'),
     ],
     'navigation': [
         ('Course', 'The direction in which a ship steers or should go, in degrees from north, clockwise. East is 090°.'),

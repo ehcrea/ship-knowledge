@@ -276,6 +276,25 @@ kyilkr	Radar
 1jkzcpx	GPS and similar systems send time signals. From at least four satellites a receiver works out where it is, most of the time to within about 10 metres. But the signals are weak. They can be drowned out, which is jamming, or faked, which is spoofing. Then the screen shows the ship in the wrong place, sometimes even on land.
 kpznv2	Trust it, but check it
 jaug2m	The ship's position shows on an electronic chart, on top of the planned track. That is convenient, and it makes people careless. So the officer checks it in another way: a bearing, a radar distance, the depth under the keel. If they agree, sail on. If one does not, find out why before you go further.
+rqq2c2	How a ship's engine works
+ffm2r9	From engine to propeller
+1smp5cp	Most large cargo ships have one big diesel engine near the stern. It is joined straight to the propeller shaft, without a gearbox, and makes only about 100 turns a minute. That is slow, but a large propeller works best when it turns slowly. The push of the propeller comes back along the shaft, and the thrust block passes it to the hull.
+116kmt	Inside one cylinder
+sq4nel	A large engine has five to twelve of these cylinders in a row. The piston goes up and down. Its rod ends at the crosshead, which slides between guides and takes all the sideways force, so the piston does not rub hard against the wall. Below it the connecting rod turns the crankshaft: up and down becomes round and round.
+bbbmmi	Up: squeezing the air
+1r80wjb	A two-stroke needs only two strokes for one turn: up and down. On the way up the piston covers the ports and the exhaust valve closes. The air is trapped and squeezed from about 4 bar to about 160. Squeezing makes it hot: well over 500 °C. That is why a diesel needs no spark plug. Fuel that meets this air lights by itself.
+t3ao5h	Down: the power stroke
+lpzgfn	Near the top, fuel is sprayed in as a fine mist and burns. The hot gas pushes the piston down with the weight of hundreds of cars. The curve shows how the pressure falls as the volume grows. The area inside it is the work of one turn. Every cylinder does this on every turn. In a car, a four-stroke engine, it happens only on every second turn.
+px8sys	Old gas out, fresh air in
+qynj8	Near the bottom the exhaust valve opens and the burnt gas rushes out. Then the piston uncovers the ports, and fresh air sweeps the rest out through the top. This is called scavenging. The exhaust drives a turbine, which turns a compressor that presses in the air. A cooler makes that air denser, so more of it fits in the cylinder.
+u0fo8h	Clean fuel, warm fuel
+oy4ch5	Heavy fuel oil is thick and dirty. In the settling tank water and dirt sink to the bottom. The purifier spins the rest out. When cold this oil hardly flows, so a heater brings it to about 140 °C before it is sprayed in. Light marine diesel needs no such heating. New ships may also burn gas or methanol, each with its own tanks and safety rules.
+1aqgmyj	Where the heat goes
+102vrqv	About half of the energy in the fuel becomes work, which is very good for an engine. Most of the rest leaves with the exhaust gas, and some of its heat makes steam. Fresh water cools the cylinders and gives its heat to sea water in a cooler. Sea water stays out of the engine, because salt would eat the metal. Oil cools and lubricates the bearings.
+149rm31	Starting and going astern
+ft8u9i	No electric motor could easily turn such an engine. Compressed air at about 30 bar pushes the pistons down until the engine turns fast enough to fire. To go astern, the engine is stopped and started again the other way round. That takes time and air. The bottles must hold enough for twelve starts without being filled again.
+j4nhs9	What the engineers watch
+1lkl6by	Every cylinder should do the same work. One with hotter exhaust than the others may have a leaking valve or a bad injector. Oil pressure and cooling water must be right, or bearings and pistons are ruined within minutes. Oil mist in the crankcase is a warning of a hot bearing, and it can explode. Then the engine must slow down at once.
 1dp9sxz	How a ship moves in waves
 13l4t60	Six motions
 18z9n8a	A ship at sea moves in six ways. She turns about three axes: rolling from side to side, pitching bow up and bow down, and yawing left and right. She also moves along them: up and down is heave, sideways is sway, forward and back is surge. Rolling is the largest, because a hull is long but narrow.
@@ -865,6 +884,57 @@ dsjccu	Planned track
 lo6om6	Radar distance
 1jzo905	Water depth
 xd66c0	All agree: sail on
+vxxfi6	Thrust block
+gri9dc	Six cylinders in a row
+9clxn2	About 100 turns a minute
+2gdj9c	Push on the hull
+7t7nj	Exhaust valve
+bjokeo	Piston
+dtsdx9	Piston rod
+a25bfl	Crosshead
+131mzi6	Connecting rod
+1v6b6l4	Crankshaft
+81gl1t	A person
+zu4wfh	Exhaust valve closed
+d4pqwp	Ports covered
+13z8lmp	Pressure: 4 to 160 bar
+17gcso0	Temperature: to over 500 °C
+n4rchu	No spark plug needed
+1iz0z42	Pressure
+wg9oz3	Volume
+7fs9k5	The fuel lights by itself
+6eiiwt	The gas pushes down
+zvj189	Yellow area: work
+lhr8ml	Burnt gas out
+1uitjhy	Fresh air in
+115tv5g	Turbine
+czbvr0	Compressor
+1ffh6cb	Air cooler
+al0n1p	The exhaust drives the compressor
+7j0jnk	Bunker tank
+1hhybbf	Settling tank
+whwhbt	Purifier
+v2oabg	Service tank
+1v5mqzm	Heater: 140 °C
+rzxymr	To the engine
+lma3v4	Water sinks
+112axt9	Fuel
+ce2w00	About half: work
+isjklk	Exhaust gas
+13yisax	Water and oil
+kg2wob	Cooler
+1a9sswj	Sea water
+v5kd48	Compressed air
+1k534bg	about 30 bar
+kt8dsw	turns one way
+9udzfm	Astern
+1ais6r1	turns the other way
+1t1yy5	Exhaust temperature of each cylinder
+fw1l7z	Too hot: why?
+1wbhd8m	Oil pressure
+jv17fn	Cooling water
+trowv	Oil mist: alarm
+xfcmas	Slow down now
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -1064,7 +1134,6 @@ ptuyb7	Steer with the two arrows, or drag sideways on the picture. The crew trim
 1u3khl0	Learn step by step
 3kpdjc	Watch a demonstration
 1k05n39	Pull in
-9udzfm	Astern
 13eb9te	Let out
 1ovbg4b	Engine
 2h4cja	Chain
@@ -1166,6 +1235,9 @@ feywe4	How often a ship meets the waves, and which rhythms to avoid.
 1ly6tot	International Code on Intact Stability, 2008 (2008 IS Code)
 eqaqf8	The weather criterion: wind from the side and rolling in waves.
 1mhbjdf	Textbook: the roll period and stiff and tender ships.
+dth6zh	Rules for machinery: engines, steering gear, controls and alarms.
+1bd2k6i	IACS UR M61
+1njk554	How much starting air a ship must carry: twelve starts for an engine that also runs astern.
 piio4d	N. Bowditch, The American Practical Navigator (National Geospatial-Intelligence Agency)
 1ggwr0r	Handbook, free to download: charts, compasses, dead reckoning, bearings, radar and satellites.
 kltvk2	IMO Resolution MSC.192(79)
@@ -1775,6 +1847,33 @@ st0b8c	The light must also be bright enough and the air clear enough. The chart 
 17nsz8m	One way: {h} ÷ 2 ÷ {n} = {s} km.
 1b5utx1	In nautical miles: {s} ÷ {k} = {D}.
 f6qvni	An error of one tenth of a microsecond is only 15 m. That is why radar measures distance so well.
+syb9z9	A two-stroke engine has {z} cylinders with a bore of {d} m and a stroke of {s} m. It turns {n} times a minute, and the mean effective pressure is {p} bar. Find its power in kW. One bar is 100 kPa.
+xfccod	Volume swept by one piston: π × {d}² ÷ 4 × {s} = {V} m³.
+tbfgnc	Work of one cylinder in one turn: {k} kPa × {V} m³ = {W} kJ.
+1wap4v2	Turns per second: {n} ÷ 60 = {N}. One cylinder gives {W} × {N} = {P1} kW.
+19oupft	{z} cylinders: {z} × {P1} = {P} kW.
+1jfyjax	A four-stroke engine works only on every second turn, so the same size, pressure and speed would give half of this.
+1sbnol1	An engine gives {P} kW and burns {F} t of fuel a day. One kilogram of fuel holds {H} MJ. What percentage of that energy becomes work?
+fs4qjj	Fuel per second: {F} × 1000 ÷ 86,400 = {m} kg.
+1sqyk8q	Energy per second: {m} × {H} × 1000 = {Q} kW.
+1iipruj	Efficiency: {P} ÷ {Q} × 100 = {e}%.
+1k4yyn9	The rest is heat. Some of it is used again, for example to make steam and fresh water.
+1f0n0bz	Air in a cylinder is at {c} °C and {a} bar when the ports close. The piston squeezes it to {b} bar. Find the temperature in °C. In kelvin, it grows with the pressure ratio to the power {x}.
+1ylx667	Starting temperature: {c} + 273 = {T} K.
+18dzrrq	Pressure ratio: {b} ÷ {a} = {r}.
+4wdhs0	{r} to the power {x} is {k}, so the temperature is {T} × {k} = {T2} K.
+jafc1o	In °C: {T2} − 273 = {A} °C.
+xh69n0	That is hot enough to light the fuel without a spark. The power is a little lower than for air that loses no heat, because the cylinder wall is cooler.
+1sno1qs	The cooling water must carry {Q} kW of heat away from the cylinders. It may warm up by {d} °C. How many tonnes of water must the pump move in an hour? One kilogram of water takes {c} kJ to warm up by 1 °C.
+sun4d9	Each kilogram carries {c} × {d} kJ. So {Q} ÷ ({c} × {d}) = {m} kg must flow every second.
+1ej7hb	In an hour: {m} × {s} = {h} t.
+iqcxry	The same water goes round and round, and gives its heat to sea water in the cooler.
+17yn5yc	t/h
+1r0jwr9	The air bottles hold {V} m³ together, at {a} bar. The engine still starts when the pressure has fallen to {b} bar. One start takes as much air as fills {u} m³ at 1 bar. How many full starts are possible?
+cou0h8	Air that can be used, measured at 1 bar: {V} × ({a} − {b}) = {A} m³.
+1slfh0i	Starts: {A} ÷ {u} = {r}, so {n} full starts.
+j69enj	For an engine that must also run astern the class rules ask for at least twelve, without filling the bottles in between.
+1u8ibic	starts
 uo9vtz	Why does the field of a steel ship change when she turns?
 v690pt	The water takes away the magnetism on one side
 ae1xv4	The part caused by the Earth depends on her course
@@ -1805,6 +1904,26 @@ t6fte0	A ship rolls more and more because the waves come in step with her. What 
 m0j6c0	More often
 3pifxd	Just as often
 1l82ke2	She moves towards the waves, so the crests follow each other faster. With the waves from behind it is the other way round.
+zzkdr7	How does the fuel in a diesel engine catch fire?
+1g3f23x	The squeezed air is hot enough
+1d8rzd9	A spark plug lights it
+n0ot4x	The exhaust gas heats it
+ku2l43	Squeezing the air to about 160 bar heats it to well over 500 °C. The fuel lights as soon as it is sprayed in.
+x8l2xb	What does the crosshead do?
+1y5zh12	It opens the exhaust valve
+d8knyo	It joins two cylinders
+j125u1	It takes the sideways force
+10torl6	The connecting rod pushes at an angle. The crosshead slides between guides and takes that sideways push, so that the piston does not.
+12tqobr	How does a ship with a large two-stroke and a fixed propeller go astern?
+1yhrzeg	The gearbox shifts to reverse
+ol8b36	The engine runs the other way
+ixaoag	The rudder turns right round
+18424c4	There is no gearbox. The engine is stopped and started again in the other direction with compressed air.
+1b1mni6	The oil mist alarm of the engine sounds. What must happen first?
+1lzj29h	Slow the engine down
+1obnvpn	Open the crankcase and look
+9im8jp	Add more cooling water
+1gd9dzp	Oil mist often comes from a hot bearing, and it can explode. Slowing down lets the bearing cool. Opening the crankcase too soon lets in air and can cause the explosion.
 1tyxl4h	You take the bearing of one lighthouse. What do you know?
 1u2vrfp	You know exactly where you are
 pv4445	You know how far away it is
@@ -2297,6 +2416,8 @@ xar6j4	The yacht stops and drifts astern
 yo7lyh	A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.
 4cfiqr	Like a swing
 3yy0m7	Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.
+1j5ubt	Energy and efficiency
+13loygx	Energy is never lost, it only changes form. The energy in the fuel becomes heat, and the engine turns part of that heat into work. Efficiency is the useful part divided by all of it: about 50% here, and roughly 25 to 40% in a car.
 tkweud	Distance from speed and time
 1ef2xia	Light and radio waves travel 300,000 km in one second. Time how long a signal takes, multiply by the speed, and you know the distance. Radar does it with an echo, and GPS with the time a signal needs from a satellite.
 1ddr7ml	Fast water, low pressure
@@ -2374,6 +2495,16 @@ pzwr3z	Resonance
 slrrn	Sudden heavy rolling in waves from ahead or behind. Her stability grows and shrinks as each crest passes along the hull. Container ships are known for it.
 6x4kr5	Surf-riding
 rz4h9e	A high wave from behind carries the ship along. She can lose her steering and swing across the waves.
+9jnaib	Bore
+1an0o82	The inside width of a cylinder.
+1yy7dcl	Stroke
+1rb04wp	The distance a piston moves from one end to the other. Also one such movement.
+1oyvuey	Bar
+1wcnk2w	A unit of pressure. The air around us presses with about 1 bar.
+ev3umo	Mean effective pressure
+pteuzk	The steady pressure that would give the same work in one stroke as the real, changing pressure.
+1i7vta0	Crankcase
+1efxd1q	The closed space around the crankshaft at the bottom of the engine.
 1yoky9k	Course
 1v73htt	The direction in which a ship steers or should go, in degrees from north, clockwise. East is 090°.
 1veases	Position line
@@ -2676,6 +2807,18 @@ ym4xza	difference of latitude and of longitude (minutes), and the latitude halfw
 1ftae7i	compass course, deviation and variation (degrees; east is plus, west is minus)
 t8pysk	h_e, h_f
 c1c9ox	height of the eye and of the light above the sea (m)
+1xf6yi7	p_e, V_s, z_c
+1gloe8r	mean effective pressure (kPa), volume swept by one piston (m³) and number of cylinders
+1x6p0dj	b_c, s_p
+1vh8y3k	bore of a cylinder and stroke of its piston (m)
+u44hrv	m_f, H_f, η_e
+pv3h8q	fuel burnt per second (kg/s), its energy (kJ/kg) and the efficiency of the engine
+1ekpcv9	T_1, T_2, p_1, p_2
+1wfvd8j	temperature (K) and pressure of the air before and after compression
+rbdm5g	k_c
+k0rap8	exponent of the compression, about 1.35 (no unit)
+mq0xhx	Q_w, m_w, ΔT_c
+iarq6r	heat carried by the cooling water (kW), its flow (kg/s) and how much it warms up (°C)
 7aadak	t_e, c
 3rs5oa	time until the echo is back (s) and speed of light (m/s)
 1idmw6a	H, e
@@ -2804,6 +2947,19 @@ ro2awx	rate (° per minute) = (v / R) · 180 / (60 · π)
 kttfh4	Width in a bend
 1n7w9f2	width = L · sin β + B · cos β
 chbyau	Seen from above the ship is a rectangle, turned by the drift angle β from the way she moves. Both sides are projected across her path.
+1mm3d1w	Power of an engine
+1d2l73b	V_s = π · b_c² / 4 · s_p
+1gn2z4h	two-stroke: P_B = p_e · V_s · n_s · z_c
+7yuj4u	four-stroke: P_B = p_e · V_s · n_s · z_c / 2
+tljhqf	Pressure times area is a force, and force times stroke is work. So p_e · V_s is the work of one cylinder in one power stroke. Multiply by the power strokes per second and by the number of cylinders.
+icb5v6	Efficiency of an engine
+1htklxo	η_e = P_B / (m_f · H_f)
+owv8rd	What comes out at the shaft every second, divided by the energy of the fuel that goes in every second.
+swgqd1	Temperature after compression
+1w9msh7	T_2 = T_1 · (p_2 / p_1)^((k_c − 1) / k_c)
+1glh3t7	For a gas, p · V / T stays the same. Squeezed so fast that little heat escapes, p · V^k_c stays the same too. Take V out of both and this is left. With k_c = 1.35 the power is 0.26.
+1rgig0t	m_w = Q_w / (4.19 · ΔT_c)
+uf93il	It takes 4.19 kJ to warm one kilogram of fresh water by one degree. The flow times that heat times the rise in temperature is the heat carried away every second.
 1lv04hv	Navigation
 i97emq	Distance and course over a short stretch
 1rrggs0	east = Δλ · cos φ_m
@@ -3618,16 +3774,6 @@ ryge0d	The time between two wave crests that meet the ship. It depends on the wa
 vaup49	Nautical mile
 8y9dx1	1,852 metres: the distance of one minute of latitude on the globe, which is why sea charts use it.
 lp9l73	Speed compared with the length of the ship. Two ships of the same shape with the same Froude number make the same pattern of waves, so a small model can show how a big ship will behave.
-1cza6m6	Two-stroke diesel
-1c4mdid	An engine whose pistons make a power stroke on every turn of the crankshaft. Big slow ones drive the propeller directly and are the most efficient engines in the world, turning half the energy of the fuel into work.
-4it7v	Turbocharger
-1c30jc8	A turbine driven by the exhaust gas, with a compressor on the same shaft that blows extra air into the engine. It uses energy that would otherwise go up the funnel.
-whwhbt	Purifier
-q89jba	A centrifuge that cleans fuel or lubricating oil by spinning it very fast, so water and dirt, which are heavier, are flung out.
-bnbm7l	Sea chest
-1hfbpld	A recess in the bottom of the hull, covered by a grating, from which sea water is taken in for cooling and fire fighting.
-1snbmz	Unmanned machinery space
-1c77fce	An engine room that may be left without people at night, because alarms reach the bridge and the cabin of the engineer on duty. Ships built this way carry the class notation UMS.
 1wi3oiz	Corrugated bulkhead
 1y29k46	A bulkhead made of folded plate instead of flat plate with stiffeners. The folds give it its strength, and the smooth surface is easy to clean between cargoes.
 ywana8	Bulkhead stool
@@ -3636,6 +3782,19 @@ i9ak8y	Tank top
 wufvz3	The plating on top of the double bottom, which is the floor of the holds and engine room.
 phuppp	Hatch coaming
 n4t5d6	The raised steel rim around a hatch. It keeps the sea off the hatch and carries the hatch cover.
+1cza6m6	Two-stroke diesel
+1c4mdid	An engine whose pistons make a power stroke on every turn of the crankshaft. Big slow ones drive the propeller directly and are the most efficient engines in the world, turning half the energy of the fuel into work.
+4it7v	Turbocharger
+1c30jc8	A turbine driven by the exhaust gas, with a compressor on the same shaft that blows extra air into the engine. It uses energy that would otherwise go up the funnel.
+1wwt24r	A sliding joint between the piston rod and the connecting rod of a large two-stroke engine. It takes the sideways force, so that the piston does not.
+1hvf6do	Scavenging
+18pgrdb	Blowing the burnt gas out of a cylinder with fresh air. In a large two-stroke the air comes in through ports at the bottom and leaves through the exhaust valve at the top.
+15gq5ps	The bearing that takes the push of the propeller from the shaft and passes it to the hull.
+q89jba	A centrifuge that cleans fuel or lubricating oil by spinning it very fast, so water and dirt, which are heavier, are flung out.
+bnbm7l	Sea chest
+1hfbpld	A recess in the bottom of the hull, covered by a grating, from which sea water is taken in for cooling and fire fighting.
+1snbmz	Unmanned machinery space
+1c77fce	An engine room that may be left without people at night, because alarms reach the bridge and the cabin of the engineer on duty. Ships built this way carry the class notation UMS.
 10qnu2l	Bridge and navigation
 m1owfm	Radar and ARPA
 1rxqydr	Radar sends out radio pulses and shows their echoes from ships, land and buoys. ARPA (automatic radar plotting aid) follows each echo and works out its course, speed and how close it will pass.
@@ -4935,7 +5094,6 @@ krrk53	Three diesel generators
 ew57eo	Four engineers and three ratings
 2ikpyw	A slow-speed two-stroke diesel, as tall as a three-storey house, turning the propeller directly at about 80 to 120 revolutions a minute. Each of its six cylinders is wider than a person. It burns heavy fuel oil or, on newer ships, gas or methanol.
 18mzrdu	A turbine spun by the exhaust gas drives a compressor that pushes extra air into the cylinders. More air lets the engine burn more fuel, so it gives far more power for its size.
-vxxfi6	Thrust block
 10m0rum	The propeller pushes the ship by pushing against the shaft. The thrust block, at the aft end of the engine, takes that push and passes it into the hull, so the engine itself is not shoved forward.
 5djn8f	Shaft line
 1ofjh8y	The steel shaft from the engine to the propeller, carried on bearings along the way. It turns at the same speed as the engine, because a slow two-stroke needs no gearbox.
