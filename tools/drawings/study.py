@@ -24,6 +24,7 @@ from study_cavfat import CAV_EX, CAV_EX_COUNT
 from study_protect import PRO_EX, PRO_EX_COUNT
 from study_navigation import NAV_EX, NAV_EX_COUNT
 from study_engine import ENG_EX, ENG_EX_COUNT
+from study_fire import FIR_EX, FIR_EX_COUNT
 from study_resist import RSL_CODE, RSL_EX, RSL_EX_COUNT, RSL_TPL
 from study_hydro import HYD_CODE, HYD_EX, HYD_EX_COUNT, HYD_TPL
 from study_prog import PROG_CODE
@@ -84,6 +85,11 @@ REFS = {
         ('IMO MSC.1/Circ.1228, Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions', 'How often a ship meets the waves, and which rhythms to avoid.'),
         ('International Code on Intact Stability, 2008 (2008 IS Code)', 'The weather criterion: wind from the side and rolling in waves.'),
         ('B. Barrass and D. R. Derrett, Ship Stability for Masters and Mates (Butterworth-Heinemann)', 'Textbook: the roll period and stiff and tender ships.'),
+    ],
+    'fire': [
+        ('SOLAS, Chapter II-2', 'Rules for fire protection, detection and fire fighting: fire walls, dampers, hoses, pumps and fire teams.'),
+        ('FSS Code, Chapter 5', 'How much CO₂ a ship must carry for its engine room, and how fast it must flow in.'),
+        ('MCA, Marine Guidance Note 354', 'Safe use of CO₂ systems: the danger to people, and what to do before anyone goes back in.'),
     ],
     'engine': [
         ('D. A. Taylor, Introduction to Marine Engineering (Butterworth-Heinemann)', 'Textbook: main engines, auxiliary machinery and ship systems.'),
@@ -417,16 +423,16 @@ function exOf(id) {
             t('Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.')], ans: m, dec: 0, unit: 't' }; }
     ]
   };
-  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id), exCavFat(id), exProtect(id), exNavigation(id), exEngine(id));
+  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id), exCavFat(id), exProtect(id), exNavigation(id), exEngine(id), exFire(id));
 }
 """
 
-EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine']
-EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT + CAV_EX_COUNT + PRO_EX_COUNT + NAV_EX_COUNT + ENG_EX_COUNT
+EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire']
+EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT + CAV_EX_COUNT + PRO_EX_COUNT + NAV_EX_COUNT + ENG_EX_COUNT + FIR_EX_COUNT
 
 
 def ex_js():
-    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n' + CAV_EX.strip() + '\n' + PRO_EX.strip() + '\n' + NAV_EX.strip() + '\n' + ENG_EX.strip() + '\n'
+    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n' + CAV_EX.strip() + '\n' + PRO_EX.strip() + '\n' + NAV_EX.strip() + '\n' + ENG_EX.strip() + '\n' + FIR_EX.strip() + '\n'
 
 
 def hs_js():
@@ -497,7 +503,7 @@ function hsBlock(comp, s) {
       all, score: tf('You got {n} of {m} right.', { n: nRight, m: qs.length }), scoreTip: nRight === qs.length ? t('Well done.') : t('Go through the steps of the lesson again, then try once more.'),
       retry: () => comp.setState((p) => ({ chk: Object.assign({}, p.chk, { [L.id]: [] }) })), retryLabel: t('Try again'),
       prog: progNote(L.id), print: () => hsPrint(L, qs, phys), printLabel: t('Print a worksheet'), printTip: t('Lesson, questions and a page of answers for the teacher.') },
-    prepOn: prep.length > 0, prepAlone: ['lights', 'damage', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine'].includes(L.id), prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
+    prepOn: prep.length > 0, prepAlone: ['lights', 'damage', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire'].includes(L.id), prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
 }
 """
 

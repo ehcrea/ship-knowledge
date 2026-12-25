@@ -295,6 +295,25 @@ oy4ch5	Heavy fuel oil is thick and dirty. In the settling tank water and dirt si
 ft8u9i	No electric motor could easily turn such an engine. Compressed air at about 30 bar pushes the pistons down until the engine turns fast enough to fire. To go astern, the engine is stopped and started again the other way round. That takes time and air. The bottles must hold enough for twelve starts without being filled again.
 j4nhs9	What the engineers watch
 1lkl6by	Every cylinder should do the same work. One with hotter exhaust than the others may have a leaking valve or a bad injector. Oil pressure and cooling water must be right, or bearings and pistons are ruined within minutes. Oil mist in the crankcase is a warning of a hot bearing, and it can explode. Then the engine must slow down at once.
+1eiyfeh	Fighting a fire on board
+6tf8o5	What a fire needs
+1fv17yf	A fire needs three things: something that burns, oxygen from the air, and heat. Take one away and it goes out. Water takes away heat. Foam and CO₂ keep the oxygen out. A closed fuel valve starves the fire. At sea no fire brigade comes, so the crew are the fire brigade, and they train for it often.
+1x2zhha	How it starts and spreads
+r0glle	More than half of all ship fires start in the engine room. Most often, fuel or oil sprays from a leaking pipe onto something hot, such as an exhaust pipe. Steel does not burn, but it carries heat. A fire can light things in the next room without a single flame going through the wall. Smoke spreads faster still, and it kills more people than flames.
+poijz4	Walls that hold a fire back
+1wy9xx4	Ships are divided by fire walls. The strongest kind, A-60, is steel with insulation. In a test the fire side reaches about 945 °C in an hour. The far side may then be at most 140 °C warmer on average. Fire doors close by themselves, and fire dampers shut the air ducts. A fire door tied open is a hole in the wall.
+pw6kf6	How it is found
+zzn245	Detectors on the ceiling feel smoke, heat or the flicker of flames. A panel on the bridge shows where. Anyone who sees a fire presses the nearest alarm button first, and only then tries to put it out. A small fire can fill a room within minutes, so a late alarm costs more than a false one.
+chriiz	The first minutes
+g55kad	The alarm calls everyone to their stations. The master slows down and turns the ship so that the wind blows the smoke clear of the people. The crew are counted, because a missing person changes the plan. Fans and fuel pumps are stopped. Hoses cool the walls and decks around the fire, so that it cannot spread. This is called boundary cooling.
+za0rv3	What puts out what
+82eqfa	Water is best for wood, cloth and paper. A jet of water on burning oil throws it about, and water carries electricity. Foam floats on oil and covers it. CO₂ and powder suit oil and electrics, but they hardly cool, so the fire can come back. Burning metal needs a special powder. The wavy sign means: only a little, or only a special kind.
+bthudt	The fire team
+115pv10	Two people go in together, with a hose, a lifeline and air on their backs. The cylinder lasts about 30 minutes, less when they work hard, and an alarm sounds before it is empty. They stay low, where it is cooler and they can see more. A wide water mist shields them and cools the hot smoke. A second team waits outside, ready to help.
+120ilq9	CO₂: the last resort
+f6cqpj	If the engine room cannot be saved with hoses, it is flooded with CO₂: about 40% of the space, most of it within 2 minutes. A fire cannot burn in that, and a person cannot breathe in it. So everyone must be out and counted first. All openings are shut. Then the space stays closed for many hours, because fresh air could light the fire again.
+10imrbg	Water can sink the ship
+1sbinbs	One large hose brings in over 20 tonnes of water an hour. High in the ship that weight makes her less stable, and it runs to the low side and makes her lean more. In 1942 a liner caught fire in New York. So much water was pumped into her that she rolled over at the quay. So the crew use only what they need, and let the water drain away.
 1dp9sxz	How a ship moves in waves
 13l4t60	Six motions
 18z9n8a	A ship at sea moves in six ways. She turns about three axes: rolling from side to side, pitching bow up and bow down, and yawing left and right. She also moves along them: up and down is heave, sideways is sway, forward and back is surge. Rolling is the largest, because a hull is long but narrow.
@@ -935,6 +954,60 @@ fw1l7z	Too hot: why?
 jv17fn	Cooling water
 trowv	Oil mist: alarm
 xfcmas	Slow down now
+1942f8z	Heat
+15bd9b3	Fuel to burn
+1nd5qdt	Oxygen
+1ikwtdm	Cool it: water
+1oddry8	Shut out air: foam, CO₂
+1q5scsv	Stop the fuel: valves
+iu6txi	Leaking fuel pipe
+eolucu	Hot exhaust
+m7ghh3	Heats up too
+18wyc4g	The next room
+15kp9wv	Fire side: 945 °C
+s41ghh	after one hour
+15zn6bt	Steel and insulation
+121umh	Far side:
+bf7j12	at most 140 °C more
+fwuz6o	Doors shut themselves
+1jksfrm	Fire damper: shut
+foz9k9	Flames
+o6r	Fire panel
+1o0ndjl	It shows where
+1x7wdu6	Alarm button
+1ylcjdz	Press it first
+4x85cy	Sound the alarm
+1t7y104	Slow down and turn
+1li08al	Count everyone
+94k9m0	Stop fans and fuel
+1p6jnwy	Cool the walls
+rqppqj	Everyone here?
+1pmkooe	Smoke blows clear
+cyqkfz	Water jet
+1hdrk58	Foam
+uusfkv	CO₂
+1d7twf4	Powder
+1pggmu6	Wood, cloth, paper
+d6dcce	Oil and fuel
+b6rq9r	Live electrics
+1s7a3ff	Burning metal
+15n77gg	Air left
+kco5jc	about 30 minutes
+pb40kp	Two together
+65xs7x	Water mist
+17mppwd	Lifeline
+ddfo8k	Stay low: cooler, clearer
+z45f3a	CO₂ bottles
+ljsekw	40% of the space
+12f7ty1	in 2 minutes
+3lsdr6	Air shut off
+69mdmt	All out, all counted
+4ld4cl	Keep it shut
+qhnuih	One large hose:
+1olrvno	over 20 t an hour
+1c5f15h	It runs to the low side
+10oy0p1	She leans more
+1yfq6b5	Let it drain away
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -1262,6 +1335,12 @@ feywe4	How often a ship meets the waves, and which rhythms to avoid.
 1ly6tot	International Code on Intact Stability, 2008 (2008 IS Code)
 eqaqf8	The weather criterion: wind from the side and rolling in waves.
 1mhbjdf	Textbook: the roll period and stiff and tender ships.
+198k3y3	SOLAS, Chapter II-2
+qwx1fb	Rules for fire protection, detection and fire fighting: fire walls, dampers, hoses, pumps and fire teams.
+5jcl6e	FSS Code, Chapter 5
+1euepnv	How much CO₂ a ship must carry for its engine room, and how fast it must flow in.
+1iefbvo	MCA, Marine Guidance Note 354
+wo2aok	Safe use of CO₂ systems: the danger to people, and what to do before anyone goes back in.
 dth6zh	Rules for machinery: engines, steering gear, controls and alarms.
 1bd2k6i	IACS UR M61
 1njk554	How much starting air a ship must carry: twelve starts for an engine that also runs astern.
@@ -1901,6 +1980,35 @@ cou0h8	Air that can be used, measured at 1 bar: {V} × ({a} − {b}) = {A} m³.
 1slfh0i	Starts: {A} ÷ {u} = {r}, so {n} full starts.
 j69enj	For an engine that must also run astern the class rules ask for at least twelve, without filling the bottles in between.
 1u8ibic	starts
+1q62usl	An engine room has a volume of {V} m³. The CO₂ gas must fill {p}% of it. One kilogram of CO₂ gives {s} m³ of gas, and one bottle holds {b} kg. How many bottles are needed?
+wlimie	Gas needed: {V} × {p} ÷ 100 = {G} m³.
+1n5x8c	Mass: {G} ÷ {s} = {m} kg.
+1fldbjg	Bottles: {m} ÷ {b} = {r}, so {n} bottles.
+4jz38t	Always round up: with one bottle too few, the fire may keep burning.
+15zifm6	bottles
+t51cb	A firefighter carries a {V} litre cylinder with air at {p} bar and must be out when {r} bar is left. At hard work a person uses {u} litres of air a minute. How many minutes are there, for the way in, the work and the way out together?
+6uj33w	Pressure that may be used: {p} − {r} = {d} bar.
+26rxsm	Air at normal pressure: {V} × {d} = {A} litres.
+ccceq7	Time: {A} ÷ {u} = {T} minutes.
+1uqv2ux	The way out counts too, and it takes longer in smoke. So a team turns back well before half of this time is over.
+1jxbmtz	min
+soo0w2	A fire hose has a nozzle with an opening of {d} mm. The pressure just before it is {p} bar. How many tonnes of water leave it in an hour? The speed in m/s is the square root of {k} times the pressure in bar.
+1ex9opr	Opening: π × {d}² ÷ 4 = {A} mm².
+7nxod7	Speed: √({k} × {p}) = {v} m/s.
+sr41ex	Flow: {A} × {v} ÷ 1000 = {q} litres, or {q} kg, every second.
+bwdpk3	In an hour: {q} × {s} = {h} t.
+uhk4h0	All this water must leave the ship again. A real nozzle gives a few percent less.
+16zncvg	A water mist brings {q} kg of water at {T} °C into a fire every second. Only {e}% of it turns into steam, the rest runs away. How many megawatts of heat does the steam take? Warming 1 kg by 1 °C takes {c} kJ, and turning it into steam takes {L} kJ more.
+26w7dp	Warming 1 kg to 100 °C: {c} × (100 − {T}) = {a} kJ.
+fds3pc	With the steam: {a} + {L} = {b} kJ for each kilogram.
+17rt6h9	Water that turns into steam: {q} × {e} ÷ 100 = {m} kg every second.
+4zbfxi	Heat: {m} × {b} ÷ 1000 = {P} MW.
+160dowv	Most of the cooling comes from making steam. That is why a fine mist, which turns into steam easily, does more than the same water as a jet.
+jetxv6	A ship of {D} t has a GM of {G} m. Sea water from the hoses covers the deck of a space {l} m long and {b} m wide, and can run from side to side. What GM is left, in metres? Look only at the moving water, not at its weight.
+at741e	Second moment of the water surface: {l} × {b}³ ÷ 12 = {I} m⁴.
+n6pwn9	Loss of GM: {I} × {r} ÷ {D} = {g} m.
+w3701i	Left: {G} − {g} = {N} m.
+wonmb8	The width counts three times over. The weight of water high in the ship takes away still more.
 uo9vtz	Why does the field of a steel ship change when she turns?
 v690pt	The water takes away the magnetism on one side
 ae1xv4	The part caused by the Earth depends on her course
@@ -1931,6 +2039,25 @@ t6fte0	A ship rolls more and more because the waves come in step with her. What 
 m0j6c0	More often
 3pifxd	Just as often
 1l82ke2	She moves towards the waves, so the crests follow each other faster. With the waves from behind it is the other way round.
+uxdoq2	You see a fire in a store room. What do you do first?
+1ytgctd	Look for a fire extinguisher
+1uiaxhi	Press the alarm button
+1d7ck0k	Open the door to let the smoke out
+1anmp37	With the alarm, the whole crew starts to help. If you fight the fire alone and it wins, nobody knows. An open door gives it fresh air.
+1ff85dy	Burning oil lies on the engine room floor. What covers it best?
+1h7apa3	A strong water jet
+1o2w0i4	Fresh air from the fans
+1rbdgl9	Foam floats on the oil and keeps the air away. A jet of water throws the burning oil about.
+1lw8gwn	Why must everyone be counted before CO₂ is let into the engine room?
+60350j	The gas is hot enough to burn skin
+1c9gnuo	A person cannot breathe in that gas
+77zwnv	The doors can never be opened again
+1b1ce2t	At 40% in the air CO₂ kills within minutes. That is why everyone must be out, and counted, before the gas is released.
+1wd4q6u	Why can the water from the fire hoses be a danger to the ship?
+5b572c	It makes her less stable
+rs838k	It rusts through the hull in hours
+rafmbt	It makes the steel burn faster
+1nn4fyx	Water high in the ship raises her centre of gravity, and it runs to the low side. Both make her lean more, and she may roll over.
 zzkdr7	How does the fuel in a diesel engine catch fire?
 1g3f23x	The squeezed air is hot enough
 1d8rzd9	A spark plug lights it
@@ -2443,6 +2570,8 @@ xar6j4	The yacht stops and drifts astern
 yo7lyh	A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.
 4cfiqr	Like a swing
 3yy0m7	Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.
+ubk8eh	Why steam cools so well
+16dd5qr	Warming a kilogram of water from 20 to 100 °C takes about 335 kJ. Turning it into steam takes about 2,260 kJ more, almost seven times as much. So water cools a fire best when it turns into steam.
 1j5ubt	Energy and efficiency
 13loygx	Energy is never lost, it only changes form. The energy in the fuel becomes heat, and the engine turns part of that heat into work. Efficiency is the useful part divided by all of it: about 50% here, and roughly 25 to 40% in a car.
 tkweud	Distance from speed and time
@@ -2522,6 +2651,16 @@ pzwr3z	Resonance
 slrrn	Sudden heavy rolling in waves from ahead or behind. Her stability grows and shrinks as each crest passes along the hull. Container ships are known for it.
 6x4kr5	Surf-riding
 rz4h9e	A high wave from behind carries the ship along. She can lose her steering and swing across the waves.
+m9t0h3	Fire triangle
+tygnvj	Fuel, oxygen and heat. A fire needs all three.
+192723j	Fire wall
+1blguab	A wall that holds back flames, smoke and heat for a set time. A-60 is the strongest kind on ships.
+76fcu7	Muster
+xszwe1	Calling everyone to a set place and counting them.
+1ywk45w	Quick-closing valve
+avxm7v	A valve on a fuel tank that can be shut from outside the engine room.
+wvnsyw	Re-ignition
+170zbav	A fire that starts again, because something is still hot when fresh air comes in.
 9jnaib	Bore
 1an0o82	The inside width of a cylinder.
 1yy7dcl	Stroke
@@ -2846,6 +2985,14 @@ rbdm5g	k_c
 k0rap8	exponent of the compression, about 1.35 (no unit)
 mq0xhx	Q_w, m_w, ΔT_c
 iarq6r	heat carried by the cooling water (kW), its flow (kg/s) and how much it warms up (°C)
+wxvfn	V_g, f_g, v_g
+adds6z	volume of the space (m³), share the gas must fill, and volume of 1 kg of CO₂ gas (0.56 m³/kg)
+14dy97s	V_b, p_f, p_r, u_b
+1rohbyz	volume of an air cylinder (litres), its pressure at the start and at the end (bar) and air used per minute (litres)
+1kwcwv3	d_n, p_n
+nlbs95	opening of a nozzle (m) and pressure just before it (Pa)
+tuh3x8	q_s, T_s
+bzbqe3	water turning into steam (kg/s) and its temperature at the start (°C)
 7aadak	t_e, c
 3rs5oa	time until the echo is back (s) and speed of light (m/s)
 1idmw6a	H, e
@@ -2987,6 +3134,20 @@ swgqd1	Temperature after compression
 1glh3t7	For a gas, p · V / T stays the same. Squeezed so fast that little heat escapes, p · V^k_c stays the same too. Take V out of both and this is left. With k_c = 1.35 the power is 0.26.
 1rgig0t	m_w = Q_w / (4.19 · ΔT_c)
 uf93il	It takes 4.19 kJ to warm one kilogram of fresh water by one degree. The flow times that heat times the rise in temperature is the heat carried away every second.
+448v09	Fire
+1stnlof	CO₂ for a closed space
+b0lrbm	mass = V_g · f_g / v_g
+16fuvgk	The gas must fill a set share of the space: 40% for an engine room. Divide that volume by the volume of one kilogram of gas.
+1gt2wns	Time in breathing apparatus
+1n2wevb	time = V_b · (p_f − p_r) / u_b
+1wk4rip	At a steady temperature p · V stays the same. So a litre at 300 bar gives about 300 litres at normal pressure, which is about 1 bar. Divide by what a person uses in a minute.
+s5pcql	Water from a nozzle
+1mbm2ls	speed = √(2 · p_n / ρ)
+1f6hd6b	flow = π · d_n² / 4 · speed
+1nfid10	The pressure turns into speed: p_n = ½ · ρ · speed². Solve this for the speed and multiply by the area of the opening. Use SI units, with ρ in kg/m³.
+1hnq4in	Heat taken away by steam
+fub2lk	heat (kW) = q_s · (4.2 · (100 − T_s) + 2257)
+171q42c	Each kilogram takes 4.2 kJ for every degree up to 100 °C, and then 2257 kJ to become steam. That last part is by far the larger.
 1lv04hv	Navigation
 i97emq	Distance and course over a short stretch
 1rrggs0	east = Δλ · cos φ_m
@@ -3846,6 +4007,13 @@ rhxd0l	Automatic identification system: a radio on every large ship that sends i
 zrse1	Bridge navigational watch alarm system: an alarm that checks every few minutes that the officer on watch is awake, and calls other officers if no one answers.
 1le9ie1	Voyage data recorder (VDR)
 1sz8e1u	The ship's “black box”: it records the position, radar, alarms, radio calls and voices on the bridge, so accident investigators can find out what happened.
+6lusnx	Fire safety
+1cptjgc	Breathing apparatus
+1l7exl9	A mask with a cylinder of compressed air on the back, so that a person can breathe in smoke. The cylinder lasts about 30 minutes.
+1y90llo	Boundary cooling
+1y447y0	Spraying water on the walls and decks around a fire, so that the heat does not light things in the next room.
+1nfl1q2	Fire damper
+1b8p0iz	A flap in an air duct that shuts in a fire, so that smoke and flames cannot travel through the duct and no fresh air reaches the fire.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”

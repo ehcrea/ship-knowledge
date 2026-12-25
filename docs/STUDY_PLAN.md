@@ -148,7 +148,7 @@ Built 25 December 2026, after a review of the content that day (hobbyists 9, hig
 - **The problem:** in 64 of the 98 check questions the right answer was the longest one, where chance would give about 33. Some wrong answers were silly.
 - **The change:** 149 answers in 72 questions are new. Wrong answers are now common mistakes, close to the right one in length. The questions, their order and the explanations are the same, so saved progress stays valid.
 - **Test:** `tools/tests/questions.test.mjs` checks this in all four languages.
-- **Still open from the review:** a check by a lecturer, a deck officer and native speakers; firefighting, and radio and distress calls. More rules of the road, a lesson on navigation and one on the engine were added next, see below.
+- **Still open from the review:** a check by a lecturer, a deck officer and native speakers; radio and distress calls. More rules of the road, a lesson on navigation, one on the engine and one on firefighting were added next, see below.
 
 ## Added after the plan: more rules of the road
 
@@ -178,6 +178,16 @@ Built 25 December 2026, from the same review. A new lesson of nine steps on the 
 - **Simplified:** the cylinder is drawn wider than it is, the pressure curve is worked out from simple formulas, and the parts of the heat are not exact. Left out are four-stroke engines, gas and methanol injection, cylinder oil, waste heat systems and electric propulsion.
 - **Test:** `tools/tests/engine.test.mjs`.
 - **Still open:** a marine engineer or teacher should read the lesson; native speakers should read the terms, above all crosshead, scavenging and mean effective pressure.
+
+## Added after the plan: fighting a fire on board
+
+Built 25 December 2026, from the same review. A new lesson of nine steps: what a fire needs, how it starts and spreads, fire walls, how it is found, the first minutes, what puts out what, the fire team, CO₂, and the danger of the water itself. With five worked examples (99 in all), four formulas, four check questions (113 in all), five key words, three glossary words in a new group "Fire safety" (126 in all) and three sources.
+
+- **Checked online, in search summaries only:** CO₂ for 40% of the engine room at 0.56 m³/kg, with 85% of it in 2 minutes (FSS Code, chapter 5); the A-60 test (945 °C after 60 minutes, at most 140 °C warmer on average); 0.27 N/mm² at the hydrants and nozzles up to 19 mm; 1,200 litres of air or 30 minutes; more than half of ship fires starting in the engine room, mostly oil on a hot surface; the liner that capsized in New York in 1942.
+- **From general knowledge:** the table of what puts out what, the order of the first minutes, smoke killing more people than flames, how fast CO₂ kills, and keeping the space shut for many hours. No source gave a fixed number of hours. SOLAS II-2, the FSS Code and MGN 354 are named as sources but were not read in full.
+- **Simplified:** the order of the first minutes differs from ship to ship. Left out are fixed water mist and sprinklers, foam on tankers, fires in containers and batteries, fire pumps, drills and shore help.
+- **Test:** `tools/tests/fire.test.mjs`.
+- **Still open:** a ship's officer or fire instructor should read the lesson; native speakers should read the terms, above all boundary cooling, fire damper and re-ignition.
 
 ## Not planned
 

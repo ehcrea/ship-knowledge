@@ -22,6 +22,16 @@ CHK = {
         ('A ship sails into the waves. How often does she meet them, compared with a ship lying still?', ['More often', 'Less often', 'Just as often'],
          'She moves towards the waves, so the crests follow each other faster. With the waves from behind it is the other way round.'),
     ],
+    'fire': [
+        ('You see a fire in a store room. What do you do first?', ['Press the alarm button', 'Look for a fire extinguisher', 'Open the door to let the smoke out'],
+         'With the alarm, the whole crew starts to help. If you fight the fire alone and it wins, nobody knows. An open door gives it fresh air.'),
+        ('Burning oil lies on the engine room floor. What covers it best?', ['Foam', 'A strong water jet', 'Fresh air from the fans'],
+         'Foam floats on the oil and keeps the air away. A jet of water throws the burning oil about.'),
+        ('Why must everyone be counted before CO₂ is let into the engine room?', ['A person cannot breathe in that gas', 'The gas is hot enough to burn skin', 'The doors can never be opened again'],
+         'At 40% in the air CO₂ kills within minutes. That is why everyone must be out, and counted, before the gas is released.'),
+        ('Why can the water from the fire hoses be a danger to the ship?', ['It makes her less stable', 'It rusts through the hull in hours', 'It makes the steel burn faster'],
+         'Water high in the ship raises her centre of gravity, and it runs to the low side. Both make her lean more, and she may roll over.'),
+    ],
     'engine': [
         ('How does the fuel in a diesel engine catch fire?', ['The squeezed air is hot enough', 'A spark plug lights it', 'The exhaust gas heats it'],
          'Squeezing the air to about 160 bar heats it to well over 500 °C. The fuel lights as soon as it is sprayed in.'),
@@ -296,6 +306,7 @@ CHK = {
 PHYS = {
     'magnet': ('Electromagnets', 'A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.'),
     'motions': ('Like a swing', 'Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.'),
+    'fire': ('Why steam cools so well', 'Warming a kilogram of water from 20 to 100 °C takes about 335 kJ. Turning it into steam takes about 2,260 kJ more, almost seven times as much. So water cools a fire best when it turns into steam.'),
     'engine': ('Energy and efficiency', 'Energy is never lost, it only changes form. The energy in the fuel becomes heat, and the engine turns part of that heat into work. Efficiency is the useful part divided by all of it: about 50% here, and roughly 25 to 40% in a car.'),
     'navigation': ('Distance from speed and time', 'Light and radio waves travel 300,000 km in one second. Time how long a signal takes, multiply by the speed, and you know the distance. Radar does it with an echo, and GPS with the time a signal needs from a satellite.'),
     'tides': ('Fast water, low pressure', 'Where water flows faster, its pressure is lower: Bernoulli\'s principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.'),
@@ -348,6 +359,13 @@ PREP = {
         ('Resonance', 'Small pushes in step with the own rhythm of something make its movement grow.'),
         ('Parametric rolling', 'Sudden heavy rolling in waves from ahead or behind. Her stability grows and shrinks as each crest passes along the hull. Container ships are known for it.'),
         ('Surf-riding', 'A high wave from behind carries the ship along. She can lose her steering and swing across the waves.'),
+    ],
+    'fire': [
+        ('Fire triangle', 'Fuel, oxygen and heat. A fire needs all three.'),
+        ('Fire wall', 'A wall that holds back flames, smoke and heat for a set time. A-60 is the strongest kind on ships.'),
+        ('Muster', 'Calling everyone to a set place and counting them.'),
+        ('Quick-closing valve', 'A valve on a fuel tank that can be shut from outside the engine room.'),
+        ('Re-ignition', 'A fire that starts again, because something is still hot when fresh air comes in.'),
     ],
     'engine': [
         ('Bore', 'The inside width of a cylinder.'),
