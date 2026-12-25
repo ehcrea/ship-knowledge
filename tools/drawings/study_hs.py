@@ -22,6 +22,16 @@ CHK = {
         ('A ship sails into the waves. How often does she meet them, compared with a ship lying still?', ['More often', 'Less often', 'Just as often'],
          'She moves towards the waves, so the crests follow each other faster. With the waves from behind it is the other way round.'),
     ],
+    'navigation': [
+        ('You take the bearing of one lighthouse. What do you know?', ['You are somewhere on one line', 'You know exactly where you are', 'You know how far away it is'],
+         'One bearing gives one line. A second line, or a distance, is needed to find the place on it.'),
+        ('Where on a chart do you measure distance?', ['On the latitude scale at the side', 'On the longitude scale at the top', 'On the ring of the compass rose'],
+         'One minute of latitude is one nautical mile. A minute of longitude is shorter, except at the equator.'),
+        ('The compass shows 100°, the variation is 5° east and there is no deviation. What is the true course?', ['105°', '95°', '100°'],
+         'From compass to true you add what is east and take off what is west.'),
+        ('GPS and the radar disagree about the ship\'s position. What do you do?', ['Find out why before you rely on either', 'Follow GPS, because it is more exact', 'Steer for the middle between the two'],
+         'Either one can be wrong. A false GPS signal looks just as good on the screen as a true one.'),
+    ],
     'tides': [
         ('When is the tide largest?', ['When Sun and Moon pull along the same line', 'When the Moon is half full and high in the sky', 'In summer, when the Sun stands highest'],
          'At new moon and full moon both pull along one line. That is the spring tide. It has nothing to do with the season.'),
@@ -276,6 +286,7 @@ CHK = {
 PHYS = {
     'magnet': ('Electromagnets', 'A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.'),
     'motions': ('Like a swing', 'Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.'),
+    'navigation': ('Distance from speed and time', 'Light and radio waves travel 300,000 km in one second. Time how long a signal takes, multiply by the speed, and you know the distance. Radar does it with an echo, and GPS with the time a signal needs from a satellite.'),
     'tides': ('Fast water, low pressure', 'Where water flows faster, its pressure is lower: Bernoulli\'s principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.'),
     'environment': ('Energy density', 'Fuel stores energy. How much fits in one cubic metre depends on the energy per kilogram and on the density. Hydrogen has three times the energy of oil per kilogram, but it is so light that a cubic metre of it, even as a liquid, holds less than a quarter.'),
     'damage': ('Archimedes\' principle', 'The upward push of the water equals the weight of the water pushed aside. A flooded space pushes no water aside. The ship weighs as much as before, so the rest of the hull must go deeper to push aside the same amount.'),
@@ -326,6 +337,13 @@ PREP = {
         ('Resonance', 'Small pushes in step with the own rhythm of something make its movement grow.'),
         ('Parametric rolling', 'Sudden heavy rolling in waves from ahead or behind. Her stability grows and shrinks as each crest passes along the hull. Container ships are known for it.'),
         ('Surf-riding', 'A high wave from behind carries the ship along. She can lose her steering and swing across the waves.'),
+    ],
+    'navigation': [
+        ('Course', 'The direction in which a ship steers or should go, in degrees from north, clockwise. East is 090°.'),
+        ('Position line', 'A line on the chart on which the ship must be, for example from a bearing.'),
+        ('Deviation', 'The error of a compass caused by the steel of the ship. It changes with her course.'),
+        ('Track', 'The path of the ship over the ground.'),
+        ('Microsecond (µs)', 'One millionth of a second. Radio waves travel about 300 m in it.'),
     ],
     'tides': [
         ('Chart datum', 'The level from which the depths on a chart are measured, close to the lowest tide.'),

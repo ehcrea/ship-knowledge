@@ -68,6 +68,10 @@ SYMBOLS = [
     ('Q_a, u_a', 'charge that an anode gives (A·h/kg) and the part of it that can be used'),
     ('B_e, δ, ψ', 'strength of the Earth\'s field (µT), its angle below the horizontal, and course from magnetic north'),
     ('B_c, R_c, N_c, I', 'field in the centre of a coil (T), its radius (m), its turns and its current (A)'),
+    ('Δφ, Δλ, φ_m', 'difference of latitude and of longitude (minutes), and the latitude halfway (degrees)'),
+    ('C, d_e, v_e', 'compass course, deviation and variation (degrees; east is plus, west is minus)'),
+    ('h_e, h_f', 'height of the eye and of the light above the sea (m)'),
+    ('t_e, c', 'time until the echo is back (s) and speed of light (m/s)'),
     ('H, e', 'energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)'),
 ]
 
@@ -181,6 +185,20 @@ SHEET = [
         ('Width in a bend', ['width = L · sin β + B · cos β'],
          'Seen from above the ship is a rectangle, turned by the drift angle β from the way she moves. Both sides are projected across her path.',
          'turning'),
+    ]),
+    ('Navigation', [
+        ('Distance and course over a short stretch', ['east = Δλ · cos φ_m', 'distance = √(Δφ² + east²)', 'tan(course) = east / Δφ'],
+         'A minute of latitude is one nautical mile. The circles of latitude shrink towards the poles with the cosine of the latitude, and a minute of longitude shrinks with them. What is left is a right-angled triangle.',
+         'navigation'),
+        ('From compass to true course', ['true = C + d_e + v_e'],
+         'The compass needle is off by two angles that simply add up: one from the steel of the ship and one from the Earth. East is plus, west is minus.',
+         'navigation'),
+        ('Distance to the horizon', ['horizon = 2.08 · √h_e', 'light seen at 2.08 · (√h_e + √h_f)'],
+         'The line of sight touches the Earth and makes a right angle with the radius there. Pythagoras gives √(2 · R · h), or 1.93 · √h in nautical miles. The air bends light down a little, which makes it 2.08.',
+         'navigation'),
+        ('Distance by radar', ['distance = c · t_e / 2'],
+         'The pulse travels out and back at the speed of light, so half the time counts. One nautical mile takes 12.4 millionths of a second.',
+         'navigation'),
     ]),
     ('Tides and passage planning', [
         ('Height of the tide', ['h_t = h_l + r_t · (1 − cos(180° · t_l / D_t)) / 2'],

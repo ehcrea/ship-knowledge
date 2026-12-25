@@ -5133,3 +5133,157 @@ tw1sn6	Zwölf Situationen auf See, von oben gesehen. Du steuerst das orange Schi
 1cfydm0	Nächste Situation
 cx7a0n	Das Schiff, das sich am freiesten bewegen kann, weicht aus. Ein Maschinenfahrzeug weicht einem Segelfahrzeug aus, beide einem fischenden Fahrzeug, und alle drei einem Schiff, das nicht steuern kann oder durch seine Arbeit behindert ist, etwa beim Kabellegen. Zwischen diesen beiden gibt es keine Reihenfolge. Tagsüber zeigen Signalkörper, nachts Lichter, was es ist. Zwei Regeln gehen vor: Wer überholt, weicht aus, und im engen Fahrwasser gilt Schritt 7.
 26zyrb	Diese drei weichen allen aus, die weiter links stehen
+1tdv7l4	Den Weg finden auf See
+1atsian	Ein Netz um die Erde
+1u7acfs	Jeder Ort hat zwei Zahlen. Die Breite sagt, wie weit er nördlich oder südlich des Äquators liegt, die Länge, wie weit östlich oder westlich von Greenwich in London. Beides sind Winkel, in Grad und Minuten. Eine Breitenminute ist überall eine Seemeile. Eine Längenminute wird zu den Polen hin kürzer: Bei 60° ist sie nur noch eine halbe Meile.
+1n9ekzc	Die Karte lesen
+1cxkyl4	Eine Seekarte ist eine Karte für Schiffe. Land ist gelb, flaches Wasser blau und tiefes Wasser weiß. Die kleinen Zahlen sind Tiefen in Metern. Die Kompassrose gibt die Richtungen an. Entfernungen misst du an der Skala am linken oder rechten Rand, wo eine Breitenminute eine Meile ist, und immer auf der Höhe deines Standorts.
+1lhq6n2	Drei Arten von Nord
+1mv31n9	Die Karte ist nach rechtweisend Nord gezeichnet. Ein Magnetkompass zeigt woandershin. Die Missweisung ist der Winkel zwischen rechtweisend und magnetisch Nord; sie hängt vom Ort ab und steht in der Karte. Die Deviation kommt vom Stahl des Schiffs und hängt vom Kurs ab. Zähle beide dazu, wenn sie Ost sind, und zieh sie ab, wenn sie West sind.
+ysllzt	Koppelnavigation
+9ey3tj	Keine Landmarke in Sicht? Beginne beim letzten bekannten Standort und zeichne den Kurs ein. Weg ist Geschwindigkeit mal Zeit: 12 Knoten in einer Stunde sind 12 Meilen. Aber Wind und Strom schieben das Schiff zur Seite, hier 2 Meilen in dieser Stunde. Die Unsicherheit wächst mit jeder Stunde, also muss dieser Standort so bald wie möglich geprüft werden.
+15z1cnc	Ein Standort aus Peilungen
+1o5mwfn	Peile eine Landmarke, die in der Karte steht, und zeichne die Peilung als Linie ein: Das Schiff ist irgendwo auf dieser Linie. Eine zweite Linie schneidet die erste, und dort ist es. Eine dritte Linie ist die Kontrolle. Die drei treffen sich selten in einem Punkt, aber ein kleines Dreieck ist ein gutes Zeichen. Ein großes bedeutet, dass etwas nicht stimmt.
+5stxb6	Das Radar sendet einen kurzen Funkimpuls und misst die Zeit bis zum Echo. Eine Meile hin und zurück dauert 12,4 Millionstelsekunden. Radar arbeitet im Dunkeln und im Nebel, und es misst Entfernungen besser als Richtungen. Aber es kann nicht hinter eine Landzunge sehen, und Regen, Wellen oder ein kleines Holzboot können es täuschen.
+1w8a1ob	Satelliten
+1jkzcpx	GPS und ähnliche Systeme senden Zeitsignale. Aus den Signalen von mindestens vier Satelliten berechnet ein Empfänger, wo er ist, meist auf etwa 10 Meter genau. Aber die Signale sind schwach. Sie können übertönt werden, das heißt Jamming, oder gefälscht, das heißt Spoofing. Dann zeigt der Bildschirm das Schiff am falschen Ort, manchmal sogar an Land.
+kpznv2	Vertrauen, aber prüfen
+jaug2m	Der Standort des Schiffs steht auf einer elektronischen Karte, über dem geplanten Weg. Das ist bequem, und es macht Menschen nachlässig. Darum prüft der Offizier ihn auf andere Weise: mit einer Peilung, einem Radarabstand, der Tiefe unter dem Kiel. Stimmen sie überein, fahr weiter. Stimmt eines nicht, finde erst heraus, warum.
+axk87p	Länge: Ost oder West
+kxgggn	Eine Längenminute
+1o307as	Am Äquator: 1 Meile
+yu5d16	Bei 45°: 0,71 Meilen
+14d6m1k	Bei 60°: 0,50 Meilen
+1u26zek	Land
+ypwxyb	Flach
+1x07yjf	Tiefe in Metern
+jckopa	Kompassrose
+1mx4m7x	1 Minute = 1 Meile
+1vylxwe	Rechtweisend Nord
+1k9ufz0	Kompassnord
+1whkw35	Kompass: 079°
+ljsosh	Deviation: 2° Ost
+hnhxv1	Missweisung: 4° Ost
+m3578l	Wahrer Kurs: 085°
+13x9aap	Letzter Standort
+se74kv	12 Knoten, 1 Stunde
+1bwwbg2	Hier müsste es sein
+ehqxgt	Strom: 2 Knoten
+1aq920b	Hier ist es wirklich
+1iok1a4	Der Strom schiebt es zur Seite
+1elou8p	Leuchtturm
+qo9ama	Kirche
+mdyszh	Wasserturm
+33view	Es ist dort, wo die Linien sich kreuzen
+l5ka5v	Kleines Dreieck: gut
+1uzqbs9	Ring: Abstand
+164rc1k	Gestrichelt: nicht zu sehen
+10pt049	Hin und zurück:
+12hp3ip	12,4 µs pro Meile
+88mkuf	Entfernung: sehr genau
+ij2c0i	Richtung: weniger genau
+1y7qeqr	Mindestens vier Satelliten
+t9cepw	Auf etwa 10 Meter genau
+1no7pp	Falsche Signale
+1czsve0	Schiff steht an Land
+dsjccu	Geplanter Weg
+10ndarn	GPS
+lo6om6	Radarabstand
+xd66c0	Alles stimmt: weiterfahren
+piio4d	N. Bowditch, The American Practical Navigator (National Geospatial-Intelligence Agency)
+1ggwr0r	Handbuch, kostenlos herunterzuladen: Karten, Kompasse, Koppelnavigation, Peilungen, Radar und Satelliten.
+kltvk2	IMO-Entschließung MSC.192(79)
+17tv2fz	Was das Radar eines Schiffs können und wie genau es sein muss.
+1f3h5np	IHO, Chart INT 1
+1iqllc8	Die Symbole, Abkürzungen und Begriffe auf Seekarten.
+k0jquh	Ein Schiff startet auf {a}° nördlicher Breite. Der nächste Wegpunkt liegt {p} Breitenminuten weiter nördlich und {q} Längenminuten weiter östlich. Wie weit ist das, in Seemeilen?
+x2140k	Nord: {p} Breitenminuten sind {p} Meilen.
+1nztbay	Auf halbem Weg ist die Breite {m}°. Ost: {q} × cos {m}° = {e} Meilen, denn eine Längenminute ist dort kürzer.
+myzces	Entfernung: √({p}² + {e}²) = {D} Meilen.
+f7putk	Kurs: der Winkel, dessen Tangens {e} ÷ {p} ist, also {C}° von Nord nach Ost.
+190k8aj	Das behandelt das Meer als flach. Über einige hundert Meilen oder mehr brauchst du die wahre Form der Erde: einen Großkreis.
+17wo1ml	Der Magnetkompass zeigt {c}°. Auf diesem Kurs ist die Deviation {d}° West, und die Missweisung ist hier {v}° Ost. Wie groß ist der wahre Kurs?
+19u5xrt	Vom Kompass zum wahren Kurs: Ost dazuzählen, West abziehen.
+2mo2nx	Deviation West: {c}° − {d}° = {g}°. Das ist der missweisende Kurs.
+1jgpu9z	Missweisung Ost: {g}° + {v}° = {T}°. Das ist der wahre Kurs.
+zn6i49	In der anderen Richtung, von der Karte zum Kompass, drehst du die Vorzeichen um.
+3m0a5q	Ein Schiff fährt mit {V} Knoten geradeaus. Ein Leuchtturm liegt {a}° seitlich vom Bug. Nach {m} Minuten liegt er {b}° seitlich vom Bug. Wie weit ist er dann entfernt?
+y1w5cy	Gefahrener Weg: {V} × {m} ÷ 60 = {D} Meilen.
+dcqqyq	Der Winkel hat sich verdoppelt. Darum bilden die beiden Sichtlinien und der Weg des Schiffs ein Dreieck mit zwei gleichen Seiten: dem gefahrenen Weg und dem Abstand zum Leuchtturm.
+2q051g	Der Leuchtturm ist also {D} Meilen entfernt.
+1pq058h	Auf diesem Kurs fährt das Schiff in {D} × sin {b}° = {A} Meilen Abstand vorbei.
+1at08f6	Dafür brauchst du nur einen Kompass und eine Uhr. Strom macht es falsch, denn dann ist der Weg über Grund ein anderer.
+1k03c0i	Ein Leuchtfeuer steht {H} m über dem Meer. Die Augen des Offiziers sind {h} m über dem Meer. In welcher Entfernung kommt das Licht über den Horizont? Entfernung zum Horizont in Seemeilen = {k} × √Höhe in Metern.
+11qsxwt	Von der Brücke zum Horizont: {k} × √{h} = {x} Meilen.
+1s0stsp	Vom Licht zum selben Horizont: {k} × √{H} = {y} Meilen.
+ehlkb2	Zusammen: {x} + {y} = {D} Meilen.
+st0b8c	Das Licht muss auch hell genug und die Luft klar genug sein. Die Karte gibt an, wie weit das Licht reicht.
+80eqv9	Ein Radarimpuls kommt nach {u} Mikrosekunden zurück. Funkwellen legen in einer Mikrosekunde {c} m zurück. Wie weit ist das Ziel entfernt, in Seemeilen?
+9xd4qi	Hin und zurück: {u} × {c} = {h} m.
+17nsz8m	Einfacher Weg: {h} ÷ 2 ÷ {n} = {s} km.
+1b5utx1	In Seemeilen: {s} ÷ {k} = {D}.
+f6qvni	Ein Fehler von einer Zehntelmikrosekunde sind nur 15 m. Darum misst Radar Entfernungen so gut.
+1tyxl4h	Du peilst einen Leuchtturm. Was weißt du jetzt?
+1u2vrfp	Genau, wo du bist
+pv4445	Wie weit er entfernt ist
+13l7hto	Dass du auf einer Linie bist
+1an69vw	Eine Peilung ergibt eine Linie. Für den Ort auf dieser Linie brauchst du eine zweite Linie oder eine Entfernung.
+1jo7mv4	Wo auf einer Karte misst du Entfernungen?
+1idyk31	An der Längenskala oben
+1dk9q32	An der Breitenskala am Rand
+hgwusi	Am Ring der Kompassrose
+aej2h4	Eine Breitenminute ist eine Seemeile. Eine Längenminute ist kürzer, außer am Äquator.
+1knxaqj	Der Kompass zeigt 100°, die Missweisung ist 5° Ost, und es gibt keine Deviation. Wie groß ist der wahre Kurs?
+1kjcvbt	95°
+4lew89	105°
+1942c04	100°
+5i3mir	Vom Kompass zum wahren Kurs zählst du Ost dazu und ziehst West ab.
+7o58e6	GPS und Radar sind sich über den Standort des Schiffs nicht einig. Was tust du?
+keewmj	GPS folgen, denn es ist genauer
+iierlg	Erst herausfinden, warum sie abweichen
+upew86	Auf die Mitte zwischen beiden zusteuern
+ukmrqq	Beide können falsch sein. Ein falsches GPS-Signal sieht auf dem Bildschirm genauso gut aus wie ein echtes.
+tkweud	Weg aus Geschwindigkeit und Zeit
+1ef2xia	Licht und Funkwellen legen in einer Sekunde 300.000 km zurück. Miss, wie lange ein Signal braucht, multipliziere mit der Geschwindigkeit, und du kennst die Entfernung. Radar macht das mit einem Echo, GPS mit der Zeit, die ein Signal von einem Satelliten braucht.
+1yoky9k	Kurs
+1v73htt	Die Richtung, in die ein Schiff steuert oder fahren soll, in Grad von Nord im Uhrzeigersinn. Ost ist 090°.
+1veases	Standlinie
+1wm4wgj	Eine Linie auf der Karte, auf der das Schiff sein muss, zum Beispiel aus einer Peilung.
+vj50qc	Deviation
+4haw0y	Der Fehler eines Kompasses durch den Stahl des Schiffs. Er ändert sich mit dem Kurs.
+95ckws	Track
+lmyxln	Der Weg des Schiffs über Grund.
+ut0e0u	Mikrosekunde (µs)
+1w9v8nn	Eine Millionstelsekunde. Funkwellen legen darin etwa 300 m zurück.
+1viybvs	Δφ, Δλ, φ_m
+ym4xza	Unterschied der Breite und der Länge (Minuten) und die Breite auf halbem Weg (Grad)
+6m6zeo	C, d_e, v_e
+1ftae7i	Kompasskurs, Deviation und Missweisung (Grad; Ost ist plus, West ist minus)
+7aadak	t_e, c
+c1c9ox	Höhe des Auges und des Lichts über dem Meer (m)
+3rs5oa	Zeit, bis das Echo zurück ist (s), und Lichtgeschwindigkeit (m/s)
+1lv04hv	Navigation
+i97emq	Entfernung und Kurs über eine kurze Strecke
+1rrggs0	Ost = Δλ · cos φ_m
+192jl2	Entfernung = √(Δφ² + Ost²)
+o79wwd	tan(Kurs) = Ost / Δφ
+u14xtl	Eine Breitenminute ist eine Seemeile. Die Breitenkreise werden zu den Polen hin mit dem Kosinus der Breite kleiner, und eine Längenminute schrumpft mit. Übrig bleibt ein rechtwinkliges Dreieck.
+k7fdsz	Vom Kompasskurs zum wahren Kurs
+1xiopip	wahr = C + d_e + v_e
+1uhwpsw	Die Kompassnadel weicht um zwei Winkel ab, die sich einfach addieren: einer kommt vom Stahl des Schiffs, einer von der Erde. Ost ist plus, West ist minus.
+2v00vn	Entfernung zum Horizont
+14c71he	Horizont = 2,08 · √h_e
+h2sdqe	Die Sichtlinie berührt die Erde und steht dort senkrecht auf dem Radius. Pythagoras ergibt √(2 · R · h), also 1,93 · √h in Seemeilen. Die Luft beugt das Licht ein wenig nach unten, das macht daraus 2,08.
+n8915v	Entfernung mit Radar
+t3kzqm	Entfernung = c · t_e / 2
+1pj719n	Der Impuls läuft mit Lichtgeschwindigkeit hin und zurück, also zählt die halbe Zeit. Eine Seemeile dauert 12,4 Millionstelsekunden.
+ks60uf	GNSS und GPS
+f7igbf	Navigation mit Satelliten. GPS ist das amerikanische System; andere sind Galileo, GLONASS und BeiDou. Ein Empfänger misst, wie lange Signale von mindestens vier Satelliten brauchen, und berechnet seinen Standort.
+5y3j88	Beobachteter Ort (Fix)
+8k5559	Ein Standort des Schiffs, gefunden mit Dingen außerhalb des Schiffs: Peilungen, Radarabständen, Satelliten oder Sternen.
+1e8cuyi	Berechnen, wo das Schiff sein müsste, aus dem letzten bekannten Standort, dem Kurs, der Geschwindigkeit und der Zeit. Wind und Strom bleiben außer Acht, darum wächst der Fehler.
+g00ad6	Missweisung
+1g4habe	Der Winkel zwischen rechtweisend und magnetisch Nord. Er ist von Ort zu Ort verschieden und ändert sich langsam über die Jahre. Die Karte gibt ihn an.
+fpp6mq	Breite: Nord oder Süd
+t8pysk	h_e, h_f
+12mkkvx	Licht sichtbar bei 2,08 · (√h_e + √h_f)

@@ -148,7 +148,7 @@ Built 25 December 2026, after a review of the content that day (hobbyists 9, hig
 - **The problem:** in 64 of the 98 check questions the right answer was the longest one, where chance would give about 33. Some wrong answers were silly.
 - **The change:** 149 answers in 72 questions are new. Wrong answers are now common mistakes, close to the right one in length. The questions, their order and the explanations are the same, so saved progress stays valid.
 - **Test:** `tools/tests/questions.test.mjs` checks this in all four languages.
-- **Still open from the review:** a check by a lecturer, a deck officer and native speakers; lessons on navigation and the engine. More rules of the road were added next, see below.
+- **Still open from the review:** a check by a lecturer, a deck officer and native speakers; a lesson on the engine. More rules of the road and a lesson on navigation were added next, see below.
 
 ## Added after the plan: more rules of the road
 
@@ -158,6 +158,16 @@ Built 25 December 2026, from the same review. "Lights and rules of the road" wen
 - **Simplified:** only the common cases are shown. Left out are two sailing vessels meeting (Rule 12), traffic separation schemes (Rule 10), the signals for overtaking in a narrow channel, the lights by ship length, the gong of ships of 100 m or more, and most exceptions. Local rules in ports and rivers can differ.
 - **Test:** `tools/tests/road.test.mjs` works out from the drawn positions, courses and speeds whether the ships would collide and who gives way, and compares that with the marked answer.
 - **Still open:** a deck officer should read the steps and the twelve situations; native speakers should read the terms.
+
+## Added after the plan: finding the way at sea
+
+Built 25 December 2026, from the same review. A new lesson of eight steps: latitude and longitude, the chart, compass and true course, dead reckoning, bearings, radar, satellites, and checking one against the other. With five worked examples (89 in all), four formulas, four check questions (105 in all), five key words, four glossary words (120 in all) and four sources.
+
+- **Checked online:** three position lines and the triangle they make, variation, deviation and their signs, and the horizon with normal refraction (3.86 times the root of the height, in km), all on Wikipedia. For GPS the lesson says "most of the time within about 10 metres"; a search summary of gps.gov gives a limit of 8 m for 95% of the time, but the standard itself could not be opened.
+- **From general knowledge:** the colours and signs on the chart, the limits of radar, jamming and spoofing, and doubling the angle on the bow. Bowditch, IMO Resolution MSC.192(79) and INT 1 are named as sources but were not read.
+- **Simplified:** the chart is made up, and the angles between the three norths are drawn larger than they are. Distances are worked out on a flat sea. Left out are great circle sailing, position lines from stars and Sun, running fixes in a current, and the settings of ECDIS.
+- **Test:** `tools/tests/navigation.test.mjs`.
+- **Still open:** a deck officer or teacher should read the lesson; native speakers should read the terms, above all the Turkish and German names for variation, deviation and dead reckoning.
 
 ## Not planned
 
