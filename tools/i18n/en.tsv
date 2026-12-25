@@ -794,6 +794,19 @@ srchn	The anchor drags over the ground. Let out more chain.
 1faz6nl	To tie up, lie still beside the pontoon, about a boat's width away.
 1gvmyf	You have control.
 1wj8zuf	Fog: go slowly and keep a good lookout. Near the red and white buoy you can hear its bell.
+rp5wiv	Under way. She answers slowly: steer early, and stop early.
+5fwjai	The engine is stopped, but she glides on for a long way.
+u5tg3g	The propeller works astern. She loses speed only little by little, and her bow swings to starboard.
+f817kv	Going astern. The rudder hardly works now.
+5vvm0h	She is turning. Put the rudder back early, because she keeps on turning for a while.
+1vnfu59	She lies still. Start the engine, or push her bow round with the bow thruster.
+zd5m63	The bow thruster pushes her bow sideways.
+1je1t05	At this speed the bow thruster hardly works. Steer with the rudder.
+xtpm93	The ship has run aground. Go astern, or start again.
+1hqq2l4	The water is getting shallow. This ship needs 5.5 m, and the harbour is not deep enough for her: turn towards darker water.
+18hhy39	She has run over a buoy. Keep clear of them.
+166bqdk	That was a hard knock. You can start again.
+5p9tya	You are leaving the bay. Turn round early: she needs a lot of room.
 vvx5xe	The wind is almost straight behind. Turn further and the boom swings across: a gybe.
 1tp2ffn	Running: the wind comes from behind, so it feels weak on board.
 1dgo27t	Reaching: with the wind from the side she sails fastest.
@@ -863,6 +876,21 @@ s1vwqr	Make the lines fast.
 1nn5u6x	Follow the pairs of lights to the harbour.
 3i5d1h	Go in between the steady red and the steady green light.
 fzyw60	At night you know a buoy by the colour and rhythm of its light, and the chart tells you what they mean. Two white flashes close together mark a danger. Your own lights show others where you are heading: red on the port side, green on the starboard side, white astern, and one more white light ahead when the engine drives her.
+1bb8irp	Stop a heavy ship
+agadrl	This coaster weighs about 4,800 tonnes. Set the engine full ahead until she makes 10 knots.
+14fex52	Now stop her: set the engine full astern, and wait until she lies still.
+1ym6i3i	Stop the engine, or she will go astern.
+ctn7b1	From {v} knots she needed {a} m to stop, {b} times her own length, and it took {c} minutes. A heavy ship keeps going, because her propeller is small for her weight. Going astern, it also pushes her stern to port, so her bow swung {d}° to starboard.
+1v2xtqc	Turn a heavy ship
+1prywvt	Put the rudder hard over to one side and hold it there.
+1apuw7i	Hold the rudder until her heading has changed by 90°.
+13n2par	Hold on until she points back the way she came.
+a6rz2x	She went {a} m ahead before her heading had changed by 90°: that is the advance. After 180° she lay {b} m to the side: the tactical diameter. The turn also took speed off her, from {c} to {d} knots. So a big ship must begin her turn early.
+1vhf878	Use the bow thruster
+qds88b	She lies still, so the rudder does nothing. Push the bow round with the bow thruster until her heading has changed by 45°.
+1r6fu4r	Stop the turn: push the bow the other way until she lies still, then let go.
+1xr41ry	Set the engine ahead. When she makes more than 6 knots, push with the bow thruster again and feel how little it does.
+xebuqj	Lying still, the bow thruster turned her at up to {a}° a minute. At {b} knots it hardly moved her: the water that rushes past the tunnel takes its force away. With the rudder it is the other way round, because it needs flowing water. So a ship steers with her rudder at sea and with her thruster beside the quay.
 4qnh1n	You crossed ahead of her, so she had to look out for you. Turn away early and clearly, and pass behind her stern.
 64u3pi	That was too close. Turn away earlier, so that the other crew can see what you do.
 1j9pk8t	You have right of way here, so hold your course: if you turn, the other boat cannot tell what you will do.
@@ -886,6 +914,7 @@ a23t45	Sail on
 h4k3yt	down
 ihgmv8	no wind
 nlclkm	behind the mainsail
+e4c6zg	°/min
 ugqrbw	over 15 m
 9erw0c	{n} m
 1kc6fv5	N
@@ -908,6 +937,11 @@ jteckl	Show wind and forces
 18zom7d	Wind, weather and more
 cruavq	Steer to port
 12b62zz	Steer to starboard
+n5qi7e	Push the bow to port
+1ghq67n	Push the bow to starboard
+1gslb2z	Vessel
+zqwyuu	Coaster
+q8jzw0	Yacht
 1dvvwok	Sound
 1engc7w	Go on
 j4z771	Pause
@@ -936,9 +970,11 @@ ptuyb7	Steer with the two arrows, or drag sideways on the picture. The crew trim
 l3t29	Sheets
 806v5p	Change what the slider works
 1iia1j	The 3D picture cannot be shown: this browser or device has no WebGL.
+q0bz9g	A 3D picture of a coaster on the sea. Click it, then steer with the arrow keys.
 ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
 1xz14fp	Heading
 1jzo905	Water depth
+hqrq5z	Rate of turn
 16vqs3j	Heel
 16kq6y1	True wind
 w2227k	Wind on board
@@ -947,6 +983,7 @@ eitpb1	Genoa
 70iyi7	Sail force
 1ea5zwn	Forward part
 rg26bb	Keel force
+amfx9j	The ship from above, with her bow up, her rudder, the push of the bow thruster and how fast she turns. The full arrow is the true wind.
 5tl0e3	Wind dial: the boat in the middle with her bow up. The full arrow is the true wind, the open arrow the wind on board. No boat can sail in the shaded part.
 y8hfud	Map of the bay, north up
 1l75yap	ahead {n}%
@@ -966,8 +1003,11 @@ voycnp	In the bay
 zh5o6x	At anchor
 1kot296	In the harbour
 1viasx7	Picture and sound
+1vdpv07	Drag sideways on the picture to steer. Let go, and she steadies on her course. She weighs about 4,800 tonnes, so think ahead: whatever you order, she answers slowly.
 1gyx4pf	Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.
+1j0a5f4	Controller: the left stick steers, the triggers push the bow to port and to starboard, up and down on the D-pad run the engine.
 1cxn031	Controller: the left stick steers, the triggers pull the sheets in and let them out, up and down on the D-pad run the engine, left hoists or lowers the sails, the shoulder buttons reef.
+qp96f1	Keys: ← and → steer, ↑ and ↓ run the engine ahead and astern, 0 stops it, 1 and 2 push the bow to port and to starboard, C changes the view, U changes the weather, J the time of day, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, P pauses, Backspace starts again. Click the picture first.
 7mv4q2	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, U changes the weather, J the time of day, V shows wind and forces, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, K drops and lifts the anchor, M makes the lines fast, P pauses, Backspace starts again. Click the picture first.
 1a0ysht	The sailing is simplified but true to the lessons, and does not replace training. Nothing about the exercises is stored.
 1f8dewm	IACS Common Structural Rules for Bulk Carriers and Oil Tankers (CSR BC & OT)
@@ -2184,7 +2224,6 @@ q76x7a	Catenary
 s534ut	How far the ship moves ahead, from rudder over until her heading has changed by 90°.
 1y0ewmz	Wheel-over point
 sxdmt2	The place where the rudder must go over to end up on the new course.
-hqrq5z	Rate of turn
 pineil	How many degrees the heading changes in a minute.
 se65av	Drift angle
 1mw9sca	The angle between where the ship points and where she moves.
@@ -2951,7 +2990,7 @@ onrqou	About
 qz90lz	Explore ships
 7gus1i	Pick a picture to look inside: every part has a name and a job.
 1h1jj8i	Short animations of how ships moor, dock, pass through locks, keep clear of each other, move and turn, anchor, load cargo and stay upright, and how crews fish, take a pilot on board and leave a ship in an emergency. Let them play, or go step by step.
-tskuhk	A sailing yacht of 15 m on the open water, in 3D. Nothing is scored: take the wheel and see what she does.
+48ukam	A sailing yacht of 15 m and a heavy coaster on the open water, in 3D. Nothing is scored: take the wheel and see what they do.
 1j9p8k1	What this site is, who made it, and where to find more.
 klbw1y	A formula sheet with every formula behind the lessons and labs, exam mode with a marked test drawn from all the worked examples, and your own progress.
 1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
@@ -4738,7 +4777,6 @@ lrm25h	Degaussing cables
 dxj4bp	Low-magnetic engines
 ri5for	Diesels built largely from non-magnetic metals and set on soft mounts, so the ship is quiet as well as non-magnetic.
 # ship coaster
-zqwyuu	Coaster
 81pt1v	Short-sea general cargo ship (coaster)
 1d6yar7	Short-sea shipping
 147rp04	The workhorse of European coasts and rivers. One long box-shaped hold takes steel, timber, grain or containers. Many coasters can sail far up the big rivers, so the wheelhouse, the mast and the funnel come down for low bridges.

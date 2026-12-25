@@ -227,6 +227,9 @@ Each has a **"Show me"** button: an autopilot sails it while the wheel and sheet
 | 10 | Who gives way? | Meet another sailing boat and a motor boat | `lights` |
 | 11 | Back alongside | Motor in slowly, use astern, make the lines fast | `docking`, `mooring` |
 | 12 | Night entry | Follow the lit buoys and the lighthouse home | `lights` |
+| 13 | Stop a heavy ship | Coaster: full ahead to 10 knots, then full astern until she lies still | `propulsion` |
+| 14 | Turn a heavy ship | Coaster: rudder hard over through 180° | `turning` |
+| 15 | Use the bow thruster | Coaster: turn her at rest, stop the turn, then feel how little it does at speed | `docking` |
 
 Free sailing is always available, from the berth, in the bay, or at anchor.
 
@@ -249,7 +252,7 @@ of what is not verified, and a stop for my "Ship it".
 8. **The lesson "How a yacht sails"**, glossary words, links from the other pages, README counts, spec update and a final
    review in all four languages.
 
-**Optional session 9:** a coaster with a bow thruster, to feel how slowly a heavy ship stops and turns.
+**Optional session 9 (built on 25 December 2026):** a coaster with a bow thruster, to feel how slowly a heavy ship stops and turns.
 
 ## 11. Done means
 
@@ -389,3 +392,18 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
 - **Reduced motion:** the labels of most lessons were missing when the system asks for reduced motion, because they fade in with an animation. One rule now shows them.
 - **First exercise link:** the first link from a lesson to an exercise opened free sailing, because building the game started a new boat. It now keeps the exercise.
 - **Domain:** the site moved to `ship.ehcrea.com`. `build.py` now also writes `robots.txt`, which counts there.
+
+### Session 9 (25 December 2026): the coaster
+
+- **The ship:** 88 m long, 13.5 m wide, 5.5 m draught, about 4,800 tonnes: the coaster of the resistance lesson. Her resistance is fitted to that
+  lesson's figures (within 6% from 10 to 14 knots). Constants `SB` and `SP`, forces in `shipForces`, one step in `shipStep`. The yacht's physics are unchanged.
+- **What the trials gave:** 12.4 knots at full ahead. From 10 knots she stops in 490 m (5.6 lengths, 3 minutes), and her bow swings about 20° to
+  starboard. Turning circle: advance 283 m (3.2 lengths), tactical diameter 304 m (3.5 lengths), about 40% of the speed left at the end of a long
+  turn. The thruster turns her at up to 49° a minute at rest and does almost nothing above 6 knots. The tests hold these against the IMO limits
+  (15 lengths to stop, 4.5 advance, 5 tactical diameter). The hull, rudder and thruster figures are typical values, not those of a real ship.
+- **Controls:** the slider is always the engine; ↑ and ↓ work it too. Two buttons, keys 1 and 2, or the triggers of a controller push the bow.
+  Sails, reefs, sail help, anchor and lines are left out for her. The harbour is too shallow for her draught, so she starts in the bay.
+- **Exercises 13 to 15**, with "Show me", linked from `propulsion`, `turning` and `docking`.
+- **Picture:** one mesh of 9,646 triangles, made when she is first chosen; propeller and rudder move and are seen under water. Two white masthead
+  lights at night, because she is longer than 50 m. Drawing time on an Apple M3 (`SAIL.bench`), yacht and coaster: 3.6 and 3.8 ms at 2880×1800 High,
+  2.3 and 2.1 ms at 1170×2532 Medium, 0.8 and 0.6 ms at 844×390 Low. A phone was not measured.

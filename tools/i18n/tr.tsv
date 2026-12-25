@@ -4958,3 +4958,42 @@ uk8ebs	Büyük halkalar hâlindeki elektrik kablolarıyla geminin manyetik alan�
 1nlybf2	Geminin çevresinde Dünya'nın alanında yol açtığı değişim. Deniz tabanında sensörler bulunan bir ölçüm sahasında ölçülebilir.
 pdkpmb	f_c, f_s, r_c
 1oavda	f_c = f_s + r_c · yıl
+rp5wiv	Yolda. Geç tepki veriyor: dümeni erken kır, erken durdur.
+5fwjai	Makine durdu, ama gemi daha uzun süre kayarak ilerler.
+u5tg3g	Pervane geri çalışıyor. Gemi hızını ancak yavaş yavaş kaybeder ve başı sancağa döner.
+f817kv	Geri gidiyor. Dümen şimdi neredeyse hiç işe yaramaz.
+5vvm0h	Gemi dönüyor. Dümeni erken ortala, çünkü bir süre daha dönmeye devam eder.
+1vnfu59	Gemi hareketsiz duruyor. Makineyi çalıştır ya da baş iticiyle başını çevir.
+zd5m63	Baş itici, geminin başını yana itiyor.
+1je1t05	Bu hızda baş itici neredeyse hiç işe yaramaz. Dümenle yönet.
+xtpm93	Gemi karaya oturdu. Geri git ya da yeniden başla.
+1hqq2l4	Su sığlaşıyor. Bu gemiye 5,5 m derinlik gerekir ve liman onun için yeterince derin değil: daha koyu renkli suya dön.
+18hhy39	Gemi bir şamandıranın üzerinden geçti. Onlardan uzak dur.
+166bqdk	Bu sert bir çarpmaydı. Yeniden başlayabilirsin.
+5p9tya	Koydan çıkıyorsun. Erken dön: geminin çok yere ihtiyacı var.
+1bb8irp	Ağır bir gemiyi durdur
+agadrl	Bu koster yaklaşık 4.800 ton ağırlığında. Makineyi tam yol ileri al ve 10 knota ulaşmasını bekle.
+14fex52	Şimdi durdur: makineyi tam yol geri al ve gemi durana kadar bekle.
+1ym6i3i	Makineyi durdur, yoksa gemi geri gitmeye başlar.
+ctn7b1	Gemi {v} knottan {a} m sonra durdu. Bu, kendi boyunun {b} katıdır ve {c} dakika sürdü. Ağır bir gemi yoluna devam eder, çünkü pervanesi ağırlığına göre küçüktür. Pervane geri çalışırken kıçı da iskeleye iter; bu yüzden geminin başı {d}° sancağa döndü.
+1v2xtqc	Ağır bir gemiyi döndür
+1prywvt	Dümeni bir yana tam kır ve öyle tut.
+1apuw7i	Pruva yönü 90° değişene kadar dümeni öyle tut.
+13n2par	Geldiği yönü gösterene kadar tutmaya devam et.
+a6rz2x	Pruva yönü 90° değişene kadar gemi {a} m ileri gitti: buna ilerleme denir. 180° sonra {b} m yandaydı: buna taktik çap denir. Dönüş hızını da azalttı: {c} knottan {d} knota. Bu yüzden büyük bir gemi dönüşe erken başlamalıdır.
+1vhf878	Baş iticiyi kullan
+qds88b	Gemi hareketsiz, bu yüzden dümen işe yaramaz. Pruva yönü 45° değişene kadar başını baş iticiyle çevir.
+1r6fu4r	Dönüşü durdur: gemi dönmeyi bırakana kadar başını öbür yana it, sonra bırak.
+1xr41ry	Makineyi ileri al. Hızı 6 knotu geçince baş iticiyle yeniden it ve ne kadar az işe yaradığını gör.
+xebuqj	Gemi dururken baş itici onu dakikada {a}° hıza kadar döndürdü. {b} knotta ise neredeyse hiç etkisi olmadı: tünelin önünden hızla akan su gücünü alır. Dümende durum tersidir, çünkü dümene akan su gerekir. Bu yüzden bir gemi denizde dümeniyle, rıhtımın yanında ise baş iticisiyle yönetilir.
+n5qi7e	Başı iskeleye it
+1ghq67n	Başı sancağa it
+1gslb2z	Tekne
+q8jzw0	Yat
+q0bz9g	Denizde bir kosterin 3D görüntüsü. Üzerine tıkla, sonra ok tuşlarıyla dümen tut.
+amfx9j	Geminin yukarıdan görünüşü, başı yukarıda: dümeni, baş iticinin itişi ve ne kadar hızlı döndüğü. Dolu ok gerçek rüzgârdır.
+1vdpv07	Dümen tutmak için resmin üzerinde yana sürükle. Bırakınca gemi rotasında kalır. Yaklaşık 4.800 ton ağırlığında, bu yüzden önceden düşün: ne istersen iste, geç tepki verir.
+1j0a5f4	Oyun kumandası: sol çubuk dümen tutar, tetikler başı iskeleye ve sancağa iter, yön tuşlarının yukarısı ve aşağısı makineyi çalıştırır.
+qp96f1	Tuşlar: ← ve → dümen tutar, ↑ ve ↓ makineyi ileri ve geri çalıştırır, 0 durdurur, 1 ve 2 başı iskeleye ve sancağa iter, C görünümü, U havayı, J günün saatini değiştirir, X zamanı hızlandırır, F tam ekran, O ses, E alıştırmaları açar, G alıştırmanın nasıl yapıldığını gösterir, P duraklatır, Backspace yeniden başlatır. Önce resme tıkla.
+48ukam	Açık suda 15 m’lik bir yelkenli yat ve ağır bir koster, 3D olarak. Puan yok: dümene geç ve nasıl davrandıklarını gör.
+e4c6zg	°/dk
