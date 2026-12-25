@@ -973,8 +973,15 @@ f817kv	Going astern. The rudder hardly works now.
 1vnfu59	She lies still. Start the engine, or push her bow round with the bow thruster.
 zd5m63	The bow thruster pushes her bow sideways.
 1je1t05	At this speed the bow thruster hardly works. Steer with the rudder.
+1ffdupl	Under way. A tug answers at once: her propellers turn to push the way you steer.
+g2p6cy	The engines are stopped. Her propellers still steer her a little, like rudders.
+13v2cqq	Her propellers pull backwards with nearly full force, so she stops in about her own length.
+1gznlvy	Going astern. A tug steers just as well this way.
+1itmnov	She lies still. Turn her on the spot, or start the engines.
+8btppe	Her two propellers push in different directions, so she turns on the spot.
+1o3xyzo	She lies still. She has no bow thruster: in a harbour, tugs turn her.
 xtpm93	The ship has run aground. Go astern, or start again.
-1hqq2l4	The water is getting shallow. This ship needs 5.5 m, and the harbour is not deep enough for her: turn towards darker water.
+d2gdgq	The water is getting shallow. This ship needs {n} m, and the harbour is not deep enough for her: turn towards darker water.
 18hhy39	She has run over a buoy. Keep clear of them.
 166bqdk	That was a hard knock. You can start again.
 5p9tya	You are leaving the bay. Turn round early: she needs a lot of room.
@@ -1062,6 +1069,15 @@ qds88b	She lies still, so the rudder does nothing. Push the bow round with the b
 1r6fu4r	Stop the turn: push the bow the other way until she lies still, then let go.
 1xr41ry	Set the engine ahead. When she makes more than 6 knots, push with the bow thruster again and feel how little it does.
 xebuqj	Lying still, the bow thruster turned her at up to {a}° a minute. At {b} knots it hardly moved her: the water that rushes past the tunnel takes its force away. With the rudder it is the other way round, because it needs flowing water. So a ship steers with her rudder at sea and with her thruster beside the quay.
+owg6cv	Drive a harbour tug
+g27ljb	She lies still. Push her bow round, always to the same side, until she has turned right round.
+1d19naw	Now set the engines full ahead until she makes 10 knots.
+102gvak	Set the engines full astern until she lies still.
+ren95i	She turned right round in {a} seconds and moved only {b} m while she did it. From {v} knots she stopped in {c} m, {d} times her own length. A tug is small, but her engines are very strong. Her two propellers hang under her stern and turn all the way round, so she can push in any direction. That is how tugs turn and stop large ships in a harbour.
+kquiy1	Stop a tanker in time
+wu0ekj	This loaded tanker weighs about 50,000 tonnes. The marker is 1,600 m ahead. Hold her course and stop the engine in good time.
+i9wi1h	Bring her to a stop within 150 m of the marker. Use the engine astern when you need it. Time ×4 makes the wait shorter.
+10yskz9	You stopped the engine {a} m before the marker at {v} knots, and {c} minutes later she lay still. She weighs about ten times as much as the coaster, but her engine is only about five times as strong. Even with the engine full astern she needs about 1,000 m to stop from 10 knots. So her crew plan every stop long before, and tugs help her in the harbour.
 4qnh1n	You crossed ahead of her, so she had to look out for you. Turn away early and clearly, and pass behind her stern.
 64u3pi	That was too close. Turn away earlier, so that the other crew can see what you do.
 1j9pk8t	You have right of way here, so hold your course: if you turn, the other boat cannot tell what you will do.
@@ -1111,8 +1127,6 @@ cruavq	Steer to port
 n5qi7e	Push the bow to port
 1ghq67n	Push the bow to starboard
 1gslb2z	Vessel
-zqwyuu	Coaster
-q8jzw0	Yacht
 1dvvwok	Sound
 1engc7w	Go on
 j4z771	Pause
@@ -1141,9 +1155,13 @@ l3t29	Sheets
 806v5p	Change what the slider works
 1iia1j	The 3D picture cannot be shown: this browser or device has no WebGL.
 q0bz9g	A 3D picture of a coaster on the sea. Click it, then steer with the arrow keys.
+1sfzt4e	A 3D picture of a harbour tug on the sea. Click it, then steer with the arrow keys.
+14hsk74	A 3D picture of a tanker on the sea. Click it, then steer with the arrow keys.
 ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
 1xz14fp	Heading
+vix7q5	Propellers
 hqrq5z	Rate of turn
+19wckv0	Turn on the spot
 16vqs3j	Heel
 16kq6y1	True wind
 w2227k	Wind on board
@@ -1152,9 +1170,14 @@ eitpb1	Genoa
 70iyi7	Sail force
 1ea5zwn	Forward part
 rg26bb	Keel force
+19jjcte	The tug from above, with her bow up, the way her two propellers point, their push to the side and how fast she turns. The full arrow is the true wind.
 amfx9j	The ship from above, with her bow up, her rudder, the push of the bow thruster and how fast she turns. The full arrow is the true wind.
 5tl0e3	Wind dial: the boat in the middle with her bow up. The full arrow is the true wind, the open arrow the wind on board. No boat can sail in the shaded part.
 y8hfud	Map of the bay, north up
+q8jzw0	Yacht
+zqwyuu	Coaster
+15qjyrw	Harbour tug
+1oi1r36	Tanker
 1l75yap	ahead {n}%
 1ihe2sl	astern {n}%
 1bicsne	off
@@ -1172,10 +1195,14 @@ voycnp	In the bay
 zh5o6x	At anchor
 1kot296	In the harbour
 1viasx7	Picture and sound
+lr6alx	Drag sideways on the picture to steer. Let go, and she steadies on her course. She weighs only about 800 tonnes and her engines are very strong, so she answers at once.
+186zhvo	Drag sideways on the picture to steer. Let go, and she steadies on her course. She weighs about 50,000 tonnes, so every turn and every stop takes minutes. Time ×4 helps you wait.
 1vdpv07	Drag sideways on the picture to steer. Let go, and she steadies on her course. She weighs about 4,800 tonnes, so think ahead: whatever you order, she answers slowly.
 1gyx4pf	Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.
+1toi05f	Controller: the left stick steers, up and down on the D-pad run the engine.
 1j0a5f4	Controller: the left stick steers, the triggers push the bow to port and to starboard, up and down on the D-pad run the engine.
 1cxn031	Controller: the left stick steers, the triggers pull the sheets in and let them out, up and down on the D-pad run the engine, left hoists or lowers the sails, the shoulder buttons reef.
+nvj5k0	Keys: ← and → steer, ↑ and ↓ run the engine ahead and astern, 0 stops it, C changes the view, U changes the weather, J the time of day, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, P pauses, Backspace starts again. Click the picture first.
 qp96f1	Keys: ← and → steer, ↑ and ↓ run the engine ahead and astern, 0 stops it, 1 and 2 push the bow to port and to starboard, C changes the view, U changes the weather, J the time of day, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, P pauses, Backspace starts again. Click the picture first.
 7mv4q2	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, U changes the weather, J the time of day, V shows wind and forces, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, K drops and lifts the anchor, M makes the lines fast, P pauses, Backspace starts again. Click the picture first.
 1a0ysht	The sailing is simplified but true to the lessons, and does not replace training. Nothing about the exercises is stored.
@@ -3430,7 +3457,7 @@ onrqou	About
 qz90lz	Explore ships
 7gus1i	Pick a picture to look inside: every part has a name and a job.
 1h1jj8i	Short animations of how ships moor, dock, pass through locks, keep clear of each other, move and turn, anchor, load cargo and stay upright, and how crews fish, take a pilot on board and leave a ship in an emergency. Let them play, or go step by step.
-48ukam	A sailing yacht of 15 m and a heavy coaster on the open water, in 3D. Nothing is scored: take the wheel and see what they do.
+fzsubk	A sailing yacht, a heavy coaster, a harbour tug and a tanker on the open water, in 3D. Nothing is scored: take the wheel and see what they do.
 1j9p8k1	What this site is, who made it, and where to find more.
 klbw1y	A formula sheet with every formula behind the lessons and labs, exam mode with a marked test drawn from all the worked examples, and your own progress.
 1quaprv	The words sailors and shipbuilders use, in plain language. Where a word can be seen on one of the drawings, the button takes you there.
@@ -4720,7 +4747,6 @@ g8bzb7	Hangar deck
 12xi77p	Boilers (on many carriers heated by nuclear reactors) make steam for the turbines and the catapults.
 ky1kki	Landing aircraft
 1xyzbtk	A jet coming in to land, tail hook down, aiming to catch one of the arresting wires.
-vix7q5	Propellers
 i4jzpi	Large propellers driven by the steam turbines.
 # ship pctc
 qq0xpl	Car carrier

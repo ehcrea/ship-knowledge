@@ -5445,3 +5445,31 @@ uf93il	Bir kilogram tatlı suyu bir derece ısıtmak 4,19 kJ ister. Debi çarpı
 18pgrdb	Yanmış gazı taze havayla silindirden dışarı atmak. Büyük bir iki zamanlı makinede hava alttaki portlardan girer ve üstteki egzoz valfinden çıkar.
 15gq5ps	Pervanenin itişini şafttan alıp gövdeye aktaran yatak.
 rqq2c2	Bir geminin makinesi nasıl çalışır
+1ffdupl	Yolda. Römorkör hemen tepki verir: pervaneleri döner ve onu kırdığın yöne iter.
+g2p6cy	Makineler durdu. Pervaneleri dümen gibi, hâlâ biraz yön verir.
+13v2cqq	Pervaneleri neredeyse tam güçle geri çeker, bu yüzden yaklaşık kendi boyu kadar yolda durur.
+1gznlvy	Geri gidiyor. Römorkör bu yönde de aynı ölçüde iyi dümen tutar.
+1itmnov	Hareketsiz duruyor. Onu olduğu yerde döndür ya da makineleri çalıştır.
+8btppe	İki pervanesi farklı yönlere iter, bu yüzden olduğu yerde döner.
+1o3xyzo	Gemi hareketsiz duruyor. Baş iticisi yok: limanda onu römorkörler döndürür.
+d2gdgq	Su sığlaşıyor. Bu gemiye {n} m su gerekir ve liman onun için yeterince derin değil: daha koyu renkli suya dön.
+owg6cv	Liman römorkörü kullan
+g27ljb	Römorkör hareketsiz duruyor. Başını hep aynı yöne iterek tam bir tur döndür.
+1d19naw	Şimdi 10 knot yapana kadar makineleri tam yol ileri çalıştır.
+102gvak	Römorkör durana kadar makineleri tam yol geri al.
+ren95i	Römorkör {a} saniyede tam bir tur döndü ve bu sırada yalnızca {b} m yer değiştirdi. {v} knottan {c} m sonra durdu; bu, kendi boyunun {d} katıdır. Römorkör küçüktür ama makineleri çok güçlüdür. İki pervanesi kıçının altında asılıdır ve tam tur döner, bu yüzden her yöne itebilir. Römorkörler limanda büyük gemileri böyle döndürür ve durdurur.
+kquiy1	Bir tankeri zamanında durdur
+wu0ekj	Bu yüklü tanker yaklaşık 50.000 ton ağırlığında. İşaret 1.600 m ileride. Rotasını koru ve makineyi zamanında durdur.
+i9wi1h	Gemiyi işarete en fazla 150 m uzaklıkta durdur. Gerekirse makineyi geri çalıştır. Zaman ×4 bekleyişi kısaltır.
+10yskz9	Makineyi işarete {a} m kala, {v} knot hızda durdurdun ve gemi {c} dakika sonra hareketsiz kaldı. Kosterin yaklaşık on katı ağırlığında, ama makinesi yalnızca yaklaşık beş kat güçlü. Makine tam yol geri çalışsa bile 10 knottan durmak için yaklaşık 1.000 m ister. Bu yüzden mürettebat her duruşu çok önceden planlar ve limanda römorkörler yardım eder.
+1sfzt4e	Denizde bir liman römorkörünün 3D görüntüsü. Üzerine tıkla, sonra ok tuşlarıyla dümen tut.
+14hsk74	Denizde bir tankerin 3D görüntüsü. Üzerine tıkla, sonra ok tuşlarıyla dümen tut.
+19wckv0	Yerinde dönüş
+19jjcte	Römorkörün yukarıdan görünüşü, başı yukarıda: iki pervanesinin gösterdiği yön, yana doğru itişleri ve ne kadar hızlı döndüğü. Dolu ok gerçek rüzgârdır.
+15qjyrw	Liman römorkörü
+1oi1r36	Tanker
+lr6alx	Dümen tutmak için resmin üzerinde yana sürükle. Bırakınca römorkör rotasında kalır. Yalnızca yaklaşık 800 ton ağırlığında ve makineleri çok güçlü, bu yüzden hemen tepki verir.
+186zhvo	Dümen tutmak için resmin üzerinde yana sürükle. Bırakınca gemi rotasında kalır. Yaklaşık 50.000 ton ağırlığında, bu yüzden her dönüş ve her duruş dakikalar sürer. Zaman ×4 beklemeni kolaylaştırır.
+1toi05f	Oyun kumandası: sol çubuk dümen tutar, yön tuşlarının yukarısı ve aşağısı makineyi çalıştırır.
+nvj5k0	Tuşlar: ← ve → dümen tutar, ↑ ve ↓ makineyi ileri ve geri çalıştırır, 0 durdurur, C görünümü, U havayı, J günün saatini değiştirir, X zamanı hızlandırır, F tam ekran, O ses, E alıştırmaları açar, G alıştırmanın nasıl yapıldığını gösterir, P duraklatır, Backspace yeniden başlatır. Önce resme tıkla.
+fzsubk	Açık suda bir yelkenli yat, ağır bir koster, bir liman römorkörü ve bir tanker, 3D olarak. Puan yok: dümene geç ve nasıl davrandıklarını gör.
