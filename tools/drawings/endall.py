@@ -506,7 +506,7 @@ def fastcat(face):
     front = face == 'front'
     v = View('ffc' + ('F' if front else 'R'), face, 246)
     cx = CX
-    hulls = ''.join(f'M{cx+s*100-30} 214 H{cx+s*100+30} V246 Q{cx+s*100+28} 262 {cx+s*100} 264 Q{cx+s*100-28} 262 {cx+s*100-30} 246 Z ' for s in (-1, 1))
+    hulls = ''.join(f'M{cx+s*100-30} 214 H{cx+s*100+30} L{cx+s*100+25} 244 Q{cx+s*100+19} 260 {cx+s*100} 267 Q{cx+s*100-19} 260 {cx+s*100-25} 244 Z ' for s in (-1, 1))
     v.hull_d = hulls
     v.add(f'<path d="{hulls}" fill="#E9E4D6"></path><path d="{hulls}" fill="#2F5468" clip-path="url(#bw{v.k})"></path><path d="{hulls}" fill="none" {S} stroke-width="1.5"></path>')
     v.add(f'<path d="M{cx-134} 196 H{cx+134} V214 H{cx-134} Z" fill="#E9E4D6" {S} stroke-width="1.5"></path><path d="M{cx-70} 214 Q{cx} 204 {cx+70} 214" fill="#0B2233" fill-opacity=".25"></path>')
@@ -526,7 +526,7 @@ def fastcat(face):
         for s in (-1, 1):
             v.add(f'<circle cx="{cx+s*100}" cy="238" r="12" fill="#8E9CA5" {S} stroke-width="1.2"></circle><circle cx="{cx+s*100}" cy="238" r="6" fill="#3B4650"></circle>'
                   f'<rect x="{cx+s*100-24}" y="256" width="48" height="4" fill="#4A5A66"></rect>')
-        v.add(f'<rect x="{cx-14}" y="200" width="28" height="12" rx="2" fill="#E07B2A" {S} stroke-width=".9"></rect>')
+        v.add(f'<rect x="{cx-127}" y="107" width="28" height="12" rx="2" fill="#E07B2A" {S} stroke-width=".9"></rect>')
         v.add(foam_stern(cx - 100, 246, 30) + foam_stern(cx + 100, 246, 30))
     v.add(v.sides())
     S_(v, (2, cx + 70, 210, 60, 56, [cx + 124, 240]),
@@ -537,7 +537,7 @@ def fastcat(face):
        (11, cx - 116, 262, 32, 20, [cx - 100, 290]) if front else None,
        (1, cx - 116, 224, 32, 30, [cx - 100, 238]) if not front else None,
        (12, cx + 76, 252, 48, 10, [cx + 100, 270]) if not front else None,
-       (9, cx - 16, 198, 32, 16, [cx, 224]) if not front else None)
+       (9, cx - 129, 105, 32, 16, [cx - 144, 100]) if not front else None)
     return v
 
 
