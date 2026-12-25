@@ -130,6 +130,9 @@ C = 'Engine room'
 TERMS = [
     ('two-stroke', 'Two-stroke diesel', 'An engine whose pistons make a power stroke on every turn of the crankshaft. Big slow ones drive the propeller directly and are the most efficient engines in the world, turning half the energy of the fuel into work.', ['engineroom', 'side', 1], ['two-stroke', 'two-stroke diesel', 'main engine']),
     ('turbocharger', 'Turbocharger', 'A turbine driven by the exhaust gas, with a compressor on the same shaft that blows extra air into the engine. It uses energy that would otherwise go up the funnel.', ['engineroom', 'side', 2], ['turbocharger', 'turbochargers']),
+    ('crosshead', 'Crosshead', 'A sliding joint between the piston rod and the connecting rod of a large two-stroke engine. It takes the sideways force, so that the piston does not.', None, ['crosshead']),
+    ('scavenging', 'Scavenging', 'Blowing the burnt gas out of a cylinder with fresh air. In a large two-stroke the air comes in through ports at the bottom and leaves through the exhaust valve at the top.', None, ['scavenging']),
+    ('thrust-block', 'Thrust block', 'The bearing that takes the push of the propeller from the shaft and passes it to the hull.', ['engineroom', 'side', 3], ['thrust block', 'thrust bearing']),
     ('purifier', 'Purifier', 'A centrifuge that cleans fuel or lubricating oil by spinning it very fast, so water and dirt, which are heavier, are flung out.', ['engineroom', 'side', 11], ['purifier', 'purifiers', 'separator']),
     ('sea-chest', 'Sea chest', 'A recess in the bottom of the hull, covered by a grating, from which sea water is taken in for cooling and fire fighting.', ['engineroom', 'side', 18], ['sea chest', 'sea chests']),
     ('ums', 'Unmanned machinery space', 'An engine room that may be left without people at night, because alarms reach the bridge and the cabin of the engineer on duty. Ships built this way carry the class notation UMS.', None, ['unmanned', 'UMS']),

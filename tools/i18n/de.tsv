@@ -5287,3 +5287,161 @@ g00ad6	Missweisung
 fpp6mq	Breite: Nord oder Süd
 t8pysk	h_e, h_f
 12mkkvx	Licht sichtbar bei 2,08 · (√h_e + √h_f)
+ffm2r9	Vom Motor zum Propeller
+1smp5cp	Die meisten großen Frachtschiffe haben einen großen Dieselmotor nahe am Heck. Er ist ohne Getriebe direkt mit der Propellerwelle verbunden und macht nur etwa 100 Umdrehungen pro Minute. Das ist langsam, aber ein großer Propeller arbeitet am besten, wenn er langsam dreht. Der Schub des Propellers kommt über die Welle zurück, und das Drucklager leitet ihn in den Rumpf.
+116kmt	In einem Zylinder
+sq4nel	Ein großer Motor hat fünf bis zwölf dieser Zylinder in einer Reihe. Der Kolben geht auf und ab. Die Kolbenstange endet am Kreuzkopf, der zwischen Führungen gleitet und die ganze seitliche Kraft aufnimmt, damit der Kolben nicht hart an der Wand reibt. Darunter dreht die Pleuelstange die Kurbelwelle: Aus Auf und Ab wird eine Drehung.
+bbbmmi	Nach oben: die Luft verdichten
+1r80wjb	Ein Zweitakter braucht für eine Umdrehung nur zwei Hübe: auf und ab. Auf dem Weg nach oben deckt der Kolben die Schlitze ab, und das Auslassventil schließt. Die Luft ist eingeschlossen und wird von etwa 4 bar auf etwa 160 bar verdichtet. Dabei wird sie heiß: weit über 500 °C. Darum braucht ein Diesel keine Zündkerze. Kraftstoff, der auf diese Luft trifft, entzündet sich von selbst.
+t3ao5h	Nach unten: der Arbeitshub
+lpzgfn	Kurz vor dem höchsten Punkt wird Kraftstoff als feiner Nebel eingespritzt und verbrennt. Das heiße Gas drückt den Kolben mit dem Gewicht von Hunderten Autos nach unten. Die Kurve zeigt, wie der Druck fällt, wenn das Volumen wächst. Die Fläche darin ist die Arbeit einer Umdrehung. Jeder Zylinder macht das bei jeder Umdrehung. Im Auto, einem Viertakter, geschieht es nur bei jeder zweiten.
+px8sys	Altes Gas raus, frische Luft rein
+qynj8	Kurz vor dem tiefsten Punkt öffnet das Auslassventil, und das verbrannte Gas strömt hinaus. Dann gibt der Kolben die Schlitze frei, und frische Luft schiebt den Rest oben hinaus. Das heißt Spülen. Das Abgas treibt eine Turbine an und diese einen Verdichter, der die Luft hineindrückt. Ein Kühler macht diese Luft dichter, sodass mehr davon in den Zylinder passt.
+u0fo8h	Sauberer Kraftstoff, warmer Kraftstoff
+oy4ch5	Schweröl ist dick und schmutzig. Im Absetztank sinken Wasser und Schmutz zu Boden. Der Separator schleudert den Rest heraus. Kalt fließt dieses Öl kaum, also bringt ein Vorwärmer es auf etwa 140 °C, bevor es eingespritzt wird. Leichter Schiffsdiesel braucht das nicht. Neue Schiffe können auch Gas oder Methanol verbrennen, jeweils mit eigenen Tanks und Sicherheitsregeln.
+1aqgmyj	Wohin die Wärme geht
+102vrqv	Etwa die Hälfte der Energie im Kraftstoff wird zu Arbeit, und das ist sehr gut für einen Motor. Der größte Teil des Rests geht mit dem Abgas weg; ein Teil dieser Wärme macht Dampf. Süßwasser kühlt die Zylinder und gibt seine Wärme in einem Kühler an Seewasser ab. Seewasser bleibt draußen, denn Salz würde das Metall angreifen. Öl kühlt und schmiert die Lager.
+149rm31	Anlassen und rückwärts fahren
+ft8u9i	Kein Elektromotor könnte so einen Motor leicht drehen. Druckluft mit etwa 30 bar schiebt die Kolben nach unten, bis der Motor schnell genug dreht, um zu zünden. Zum Rückwärtsfahren wird der Motor gestoppt und andersherum wieder angelassen. Das kostet Zeit und Luft. Die Druckluftflaschen müssen für zwölf Starts reichen, ohne nachgefüllt zu werden.
+j4nhs9	Worauf die Ingenieure achten
+1lkl6by	Jeder Zylinder soll gleich viel arbeiten. Hat einer heißeres Abgas als die anderen, ist vielleicht ein Ventil undicht oder eine Einspritzdüse schlecht. Öldruck und Kühlwasser müssen stimmen, sonst sind Lager und Kolben in wenigen Minuten kaputt. Ölnebel im Kurbelgehäuse warnt vor einem heißen Lager und kann explodieren. Dann muss der Motor sofort langsamer laufen.
+gri9dc	Sechs Zylinder in einer Reihe
+9clxn2	Etwa 100 Umdrehungen pro Minute
+2gdj9c	Schub auf den Rumpf
+7t7nj	Auslassventil
+bjokeo	Kolben
+dtsdx9	Kolbenstange
+a25bfl	Kreuzkopf
+131mzi6	Pleuelstange
+1v6b6l4	Kurbelwelle
+81gl1t	Ein Mensch
+zu4wfh	Auslassventil zu
+d4pqwp	Schlitze abgedeckt
+13z8lmp	Druck: von 4 auf 160 bar
+17gcso0	Temperatur: auf über 500 °C
+n4rchu	Keine Zündkerze nötig
+1iz0z42	Druck
+wg9oz3	Volumen
+7fs9k5	Kraftstoff zündet von selbst
+6eiiwt	Das Gas drückt
+zvj189	Gelb: Arbeit
+lhr8ml	Altes Gas raus
+1uitjhy	Frische Luft rein
+115tv5g	Turbine
+czbvr0	Verdichter
+1ffh6cb	Luftkühler
+al0n1p	Das Abgas treibt den Verdichter an
+7j0jnk	Bunkertank
+1hhybbf	Absetztank
+v2oabg	Tagestank
+1v5mqzm	Vorwärmer: 140 °C
+rzxymr	Zum Motor
+lma3v4	Wasser sinkt
+112axt9	Kraftstoff
+ce2w00	Etwa die Hälfte: Arbeit
+isjklk	Abgas
+13yisax	Wasser und Öl
+kg2wob	Kühler
+1a9sswj	Seewasser
+v5kd48	Druckluft
+1k534bg	etwa 30 bar
+kt8dsw	eine Richtung
+1ais6r1	andersherum
+1t1yy5	Abgastemperatur je Zylinder
+fw1l7z	Zu heiß: warum?
+1wbhd8m	Öldruck
+jv17fn	Kühlwasser
+trowv	Ölnebel: Alarm
+xfcmas	Sofort langsamer
+dth6zh	Regeln für die Maschinen: Motoren, Ruderanlage, Steuerung und Alarme.
+1bd2k6i	IACS UR M61
+1njk554	Wie viel Anlassluft ein Schiff haben muss: zwölf Starts für einen Motor, der auch rückwärts läuft.
+syb9z9	Ein Zweitaktmotor hat {z} Zylinder mit einer Bohrung von {d} m und einem Hub von {s} m. Er macht {n} Umdrehungen pro Minute, und der effektive Mitteldruck ist {p} bar. Bestimme die Leistung in kW. Ein Bar sind 100 kPa.
+xfccod	Hubraum eines Kolbens: π × {d}² ÷ 4 × {s} = {V} m³.
+tbfgnc	Arbeit eines Zylinders je Umdrehung: {k} kPa × {V} m³ = {W} kJ.
+1wap4v2	Umdrehungen pro Sekunde: {n} ÷ 60 = {N}. Ein Zylinder leistet {W} × {N} = {P1} kW.
+19oupft	{z} Zylinder: {z} × {P1} = {P} kW.
+1jfyjax	Ein Viertaktmotor arbeitet nur bei jeder zweiten Umdrehung, also gäben gleiche Größe, gleicher Druck und gleiche Drehzahl die Hälfte davon.
+1sbnol1	Ein Motor leistet {P} kW und verbrennt {F} t Kraftstoff am Tag. Ein Kilogramm Kraftstoff enthält {H} MJ. Wie viel Prozent dieser Energie werden zu Arbeit?
+fs4qjj	Kraftstoff pro Sekunde: {F} × 1000 ÷ 86.400 = {m} kg.
+1sqyk8q	Energie pro Sekunde: {m} × {H} × 1000 = {Q} kW.
+1iipruj	Wirkungsgrad: {P} ÷ {Q} × 100 = {e} %.
+1k4yyn9	Der Rest ist Wärme. Ein Teil wird wieder genutzt, zum Beispiel für Dampf und Süßwasser.
+1f0n0bz	Luft in einem Zylinder hat {c} °C und {a} bar, wenn die Schlitze schließen. Der Kolben verdichtet sie auf {b} bar. Bestimme die Temperatur in °C. In Kelvin wächst sie mit dem Druckverhältnis hoch {x}.
+1ylx667	Anfangstemperatur: {c} + 273 = {T} K.
+18dzrrq	Druckverhältnis: {b} ÷ {a} = {r}.
+4wdhs0	{r} hoch {x} ist {k}, also ist die Temperatur {T} × {k} = {T2} K.
+jafc1o	In °C: {T2} − 273 = {A} °C.
+xh69n0	Das ist heiß genug, um den Kraftstoff ohne Funken zu entzünden. Der Exponent ist etwas kleiner als bei Luft, die keine Wärme verliert, weil die Zylinderwand kühler ist.
+1sno1qs	Das Kühlwasser muss {Q} kW Wärme von den Zylindern abführen. Es darf um {d} °C wärmer werden. Wie viele Tonnen Wasser muss die Pumpe pro Stunde fördern? Ein Kilogramm Wasser braucht {c} kJ, um 1 °C wärmer zu werden.
+sun4d9	Jedes Kilogramm trägt {c} × {d} kJ. Also müssen {Q} ÷ ({c} × {d}) = {m} kg pro Sekunde fließen.
+1ej7hb	In einer Stunde: {m} × {s} = {h} t.
+iqcxry	Dasselbe Wasser läuft immer im Kreis und gibt seine Wärme im Kühler an Seewasser ab.
+17yn5yc	t/h
+1r0jwr9	Die Druckluftflaschen fassen zusammen {V} m³ bei {a} bar. Der Motor springt noch an, wenn der Druck auf {b} bar gefallen ist. Ein Start braucht so viel Luft, wie bei 1 bar {u} m³ füllt. Wie viele volle Starts sind möglich?
+cou0h8	Nutzbare Luft, gemessen bei 1 bar: {V} × ({a} − {b}) = {A} m³.
+1slfh0i	Starts: {A} ÷ {u} = {r}, also {n} volle Starts.
+j69enj	Für einen Motor, der auch rückwärts laufen muss, verlangen die Klassenregeln mindestens zwölf, ohne zwischendurch nachzufüllen.
+1u8ibic	Starts
+zzkdr7	Wie entzündet sich der Kraftstoff in einem Dieselmotor?
+1g3f23x	Die verdichtete Luft ist heiß genug
+1d8rzd9	Eine Zündkerze zündet ihn
+n0ot4x	Das Abgas macht ihn heiß genug
+ku2l43	Das Verdichten auf etwa 160 bar erhitzt die Luft auf weit über 500 °C. Der Kraftstoff entzündet sich, sobald er eingespritzt wird.
+x8l2xb	Was macht der Kreuzkopf?
+1y5zh12	Er öffnet das Auslassventil
+d8knyo	Er verbindet zwei Zylinder
+j125u1	Er nimmt die seitliche Kraft auf
+10torl6	Die Pleuelstange drückt schräg. Der Kreuzkopf gleitet zwischen Führungen und nimmt diesen seitlichen Druck auf, damit der Kolben es nicht muss.
+12tqobr	Wie fährt ein Schiff mit großem Zweitakter und festem Propeller rückwärts?
+1yhrzeg	Das Getriebe schaltet um
+ol8b36	Der Motor läuft andersherum
+ixaoag	Das Ruder dreht sich ganz um
+18424c4	Es gibt kein Getriebe. Der Motor wird gestoppt und mit Druckluft in der anderen Richtung wieder angelassen.
+1b1mni6	Der Ölnebelalarm des Motors ertönt. Was muss zuerst geschehen?
+1lzj29h	Den Motor langsamer laufen lassen
+1obnvpn	Das Kurbelgehäuse öffnen und nachsehen
+9im8jp	Mehr Kühlwasser zuführen
+1gd9dzp	Ölnebel kommt oft von einem heißen Lager und kann explodieren. Langsamer laufen lässt das Lager abkühlen. Wer das Kurbelgehäuse zu früh öffnet, lässt Luft hinein und kann die Explosion erst auslösen.
+1j5ubt	Energie und Wirkungsgrad
+13loygx	Energie geht nie verloren, sie ändert nur ihre Form. Die Energie im Kraftstoff wird zu Wärme, und der Motor macht aus einem Teil dieser Wärme Arbeit. Der Wirkungsgrad ist der nützliche Teil geteilt durch das Ganze: hier etwa 50 %, im Auto grob 25 bis 40 %.
+9jnaib	Bohrung
+1an0o82	Die innere Weite eines Zylinders.
+1yy7dcl	Hub
+1rb04wp	Der Weg eines Kolbens von einem Ende zum anderen. Auch eine einzelne solche Bewegung.
+1oyvuey	Bar
+1wcnk2w	Eine Einheit für Druck. Die Luft um uns drückt mit etwa 1 bar.
+ev3umo	Effektiver Mitteldruck
+pteuzk	Der gleichbleibende Druck, der in einem Hub dieselbe Arbeit ergäbe wie der echte, wechselnde Druck.
+1i7vta0	Kurbelgehäuse
+1efxd1q	Der geschlossene Raum um die Kurbelwelle unten im Motor.
+1xf6yi7	p_e, V_s, z_c
+1gloe8r	effektiver Mitteldruck (kPa), Hubraum eines Kolbens (m³) und Zahl der Zylinder
+1x6p0dj	b_c, s_p
+1vh8y3k	Bohrung eines Zylinders und Hub des Kolbens (m)
+u44hrv	m_f, H_f, η_e
+pv3h8q	Kraftstoff pro Sekunde (kg/s), seine Energie (kJ/kg) und der Wirkungsgrad des Motors
+1ekpcv9	T_1, T_2, p_1, p_2
+1wfvd8j	Temperatur (K) und Druck der Luft vor und nach dem Verdichten
+rbdm5g	k_c
+k0rap8	Exponent der Verdichtung, etwa 1,35 (ohne Einheit)
+mq0xhx	Q_w, m_w, ΔT_c
+iarq6r	Wärme, die das Kühlwasser abführt (kW), sein Durchfluss (kg/s) und wie viel wärmer es wird (°C)
+1mm3d1w	Leistung eines Motors
+1d2l73b	V_s = π · b_c² / 4 · s_p
+1gn2z4h	Zweitakt: P_B = p_e · V_s · n_s · z_c
+7yuj4u	Viertakt: P_B = p_e · V_s · n_s · z_c / 2
+tljhqf	Druck mal Fläche ist eine Kraft, und Kraft mal Hub ist Arbeit. Also ist p_e · V_s die Arbeit eines Zylinders in einem Arbeitshub. Multipliziere mit den Arbeitshüben pro Sekunde und mit der Zahl der Zylinder.
+icb5v6	Wirkungsgrad eines Motors
+1htklxo	η_e = P_B / (m_f · H_f)
+owv8rd	Was jede Sekunde an der Welle herauskommt, geteilt durch die Energie des Kraftstoffs, der jede Sekunde hineingeht.
+swgqd1	Temperatur nach dem Verdichten
+1w9msh7	T_2 = T_1 · (p_2 / p_1)^((k_c − 1) / k_c)
+1glh3t7	Bei einem Gas bleibt p · V / T gleich. Geht das Verdichten so schnell, dass kaum Wärme entweicht, bleibt auch p · V^k_c gleich. Nimm V aus beiden heraus, und das hier bleibt übrig. Mit k_c = 1,35 ist der Exponent 0,26.
+1rgig0t	m_w = Q_w / (4,19 · ΔT_c)
+uf93il	Ein Kilogramm Süßwasser um ein Grad zu erwärmen kostet 4,19 kJ. Durchfluss mal diese Wärme mal Temperaturanstieg ist die Wärme, die jede Sekunde abgeführt wird.
+1wwt24r	Eine gleitende Verbindung zwischen Kolbenstange und Pleuelstange eines großen Zweitaktmotors. Er nimmt die seitliche Kraft auf, damit der Kolben es nicht muss.
+1hvf6do	Spülen
+18pgrdb	Das verbrannte Gas mit frischer Luft aus einem Zylinder blasen. In einem großen Zweitaktmotor kommt die Luft durch Schlitze unten herein und geht durch das Auslassventil oben hinaus.
+15gq5ps	Das Lager, das den Schub des Propellers von der Welle aufnimmt und in den Rumpf leitet.
+rqq2c2	Wie ein Schiffsmotor funktioniert

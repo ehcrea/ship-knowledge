@@ -5287,3 +5287,161 @@ g00ad6	Doğal sapma (varyasyon)
 fpp6mq	Enlem: kuzey ya da güney
 t8pysk	h_e, h_f
 12mkkvx	ışık 2,08 · (√h_e + √h_f) mesafede görünür
+ffm2r9	Makineden pervaneye
+1smp5cp	Büyük yük gemilerinin çoğunda, kıça yakın tek bir büyük dizel makine vardır. Dişli kutusu olmadan doğrudan pervane şaftına bağlıdır ve dakikada yalnızca yaklaşık 100 devir yapar. Bu yavaştır, ama büyük bir pervane yavaş dönünce en iyi çalışır. Pervanenin itişi şaft boyunca geri gelir ve itme yatağı onu gövdeye aktarır.
+116kmt	Bir silindirin içinde
+sq4nel	Büyük bir makinede bu silindirlerden beş ile on iki tane yan yana durur. Piston yukarı aşağı gider. Piston kolu kroshedde biter; kroshed kılavuzların arasında kayar ve yana iten bütün kuvveti alır. Böylece piston duvara sertçe sürtmez. Altındaki biyel kolu krank milini döndürür: yukarı aşağı hareket dönmeye çevrilir.
+bbbmmi	Yukarı: havayı sıkıştırmak
+1r80wjb	İki zamanlı bir makineye bir tur için iki strok yeter: yukarı ve aşağı. Yukarı çıkarken piston portları örter ve egzoz valfi kapanır. Hava hapsolur ve yaklaşık 4 bardan yaklaşık 160 bara sıkıştırılır. Sıkışan hava ısınır: 500 °C’nin epeyce üstüne. Dizelin buji istememesinin nedeni budur. Bu havaya değen yakıt kendiliğinden tutuşur.
+t3ao5h	Aşağı: güç stroku
+lpzgfn	Tepeye yakın, yakıt ince bir sis halinde püskürtülür ve yanar. Sıcak gaz pistonu yüzlerce arabanın ağırlığıyla aşağı iter. Eğri, hacim büyüdükçe basıncın nasıl düştüğünü gösterir. İçindeki alan bir turun işidir. Her silindir bunu her turda yapar. Arabadaki dört zamanlı motorda ise bu yalnızca iki turda bir olur.
+px8sys	Eski gaz dışarı, taze hava içeri
+qynj8	Alt noktaya yakın egzoz valfi açılır ve yanmış gaz dışarı fırlar. Sonra piston portları açar ve taze hava kalanı yukarıdan dışarı süpürür. Buna süpürme denir. Egzoz bir türbini, türbin de havayı içeri basan bir kompresörü döndürür. Bir soğutucu bu havayı yoğunlaştırır, böylece silindire daha çoğu sığar.
+u0fo8h	Temiz yakıt, sıcak yakıt
+oy4ch5	Ağır yakıt koyu ve kirlidir. Dinlendirme tankında su ve kir dibe çöker. Kalanını separatör döndürerek ayırır. Bu yakıt soğukken neredeyse akmaz; bu yüzden püskürtülmeden önce bir ısıtıcı onu yaklaşık 140 °C’ye getirir. Hafif deniz dizeli böyle bir ısıtma istemez. Yeni gemiler gaz ya da metanol de yakabilir; her birinin kendi tankları ve güvenlik kuralları vardır.
+1aqgmyj	Isı nereye gider
+102vrqv	Yakıttaki enerjinin yaklaşık yarısı işe dönüşür; bu bir makine için çok iyidir. Kalanın çoğu egzoz gazıyla gider ve ısısının bir kısmıyla buhar yapılır. Tatlı su silindirleri soğutur ve ısısını bir soğutucuda deniz suyuna verir. Deniz suyu makineye girmez, çünkü tuz metali yer. Yağ yatakları soğutur ve yağlar.
+149rm31	Çalıştırma ve geri gitme
+ft8u9i	Böyle bir makineyi hiçbir elektrik motoru kolayca çeviremez. Yaklaşık 30 barlık basınçlı hava, makine ateşleyecek kadar hızlı dönene dek pistonları aşağı iter. Geri gitmek için makine durdurulur ve ters yönde yeniden çalıştırılır. Bu zaman ve hava ister. Tüpler, yeniden doldurulmadan on iki çalıştırmaya yetecek kadar hava tutmalıdır.
+j4nhs9	Makine zabitleri neye bakar
+1lkl6by	Her silindir aynı işi yapmalıdır. Egzozu ötekilerden sıcak olan bir silindirde valf kaçırıyor ya da enjektör bozuk olabilir. Yağ basıncı ve soğutma suyu doğru olmalıdır; yoksa yataklar ve pistonlar dakikalar içinde bozulur. Karterdeki yağ buğusu, kızgın bir yatağın habercisidir ve patlayabilir. O zaman makine hemen yavaşlamalıdır.
+gri9dc	Yan yana altı silindir
+9clxn2	Dakikada yaklaşık 100 devir
+2gdj9c	Gövdeyi iter
+7t7nj	Egzoz valfi
+bjokeo	Piston
+dtsdx9	Piston kolu
+a25bfl	Kroshed
+131mzi6	Biyel kolu
+1v6b6l4	Krank mili
+81gl1t	Bir insan
+zu4wfh	Egzoz valfi kapalı
+d4pqwp	Portlar örtülü
+13z8lmp	Basınç: 4’ten 160 bara
+17gcso0	Sıcaklık: 500 °C’nin üstüne
+n4rchu	Buji gerekmez
+1iz0z42	Basınç
+wg9oz3	Hacim
+7fs9k5	Yakıt kendiliğinden tutuşur
+6eiiwt	Gaz aşağı iter
+zvj189	Sarı alan: iş
+lhr8ml	Yanmış gaz dışarı
+1uitjhy	Taze hava içeri
+115tv5g	Türbin
+czbvr0	Kompresör
+1ffh6cb	Hava soğutucusu
+al0n1p	Kompresörü egzoz döndürür
+7j0jnk	Bunker tankı
+1hhybbf	Dinlendirme tankı
+v2oabg	Servis tankı
+1v5mqzm	Isıtıcı: 140 °C
+rzxymr	Makineye
+lma3v4	Su dibe çöker
+112axt9	Yakıt
+ce2w00	Yaklaşık yarısı: iş
+isjklk	Egzoz gazı
+13yisax	Su ve yağ
+kg2wob	Soğutucu
+1a9sswj	Deniz suyu
+v5kd48	Basınçlı hava
+1k534bg	yaklaşık 30 bar
+kt8dsw	bir yöne döner
+1ais6r1	öteki yöne
+1t1yy5	Her silindirin egzoz sıcaklığı
+fw1l7z	Çok sıcak: neden?
+1wbhd8m	Yağ basıncı
+jv17fn	Soğutma suyu
+trowv	Yağ buğusu: alarm
+xfcmas	Hemen yavaşlat
+dth6zh	Makine kuralları: makineler, dümen donanımı, kumandalar ve alarmlar.
+1bd2k6i	IACS UR M61
+1njk554	Bir geminin ne kadar ilk hareket havası taşıması gerektiği: geri de çalışan bir makine için on iki çalıştırma.
+syb9z9	İki zamanlı bir makinenin silindir çapı {d} m ve stroku {s} m olan {z} silindiri var. Dakikada {n} devir yapıyor ve ortalama efektif basınç {p} bar. Gücünü kW olarak bul. Bir bar 100 kPa’dır.
+xfccod	Bir pistonun süpürdüğü hacim: π × {d}² ÷ 4 × {s} = {V} m³.
+tbfgnc	Bir silindirin bir turdaki işi: {k} kPa × {V} m³ = {W} kJ.
+1wap4v2	Saniyedeki devir: {n} ÷ 60 = {N}. Bir silindir {W} × {N} = {P1} kW verir.
+19oupft	{z} silindir: {z} × {P1} = {P} kW.
+1jfyjax	Dört zamanlı bir makine yalnızca iki turda bir iş yapar; aynı boyut, basınç ve devir bunun yarısını verirdi.
+1sbnol1	Bir makine {P} kW veriyor ve günde {F} t yakıt yakıyor. Bir kilogram yakıtta {H} MJ var. Bu enerjinin yüzde kaçı işe dönüşür?
+fs4qjj	Saniyedeki yakıt: {F} × 1000 ÷ 86.400 = {m} kg.
+1sqyk8q	Saniyedeki enerji: {m} × {H} × 1000 = {Q} kW.
+1iipruj	Verim: {P} ÷ {Q} × 100 = %{e}.
+1k4yyn9	Kalanı ısıdır. Bir kısmı yeniden kullanılır; örneğin buhar ve tatlı su yapmak için.
+1f0n0bz	Portlar kapandığında silindirdeki hava {c} °C ve {a} bar. Piston onu {b} bara sıkıştırıyor. Sıcaklığı °C olarak bul. Kelvin olarak sıcaklık, basınç oranının {x}. kuvvetiyle büyür.
+1ylx667	Başlangıç sıcaklığı: {c} + 273 = {T} K.
+18dzrrq	Basınç oranı: {b} ÷ {a} = {r}.
+4wdhs0	{r} üssü {x}, {k} eder; sıcaklık {T} × {k} = {T2} K olur.
+jafc1o	°C olarak: {T2} − 273 = {A} °C.
+xh69n0	Bu, yakıtı kıvılcımsız tutuşturacak kadar sıcaktır. Üs, hiç ısı kaybetmeyen havanınkinden biraz küçüktür, çünkü silindir duvarı daha soğuktur.
+1sno1qs	Soğutma suyu silindirlerden {Q} kW ısı taşımalı. En çok {d} °C ısınabilir. Pompa saatte kaç ton su basmalıdır? Bir kilogram suyu 1 °C ısıtmak için {c} kJ gerekir.
+sun4d9	Her kilogram {c} × {d} kJ taşır. Demek ki saniyede {Q} ÷ ({c} × {d}) = {m} kg akmalıdır.
+1ej7hb	Bir saatte: {m} × {s} = {h} t.
+iqcxry	Aynı su sürekli dolaşır ve ısısını soğutucuda deniz suyuna verir.
+17yn5yc	t/saat
+1r0jwr9	Hava tüpleri birlikte {V} m³ alır ve {a} barda durur. Basınç {b} bara düştüğünde makine hâlâ çalışır. Bir çalıştırma, 1 barda {u} m³ dolduran kadar hava harcar. Kaç tam çalıştırma yapılabilir?
+cou0h8	Kullanılabilen hava, 1 barda ölçülünce: {V} × ({a} − {b}) = {A} m³.
+1slfh0i	Çalıştırma: {A} ÷ {u} = {r}, yani {n} tam çalıştırma.
+j69enj	Geri de çalışması gereken bir makine için klas kuralları, arada tüpler doldurulmadan en az on iki çalıştırma ister.
+1u8ibic	çalıştırma
+zzkdr7	Dizel makinede yakıt nasıl tutuşur?
+1g3f23x	Sıkışan hava yeterince sıcaktır
+1d8rzd9	Bir buji onu ateşler
+n0ot4x	Egzoz gazı onu tutuşturur
+ku2l43	Havayı yaklaşık 160 bara sıkıştırmak onu 500 °C’nin epeyce üstüne ısıtır. Yakıt püskürtülür püskürtülmez tutuşur.
+x8l2xb	Kroshed ne işe yarar?
+1y5zh12	Egzoz valfini açar
+d8knyo	İki silindiri birleştirir
+j125u1	Yana iten kuvveti alır
+10torl6	Biyel kolu açılı iter. Kroshed kılavuzların arasında kayar ve bu yana itişi piston yerine kendisi alır.
+12tqobr	Büyük iki zamanlı makinesi ve sabit kanatlı pervanesi olan bir gemi nasıl geri gider?
+1yhrzeg	Dişli kutusu geriye alınır
+ol8b36	Makine ters yöne döner
+ixaoag	Dümen tam tersine döner
+18424c4	Dişli kutusu yoktur. Makine durdurulur ve basınçlı havayla ters yönde yeniden çalıştırılır.
+1b1mni6	Makinenin yağ buğusu alarmı çalıyor. Önce ne yapılmalı?
+1lzj29h	Makineyi yavaşlatmak
+1obnvpn	Karteri açıp bakmak
+9im8jp	Soğutma suyunu artırmak
+1gd9dzp	Yağ buğusu çoğu zaman kızgın bir yataktan gelir ve patlayabilir. Yavaşlamak yatağın soğumasını sağlar. Karteri erken açmak içeri hava sokar ve patlamaya yol açabilir.
+1j5ubt	Enerji ve verim
+13loygx	Enerji hiç kaybolmaz, yalnızca biçim değiştirir. Yakıttaki enerji ısıya dönüşür, makine de bu ısının bir kısmını işe çevirir. Verim, yararlı kısmın bütüne bölümüdür: burada yaklaşık %50, arabada kabaca %25 ile %40 arası.
+9jnaib	Silindir çapı
+1an0o82	Bir silindirin iç genişliği.
+1yy7dcl	Strok
+1rb04wp	Bir pistonun bir uçtan öteki uca aldığı yol. Böyle tek bir harekete de strok denir.
+1oyvuey	Bar
+1wcnk2w	Bir basınç birimi. Çevremizdeki hava yaklaşık 1 barla bastırır.
+ev3umo	Ortalama efektif basınç
+pteuzk	Bir strokta gerçek, değişen basınçla aynı işi verecek olan sabit basınç.
+1i7vta0	Karter
+1efxd1q	Makinenin altında, krank milini çevreleyen kapalı bölüm.
+1xf6yi7	p_e, V_s, z_c
+1gloe8r	ortalama efektif basınç (kPa), bir pistonun süpürdüğü hacim (m³) ve silindir sayısı
+1x6p0dj	b_c, s_p
+1vh8y3k	silindirin çapı ve pistonun stroku (m)
+u44hrv	m_f, H_f, η_e
+pv3h8q	saniyede yakılan yakıt (kg/s), enerjisi (kJ/kg) ve makinenin verimi
+1ekpcv9	T_1, T_2, p_1, p_2
+1wfvd8j	sıkıştırmadan önce ve sonra havanın sıcaklığı (K) ve basıncı
+rbdm5g	k_c
+k0rap8	sıkıştırmanın üssü, yaklaşık 1,35 (birimsiz)
+mq0xhx	Q_w, m_w, ΔT_c
+iarq6r	soğutma suyunun taşıdığı ısı (kW), debisi (kg/s) ve ne kadar ısındığı (°C)
+1mm3d1w	Bir makinenin gücü
+1d2l73b	V_s = π · b_c² / 4 · s_p
+1gn2z4h	iki zamanlı: P_B = p_e · V_s · n_s · z_c
+7yuj4u	dört zamanlı: P_B = p_e · V_s · n_s · z_c / 2
+tljhqf	Basınç çarpı alan bir kuvvettir, kuvvet çarpı strok da iştir. Yani p_e · V_s, bir silindirin bir güç strokundaki işidir. Bunu saniyedeki güç stroku sayısıyla ve silindir sayısıyla çarp.
+icb5v6	Bir makinenin verimi
+1htklxo	η_e = P_B / (m_f · H_f)
+owv8rd	Şafttan her saniye çıkan enerjinin, yakıtla her saniye giren enerjiye bölümü.
+swgqd1	Sıkıştırmadan sonraki sıcaklık
+1w9msh7	T_2 = T_1 · (p_2 / p_1)^((k_c − 1) / k_c)
+1glh3t7	Bir gazda p · V / T değişmez. Çok az ısı kaçacak kadar hızlı sıkıştırılırsa p · V^k_c de değişmez. İkisinden V’yi yok edersen geriye bu kalır. k_c = 1,35 ile üs 0,26 olur.
+1rgig0t	m_w = Q_w / (4,19 · ΔT_c)
+uf93il	Bir kilogram tatlı suyu bir derece ısıtmak 4,19 kJ ister. Debi çarpı bu ısı çarpı sıcaklık artışı, her saniye taşınan ısıdır.
+1wwt24r	Büyük bir iki zamanlı makinede piston kolu ile biyel kolu arasındaki kayan bağlantı. Yana iten kuvveti piston yerine o alır.
+1hvf6do	Süpürme
+18pgrdb	Yanmış gazı taze havayla silindirden dışarı atmak. Büyük bir iki zamanlı makinede hava alttaki portlardan girer ve üstteki egzoz valfinden çıkar.
+15gq5ps	Pervanenin itişini şafttan alıp gövdeye aktaran yatak.
+rqq2c2	Bir geminin makinesi nasıl çalışır

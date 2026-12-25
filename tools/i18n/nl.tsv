@@ -5287,3 +5287,161 @@ g00ad6	Variatie
 fpp6mq	Breedte: noord of zuid
 t8pysk	h_e, h_f
 12mkkvx	licht zichtbaar op 2,08 · (√h_e + √h_f)
+ffm2r9	Van motor naar schroef
+1smp5cp	De meeste grote vrachtschepen hebben één grote dieselmotor bij het achterschip. Hij zit zonder tandwielkast direct aan de schroefas en maakt maar ongeveer 100 omwentelingen per minuut. Dat is langzaam, maar een grote schroef werkt het best als ze langzaam draait. De duw van de schroef komt via de as terug, en het druklager geeft hem door aan de romp.
+116kmt	Binnen in één cilinder
+sq4nel	Een grote motor heeft vijf tot twaalf van deze cilinders op een rij. De zuiger gaat op en neer. De zuigerstang eindigt bij de kruiskop, die tussen leibanen glijdt en alle zijwaartse kracht opvangt, zodat de zuiger niet hard langs de wand schuurt. Daaronder draait de drijfstang de krukas rond: op en neer wordt draaien.
+bbbmmi	Omhoog: de lucht samenpersen
+1r80wjb	Een tweetaktmotor heeft voor één omwenteling maar twee slagen nodig: omhoog en omlaag. Op weg naar boven dekt de zuiger de poorten af en gaat de uitlaatklep dicht. De lucht zit opgesloten en wordt van ongeveer 4 bar tot ongeveer 160 bar samengeperst. Daarvan wordt ze heet: ruim boven 500 °C. Daarom heeft een diesel geen bougie nodig. Brandstof die in deze lucht komt, ontbrandt vanzelf.
+t3ao5h	Omlaag: de arbeidsslag
+lpzgfn	Bijna bovenaan wordt brandstof als een fijne nevel ingespoten, en die verbrandt. Het hete gas duwt de zuiger omlaag met het gewicht van honderden auto’s. De kromme laat zien hoe de druk daalt als het volume groeit. Het vlak erbinnen is de arbeid van één omwenteling. Elke cilinder doet dit bij elke omwenteling. In een auto, met een viertaktmotor, gebeurt het maar om de andere omwenteling.
+px8sys	Oud gas eruit, verse lucht erin
+qynj8	Bijna onderaan gaat de uitlaatklep open en stroomt het verbrande gas eruit. Daarna maakt de zuiger de poorten vrij, en verse lucht veegt de rest er bovenaan uit. Dat heet spoelen. Het uitlaatgas drijft een turbine aan, en die een compressor die de lucht naar binnen perst. Een koeler maakt die lucht dichter, zodat er meer in de cilinder past.
+u0fo8h	Schone brandstof, warme brandstof
+oy4ch5	Zware stookolie is dik en vuil. In de bezinktank zakken water en vuil naar de bodem. De separator slingert de rest eruit. Koud stroomt deze olie nauwelijks, dus een verwarmer brengt haar op ongeveer 140 °C voordat ze wordt ingespoten. Lichte scheepsdiesel heeft dat niet nodig. Nieuwe schepen kunnen ook gas of methanol verbranden, elk met eigen tanks en veiligheidsregels.
+1aqgmyj	Waar de warmte blijft
+102vrqv	Ongeveer de helft van de energie in de brandstof wordt arbeid, en dat is heel goed voor een motor. Het grootste deel van de rest verdwijnt met het uitlaatgas; een deel van die warmte maakt stoom. Zoet water koelt de cilinders en geeft zijn warmte in een koeler af aan zeewater. Zeewater blijft buiten de motor, want zout vreet het metaal aan. Olie koelt en smeert de lagers.
+149rm31	Starten en achteruitvaren
+ft8u9i	Geen elektromotor krijgt zo’n motor gemakkelijk rond. Perslucht van ongeveer 30 bar duwt de zuigers omlaag, tot de motor snel genoeg draait om te ontsteken. Om achteruit te varen wordt de motor gestopt en de andere kant op weer gestart. Dat kost tijd en lucht. De luchtvaten moeten genoeg bevatten voor twaalf starts zonder bijvullen.
+j4nhs9	Waar de machinisten op letten
+1lkl6by	Elke cilinder moet evenveel werk doen. Heeft er één heter uitlaatgas dan de andere, dan lekt misschien een klep of is een verstuiver slecht. Oliedruk en koelwater moeten kloppen, anders zijn lagers en zuigers binnen een paar minuten kapot. Olienevel in het carter waarschuwt voor een heet lager en kan ontploffen. Dan moet de motor meteen langzamer draaien.
+gri9dc	Zes cilinders op een rij
+9clxn2	Ongeveer 100 toeren per minuut
+2gdj9c	Duw op de romp
+7t7nj	Uitlaatklep
+bjokeo	Zuiger
+dtsdx9	Zuigerstang
+a25bfl	Kruiskop
+131mzi6	Drijfstang
+1v6b6l4	Krukas
+81gl1t	Een mens
+zu4wfh	Uitlaatklep dicht
+d4pqwp	Poorten afgedekt
+13z8lmp	Druk: van 4 naar 160 bar
+17gcso0	Temperatuur: tot boven 500 °C
+n4rchu	Geen bougie nodig
+1iz0z42	Druk
+wg9oz3	Volume
+7fs9k5	De brandstof ontbrandt vanzelf
+6eiiwt	Het gas duwt
+zvj189	Geel vlak: arbeid
+lhr8ml	Verbrand gas eruit
+1uitjhy	Verse lucht erin
+115tv5g	Turbine
+czbvr0	Compressor
+1ffh6cb	Luchtkoeler
+al0n1p	Het uitlaatgas drijft de compressor aan
+7j0jnk	Bunkertank
+1hhybbf	Bezinktank
+v2oabg	Dagtank
+1v5mqzm	Verwarmer: 140 °C
+rzxymr	Naar de motor
+lma3v4	Water zakt
+112axt9	Brandstof
+ce2w00	Ongeveer de helft: arbeid
+isjklk	Uitlaatgas
+13yisax	Water en olie
+kg2wob	Koeler
+1a9sswj	Zeewater
+v5kd48	Perslucht
+1k534bg	ongeveer 30 bar
+kt8dsw	de ene kant op
+1ais6r1	de andere kant op
+1t1yy5	Uitlaattemperatuur per cilinder
+fw1l7z	Te heet: waarom?
+1wbhd8m	Oliedruk
+jv17fn	Koelwater
+trowv	Olienevel: alarm
+xfcmas	Nu langzamer
+dth6zh	Regels voor de machines: motoren, stuurinrichting, bediening en alarmen.
+1bd2k6i	IACS UR M61
+1njk554	Hoeveel startlucht een schip aan boord moet hebben: twaalf starts voor een motor die ook achteruit draait.
+syb9z9	Een tweetaktmotor heeft {z} cilinders met een boring van {d} m en een slag van {s} m. Hij maakt {n} omwentelingen per minuut en de gemiddelde effectieve druk is {p} bar. Bepaal het vermogen in kW. Eén bar is 100 kPa.
+xfccod	Slagvolume van één zuiger: π × {d}² ÷ 4 × {s} = {V} m³.
+tbfgnc	Arbeid van één cilinder per omwenteling: {k} kPa × {V} m³ = {W} kJ.
+1wap4v2	Omwentelingen per seconde: {n} ÷ 60 = {N}. Eén cilinder levert {W} × {N} = {P1} kW.
+19oupft	{z} cilinders: {z} × {P1} = {P} kW.
+1jfyjax	Een viertaktmotor levert maar om de andere omwenteling arbeid, dus dezelfde maten, druk en toerental zouden de helft hiervan geven.
+1sbnol1	Een motor levert {P} kW en verbrandt {F} t brandstof per dag. Eén kilogram brandstof bevat {H} MJ. Welk percentage van die energie wordt arbeid?
+fs4qjj	Brandstof per seconde: {F} × 1000 ÷ 86.400 = {m} kg.
+1sqyk8q	Energie per seconde: {m} × {H} × 1000 = {Q} kW.
+1iipruj	Rendement: {P} ÷ {Q} × 100 = {e}%.
+1k4yyn9	De rest is warmte. Een deel wordt opnieuw gebruikt, bijvoorbeeld om stoom en zoet water te maken.
+1f0n0bz	Lucht in een cilinder is {c} °C en {a} bar als de poorten sluiten. De zuiger perst haar samen tot {b} bar. Bepaal de temperatuur in °C. In kelvin groeit ze met de drukverhouding tot de macht {x}.
+1ylx667	Begintemperatuur: {c} + 273 = {T} K.
+18dzrrq	Drukverhouding: {b} ÷ {a} = {r}.
+4wdhs0	{r} tot de macht {x} is {k}, dus de temperatuur is {T} × {k} = {T2} K.
+jafc1o	In °C: {T2} − 273 = {A} °C.
+xh69n0	Dat is heet genoeg om de brandstof zonder vonk te ontsteken. De macht is iets lager dan voor lucht die geen warmte verliest, omdat de cilinderwand koeler is.
+1sno1qs	Het koelwater moet {Q} kW warmte van de cilinders afvoeren. Het mag {d} °C warmer worden. Hoeveel ton water moet de pomp per uur verplaatsen? Eén kilogram water heeft {c} kJ nodig om 1 °C warmer te worden.
+sun4d9	Elke kilogram neemt {c} × {d} kJ mee. Er moet dus {Q} ÷ ({c} × {d}) = {m} kg per seconde stromen.
+1ej7hb	In een uur: {m} × {s} = {h} t.
+iqcxry	Hetzelfde water gaat steeds rond en geeft zijn warmte in de koeler af aan zeewater.
+17yn5yc	t/h
+1r0jwr9	De luchtvaten bevatten samen {V} m³, op {a} bar. De motor start nog als de druk tot {b} bar is gedaald. Eén start kost zoveel lucht als {u} m³ vult bij 1 bar. Hoeveel volledige starts zijn mogelijk?
+cou0h8	Bruikbare lucht, gemeten bij 1 bar: {V} × ({a} − {b}) = {A} m³.
+1slfh0i	Starts: {A} ÷ {u} = {r}, dus {n} volledige starts.
+j69enj	Voor een motor die ook achteruit moet draaien vragen de klasseregels er minstens twaalf, zonder tussendoor bij te vullen.
+1u8ibic	starts
+zzkdr7	Hoe ontbrandt de brandstof in een dieselmotor?
+1g3f23x	De samengeperste lucht is heet genoeg
+1d8rzd9	Een bougie steekt hem aan
+n0ot4x	Het uitlaatgas maakt hem heet genoeg
+ku2l43	Lucht samenpersen tot ongeveer 160 bar maakt haar ruim 500 °C heet. De brandstof ontbrandt zodra ze wordt ingespoten.
+x8l2xb	Wat doet de kruiskop?
+1y5zh12	Hij opent de uitlaatklep
+d8knyo	Hij verbindt twee cilinders
+j125u1	Hij vangt de zijwaartse kracht op
+10torl6	De drijfstang duwt schuin. De kruiskop glijdt tussen leibanen en vangt die zijwaartse duw op, zodat de zuiger dat niet hoeft.
+12tqobr	Hoe vaart een schip met een grote tweetaktmotor en een vaste schroef achteruit?
+1yhrzeg	De tandwielkast schakelt om
+ol8b36	De motor draait andersom
+ixaoag	Het roer draait helemaal om
+18424c4	Er is geen tandwielkast. De motor wordt gestopt en met perslucht de andere kant op weer gestart.
+1b1mni6	Het olienevelalarm van de motor gaat af. Wat moet er eerst gebeuren?
+1lzj29h	De motor langzamer laten draaien
+1obnvpn	Het carter openen en gaan kijken
+9im8jp	Meer koelwater toevoeren
+1gd9dzp	Olienevel komt vaak van een heet lager en kan ontploffen. Langzamer draaien laat het lager afkoelen. Wie het carter te vroeg opent, laat lucht binnen en kan de explosie juist veroorzaken.
+1j5ubt	Energie en rendement
+13loygx	Energie gaat nooit verloren, ze verandert alleen van vorm. De energie in de brandstof wordt warmte, en de motor zet een deel van die warmte om in arbeid. Rendement is het nuttige deel gedeeld door het geheel: hier ongeveer 50%, in een auto ruwweg 25 tot 40%.
+9jnaib	Boring
+1an0o82	De binnenmaat van een cilinder, van wand tot wand.
+1yy7dcl	Slag
+1rb04wp	De afstand die een zuiger van het ene naar het andere uiterste aflegt. Ook één zo’n beweging.
+1oyvuey	Bar
+1wcnk2w	Een eenheid van druk. De lucht om ons heen drukt met ongeveer 1 bar.
+ev3umo	Gemiddelde effectieve druk
+pteuzk	De constante druk die in één slag evenveel arbeid zou geven als de echte, wisselende druk.
+1i7vta0	Carter
+1efxd1q	De gesloten ruimte rond de krukas, onder in de motor.
+1xf6yi7	p_e, V_s, z_c
+1gloe8r	gemiddelde effectieve druk (kPa), slagvolume van één zuiger (m³) en aantal cilinders
+1x6p0dj	b_c, s_p
+1vh8y3k	boring van een cilinder en slag van de zuiger (m)
+u44hrv	m_f, H_f, η_e
+pv3h8q	brandstof per seconde (kg/s), de energie ervan (kJ/kg) en het rendement van de motor
+1ekpcv9	T_1, T_2, p_1, p_2
+1wfvd8j	temperatuur (K) en druk van de lucht vóór en na het samenpersen
+rbdm5g	k_c
+k0rap8	exponent van het samenpersen, ongeveer 1,35 (geen eenheid)
+mq0xhx	Q_w, m_w, ΔT_c
+iarq6r	warmte die het koelwater afvoert (kW), de stroom ervan (kg/s) en hoeveel het opwarmt (°C)
+1mm3d1w	Vermogen van een motor
+1d2l73b	V_s = π · b_c² / 4 · s_p
+1gn2z4h	tweetakt: P_B = p_e · V_s · n_s · z_c
+7yuj4u	viertakt: P_B = p_e · V_s · n_s · z_c / 2
+tljhqf	Druk maal oppervlak is een kracht, en kracht maal slag is arbeid. Dus p_e · V_s is de arbeid van één cilinder in één arbeidsslag. Vermenigvuldig met het aantal arbeidsslagen per seconde en met het aantal cilinders.
+icb5v6	Rendement van een motor
+1htklxo	η_e = P_B / (m_f · H_f)
+owv8rd	Wat er elke seconde aan de as uit komt, gedeeld door de energie van de brandstof die er elke seconde in gaat.
+swgqd1	Temperatuur na het samenpersen
+1w9msh7	T_2 = T_1 · (p_2 / p_1)^((k_c − 1) / k_c)
+1glh3t7	Voor een gas blijft p · V / T gelijk. Gaat het samenpersen zo snel dat er weinig warmte ontsnapt, dan blijft ook p · V^k_c gelijk. Haal V uit beide weg en dit blijft over. Met k_c = 1,35 is de macht 0,26.
+1rgig0t	m_w = Q_w / (4,19 · ΔT_c)
+uf93il	Eén kilogram zoet water één graad opwarmen kost 4,19 kJ. De stroom maal die warmte maal de temperatuurstijging is de warmte die elke seconde wordt afgevoerd.
+1wwt24r	Een glijdende verbinding tussen de zuigerstang en de drijfstang van een grote tweetaktmotor. Hij vangt de zijwaartse kracht op, zodat de zuiger dat niet hoeft.
+1hvf6do	Spoelen
+18pgrdb	Het verbrande gas met verse lucht uit een cilinder blazen. In een grote tweetaktmotor komt de lucht door poorten onderaan binnen en gaat ze door de uitlaatklep bovenaan weg.
+15gq5ps	Het lager dat de duw van de schroef van de as overneemt en doorgeeft aan de romp.
+rqq2c2	Hoe een scheepsmotor werkt
