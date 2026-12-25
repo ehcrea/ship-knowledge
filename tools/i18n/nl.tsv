@@ -4958,3 +4958,42 @@ uk8ebs	Het magneetveld van een schip kleiner maken met elektrische kabels in gro
 1nlybf2	De verandering in het aardveld die een schip om zich heen veroorzaakt. Die is te meten op een meetbaan met sensoren op de zeebodem.
 pdkpmb	f_c, f_s, r_c
 1oavda	f_c = f_s + r_c · jaren
+rp5wiv	Ze vaart. Ze reageert traag: stuur vroeg bij en stop vroeg.
+5fwjai	De motor staat stil, maar ze glijdt nog een heel eind door.
+u5tg3g	De schroef slaat achteruit. Ze verliest maar langzaam vaart, en haar boeg draait naar stuurboord.
+f817kv	Ze vaart achteruit. Het roer werkt nu bijna niet.
+5vvm0h	Ze draait. Leg het roer vroeg terug, want ze draait nog een tijdje door.
+1vnfu59	Ze ligt stil. Start de motor, of duw haar boeg opzij met de boegschroef.
+zd5m63	De boegschroef duwt haar boeg opzij.
+1je1t05	Bij deze snelheid werkt de boegschroef bijna niet. Stuur met het roer.
+xtpm93	Het schip is aan de grond gelopen. Vaar achteruit, of begin opnieuw.
+1hqq2l4	Het water wordt ondiep. Dit schip heeft 5,5 m nodig, en de haven is niet diep genoeg voor haar: draai naar donkerder water.
+18hhy39	Ze is over een boei gevaren. Blijf er ruim vandaan.
+166bqdk	Dat was een harde klap. Je kunt opnieuw beginnen.
+5p9tya	Je verlaat de baai. Keer vroeg om: ze heeft veel ruimte nodig.
+1bb8irp	Een zwaar schip stoppen
+agadrl	Deze kustvaarder weegt ongeveer 4.800 ton. Zet de motor op volle kracht vooruit tot ze 10 knopen loopt.
+14fex52	Stop haar nu: zet de motor op volle kracht achteruit en wacht tot ze stilligt.
+1ym6i3i	Stop de motor, anders gaat ze achteruit varen.
+ctn7b1	Vanaf {v} knopen had ze {a} m nodig om te stoppen, {b} keer haar eigen lengte, en het duurde {c} minuten. Een zwaar schip vaart door, omdat de schroef klein is voor haar gewicht. Achteruitslaand duwt de schroef ook haar achterschip naar bakboord, dus haar boeg draaide {d}° naar stuurboord.
+1v2xtqc	Een zwaar schip draaien
+1prywvt	Leg het roer helemaal naar één kant en houd het daar.
+1apuw7i	Houd het roer daar tot haar koers 90° is veranderd.
+13n2par	Houd vol tot ze wijst in de richting waar ze vandaan kwam.
+a6rz2x	Ze ging {a} m vooruit voordat haar koers 90° was veranderd: dat is de advance. Na 180° lag ze {b} m opzij: de tactische diameter. De draai kostte ook vaart: van {c} naar {d} knopen. Een groot schip moet dus vroeg aan de draai beginnen.
+1vhf878	De boegschroef gebruiken
+qds88b	Ze ligt stil, dus het roer doet niets. Duw de boeg rond met de boegschroef tot haar koers 45° is veranderd.
+1r6fu4r	Stop de draai: duw de boeg de andere kant op tot ze stilligt, en laat dan los.
+1xr41ry	Zet de motor vooruit. Duw nog eens met de boegschroef als ze sneller gaat dan 6 knopen, en voel hoe weinig die doet.
+xebuqj	Toen ze stillag, draaide de boegschroef haar met hoogstens {a}° per minuut. Bij {b} knopen deed die bijna niets: het water dat langs de tunnel stroomt, neemt de kracht weg. Bij het roer is het andersom, want dat heeft stromend water nodig. Een schip stuurt dus op zee met het roer en naast de kade met de boegschroef.
+n5qi7e	Duw de boeg naar bakboord
+1ghq67n	Duw de boeg naar stuurboord
+1gslb2z	Vaartuig
+q8jzw0	Jacht
+q0bz9g	Een 3D-beeld van een kustvaarder op zee. Klik erop en stuur dan met de pijltoetsen.
+amfx9j	Het schip van boven, met de boeg omhoog: haar roer, de duw van de boegschroef en hoe snel ze draait. De volle pijl is de ware wind.
+1vdpv07	Sleep zijwaarts over het beeld om te sturen. Laat los, en ze blijft op koers. Ze weegt ongeveer 4.800 ton, dus denk vooruit: wat je ook doet, ze reageert traag.
+1j0a5f4	Controller: de linkerstick stuurt, de triggers duwen de boeg naar bakboord en naar stuurboord, omhoog en omlaag op het D-pad bedienen de motor.
+qp96f1	Toetsen: ← en → sturen, ↑ en ↓ laten de motor vooruit en achteruit draaien, 0 stopt hem, 1 en 2 duwen de boeg naar bakboord en naar stuurboord, C verandert het beeld, U het weer, J het tijdstip, X versnelt de tijd, F is volledig scherm, O is geluid, E toont de oefeningen, G laat zien hoe een oefening gaat, P pauzeert, Backspace begint opnieuw. Klik eerst op het beeld.
+48ukam	Een zeiljacht van 15 m en een zware kustvaarder op open water, in 3D. Er zijn geen punten: neem het roer en kijk wat ze doen.
+e4c6zg	°/min

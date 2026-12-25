@@ -261,6 +261,30 @@ for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
   const b = F.BUOYS.find((q) => q.kind === 'safe'), at = (d) => F.hear({ ...S, p: [b.x + d, 0, b.z] }, L('day', 'fog'), C).bell; ok(at(10) > 0.9 && at(300) < at(100) && at(1000) === 0, 'the bell fades with the distance');
   const [Q, K] = F.begin('anchor', 'moderate'); ok(F.hear(Q, null, K).chain === 0, 'a chain at rest is silent'); K.chain = 50; ok(F.hear(Q, null, K).chain === 1, 'a running chain is not');
 }
+// The coaster: the same ship as in the resistance lesson, slow to answer, and her exercises say what was measured
+{
+  const { SB } = F, tonnes = SB.lwl * SB.beam * SB.draught * SB.cb * 1.025; within(tonnes, 4700, 4900, 'the text says about 4,800 tonnes');
+  for (const [kn, kN] of [[10, 70.1], [11, 89.2], [12, 112.4], [13, 150], [14, 192.8]]) near(F.shipR(kn * KT) / 1000, kN, kN * 0.06, `resistance at ${kn} knots, as in the lesson, kN`);
+  const ship = (o) => F.newState(flat(), { wind: CALM, ship: true, up: 0, ...o }), sc = (o) => crew({ sails: false, ...o });
+  let last = 0; for (const e of [0.25, 0.5, 0.75, 1]) { const v = speed(run(ship({ u: 4 }), sc({ eng: e }), 500)); ok(v > last + 1.5, `faster at ${e}: ${v}`); last = v; } within(last, 12, 13, 'knots at full ahead');
+  { const S = run(ship({}), sc({ eng: 0 }), 60); near(Math.hypot(S.u, S.v, S.r), 0, 1e-3, 'at rest without wind she stays at rest'); near(S.p[1], 0, 0.05, 'and on her marks'); }
+  { const g = ship({ u: 10 * KT }); run(g, sc({ eng: 0 }), 180); ok(speed(g) > 3, 'three minutes after stopping the engine she still glides at ' + speed(g)); }
+  // both ways round she turns alike, apart from the small push of the propeller
+  { const a = run(ship({ u: 5, eng: 0.8 }), sc({ eng: 0.8, rud: 1 }), 120), b = run(ship({ u: 5, eng: 0.8 }), sc({ eng: 0.8, rud: -1 }), 120); ok(a.r > 0.01 && b.r < -0.01, 'the rudder turns her to its own side'); near(a.r, -b.r, 0.004, 'port and starboard'); }
+  // the thruster: strong at rest, nearly nothing at speed, and to the side of the button
+  { const turn = (u, thr) => { const S = ship({ u, eng: u ? 0.6 : 0 }); S.keepTo = null; run(S, sc({ eng: u ? 0.6 : 0, thr }), 20); return S.r; }; ok(turn(0, 1) > 0.004 && turn(0, -1) < -0.004, 'it pushes the bow both ways'); ok(Math.abs(turn(4, 1)) < 0.35 * turn(0, 1), 'and hardly works at 8 knots'); }
+  // the numbers in the texts, against the usual range for a loaded coaster and the IMO limits (15 lengths to stop, 4.5 advance, 5 tactical diameter)
+  const doIt = (id) => { const [S, C, X] = F.exBegin(id); for (let i = 0; i < 30 * 600 && !X.done; i++) { F.PILOT[id](X, S, C); for (let k = 0; k < 4; k++) F.step(S, C); F.exLook(X, S, C, 1 / 30); } return X.m; };
+  { const m = doIt('stop'); within(m.b, 4, 15, 'ship lengths to stop'); near(m.a, m.b * SB.loa, 1, 'the same in metres'); within(m.d, 5, 40, 'her bow swings to starboard'); } { const m = doIt('round'); within(m.a / SB.loa, 2, 4.5, 'advance in lengths'); within(m.b / SB.loa, 2, 5, 'tactical diameter in lengths'); ok(m.w < m.v * 0.75, 'the turn takes speed'); } { const m = doIt('bow'); within(m.a, 20, 80, 'degrees a minute with the thruster'); ok(m.b > 6, 'over 6 knots'); }
+  // she runs aground where the yacht still floats, and stops there
+  { const S = F.begin('sea', 'calm')[0]; ok(F.ground(S.p[0], S.p[2]) < -SB.draught - 2, 'she starts in deep water'); let hit = false; const C = sc({ eng: 0.5 }); S.hdg = 0; S.keepTo = 0; for (let i = 0; i < 120 * 900 && !(hit = S.pen > 0); i++) F.step(S, C); if (hit) { ok(F.ground(S.p[0], S.p[2]) > -40, 'on the ground'); run(S, C, 60); ok(speed(S) < 1, 'and she stops there'); } }
+  // what is drawn
+  const m = F.shipMesh(), tris = m.length / F.NF / 3; ok(m.every(Number.isFinite) && tris > 5000 && tris <= 13500, 'coaster: ' + tris); let bad = 0; for (let i = 0; i < m.length; i += F.NF) if (Math.abs(Math.hypot(m[i + 3], m[i + 4], m[i + 5]) - 1) > 1e-3) bad++; ok(!bad, `coaster: ${bad} bad normals`);
+  { const O = new Float32Array(F.MOVE), k = F.shipMoving({ spin: 1, rud: 0.5 }, O); ok(k > 300 && k * F.NF <= F.MOVE && O.every(Number.isFinite), 'propeller and rudder fit'); }
+  { const [S] = F.begin('sea', 'moderate'), V = F.between(S), tr = []; for (let i = 80; i > 0; i--) tr.push([S.p[0] + i * 5, S.p[2], 1]); const O = new Float32Array(F.WAKE), k = F.wakeMesh(V, tr, O); ok(k * 6 <= F.WAKE && O.every(Number.isFinite), 'wake fits: ' + k * 6); }
+  for (let z = -1; z <= 1; z += 2) { const h = F.shipHull(z); for (let i = 0; i <= 40; i++) { const v = (y) => Math.pow((5.5 + y) / 7, 0.8), p = h(i / 40, v(0)); // at the waterline
+     ok(Math.abs(Math.abs(p[2]) - F.shipB(p[0])) < (p[0] > 42 ? 1.8 : 0.7), `the hull that is seen and the one that touches, at ${p[0]}: ${p[2]} and ${F.shipB(p[0])}`); } }
+}
 // Every lesson that offers exercises, and every exercise it offers, exists
 { const T = PAGE.match(/const TRY_SAIL = (\{.*?\});/)[1]; for (const [l, ids] of Object.entries(eval('(' + T + ')'))) { ok(new RegExp('LESSON_N = \\{[^}]*\\b' + l + ': \\d').test(PAGE), l + ' exists'); for (const id of ids) ok(SAIL.exIds().includes(id), id + ' exists'); } }
 // Automatic quality: steps down when slow, climbs back at a steady 16.7 ms, and undoes steps that bring nothing

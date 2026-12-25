@@ -4958,3 +4958,42 @@ uk8ebs	Das Magnetfeld eines Schiffs mit elektrischen Kabeln in großen Schleifen
 1nlybf2	Die Änderung im Erdfeld, die ein Schiff um sich herum verursacht. Sie lässt sich auf einer Messstrecke mit Sensoren am Meeresgrund messen.
 pdkpmb	f_c, f_s, r_c
 1oavda	f_c = f_s + r_c · Jahre
+rp5wiv	In Fahrt. Sie reagiert träge: Steuere früh und stoppe früh.
+5fwjai	Die Maschine steht, aber sie gleitet noch lange weiter.
+u5tg3g	Der Propeller arbeitet rückwärts. Sie verliert nur langsam Fahrt, und ihr Bug schwenkt nach Steuerbord.
+f817kv	Sie fährt rückwärts. Das Ruder wirkt jetzt kaum.
+5vvm0h	Sie dreht. Lege das Ruder früh zurück, denn sie dreht noch eine Weile weiter.
+1vnfu59	Sie liegt still. Starte die Maschine oder drücke ihren Bug mit dem Bugstrahlruder herum.
+zd5m63	Das Bugstrahlruder drückt ihren Bug zur Seite.
+1je1t05	Bei diesem Tempo wirkt das Bugstrahlruder kaum. Steuere mit dem Ruder.
+xtpm93	Das Schiff ist auf Grund gelaufen. Fahre rückwärts oder beginne neu.
+1hqq2l4	Das Wasser wird flach. Dieses Schiff braucht 5,5 m, und der Hafen ist nicht tief genug für es: Drehe zu dunklerem Wasser.
+18hhy39	Sie hat eine Tonne überfahren. Halte dich von ihnen frei.
+166bqdk	Das war ein harter Stoß. Du kannst neu beginnen.
+5p9tya	Du verlässt die Bucht. Kehre früh um: Sie braucht viel Platz.
+1bb8irp	Ein schweres Schiff stoppen
+agadrl	Dieses Kümo wiegt etwa 4.800 Tonnen. Stelle die Maschine auf voll voraus, bis es 10 Knoten läuft.
+14fex52	Stoppe sie jetzt: Stelle die Maschine auf voll zurück und warte, bis sie still liegt.
+1ym6i3i	Stoppe die Maschine, sonst fährt sie rückwärts.
+ctn7b1	Aus {v} Knoten brauchte sie {a} m zum Stoppen, das {b}-Fache ihrer eigenen Länge, und es dauerte {c} Minuten. Ein schweres Schiff fährt weiter, weil sein Propeller für sein Gewicht klein ist. Rückwärts laufend drückt er außerdem das Heck nach Backbord, darum schwenkte ihr Bug {d}° nach Steuerbord.
+1v2xtqc	Ein schweres Schiff drehen
+1prywvt	Lege das Ruder hart nach einer Seite und halte es dort.
+1apuw7i	Halte das Ruder, bis sich ihr Kurs um 90° geändert hat.
+13n2par	Halte weiter, bis sie dahin zeigt, woher sie kam.
+a6rz2x	Sie fuhr {a} m voraus, bis sich ihr Kurs um 90° geändert hatte: Das ist der Vorausweg. Nach 180° lag sie {b} m seitlich: der taktische Durchmesser. Die Drehung kostete auch Fahrt, von {c} auf {d} Knoten. Ein großes Schiff muss also früh mit dem Drehen beginnen.
+1vhf878	Das Bugstrahlruder benutzen
+qds88b	Sie liegt still, darum bewirkt das Ruder nichts. Drücke den Bug mit dem Bugstrahlruder herum, bis sich ihr Kurs um 45° geändert hat.
+1r6fu4r	Stoppe die Drehung: Drücke den Bug zur anderen Seite, bis sie still liegt, und lass dann los.
+1xr41ry	Stelle die Maschine voraus. Drücke bei mehr als 6 Knoten noch einmal mit dem Bugstrahlruder und spüre, wie wenig es bewirkt.
+xebuqj	Im Stillstand drehte das Bugstrahlruder sie mit bis zu {a}° pro Minute. Bei {b} Knoten bewegte es sie kaum: Das Wasser, das am Tunnel vorbeiströmt, nimmt ihm die Kraft. Beim Ruder ist es umgekehrt, denn es braucht strömendes Wasser. Darum steuert ein Schiff auf See mit dem Ruder und am Kai mit dem Bugstrahlruder.
+n5qi7e	Bug nach Backbord drücken
+1ghq67n	Bug nach Steuerbord drücken
+1gslb2z	Fahrzeug
+q8jzw0	Yacht
+q0bz9g	Ein 3D-Bild eines Kümos auf See. Klicke darauf und steuere dann mit den Pfeiltasten.
+amfx9j	Das Schiff von oben, mit dem Bug nach oben: sein Ruder, der Schub des Bugstrahlruders und wie schnell es dreht. Der volle Pfeil ist der wahre Wind.
+1vdpv07	Ziehe seitwärts auf dem Bild, um zu steuern. Lass los, und sie bleibt auf ihrem Kurs. Sie wiegt etwa 4.800 Tonnen, also denke voraus: Was du auch befiehlst, sie reagiert träge.
+1j0a5f4	Controller: Der linke Stick steuert, die Trigger drücken den Bug nach Backbord und nach Steuerbord, hoch und runter auf dem Steuerkreuz bedienen die Maschine.
+qp96f1	Tasten: ← und → steuern, ↑ und ↓ lassen die Maschine voraus und zurück laufen, 0 stoppt sie, 1 und 2 drücken den Bug nach Backbord und nach Steuerbord, C wechselt die Ansicht, U das Wetter, J die Tageszeit, X beschleunigt die Zeit, F ist Vollbild, O ist Ton, E zeigt die Übungen, G zeigt, wie eine Übung geht, P macht Pause, die Rücktaste beginnt neu. Klicke zuerst auf das Bild.
+48ukam	Eine 15 m lange Segelyacht und ein schweres Kümo auf offenem Wasser, in 3D. Es gibt keine Punkte: Übernimm das Ruder und sieh, was sie tun.
+e4c6zg	°/min
