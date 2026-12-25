@@ -314,6 +314,25 @@ bthudt	The fire team
 f6cqpj	If the engine room cannot be saved with hoses, it is flooded with CO₂: about 40% of the space, most of it within 2 minutes. A fire cannot burn in that, and a person cannot breathe in it. So everyone must be out and counted first. All openings are shut. Then the space stays closed for many hours, because fresh air could light the fire again.
 10imrbg	Water can sink the ship
 1sbinbs	One large hose brings in over 20 tonnes of water an hour. High in the ship that weight makes her less stable, and it runs to the low side and makes her lean more. In 1942 a liner caught fire in New York. So much water was pumped into her that she rolled over at the quay. So the crew use only what they need, and let the water drain away.
+mhr9wb	Calling for help at sea
+powy3d	Radio on the water
+tz9xqa	Ships talk by VHF radio. Its waves travel almost in a straight line, so the curved sea hides what lies too far away. The higher the antennas, the farther it reaches. A ship can often talk to a coast station 20 to 30 miles away. Channel 16 is for calling and for emergencies, and ships and many coast stations listen to it all the time.
+1apqzvp	Three words that mean urgent
+1uyxf6m	Mayday means: a ship or a person is in grave danger and needs help at once. Pan-Pan means: it is urgent, but nobody is in grave danger yet, for example when the engine has failed. Sécurité comes before a warning to others, such as a storm or a drifting container. Whoever hears a Mayday stops talking and listens.
+1kqqvcd	The red button
+rwkpu1	A ship radio has a red button under a cover. Lift the cover and hold the button down for about 5 seconds; some radios need less. The radio then sends a digital alert by itself, with the ship's number, the time and, from GPS, her position. An alarm sounds on ships nearby and ashore. This system is called DSC. After that, you speak.
+4wo8u7	What to say
+16bvrj8	Speak slowly on channel 16, always in the same order. Say Mayday three times, and the ship's name three times. Then say where you are, what is wrong, what help you need and how many people are on board. End with “over”, let go of the button and listen. If only one thing gets through, it should be your position.
+uxyxyg	How far help can hear you
+au39e1	The sea is divided into four areas, by what can reach the shore. In A1, near the coast, VHF is enough. In A2, up to about 150 miles out, ships use medium wave. In A3, satellites carry the call. A4 is what is left, mostly around the poles, with short wave or satellites that pass over the poles. Ships must carry the radios for the areas they sail in.
+1s3ndx8	A beacon that calls by itself
+ntpzv4	If a ship sinks too fast to call, a beacon does it: the EPIRB. It floats free, switches on in the water and sends its number to satellites, often with its position. A ground station passes the message to a rescue centre. The beacon must work for at least 48 hours. Its owner registers it, so that rescuers know which ship they are looking for.
+1boj2e4	Finding the raft
+zesgue	Satellites bring rescuers close, but a raft is hard to see among waves. A radar transponder answers every radar that touches it. The rescuers see a line of 12 dots on their screen, and the dot nearest to them marks the raft. Held at least 1 m above the sea, it is seen by a ship 5 miles away or more. Newer ones appear on the AIS screen instead.
+p1sdya	Who comes to help
+1azrpco	A rescue centre ashore leads the search. It sends helicopters and lifeboats, and it calls ships nearby. A master who can help must do so. This is one of the oldest rules of the sea, and it holds for anyone in danger. One vessel leads the others at the scene. They start at the most likely place and search in growing squares, because wind and current carry a raft away.
+17hij8o	Listen, and cancel mistakes
+ehwfca	In 1912 a large liner struck ice and called for help by radio. A ship not far away did not hear her: the only operator was asleep. Today ships must listen day and night. Most alerts turn out to be mistakes. If you send one by accident, do not just switch off. Stop the alert and say on channel 16 that it was false, or people will risk their lives for nothing. If it was a beacon, tell the rescue centre.
 1dp9sxz	How a ship moves in waves
 13l4t60	Six motions
 18z9n8a	A ship at sea moves in six ways. She turns about three axes: rolling from side to side, pitching bow up and bow down, and yawing left and right. She also moves along them: up and down is heave, sideways is sway, forward and back is surge. Rolling is the largest, because a hull is long but narrow.
@@ -1008,6 +1027,61 @@ qhnuih	One large hose:
 1c5f15h	It runs to the low side
 10oy0p1	She leans more
 1yfq6b5	Let it drain away
+a1vl3w	Ship's antenna:
+1p8f9ib	16 m high
+1bwxb51	Coast station:
+1hxkr0v	81 m high
+tx0nqt	about 29 miles
+1ncj2u5	The sea curves away
+lsk8t0	MAYDAY
+wtt9a6	Grave danger: help at once
+1dwa67m	PAN-PAN
+76l4sq	Urgent, but no grave danger
+1de20o7	SÉCURITÉ
+ihottu	A warning for others
+j6mykg	Lift the cover
+owkcpp	and hold it: about 5 seconds
+g5wx0i	who, where
+ab972y	and when
+zm9oz1	Then speak on channel 16
+bnsklj	Alarm on ships nearby
+hp4w4a	Alarm ashore
+1izj69q	Mayday, three times
+kdjzxx	Your name, three times
+1ovew0h	Where you are
+15eeafc	What is wrong
+1y4wyjj	What help you need
+cnijeb	How many people. Over.
+odoqdf	Channel 16
+19u3df5	Speak slowly
+178lefb	A1
+594lpr	VHF
+ek1i3l	to 30 miles
+17il04a	A2
+15vvemb	Medium wave
+151rt08	to 150 miles
+17sklt9	A3
+15undyg	A4
+1iwy7mf	The poles
+1aml3j	It floats free
+1f0zew9	and sends for 48 hours
+1k1p022	Satellite
+1h1bgom	Ground station
+1lv1g4n	Rescue centre
+okrji5	Radar transponder
+1dy6cp6	at least 1 m up
+fc0nqk	It answers the radar
+pbq3j6	12 dots
+1grqnt	Yellow: the raft
+x4ryrl	Search in growing squares
+1xxc343	Start: the likeliest place
+1bywxik	Ships must help
+1do51ed	1912: a ship nearby misses it
+bhzo0f	Asleep
+oghlq1	Sent by mistake?
+ik78yk	Stop the alert
+16y2ytu	Go to channel 16
+a49w9f	Say it was false
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -1342,6 +1416,11 @@ feywe4	How often a ship meets the waves, and which rhythms to avoid.
 1ly6tot	International Code on Intact Stability, 2008 (2008 IS Code)
 eqaqf8	The weather criterion: wind from the side and rolling in waves.
 1mhbjdf	Textbook: the roll period and stiff and tender ships.
+42ybsc	The radios ships must carry in each sea area, and the watch they must keep.
+1b5qxp2	IAMSAR Manual
+1afohl1	How searches and rescues at sea are organised: rescue centres, leading at the scene and search patterns.
+1nlfz6k	Recommendation ITU-R M.628
+5vci21	What a radar transponder must do: its dots on the radar, its height and its battery.
 198k3y3	SOLAS, Chapter II-2
 qwx1fb	Rules for fire protection, detection and fire fighting: fire walls, dampers, hoses, pumps and fire teams.
 5jcl6e	FSS Code, Chapter 5
@@ -1513,7 +1592,6 @@ luc46k	IMO Intact Stability Code 2008 (IS Code), Part A, 2.3
 1h2u4l9	Construction and equipment of small workboats and pilot boats.
 rjglkg	International Convention on Maritime Search and Rescue 1979 (SAR)
 a7g89q	How countries organise rescue at sea.
-1b5qxp2	IAMSAR Manual
 1h81577	International handbook for search and rescue by aircraft and ships.
 h6nr59	NFPA 1925
 edbf2b	Standard on marine fire-fighting vessels.
@@ -2016,6 +2094,29 @@ at741e	Second moment of the water surface: {l} × {b}³ ÷ 12 = {I} m⁴.
 n6pwn9	Loss of GM: {I} × {r} ÷ {D} = {g} m.
 w3701i	Left: {G} − {g} = {N} m.
 wonmb8	The width counts three times over. The weight of water high in the ship takes away still more.
+5uyhvy	A ship's VHF antenna is {a} m above the sea, the antenna of the coast station {b} m. About how many nautical miles apart can they still talk? For each antenna, take {k} times the square root of its height in metres, and add the two.
+pybyi8	Square roots: √{a} = {p} and √{b} = {q}.
+p7dfq5	Together: {p} + {q} = {s}.
+ccnjlr	Range: {k} × {s} = {D} nautical miles.
+1xaqcvz	This is an estimate for a flat sea with no land in between. A handheld radio is weaker and is held low, so it reaches only a few miles.
+1c8kw14	A rescue helicopter has fuel for {E} hours and must land with {r} hours in reserve. The ship in danger is {d} nautical miles from the base. The helicopter flies at {v} knots, with no wind. How many minutes can it stay with the ship?
+1dym13e	Out and back: 2 × {d} ÷ {v} = {g} hours.
+1l8o419	Time left: {E} − {r} − {g} = {h} hours.
+vw4me0	In minutes: {h} × 60 = {m}.
+4cgk1x	Every mile farther out counts twice. That is why ships are asked to steer towards the helicopter.
+1wszics	A liferaft drifts with the wind at {k}% of the wind speed. The wind blows at {W} knots to the east, and a current runs at {c} knots to the north. How many nautical miles from the start is the raft after {T} hours?
+1r3ield	Drift with the wind: {W} × {k} ÷ 100 = {l} knots to the east.
+oe0dh9	Together with the current, at right angles: √({l}² + {c}²) = {V} knots.
+kc9x79	Distance: {V} × {T} = {D} nautical miles.
+obbnnw	So a search does not start at the last position but where the raft should be by now.
+ycw4zq	A ship searches in growing squares. The first two legs are {s} nautical miles long, the next two twice as long, the next two three times, and so on. She sails {n} legs at {v} knots. How many minutes does this take?
+4fxkl1	There are {k} pairs of legs. Together they are {s} × {k} × {j} = {L} nautical miles.
+18hud6f	Time: {L} ÷ {v} × 60 = {m} minutes.
+vcmdy9	The path grows with the square of the number of legs. So the first position matters more than anything else.
+1yzn07n	An emergency beacon sends with a power of {P} W, equally in all directions. A satellite is {d} km away. How many picowatts (millionths of a millionth of a watt) reach each square metre there?
+kmvbuh	The power spreads over a sphere: 4 × π × {d}² ÷ 1,000,000 = {A} million km².
+1ll2k46	One million km² is a million million m². So {P} W ÷ {A} = {I} picowatts for each square metre.
+pvj2mf	Twice as far away, only a quarter arrives. That is enough, because the beacon sends on a quiet channel kept free for it.
 uo9vtz	Why does the field of a steel ship change when she turns?
 v690pt	The water takes away the magnetism on one side
 ae1xv4	The part caused by the Earth depends on her course
@@ -2046,6 +2147,26 @@ t6fte0	A ship rolls more and more because the waves come in step with her. What 
 m0j6c0	More often
 3pifxd	Just as often
 1l82ke2	She moves towards the waves, so the crests follow each other faster. With the waves from behind it is the other way round.
+1hh5q66	Fog is closing in and your engine has failed, but nobody is in danger yet. Which call fits?
+yma08k	Mayday
+wghpl3	Sécurité
+1tce8s2	Pan-Pan
+10xcmgm	It is urgent, but there is no grave danger yet. If the ship drifts towards rocks, it becomes a Mayday.
+lxhia0	Why does VHF reach farther from a high mast?
+1luuuwr	The air is thinner, so waves go faster
+1sm2gxm	The cable to the mast makes it stronger
+pazt7u	It can see farther round the curved sea
+3rm29t	VHF waves travel almost in a straight line. From higher up, the horizon is farther away.
+7ker3l	What matters most in a distress call, if only one thing gets through?
+7lhbbf	The name of the ship
+9oncho	The cause of the trouble
+q61w8p	Your position
+1y9tjg8	With a position, rescuers can set out at once. Without it, they do not know where to look.
+1v7hl8t	You sent a distress alert by accident. What now?
+wwis75	Stop it and say on channel 16 that it was false
+xdc0gc	Switch the radio off and hope nobody noticed
+1531r23	Wait until the coast station calls you about it
+nnne3z	Others may already be on their way. Switching off looks like a ship that has sunk.
 uxdoq2	You see a fire in a store room. What do you do first?
 1ytgctd	Look for a fire extinguisher
 1uiaxhi	Press the alarm button
@@ -2577,6 +2698,8 @@ xar6j4	The yacht stops and drifts astern
 yo7lyh	A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.
 4cfiqr	Like a swing
 3yy0m7	Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.
+15shdw7	Radio waves and light
+1ailn7e	Radio waves and light are the same kind of wave and travel equally fast. The waves of marine VHF are about 2 m long. Such short waves hardly bend round the Earth. Long waves follow the ground much farther, which is why medium wave reaches beyond the horizon.
 ubk8eh	Why steam cools so well
 16dd5qr	Warming a kilogram of water from 20 to 100 °C takes about 335 kJ. Turning it into steam takes about 2,260 kJ more, almost seven times as much. So water cools a fire best when it turns into steam.
 1j5ubt	Energy and efficiency
@@ -2658,6 +2781,14 @@ pzwr3z	Resonance
 slrrn	Sudden heavy rolling in waves from ahead or behind. Her stability grows and shrinks as each crest passes along the hull. Container ships are known for it.
 6x4kr5	Surf-riding
 rz4h9e	A high wave from behind carries the ship along. She can lose her steering and swing across the waves.
+1fm8rvo	Very high frequency: the short-range radio of ships, with channels like a taxi radio.
+5eykkw	Antenna
+uk4uo0	The rod or wire that sends out radio waves and picks them up.
+1ren8x3	MMSI
+mvv06x	The nine-digit number of a ship's radio, like a telephone number.
+kh9vpi	The office ashore that leads searches and rescues in its part of the sea.
+rombev	To drift
+1ga2wr7	To be carried along by wind and current.
 m9t0h3	Fire triangle
 tygnvj	Fuel, oxygen and heat. A fire needs all three.
 192723j	Fire wall
@@ -3000,6 +3131,16 @@ adds6z	volume of the space (m³), share the gas must fill, and volume of 1 kg of
 nlbs95	opening of a nozzle (m) and pressure just before it (Pa)
 tuh3x8	q_s, T_s
 bzbqe3	water turning into steam (kg/s) and its temperature at the start (°C)
+1g8som9	h_s, h_c
+1pjmdft	height of the antenna of the ship and of the coast station above the sea (m)
+16t85m3	R_e, h_a
+n1zd7y	radius of the Earth (m) and height of an antenna (m)
+1np13ou	v_w, k_w, v_c
+1yzot5x	speed of the wind (knots), share of it with which a raft drifts, and speed of the current (knots)
+2bavmi	s_t, n_l
+1o6r3hw	distance between the tracks of a search (nautical miles) and number of legs (an even number)
+d0r1fz	P_s, r_s
+1gp5h2v	power of a sender (W) and distance to it (m)
 7aadak	t_e, c
 3rs5oa	time until the echo is back (s) and speed of light (m/s)
 1idmw6a	H, e
@@ -3141,6 +3282,19 @@ swgqd1	Temperature after compression
 1glh3t7	For a gas, p · V / T stays the same. Squeezed so fast that little heat escapes, p · V^k_c stays the same too. Take V out of both and this is left. With k_c = 1.35 the power is 0.26.
 1rgig0t	m_w = Q_w / (4.19 · ΔT_c)
 uf93il	It takes 4.19 kJ to warm one kilogram of fresh water by one degree. The flow times that heat times the rise in temperature is the heat carried away every second.
+auz97u	Radio and rescue
+9pzh67	Range of VHF
+tqdz1y	range (nautical miles) = 2.2 · (√h_s + √h_c)
+yvuboc	From a height h_a the horizon lies at a distance √(2 · R_e · h_a). The air bends radio waves a little, as if the Earth were a third larger. In nautical miles that gives 2.2 · √h_a, and each antenna sees to its own horizon.
+11p4m11	Drift of a raft
+164p3nm	speed = √((k_w · v_w)² + v_c²)
+n540df	The wind pushes one way and the current the other. When they are at right angles, Pythagoras gives the speed of the drift.
+1pzu3f9	Length of a growing square search
+jahj2p	length = s_t · n_l / 2 · (n_l / 2 + 1)
+sweqhc	Each pair of legs is one track spacing longer than the pair before: 2 · s_t · (1 + 2 + 3 + …). The sum of the first k numbers is k · (k + 1) / 2.
+12q0tia	Strength of a signal
+15k3ged	strength (W/m²) = P_s / (4 · π · r_s²)
+1jkp8gv	The power spreads evenly over a sphere with the area 4 · π · r_s². At twice the distance, a quarter is left.
 448v09	Fire
 1stnlof	CO₂ for a closed space
 b0lrbm	mass = V_g · f_g / v_g
@@ -4021,6 +4175,13 @@ zrse1	Bridge navigational watch alarm system: an alarm that checks every few min
 1y447y0	Spraying water on the walls and decks around a fire, so that the heat does not light things in the next room.
 1nfl1q2	Fire damper
 1b8p0iz	A flap in an air duct that shuts in a fire, so that smoke and flames cannot travel through the duct and no fresh air reaches the fire.
+1e5u2tf	The spoken distress call: a ship or a person is in grave danger and needs help at once. It is said three times.
+1wdni1	DSC
+13k1ryq	Digital selective calling: a radio sends a short digital message by itself. The red button sends the ship's number, position and time to everyone in reach.
+9wfycr	EPIRB
+evd9ea	Emergency beacon that floats free when a ship sinks and sends her number to satellites, so that a rescue centre knows who needs help and where.
+tocfkq	Radar transponder (SART)
+jps4nn	A small device for the liferaft. When a radar touches it, it answers, and a line of 12 dots on that radar screen points to the raft.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”

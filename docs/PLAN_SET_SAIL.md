@@ -440,3 +440,5 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
   vessels, with and without an exercise, in and out of full screen, at eight sizes and in four languages: nothing overlaps or runs over its edge.
 - **What is simplified:** on a phone in the page, the tape, the small values and the words under the signs are left out; most of them come back in
   full screen, the words do not. The rudder scale runs to the largest angle of the vessel, not to a fixed 35 degrees.
+
+**Changed on 26 December 2026:** in full screen the map stands on the left, above the speed and wind display. Only where there is no room for it there, on a low wide screen, does it stay beside the buttons on the right.
