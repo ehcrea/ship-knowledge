@@ -268,11 +268,11 @@ cable = masked(k, W, d, f'''
 # ---------- Frigate ----------
 k = 'frg'
 W = 236
-d = ('M40 160 L560 160 L560 150 L940 134 Q950 202 930 238 Q962 254 940 278 Q900 292 840 290 '
+d = ('M40 160 L560 160 L560 150 Q790 146 974 126 Q948 186 924 236 Q912 268 896 282 Q880 290 840 290 '
      'L170 290 Q116 288 98 264 L52 234 Q38 202 40 160 Z')
 frig = masked(k, W, d, f'''
 {hull(k, d, W, top='#8E9CA5', bottom='#5A2A22', boot='#0B2233')}
-<ellipse cx="936" cy="268" rx="22" ry="16" fill="#4A5A66" {STK} stroke-width="1.5"></ellipse>
+<ellipse cx="884" cy="288" rx="30" ry="13" fill="#4A5A66" {STK} stroke-width="1.5"></ellipse>
 {cut(k, 280, 196, 330, 90)}
 {gas_turbine(292, 206, 136, 62)}{gas_turbine(458, 206, 136, 62)}
 <rect x="440" y="196" width="6" height="90" fill="#4A5A66"></rect>
@@ -282,7 +282,7 @@ frig = masked(k, W, d, f'''
 <path d="M60 156 H146" stroke="#E2B13C" stroke-width="2" stroke-dasharray="6 4"></path>
 <path d="M330 104 L338 58 L384 58 L392 104 Z" fill="#8E9CA5" {STK} stroke-width="1.5"></path>
 <rect x="336" y="52" width="50" height="8" fill="#0B2233"></rect>
-{lattice(k, '512,104 548,104 540,28 520,28')}
+<path d="M506 104 L518 38 H542 L554 104 Z" fill="#A9B5BD" {STK} stroke-width="1.5"></path><path d="M530 38 V104" stroke="#0B2233" stroke-opacity=".25"></path>
 <circle cx="530" cy="26" r="16" fill="#F3F0E8" {STK} stroke-width="1.5"></circle>
 <rect x="500" y="46" width="60" height="6" fill="#4A5A66"></rect>
 <line x1="530" y1="10" x2="530" y2="0" stroke="#0B2233" stroke-width="3"></line>
@@ -318,7 +318,7 @@ sub = masked(k, W, d, f'''
 <g stroke="#4A5A66" stroke-width="2">''' + ''.join(f'<line x1="{x}" y1="172" x2="{x}" y2="234"></line>' for x in (650, 712, 774)) + f'''</g>
 <g fill="#5A6B5A" {STK} stroke-width="1"><rect x="806" y="186" width="96" height="10" rx="5"></rect><rect x="806" y="206" width="90" height="10" rx="5"></rect></g>
 <path d="M520 150 L526 92 Q560 84 596 92 L608 150 Z" fill="#1E2B33" {STK} stroke-width="1.5"></path>
-<path d="M600 116 L648 114 L648 122 L602 124 Z" fill="#1E2B33" {STK} stroke-width="1"></path>
+<path d="M546 121 Q550 113 566 113 L598 118 Q600 121 596 123 L556 126 Q547 126 546 121 Z" fill="#33434D" {STK} stroke-width="1.2"></path>
 <rect x="548" y="34" width="6" height="58" fill="#4A5A66" {STK} stroke-width="1"></rect><rect x="546" y="28" width="10" height="8" fill="#0B2233"></rect>
 <rect x="576" y="54" width="8" height="38" fill="#4A5A66" {STK} stroke-width="1"></rect><rect x="572" y="46" width="16" height="10" fill="#0B2233"></rect>
 <path d="M580 104 Q700 116 816 118" fill="none" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="2"></path>

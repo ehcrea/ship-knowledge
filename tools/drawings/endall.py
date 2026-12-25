@@ -64,7 +64,7 @@ def std(key, face, *, wl=236, half=110, yd=196, yk=314, bilge=14, dr=0, flare=0,
         aft=True, hw=120, tiers=5, th=24, hb=None, whw=None, wing=None, whh=24, fun=(40, 28, '#B8441A'), fun_dx=0,
         cross=40, mastx=0, bulb=(290, 24), thr=(), anch=(206, 64), name='', port='',
         props=((0, 278, 28),), rudders=((0, 246, 314, 10),), nozzles=False, lb=None, cargo=None, deck=None,
-        extra=None, stab=None, house_on=True, foam=True):
+        extra=None, stab=None, house_on=True, foam=True, hc=None):
     front = face == 'front'
     sg = 1 if front else -1
     v = View(key + ('F' if front else 'R'), face, wl)
@@ -90,6 +90,8 @@ def std(key, face, *, wl=236, half=110, yd=196, yk=314, bilge=14, dr=0, flare=0,
 
     c = cargo(g) if cargo else ''
     s_ = sup() if house_on else ''
+    if hc:
+        s_ = s_.replace(HOUSE, hc)
     if (front and aft) or (not front and not aft):
         v.add(s_, c)
     else:
@@ -701,15 +703,15 @@ def frigate(face):
         return o
     v, g = std('frg', face, wl=236, half=74, yd=196, yk=296, bilge=30, dr=24, flare=10, top='#8E9CA5', bottom='#5A2A22', aft=True,
                hw=96, tiers=2, th=24, hb=148, whw=110, wing=70, whh=24, fun=(40, 24, '#6F7F89'), cross=None, cargo=cargo,
-               bulb=None, anch=(208, 44), name='F 802', props=((-30, 276, 18), (30, 276, 18)), rudders=((-30, 252, 300, 8), (30, 252, 300, 8)))
+               bulb=None, hc='#A9B5BD', anch=(208, 44), name='F 802', props=((-30, 276, 18), (30, 276, 18)), rudders=((-30, 252, 300, 8), (30, 252, 300, 8)))
     v.add(f'<path d="M{CX-56} 148 L{CX-50} 196 H{CX+50} L{CX+56} 148 Z" fill="#A9B5BD" {S} stroke-width="1.2"></path>')
-    v.add(f'<path d="M{CX-12} {g["wtop"]} L{CX-6} 30 H{CX+6} L{CX+12} {g["wtop"]} Z" fill="#A9B5BD" {S} stroke-width="1"></path><rect x="{CX-22}" y="40" width="44" height="12" fill="#6F7F89" {S} stroke-width=".8"></rect><rect x="{CX-16}" y="22" width="32" height="5" rx="2" fill="#F3F0E8" {S} stroke-width=".8"></rect>')
+    v.add(f'<path d="M{CX-12} {g["wtop"]} L{CX-6} 30 H{CX+6} L{CX+12} {g["wtop"]} Z" fill="#A9B5BD" {S} stroke-width="1"></path><rect x="{CX-22}" y="40" width="44" height="12" fill="#6F7F89" {S} stroke-width=".8"></rect><circle cx="{CX}" cy="24" r="11" fill="#F3F0E8" {S} stroke-width="1"></circle>')
     v.add(f'<rect x="{CX+34*g["sg"]-7}" y="{g["wtop"]-14}" width="14" height="14" rx="3" fill="#F3F0E8" {S} stroke-width=".9"></rect><rect x="{CX+34*g["sg"]-3}" y="{g["wtop"]-6}" width="6" height="6" fill="#4A5A66"></rect>')
     if g['front']:
         v.add(f'<ellipse cx="{CX}" cy="290" rx="16" ry="14" fill="#4A5A66" {S} stroke-width="1.2"></ellipse>')
     f_, sg = g['front'], g['sg']
     S_(v, (3, CX - 55, g['wtop'], 110, 24, [CX - 40, g['wtop'] + 12]),
-       (4, CX - 22, 20, 44, g['wtop'] - 20, [CX + 30, 46]),
+       (4, CX - 22, 12, 44, g['wtop'] - 12, [CX + 30, 46]),
        (5, CX - 20, g['wtop'] - 28, 40, 28, [CX - 34, g['wtop'] - 14]),
        (8, CX + 34 * sg - 8, g['wtop'] - 16, 16, 16, [CX + 54 * sg, g['wtop'] - 10]),
        (1, CX - 16, 148, 32, 38, [CX + 24, 150]) if f_ else None,
@@ -799,9 +801,9 @@ def carrier(face):
         o += (f'<rect x="{isl-22}" y="44" width="44" height="52" fill="#A9B5BD" {S} stroke-width="1.4"></rect><rect x="{isl-18}" y="50" width="36" height="8" fill="#0B2233"></rect>'
               f'<path d="M{isl-6} 44 L{isl-4} 14 H{isl+4} L{isl+6} 44 Z" fill="#8E9CA5" {S} stroke-width="1"></path><circle cx="{isl}" cy="14" r="8" fill="#F3F0E8" {S} stroke-width="1"></circle>')
         o += ''.join(f'<path d="M{x-14} 96 L{x} 84 L{x+14} 96 Z M{x-24} 92 H{x+24}" fill="#8E9CA5" stroke="#0B2233" stroke-width="1.2"></path>' for x in (CX - 120, CX - 40))
-        el = CX + 150 * (1 if front else -1)
+        el = CX - 150 * (1 if front else -1)
         o += f'<rect x="{el-24}" y="114" width="48" height="6" fill="#0B2233"></rect><path d="M{el-24} 120 V140 M{el+24} 120 V140" stroke="#4A5A66" stroke-width="2"></path>'
-        o += f'<rect x="{CX+(1 if front else -1)*160-8}" y="108" width="16" height="14" rx="4" fill="#F3F0E8" {S} stroke-width=".9"></rect>'
+        o += f'<rect x="{CX+(1 if front else -1)*172-8}" y="108" width="16" height="14" rx="4" fill="#F3F0E8" {S} stroke-width=".9"></rect>'
         return o
     v, g = std('cvn', face, wl=240, half=96, yd=196, yk=300, bilge=20, top='#8E9CA5', bottom='#5A2A22', house_on=False, cargo=cargo,
                bulb=(286, 22), anch=(210, 56), name='', props=((-60, 278, 20), (-24, 284, 20), (24, 284, 20), (60, 278, 20)),
@@ -810,13 +812,13 @@ def carrier(face):
           f'<rect x="{CX-80}" y="120" width="160" height="50" fill="#5E6E79" {S} stroke-width="1"></rect>'
           f'<path d="M{CX-80} 120 H{CX+80}" stroke="#0B2233" stroke-width="2"></path>')
     isl = CX - 110 * (1 if front else -1)
-    el = CX + 150 * (1 if front else -1)
+    el = CX - 150 * (1 if front else -1)
     S_(v, (1, CX - (150 if front else 190), 92, 340, 16, [CX - 70, 100]),
        (5, isl - 22, 44, 44, 52, [isl, 74]),
        (6, isl - 10, 4, 20, 40, [isl + 22, 18]),
        (7, el - 24, 110, 48, 32, [el, 132]),
        (8, CX - 80, 120, 160, 50, [CX + 40, 146]),
-       (10, CX - (1 if front else -1) * 160 - 9, 106, 18, 18, [CX - (1 if front else -1) * 160, 130]),
+       (10, CX + (1 if front else -1) * 172 - 9, 106, 18, 18, [CX + (1 if front else -1) * 172, 134]),
        (12, CX + 4, 262, 76, 42, [CX + 84, 296]) if not front else None,
        (13, CX - 48, 250, 12, 46, [CX - 42, 312]) if not front else None)
     return v
