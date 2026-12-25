@@ -259,6 +259,23 @@ t3iggs	Tides and passage planning
 e92jyg	The master wants 1.0 m to spare. Draught, squat and margin come to 12.3 m. The chart gives 9.1 m, so the tide must add 3.2 m. The curve shows when: from about 9 in the morning until 3 in the afternoon. Best is to pass before high water: if she touches the ground then, the rising water lifts her off.
 3dtrvz	The passage plan
 r0yzch	Every voyage is planned from berth to berth in four stages. 1: collect charts, tides, weather and warnings. 2: draw the route, the dangers to keep away from and the points where the course changes. 3: set times and conditions for sailing. 4: check the position often, and correct when wind or current pushes her off the line.
+1tdv7l4	Finding the way at sea
+1atsian	A net around the Earth
+1u7acfs	Every place has two numbers. Latitude says how far it is north or south of the equator, longitude how far east or west of Greenwich in London. Both are angles, in degrees and minutes. One minute of latitude is one nautical mile, everywhere. A minute of longitude gets shorter towards the poles: at 60° it is only half a mile.
+1n9ekzc	Reading the chart
+1cxkyl4	A chart is a map for ships. Land is yellow, shallow water blue and deep water white. The small numbers are depths in metres. The compass rose gives the directions. You measure distance on the scale at the left or right edge, where one minute of latitude is one mile, and always beside the place where you are.
+1lhq6n2	Three kinds of north
+1mv31n9	The chart is drawn to true north. A magnetic compass points somewhere else. Variation is the angle between true and magnetic north; it depends on the place, and the chart gives it. Deviation comes from the steel of the ship and depends on her course. Add both when they are east, take them off when they are west.
+ysllzt	Dead reckoning
+9ey3tj	No landmark in sight? Start from the last known position and draw the course. Distance is speed times time: 12 knots for one hour is 12 miles. But wind and current push the ship aside, here 2 miles in that hour. The doubt grows with every hour, so this position needs a check as soon as possible.
+15z1cnc	A position from bearings
+1o5mwfn	Take the bearing of a landmark that is on the chart and draw it as a line: the ship is somewhere on that line. A second line crosses the first, and there she is. A third line is the check. The three rarely meet in one point, but a small triangle is a good sign. A large one means that something is wrong.
+kyilkr	Radar
+5stxb6	Radar sends out a short radio pulse and times the echo. One mile out and back takes 12.4 millionths of a second. Radar works in the dark and in fog, and it measures distance better than direction. But it cannot look behind a headland, and rain, waves or a small wooden boat can fool it.
+1w8a1ob	Satellites
+1jkzcpx	GPS and similar systems send time signals. From at least four satellites a receiver works out where it is, most of the time to within about 10 metres. But the signals are weak. They can be drowned out, which is jamming, or faked, which is spoofing. Then the screen shows the ship in the wrong place, sometimes even on land.
+kpznv2	Trust it, but check it
+jaug2m	The ship's position shows on an electronic chart, on top of the planned track. That is convenient, and it makes people careless. So the officer checks it in another way: a bearing, a radar distance, the depth under the keel. If they agree, sail on. If one does not, find out why before you go further.
 1dp9sxz	How a ship moves in waves
 13l4t60	Six motions
 18z9n8a	A ship at sea moves in six ways. She turns about three axes: rolling from side to side, pitching bow up and bow down, and yawing left and right. She also moves along them: up and down is heave, sideways is sway, forward and back is surge. Rolling is the largest, because a hull is long but narrow.
@@ -803,6 +820,51 @@ o4kar0	Under engine, stopped: every 2 minutes
 gizodn	Sailing, fishing or towing: every 2 minutes
 1zqlta	At anchor: bell for 5 seconds, every minute
 1erxn6r	In fog nobody has right of way
+fpp6mq	Latitude: north or south
+axk87p	Longitude: east or west
+kxgggn	One minute of longitude
+1o307as	At the equator: 1 mile
+yu5d16	At 45°: 0.71 mile
+14d6m1k	At 60°: 0.50 mile
+1u26zek	Land
+ypwxyb	Shallow
+1x07yjf	Depth in metres
+jckopa	Compass rose
+1mx4m7x	1 minute = 1 mile
+1vylxwe	True north
+1d4jwiw	Magnetic north
+1k9ufz0	Compass north
+1whkw35	Compass: 079°
+ljsosh	Deviation: 2° east
+hnhxv1	Variation: 4° east
+m3578l	True course: 085°
+13x9aap	Last known position
+se74kv	12 knots, one hour
+1bwwbg2	Where she should be
+ehqxgt	Current: 2 knots
+1aq920b	Where she really is
+1iok1a4	The current pushes her aside
+1elou8p	Lighthouse
+qo9ama	Church
+mdyszh	Water tower
+33view	She is where the lines cross
+l5ka5v	Small triangle: good
+1uzqbs9	Rings: distance
+164rc1k	Dashed: nothing seen here
+10pt049	Out and back:
+12hp3ip	12.4 µs for each mile
+88mkuf	Distance: very exact
+ij2c0i	Direction: less exact
+1y7qeqr	At least four satellites
+t9cepw	Within about 10 metres
+1no7pp	False signals
+1czsve0	Ship shown on land
+dsjccu	Planned track
+10ndarn	GPS
+1vcbmp1	Bearing
+lo6om6	Radar distance
+1jzo905	Water depth
+xd66c0	All agree: sail on
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -1012,7 +1074,6 @@ l3t29	Sheets
 q0bz9g	A 3D picture of a coaster on the sea. Click it, then steer with the arrow keys.
 ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
 1xz14fp	Heading
-1jzo905	Water depth
 hqrq5z	Rate of turn
 16vqs3j	Heel
 16kq6y1	True wind
@@ -1105,6 +1166,12 @@ feywe4	How often a ship meets the waves, and which rhythms to avoid.
 1ly6tot	International Code on Intact Stability, 2008 (2008 IS Code)
 eqaqf8	The weather criterion: wind from the side and rolling in waves.
 1mhbjdf	Textbook: the roll period and stiff and tender ships.
+piio4d	N. Bowditch, The American Practical Navigator (National Geospatial-Intelligence Agency)
+1ggwr0r	Handbook, free to download: charts, compasses, dead reckoning, bearings, radar and satellites.
+kltvk2	IMO Resolution MSC.192(79)
+17tv2fz	What a ship's radar must be able to do, and how exact it must be.
+1f3h5np	IHO, Chart INT 1
+1iqllc8	The symbols, abbreviations and terms used on sea charts.
 1cxvke3	SOLAS, Chapter V, Regulation 34
 q64p91	Every voyage must be planned before the ship leaves.
 1c8u29p	IMO Resolution A.893(21), Guidelines for Voyage Planning
@@ -1681,6 +1748,33 @@ g8yo0b	At {a} m from a small steel ship her own field is {F} nT. How large is it
 1ondvp4	Far from a magnet the field falls with the third power of the distance.
 1vs7qnb	{F} ÷ {m}³ = {F} ÷ {c} = {G} nT.
 1s3qd8u	That is why a mine notices a ship only when she passes close by. Nearer than about the length of the ship this simple rule no longer works.
+k0jquh	A ship starts at latitude {a}° N. Her next waypoint lies {p} minutes of latitude further north and {q} minutes of longitude further east. How far is it, in nautical miles?
+x2140k	North: {p} minutes of latitude is {p} miles.
+1nztbay	Halfway, the latitude is {m}°. East: {q} × cos {m}° = {e} miles, because a minute of longitude is shorter there.
+myzces	Distance: √({p}² + {e}²) = {D} miles.
+f7putk	Course: the angle whose tangent is {e} ÷ {p}, so {C}° from north towards east.
+190k8aj	This treats the sea as flat. Over a few hundred miles or more you need the real shape of the Earth: a great circle.
+17wo1ml	The magnetic compass shows {c}°. On this course the deviation is {d}° west, and the variation here is {v}° east. What is the true course?
+19u5xrt	From compass to true: add what is east, take off what is west.
+2mo2nx	Deviation west: {c}° − {d}° = {g}°. That is the magnetic course.
+1jgpu9z	Variation east: {g}° + {v}° = {T}°. That is the true course.
+zn6i49	To go the other way, from the chart to the compass, turn the signs round.
+3m0a5q	A ship sails straight on at {V} knots. A lighthouse lies {a}° off the bow. After {m} minutes it lies {b}° off the bow. How far away is it then?
+y1w5cy	Distance sailed: {V} × {m} ÷ 60 = {D} miles.
+dcqqyq	The angle has doubled, so the two sight lines and the track form a triangle with two equal sides: the distance sailed and the distance to the lighthouse.
+2q051g	So the lighthouse is {D} miles away.
+1pq058h	On this course she will pass it at {D} × sin {b}° = {A} miles.
+1at08f6	This needs only a compass and a clock. A current makes it wrong, because then the distance over the ground is different.
+1k03c0i	A lighthouse stands {H} m above the sea. The officer's eyes are {h} m above the sea. At what distance does the light come over the horizon? Distance to the horizon in nautical miles = {k} × √height in metres.
+11qsxwt	From the bridge to the horizon: {k} × √{h} = {x} miles.
+1s0stsp	From the light to the same horizon: {k} × √{H} = {y} miles.
+ehlkb2	Together: {x} + {y} = {D} miles.
+st0b8c	The light must also be bright enough and the air clear enough. The chart gives how far the light reaches.
+80eqv9	A radar pulse comes back after {u} microseconds. Radio waves travel {c} m in one microsecond. How far away is the target, in nautical miles?
+9xd4qi	Out and back: {u} × {c} = {h} m.
+17nsz8m	One way: {h} ÷ 2 ÷ {n} = {s} km.
+1b5utx1	In nautical miles: {s} ÷ {k} = {D}.
+f6qvni	An error of one tenth of a microsecond is only 15 m. That is why radar measures distance so well.
 uo9vtz	Why does the field of a steel ship change when she turns?
 v690pt	The water takes away the magnetism on one side
 ae1xv4	The part caused by the Earth depends on her course
@@ -1711,6 +1805,26 @@ t6fte0	A ship rolls more and more because the waves come in step with her. What 
 m0j6c0	More often
 3pifxd	Just as often
 1l82ke2	She moves towards the waves, so the crests follow each other faster. With the waves from behind it is the other way round.
+1tyxl4h	You take the bearing of one lighthouse. What do you know?
+1u2vrfp	You know exactly where you are
+pv4445	You know how far away it is
+13l7hto	You are somewhere on one line
+1an69vw	One bearing gives one line. A second line, or a distance, is needed to find the place on it.
+1jo7mv4	Where on a chart do you measure distance?
+1idyk31	On the longitude scale at the top
+1dk9q32	On the latitude scale at the side
+hgwusi	On the ring of the compass rose
+aej2h4	One minute of latitude is one nautical mile. A minute of longitude is shorter, except at the equator.
+1knxaqj	The compass shows 100°, the variation is 5° east and there is no deviation. What is the true course?
+1kjcvbt	95°
+4lew89	105°
+1942c04	100°
+5i3mir	From compass to true you add what is east and take off what is west.
+7o58e6	GPS and the radar disagree about the ship's position. What do you do?
+keewmj	Follow GPS, because it is more exact
+iierlg	Find out why before you rely on either
+upew86	Steer for the middle between the two
+ukmrqq	Either one can be wrong. A false GPS signal looks just as good on the screen as a true one.
 1kwx0il	When is the tide largest?
 p2n6lc	When Sun and Moon pull along the same line
 ksu7x7	When the Moon is half full and high in the sky
@@ -2183,6 +2297,8 @@ xar6j4	The yacht stops and drifts astern
 yo7lyh	A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.
 4cfiqr	Like a swing
 3yy0m7	Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.
+tkweud	Distance from speed and time
+1ef2xia	Light and radio waves travel 300,000 km in one second. Time how long a signal takes, multiply by the speed, and you know the distance. Radar does it with an echo, and GPS with the time a signal needs from a satellite.
 1ddr7ml	Fast water, low pressure
 1oamxl4	Where water flows faster, its pressure is lower: Bernoulli's principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.
 146ds1t	Energy density
@@ -2228,7 +2344,6 @@ wdok1d	Not at anchor, not tied up and not aground. A ship that drifts with her e
 1db3vrh	Held by her work, for example while dredging, laying a cable or handing over cargo at sea.
 x0s24e	Constrained by her draught
 1636ojp	So deep that she can hardly leave her course. Others avoid hindering her. She may show three red lights or a black cylinder.
-1vcbmp1	Bearing
 15fahaq	The direction in which you see something, read from the compass.
 106symr	Electron
 1bd85ui	A tiny part of an atom with a negative charge. Moving electrons are an electric current.
@@ -2246,7 +2361,6 @@ nkzhwe	Ampere-hour
 7oa1bk	Caused by something nearby. Induced magnetism goes away or changes when the outside field changes.
 up2kki	Microtesla
 1lrg41y	A unit for weak magnetic fields. A fridge magnet is about a hundred times as strong as the Earth's field.
-1d4jwiw	Magnetic north
 85l9cy	The direction a compass needle points. It differs a little from true north.
 1pvpe92	Crest and trough
 261dcg	The highest and the lowest part of a wave.
@@ -2260,6 +2374,16 @@ pzwr3z	Resonance
 slrrn	Sudden heavy rolling in waves from ahead or behind. Her stability grows and shrinks as each crest passes along the hull. Container ships are known for it.
 6x4kr5	Surf-riding
 rz4h9e	A high wave from behind carries the ship along. She can lose her steering and swing across the waves.
+1yoky9k	Course
+1v73htt	The direction in which a ship steers or should go, in degrees from north, clockwise. East is 090°.
+1veases	Position line
+1wm4wgj	A line on the chart on which the ship must be, for example from a bearing.
+vj50qc	Deviation
+4haw0y	The error of a compass caused by the steel of the ship. It changes with her course.
+95ckws	Track
+lmyxln	The path of the ship over the ground.
+ut0e0u	Microsecond (µs)
+1w9v8nn	One millionth of a second. Radio waves travel about 300 m in it.
 1lbqzhs	The level from which the depths on a chart are measured, close to the lowest tide.
 198uyr6	Range
 152ug4i	The difference in height between high water and low water.
@@ -2546,6 +2670,14 @@ zumuil	B_e, δ, ψ
 13wf9jm	strength of the Earth's field (µT), its angle below the horizontal, and course from magnetic north
 y00y1i	B_c, R_c, N_c, I
 y5cx8m	field in the centre of a coil (T), its radius (m), its turns and its current (A)
+1viybvs	Δφ, Δλ, φ_m
+ym4xza	difference of latitude and of longitude (minutes), and the latitude halfway (degrees)
+6m6zeo	C, d_e, v_e
+1ftae7i	compass course, deviation and variation (degrees; east is plus, west is minus)
+t8pysk	h_e, h_f
+c1c9ox	height of the eye and of the light above the sea (m)
+7aadak	t_e, c
+3rs5oa	time until the echo is back (s) and speed of light (m/s)
 1idmw6a	H, e
 1f94bda	energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)
 18o0vug	Hydrostatics
@@ -2672,6 +2804,22 @@ ro2awx	rate (° per minute) = (v / R) · 180 / (60 · π)
 kttfh4	Width in a bend
 1n7w9f2	width = L · sin β + B · cos β
 chbyau	Seen from above the ship is a rectangle, turned by the drift angle β from the way she moves. Both sides are projected across her path.
+1lv04hv	Navigation
+i97emq	Distance and course over a short stretch
+1rrggs0	east = Δλ · cos φ_m
+192jl2	distance = √(Δφ² + east²)
+o79wwd	tan(course) = east / Δφ
+u14xtl	A minute of latitude is one nautical mile. The circles of latitude shrink towards the poles with the cosine of the latitude, and a minute of longitude shrinks with them. What is left is a right-angled triangle.
+k7fdsz	From compass to true course
+1xiopip	true = C + d_e + v_e
+1uhwpsw	The compass needle is off by two angles that simply add up: one from the steel of the ship and one from the Earth. East is plus, west is minus.
+2v00vn	Distance to the horizon
+14c71he	horizon = 2.08 · √h_e
+12mkkvx	light seen at 2.08 · (√h_e + √h_f)
+h2sdqe	The line of sight touches the Earth and makes a right angle with the radius there. Pythagoras gives √(2 · R · h), or 1.93 · √h in nautical miles. The air bends light down a little, which makes it 2.08.
+n8915v	Distance by radar
+t3kzqm	distance = c · t_e / 2
+1pj719n	The pulse travels out and back at the speed of light, so half the time counts. One nautical mile takes 12.4 millionths of a second.
 1bwa0fs	Height of the tide
 13kpcsr	h_t = h_l + r_t · (1 − cos(180° · t_l / D_t)) / 2
 bjbckc	The Moon passes at a steady rate, so to a first approximation the water rises and falls as a cosine wave. From low to high water is half a wave, 180°. The rule of twelfths is this curve in round numbers.
@@ -3470,23 +3618,6 @@ ryge0d	The time between two wave crests that meet the ship. It depends on the wa
 vaup49	Nautical mile
 8y9dx1	1,852 metres: the distance of one minute of latitude on the globe, which is why sea charts use it.
 lp9l73	Speed compared with the length of the ship. Two ships of the same shape with the same Froude number make the same pattern of waves, so a small model can show how a big ship will behave.
-10qnu2l	Bridge and navigation
-m1owfm	Radar and ARPA
-1rxqydr	Radar sends out radio pulses and shows their echoes from ships, land and buoys. ARPA (automatic radar plotting aid) follows each echo and works out its course, speed and how close it will pass.
-17vyhy3	ECDIS
-1u4zvca	Electronic chart display and information system: official charts on a screen with the ship's position on top. It warns of shallow water along the planned route. Most ships now sail without paper charts.
-xmnzri	Gyro compass
-1207ls	A compass built around a fast-spinning wheel that lines itself up with the earth's axis, so it points to true north, not to magnetic north. It feeds the autopilot, radar and ECDIS.
-3ib3kk	Autopilot
-1fk92ym	Steers the ship by itself on a set heading or along a planned track, moving the rudder in small steps. A person takes over in busy or narrow waters.
-waxzhg	AIS
-rhxd0l	Automatic identification system: a radio on every large ship that sends its name, position, course and speed every few seconds. Other ships and the coast see them on their screens.
-14osp2d	GMDSS
-6i5k5e	Global Maritime Distress and Safety System: the radios, satellite links and rules that let a ship in trouble raise the alarm from anywhere and reach the rescue services.
-1pvxfla	BNWAS
-zrse1	Bridge navigational watch alarm system: an alarm that checks every few minutes that the officer on watch is awake, and calls other officers if no one answers.
-1le9ie1	Voyage data recorder (VDR)
-1sz8e1u	The ship's “black box”: it records the position, radar, alarms, radio calls and voices on the bridge, so accident investigators can find out what happened.
 1cza6m6	Two-stroke diesel
 1c4mdid	An engine whose pistons make a power stroke on every turn of the crankshaft. Big slow ones drive the propeller directly and are the most efficient engines in the world, turning half the energy of the fuel into work.
 4it7v	Turbocharger
@@ -3505,6 +3636,30 @@ i9ak8y	Tank top
 wufvz3	The plating on top of the double bottom, which is the floor of the holds and engine room.
 phuppp	Hatch coaming
 n4t5d6	The raised steel rim around a hatch. It keeps the sea off the hatch and carries the hatch cover.
+10qnu2l	Bridge and navigation
+m1owfm	Radar and ARPA
+1rxqydr	Radar sends out radio pulses and shows their echoes from ships, land and buoys. ARPA (automatic radar plotting aid) follows each echo and works out its course, speed and how close it will pass.
+17vyhy3	ECDIS
+1u4zvca	Electronic chart display and information system: official charts on a screen with the ship's position on top. It warns of shallow water along the planned route. Most ships now sail without paper charts.
+xmnzri	Gyro compass
+1207ls	A compass built around a fast-spinning wheel that lines itself up with the earth's axis, so it points to true north, not to magnetic north. It feeds the autopilot, radar and ECDIS.
+ks60uf	GNSS and GPS
+f7igbf	Navigation by satellite. GPS is the American system; others are Galileo, GLONASS and BeiDou. A receiver measures how long signals from at least four satellites take, and works out its position.
+5y3j88	Fix
+8k5559	A position of the ship found from things outside her: bearings, radar distances, satellites or stars.
+1e8cuyi	Working out where the ship should be from her last known position, her course, her speed and the time. Wind and current are left out, so the error grows.
+g00ad6	Magnetic variation
+1g4habe	The angle between true north and magnetic north. It differs from place to place and changes slowly over the years. The chart gives it.
+3ib3kk	Autopilot
+1fk92ym	Steers the ship by itself on a set heading or along a planned track, moving the rudder in small steps. A person takes over in busy or narrow waters.
+waxzhg	AIS
+rhxd0l	Automatic identification system: a radio on every large ship that sends its name, position, course and speed every few seconds. Other ships and the coast see them on their screens.
+14osp2d	GMDSS
+6i5k5e	Global Maritime Distress and Safety System: the radios, satellite links and rules that let a ship in trouble raise the alarm from anywhere and reach the rescue services.
+1pvxfla	BNWAS
+zrse1	Bridge navigational watch alarm system: an alarm that checks every few minutes that the officer on watch is awake, and calls other officers if no one answers.
+1le9ie1	Voyage data recorder (VDR)
+1sz8e1u	The ship's “black box”: it records the position, radar, alarms, radio calls and voices on the bridge, so accident investigators can find out what happened.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”
@@ -4561,7 +4716,6 @@ wesutd	Handrails
 zctmzg	The helmsman steers from here with an all-round view, keeping the boat exactly alongside the moving ship.
 12xpvsj	Searchlight
 80u6nh	A powerful light to see the pilot ladder and the ship’s side at night.
-kyilkr	Radar
 12r99ty	The radar for finding the ship in fog and darkness.
 93pvrg	Twin engines
 1xigphn	Two powerful diesels, so the boat can keep up with ships at full speed and still has power if one fails.

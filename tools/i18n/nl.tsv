@@ -5133,3 +5133,157 @@ tw1sn6	Twaalf situaties op zee, van bovenaf gezien. Jij stuurt het oranje schip.
 1cfydm0	Volgende situatie
 cx7a0n	Het schip dat het vrijst kan bewegen, wijkt uit. Een motorschip wijkt voor een zeilschip, allebei wijken ze voor een schip dat vist, en alle drie voor een schip dat niet kan sturen of door zijn werk vastzit, zoals bij het leggen van een kabel. Tussen die laatste twee is er geen volgorde. Overdag zie je aan de dagmerken en ’s nachts aan de lichten wat het is. Twee regels gaan voor: wie inhaalt blijft vrij, en in een nauw vaarwater geldt stap 7.
 26zyrb	Deze drie wijken voor alles wat verder links staat
+1tdv7l4	De weg vinden op zee
+1atsian	Een net om de aarde
+1u7acfs	Elke plek heeft twee getallen. De breedte zegt hoe ver hij ten noorden of zuiden van de evenaar ligt, de lengte hoe ver ten oosten of westen van Greenwich in Londen. Het zijn allebei hoeken, in graden en minuten. Eén breedteminuut is overal één zeemijl. Een lengteminuut wordt naar de polen toe korter: op 60° is hij nog maar een halve mijl.
+1n9ekzc	De kaart lezen
+1cxkyl4	Een zeekaart is een kaart voor schepen. Land is geel, ondiep water blauw en diep water wit. De kleine getallen zijn diepten in meters. De kompasroos geeft de richtingen. Afstand meet je op de schaal aan de linker- of rechterrand, waar één breedteminuut één mijl is, en altijd ter hoogte van de plek waar je bent.
+1lhq6n2	Drie soorten noord
+1mv31n9	De kaart is getekend op het ware noorden. Een magnetisch kompas wijst ergens anders heen. Variatie is de hoek tussen het ware en het magnetische noorden; die hangt af van de plaats en staat op de kaart. Deviatie komt door het staal van het schip en hangt af van de koers. Tel ze allebei op als ze oost zijn en trek ze af als ze west zijn.
+ysllzt	Gegist bestek
+9ey3tj	Geen herkenningspunt in zicht? Begin bij de laatste bekende positie en teken de koers. Afstand is snelheid maal tijd: 12 knopen in één uur is 12 mijl. Maar wind en stroom duwen het schip opzij, hier 2 mijl in dat uur. De onzekerheid groeit met elk uur, dus deze positie moet zo snel mogelijk worden gecontroleerd.
+15z1cnc	Een positie uit peilingen
+1o5mwfn	Peil een herkenningspunt dat op de kaart staat en teken die peiling als een lijn: het schip is ergens op die lijn. Een tweede lijn kruist de eerste, en daar is het. Een derde lijn is de controle. De drie komen zelden in één punt samen, maar een kleine driehoek is een goed teken. Een grote betekent dat er iets niet klopt.
+5stxb6	Radar zendt een korte radiopuls uit en meet hoelang de echo wegblijft. Eén mijl heen en terug duurt 12,4 miljoenste van een seconde. Radar werkt in het donker en in mist, en meet afstand beter dan richting. Maar hij kan niet achter een kaap kijken, en regen, golven of een klein houten bootje kunnen hem misleiden.
+1w8a1ob	Satellieten
+1jkzcpx	GPS en soortgelijke systemen zenden tijdsignalen uit. Uit de signalen van minstens vier satellieten berekent een ontvanger waar hij is, meestal tot op ongeveer 10 meter. Maar de signalen zijn zwak. Ze kunnen worden overstemd, dat heet jamming, of vervalst, dat heet spoofing. Dan toont het scherm het schip op de verkeerde plek, soms zelfs op het land.
+kpznv2	Vertrouw erop, maar controleer
+jaug2m	De positie van het schip staat op een elektronische kaart, boven op de geplande route. Dat is gemakkelijk, en het maakt mensen slordig. Daarom controleert de stuurman haar op een andere manier: een peiling, een radarafstand, de diepte onder de kiel. Kloppen ze met elkaar, vaar dan door. Klopt er één niet, zoek dan eerst uit waarom.
+axk87p	Lengte: oost of west
+kxgggn	Eén lengteminuut
+1o307as	Op de evenaar: 1 mijl
+yu5d16	Op 45°: 0,71 mijl
+14d6m1k	Op 60°: 0,50 mijl
+1u26zek	Land
+ypwxyb	Ondiep
+1x07yjf	Diepte in meters
+jckopa	Kompasroos
+1mx4m7x	1 minuut = 1 mijl
+1vylxwe	Ware noorden
+1k9ufz0	Kompasnoorden
+1whkw35	Kompas: 079°
+ljsosh	Deviatie: 2° oost
+hnhxv1	Variatie: 4° oost
+m3578l	Ware koers: 085°
+13x9aap	Laatste bekende plek
+se74kv	12 knopen, één uur
+1bwwbg2	Hier zou het zijn
+ehqxgt	Stroom: 2 knopen
+1aq920b	Hier is het echt
+1iok1a4	De stroom duwt het opzij
+1elou8p	Vuurtoren
+qo9ama	Kerk
+mdyszh	Watertoren
+33view	Het schip is waar de lijnen kruisen
+l5ka5v	Kleine driehoek: goed
+1uzqbs9	Ring: afstand
+164rc1k	Stippellijn: niet te zien
+10pt049	Heen en terug:
+12hp3ip	12,4 µs per mijl
+88mkuf	Afstand: heel precies
+ij2c0i	Richting: minder precies
+1y7qeqr	Minstens vier satellieten
+t9cepw	Tot op ongeveer 10 meter
+1no7pp	Valse signalen
+1czsve0	Schip staat op het land
+dsjccu	Geplande route
+10ndarn	GPS
+lo6om6	Radarafstand
+xd66c0	Alles klopt: vaar door
+piio4d	N. Bowditch, The American Practical Navigator (National Geospatial-Intelligence Agency)
+1ggwr0r	Handboek, gratis te downloaden: kaarten, kompassen, gegist bestek, peilingen, radar en satellieten.
+kltvk2	IMO-resolutie MSC.192(79)
+17tv2fz	Wat de radar van een schip moet kunnen en hoe precies hij moet zijn.
+1f3h5np	IHO, Chart INT 1
+1iqllc8	De symbolen, afkortingen en termen op zeekaarten.
+k0jquh	Een schip vertrekt op {a}° noorderbreedte. Het volgende waypoint ligt {p} breedteminuten noordelijker en {q} lengteminuten oostelijker. Hoe ver is dat, in zeemijl?
+x2140k	Noord: {p} breedteminuten is {p} mijl.
+1nztbay	Halverwege is de breedte {m}°. Oost: {q} × cos {m}° = {e} mijl, want een lengteminuut is daar korter.
+myzces	Afstand: √({p}² + {e}²) = {D} mijl.
+f7putk	Koers: de hoek waarvan de tangens {e} ÷ {p} is, dus {C}° van noord naar oost.
+190k8aj	Dit doet alsof de zee plat is. Over een paar honderd mijl of meer heb je de echte vorm van de aarde nodig: een grootcirkel.
+17wo1ml	Het magnetische kompas wijst {c}° aan. Op deze koers is de deviatie {d}° west, en de variatie is hier {v}° oost. Wat is de ware koers?
+19u5xrt	Van kompas naar waar: tel op wat oost is, trek af wat west is.
+2mo2nx	Deviatie west: {c}° − {d}° = {g}°. Dat is de magnetische koers.
+1jgpu9z	Variatie oost: {g}° + {v}° = {T}°. Dat is de ware koers.
+zn6i49	Andersom, van de kaart naar het kompas, draai je de tekens om.
+3m0a5q	Een schip vaart met {V} knopen rechtdoor. Een vuurtoren ligt {a}° van de boeg. Na {m} minuten ligt hij {b}° van de boeg. Hoe ver weg is hij dan?
+y1w5cy	Afgelegde weg: {V} × {m} ÷ 60 = {D} mijl.
+dcqqyq	De hoek is verdubbeld. Daardoor vormen de twee zichtlijnen en de weg van het schip een driehoek met twee gelijke zijden: de afgelegde weg en de afstand tot de vuurtoren.
+2q051g	De vuurtoren is dus {D} mijl weg.
+1pq058h	Op deze koers passeert het schip hem op {D} × sin {b}° = {A} mijl.
+1at08f6	Hiervoor heb je alleen een kompas en een klok nodig. Stroom maakt het fout, want dan is de weg over de grond anders.
+1k03c0i	Een vuurtoren staat {H} m boven zee. De ogen van de stuurman zijn {h} m boven zee. Op welke afstand komt het licht boven de horizon? Afstand tot de horizon in zeemijl = {k} × √hoogte in meters.
+11qsxwt	Van de brug tot de horizon: {k} × √{h} = {x} mijl.
+1s0stsp	Van het licht tot dezelfde horizon: {k} × √{H} = {y} mijl.
+ehlkb2	Samen: {x} + {y} = {D} mijl.
+st0b8c	Het licht moet ook sterk genoeg zijn en de lucht helder genoeg. De kaart geeft hoe ver het licht reikt.
+80eqv9	Een radarpuls komt na {u} microseconden terug. Radiogolven leggen in één microseconde {c} m af. Hoe ver weg is het doel, in zeemijl?
+9xd4qi	Heen en terug: {u} × {c} = {h} m.
+17nsz8m	Enkele reis: {h} ÷ 2 ÷ {n} = {s} km.
+1b5utx1	In zeemijl: {s} ÷ {k} = {D}.
+f6qvni	Een fout van een tiende microseconde is maar 15 m. Daarom meet radar afstand zo goed.
+1tyxl4h	Je peilt één vuurtoren. Wat weet je nu?
+1u2vrfp	Precies waar je bent
+pv4445	Hoe ver hij van je af is
+13l7hto	Dat je ergens op één lijn bent
+1an69vw	Eén peiling geeft één lijn. Voor de plek op die lijn heb je een tweede lijn of een afstand nodig.
+1jo7mv4	Waar op een kaart meet je afstand?
+1idyk31	Op de lengteschaal bovenaan
+1dk9q32	Op de breedteschaal opzij
+hgwusi	Op de ring van de kompasroos
+aej2h4	Eén breedteminuut is één zeemijl. Een lengteminuut is korter, behalve op de evenaar.
+1knxaqj	Het kompas wijst 100° aan, de variatie is 5° oost en er is geen deviatie. Wat is de ware koers?
+1kjcvbt	95°
+4lew89	105°
+1942c04	100°
+5i3mir	Van kompas naar waar tel je op wat oost is en trek je af wat west is.
+7o58e6	GPS en radar zijn het niet eens over de positie van het schip. Wat doe je?
+keewmj	GPS volgen, want dat is preciezer
+iierlg	Eerst uitzoeken waarom ze verschillen
+upew86	Naar het midden tussen de twee sturen
+ukmrqq	Allebei kunnen ze fout zijn. Een vals GPS-signaal ziet er op het scherm net zo goed uit als een echt.
+tkweud	Afstand uit snelheid en tijd
+1ef2xia	Licht en radiogolven leggen in één seconde 300.000 km af. Meet hoelang een signaal erover doet, vermenigvuldig met de snelheid en je weet de afstand. Radar doet dat met een echo, GPS met de tijd die een signaal vanaf een satelliet nodig heeft.
+1yoky9k	Koers
+1v73htt	De richting waarin een schip stuurt of moet varen, in graden vanaf het noorden, met de klok mee. Oost is 090°.
+1veases	Positielijn
+1wm4wgj	Een lijn op de kaart waarop het schip moet zijn, bijvoorbeeld uit een peiling.
+vj50qc	Deviatie
+4haw0y	De fout van een kompas door het staal van het schip. Ze verandert met de koers.
+95ckws	Track
+lmyxln	De weg van het schip over de grond.
+ut0e0u	Microseconde (µs)
+1w9v8nn	Eén miljoenste van een seconde. Radiogolven leggen daarin ongeveer 300 m af.
+1viybvs	Δφ, Δλ, φ_m
+ym4xza	verschil in breedte en in lengte (minuten), en de breedte halverwege (graden)
+6m6zeo	C, d_e, v_e
+1ftae7i	kompaskoers, deviatie en variatie (graden; oost is plus, west is min)
+7aadak	t_e, c
+c1c9ox	hoogte van het oog en van het licht boven zee (m)
+3rs5oa	tijd tot de echo terug is (s) en lichtsnelheid (m/s)
+1lv04hv	Navigatie
+i97emq	Afstand en koers over een kort stuk
+1rrggs0	oost = Δλ · cos φ_m
+192jl2	afstand = √(Δφ² + oost²)
+o79wwd	tan(koers) = oost / Δφ
+u14xtl	Een breedteminuut is één zeemijl. De breedtecirkels worden naar de polen toe kleiner met de cosinus van de breedte, en een lengteminuut krimpt mee. Wat overblijft is een rechthoekige driehoek.
+k7fdsz	Van kompaskoers naar ware koers
+1xiopip	waar = C + d_e + v_e
+1uhwpsw	De kompasnaald wijkt af met twee hoeken die je gewoon optelt: één door het staal van het schip en één door de aarde. Oost is plus, west is min.
+2v00vn	Afstand tot de horizon
+14c71he	horizon = 2,08 · √h_e
+h2sdqe	De zichtlijn raakt de aarde en staat daar loodrecht op de straal. Pythagoras geeft √(2 · R · h), of 1,93 · √h in zeemijl. De lucht buigt het licht iets omlaag, en dat maakt er 2,08 van.
+n8915v	Afstand met radar
+t3kzqm	afstand = c · t_e / 2
+1pj719n	De puls gaat met de lichtsnelheid heen en terug, dus de helft van de tijd telt. Eén zeemijl duurt 12,4 miljoenste van een seconde.
+ks60uf	GNSS en GPS
+f7igbf	Navigatie met satellieten. GPS is het Amerikaanse systeem; andere zijn Galileo, GLONASS en BeiDou. Een ontvanger meet hoelang signalen van minstens vier satellieten erover doen en berekent zijn positie.
+5y3j88	Waargenomen positie (fix)
+8k5559	Een positie van het schip die je vindt met dingen erbuiten: peilingen, radarafstanden, satellieten of sterren.
+1e8cuyi	Uitrekenen waar het schip zou moeten zijn uit de laatste bekende positie, de koers, de snelheid en de tijd. Wind en stroom tellen niet mee, dus de fout groeit.
+g00ad6	Variatie
+1g4habe	De hoek tussen het ware en het magnetische noorden. Hij verschilt van plaats tot plaats en verandert langzaam met de jaren. De kaart geeft hem.
+fpp6mq	Breedte: noord of zuid
+t8pysk	h_e, h_f
+12mkkvx	licht zichtbaar op 2,08 · (√h_e + √h_f)

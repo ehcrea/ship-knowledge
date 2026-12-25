@@ -5133,3 +5133,157 @@ tw1sn6	Denizde, yukarıdan görülen on iki durum. Turuncu tekneyi sen kullanıy
 1cfydm0	Sonraki durum
 cx7a0n	En serbest hareket edebilen gemi yoldan çekilir. Makineyle giden gemi yelkenliye yol verir, ikisi balık tutan gemiye, üçü de dümen tutamayan ya da kablo döşemek gibi bir iş yüzünden manevrası kısıtlı gemiye. Bu son ikisi arasında sıra yoktur. Gündüz şekiller, gece fenerler hangisinin hangisi olduğunu gösterir. İki kural önce gelir: öne geçen uzak durur ve dar kanalda 7. adım geçerlidir.
 26zyrb	Bu üçü solundaki herkese yol verir
+1tdv7l4	Denizde yol bulmak
+1atsian	Dünyayı saran bir ağ
+1u7acfs	Her yerin iki sayısı vardır. Enlem, ekvatorun ne kadar kuzeyinde ya da güneyinde olduğunu söyler; boylam, Londra’daki Greenwich’in ne kadar doğusunda ya da batısında olduğunu. İkisi de derece ve dakikayla ölçülen açılardır. Bir enlem dakikası her yerde bir deniz milidir. Bir boylam dakikası kutuplara doğru kısalır: 60°’de yalnızca yarım mildir.
+1n9ekzc	Haritayı okumak
+1cxkyl4	Deniz haritası gemiler için bir haritadır. Kara sarı, sığ su mavi, derin su beyazdır. Küçük sayılar metre olarak derinliklerdir. Pusula gülü yönleri verir. Mesafeyi sol ya da sağ kenardaki ölçekte ölçersin; orada bir enlem dakikası bir mildir. Bunu her zaman bulunduğun yerin hizasında yap.
+1lhq6n2	Üç çeşit kuzey
+1mv31n9	Harita gerçek kuzeye göre çizilir. Manyetik pusula ise başka bir yeri gösterir. Doğal sapma, gerçek kuzey ile manyetik kuzey arasındaki açıdır; yere göre değişir ve haritada yazar. Arızi sapma geminin çeliğinden gelir ve rotaya bağlıdır. İkisini de doğuysa ekle, batıysa çıkar.
+ysllzt	Parakete hesabı
+9ey3tj	Görünürde hiçbir işaret yok mu? Bilinen son mevkiden başla ve rotayı çiz. Mesafe, hız çarpı zamandır: 12 knotla bir saat 12 mil eder. Ama rüzgâr ve akıntı gemiyi yana iter; burada o bir saatte 2 mil. Belirsizlik her saat büyür, bu yüzden bu mevki olabildiğince çabuk denetlenmelidir.
+15z1cnc	Kerterizlerle mevki
+1o5mwfn	Haritada bulunan bir işaretin kerterizini al ve çizgi olarak çiz: gemi o çizginin üzerinde bir yerdedir. İkinci çizgi birincisini keser ve gemi oradadır. Üçüncü çizgi denetim içindir. Üçü nadiren tek noktada buluşur, ama küçük bir üçgen iyiye işarettir. Büyük bir üçgen, bir şeyin yanlış olduğunu gösterir.
+5stxb6	Radar kısa bir radyo darbesi gönderir ve yankının süresini ölçer. Bir mil gidiş dönüş, saniyenin milyonda 12,4’ü kadar sürer. Radar karanlıkta ve siste de çalışır ve mesafeyi yönden daha iyi ölçer. Ama bir burnun arkasını göremez; yağmur, dalgalar ya da küçük bir ahşap tekne onu yanıltabilir.
+1w8a1ob	Uydular
+1jkzcpx	GPS ve benzeri sistemler zaman sinyalleri gönderir. Alıcı, en az dört uydunun sinyalinden nerede olduğunu hesaplar; çoğu zaman yaklaşık 10 metre içinde doğrudur. Ama sinyaller zayıftır. Bastırılabilir; buna karıştırma denir. Ya da taklit edilebilir; buna aldatma denir. O zaman ekran gemiyi yanlış yerde, bazen karada bile gösterir.
+kpznv2	Güven, ama denetle
+jaug2m	Geminin mevkisi elektronik haritada, planlanan yolun üzerinde görünür. Bu kolaylık insanı dikkatsiz yapar. Bu yüzden zabit onu başka bir yolla denetler: bir kerteriz, bir radar mesafesi, omurganın altındaki derinlik. Hepsi uyuşuyorsa devam et. Biri uymuyorsa, daha ileri gitmeden nedenini bul.
+axk87p	Boylam: doğu ya da batı
+kxgggn	Bir boylam dakikası
+1o307as	Ekvatorda: 1 mil
+yu5d16	45°’de: 0,71 mil
+14d6m1k	60°’de: 0,50 mil
+1u26zek	Kara
+ypwxyb	Sığ
+1x07yjf	Metre olarak derinlik
+jckopa	Pusula gülü
+1mx4m7x	1 dakika = 1 mil
+1vylxwe	Gerçek kuzey
+1k9ufz0	Pusula kuzeyi
+1whkw35	Pusula: 079°
+ljsosh	Arızi sapma: 2° doğu
+hnhxv1	Doğal sapma: 4° doğu
+m3578l	Gerçek rota: 085°
+13x9aap	Bilinen son mevki
+se74kv	12 knot, bir saat
+1bwwbg2	Olması gereken yer
+ehqxgt	Akıntı: 2 knot
+1aq920b	Gerçekte olduğu yer
+1iok1a4	Akıntı gemiyi yana iter
+1elou8p	Deniz feneri
+qo9ama	Kilise
+mdyszh	Su kulesi
+33view	Gemi, çizgilerin kesiştiği yerde
+l5ka5v	Küçük üçgen: iyi
+1uzqbs9	Halka: mesafe
+164rc1k	Kesikli: burası görünmez
+10pt049	Gidiş dönüş:
+12hp3ip	mil başına 12,4 µs
+88mkuf	Mesafe: çok kesin
+ij2c0i	Yön: daha az kesin
+1y7qeqr	En az dört uydu
+t9cepw	Yaklaşık 10 metre içinde
+1no7pp	Sahte sinyaller
+1czsve0	Gemi karada görünüyor
+dsjccu	Planlanan yol
+10ndarn	GPS
+lo6om6	Radar mesafesi
+xd66c0	Hepsi uyuşuyor: devam
+piio4d	N. Bowditch, The American Practical Navigator (National Geospatial-Intelligence Agency)
+1ggwr0r	Ücretsiz indirilebilen el kitabı: haritalar, pusulalar, parakete hesabı, kerterizler, radar ve uydular.
+kltvk2	IMO Kararı MSC.192(79)
+17tv2fz	Bir geminin radarının neler yapabilmesi ve ne kadar kesin olması gerektiği.
+1f3h5np	IHO, Chart INT 1
+1iqllc8	Deniz haritalarında kullanılan simgeler, kısaltmalar ve terimler.
+k0jquh	Bir gemi {a}° K enleminden yola çıkıyor. Bir sonraki dönüş noktası {p} enlem dakikası daha kuzeyde ve {q} boylam dakikası daha doğuda. Kaç deniz mili uzakta?
+x2140k	Kuzey: {p} enlem dakikası {p} mildir.
+1nztbay	Yolun ortasında enlem {m}°. Doğu: {q} × cos {m}° = {e} mil, çünkü bir boylam dakikası orada daha kısadır.
+myzces	Mesafe: √({p}² + {e}²) = {D} mil.
+f7putk	Rota: tanjantı {e} ÷ {p} olan açı, yani kuzeyden doğuya doğru {C}°.
+190k8aj	Bu hesap denizi düz sayar. Birkaç yüz milden uzun yollarda dünyanın gerçek biçimi gerekir: büyük daire.
+17wo1ml	Manyetik pusula {c}° gösteriyor. Bu rotada arızi sapma {d}° batı, buradaki doğal sapma {v}° doğu. Gerçek rota kaçtır?
+19u5xrt	Pusuladan gerçeğe: doğu olanı ekle, batı olanı çıkar.
+2mo2nx	Arızi sapma batı: {c}° − {d}° = {g}°. Bu manyetik rotadır.
+1jgpu9z	Doğal sapma doğu: {g}° + {v}° = {T}°. Bu gerçek rotadır.
+zn6i49	Ters yönde, haritadan pusulaya giderken işaretleri ters çevir.
+3m0a5q	Bir gemi {V} knotla dümdüz ilerliyor. Bir deniz feneri pruvadan {a}° açıkta görünüyor. {m} dakika sonra pruvadan {b}° açıkta. O anda ne kadar uzaktadır?
+y1w5cy	Gidilen yol: {V} × {m} ÷ 60 = {D} mil.
+dcqqyq	Açı iki katına çıktı. Bu yüzden iki bakış çizgisi ve geminin yolu, iki kenarı eşit bir üçgen yapar: gidilen yol ile fenere olan mesafe.
+2q051g	Demek ki deniz feneri {D} mil uzakta.
+1pq058h	Bu rotada fenerin {D} × sin {b}° = {A} mil açığından geçer.
+1at08f6	Bunun için yalnızca bir pusula ve bir saat gerekir. Akıntı sonucu bozar, çünkü o zaman yere göre gidilen yol farklıdır.
+1k03c0i	Bir deniz feneri denizden {H} m yüksekte. Zabitin gözleri denizden {h} m yüksekte. Işık ufkun üzerinde hangi mesafede belirir? Deniz mili olarak ufka mesafe = {k} × √metre olarak yükseklik.
+11qsxwt	Köprüüstünden ufka: {k} × √{h} = {x} mil.
+1s0stsp	Işıktan aynı ufka: {k} × √{H} = {y} mil.
+ehlkb2	Toplam: {x} + {y} = {D} mil.
+st0b8c	Işığın yeterince parlak, havanın da yeterince açık olması gerekir. Işığın ne kadar uzağa ulaştığını harita verir.
+80eqv9	Bir radar darbesi {u} mikrosaniye sonra geri geliyor. Radyo dalgaları bir mikrosaniyede {c} m yol alır. Hedef kaç deniz mili uzakta?
+9xd4qi	Gidiş dönüş: {u} × {c} = {h} m.
+17nsz8m	Tek yön: {h} ÷ 2 ÷ {n} = {s} km.
+1b5utx1	Deniz mili olarak: {s} ÷ {k} = {D}.
+f6qvni	Mikrosaniyenin onda biri kadar bir hata yalnızca 15 m eder. Radar bu yüzden mesafeyi bu kadar iyi ölçer.
+1tyxl4h	Tek bir deniz fenerinin kerterizini alıyorsun. Ne biliyorsun?
+1u2vrfp	Tam olarak nerede olduğunu
+pv4445	Fenerin ne kadar uzakta olduğunu
+13l7hto	Bir çizginin üzerinde olduğunu
+1an69vw	Tek kerteriz tek çizgi verir. O çizgideki yerini bulmak için ikinci bir çizgi ya da bir mesafe gerekir.
+1jo7mv4	Bir haritada mesafeyi nerede ölçersin?
+1idyk31	Üstteki boylam ölçeğinde
+1dk9q32	Yandaki enlem ölçeğinde
+hgwusi	Pusula gülünün halkasında
+aej2h4	Bir enlem dakikası bir deniz milidir. Bir boylam dakikası, ekvator dışında daha kısadır.
+1knxaqj	Pusula 100° gösteriyor, doğal sapma 5° doğu ve arızi sapma yok. Gerçek rota kaçtır?
+1kjcvbt	95°
+4lew89	105°
+1942c04	100°
+5i3mir	Pusuladan gerçeğe giderken doğu olanı ekler, batı olanı çıkarırsın.
+7o58e6	GPS ile radar geminin mevkisi konusunda uyuşmuyor. Ne yaparsın?
+keewmj	Daha kesin olduğu için GPS’e uyarım
+iierlg	Birine güvenmeden önce nedenini bulurum
+upew86	İkisinin ortasına doğru dümen tutarım
+ukmrqq	İkisi de yanlış olabilir. Sahte bir GPS sinyali ekranda gerçeği kadar iyi görünür.
+tkweud	Hız ve zamandan mesafe
+1ef2xia	Işık ve radyo dalgaları bir saniyede 300.000 km yol alır. Bir sinyalin ne kadar sürdüğünü ölç, hızla çarp; mesafeyi bulursun. Radar bunu yankıyla, GPS ise sinyalin uydudan geliş süresiyle yapar.
+1yoky9k	Rota
+1v73htt	Geminin gittiği ya da gitmesi gereken yön; kuzeyden saat yönünde derece olarak. Doğu 090°’dir.
+1veases	Mevki hattı
+1wm4wgj	Haritada geminin üzerinde olması gereken çizgi; örneğin bir kerterizden.
+vj50qc	Arızi sapma (deviasyon)
+4haw0y	Geminin çeliğinin yol açtığı pusula hatası. Rotaya göre değişir.
+95ckws	İz
+lmyxln	Geminin yere göre izlediği yol.
+ut0e0u	Mikrosaniye (µs)
+1w9v8nn	Saniyenin milyonda biri. Radyo dalgaları bu sürede yaklaşık 300 m yol alır.
+1viybvs	Δφ, Δλ, φ_m
+ym4xza	enlem ve boylam farkı (dakika) ve yolun ortasındaki enlem (derece)
+6m6zeo	C, d_e, v_e
+1ftae7i	pusula rotası, arızi ve doğal sapma (derece; doğu artı, batı eksi)
+7aadak	t_e, c
+c1c9ox	gözün ve ışığın denizden yüksekliği (m)
+3rs5oa	yankının dönüş süresi (s) ve ışık hızı (m/s)
+1lv04hv	Seyir
+i97emq	Kısa bir yolda mesafe ve rota
+1rrggs0	doğu = Δλ · cos φ_m
+192jl2	mesafe = √(Δφ² + doğu²)
+o79wwd	tan(rota) = doğu / Δφ
+u14xtl	Bir enlem dakikası bir deniz milidir. Enlem daireleri kutuplara doğru enlemin kosinüsüyle küçülür; boylam dakikası da onlarla birlikte kısalır. Geriye dik açılı bir üçgen kalır.
+k7fdsz	Pusuladan gerçek rotaya
+1xiopip	gerçek = C + d_e + v_e
+1uhwpsw	Pusula iğnesi, basitçe toplanan iki açı kadar sapar: biri geminin çeliğinden, öteki dünyadan gelir. Doğu artı, batı eksidir.
+2v00vn	Ufka olan mesafe
+14c71he	ufuk = 2,08 · √h_e
+h2sdqe	Bakış çizgisi dünyaya değer ve oradaki yarıçapla dik açı yapar. Pisagor √(2 · R · h) verir; deniz mili olarak 1,93 · √h. Hava ışığı biraz aşağı büker, bu da onu 2,08 yapar.
+n8915v	Radarla mesafe
+t3kzqm	mesafe = c · t_e / 2
+1pj719n	Darbe ışık hızıyla gider ve döner, bu yüzden sürenin yarısı sayılır. Bir deniz mili, saniyenin milyonda 12,4’ü kadar sürer.
+ks60uf	GNSS ve GPS
+f7igbf	Uyduyla seyir. GPS Amerikan sistemidir; ötekiler Galileo, GLONASS ve BeiDou’dur. Alıcı, en az dört uydudan gelen sinyallerin ne kadar sürdüğünü ölçer ve mevkisini hesaplar.
+5y3j88	Mevki (fiks)
+8k5559	Geminin, dışındaki şeylerden bulunan yeri: kerterizler, radar mesafeleri, uydular ya da yıldızlar.
+1e8cuyi	Geminin nerede olması gerektiğini bilinen son mevkiden, rotadan, hızdan ve zamandan hesaplamak. Rüzgâr ve akıntı hesaba katılmaz, bu yüzden hata büyür.
+g00ad6	Doğal sapma (varyasyon)
+1g4habe	Gerçek kuzey ile manyetik kuzey arasındaki açı. Yerden yere değişir ve yıllar içinde yavaşça kayar. Haritada yazar.
+fpp6mq	Enlem: kuzey ya da güney
+t8pysk	h_e, h_f
+12mkkvx	ışık 2,08 · (√h_e + √h_f) mesafede görünür

@@ -144,6 +144,10 @@ TERMS = [
     ('radar-arpa', 'Radar and ARPA', 'Radar sends out radio pulses and shows their echoes from ships, land and buoys. ARPA (automatic radar plotting aid) follows each echo and works out its course, speed and how close it will pass.', ['bridgeplan', 'side', 1], ['radar', 'radars', 'ARPA']),
     ('ecdis', 'ECDIS', 'Electronic chart display and information system: official charts on a screen with the ship\'s position on top. It warns of shallow water along the planned route. Most ships now sail without paper charts.', ['bridgeplan', 'side', 2], ['ECDIS', 'electronic chart']),
     ('gyro', 'Gyro compass', 'A compass built around a fast-spinning wheel that lines itself up with the earth\'s axis, so it points to true north, not to magnetic north. It feeds the autopilot, radar and ECDIS.', None, ['gyro compass', 'gyrocompass', 'gyro']),
+    ('gnss', 'GNSS and GPS', 'Navigation by satellite. GPS is the American system; others are Galileo, GLONASS and BeiDou. A receiver measures how long signals from at least four satellites take, and works out its position.', None, ['GNSS', 'GPS']),
+    ('position-fix', 'Fix', 'A position of the ship found from things outside her: bearings, radar distances, satellites or stars.', None, ['position fix']),
+    ('dead-reckoning', 'Dead reckoning', 'Working out where the ship should be from her last known position, her course, her speed and the time. Wind and current are left out, so the error grows.', None, ['dead reckoning']),
+    ('variation', 'Magnetic variation', 'The angle between true north and magnetic north. It differs from place to place and changes slowly over the years. The chart gives it.', None, ['magnetic variation', 'variation']),
     ('autopilot', 'Autopilot', 'Steers the ship by itself on a set heading or along a planned track, moving the rudder in small steps. A person takes over in busy or narrow waters.', ['bridgeplan', 'side', 5], ['autopilot']),
     ('ais', 'AIS', 'Automatic identification system: a radio on every large ship that sends its name, position, course and speed every few seconds. Other ships and the coast see them on their screens.', ['bridgeplan', 'side', 10], ['AIS']),
     ('gmdss', 'GMDSS', 'Global Maritime Distress and Safety System: the radios, satellite links and rules that let a ship in trouble raise the alarm from anywhere and reach the rescue services.', ['bridgeplan', 'side', 19], ['GMDSS']),
@@ -197,7 +201,7 @@ if __name__ == '__main__':
     s = re.sub(r'\n  /\*G:bridge\*/.*?/\*end G:bridge\*/', '', s, flags=re.S)
     a = s.index('const GLOSS = [')
     e = s.index('\n];', a)
-    if not s[:e].rstrip().endswith(','):
+    if not re.sub(r'/\*[^*]*\*/', '', s[a:e]).rstrip().endswith(','):
         s = s[:e] + ',' + s[e:]
         e += 1
     s = s[:e] + '\n  /*G:bridge*/\n' + '\n'.join(gloss_line(t) for t in TERMS) + '\n  /*end G:bridge*/' + s[e:]
