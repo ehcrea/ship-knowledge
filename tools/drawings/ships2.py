@@ -455,14 +455,16 @@ def tallship():
         fr = face == 'front'
         v = ek.View('tal' + ('F' if fr else 'R'), face, 246)
         half, yd, yk = 96, 184, 300
-        dd = ek.section_d(CX, yd, yk, half, 30, dr=40, flare=0)
+        dd = f'M{CX-half} {yd} V240 C{CX-half} 278 {CX-44} 292 {CX} {yk} C{CX+44} 292 {CX+half} 278 {CX+half} 240 V{yd} Z'
         v.hull_d = dd
-        sail = '#F6F1E4'
         rig = ''
-        for y, hw in [(40, 70), (66, 86), (94, 104), (124, 120), (156, 136)]:
+        YD = [(40, 70), (66, 86), (94, 104), (124, 120), (156, 136)]
+        for (y, hw), (y2, h2) in zip(YD, YD[1:] + [(182, 134)]):
+            rig += f'<path d="M{CX-hw} {y+3} H{CX+hw} Q{CX+(hw+h2)/2+5:g} {(y+y2)/2+4:g} {CX+h2-4} {y2-2} Q{CX} {y2-12} {CX-h2+4} {y2-2} Q{CX-(hw+h2)/2-5:g} {(y+y2)/2+4:g} {CX-hw} {y+3} Z" fill="url(#tls)" stroke="#6B5B45" stroke-width=".8"></path>'
             rig += f'<rect x="{CX-hw-4}" y="{y}" width="{2*hw+8}" height="4" rx="2" fill="#5A4632"></rect>'
-            rig += f'<path d="M{CX-hw} {y+4} Q{CX} {y+14} {CX+hw} {y+4} L{CX+hw+6} {y+10} Q{CX} {y+20} {CX-hw-6} {y+10} Z" fill="{sail}" stroke="#6B5B45" stroke-width=".8"></path>'
-        v.add(f'<path d="M{CX} 8 V184" stroke="#5A4632" stroke-width="8"></path>{rig}'
+        grad = '<defs><linearGradient id="tls" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#DDD4BD"></stop><stop offset=".3" stop-color="#FBF7EC"></stop><stop offset=".7" stop-color="#F6F1E4"></stop><stop offset="1" stop-color="#D3C9B0"></stop></linearGradient></defs>'
+        mast = f'<path d="M{CX} 8 V184" stroke="#5A4632" stroke-width="8"></path>'
+        v.add(grad + (mast + rig if fr else rig + mast) +   # the sails hang before the mast
               f'<path d="M{CX} 112 L{CX-96} 184 M{CX} 112 L{CX+96} 184 M{CX} 112 L{CX-80} 184 M{CX} 112 L{CX+80} 184" stroke="#2B2A28" stroke-width="1.2"></path>'
               + ''.join(f'<path d="M{CX-96*(y-112)/72:.1f} {y} H{CX-80*(y-112)/72:.1f} M{CX+80*(y-112)/72:.1f} {y} H{CX+96*(y-112)/72:.1f}" stroke="#2B2A28" stroke-width=".6"></path>' for y in range(124, 184, 10))
               + f'<rect x="{CX-16}" y="108" width="32" height="5" fill="#3B2E20"></rect>')
@@ -783,7 +785,7 @@ def ctv():
     def end(face):
         fr = face == 'front'
         v = ek.View('ctv' + ('F' if fr else 'R'), face, 246)
-        dd = (f'M{CX-120} 190 H{CX+120} V230 Q{CX+118} 268 {CX+96} 270 Q{CX+76} 268 {CX+72} 236 H{CX-72} Q{CX-76} 268 {CX-96} 270 Q{CX-118} 268 {CX-120} 230 Z')
+        dd = (f'M{CX-120} 190 H{CX+120} V236 Q{CX+117} 264 {CX+98} 271 Q{CX+77} 262 {CX+73} 236 L{CX+67} 212 H{CX-67} L{CX-73} 236 Q{CX-77} 262 {CX-98} 271 Q{CX-117} 264 {CX-120} 236 Z')
         v.hull_d = dd
         v.add(f'<path d="M{CX-80} 190 L{CX-80} 126 H{CX+80} L{CX+80} 190 Z" fill="#F3F0E8" {ek.S} stroke-width="1.4"></path>')
         v.add(f'<path d="M{CX-72} 134 H{CX+72} L{CX+70} 160 H{CX-70} Z" fill="#1C3A4F"></path>' if fr else ''.join(f'<rect x="{x}" y="136" width="26" height="22" fill="#1C3A4F"></rect>' for x in (CX - 62, CX - 13, CX + 36)))
@@ -791,9 +793,9 @@ def ctv():
         v.add(f'<path d="{dd}" fill="#E07B2A"></path><path d="{dd}" fill="#2B2A28" clip-path="url(#bw{v.k})"></path><path d="{dd}" fill="none" {ek.S} stroke-width="1.6"></path>')
         v.add(ek.rail(CX - 116, CX + 116, 190, 12))
         if fr:
-            v.add(f'<rect x="{CX-40}" y="168" width="80" height="80" rx="18" fill="#2B2A28" {ek.S} stroke-width="1.4"></rect><path d="M{CX-30} 180 H{CX+30} M{CX-30} 236 H{CX+30}" stroke="#4A4A48" stroke-width="2"></path>'
+            v.add(f'<rect x="{CX-48}" y="166" width="96" height="58" rx="14" fill="#2B2A28" {ek.S} stroke-width="1.4"></rect><path d="M{CX-38} 178 H{CX+38} M{CX-38} 195 H{CX+38} M{CX-38} 212 H{CX+38}" stroke="#4A4A48" stroke-width="2"></path>'
                   + ek.foam_bow(CX - 96, 246, 26) + ek.foam_bow(CX + 96, 246, 26))
-            S_(v, (1, CX - 40, 168, 80, 80, [CX, 208]), (3, CX - 80, 120, 160, 70, [CX - 60, 150]), (9, CX - 22, 84, 44, 36, [CX + 40, 96]), (10, CX - 120, 230, 50, 40, [CX - 130, 256]))
+            S_(v, (1, CX - 48, 166, 96, 58, [CX, 208]), (3, CX - 80, 120, 160, 70, [CX - 60, 150]), (9, CX - 22, 84, 44, 36, [CX + 40, 96]), (10, CX - 120, 230, 50, 40, [CX - 130, 256]))
         else:
             v.add(''.join(f'<rect x="{CX+dx-12}" y="236" width="24" height="18" rx="4" fill="#8E9CA5" {ek.S} stroke-width="1"></rect><circle cx="{CX+dx}" cy="245" r="6" fill="#0B2233"></circle>' for dx in (-96, 96))
                   + ek.foam_stern(CX - 96, 246, 26) + ek.foam_stern(CX + 96, 246, 26))

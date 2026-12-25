@@ -221,7 +221,8 @@ def fishing(v):
     v.funnel(528, 34, 14, 11, dot=[545, C])
     v.house(556, 158, 70, 12, tiers=1, front=False, dot=[600, C + 50])
     v.house(570, 140, 52, 13, tiers=2, wings=80, dot=[660, C])
-    v.rect(718, C - 82, 190, 164, DECK2, 30, rx=30, dot=[800, C + 40])
+    v.add(f'<path d="M718 93 C826 98 884 140 884 186 C884 232 826 274 718 279 Z" fill="{DECK2}" stroke="{N}" stroke-width="1.5"></path>')   # the forecastle deck follows the hull
+    v.spot(30, 718, C - 90, 166, 180, dot=[800, C + 40])
     v.chidden(166, 172, 70, 4, dot=[300, C + 60])
     v.chidden(206, 88, 34, 6, dot=[250, C + 20])
     v.hline(346, hb - 10, 5, dot=[346, C + 80])
@@ -788,8 +789,8 @@ def fastcat(v):
         v.hidden(842, y - 10, 36, 20, 11 if y < C else None, dot=[860, C - 106])
         v.hidden(62, y - 6, 22, 12, None)
     v.spot(12, 62, C + 70, 22, 12, dot=[73, C + 100])
-    v.chidden(96, 82, 28, 3, dot=[137, C + 40], cy=C + 76)
-    v.chidden(170, 22, 16, 4, dot=[181, C + 40], cy=C - 76)
+    v.chidden(118, 82, 28, 3, dot=[159, C + 40], cy=C + 76)
+    v.chidden(98, 22, 16, 4, dot=[109, C + 40], cy=C - 76)
 
 
 @ship

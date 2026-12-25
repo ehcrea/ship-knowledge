@@ -190,7 +190,7 @@ ffc = masked(k, W, d, f'''
 {hull(k, d, W, top='#E9E4D6', bottom='#2F5468', boot='#B8441A')}
 <path d="M70 210 H966" stroke="#B8441A" stroke-width="5" clip-path="url(#hc{k})"></path>
 {cut(k, 96, 214, 150, 40)}
-{diesel(102, 218, 66, 32, 'right')}{gearbox(172, 224, 16, 24)}
+{gearbox(101, 224, 16, 24)}{diesel(122, 218, 66, 32, 'right')}
 <line x1="188" y1="238" x2="246" y2="238" stroke="#4A5A66" stroke-width="3"></line>
 <path d="M140 196 L140 132 Q140 120 160 120 L790 120 Q846 124 880 160 L904 196 Z" fill="#F3F0E8" {STK} stroke-width="1.5"></path>
 <path d="M150 140 H820 Q846 144 862 162 H150 Z" fill="#1C3A4F"></path>
@@ -214,8 +214,8 @@ ship('fastcat', 'pass', 'Fast ferry', 'High-speed catamaran ferry', 'Fast ferrie
      [['Speed', '35 to 40 knots'], ['Hull', 'two slender aluminium hulls joined by a bridging deck'], ['Propulsion', 'high-speed diesels driving waterjets']],
      [('Waterjets', 12, 28, 230, 56, 28, 'Pumps that suck water in under the hull and blast it out at the stern. A steering bucket swings the jet sideways or reverses it.'),
       ('Demi-hull', 2, 260, 200, 560, 60, 'One of the two slender hulls. Two narrow hulls make far less wave than one wide hull, which allows the high speed.'),
-      ('Engine room', 11, 96, 214, 82, 40, 'High-speed diesel engines, one in each hull, small and light for their power.'),
-      ('Gearbox', 11, 170, 220, 22, 32, 'Reduces the engine speed to the speed of the waterjet pump.'),
+      ('Engine room', 11, 118, 214, 74, 40, 'High-speed diesel engines, one in each hull, small and light for their power.'),
+      ('Gearbox', 11, 98, 220, 22, 32, 'Reduces the engine speed to the speed of the waterjet pump.'),
       ('Passenger saloon', 3, 150, 136, 470, 30, 'Rows of aircraft-style seats with big windows. Passengers must stay seated at speed.'),
       ('Upper deck lounge', 3, 400, 102, 190, 18, 'A smaller lounge on the upper deck, often with a bar and better seats.'),
       ('Wheelhouse', 13, 622, 92, 222, 28, 'The bridge with a wide view forward. At 40 knots everything happens fast, so the controls are like an aircraft cockpit.'),
