@@ -342,13 +342,14 @@ ship('wtiv', 'off', 'Wind turbine installer', 'Wind turbine installation vessel'
 # ================================================================ SMALL CRAFT
 # ---------------------------------------------------------------- pilot boat
 k, W = 'plt', 236
-d = 'M90 170 L860 170 Q930 170 962 146 Q950 212 900 250 L170 262 Q120 262 100 250 L90 170 Z'
+d = 'M90 170 L560 170 Q800 166 950 132 L914 226 Q900 248 846 254 L170 262 Q120 262 100 250 L90 170 Z'   # straight stem, a hard chine and a deck that rises to the bow
 plt = masked(k, W, d, f'''
 {hull(k, d, W, top='#1C3A4F', bottom='#7A2E1F', boot='#E9E4D6')}
 {cut(k, 170, 186, 250, 54)}{diesel(178, 192, 104, 42, 'left')}{diesel(296, 192, 104, 42, 'left')}
 <line x1="178" y1="226" x2="150" y2="248" stroke="#4A5A66" stroke-width="4"></line>
-<path d="M88 170 H864 Q930 170 962 146" fill="none" stroke="#0B2233" stroke-width="12" stroke-linecap="round"></path>
-<path d="M88 168 H864 Q930 168 960 144" fill="none" stroke="#3B4650" stroke-width="5" stroke-linecap="round"></path>
+<path d="M98 224 H560 Q780 222 930 182" fill="none" stroke="#F3F0E8" stroke-opacity=".5" stroke-width="2.4" clip-path="url(#hc{k})"></path>
+<path d="M88 170 H560 Q800 166 950 132" fill="none" stroke="#0B2233" stroke-width="12" stroke-linecap="round"></path>
+<path d="M88 168 H560 Q800 164 948 130" fill="none" stroke="#3B4650" stroke-width="5" stroke-linecap="round"></path>
 <path d="M420 170 L420 96 Q420 86 432 86 L690 86 Q716 88 740 120 L760 170 Z" fill="#E07B2A" {STK} stroke-width="1.5"></path>
 <path d="M432 100 H690 Q712 102 730 126 H432 Z" fill="#1C3A4F"></path>
 <g stroke="#E07B2A" stroke-width="3">''' + ''.join(f'<line x1="{x}" y1="100" x2="{x}" y2="126"></line>' for x in range(480, 720, 50)) + f'''</g>
@@ -359,14 +360,14 @@ plt = masked(k, W, d, f'''
 <path d="M560 36 h-14 M560 50 h14" stroke="#0B2233" stroke-width="1.6"></path>
 <rect x="566" y="46" width="6" height="6" fill="#E2B13C"></rect>
 {searchlight(668, 76)}
-<rect x="760" y="156" width="120" height="6" fill="#B7A88C" {STK} stroke-width="1"></rect>
-{rails(760, 900, 156, 14)}
+<path d="M764 144 H886 V146 L764 162 Z" fill="#B7A88C" {STK} stroke-width="1"></path>
+{rails(764, 886, 144, 14)}
 <path d="M70 196 H96 V204 H70 Z" fill="#8E9CA5" {STK} stroke-width="1"></path>
 <g stroke="#E2B13C" stroke-width="1.2">''' + ''.join(f'<line x1="{x}" y1="204" x2="{x}" y2="232"></line>' for x in (74, 82, 90)) + ''.join(f'<line x1="72" y1="{y}" x2="92" y2="{y}"></line>' for y in (212, 220, 228)) + f'''</g>
 {rails(100, 410, 170, 10)}
 {prop(150, 252, .7)}{rudder(108, 238, 26)}
 ''')
-plt = sea(plt, W, stern=86, bow=950)
+plt = sea(plt, W, stern=86, bow=934)
 ship('pilotboat', 'small', 'Pilot boat', 'Pilot boat', 'Pilot boats',
      'A fast, very seaworthy boat that brings the pilot out to a ship and takes another one home. It runs alongside the moving ship, and the pilot climbs over from the foredeck onto the pilot ladder.',
      [['Length', 'about 15 to 25 m'], ['Speed', 'about 25 knots'], ['Works in', 'any weather, day and night']],
@@ -384,11 +385,12 @@ ship('pilotboat', 'small', 'Pilot boat', 'Pilot boat', 'Pilot boats',
 
 # ---------------------------------------------------------------- SAR lifeboat
 k, W = 'sar', 240
-d = 'M70 180 L880 180 Q940 176 966 154 Q954 220 900 258 L150 266 Q100 264 84 248 Z'
+d = 'M70 180 L700 180 Q860 178 964 136 Q954 214 880 256 L150 266 Q100 264 84 248 Z'
 sar = masked(k, W, d, f'''
 {hull(k, d, W, top='#1C3A4F', bottom='#7A2E1F', boot='#E9E4D6')}
 {cut(k, 190, 196, 180, 50)}{diesel(196, 202, 78, 40, 'left')}{diesel(284, 202, 78, 40, 'left')}
-<path d="M68 180 H882 Q940 176 964 152" fill="none" stroke="#0B2233" stroke-width="9" stroke-linecap="round"></path>
+<path d="M742 178 Q766 146 836 144 Q910 142 958 136 Q860 176 742 178 Z" fill="#2F5468" {STK} stroke-width="1.4"></path>
+<path d="M68 180 H700 Q860 178 962 136" fill="none" stroke="#0B2233" stroke-width="9" stroke-linecap="round"></path>
 <path d="M380 180 L380 118 Q380 100 400 98 L660 96 Q700 98 720 130 L740 180 Z" fill="#E07B2A" {STK} stroke-width="1.5"></path>
 <g fill="#1C3A4F"><circle cx="560" cy="150" r="6"></circle><circle cx="590" cy="150" r="6"></circle><circle cx="620" cy="150" r="6"></circle><circle cx="650" cy="150" r="6"></circle></g>
 <path d="M470 110 H660 Q690 112 706 132 H470 Z" fill="#1C3A4F"></path>
@@ -475,7 +477,7 @@ def spray(x, y, dx, h):
             f'<path d="M{x} {y} Q{x+dx*.5} {y-h} {x+dx} {y+60}" fill="none" stroke="#BFE0EE" stroke-width="2" stroke-linecap="round"></path>')
 
 
-d = 'M70 176 L860 176 Q930 172 962 152 Q950 214 900 254 L160 262 Q110 262 92 248 Z'
+d = 'M70 176 L800 176 Q900 174 954 144 Q962 200 930 242 Q918 256 886 257 L160 262 Q110 262 92 248 Z'
 fib = masked(k, W, d, f'''
 {hull(k, d, W, top='#B8241A', bottom='#1C3A4F', boot='#E9E4D6')}
 {cut(k, 150, 190, 300, 56)}
@@ -493,6 +495,7 @@ fib = masked(k, W, d, f'''
 {spray(346, 42, 380, 70)}
 <path d="M800 176 V160 L822 150 L825 156 L806 164" fill="#C9A34E" {STK} stroke-width="1"></path>
 <rect x="794" y="170" width="16" height="6" fill="#4A5A66"></rect>
+<path d="M716 176 L728 163 Q880 162 955 134 L954 145 Q900 174 800 176 Z" fill="#B8241A" {STK} stroke-width="1.4"></path>
 {spray(824, 152, 150, 40)}
 <g fill="#E2B13C" {STK} stroke-width=".8"><rect x="200" y="166" width="8" height="10"></rect><rect x="216" y="166" width="8" height="10"></rect><rect x="720" y="166" width="8" height="10"></rect></g>
 {searchlight(640, 74)}

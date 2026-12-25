@@ -1009,7 +1009,7 @@ def hopper():
             v.rect(x - 8, C - 40, 16, 80, '#C6BFAF', 4 if x < 300 else None, dot=[262, C + 50])
         v.house(62, 150, 66, 7, tiers=2, dot=[100, C + 40])
         v.rect(84, C - 44, 110, 88, tk.ROOF, 6, dot=[160, C - 20])
-        v.funnel(214, 22, 12, 8, dot=[225, C + 40])
+        v.funnel(214, 22, 12, 8, cy=C + 40, dot=[225, C + 40])
         v.winch(906, 26, 12, 10, cy=C + 30, dot=[920, C + 30])
         v.chidden(70, 150, 40, 9, dot=[145, C - 60])
         v.rudder(64, 28, n=12, dot=[72, C + 34])
