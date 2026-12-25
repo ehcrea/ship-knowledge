@@ -425,3 +425,18 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
 - **Exercises 16 and 17**, with "Show me", linked from `docking` and `propulsion`. The tanker's takes over nine minutes, so "Show me" runs it at ×4.
 - **Picture:** 6,944 triangles for the tug and 11,504 for the tanker, made when she is first chosen. Drawing time on an Apple M3 (`SAIL.bench`), yacht,
   coaster, tug and tanker: 3.5, 3.8, 3.8 and 3.8 ms at 2880×1800 High. A phone was not measured.
+
+### Session 11 (26 December 2026): a display like a ship's bridge
+
+- **What was weak:** the values stood in a plain text table, most buttons had a sign but no word, the rudder slider had no scale, the engine lever
+  showed no figure, the menu hid its choices behind buttons that had to be pressed again and again, and pale buttons were hard to see on clouds.
+- **Instruments:** a compass tape at the top with the heading, the wind and the goal of the exercise; a wind dial with degrees and red and green
+  close-hauled sectors; large figures with small units; a rudder indicator, red to port and green to starboard; an engine lever with its order in
+  per cent. The map in full screen has rings at 500 and 1,000 m and a dashed line to where she will be in three minutes. At night the instruments dim.
+- **Buttons and menus:** one dark style, words under the signs where there is room, the name of the view on its button, and every choice of vessel,
+  wind, weather and time of day in sight. The vessel can also be chosen in the start box. A bar shows the steps of an exercise, and a warning gets an
+  amber edge.
+- **Layout:** `layout()` still decides every place from measured sizes. New classes: `snug` (620 to 930 px wide) and `small` (up to 760 px). Four
+  vessels, with and without an exercise, in and out of full screen, at eight sizes and in four languages: nothing overlaps or runs over its edge.
+- **What is simplified:** on a phone in the page, the tape, the small values and the words under the signs are left out; most of them come back in
+  full screen, the words do not. The rudder scale runs to the largest angle of the vessel, not to a fixed 35 degrees.
