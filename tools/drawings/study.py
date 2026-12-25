@@ -20,6 +20,7 @@ from study_environment import ENV_EX, ENV_EX_COUNT
 from study_handling import HND_EX, HND_EX_COUNT
 from study_tides import TID_EX, TID_EX_COUNT
 from study_motions import MOT_EX, MOT_EX_COUNT
+from study_cavfat import CAV_EX, CAV_EX_COUNT
 from study_resist import RSL_CODE, RSL_EX, RSL_EX_COUNT, RSL_TPL
 from study_hydro import HYD_CODE, HYD_EX, HYD_EX_COUNT, HYD_TPL
 from study_prog import PROG_CODE
@@ -107,6 +108,8 @@ REFS = {
     'hogsag': [
         ('IACS Unified Requirement S11', 'Longitudinal strength standard: still-water and wave bending moments.'),
         (EYRES, 'Textbook: hull girder strength and the structure that carries it.'),
+        (CSR, 'Fatigue: a life of at least 25 years in the waves of the North Atlantic.'),
+        ('A. F. Hobbacher, Recommendations for Fatigue Design of Welded Joints and Components (International Institute of Welding)', 'Fatigue classes of welded joints and the rule for adding up damage.'),
     ],
     'shipbuild': [
         (EYRES, 'Textbook: shipyards, blocks, welding and launching.'),
@@ -210,6 +213,7 @@ SRC = {
     'LRD': ('Lloyd’s Register, Rules for the Construction and Classification of Floating Docks', 'Strength, stability and equipment of floating docks.'),
     'MEG': ('OCIMF, Mooring Equipment Guidelines (MEG4)', 'Design and safe use of mooring lines, winches and fittings.'),
     'ROWE': ("R. W. Rowe, The Shiphandler's Guide (The Nautical Institute)", 'Textbook: pivot point, turning, berthing and anchoring.'),
+    'CARL': ('J. S. Carlton, Marine Propellers and Propulsion (Butterworth-Heinemann)', 'Textbook: propellers, cavitation, noise and vibration.'),
     'MOLL': ('A. F. Molland, S. R. Turnock and D. A. Hudson, Ship Resistance and Propulsion (Cambridge University Press)', 'Textbook: friction, waves, propellers and power.'),
     'STEER': ('SOLAS, Chapter II-1, Regulation 29', 'Steering gear: how fast and how far it must turn the rudder.'),
     'MANO': ('IMO Resolution MSC.137(76)', 'Standards for ship manoeuvrability: turning circle, stopping and keeping course.'),
@@ -267,7 +271,7 @@ errv IAM LSA
 hopper LONDON DR68
 floatingdock LRD EYR
 docking HENS MEG ROWE
-propulsion MOLL STEER
+propulsion MOLL CARL STEER
 turning MANO ROWE
 anchoring URA ROWE
 locks PIANC
@@ -391,16 +395,16 @@ function exOf(id) {
             t('Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.')], ans: m, dec: 0, unit: 't' }; }
     ]
   };
-  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id));
+  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id), exCavFat(id));
 }
 """
 
 EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions']
-EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT
+EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT + CAV_EX_COUNT
 
 
 def ex_js():
-    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n'
+    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n' + CAV_EX.strip() + '\n'
 
 
 def hs_js():

@@ -4669,3 +4669,106 @@ ryge0d	Gemiyle karşılaşan iki dalga tepesi arasındaki süre. Dalgalara, gemi
 twwlv9	3B model yüklenemedi. Bağlantını kontrol et, sonra yeniden 3B model'i seç.
 1vayxre	Yük indirilmiş
 1pmf628	Üst güverteler yok
+13lnrth	Kavitasyon
+1i963j3	Su sıcakken kaynar, ama basınç yeterince düşükse de kaynar. 15 °C'de bu basınç yaklaşık 1,7 kPa'dır: hava basıncının altmışta biri. Hızlı ve ağır yüklü bir kanadın emme tarafında basınç bu kadar düşebilir. Su buharı kabarcıkları oluşur: kavitasyon. Bir an sonra daha yüksek basınca gelirler ve sert bir darbeyle çökerler.
+1e9dwp3	Gürültü, titreşim ve oyuklar
+12siusv	Çöken kabarcıklar gürültü yapar, kıçı titretir ve kanatta küçük oyuklar açabilir. Kavitasyon çok fazlaysa itme kuvveti de düşer. Bu yüzden yük dağıtılır: yavaş dönen büyük bir pervane, yeterli kanat alanı ve geriye kıvrık kanat uçları. Suyun derinindeki bir pervanenin çevresinde basınç daha yüksektir, bu da yardımcı olur.
+pqm58e	Yorulma
+1swn5ya	Bir ataşı ileri geri bükersen kırılır, oysa tek bir bükme ona zarar vermez. Gemideki çelik de aynı şekilde, çok daha küçük yükler altında çatlayabilir: yorulma. Gemi 25 yılda yaklaşık 80 milyon dalgayla karşılaşır ve her biri güverteyi gerer ve sıkıştırır. Çatlaklar gerilmenin yığıldığı yerde, bir ambar ağzının köşesinde ya da bir kaynağın kenarında başlar ve her dalgada biraz büyür.
+fy6mtf	Çatlakları önlemek
+8nmc4x	Önemli olan, gerilmenin ne kadar değiştiğidir. Değişim yarıya inerse ömür yaklaşık sekiz katına çıkar. Bu yüzden ambar ağzı köşeleri yuvarlatılır, oradaki saclar daha kalındır ve kaynaklar düzgünleştirilir. Tasarımcılar en az 25 yıldaki bütün dalgaların hasarını toplar. Sörveyörler çatlak arar ve küçük bir çatlak büyümeden onarılır.
+yqqs7t	Keskin köşede bir çatlak
+1unecdl	Güvertedeki gerilme: her dalga bir çevrim
+12ucpom	25 yılda yaklaşık 80 milyon dalga
+1y6wgmu	Çatlak her dalgada biraz büyür
+182mxca	Yuvarlak köşe gerilmeyi dağıtır
+1hulqas	Kaynak çatlayana kadar çevrim sayısı
+gj6aik	100 MPa: 1,5 milyon
+y8g8c5	50 MPa: 12 milyon
+wmoqmy	Gerilme aralığının yarısı: sekiz kat ömür
+1aa1ick	Sörveyörler çatlakları zamanında arar
+a60134	Emme tarafı: düşük basınç
+aroihy	Basınç tarafı: yüksek basınç
+cayk1m	Kabarcıklar oluşur
+16phcae	Çökerler
+q3jdx2	Su ne zaman kaynar?
+zguvke	Deniz seviyesi, 101 kPa: 100 °C'de
+1niuoii	En yüksek dağda, 34 kPa: 72 °C'de
+1mfan7t	Kanatta, 1,7 kPa: 15 °C'de
+2zfeuf	Bir pervane kanadının kesiti
+1hum1bf	Küçük ve hızlı: ağır yük
+12996iu	Büyük ve yavaş: yük dağılır
+1tg6akl	Gürültü ve titreşim
+16scsig	Kanatlarda oyuklar
+mykm0r	Daha fazla kanat alanı
+7g0do	Geriye kıvrık kanat uçları
+1xr3ffe	Yorulma: Kuzey Atlantik dalgalarında en az 25 yıllık ömür.
+1ub9hkv	A. F. Hobbacher, Recommendations for Fatigue Design of Welded Joints and Components (International Institute of Welding)
+4slw73	Kaynaklı bağlantıların yorulma sınıfları ve hasarı toplama kuralı.
+1vmgx5s	J. S. Carlton, Marine Propellers and Propulsion (Butterworth-Heinemann)
+t6iecc	Ders kitabı: pervaneler, kavitasyon, gürültü ve titreşim.
+1go9n0k	{D} m çapında bir pervane dakikada {n} devir yapıyor. Şaftı suyun {h} m altında ve su pervaneye {v} m/s hızla geliyor. Yarıçapın {r} katındaki kavitasyon sayısını bul. Hava basıncı {a} kPa, buhar basıncı {e} kPa ve ρ = {d} t/m³.
+yctv5h	Üstteki suyun basıncı: {d} × {g} × {h} = {w} kPa.
+u4dooa	Su kaynamadan önceki pay: {a} + {w} − {e} = {p} kPa.
+1jxw7g0	Kanat {r} × π × {D} × {n} ÷ 60 = {u} m/s hızla döner.
+1g18qrp	Hareketli suyun basıncı: {k} × {d} × ({v}² + {u}²) = {q} kPa.
+1l82ouj	Kavitasyon sayısı = {p} ÷ {q} = {s}.
+hg7xvr	Bu sayı ne kadar düşükse kanat o kadar erken kavitasyon yapar. Daha derin bir şaft sayıyı yükseltir, daha hızlı kanatlar düşürür.
+yyiy90	Tek pervaneli bir gemiye {T} kN itme kuvveti gerekiyor. Pervane {D} m çapında ve {z} kanatlı. Şaftta basınç, buhar basıncının {p} kPa üstünde. Keller formülü hangi kanat alanı oranını ister?
+nszxpz	Keller: alan oranı = (1,3 + 0,3 × kanat sayısı) × T ÷ (basınç payı × D²) + 0,2, tek pervaneli gemi için.
+14rn5cg	{i} + {j} × {z} = {c}.
+1uf760m	{p} × {D}² = {b} kN.
+8copl1	{c} × {T} ÷ {b} + {k} = {x} + {k} = {A}.
+13wvfu2	Oran, bütün kanatların alanını tam daireyle karşılaştırır. Daha fazla alan kavitasyonu küçük tutar ama sürtünmeyi artırır; bu yüzden tasarımcılar gerekenden çok fazlasını almaz.
+aovwv3	Yorulma sınıfı {C} olan kaynaklı bir bağlantı, {C} MPa gerilme aralığında 2 milyon çevrime dayanır. Aralık {q} MPa ise kaç milyon çevrime dayanır?
+189u854	Kaynaklı çelikte ömür üçüncü kuvvetle değişir: N = 2 milyon × (sınıf ÷ gerilme aralığı)³.
+wyr6t7	{C} ÷ {q} = {r}.
+1aaoc96	N = 2 × {r}³ = {N} milyon çevrim.
+1q79jda	Gerilme aralığı, en düşük gerilmeden en yükseğe kadar olan bütün adımdır. Yarıya indirirsen ömür sekiz katına çıkar.
+pihal2	milyon çevrim
+jiolnc	{C} sınıfı kaynaklı bir bağlantı her yıl normal dalgalarda {a} MPa'lık {n} milyon, fırtınalarda {b} MPa'lık {m} milyon çevrim görüyor. Miner kuralına göre kaç yıl sonra çatlak beklenir?
+1k4leh3	{a} MPa'da ömür: 2 × ({C} ÷ {a})³ = {A} milyon çevrim. {b} MPa'da ömür: 2 × ({C} ÷ {b})³ = {B} milyon.
+ojb37k	Normal dalgalar bir yılda ömrün {n} ÷ {A} = {x} kadarını harcar.
+bwk7ar	Fırtınalar {m} ÷ {B} = {y} kadarını harcar.
+1sa79c2	Birlikte yılda {s}, yani ömür 1 ÷ {s} = {Y} yıl.
+1m9136g	Fırtınalar az çevrim ama çok hasar getirir. Tasarımcı en az 25 yıl ister. Sonuç daha azsa bağlantıya daha iyi bir biçim ya da daha kalın sac verilir.
+99n4xp	yıl
+18k70q5	Kavitasyon kabarcıklarının içinde ne vardır?
+7z11zf	Su buharı, çünkü basınç çok düşüktür
+18pdmmm	Yüzeyden emilen hava
+xew87r	Makinenin egzoz gazı
+1h405dd	Basınç yeterince düştüğünde su soğukken bile kaynar.
+1bxsq48	Ambar ağzının köşeleri neden yuvarlatılır?
+8ijj1q	Keskin köşede gerilme toplanır ve çatlaklar orada başlar
+w5shp3	Mürettebat yaralanmasın diye
+1gwcml8	Ambar ağzını hafifletmek için
+1qlvbs8	Her dalga gerilmeyi değiştirir. Gerilmenin keskin bir köşede yığıldığı yerde yorulma çatlağı başlayabilir.
+6tb9rx	Buhar basıncı
+l2wtqt	Suyun kaynadığı basınç. Su soğudukça düşer: 15 °C'de yaklaşık 1,7 kPa.
+1p877mc	Gerilme aralığı
+1gr0peu	Bir çevrimde en düşük gerilmeden en yükseğe kadar olan bütün adım, MPa olarak.
+bgw5wg	Δσ, C_f
+7myulo	bir çevrimin gerilme aralığı ve bağlantının yorulma sınıfı (MPa)
+1g6xqqh	N, n_i
+1saxc39	bağlantı çatlayana kadarki çevrim sayısı ve gerçekte gördüğü çevrim sayısı
+ycvjy8	σ_n, p_v
+1syftf5	kavitasyon sayısı (birimsiz) ve suyun buhar basıncı (kPa)
+1tnvz3y	h_s, D_p, z
+i5y1mu	şaftın derinliği (m), pervanenin çapı (m) ve kanat sayısı
+cx23u6	Kavitasyon sayısı
+bssl3o	σ_n = (p_hava + ρ · g · h_s − p_v) / (½ · ρ · V²)
+1vxz7er	V² = v_a² + (0,7 · π · D_p · n_s)²
+1v0gzer	Çizginin üstünde, su kaynamadan önce kaybedebileceği basınç vardır. Altında hareketli suyun basıncı vardır; kanatta basıncın ne kadar düşeceğini bu belirler. V, kanadın yarıçapın 0,7 katındaki su içindeki hızıdır; bu yer bütün kanadı temsil eder.
+1fz4wp4	Kanat alanı (Keller)
+9bbt84	Teoriden değil, deneylerden gelen bir kural. İtme kuvvetinin kanat alanına bölümü, kanatların iki yüzü arasındaki ortalama basınç farkıdır. Bu, p − p_v payının küçük bir kısmı kalmalıdır. Son sayı tek pervane için 0,2'dir; iki pervaneli gemilerde daha küçüktür.
+jbwog6	Bir kaynağın yorulma ömrü
+1s3l26v	N = 2 · 10⁶ · (C_f / Δσ)³
+131l8w9	Kaynaklı bağlantı deneylerinde gerilme aralığı ve çevrim sayısı logaritmik ölçekte çizilince düz bir çizgi çıkar. Eğimi 3. kuvveti verir. C_f sınıfı, bağlantının 2 milyon çevrim dayandığı aralıktır. Küçük aralıklarda gerçek eğri daha yatıktır, yani bu hesap güvenli taraftadır.
+1uvqw8g	Hasarı toplama (Miner)
+1yxrw10	Σ n_i / N_i ≤ 1
+ainsb8	Bir bağlantı bir büyüklükteki N_i çevrime dayanıyorsa, n_i tanesi ömrün n_i / N_i kısmını harcar. Bütün büyüklüklerin kısımlarını topla: 1'de çatlak beklenir. Dalgaların sırası hesaba katılmaz, bu yüzden bu bir tahmindir.
+6d6vmb	Her yük küçük olsa bile, yükün tekrar tekrar değişmesiyle çelikte büyüyen çatlaklar. Gemide her dalga bir çevrim sayılır.
+1hofkt9	Pervane kanadında basıncın çok düştüğü yerde oluşan su buharı kabarcıkları. Çökerken gürültü yapar, gemiyi titretir ve kanada zarar verebilirler.
+1jdoui5	A_E, A_c
+2omlx4	bütün pervane kanatlarının ve tam dairenin alanı (m²)
+bdpob4	A_E / A_c = (1,3 + 0,3 · z) · T_p / ((p − p_v) · D_p²) + 0,2

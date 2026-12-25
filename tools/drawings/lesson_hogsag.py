@@ -1,4 +1,4 @@
-"""How it works: hogging and sagging (an-hog). Weight and buoyancy, hogging, sagging, the hull girder."""
+"""How it works: hogging and sagging (an-hog). Weight and buoyancy, hogging, sagging, the hull girder, fatigue, keeping cracks away (study plan 3.5)."""
 import math
 from lessonkit import N, SKY, SEA, WAVE, CREAM, RUST, STEEL, ORANGE, labels, step_css, arrow, wrap_svg, install
 
@@ -101,20 +101,50 @@ def inset():
     return ''.join(o)
 
 
+def plate(corner):
+    """A piece of deck with the corner of a hatch in it, sharp (0) or rounded (radius)."""
+    c = corner
+    hole = f'M290,26 H450 V{100 - c} Q450,100 {450 - c},100 H290 Z' if c else 'M290,26 H450 V100 H290 Z'
+    return (f'<rect x="290" y="26" width="290" height="116" fill="{STEEL}" stroke="{N}" stroke-width="1.4"></rect>'
+            f'<path d="{hole}" fill="#22333D" stroke="{N}" stroke-width="1.4"></path>')
+
+
+def fatigue():
+    """Step 5: a crack at a hatch corner, and the stress that goes up and down with every wave."""
+    wave5 = 'M' + ' L'.join(f'{640 + i * 4} {84 - 40 * math.sin(i * 4 / 320 * 8 * math.pi):.1f}' for i in range(81))
+    return ('<g class="o5" style="--d: .5s">' + f'<rect x="266" y="10" width="716" height="168" rx="10" fill="{CREAM}" stroke="{N}" stroke-width="1.6"></rect>' + plate(0)
+            + f'<path class="hs-crack" pathLength="100" d="M450,100 L464,108 L472,105 L488,117 L498,115 L514,127" fill="none" stroke="{RUST}" stroke-width="3.4" stroke-linejoin="round"></path>'
+            f'<path d="M640,84 H966 M640,30 V138" stroke="{STEEL}" stroke-width="1.6"></path><path class="hs-sn" pathLength="100" d="{wave5}" fill="none" stroke="{RUST}" stroke-width="3"></path></g>')
+
+
+def longer():
+    """Step 6: a rounded corner, and the life of a welded joint against the stress range (both axes logarithmic)."""
+    X, Y = lambda n: 650 + (math.log10(n) - 5) * 85, lambda q: 138 - (math.log10(q) - 1.35) * 104
+    life = lambda q: 2e6 * (90 / q) ** 3
+    o = ['<g class="o6" style="--d: .5s">', f'<rect x="266" y="10" width="716" height="168" rx="10" fill="{CREAM}" stroke="{N}" stroke-width="1.6"></rect>', plate(44),
+         f'<path d="M650,24 V138 H966" fill="none" stroke="{STEEL}" stroke-width="1.6"></path>',
+         f'<path d="M{X(life(230)):.1f},{Y(230):.1f} L{X(life(25)):.1f},{Y(25):.1f}" stroke="{N}" stroke-width="3" stroke-linecap="round"></path>']
+    for q in (100, 50):
+        o.append(f'<path d="M650,{Y(q):.1f} H{X(life(q)):.1f} V138" fill="none" stroke="{RUST}" stroke-width="1.6" stroke-dasharray="5 4"></path><circle cx="{X(life(q)):.1f}" cy="{Y(q):.1f}" r="6" fill="{RUST}" stroke="{N}" stroke-width="1.4"></circle>')
+    return ''.join(o) + '</g>'
+
+
 def svg():
     o = [f'<rect x="0" y="0" width="1000" height="440" fill="{SKY}"></rect>',
-         scene('hs-calm', 0), scene('hs-hogg', 1), scene('hs-sagg', -1), arrows(), inset()]
+         scene('hs-calm', 0), scene('hs-hogg', 1), scene('hs-sagg', -1), arrows(), inset(), fatigue(), longer()]
     L = [(500, 40, 'middle', 1, 0.5, 'weight'), (500, 400, 'middle', 1, 3, 'buoy'),
          (500, 40, 'middle', 2, 1, 'hog'), (500, 150, 'middle', 2, 3.5, 'stretch'), (500, 340, 'middle', 2, 3.5, 'squeeze'),
          (500, 40, 'middle', 3, 1, 'sag'), (500, 150, 'middle', 3, 3.5, 'deckSq'), (500, 340, 'middle', 3, 3.5, 'botSt'),
-         (510, 172, 'middle', 4, 2.5, 'flange'), (500, 360, 'middle', 4, 0.5, 'girder'), (500, 408, 'middle', 4, 4, 'calc')]
-    o.append(labels('hs', L))
+         (510, 172, 'middle', 4, 2.5, 'flange'), (500, 360, 'middle', 4, 0.5, 'girder'), (500, 408, 'middle', 4, 4, 'calc'),
+         (435, 166, 'middle', 5, 1.5, 'crack'), (803, 166, 'middle', 5, 2, 'cycle'), (500, 360, 'middle', 5, 3.5, 'waves'), (500, 408, 'middle', 5, 5, 'grow'),
+         (435, 166, 'middle', 6, 1, 'round'), (808, 166, 'middle', 6, 2, 'life'), (762, 66, 'start', 6, 2.5, 'p100'), (838, 98, 'start', 6, 3, 'p50'), (500, 360, 'middle', 6, 3.5, 'half'), (500, 408, 'middle', 6, 5, 'survey')]
+    o.append(labels('hs', L, {k: 'sm' for k in ('crack', 'cycle', 'round', 'life', 'p100', 'p50')}))
     return wrap_svg(''.join(o))
 
 
 S = '.an.an-hog'
 CSS = ''.join([
-    step_css(S, 4),
+    step_css(S, 6),
     f'{S} text.hs-eq{{font-size:40px;font-weight:800;stroke:none}}',
     f'{S} .hs-hogg,{S} .hs-sagg{{opacity:0}}',
     f'@keyframes hs-in{{from{{opacity:0}}to{{opacity:1}}}}@keyframes hs-out{{from{{opacity:1}}to{{opacity:0}}}}',
@@ -122,20 +152,26 @@ CSS = ''.join([
     f'{S}.r3 .hs-hogg{{opacity:0}}{S}.r3 .hs-sagg{{opacity:1}}{S}.c3 .hs-hogg{{animation:hs-out 2.5s 1s both}}{S}.c3 .hs-sagg{{animation:hs-in 2.5s 1s both}}',
     # step 4: the ship keeps flexing between the two, the way it does at sea
     f'{S}.r4 .hs-sagg{{opacity:0}}{S}.r4 .hs-calm{{opacity:1}}',
-    f'{S}.c4 .hs-calm{{opacity:0}}{S}.c4 .hs-hogg{{animation:hs-flex 6s ease-in-out infinite}}{S}.c4 .hs-sagg{{animation:hs-flex 6s -3s ease-in-out infinite}}',
+    ''.join(f'{S}.c{k} .hs-calm{{opacity:0}}{S}.c{k} .hs-hogg{{animation:hs-flex 6s ease-in-out infinite}}{S}.c{k} .hs-sagg{{animation:hs-flex 6s -3s ease-in-out infinite}}' for k in (4, 5, 6)),
+    f'{S} .hs-crack,{S} .hs-sn{{stroke-dasharray:100}}{S}.c5 .hs-crack{{animation:an-draw 7s 1.5s linear both}}{S}.c5 .hs-sn{{animation:an-draw 6s 1.5s linear both}}',
     f'@keyframes hs-flex{{0%,100%{{opacity:1}}40%,60%{{opacity:0}}}}',
 ])
 
-ENTRY = """{ id: 'hogsag', cls: 'an-hog', ms: 9000, words: ['hogging-sagging', 'girder', 'longitudinal'], title: t('Hogging and sagging'), steps: [
+ENTRY = """{ id: 'hogsag', cls: 'an-hog', ms: 9000, words: ['hogging-sagging', 'girder', 'longitudinal', 'fatigue'], title: t('Hogging and sagging'), steps: [
       [t('Weight and buoyancy'), t('Along a ship, weight and buoyancy are never spread the same way. The engine and the cargo press down in some places, while the water pushes up all along the bottom. The difference tries to bend the hull, like a long beam.')],
       [t('Hogging'), t('With a wave crest under the middle and the ends over troughs, the bow and stern lose support and drop. The hull bends with its middle up: hogging. The deck is pulled apart and the bottom is pressed together.')],
       [t('Sagging'), t('With crests at both ends and a trough in the middle, the middle loses support and drops: sagging. Now the deck is squeezed and the bottom is stretched. At sea a ship goes from one to the other with every wave.')],
-      [t('The hull girder'), t('The hull works as one long box girder. Like the flanges of an I-beam, the deck and the bottom carry most of the bending, so they get the thickest plates and run with longitudinals. Before sailing, the loading computer checks that the cargo does not bend the hull too far.')]] },"""
+      [t('The hull girder'), t('The hull works as one long box girder. Like the flanges of an I-beam, the deck and the bottom carry most of the bending, so they get the thickest plates and run with longitudinals. Before sailing, the loading computer checks that the cargo does not bend the hull too far.')],
+      [t('Fatigue'), t('Bend a paper clip to and fro and it breaks, although one bend does no harm. Steel in a ship can crack in the same way, under much smaller loads: fatigue. In 25 years she meets about 80 million waves, and each one stretches and squeezes the deck. Cracks start where the stress piles up, at the corner of a hatch or the edge of a weld, and grow a little with each wave.')],
+      [t('Keeping cracks away'), t('What counts is how much the stress changes. Half the change gives about eight times the life. So hatch corners are rounded, the plates there are thicker, and welds are made smooth. Designers add up the damage of all the waves in at least 25 years. Surveyors look for cracks, and a small one is repaired before it can grow.')]] },"""
 
 LABELS = ("hs_weight: t('Weight presses down'), hs_buoy: t('Buoyancy pushes up'), hs_hog: t('Hogging: a crest under the middle'), "
           "hs_stretch: t('Deck stretched'), hs_squeeze: t('Bottom squeezed'), hs_sag: t('Sagging: crests at both ends'), "
           "hs_deckSq: t('Deck squeezed'), hs_botSt: t('Bottom stretched'), hs_flange: t('Deck and bottom are the flanges'), "
-          "hs_girder: t('The hull is a box girder'), hs_calc: t('The loading computer checks the bending')")
+          "hs_girder: t('The hull is a box girder'), hs_calc: t('The loading computer checks the bending'), "
+          "hs_crack: t('A crack at a sharp corner'), hs_cycle: t('Stress in the deck: one cycle for each wave'), hs_waves: t('About 80 million waves in 25 years'), hs_grow: t('The crack grows a little with each one'), "
+          "hs_round: t('A round corner spreads the stress'), hs_life: t('Number of cycles until a weld cracks'), hs_p100: t('100 MPa: 1.5 million'), hs_p50: t('50 MPa: 12 million'), "
+          "hs_half: t('Half the stress range: eight times the life'), hs_survey: t('Surveyors look for cracks in time')")
 
 if __name__ == '__main__':
-    install('hogsag', 'shipbuild', svg(), CSS, ENTRY, LABELS, 4)
+    install('hogsag', 'shipbuild', svg(), CSS, ENTRY, LABELS, 6)
