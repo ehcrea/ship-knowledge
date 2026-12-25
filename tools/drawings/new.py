@@ -16,14 +16,14 @@ W = 240
 d = ('M64 112 L940 112 Q966 140 970 176 Q972 214 952 246 Q980 258 960 282 Q920 294 860 292 '
      'L170 292 Q120 290 104 266 L66 240 Q52 200 64 112 Z')
 parked = ''.join(jet(x, 70, 62) for x in (290, 360, 430, 500))
-hangar = ''.join(jet(x, 140, 70, '#A9B5BD') for x in (190, 400, 480)) + helicopter(280, 140, 80)
+hangar = ''.join(jet(x, 140, 70, '#A9B5BD') for x in (190, 400, 690)) + helicopter(280, 140, 80)
 carrier = masked(k, W, d, f'''
 {hull(k, d, W, top='#8E9CA5', bottom='#5A2A22', boot='#0B2233')}
 <path d="M40 110 L64 112 L64 140 Z M970 110 L940 112 L966 150 Z" fill="#6F7F89"></path>
 {cut(k, 150, 118, 680, 62)}
 <rect x="150" y="174" width="680" height="6" fill="#4A5A66"></rect>
 {hangar}
-<rect x="600" y="118" width="66" height="62" fill="#C9D3DA"></rect>
+<rect x="544" y="118" width="66" height="62" fill="#C9D3DA"></rect>
 {cut(k, 300, 196, 300, 88)}
 {boiler(318, 212, 34, 62)}{boiler(362, 212, 34, 62)}
 {gas_turbine(410, 224, 90, 46)}{gas_turbine(500, 224, 90, 46)}
@@ -42,9 +42,9 @@ carrier = masked(k, W, d, f'''
 <path d="M690 40 L686 8 L706 8 L702 40 Z" fill="#8E9CA5" {STK} stroke-width="1"></path>
 <circle cx="696" cy="10" r="8" fill="#F3F0E8" {STK} stroke-width="1"></circle>
 <rect x="670" y="24" width="52" height="5" fill="#4A5A66"></rect>
-<g>{jet(604, 136, 58, '#A9B5BD')}</g>
-<rect x="598" y="156" width="70" height="5" fill="#0B2233"></rect>
-<g stroke="#4A5A66" stroke-width="2"><line x1="598" y1="108" x2="598" y2="156"></line><line x1="668" y1="108" x2="668" y2="156"></line></g>
+<g>{jet(548, 136, 58, '#A9B5BD')}</g>
+<rect x="542" y="156" width="70" height="5" fill="#0B2233"></rect>
+<g stroke="#4A5A66" stroke-width="2"><line x1="542" y1="108" x2="542" y2="156"></line><line x1="612" y1="108" x2="612" y2="156"></line></g>
 <g fill="#F3F0E8" {STK} stroke-width="1"><path d="M70 120 l0 -6 q8 -8 16 0 l0 6 Z"></path><path d="M930 122 l0 -6 q8 -8 16 0 l0 6 Z"></path></g>
 {jet(2, 52, 80, '#8E9CA5')}
 <path d="M30 72 L44 80" stroke="#0B2233" stroke-width="1.5"></path>

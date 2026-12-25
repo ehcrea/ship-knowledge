@@ -125,7 +125,7 @@ class Top:
         c = self.cy if cy is None else cy
         self.rect(x, c - hw, w, 2 * hw, fill, n, rx, sw, dot)
 
-    def house(self, x, w, hw, n=None, tiers=2, front=True, dot=None, cy=None, wings=None, fill=HOUSE):
+    def house(self, x, w, hw, n=None, tiers=2, front=True, dot=None, cy=None, wings=None, fill=HOUSE, roof=None):
         """A deckhouse seen from above: stepped decks, windows on the forward edge."""
         c = self.cy if cy is None else cy
         if wings:
@@ -134,7 +134,7 @@ class Top:
         for i in range(1, tiers):
             ix, iy = 6 * i, 5 * i
             if w - 2 * ix > 8 and hw - iy > 4:
-                self.add(f'<rect x="{f(x+ix)}" y="{f(c-hw+iy)}" width="{f(w-2*ix)}" height="{f(2*hw-2*iy)}" rx="2" fill="{ROOF if i % 2 else fill}" {S(1)}></rect>')
+                self.add(f'<rect x="{f(x+ix)}" y="{f(c-hw+iy)}" width="{f(w-2*ix)}" height="{f(2*hw-2*iy)}" rx="2" fill="{(roof or ROOF) if i % 2 else fill}" {S(1)}></rect>')
         if front:
             self.add(f'<path d="M{f(x+w-3)} {f(c-hw+4)} V{f(c+hw-4)}" stroke="{N}" stroke-width="3"></path>')
             if not self.lit:

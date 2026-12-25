@@ -292,7 +292,7 @@ def tug():
 
 
 # dark bars that stand for a row of windows get frames, so single windows show: x, y, width, height
-BARS = {'capricorn': ((130, 58, 98, 6), (130, 78, 98, 6), (130, 98, 98, 6)), 'ahts': ((605, 48, 265, 10), (580, 80, 290, 7), (580, 104, 290, 7)), 'bulk': ((72, 60, 92, 9),), 'vlcc': ((70, 72, 88, 9),), 'lng': ((72, 58, 92, 9),),
+BARS = {'frigate': ((608, 96, 74, 12),), 'capricorn': ((130, 58, 98, 6), (130, 78, 98, 6), (130, 98, 98, 6)), 'ahts': ((605, 48, 265, 10), (580, 80, 290, 7), (580, 104, 290, 7)), 'bulk': ((72, 60, 92, 9),), 'vlcc': ((70, 72, 88, 9),), 'lng': ((72, 58, 92, 9),),
         'ferry': ((784, 44, 96, 12), (260, 70, 600, 8), (120, 95, 768, 8), (120, 120, 774, 8), (120, 145, 180, 8), (640, 145, 256, 8)), 'reefer': ((72, 48, 92, 9),), 'roro': ((796, 42, 98, 9),), 'heavylift': ((826, 68, 98, 9),), 'cruise': ((808, 58, 94, 10),),
         'cattle': ((796, 44, 84, 9),), 'icebreaker': ((546, 50, 188, 12),), 'dredger': ((766, 54, 98, 9),), 'cableship': ((726, 58, 128, 9),), 'carrier': ((648, 48, 80, 10),), 'lpg': ((122, 70, 98, 9), (124, 48, 48, 7)), 'research': ((634, 104, 204, 9),), 'wtiv': ((878, 84, 64, 9),)}
 
@@ -1098,6 +1098,126 @@ def sarboatE(f):
     return o + (f'<path d="M430 180 Q440 154 500 152 Q560 154 570 180 Z" fill="#2F5468" stroke="{N}" stroke-width="1.4"></path>' + line('M452 168 Q500 156 548 168', PALE, 1.8) if f else door(494, 160, 12, 20) + raft(446, 180) + raft(554, 180))
 
 
+# ---- session 8: navy and ice
+def plane(x, y, a=0, k=1):
+    """A parked aircraft from above, its nose to the right, turned by a."""
+    return f'<path transform="translate({x} {y}) rotate({a}) scale({k})" d="M34 0 L22 -3.500 L8 -4 L-8 -20 H-16 L-10 -4 L-20 -4 L-27 -11 H-32 L-29 0 L-32 11 H-27 L-20 4 L-10 4 L-16 20 H-8 L8 4 L22 3.500 Z M22 0 H10" fill="#A9B5BD" stroke="{N}" stroke-width="1.1"></path>'
+
+
+def frigate():
+    ho = floors(280, 600, (130,)) + door(296, 158) + door(404, 158) + door(586, 158) + buoy(312, 146) + buoy(572, 146) + line('M168 160 V100 M262 160 V100', N, 1) + line('M604 118 H686', N, 1.2)
+    rib = '<path d="M472 134 h52 l-6 10 h-42 Z" fill="#4A5A66" stroke="#0B2233" stroke-width="1.2"></path>' + line('M466 128 V122 H532 V128 M480 122 v12 M516 122 v12', STEEL, 2)
+    miss = ''.join(f'<path d="M{x} 104 l16 -14 l6 5 l-12 9 Z" fill="{STEEL}" stroke="{N}" stroke-width="1"></path>' for x in (424, 446, 468))
+    top = dome(622, 84, 5) + line('M676 84 V52 M670 60 h12', N, 1.6) + line('M518 66 H498 M542 66 H562 M498 70 v-8 M562 70 v-8 M530 10 V2', N, 1.6) + ''.join(f'<rect x="{x}" y="50" width="9" height="9" rx="1" fill="{GREY}" stroke="{N}" stroke-width=".8"></rect>' for x in (520, 532)) + rail(284, 324, 104, 7, GREY) + rail(398, 416, 104, 7, GREY) + rail(156, 196, 96, 7, GREY)
+    deck = rail(52, 146, 160, 6, GREY) + rail(840, 950, 137, 7, GREY) + bitts(900, 136) + raft(560, 104) + raft(578, 104) + line('M612 150 H690', N, 1)
+    num = f'<text x="742" y="196" text-anchor="middle" fill="{W}" font-family="Archivo, sans-serif" font-weight="800" font-size="24" letter-spacing="2">F 802</text>'
+    return {'in': line('M40 176 H700 Q840 172 960 156', '#04121C', 1.2).replace('fill=', 'stroke-opacity=".35" fill='), 'over': ho + rib + miss + top + deck + num}
+
+
+def minehunter():
+    ho = floors(502, 714, (112,)) + door(492, 149) + door(700, 149) + buoy(520, 138) + buoy(684, 138) + raft(486, 150) + rail(500, 536, 92, 7, GREY) + rail(700, 716, 92, 7, GREY)
+    up = line('M560 56 V30 M690 56 V38', N, 1.6) + dome(676, 54, 5) + rail(828, 922, 130, 8, GREY) + bitts(890, 129) + bitts(204, 150) + vent(420, 150) + vent(446, 150)
+    gear = ''.join(f'<path d="M{x} 124 v30" stroke="{GREY}" stroke-width="1.4"></path>' for x in (240, 262, 284)) + line('M232 154 H290', GREY, 3) + winch(140, 150) + line('M836 292 Q900 286 940 262 M842 300 H960 M836 308 Q900 314 940 330', '#BFE3EE', 1.4)
+    return {'in': fender(64, 940, 188), 'over': ho + up + gear}
+
+
+def icebreaker():
+    ho = floors(520, 770, (97, 116, 133)) + door(524, 149, 7, 13) + door(752, 149, 7, 13) + buoy(544, 142) + rail(520, 538, 70, 8, GREY) + rail(744, 768, 70, 8, GREY) + dome(570, 40, 6) + dome(610, 40, 4) + line('M700 14 h-14 M700 14 h14', N, 2)
+    hangar = f'<path d="M262 110 h44 v40 h-44 Z" fill="#C9D3DA" stroke="{N}" stroke-width="1"></path>' + line('M262 118 H306 M262 126 H306 M262 134 H306 M262 142 H306', GREY, 1) + door(360, 149, 7, 14) + buoy(346, 136) + vent(330, 104) + rail(312, 378, 104, 7, GREY)
+    net = line('M66 132 l-10 -6 M250 132 l10 -6', GREY, 2) + rail(780, 940, 147, 9, GREY) + bitts(840, 148) + winch(812, 149) + rail(80, 140, 150, 7, GREY)
+    light = ''.join(f'<circle cx="{x}" cy="37" r="3.4" fill="{GOLD}" stroke="{N}"></circle>' for x in (726, 742))
+    bow = line('M812 262 Q862 250 906 196', W, 1.6).replace('fill=', 'stroke-opacity=".35" fill=')
+    return {'in': fender(60, 830, 196) + bow, 'over': ho + hangar + net + light}
+
+
+def carrier():
+    isl = floors(640, 736, (62, 76)) + rail(640, 684, 40, 6, GREY) + rail(706, 734, 40, 6, GREY) + dome(652, 40, 5) + line('M724 40 V18 M716 26 h16', N, 1.6) + door(644, 94, 6, 12) + line('M684 18 h24', N, 2)
+    gal = line('M70 114 H940', N, 1.2) + ''.join(f'<path d="M{x} 108 v8 h20 v-8" fill="{GREY}" stroke="{N}" stroke-width="1"></path>' for x in (106, 250, 860, 900)) + '<path d="' + ' '.join(f'M{x} 108 v5' for x in range(30, 980, 16)) + f'" stroke="{GREY}" stroke-width="1.4"></path>'
+    tractor = f'<path d="M560 94 v-7 h8 v-4 h8 v11 Z M596 94 v-6 h20 v6 Z" fill="{GOLD}" stroke="{N}" stroke-width="1"></path>'
+    hang = posts(230, 820, 118, 120, 174, .25, 3) + line('M152 124 H828', N, 1).replace('fill=', 'stroke-opacity=".35" fill=')
+    raf = ''.join(raft(x, 196) for x in (650, 690, 730, 770))
+    return {'in': fender(56, 960, 188), 'over': isl + gal + tractor + hang + raf}
+
+
+def submarine():
+    skin = '<path d="' + ' '.join(f'M{x} 151 v9 M{x} 248 v5' for x in range(180, 920, 46)) + f'" stroke="{STEEL}" stroke-opacity=".3" stroke-width="1"></path>' + line('M290 154 H900', STEEL, 1).replace('fill=', 'stroke-opacity=".5" fill=')
+    hatch = ''.join(f'<rect x="{x}" y="146" width="22" height="5" rx="2" fill="#33434D" stroke="{N}" stroke-width="1"></rect>' for x in (262, 440, 700, 830)) + bitts(330, 150) + bitts(780, 149)
+    sail = line('M530 100 H596', STEEL, 1.4).replace('fill=', 'stroke-opacity=".6" fill=') + ''.join(f'<rect x="{x}" y="96" width="6" height="5" fill="#BFE3EE" fill-opacity=".8"></rect>' for x in (580, 589)) + line('M564 90 V66 M590 92 V70', GREY, 2.4) + f'<path d="M526 146 h60" stroke="{STEEL}" stroke-opacity=".4" stroke-width="1.4"></path>'
+    crew = ''.join(f'<path d="M{x} 236 h44" stroke="#8E9CA5" stroke-width="2"></path>' for x in (500, 556)) + ''.join(f'<rect x="{x}" y="{y}" width="3" height="8" fill="#C2412B"></rect>' for x, y in ((494, 226), (644, 166)))
+    screw = line('M112 200 H138', STEEL, 3) + f'<path d="M318 236 H480" stroke="{GOLD}" stroke-width="2"></path>'
+    return {'over': skin + hatch + sail + crew + screw}
+
+
+def frigateO():
+    vls = line('M690 154 H766 V218 H690 Z', N, 1.4)
+    miss = ''.join(f'<path d="M{x} 158 h9 v20 h-9 Z M{x} 194 h9 v20 h-9 Z" fill="{STEEL}" stroke="{N}" stroke-width="1"></path>' for x in (424, 438, 452, 466))
+    ribs = ''.join(f'<path d="M480 {y} h40 q10 5 0 10 h-40 Z" fill="{GREY}" stroke="{N}" stroke-width="1.2"></path>' for y in (128, 234))
+    net = '<path d="' + ' '.join(f'M{x} 124 v-7 M{x} 248 v7' for x in range(48, 148, 12)) + f'" stroke="{GREY}" stroke-width="1.6"></path>' + line('M150 146 V226', W, 2)
+    return vls + miss + ribs + net + line('M156 186 H274 M196 138 V234', N, 1).replace('fill=', 'stroke-opacity=".4" fill=') + oval(645, 168, 5, W) + raftT(560, 138) + raftT(560, 226) + drum(900, 186) + line('M910 186 H944', N, 2.4)
+
+
+def minehunterO():
+    return drum(160, 222) + line('M112 132 H150 M112 240 H150', GOLD, 3) + oval(430, 122, 5) + oval(450, 122, 5) + raftT(472, 128) + raftT(472, 236) + line('M340 214 H372 M340 226 H372', N, 1.2) + f'<path d="M240 158 v30 M262 158 v30 M280 158 v30" stroke="{GREY}" stroke-width="1.4"></path>' + drum(850, 186) + line('M860 186 H900', N, 2.4) + rail(500, 700, 148, 6, GREY)
+
+
+def icebreakerO():
+    hang = line('M256 156 H374 M256 171 H374 M256 201 H374 M256 216 H374', STEEL, 1) + f'<path d="M250 154 v64" stroke="{GREY}" stroke-width="5"></path>'
+    net = '<path d="' + ' '.join(f'M{158 + 77 * c:.0f} {186 + 77 * d:.0f} L{158 + 86 * c:.0f} {186 + 86 * d:.0f}' for c, d in ((0, 1), (.5, .87), (.87, .5), (.5, -.87), (0, -1), (-.5, .87), (-.87, .5), (-.5, -.87), (-.87, -.5), (.87, -.5))) + f'" stroke="{GREY}" stroke-width="2.4"></path>'
+    fore = drum(840, 166) + drum(840, 206) + line('M850 166 H900 M850 206 H900', N, 2.4) + oval(800, 130, 4) + oval(800, 242, 4) + f'<rect x="812" y="176" width="20" height="20" fill="{STEEL}" stroke="{N}" stroke-width="1.2"></rect>'
+    return hang + net + fore + raftT(500, 110) + raftT(500, 254)
+
+
+def carrierO():
+    land = line('M96 192 L503 82 M92 252 L640 104', W, 2) + ''.join(line(f'M{x} {y} l16 56', STEEL, 2) for x, y in ((122, 192), (150, 184), (178, 177), (206, 169)))
+    park = plane(330, 254, -70, .9) + plane(382, 258, -70, .9) + plane(434, 262, -70, .9) + plane(486, 264, -70, .9) + plane(806, 246, -110, .9) + plane(856, 232, -110, .9) + plane(912, 146, 0, .9)
+    cat = line('M640 122 L900 128', PALE, 2.4) + f'<path d="M632 104 l16 34" stroke="{STEEL}" stroke-width="9"></path>'
+    lift = line('M540 264 H614', GOLD, 2) + line('M800 288 V262 H860 V276', GOLD, 1.6)
+    edge = '<path d="' + ' '.join(f'M{x} {288 + (x - 120) * .0136:.0f} v6' for x in range(130, 536, 16)) + f'" stroke="{GREY}" stroke-width="2"></path>'
+    return land + park + cat + lift + edge + f'<text x="952" y="224" fill="{W}" font-family="Archivo, sans-serif" font-weight="800" font-size="26" transform="rotate(90 952 224)" text-anchor="middle">07</text>'
+
+
+def submarineO():
+    walk = line('M250 172 H520 M250 200 H520 M610 172 H850 M610 200 H850', STEEL, 1.4).replace('fill=', 'stroke-opacity=".7" fill=') + '<path d="' + ' '.join(f'M{x} 146 V226' for x in range(300, 860, 56)) + f'" stroke="{STEEL}" stroke-opacity=".22" stroke-width="1"></path>'
+    hat = ''.join(f'<circle cx="{x}" cy="186" r="7" fill="#33434D" stroke="{STEEL}" stroke-width="1.4"></circle><path d="M{x - 4} 186 h8" stroke="{STEEL}" stroke-width="1.4"></path>' for x in (272, 450, 700)) + f'<rect x="826" y="180" width="34" height="12" rx="5" fill="#33434D" stroke="{STEEL}" stroke-width="1.2"></rect>'
+    cleat = ''.join(f'<path d="M{x} {y} h10" stroke="{STEEL}" stroke-width="3"></path>' for x in (330, 780) for y in (164, 208))
+    sail = f'<path d="M588 178 q14 8 0 16" fill="none" stroke="#BFE3EE" stroke-width="2"></path>' + oval(566, 186, 3) + line('M880 160 Q934 170 942 186 Q934 202 880 212', STEEL, 1.6)
+    return walk + hat + cleat + sail
+
+
+def frigateE(f):
+    o = line('M470 60 V44 M530 60 V44', N, 1.6) + dome(466 if f else 534, 62, 4)
+    o += f'<path d="M438 150 v26 M562 150 v26" stroke="{GREY}" stroke-width="5"></path>'
+    return o + (line('M430 210 Q500 236 570 210', N, 1).replace('fill=', 'stroke-opacity=".35" fill=') if f else line('M500 134 V182', N, 1.6) + rail(456, 544, 130, 7, GREY))
+
+
+def minehunterE(f):
+    return dome(450, 62, 5) + line('M560 62 V40', N, 1.6) + line('M410 206 H590', N, 3).replace('fill=', 'stroke-opacity=".4" fill=') + line('M412 196 H588 M412 200 H588', GOLD, 1.4) + ('' if f else raft(410, 178) + raft(577, 178) + drum(560, 170))
+
+
+def icebreakerE(f):
+    if f:
+        return line('M500 214 Q470 262 430 286 M500 214 Q530 262 570 286', W, 1.4).replace('fill=', 'stroke-opacity=".3" fill=') + dome(440, 78, 6) + dome(560, 78, 4) + rail(392, 420, 176, 8, GREY) + rail(580, 608, 176, 8, GREY)
+    return f'<path d="M474 134 h72 v42 h-72 Z" fill="{PALE}" stroke="{N}" stroke-width="1.2"></path>' + line('M480 142 H540 M480 150 H540 M480 158 H540 M480 166 H540', GREY, 1.2) + dome(440, 78, 6)
+
+
+def carrierE(f):
+    s = -1 if f else 1
+    x = 500 + s * 110
+    side = '<path d="' + ' '.join(f'M{v} 108 v8' for v in range(360, 650, 20)) + f'" stroke="{GREY}" stroke-width="2"></path>'
+    isl = f'<path d="M{x - 18} 66 h36 M{x - 18} 78 h36" stroke="{N}" stroke-width="3" stroke-dasharray="5 4"></path>' + line(f'M{x + 14} 44 V26 M{x - 14} 44 V32', N, 1.6) + line(f'M{x - 16} 28 h32', N, 2)
+    o = side + isl
+    if f:
+        return o + line('M560 96 L548 96 M610 96 L598 96', GOLD, 3) + line('M424 130 H576 M424 146 H576', N, 1).replace('fill=', 'stroke-opacity=".3" fill=')
+    return o + ''.join(f'<circle cx="{v}" cy="102" r="2.4" fill="{c}"></circle>' for v, c in ((300 + 20, '#59B36A'), (334, '#59B36A'), (348, '#E2B13C'))) + line('M424 130 H576 M424 146 H576 M500 120 V170', N, 1).replace('fill=', 'stroke-opacity=".35" fill=')
+
+
+def submarineE(f):
+    o = '<path d="M446 192 A60 60 0 0 1 554 192 M441 214 H452 M548 214 H559 M446 248 A60 60 0 0 0 554 248" fill="none" stroke="#8E9CA5" stroke-opacity=".45" stroke-width="1.2"></path>' + line('M478 161 H522', '#8E9CA5', 2) + line('M491 84 h18', '#BFE3EE', 3) + line('M492 74 V56', GREY, 2.4) + '<path d="M440 112 L436 116 M560 112 L564 116" stroke="#8E9CA5" stroke-width="1.4"></path>'
+    if f:
+        return o + ''.join(f'<circle cx="{x}" cy="{y}" r="9.500" fill="none" stroke="#8E9CA5" stroke-width="1.4"></circle><path d="M{x - 9} {y} h18" stroke="#8E9CA5" stroke-opacity=".6" stroke-width="1"></path>' for x, y in ((480, 208), (520, 208), (480, 232), (520, 232))) + '<path d="M478 254 Q500 266 522 254" fill="none" stroke="#8E9CA5" stroke-width="2.4"></path><path d="M500 280 v10" stroke="#8E9CA5" stroke-width="2"></path>'
+    return o + '<path d="M412 214 v12 M588 214 v12 M494 142 h12 M494 298 h12" stroke="#8E9CA5" stroke-width="2"></path><circle cx="500" cy="220" r="42" fill="none" stroke="#8E9CA5" stroke-opacity=".4" stroke-width="1.2"></circle>'
+
+
 EXTRA = {'vlcc': vlcc, 'capricorn': capricorn, 'lng': lng, 'lpg': lpg, 'reefer': reefer, 'coaster': coaster, 'heavylift': heavylift, 'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso, 'ferry': ferry, 'roro': roro, 'pctc': pctc, 'cruise': cruise, 'cattle': cattle, 'ahts': ahts, 'psv': psv, 'dsv': dsv, 'errv': errv, 'seismic': seismic, 'cableship': cableship, 'research': research, 'jackup': jackup, 'semisub': semisub, 'cranevessel': cranevessel, 'wtiv': wtiv, 'floatingdock': floatingdock}
 TOP = {'vlccT': vlccT, 'tankerT': tankerT, 'capricornT': capricornT, 'lngT': lngT, 'lpgT': lpgT, 'reeferT': reeferT, 'coasterT': coasterT, 'heavyliftT': heavyliftT, 'ferryT': ferryT, 'roroT': roroT}
 OVER = {'capricornT': capricornO, 'lngT': lngO, 'lpgT': lpgO, 'coasterT': coasterO, 'heavyliftT': heavyliftO, 'ferryT': ferryO, 'roroT': roroO, 'pctcT': pctcO, 'cruiseT': cruiseO, 'cattleT': cattleO, 'ahtsT': ahtsO, 'psvT': psvO, 'dsvT': dsvO, 'errvT': errvO, 'seismicT': seismicO, 'drillshipT': drillshipO, 'pipelayT': pipelayO, 'fpsoT': fpsoO, 'cableshipT': cableshipO, 'researchT': researchO, 'jackupT': jackupO, 'semisubT': semisubO, 'cranevesselT': cranevesselO, 'wtivT': wtivO, 'floatingdockT': floatingdockO}      # on top of what stands on deck
@@ -1108,6 +1228,11 @@ for _k in ('dredger', 'cutterdredger', 'hopper', 'pushboat', 'fireboat', 'pilotb
     if _k != 'hopper':
         for _f in 'FR':
             ENDS[_k + _f] = (lambda e, a: lambda: e(a))(globals()[_k + 'E'], (-1 if _f == 'F' else 1) if _k == 'dredger' else _f == 'F')
+
+for _k in ('frigate', 'minehunter', 'icebreaker', 'carrier', 'submarine'):
+    EXTRA[_k], OVER[_k + 'T'] = globals()[_k], globals()[_k + 'O']
+    for _f in 'FR':
+        ENDS[_k + _f] = (lambda e, f: lambda: e(f))(globals()[_k + 'E'], _f == 'F')
 
 
 def fine(i, g):

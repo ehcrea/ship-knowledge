@@ -23,7 +23,7 @@
     for (const s of [1, -1]) { const lo = Math.min(s * yb, s * wing), hi = Math.max(s * yb, s * wing); rbox([xe - 3.4, lo, zb - 0.1], [xe, hi, zb + 0.12], 0.06, c(o.br, EDGE)); G.slab([xe - 3.4, s * wing - 0.07, zb], [xe, s * wing + 0.07, zb + 1.15], B); G.slab([xe - 0.14, lo, zb], [xe, hi, zb + 1.15], B); G.slab([xe - 2, s * wing - 0.25, zb + 1.15], [xe - 1.4, s * wing + 0.25, zb + 1.6], c(o.br, s > 0 ? '#C2412B' : '#3E8E5A')); }
     const q = zt + 0.22; G.rail([[xe + 0.6, -yb - 0.6, q], [xe + 0.6, yb + 0.6, q], [xa - 0.6, yb + 0.6, q], [xa - 0.6, -yb - 0.6, q], [xe + 0.6, -yb - 0.6, q]], { n: o.br }, 3); mast(S, G, cx, q, o.mh || 8, { n: o.ms });
     // exhaust casings behind the house
-    for (const s of [1, -1]) { const lo = Math.min(s * (yh - 1.9), s * (yh - 0.3)), hi = Math.max(s * (yh - 1.9), s * (yh - 0.3)), x = x0 - 2.9; for (const [a, b, co] of [[z, zb + 0.6, PALE], [zb + 0.6, zb + 1.5, o.band || RED], [zb + 1.5, zb + 2.4, '#1E262B']]) rbox([x, lo, a], [x + 1.7, hi, b], 0.35, { co }, b > zb + 2 ? '2-' : '2-2+', 3); for (const d of [0.5, 1.15]) S.rod([x + d, (lo + hi) / 2, 0], 2, zb + 2.3, zb + 3.3, 0.22, { co: STEEL, mt: METAL }, 10); }
+    for (const s of o.plain ? [] : [1, -1]) { const lo = Math.min(s * (yh - 1.9), s * (yh - 0.3)), hi = Math.max(s * (yh - 1.9), s * (yh - 0.3)), x = x0 - 2.9; for (const [a, b, co] of [[z, zb + 0.6, PALE], [zb + 0.6, zb + 1.5, o.band || RED], [zb + 1.5, zb + 2.4, '#1E262B']]) rbox([x, lo, a], [x + 1.7, hi, b], 0.35, { co }, b > zb + 2 ? '2-' : '2-2+', 3); for (const d of [0.5, 1.15]) S.rod([x + d, (lo + hi) / 2, 0], 2, zb + 2.3, zb + 3.3, 0.22, { co: STEEL, mt: METAL }, 10); }
     return { zb, zt: q, xa, xe, cx };
   }
   // The gear on the foredeck from x on, and the anchors.
