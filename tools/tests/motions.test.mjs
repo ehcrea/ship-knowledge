@@ -29,5 +29,7 @@ V.forEach((check, j) => { for (let i = 0; i <= 120; i++) {
   const Q = G[j]((def, lo, hi, st) => (i ? +(lo + Math.floor(rnd() * (Math.round((hi - lo) / st) + 1)) * st).toFixed(6) : def), f);
   if (!i) console.log(j + 1, Q.ans, Q.unit); check(Object.fromEntries(Object.entries(P).map(([k, v]) => [k, +v])), Q.ans);
 } });
+// 'When the rhythms match': the two cures, each with its own speed
+near('8 knots, same course', meet(10, 8, 135), 12, 0.5); near('16 knots, turned into them', meet(10, 16, 45), 7, 0.5); ok('the text keeps them apart', s.includes('If she slows down to 8 knots, she meets them every 12 seconds. If she keeps her 16 knots but turns into them, every 7.'));
 console.log(`${n} checks, ${bad} failed`);
 process.exit(bad ? 1 : 0);

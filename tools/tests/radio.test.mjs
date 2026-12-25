@@ -39,5 +39,8 @@ const val = (k) => JSON.parse(py.match(new RegExp('^' + k + ' = (\\(.*?\\)|\\d+)
 ok('nine steps', s.includes('radio: 9')); ok('in the list', /'lifeboats', 'radio'/.test(s)); const words = s.match(/id: 'radio', cls[^\]]*words: \[([^\]]*)\]/)[1].match(/[\w-]+/g);
 for (const w of words) ok('glossary ' + w, new RegExp(`id: ["']${w}["']`).test(s), w);
 { const keys = new Set([...s.matchAll(/\{\{an\.l\.(ra_\w+)\}\}/g)].map((m) => m[1])), defs = new Set([...s.matchAll(/\b(ra_\w+): t\(/g)].map((m) => m[1])); ok('labels', keys.size > 40); near('labels used and defined', keys.size, defs.size, 0); for (const q of keys) ok('label ' + q, defs.has(q), q); }
+// only an X-band radar triggers the transponder; two ships with antennas of 12 to 20 m reach each other over 15 to 20 miles
+ok('X-band in the lesson', /transponder answers every X-band radar/.test(s) && /S-band radar, with longer waves, cannot see it/.test(s)); ok('X-band on the glossary card', s.includes('When an X-band radar touches it'));
+near('3 cm waves', 29.9792 / 9.4, 3, 0.3); ok('ship to ship', see(12) * 2 > 14.9 && see(20) * 2 < 20.5, see(12) * 2, see(20) * 2); ok('range on the bridge page', s.includes('about 15 to 20 nautical miles to another large ship, and 20 to 30 to a coast station'));
 console.log(`${n} checks, ${bad} failed`);
 process.exit(bad ? 1 : 0);

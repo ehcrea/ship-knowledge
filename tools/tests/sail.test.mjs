@@ -317,4 +317,6 @@ for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
   const A = go({ lvl: 2, low: 1 }, (a) => 0.034 * 0.84 ** (a.r || 0), 20), low = A.r; within(low, 3, 6, 'rung after slow frames'); go(A, 0.0167, 60); ok(A.r < low, 'it climbs back at 60 Hz');
   near(go({ lvl: 2, low: 1 }, 0.0333, 60).r, 0, 0, 'a screen held at 30 Hz keeps the best picture');
 }
+// the map waits until the start box has closed
+if (!(src.indexOf('.full.greet .map{display:none}') > src.indexOf('.full .map{display:block}') && src.includes("classList.toggle('greet', on)") && PAGE.includes('.full.greet .map{display:none}'))) throw new Error('the map must be hidden while the start box is open'); n++;
 console.log(n + ' checks passed');

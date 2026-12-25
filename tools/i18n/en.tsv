@@ -38,7 +38,7 @@ yp8z0z	When two power-driven ships meet head-on, both alter course to starboard,
 1pjkdkm	Who gives way to whom
 cx7a0n	The ship that can move most freely keeps clear. A power-driven ship gives way to a sailing vessel, both give way to a vessel that is fishing, and all three to a ship that cannot steer or is held by her work, such as laying a cable. Between those last two there is no order. Shapes by day and lights at night tell you which is which. Two rules go first: whoever overtakes keeps clear, and in a narrow channel step 7 counts.
 3156xb	In a narrow channel
-1ilxsdb	Every ship keeps close to the edge on her own starboard side. Boats shorter than 20 m, sailing vessels and fishing vessels must not hinder a ship that can sail safely only inside the channel. So here the yacht waits, even under sail. At a bend where you cannot see round the corner, sound one long blast. A ship coming the other way answers with one.
+3n4adq	Every ship keeps close to the edge on her own starboard side. Boats shorter than 20 m and sailing vessels must not hinder a ship that can sail safely only inside the channel. Vessels that are fishing must not hinder anyone who sails in it. So here the yacht waits, even under sail. At a bend where you cannot see round the corner, sound one long blast. A ship coming the other way answers with one.
 hzuibu	Talking with the whistle
 1gevi5b	Ships that can see each other tell with the whistle what they are doing. A short blast lasts about one second, a long one four to six seconds. Five or more short, quick blasts mean: I do not understand you, or I doubt that you are doing enough to avoid a collision.
 1gjo7w2	In fog
@@ -328,7 +328,7 @@ au39e1	The sea is divided into four areas, by what can reach the shore. In A1, n
 1s3ndx8	A beacon that calls by itself
 ntpzv4	If a ship sinks too fast to call, a beacon does it: the EPIRB. It floats free, switches on in the water and sends its number to satellites, often with its position. A ground station passes the message to a rescue centre. The beacon must work for at least 48 hours. Its owner registers it, so that rescuers know which ship they are looking for.
 1boj2e4	Finding the raft
-zesgue	Satellites bring rescuers close, but a raft is hard to see among waves. A radar transponder answers every radar that touches it. The rescuers see a line of 12 dots on their screen, and the dot nearest to them marks the raft. Held at least 1 m above the sea, it is seen by a ship 5 miles away or more. Newer ones appear on the AIS screen instead.
+1x070ic	Satellites bring rescuers close, but a raft is hard to see among waves. A radar transponder answers every X-band radar that touches it, the common kind with waves of 3 cm. An S-band radar, with longer waves, cannot see it. The rescuers see a line of 12 dots on their screen, and the dot nearest to them marks the raft. Held at least 1 m above the sea, it is seen by a ship 5 miles away or more. Newer ones appear on the AIS screen instead.
 p1sdya	Who comes to help
 1azrpco	A rescue centre ashore leads the search. It sends helicopters and lifeboats, and it calls ships nearby. A master who can help must do so. This is one of the oldest rules of the sea, and it holds for anyone in danger. One vessel leads the others at the scene. They start at the most likely place and search in growing squares, because wind and current carry a raft away.
 17hij8o	Listen, and cancel mistakes
@@ -343,7 +343,7 @@ vaxk14	A wave is measured by its period: the seconds between two crests. In deep
 plzzlb	Meeting the waves
 1ccfdup	What counts is how often the ship meets a crest. Here the waves come every 10 seconds and she sails at 16 knots. Heading into them she meets one every 6.5 seconds. With the waves from behind it takes 21 seconds, because they have to catch up with her. Each change of speed or course changes this rhythm.
 1wwmr8u	When the rhythms match
-tnd5ts	If the waves come in step with her own roll period, each one adds a little and the rolling grows: resonance. At 16 knots with these waves at an angle from behind, that is just what happens: 16 seconds. The cure is to break the rhythm. At 8 knots she meets them every 12 seconds, and turned into them every 7.
+tbs7a1	If the waves come in step with her own roll period, each one adds a little and the rolling grows: resonance. At 16 knots with these waves at an angle from behind, that is just what happens: 16 seconds. The cure is to break the rhythm. If she slows down to 8 knots, she meets them every 12 seconds. If she keeps her 16 knots but turns into them, every 7.
 1af861f	What helps
 rw9fhd	Bilge keels, long fins along the bottom corners, brake the rolling at any speed. Stabiliser fins work like small wings, so they need speed. In an anti-roll tank, water flows from side to side a little late and pushes against the roll. In high waves from ahead the bow can rise out of the water and slam down: then the master slows down.
 153kggc	Hull materials
@@ -4181,7 +4181,7 @@ zrse1	Bridge navigational watch alarm system: an alarm that checks every few min
 9wfycr	EPIRB
 evd9ea	Emergency beacon that floats free when a ship sinks and sends her number to satellites, so that a rescue centre knows who needs help and where.
 tocfkq	Radar transponder (SART)
-jps4nn	A small device for the liferaft. When a radar touches it, it answers, and a line of 12 dots on that radar screen points to the raft.
+gjzrt1	A small device for the liferaft. When an X-band radar touches it, it answers, and a line of 12 dots on that radar screen points to the raft.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”
@@ -5438,7 +5438,7 @@ bdaeid	Watch alarm (BNWAS)
 t8srce	Voyage data recorder
 geadpt	The ship's “black box”. It records the position, radar picture, alarms, radio calls and the voices on the bridge. A protected capsule on the roof keeps the record, so it can be recovered after an accident.
 1bdr5o	VHF radio
-1290wrf	The ship's short-range radio, for talking to other ships, pilots, tugs and port control within about 20 to 30 nautical miles. Channel 16 is for calling and distress, and the red DSC button sends a distress alert with the ship's position.
+hw2lbv	The ship's short-range radio, for talking to other ships, pilots, tugs and port control. It reaches about 15 to 20 nautical miles to another large ship, and 20 to 30 to a coast station with a high antenna. Channel 16 is for calling and distress, and the red DSC button sends a distress alert with the ship's position.
 grk8yq	GMDSS radio station
 1vmsy4i	The Global Maritime Distress and Safety System: radios and satellite terminals that can send a distress alert from anywhere on the oceans, and NAVTEX, which prints navigation and weather warnings. Officers need a GMDSS certificate to use it.
 qb4zji	Phones and public address
