@@ -96,7 +96,7 @@ Fixed after the review:
 | 3.2 | Worked examples for anchoring, turning and propulsion | Built 24 December 2026 |
 | 3.3 | Lesson on tides and passage planning, with squat | Built 24 December 2026 |
 | 3.4 | Lesson on how a ship moves in waves: the ideas and the simple formulas only | Built 24 December 2026 |
-| 3.5 | Cavitation and fatigue, added to the lessons on propulsion and on hogging and sagging | Open |
+| 3.5 | Cavitation and fatigue, added to the lessons on propulsion and on hogging and sagging | Built 25 December 2026 |
 
 3.1 is `tools/drawings/lesson_environment.py`, with two worked examples in `study_environment.py` (CO₂ per tonne-mile, and the tank for another fuel), three formulas, three questions and four glossary words.
 
@@ -124,6 +124,13 @@ Fixed after the review:
 - **Checked online:** the IMO formula for the period of encounter (MSC.1/Circ.1228) and the speed of waves in deep water, both through search summaries. The circular itself could not be read here.
 - **Simplified:** the roll period uses 0.8 × B ÷ √GM. The IMO stability code has a more exact number that depends on length, breadth and draught.
 - **Test:** `tools/tests/motions.test.mjs`.
+
+3.5 adds two steps to each of two lessons. It is the last step of phase 3. The steps are in `tools/drawings/lesson_cavitation.py` (steps 5 and 6 of "Propulsion and steering") and `lesson_hogsag.py` (steps 5 and 6 of "Hogging and sagging"). There are four worked examples in `study_cavfat.py` (79 in all), four formulas, two questions and two glossary words.
+
+- **Worked examples:** the cavitation number, the blade area by Keller's formula, the life of a welded joint, the damage of a year's waves by Miner's rule.
+- **Checked online:** the design life of 25 years in North Atlantic waves, Miner's rule, the fatigue class at 2 million cycles with slope 3, and the vapour pressure of about 1.7 kPa, all through search summaries. Keller's formula comes from general knowledge and still has to be compared with a textbook.
+- **Simplified:** the life of a weld follows one straight line, which is on the safe side for small stress ranges. The 80 million waves assume 85% of the time at sea and one wave every 8 seconds.
+- **Test:** `tools/tests/cavfat.test.mjs`.
 
 ## Not planned
 

@@ -4669,3 +4669,106 @@ ryge0d	Die Zeit zwischen zwei Wellenkämmen, denen das Schiff begegnet. Sie hän
 twwlv9	Das 3D-Modell konnte nicht geladen werden. Prüfe deine Verbindung und wähle dann noch einmal 3D-Modell.
 1vayxre	Ladung entfernt
 1pmf628	Ohne obere Decks
+13lnrth	Kavitation
+1i963j3	Wasser kocht, wenn es heiß ist, aber auch, wenn der Druck niedrig genug ist. Bei 15 °C sind das etwa 1,7 kPa, ein Sechzigstel des Luftdrucks. Auf der Saugseite eines schnellen, stark belasteten Flügels kann der Druck so weit fallen. Es bilden sich Blasen aus Wasserdampf: Kavitation. Einen Moment später kommen sie in höheren Druck und fallen mit einem harten Schlag zusammen.
+1e9dwp3	Lärm, Vibrationen und Löcher
+12siusv	Die zusammenfallenden Blasen machen Lärm, lassen das Heck vibrieren und können kleine Löcher in den Flügel schlagen. Bei sehr starker Kavitation sinkt auch der Schub. Deshalb wird die Last verteilt: ein großer Propeller, der langsam dreht, genug Flügelfläche und nach hinten gebogene Flügelspitzen. Tief unter Wasser ist der Druck um den Propeller höher, und auch das hilft.
+pqm58e	Ermüdung
+1swn5ya	Biege eine Büroklammer hin und her, und sie bricht, obwohl einmal Biegen nicht schadet. Stahl im Schiff kann genauso reißen, bei viel kleineren Lasten: Ermüdung. In 25 Jahren begegnet ein Schiff etwa 80 Millionen Wellen, und jede dehnt und staucht das Deck. Risse beginnen dort, wo sich die Spannung sammelt, an der Ecke einer Luke oder am Rand einer Schweißnaht, und wachsen mit jeder Welle ein wenig.
+fy6mtf	Risse vermeiden
+8nmc4x	Es kommt darauf an, wie stark sich die Spannung ändert. Die halbe Änderung bringt etwa die achtfache Lebensdauer. Deshalb sind Lukenecken gerundet, die Platten dort dicker und die Schweißnähte geglättet. Konstrukteure zählen den Schaden aller Wellen in mindestens 25 Jahren zusammen. Besichtiger suchen nach Rissen, und ein kleiner Riss wird repariert, bevor er wachsen kann.
+yqqs7t	Ein Riss an einer scharfen Ecke
+1unecdl	Spannung im Deck: jede Welle ein Zyklus
+12ucpom	Etwa 80 Millionen Wellen in 25 Jahren
+1y6wgmu	Der Riss wächst mit jeder ein wenig
+182mxca	Eine runde Ecke verteilt die Spannung
+1hulqas	Zyklen, bis eine Schweißnaht reißt
+gj6aik	100 MPa: 1,5 Mio.
+y8g8c5	50 MPa: 12 Mio.
+wmoqmy	Halbe Spannungsschwingbreite: achtfache Lebensdauer
+1aa1ick	Besichtiger suchen rechtzeitig nach Rissen
+a60134	Saugseite: niedriger Druck
+aroihy	Druckseite: hoher Druck
+cayk1m	Blasen entstehen
+16phcae	Sie fallen ein
+q3jdx2	Wann kocht Wasser?
+zguvke	Auf Meereshöhe, 101 kPa: bei 100 °C
+1niuoii	Höchster Berg, 34 kPa: bei 72 °C
+1mfan7t	Am Flügel, 1,7 kPa: bei 15 °C
+2zfeuf	Ein Schnitt durch einen Propellerflügel
+1hum1bf	Klein und schnell: hohe Last
+12996iu	Groß und langsam: die Last ist verteilt
+1tg6akl	Lärm und Vibrationen
+16scsig	Löcher in den Flügeln
+mykm0r	Mehr Flügelfläche
+7g0do	Nach hinten gebogene Spitzen
+1xr3ffe	Ermüdung: eine Lebensdauer von mindestens 25 Jahren in den Wellen des Nordatlantiks.
+1ub9hkv	A. F. Hobbacher, Recommendations for Fatigue Design of Welded Joints and Components (International Institute of Welding)
+4slw73	Ermüdungsklassen von Schweißverbindungen und die Regel zum Zusammenzählen des Schadens.
+1vmgx5s	J. S. Carlton, Marine Propellers and Propulsion (Butterworth-Heinemann)
+t6iecc	Lehrbuch: Propeller, Kavitation, Lärm und Vibrationen.
+1go9n0k	Ein Propeller mit {D} m Durchmesser macht {n} Umdrehungen pro Minute. Seine Welle liegt {h} m unter Wasser, und das Wasser strömt mit {v} m/s an. Bestimme die Kavitationszahl bei {r} des Radius. Der Luftdruck ist {a} kPa, der Dampfdruck {e} kPa und ρ = {d} t/m³.
+yctv5h	Druck des Wassers darüber: {d} × {g} × {h} = {w} kPa.
+u4dooa	Reserve, bevor das Wasser kocht: {a} + {w} − {e} = {p} kPa.
+1jxw7g0	Der Flügel läuft mit {r} × π × {D} × {n} ÷ 60 = {u} m/s um.
+1g18qrp	Druck des bewegten Wassers: {k} × {d} × ({v}² + {u}²) = {q} kPa.
+1l82ouj	Kavitationszahl = {p} ÷ {q} = {s}.
+hg7xvr	Je kleiner diese Zahl, desto eher kavitiert der Flügel. Eine tiefere Welle erhöht sie, schnellere Flügel senken sie.
+yyiy90	Ein Schiff mit einem Propeller braucht {T} kN Schub. Der Propeller hat {D} m Durchmesser und {z} Flügel. An der Welle liegt der Druck {p} kPa über dem Dampfdruck. Welches Flächenverhältnis verlangt die Formel von Keller?
+nszxpz	Keller: Flächenverhältnis = (1,3 + 0,3 × Flügelzahl) × T ÷ (Druckreserve × D²) + 0,2, für ein Schiff mit einem Propeller.
+14rn5cg	{i} + {j} × {z} = {c}.
+1uf760m	{p} × {D}² = {b} kN.
+8copl1	{c} × {T} ÷ {b} + {k} = {x} + {k} = {A}.
+13wvfu2	Das Verhältnis vergleicht die Fläche aller Flügel mit dem vollen Kreis. Mehr Fläche hält die Kavitation klein, bringt aber mehr Reibung. Deshalb nehmen Konstrukteure nicht viel mehr als nötig.
+aovwv3	Eine Schweißverbindung der Ermüdungsklasse {C} hält 2 Millionen Zyklen mit einer Schwingbreite von {C} MPa aus. Wie viele Millionen Zyklen hält sie bei {q} MPa aus?
+189u854	Bei geschweißtem Stahl geht die Lebensdauer mit der dritten Potenz: N = 2 Millionen × (Klasse ÷ Schwingbreite)³.
+wyr6t7	{C} ÷ {q} = {r}.
+1aaoc96	N = 2 × {r}³ = {N} Millionen Zyklen.
+1q79jda	Die Schwingbreite ist der ganze Schritt von der kleinsten zur größten Spannung. Halbiert man sie, wird die Lebensdauer achtmal so lang.
+pihal2	Millionen Zyklen
+jiolnc	Eine Schweißverbindung der Klasse {C} bekommt jedes Jahr {n} Millionen Zyklen von {a} MPa in normalen Wellen und {m} Millionen Zyklen von {b} MPa in Stürmen. Nach wie vielen Jahren erwartet die Miner-Regel einen Riss?
+1k4leh3	Lebensdauer bei {a} MPa: 2 × ({C} ÷ {a})³ = {A} Millionen Zyklen. Lebensdauer bei {b} MPa: 2 × ({C} ÷ {b})³ = {B} Millionen.
+ojb37k	Normale Wellen verbrauchen in einem Jahr {n} ÷ {A} = {x} der Lebensdauer.
+bwk7ar	Stürme verbrauchen {m} ÷ {B} = {y}.
+1sa79c2	Zusammen {s} im Jahr, also ist die Lebensdauer 1 ÷ {s} = {Y} Jahre.
+1m9136g	Stürme bringen wenige Zyklen, aber viel Schaden. Ein Konstrukteur will mindestens 25 Jahre. Kommt weniger heraus, bekommt die Verbindung eine bessere Form oder dickere Platten.
+99n4xp	Jahre
+18k70q5	Woraus bestehen die Blasen bei Kavitation?
+7z11zf	Aus Wasserdampf, weil der Druck sehr niedrig ist
+18pdmmm	Aus Luft, die von der Oberfläche angesaugt wird
+xew87r	Aus Abgas des Motors
+1h405dd	Wo der Druck weit genug fällt, kocht Wasser sogar, wenn es kalt ist.
+1bxsq48	Warum sind die Ecken einer Luke gerundet?
+8ijj1q	An einer scharfen Ecke sammelt sich Spannung, und dort beginnen Risse
+w5shp3	Damit sich die Besatzung nicht verletzt
+1gwcml8	Um die Luke leichter zu machen
+1qlvbs8	Jede Welle ändert die Spannung. Wo sie sich an einer scharfen Ecke sammelt, kann ein Ermüdungsriss beginnen.
+6tb9rx	Dampfdruck
+l2wtqt	Der Druck, bei dem Wasser kocht. Er ist niedriger, wenn das Wasser kälter ist: etwa 1,7 kPa bei 15 °C.
+1p877mc	Schwingbreite
+1gr0peu	Der ganze Schritt von der kleinsten zur größten Spannung in einem Zyklus, in MPa.
+bgw5wg	Δσ, C_f
+7myulo	Schwingbreite eines Zyklus und Ermüdungsklasse der Verbindung (MPa)
+1g6xqqh	N, n_i
+1saxc39	Zyklen, bis eine Verbindung reißt, und Zyklen, die sie wirklich bekommt
+ycvjy8	σ_n, p_v
+1syftf5	Kavitationszahl (ohne Einheit) und Dampfdruck des Wassers (kPa)
+1tnvz3y	h_s, D_p, z
+i5y1mu	Tiefe der Welle (m), Durchmesser des Propellers (m) und Zahl der Flügel
+cx23u6	Kavitationszahl
+bssl3o	σ_n = (p_Luft + ρ · g · h_s − p_v) / (½ · ρ · V²)
+1vxz7er	V² = v_a² + (0,7 · π · D_p · n_s)²
+1v0gzer	Über dem Strich steht der Druck, den das Wasser verlieren kann, bevor es kocht. Darunter steht der Druck des bewegten Wassers. Er bestimmt, wie weit der Druck am Flügel fällt. V ist die Geschwindigkeit des Flügels durch das Wasser bei 0,7 des Radius, einer Stelle, die für den ganzen Flügel steht.
+1fz4wp4	Flügelfläche (Keller)
+9bbt84	Eine Regel aus Versuchen, nicht aus der Theorie. Der Schub geteilt durch die Flügelfläche ist der mittlere Druckunterschied an den Flügeln. Er muss ein kleiner Teil der Reserve p − p_v bleiben. Die letzte Zahl ist 0,2 für einen Propeller; bei Schiffen mit zwei ist sie kleiner.
+jbwog6	Lebensdauer einer Schweißnaht
+1s3l26v	N = 2 · 10⁶ · (C_f / Δσ)³
+131l8w9	Versuche mit Schweißverbindungen ergeben eine Gerade, wenn man Schwingbreite und Zyklenzahl beide logarithmisch aufträgt. Ihre Steigung ergibt die Potenz 3. Die Klasse C_f ist die Schwingbreite, die die Verbindung 2 Millionen Zyklen aushält. Bei kleinen Schwingbreiten ist die echte Kurve flacher, die Rechnung liegt also auf der sicheren Seite.
+1uvqw8g	Schaden zusammenzählen (Miner)
+1yxrw10	Σ n_i / N_i ≤ 1
+ainsb8	Hält eine Verbindung N_i Zyklen einer Größe aus, verbrauchen n_i davon den Teil n_i / N_i ihrer Lebensdauer. Zähle die Teile aller Größen zusammen: Bei 1 wird ein Riss erwartet. Die Reihenfolge der Wellen zählt nicht mit, es ist also eine Schätzung.
+6d6vmb	Risse, die in Stahl wachsen, weil sich die Last immer wieder ändert, auch wenn jede Last klein ist. Auf einem Schiff zählt jede Welle als ein Zyklus.
+1hofkt9	Blasen aus Wasserdampf, die entstehen, wo der Druck an einem Propellerflügel sehr niedrig ist. Wenn sie zusammenfallen, machen sie Lärm, lassen das Schiff vibrieren und können den Flügel beschädigen.
+1jdoui5	A_E, A_c
+2omlx4	Fläche aller Propellerflügel und des vollen Kreises (m²)
+bdpob4	A_E / A_c = (1,3 + 0,3 · z) · T_p / ((p − p_v) · D_p²) + 0,2

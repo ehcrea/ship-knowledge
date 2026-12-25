@@ -85,6 +85,8 @@ CHK = {
          'The thrust bearing takes the push of the shaft and passes it to the hull.'),
         ('Why does the rudder do little at very low speed?', ['Little water flows past it', 'It is too small', 'The engine is switched off'],
          'The rudder works by bending the stream of water; with little flow there is little force.'),
+        ('What are the bubbles of cavitation made of?', ['Water vapour, because the pressure is very low', 'Air sucked down from the surface', 'Exhaust gas from the engine'],
+         'Where the pressure falls low enough, water boils even when it is cold.'),
     ],
     'anchoring': [
         ('How much chain is usually paid out?', ['Several times the depth of the water', 'Exactly the depth of the water', 'Half the depth of the water'],
@@ -221,6 +223,8 @@ CHK = {
          'The deck is on the outside of the bend, so it is stretched; the bottom is squeezed.'),
         ('Why do the deck and bottom get the thickest plates?', ['Like the flanges of an I-beam, they carry most of the bending', 'They get wet most', 'They are walked on'],
          'The hull works as one long box girder; the parts furthest from the middle carry most of the bending.'),
+        ('Why are the corners of a hatch rounded?', ['A sharp corner collects stress, and cracks start there', 'So that the crew do not hurt themselves', 'To make the hatch lighter'],
+         'Each wave changes the stress. Where it piles up at a sharp corner, a fatigue crack can start.'),
     ],
     'materials': [
         ('Why do fast ferries often use aluminium?', ['It weighs about half as much as steel for the same strength', 'It is cheaper than steel', 'It is easier to weld'],
@@ -297,6 +301,7 @@ PREP = {
         ('Torque', 'A turning force: force times the length of the arm it works on.'),
         ('Wake', 'The water that the hull drags along with her. The propeller works in it.'),
         ('Efficiency', 'The useful part of the power, from 0 to 1.'),
+        ('Vapour pressure', 'The pressure at which water boils. It is lower when the water is colder: about 1.7 kPa at 15 °C.'),
     ],
     'anchoring': [
         ('Shackle', 'A length of anchor chain: 27.5 m. Joining shackles are painted, so the crew can count them as they run out.'),
@@ -354,6 +359,7 @@ PREP = {
         ('Bending moment', 'The turning effect that bends the hull, like a plank carried on two people\'s shoulders bending under a load in the middle.'),
         ('Allowed values', 'The biggest shear force and bending moment the hull may take, set when the ship is designed. The loading computer checks them.'),
         ('MN and MN·m', 'Meganewtons and meganewton metres. 1 MN is about the weight of 100 tonnes.'),
+        ('Stress range', 'The whole step from the lowest to the highest stress in one cycle, in MPa.'),
     ],
 }
 

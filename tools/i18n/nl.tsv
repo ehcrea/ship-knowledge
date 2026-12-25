@@ -4669,3 +4669,106 @@ ryge0d	De tijd tussen twee golftoppen die het schip ontmoet. Die hangt af van de
 twwlv9	Het 3D-model kon niet worden geladen. Controleer je verbinding en kies daarna opnieuw 3D-model.
 1vayxre	Lading eraf
 1pmf628	Zonder bovendekken
+13lnrth	Cavitatie
+1i963j3	Water kookt als het heet is, maar ook als de druk laag genoeg is. Bij 15 °C is dat ongeveer 1,7 kPa, een zestigste van de luchtdruk. Aan de zuigzijde van een snel, zwaar belast blad kan de druk zo ver dalen. Er ontstaan bellen van waterdamp: cavitatie. Even later komen ze in hogere druk en klappen ze met een harde tik in elkaar.
+1e9dwp3	Lawaai, trillingen en putjes
+12siusv	De bellen die in elkaar klappen maken lawaai, laten het achterschip trillen en kunnen putjes in het blad slaan. Bij heel veel cavitatie daalt ook de stuwkracht. Daarom wordt de belasting verdeeld: een grote schroef die langzaam draait, genoeg bladoppervlak en naar achteren gebogen bladtippen. Rond een schroef diep onder water is de druk hoger, en ook dat helpt.
+pqm58e	Vermoeiing
+1swn5ya	Buig een paperclip heen en weer en hij breekt, terwijl één keer buigen geen kwaad kan. Staal in een schip kan op dezelfde manier scheuren, bij veel kleinere belastingen: vermoeiing. In 25 jaar komt een schip ongeveer 80 miljoen golven tegen, en elke golf rekt het dek uit en drukt het samen. Scheuren beginnen waar de spanning zich ophoopt, in de hoek van een luik of aan de rand van een las, en groeien met elke golf een beetje.
+fy6mtf	Scheuren voorkomen
+8nmc4x	Het gaat erom hoeveel de spanning verandert. De helft van de verandering geeft ongeveer acht keer de levensduur. Daarom zijn luikhoeken rond, zijn de platen daar dikker en worden lassen glad gemaakt. Ontwerpers tellen de schade van alle golven in minstens 25 jaar op. Inspecteurs zoeken naar scheuren, en een kleine scheur wordt gerepareerd voordat hij kan groeien.
+yqqs7t	Een scheur in een scherpe hoek
+1unecdl	Spanning in het dek: elke golf één wisseling
+12ucpom	Ongeveer 80 miljoen golven in 25 jaar
+1y6wgmu	De scheur groeit met elke golf een beetje
+182mxca	Een ronde hoek spreidt de spanning
+1hulqas	Aantal wisselingen tot een las scheurt
+gj6aik	100 MPa: 1,5 miljoen
+y8g8c5	50 MPa: 12 miljoen
+wmoqmy	Halve spanningswisseling: acht keer de levensduur
+1aa1ick	Inspecteurs zoeken op tijd naar scheuren
+a60134	Zuigzijde: lage druk
+aroihy	Drukzijde: hoge druk
+cayk1m	Er ontstaan bellen
+16phcae	Ze klappen in
+q3jdx2	Wanneer kookt water?
+zguvke	Op zeeniveau, 101 kPa: bij 100 °C
+1niuoii	Op de hoogste berg, 34 kPa: bij 72 °C
+1mfan7t	Op het blad, 1,7 kPa: bij 15 °C
+2zfeuf	Een doorsnede van een schroefblad
+1hum1bf	Klein en snel: zware belasting
+12996iu	Groot en langzaam: de belasting is verdeeld
+1tg6akl	Lawaai en trillingen
+16scsig	Putjes in de bladen
+mykm0r	Meer bladoppervlak
+7g0do	Naar achteren gebogen tippen
+1xr3ffe	Vermoeiing: een levensduur van minstens 25 jaar in de golven van de Noord-Atlantische Oceaan.
+1ub9hkv	A. F. Hobbacher, Recommendations for Fatigue Design of Welded Joints and Components (International Institute of Welding)
+4slw73	Vermoeiingsklassen van lasverbindingen en de regel om schade op te tellen.
+1vmgx5s	J. S. Carlton, Marine Propellers and Propulsion (Butterworth-Heinemann)
+t6iecc	Leerboek: schroeven, cavitatie, geluid en trillingen.
+1go9n0k	Een schroef van {D} m doorsnee maakt {n} omwentelingen per minuut. De as ligt {h} m onder water en het water komt met {v} m/s aan. Bepaal het cavitatiegetal op {r} van de straal. De luchtdruk is {a} kPa, de dampdruk {e} kPa en ρ = {d} t/m³.
+yctv5h	Druk van het water erboven: {d} × {g} × {h} = {w} kPa.
+u4dooa	Marge voordat het water kookt: {a} + {w} − {e} = {p} kPa.
+1jxw7g0	Het blad draait rond met {r} × π × {D} × {n} ÷ 60 = {u} m/s.
+1g18qrp	Druk van het bewegende water: {k} × {d} × ({v}² + {u}²) = {q} kPa.
+1l82ouj	Cavitatiegetal = {p} ÷ {q} = {s}.
+hg7xvr	Hoe lager dit getal, hoe eerder het blad caviteert. Een diepere as maakt het hoger, snellere bladen maken het lager.
+yyiy90	Een schip met één schroef heeft {T} kN stuwkracht nodig. De schroef is {D} m in doorsnee en heeft {z} bladen. Bij de as is de druk {p} kPa hoger dan de dampdruk. Welke bladoppervlakverhouding vraagt de formule van Keller?
+nszxpz	Keller: oppervlakverhouding = (1,3 + 0,3 × aantal bladen) × T ÷ (drukmarge × D²) + 0,2, voor een schip met één schroef.
+14rn5cg	{i} + {j} × {z} = {c}.
+1uf760m	{p} × {D}² = {b} kN.
+8copl1	{c} × {T} ÷ {b} + {k} = {x} + {k} = {A}.
+13wvfu2	De verhouding vergelijkt het oppervlak van alle bladen met de volle cirkel. Meer oppervlak houdt de cavitatie klein maar geeft meer wrijving, dus nemen ontwerpers niet veel meer dan nodig is.
+aovwv3	Een lasverbinding van vermoeiingsklasse {C} houdt 2 miljoen wisselingen van {C} MPa vol. Hoeveel miljoen wisselingen houdt ze vol als de spanningswisseling {q} MPa is?
+189u854	Bij gelast staal gaat de levensduur met de derde macht: N = 2 miljoen × (klasse ÷ spanningswisseling)³.
+wyr6t7	{C} ÷ {q} = {r}.
+1aaoc96	N = 2 × {r}³ = {N} miljoen wisselingen.
+1q79jda	De spanningswisseling is de hele stap van de laagste naar de hoogste spanning. Halveer je die, dan wordt de levensduur acht keer zo lang.
+pihal2	miljoen wisselingen
+jiolnc	Een lasverbinding van klasse {C} krijgt elk jaar {n} miljoen wisselingen van {a} MPa in gewone golven en {m} miljoen wisselingen van {b} MPa in stormen. Na hoeveel jaar verwacht de regel van Miner een scheur?
+1k4leh3	Levensduur bij {a} MPa: 2 × ({C} ÷ {a})³ = {A} miljoen wisselingen. Levensduur bij {b} MPa: 2 × ({C} ÷ {b})³ = {B} miljoen.
+ojb37k	Gewone golven gebruiken in een jaar {n} ÷ {A} = {x} van de levensduur.
+bwk7ar	Stormen gebruiken {m} ÷ {B} = {y}.
+1sa79c2	Samen {s} per jaar, dus de levensduur is 1 ÷ {s} = {Y} jaar.
+1m9136g	Stormen geven weinig wisselingen maar veel schade. Een ontwerper wil minstens 25 jaar. Is de uitkomst lager, dan krijgt de verbinding een betere vorm of dikkere platen.
+99n4xp	jaar
+18k70q5	Waaruit bestaan de bellen bij cavitatie?
+7z11zf	Waterdamp, omdat de druk heel laag is
+18pdmmm	Lucht die van het oppervlak wordt aangezogen
+xew87r	Uitlaatgas van de motor
+1h405dd	Waar de druk laag genoeg wordt, kookt water zelfs als het koud is.
+1bxsq48	Waarom zijn de hoeken van een luik rond?
+8ijj1q	In een scherpe hoek hoopt spanning zich op, en daar beginnen scheuren
+w5shp3	Zodat de bemanning zich niet bezeert
+1gwcml8	Om het luik lichter te maken
+1qlvbs8	Elke golf verandert de spanning. Waar die zich ophoopt in een scherpe hoek, kan een vermoeiingsscheur beginnen.
+6tb9rx	Dampdruk
+l2wtqt	De druk waarbij water kookt. Die is lager als het water kouder is: ongeveer 1,7 kPa bij 15 °C.
+1p877mc	Spanningswisseling
+1gr0peu	De hele stap van de laagste naar de hoogste spanning in één wisseling, in MPa.
+bgw5wg	Δσ, C_f
+7myulo	spanningswisseling en vermoeiingsklasse van de verbinding (MPa)
+1g6xqqh	N, n_i
+1saxc39	wisselingen tot een verbinding scheurt, en wisselingen die ze echt krijgt
+ycvjy8	σ_n, p_v
+1syftf5	cavitatiegetal (geen eenheid) en dampdruk van het water (kPa)
+1tnvz3y	h_s, D_p, z
+i5y1mu	diepte van de as (m), doorsnee van de schroef (m) en aantal bladen
+cx23u6	Cavitatiegetal
+bssl3o	σ_n = (p_lucht + ρ · g · h_s − p_v) / (½ · ρ · V²)
+1vxz7er	V² = v_a² + (0,7 · π · D_p · n_s)²
+1v0gzer	Boven de streep staat de druk die het water kan verliezen voordat het kookt. Eronder staat de druk van het bewegende water, die bepaalt hoe ver de druk op het blad daalt. V is de snelheid van het blad door het water op 0,7 van de straal, een plek die voor het hele blad staat.
+1fz4wp4	Bladoppervlak (Keller)
+9bbt84	Een regel uit proeven, niet uit theorie. De stuwkracht gedeeld door het bladoppervlak is het gemiddelde drukverschil over de bladen. Dat moet een klein deel blijven van de marge p − p_v. Het laatste getal is 0,2 voor één schroef; voor schepen met twee schroeven is het kleiner.
+jbwog6	Vermoeiingslevensduur van een las
+1s3l26v	N = 2 · 10⁶ · (C_f / Δσ)³
+131l8w9	Proeven met lasverbindingen geven een rechte lijn als je spanningswisseling en aantal wisselingen allebei op een logaritmische schaal zet. De helling geeft de macht 3. De klasse C_f is de wisseling die de verbinding 2 miljoen keer volhoudt. Bij kleine wisselingen is de echte lijn vlakker, dus dit is aan de veilige kant.
+1uvqw8g	Schade optellen (Miner)
+1yxrw10	Σ n_i / N_i ≤ 1
+ainsb8	Kan een verbinding N_i wisselingen van één grootte hebben, dan gebruiken er n_i het deel n_i / N_i van de levensduur. Tel de delen van alle groottes op: bij 1 wordt een scheur verwacht. De volgorde van de golven telt niet mee, dus het is een schatting.
+6d6vmb	Scheuren die in staal groeien doordat de belasting steeds weer verandert, ook als elke belasting klein is. Op een schip telt elke golf als één wisseling.
+1hofkt9	Bellen van waterdamp die ontstaan waar de druk op een schroefblad heel laag is. Als ze in elkaar klappen, maken ze lawaai, laten ze het schip trillen en kunnen ze het blad beschadigen.
+1jdoui5	A_E, A_c
+2omlx4	oppervlak van alle schroefbladen en van de volle cirkel (m²)
+bdpob4	A_E / A_c = (1,3 + 0,3 · z) · T_p / ((p − p_v) · D_p²) + 0,2

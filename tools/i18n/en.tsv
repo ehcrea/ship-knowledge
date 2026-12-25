@@ -42,6 +42,10 @@ sjpt28	The propeller blades are twisted, like the thread of a screw. As they tur
 p4cjam	Pushing water aft pushes the propeller forward with an equal force: thrust. The thrust bearing passes that push from the shaft to the hull, and the ship moves ahead. To go astern, the propeller turns the other way, or its blades are turned.
 11x86sx	Steering with the rudder
 1ddp3el	The rudder sits in the stream of water behind the propeller. Turned to one side, it bends that stream and pushes the stern the other way, so the ship turns. With little water flowing past, at very low speed, the rudder does little.
+13lnrth	Cavitation
+1i963j3	Water boils when it is hot, but also when the pressure is low enough. At 15 °C that is about 1.7 kPa, a sixtieth of the air pressure. On the suction side of a fast, heavily loaded blade the pressure can fall that far. Bubbles of vapour form: cavitation. A moment later they reach higher pressure and collapse with a sharp blow.
+1e9dwp3	Noise, shaking and pits
+12siusv	The collapsing bubbles make noise, shake the stern and can knock pits in the blade. With very much cavitation the thrust falls too. So the load is spread: a large propeller that turns slowly, enough blade area, and swept-back tips. A propeller deep under water has more pressure around it, and that helps as well.
 mml32c	Anchoring
 129afqm	Stop over the spot
 jle4fb	The ship comes to the chosen spot slowly, heading into the current or the wind, and stops there.
@@ -193,6 +197,10 @@ b1te1d	Sagging
 ed40ex	With crests at both ends and a trough in the middle, the middle loses support and drops: sagging. Now the deck is squeezed and the bottom is stretched. At sea a ship goes from one to the other with every wave.
 1ou3x5w	The hull girder
 be3aqt	The hull works as one long box girder. Like the flanges of an I-beam, the deck and the bottom carry most of the bending, so they get the thickest plates and run with longitudinals. Before sailing, the loading computer checks that the cargo does not bend the hull too far.
+pqm58e	Fatigue
+1swn5ya	Bend a paper clip to and fro and it breaks, although one bend does no harm. Steel in a ship can crack in the same way, under much smaller loads: fatigue. In 25 years she meets about 80 million waves, and each one stretches and squeezes the deck. Cracks start where the stress piles up, at the corner of a hatch or the edge of a weld, and grow a little with each wave.
+fy6mtf	Keeping cracks away
+8nmc4x	What counts is how much the stress changes. Half the change gives about eight times the life. So hatch corners are rounded, the plates there are thicker, and welds are made smooth. Designers add up the damage of all the waves in at least 25 years. Surveyors look for cracks, and a small one is repaired before it can grow.
 1oujzx6	The hull under water
 1dkpgpu	Cut the hull into slices
 l7t2a1	A ship is not a box, so no simple formula gives her underwater volume. Naval architects cut the hull into slices, measure the wet area of each one, and add them up. The result is the volume ∇. Multiplied by the density of the water, it gives the displacement Δ.
@@ -450,17 +458,6 @@ bmh9f8	Superstructure block
 79rjtk	The dock is flooded
 18xbvll	Afloat for the first time
 1cy4fcx	Dock gate
-1p743ri	Weight presses down
-1u2yzne	Buoyancy pushes up
-huv6ky	Hogging: a crest under the middle
-13divek	Deck stretched
-st2ppa	Bottom squeezed
-1sfqbyj	Sagging: crests at both ends
-jgzy6w	Deck squeezed
-14qbulm	Bottom stretched
-11tzk0n	Deck and bottom are the flanges
-18g10ig	The hull is a box girder
-rsqskc	The loading computer checks the bending
 1pjnnu0	Strong, cheap, easy to weld
 wowmbx	Heavy, and it rusts
 r6e4q8	Almost all large ships
@@ -667,6 +664,42 @@ tdwy47	Turned: 7 s
 1b2zmcm	Stabiliser fin
 1dm11e2	Bilge keels
 c17mzh	Slamming
+1p743ri	Weight presses down
+1u2yzne	Buoyancy pushes up
+huv6ky	Hogging: a crest under the middle
+13divek	Deck stretched
+st2ppa	Bottom squeezed
+1sfqbyj	Sagging: crests at both ends
+jgzy6w	Deck squeezed
+14qbulm	Bottom stretched
+11tzk0n	Deck and bottom are the flanges
+18g10ig	The hull is a box girder
+rsqskc	The loading computer checks the bending
+yqqs7t	A crack at a sharp corner
+1unecdl	Stress in the deck: one cycle for each wave
+12ucpom	About 80 million waves in 25 years
+1y6wgmu	The crack grows a little with each one
+182mxca	A round corner spreads the stress
+1hulqas	Number of cycles until a weld cracks
+gj6aik	100 MPa: 1.5 million
+y8g8c5	50 MPa: 12 million
+wmoqmy	Half the stress range: eight times the life
+1aa1ick	Surveyors look for cracks in time
+a60134	Suction side: low pressure
+aroihy	Pressure side: high pressure
+cayk1m	Bubbles form
+16phcae	They collapse
+q3jdx2	When does water boil?
+zguvke	At sea level, 101 kPa: at 100 °C
+1niuoii	On the highest mountain, 34 kPa: at 72 °C
+1mfan7t	On the blade, 1.7 kPa: at 15 °C
+2zfeuf	A cut through a propeller blade
+1hum1bf	Small and fast: a heavy load
+12996iu	Large and slow: the load is spread
+1tg6akl	Noise and shaking
+16scsig	Pits in the blades
+mykm0r	More blade area
+7g0do	Swept-back tips
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -958,6 +991,9 @@ m4ihco	Treating ballast water so it does not carry living organisms to other sea
 1xar7gf	IACS Unified Requirement S11
 18ki2hz	Longitudinal strength standard: still-water and wave bending moments.
 168etnu	Textbook: hull girder strength and the structure that carries it.
+1xr3ffe	Fatigue: a life of at least 25 years in the waves of the North Atlantic.
+1ub9hkv	A. F. Hobbacher, Recommendations for Fatigue Design of Welded Joints and Components (International Institute of Welding)
+4slw73	Fatigue classes of welded joints and the rule for adding up damage.
 178n39k	Textbook: shipyards, blocks, welding and launching.
 rhip1p	COLREGs 1972, Part C, Rules 20 to 31
 1qw9n4l	Lights and shapes.
@@ -1086,6 +1122,8 @@ wr9zo3	JNCC guidelines for geophysical surveys (2017)
 1999iur	Strength, stability and equipment of floating docks.
 qb8m2e	R. W. Rowe, The Shiphandler's Guide (The Nautical Institute)
 1wjas4n	Textbook: pivot point, turning, berthing and anchoring.
+1vmgx5s	J. S. Carlton, Marine Propellers and Propulsion (Butterworth-Heinemann)
+t6iecc	Textbook: propellers, cavitation, noise and vibration.
 1bcses7	SOLAS, Chapter II-1, Regulation 29
 yu2015	Steering gear: how fast and how far it must turn the rudder.
 1nsks44	IMO Resolution MSC.137(76)
@@ -1437,6 +1475,32 @@ o3biql	V = {d} ÷ ({c}) = {z} knots.
 r8avqo	Acceleration = ω² × {z} = {o}² × {z} = {a} m/s².
 1i47cms	That is {p}% of gravity. Lashings on deck and stomachs feel it on top of the normal weight.
 g9d9af	Near the middle of the ship the motion is much smaller. That is the best place if you get seasick.
+1go9n0k	A propeller {D} m wide makes {n} turns a minute. Its shaft is {h} m under water, and the water reaches it at {v} m/s. Find the cavitation number at {r} of the radius. Air pressure is {a} kPa, the vapour pressure {e} kPa and ρ = {d} t/m³.
+yctv5h	Pressure of the water above: {d} × {g} × {h} = {w} kPa.
+u4dooa	Margin before the water boils: {a} + {w} − {e} = {p} kPa.
+1jxw7g0	The blade moves round at {r} × π × {D} × {n} ÷ 60 = {u} m/s.
+1g18qrp	Pressure of the moving water: {k} × {d} × ({v}² + {u}²) = {q} kPa.
+1l82ouj	Cavitation number = {p} ÷ {q} = {s}.
+hg7xvr	The lower this number, the sooner the blade cavitates. A deeper shaft raises it, and faster blades lower it.
+yyiy90	A ship with one propeller needs a thrust of {T} kN. The propeller is {D} m wide and has {z} blades. At the shaft the pressure is {p} kPa above the vapour pressure. What blade area ratio does Keller's formula ask for?
+nszxpz	Keller: area ratio = (1.3 + 0.3 × number of blades) × T ÷ (pressure margin × D²) + 0.2, for a ship with one propeller.
+14rn5cg	{i} + {j} × {z} = {c}.
+1uf760m	{p} × {D}² = {b} kN.
+8copl1	{c} × {T} ÷ {b} + {k} = {x} + {k} = {A}.
+13wvfu2	The ratio compares the area of all blades with the full circle. More area keeps cavitation small but adds friction, so designers do not take much more than they need.
+aovwv3	A welded joint of fatigue class {C} can stand 2 million cycles with a stress range of {C} MPa. How many million cycles can it stand if the range is {q} MPa?
+189u854	For welded steel the life goes with the third power: N = 2 million × (class ÷ stress range)³.
+wyr6t7	{C} ÷ {q} = {r}.
+1aaoc96	N = 2 × {r}³ = {N} million cycles.
+1q79jda	The stress range is the whole step from the lowest to the highest stress. Halve it, and the life becomes eight times as long.
+pihal2	million cycles
+jiolnc	Each year a welded joint of class {C} gets {n} million cycles of {a} MPa in normal waves and {m} million cycles of {b} MPa in storms. After how many years does Miner's rule expect a crack?
+1k4leh3	Life at {a} MPa: 2 × ({C} ÷ {a})³ = {A} million cycles. Life at {b} MPa: 2 × ({C} ÷ {b})³ = {B} million.
+ojb37k	Normal waves use up {n} ÷ {A} = {x} of the life in a year.
+bwk7ar	Storms use up {m} ÷ {B} = {y}.
+1sa79c2	Together {s} a year, so the life is 1 ÷ {s} = {Y} years.
+1m9136g	Storms bring few cycles but much damage. A designer wants at least 25 years. If the answer is less, the joint gets a better shape or thicker plates.
+99n4xp	years
 12bivg1	Which ship rolls back and forth most quickly?
 seuv47	One with a large GM
 7vpm8j	One with a small GM
@@ -1584,6 +1648,11 @@ l63juh	She sees the other ship's red light, turns to starboard and passes astern
 xkvsjq	Little water flows past it
 bxvcla	The engine is switched off
 97fjpv	The rudder works by bending the stream of water; with little flow there is little force.
+18k70q5	What are the bubbles of cavitation made of?
+7z11zf	Water vapour, because the pressure is very low
+18pdmmm	Air sucked down from the surface
+xew87r	Exhaust gas from the engine
+1h405dd	Where the pressure falls low enough, water boils even when it is cold.
 11l4msj	How much chain is usually paid out?
 1qhwiym	Exactly the depth of the water
 1h65w5o	Several times the depth of the water
@@ -1835,6 +1904,11 @@ m3hwtm	They get wet most
 5ry1oz	Like the flanges of an I-beam, they carry most of the bending
 mjefcs	They are walked on
 jrhvp9	The hull works as one long box girder; the parts furthest from the middle carry most of the bending.
+1bxsq48	Why are the corners of a hatch rounded?
+8ijj1q	A sharp corner collects stress, and cracks start there
+w5shp3	So that the crew do not hurt themselves
+1gwcml8	To make the hatch lighter
+1qlvbs8	Each wave changes the stress. Where it piles up at a sharp corner, a fatigue crack can start.
 2w9zan	Why do fast ferries often use aluminium?
 ls2cag	It weighs about half as much as steel for the same strength
 1w0wda0	It is cheaper than steel
@@ -1953,6 +2027,8 @@ djyc6l	Wake
 1pcvq71	The water that the hull drags along with her. The propeller works in it.
 48ep2w	Efficiency
 1kd52o2	The useful part of the power, from 0 to 1.
+6tb9rx	Vapour pressure
+l2wtqt	The pressure at which water boils. It is lower when the water is colder: about 1.7 kPa at 15 °C.
 j3eoo	Shackle
 17ashxh	A length of anchor chain: 27.5 m. Joining shackles are painted, so the crew can count them as they run out.
 rpvfkb	Scope
@@ -2033,6 +2109,8 @@ zmrp9r	Allowed values
 16pdsbs	The biggest shear force and bending moment the hull may take, set when the ship is designed. The loading computer checks them.
 1ljffam	MN and MN·m
 q0odtw	Meganewtons and meganewton metres. 1 MN is about the weight of 100 tonnes.
+1p877mc	Stress range
+1gr0peu	The whole step from the lowest to the highest stress in one cycle, in MPa.
 148vp8j	Δ
 1cos5e5	displacement: the mass of the ship and everything on board (t)
 mjply	∇
@@ -2084,6 +2162,10 @@ gdrxn4	F, M
 7x2kw4	second moment of area of the hull section (m⁴), distance from the neutral axis (m), section modulus (m³)
 jfpi7m	σ
 1nsrqr1	bending stress (MPa)
+bgw5wg	Δσ, C_f
+7myulo	stress range of one cycle and fatigue class of the joint (MPa)
+1g6xqqh	N, n_i
+1saxc39	cycles until a joint cracks, and cycles it really gets
 c4ctg9	l, μ
 1a2y8jp	length of a flooded space (m) and its permeability: the part that water can fill (no unit)
 1vfqjm1	v
@@ -2114,6 +2196,12 @@ r8srjy	c, D
 108owrf	torque in the shaft (kN·m) and thrust of the propeller (kN)
 1l7rgz8	t, w_a
 23xpj5	thrust deduction and wake fraction (no unit)
+ycvjy8	σ_n, p_v
+1syftf5	cavitation number (no unit) and vapour pressure of the water (kPa)
+1tnvz3y	h_s, D_p, z
+i5y1mu	depth of the shaft (m), diameter of the propeller (m) and number of blades
+1jdoui5	A_E, A_c
+2omlx4	area of all propeller blades and of the full circle (m²)
 1b461ci	s, h_a
 epa21g	chain hanging free of the seabed and height of the hawse pipe above the seabed (m)
 1iej27t	F_h, w_c
@@ -2239,6 +2327,13 @@ x1jqv0	Work is force times distance. In one turn a force on an arm r covers 2π�
 320uo8	C = T_p / (½ · ρ · v_a² · A)
 ghla9r	η = 2 / (1 + √(1 + C))
 1imhhck	The propeller is seen as a thin disc of area A that speeds up the water passing through it. Half of the extra speed comes before the disc and half behind it. The energy left in the faster water is lost, and that sets the limit η. A large, lightly loaded disc loses least.
+cx23u6	Cavitation number
+bssl3o	σ_n = (p_air + ρ · g · h_s − p_v) / (½ · ρ · V²)
+1vxz7er	V² = v_a² + (0.7 · π · D_p · n_s)²
+1v0gzer	Above the line is the pressure the water can lose before it boils. Below it is the pressure of the moving water, which sets how far the pressure falls on the blade. V is the speed of the blade through the water at 0.7 of the radius, a place that stands for the whole blade.
+1fz4wp4	Blade area (Keller)
+bdpob4	A_E / A_c = (1.3 + 0.3 · z) · T_p / ((p − p_v) · D_p²) + 0.2
+9bbt84	A rule from tests, not from theory. The thrust divided by the blade area is the average pressure difference across the blades. It must stay a small part of the margin p − p_v. The last number is 0.2 for one propeller; it is smaller for ships with two.
 1txgnlg	Anchoring and turning
 k2g74k	Chain that hangs free
 1y9ha6f	s² = h_a² + 2 · h_a · F_h / w_c
@@ -2303,6 +2398,12 @@ roppf8	Cut the hull at x. The part aft of the cut is in balance only if the cut 
 kvh3k7	Z = I / y
 1k3dpw9	σ = M / Z
 j4rn1q	In beam theory a plane section stays plane, so the strain, and the stress, grow in a straight line from the neutral axis. The deck and the bottom, furthest from it, carry the most. With M in MN·m and Z in m³, σ comes out in MPa.
+jbwog6	Fatigue life of a weld
+1s3l26v	N = 2 · 10⁶ · (C_f / Δσ)³
+131l8w9	Tests with welded joints give a straight line when stress range and number of cycles are both drawn on a logarithmic scale. Its slope gives the power 3. The class C_f is the range that the joint stands for 2 million cycles. For small ranges the real curve is flatter, so this is on the safe side.
+1uvqw8g	Adding up damage (Miner)
+1yxrw10	Σ n_i / N_i ≤ 1
+ainsb8	If a joint can stand N_i cycles of one size, n_i of them use up the part n_i / N_i of its life. Add the parts of all sizes: at 1 a crack is expected. The order of the waves is left out, so it is an estimate.
 cxtl4w	Cargo work
 14o4uhv	Mass of a liquid cargo
 10v3rdb	m = ρ · V
@@ -2893,6 +2994,7 @@ w4ad85	The sizes of the structural parts: plate thicknesses and the dimensions o
 hq0dor	Classification society
 18g3juh	An organisation such as Lloyd's Register, DNV, ABS or Bureau Veritas that writes rules for building ships, checks the drawings and surveys the ship throughout its life. Insurers and ports want a ship “in class”.
 pl5y7s	The bending of the hull in waves. Hogging: a crest under the middle, the ends drop and the deck is stretched. Sagging: crests at the ends, the middle drops and the deck is squeezed.
+6d6vmb	Cracks that grow in steel because the load changes again and again, even when each load is small. In a ship every wave counts as one cycle.
 1gg5fya	Block
 10a8y80	A large section of a ship, built and fitted out in the shipyard's workshops and then lifted into the dock. A big ship is put together from a few hundred blocks.
 18gn4f3	Welding
@@ -2913,6 +3015,7 @@ pacvqr	Everything built on top of the main deck, such as the accommodation block
 oo7opc	A rounded bulb sticking out under water at the bow. It makes a wave of its own that cancels part of the bow wave, so the ship uses less fuel.
 1oi83jy	A flat blade behind the propeller. Turning it pushes the stern sideways, so the ship turns.
 1ms1bz8	Turning blades that push water backwards so the ship moves forwards. Sailors also call it the screw.
+1hofkt9	Bubbles of water vapour that form where the pressure on a propeller blade is very low. When they collapse they make noise, shake the ship and can damage the blade.
 p0g66o	Thruster
 1odfcbs	A propeller in a tunnel across the bow or stern. It pushes the ship sideways, so it can berth without tugs.
 4inogs	Windward and leeward
