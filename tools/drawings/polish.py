@@ -274,6 +274,28 @@ def pushboat(g):
     return g.replace('<g data-screw="1">', f'<path d="M132 252 L200 243" stroke="{N}" stroke-width="4.6"></path><path d="M132 252 L200 243" stroke="{STEEL}" stroke-width="3"></path><g data-screw="1">', 1)
 
 
+def steam(g):
+    """The LNG carrier's machinery: boiler gas and steam pipes, a high and a low pressure turbine, the condenser and the gearbox on the shaft."""
+    if 'data-steam' in g:
+        return g
+    S = f'stroke="{N}" stroke-width=".9"'
+    pipe = lambda d, c, w: f'<path d="{d}" fill="none" stroke="{N}" stroke-width="{w + 1.2}" stroke-linejoin="round"></path><path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"></path>'
+    o = [pipe('M197 196 V165 H110 V156', '#8E9CA5', 7),                                        # the boiler's gases go to the funnel
+         pipe('M187 219 H154.500 V230', RUST, 2),                                                  # hot steam to the first turbine
+         f'<path d="M183 243.500 H221" stroke="{GREY}" stroke-width="2.4"></path><path d="M186 244 V282 M218 244 V282" stroke="{STEEL}" stroke-width="1.6"></path>',
+         f'<rect x="149" y="263" width="32" height="15" rx="2" fill="#7FA9C0" {S}></rect><path d="M152 267 H178 M152 270.500 H178 M152 274 H178" stroke="{N}" stroke-opacity=".35" stroke-width=".8"></path>',
+         f'<rect x="132" y="282" width="88" height="3.500" fill="{STEEL}"></rect>',
+         f'<rect x="146" y="278" width="38" height="4" fill="{GREY}" {S}></rect>',
+         f'<path d="M150 247 L157 244 H173 L180 241 V265 H150 Z" fill="#A9B5BD" {S}></path><path d="M157 244 V265 M165 244 V265 M173 244 V265" stroke="{N}" stroke-opacity=".4" stroke-width=".8"></path>',
+         f'<path d="M150 231 L168 228 V241 L150 238 Z" fill="#C6BFAF" {S}></path><path d="M155 230.500 V239 M160 229.700 V239.700 M164 229 V240.300" stroke="{N}" stroke-opacity=".4" stroke-width=".8"></path>',
+         pipe('M168 233 H176 V242', '#D9D2C3', 2.6),                                               # and on to the second one
+         f'<rect x="146" y="233" width="4" height="3" fill="{STEEL}"></rect><rect x="146" y="251" width="4" height="3.500" fill="{STEEL}"></rect>',
+         f'<path d="M130 282 V240 Q130 229 138 229 Q147 229 147 240 V282 Z" fill="#5E7F6A" {S}></path><circle cx="138.500" cy="261" r="6.500" fill="{GREY}" {S}></circle><circle cx="138.500" cy="261" r="2.400" fill="#D9D2C3"></circle><circle cx="138.500" cy="239" r="3" fill="{GREY}" {S}></circle>']
+    g, k = re.subn(r'<g data-engine="1">.*?</g>', lambda m: '<g data-steam="1">' + ''.join(o) + '</g>', g, count=1, flags=re.S)
+    assert k == 1, 'no engine to replace on the LNG carrier'
+    return g
+
+
 def ends(i, g):
     """The end views: caption inside its box, the name clear of rail, stern light and spray, and dark on a white hull."""
     if '>REAR VIEW<' in g or '>TOP VIEW<' in g:
@@ -356,7 +378,7 @@ def shape(i, g):
     if i[-1] == 'F':
         return g
     g = stubs(i, engines(stern(i, g)))
-    g = carrier(g) if i == 'carrier' else pushboat(g) if i == 'pushboat' else g
+    g = carrier(g) if i == 'carrier' else pushboat(g) if i == 'pushboat' else steam(g) if i == 'lng' else g
     if i == 'roro':
         g = g.replace('<rect x="62" y="252" width="780" height="34" fill', '<rect clip-path="url(#hcrro)" x="62" y="252" width="780" height="34" fill')
     return re.sub(r'<text [^>]*fill="#E2B13C"[^>]*>H</text>', '', g)      # a helideck's letter cannot be seen from the side
