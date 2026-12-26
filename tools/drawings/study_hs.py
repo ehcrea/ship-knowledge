@@ -152,6 +152,16 @@ CHK = {
         ('Why may this crew come straight up, while a deep diver may not?', ['They breathe air at normal pressure', 'They carry much more oxygen along', 'They rise more slowly than a diver does'],
          'Their bodies never took up extra gas, because the pressure in the sphere did not change.'),
     ],
+    'ocean': [
+        ('A red shrimp lives at 500 m. How does it look to a fish there?', ['Black, because no red light gets there', 'Bright red, because it stands out against blue', 'Blue, because it reflects the light from above'],
+         'Something looks red only when red light falls on it. Almost all of that is gone after 13 m.'),
+        ('Two layers of water are equally salty. Which one lies below the other?', ['The colder one', 'The warmer one', 'The one that arrived first'],
+         'Cold water is heavier, so it sinks under warm water.'),
+        ('Why is sound slowest near 1,000 m in many seas?', ['It is cold there, and the pressure is not yet at its highest', 'The water there holds the most salt', 'No light gets there, so the sound loses its energy'],
+         'Warmth makes sound faster above that depth, and pressure makes it faster below.'),
+        ('What does life at a hot spring on the seabed depend on?', ['On bacteria that live on chemicals', 'On plants that use the glow of the lava', 'On fish that bring food from the surface'],
+         'There is no sunlight for plants. The bacteria take their energy from chemicals in the hot water.'),
+    ],
     'propeller': [
         ('A propeller has a pitch of 5 m. In one turn the ship moves 4.5 m. How large is the slip?', ['10%', '50%', '90%'],
          'Half a metre of the 5 m is missing, and 0.5 ÷ 5 is 10%.'),
@@ -365,6 +375,7 @@ PHYS = {
     'cargo': ('Archimedes\' principle', 'A floating body pushes aside its own weight of water. Load 1,000 tonnes of cargo and the ship sinks until she pushes aside 1,000 tonnes more water.'),
     'loadline': ('Density', 'Density is mass divided by volume. Sea water (about 1.025 t/m³) is denser than fresh water (1.000 t/m³), so the same ship has to push aside more volume of fresh water, and floats deeper.'),
     'hogsag': ('Forces on a beam', 'A plank resting on two supports bends down in the middle: its top is squeezed and its bottom stretched. A hull bends the same way, with the water as the support.'),
+    'ocean': ('Density, layers and sound', 'Cold water and salty water have more mass in every litre, so they lie below warm and fresher water. Sound is a wave of pressure. Where its speed changes with depth, the wave bends towards the slower layer, just as light bends when it goes from air into glass.'),
     'dive': ('Pressure in water', 'Water presses with the weight of all the water above it: pressure is density times g times depth. It does not matter how wide the sea is, only how deep you are. The pressure works in every direction, also upwards. Below a body it is a little higher than above it, and that difference is the lift that Archimedes found.'),
     'propeller': ('Lift, momentum and efficiency', 'A blade makes lift like a wing: it bends the flow of water, and the water pushes back. Seen as a whole, thrust is the mass of water pushed each second times the speed it gains. The energy left in that water grows with the square of the speed. So it is better to push much water gently than little water fast.'),
     'propulsion': ('Newton\'s third law', 'Every force has an equal and opposite force. The propeller pushes water back, and the water pushes the propeller, and the ship, forward.'),
@@ -458,6 +469,10 @@ PREP = {
         ('Waypoint', 'A point on the route where the course changes.'),
         ('Current', 'Water that flows. It carries the ship along, whatever way she points.'),
         ('Course over the ground', 'The direction in which the ship really moves, with wind and current included.'),
+    ],
+    'ocean': [
+        ('Pressure', 'Force on each square metre. It is often given in bar: the air around us presses with about 1 bar.'),
+        ('Buoyancy', 'The upward push of the water on everything in it. It is as large as the weight of the water pushed aside.'),
     ],
     'dive': [
         ('Pressure', 'Force on each square metre. It is often given in bar: the air around us presses with about 1 bar.'),

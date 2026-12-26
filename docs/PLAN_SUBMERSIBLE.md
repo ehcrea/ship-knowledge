@@ -1,6 +1,6 @@
 # Plan: an exploration submersible and the ocean below
 
-Written on 26 December 2026. Session 1 (the vehicle in 2D and 3D, with her page) and session 2 (the lesson on diving, with the depth lab) are built; sessions 3 to 5 are not. It adds one vehicle, two lessons and a dive in "Set sail!".
+Written on 26 December 2026. Session 1 (the vehicle in 2D and 3D, with her page), session 2 (the lesson on diving, with the depth lab) and session 3 (the ocean below, with the animals) are built; sessions 4 and 5 are not. It adds one vehicle, two lessons and a dive in "Set sail!".
 The rules of [PLAN_SHIPS_2D_3D.md](PLAN_SHIPS_2D_3D.md) and [PLAN_SET_SAIL.md](PLAN_SET_SAIL.md) still apply.
 
 ## 1. Why
@@ -139,10 +139,11 @@ An earlier lesson added about 27 kB to the first page, so the numbers are based 
 - Oxygen: 28.3 litres an hour for each person, 18 to 23% in the cabin, at most 0.5% CO₂: [comparison of standards, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11499119/)
 - Not confirmed: how much a craft of this size can trim (the lab calls its 300 litres an example) and how the oxygen supply is controlled (left out)
 
-**Still open, to be checked before it is written on the site**
-- the depth of the thermocline: sources differ (200 to 1,000 m, or to 1,500 m), and it changes with place and season
-- a typical depth for hydrothermal vents, and how deep green turtles dive
-- average salinity from a first-hand source
+**Checked for session 3**
+- The thermocline has no fixed depth. The lesson says so, and says only that it ends near 1,000 m in much of the ocean: [NOAA](https://oceanservice.noaa.gov/facts/thermocline.html)
+- Most vents lie at about 2,100 m: [NOAA fact sheet](https://oceanexplorer.noaa.gov/edu/materials/hydrothermal-vents-fact-sheet.pdf)
+- Average salt content, 35 g in a kilogram: [NOAA](https://oceanservice.noaa.gov/facts/whysalty.html)
+- Not confirmed: the greatest depth of a green turtle. The lesson gives only what one study measured near a nesting beach (44 m)
 
 What cannot be confirmed is left out.
 
