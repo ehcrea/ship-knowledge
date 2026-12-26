@@ -296,6 +296,73 @@ def steam(g):
     return g
 
 
+SECTIONS = json.loads((pathlib.Path(__file__).parent / 'sections.json').read_text())      # cut from the 3D hulls by sections.mjs
+LEVELS = [(.02, 0), (.1, 0), (.22, 0), (.36, 0), (.52, 0), (.68, 0), (.84, 0), (1, 0), (1, .33), (1, .67), (1, 1)]
+BULBS = {}
+
+
+def bodies(i, g):
+    """The true shape of the ship's ends: sections of the 3D hull, one ahead of the other, shaded from far to near. Made once."""
+    ship, v = i[:-1], i[-1]
+    if v not in 'FR' or ship not in SECTIONS or 'data-body' in g:
+        return g
+    m = re.search(r'<clipPath id="(hc\w+)"><path d="([^"]+)"></path></clipPath>', g)
+    wl = re.search(r'<path d="M[\d.]+ ([\d.]+) H[\d.]+" stroke="#E9E4D6"', g)
+    face = re.search(r'<path d="M[^"]*" fill="#FFFFFF" fill-opacity="\.09"></path><path d="[^"]*" fill="none" stroke="#0B2233" stroke-opacity="\.45" stroke-width="1"></path><path d="M500 ([\d.]+) V[\d.]+" stroke="#0B2233" stroke-width="2"></path>', g) if v == 'F' \
+        else re.search(r'<path d="M[^"]*Z" fill="#FFFFFF" fill-opacity="\.08" stroke="#0B2233" stroke-opacity="\.5" stroke-width="1"></path>', g)
+    if ship == 'tallship' and v == 'F':                           # her bow had no lines of its own
+        face = re.search(r'(?<=</clipPath>)(?=<path d="M402 246)', g)
+    if not (m and wl and face):
+        print('ends: no common hull on', i, bool(m), bool(wl), bool(face)); return g
+    clip, d, wl = m.group(1), m.group(2), float(wl.group(1))
+    p = [(abs(float(a) - 500), float(b)) for a, b in re.findall(r'(-?[\d.]+) (-?[\d.]+)', d)]
+    yd, yk = p[0][1], max(b for a, b in p); top, low = p[0][0], p[1][0] if p[1][1] > yd else p[0][0]; yl = p[1][1] if p[1][1] > yd else yd + 1
+    wide = lambda y: low if y >= yl else low + (top - low) * (yl - y) / (yl - yd)
+    ys = [yk - a * (yk - wl) - b * (wl - yd) for a, b in LEVELS]; r2 = lambda x: round(x * 2) / 2
+
+    def half(row):                                                # one side as a smooth line from the keel to the deck
+        q = [(row[k] / 1000 * wide(y), y) for k, y in enumerate(ys)]; q[0] = (q[0][0], yk); o, k = [], 0
+        while k < len(q) - 1 and q[k][0] == 0 and q[k + 1][0] == 0:
+            k += 1
+        return q[k:]
+
+    def path(row):                                                # written short: relative steps in half units, the port side as the mirror image
+        q = half(row); at = [500.0, r2(q[0][1])]; out = [f'M500 {F(at[1])}']
+
+        def to(c, *pts):
+            t = []
+            for x, y in pts:
+                t += [r2(x) - at[0], r2(y) - at[1]]
+            out.append(c + ''.join(('' if k == 0 or n < 0 else ' ') + F(n).replace('0.', '.', 1) if abs(n) < 1 and n else ('' if k == 0 or n < 0 else ' ') + F(n) for k, n in enumerate(t))); at[:] = [r2(pts[-1][0]), r2(pts[-1][1])]
+        for s, pts in ((1, q), (-1, q[::-1])):
+            P2 = [(500 + s * w, y) for w, y in pts]; to('l', P2[0])
+            for a, b in zip(P2[1:-1], P2[2:]):
+                to('q', a, ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2))
+            to('l', P2[-1])
+        return ''.join(out) + 'z'
+    rows = SECTIONS[ship][v]; white = re.search(r'<path d="' + re.escape(d) + r'" fill="#(F3F0E8|FFFDF8|E8E2D4)"', g); o = []
+    c = re.search(r'<path d="' + re.escape(d) + r'" fill="#(\w\w)(\w\w)(\w\w)"', g); pale = c and sum(int(x, 16) * q for x, q in zip(c.groups(), (.3, .59, .11))) > 110
+    for k, row in enumerate(rows):                                # all that lies behind a section is a little darker, so the nearest part keeps the ship's own colour
+        last = v == 'R' and k == len(rows) - 1; q = path(row)
+        o.append(f'<path d="M0 0H999V400H0Z{q}" fill="#04121C" fill-opacity="{".18" if last else ".07" if pale else ".1"}" fill-rule="evenodd" stroke="{N if last or pale else "#FFFFFF"}" stroke-opacity="{".7" if last else ".22" if pale else ".2"}" stroke-width="{"1.2" if last else ".8"}"></path>')
+    if v == 'F':
+        o.append(f'<path d="M500 {F(yd)} V{F(yk - .1 * (yk - wl))}" stroke="{N}" stroke-width="1.6"></path>')
+    g = g[:face.start()] + f'<g data-body="1" clip-path="url(#{clip})">' + ''.join(o) + '</g>' + g[face.end():]
+    g = re.sub(r'<path d="(?:M[\d.]+ [\d.]+ Q[\d.]+ [\d.]+ (?:49|50)[\d.]+ [\d.]+ ?){2,}"[^>]*></path>', '', g)      # the old fan of straight lines
+    if white and v == 'R':
+        g = re.sub(r'(<text (?:data-name="1" )?x="500"[^>]*)fill="#F3F0E8"', rf'\1fill="{N}"', g)
+        g = g.replace('stroke="#F3F0E8" stroke-width="1.4" stroke-dasharray="5 3"', f'stroke="{N}" stroke-opacity=".6" stroke-width="1.4" stroke-dasharray="5 3"')
+        for name, y, y2, size in (('SEA SPIRIT', '215', '218', 10), ('POLAR FRUIT', '210.5', '213', 9.5)):       # clear of the vents and of the band under the deck
+            g = re.sub(rf'y="{y}"([^>]*)font-size="1[23]" letter-spacing="2.5">{name}', rf'y="{y2}"\1font-size="{size}" letter-spacing="1.6">{name}', g)
+    b = re.search(r'<ellipse cx="500" cy="([\d.]+)" rx="([\d.]+)" ry="([\d.]+)" fill="(#\w+)" stroke="#0B2233" stroke-width="1.4"></ellipse><ellipse [^>]*fill-opacity="\.14"></ellipse>', g) if v == 'F' else None
+    if b:                                                         # the bulb: taller than wide, and grown out of the stem
+        rx, h = low * .145, yk - wl; t, e, w = yk - .76 * h, yk - .02 * h, yk - .4 * h
+        q = f'M500 {F(t - .12 * h)} C{F(500 + rx * .35)} {F(t)} {F(500 + rx)} {F(t + .1 * h)} {F(500 + rx)} {F(w)} C{F(500 + rx)} {F(w + .24 * h)} {F(500 + rx * .55)} {F(e)} 500 {F(e)} C{F(500 - rx * .55)} {F(e)} {F(500 - rx)} {F(w + .24 * h)} {F(500 - rx)} {F(w)} C{F(500 - rx)} {F(t + .1 * h)} {F(500 - rx * .35)} {F(t)} 500 {F(t - .12 * h)} Z'
+        g = g.replace(b.group(0), f'<path d="{q}" fill="{b.group(4)}" fill-opacity=".8" stroke="{N}" stroke-opacity=".7" stroke-width="1.2"></path><ellipse cx="{F(500 - rx * .3)}" cy="{F(w - .1 * h)}" rx="{F(rx * .3)}" ry="{F(.13 * h)}" fill="#FFFFFF" fill-opacity=".16"></ellipse>', 1)
+        BULBS[ship] = (float(b.group(1)), float(b.group(2)), [round(500 - rx - 3), round(t - .1 * h), round(2 * rx + 6), round(e - t + .1 * h + 2)])
+    return g
+
+
 def ends(i, g):
     """The end views: caption inside its box, the name clear of rail, stern light and spray, and dark on a white hull."""
     if '>REAR VIEW<' in g or '>TOP VIEW<' in g:
@@ -350,6 +417,18 @@ def boxes(s):
     return s
 
 
+def bulb_boxes(s):
+    """The numbered boxes of the bulbs in the front views, after bodies() has given them their true shape."""
+    for i, (cy, r, box) in BULBS.items():
+        a = s.index('"front":', s.index("{ id: '" + i + "'")); b = s.index('"rear":', a)
+
+        def one(m):
+            x, y, w, h = map(float, m.group(2, 3, 4, 5))
+            return m.group(1) + ','.join(map(str, box)) if x < 500 < x + w and y < cy < y + h and w <= 2 * r + 14 else m.group(0)
+        s = s[:a] + re.sub(r'(\[\d+,)([\d.]+),([\d.]+),([\d.]+),([\d.]+)', one, s[a:b]) + s[b:]
+    return s
+
+
 TOPS = {}                                                         # the same in the top views: ship -> how far propeller, rudder and engine room went
 
 
@@ -374,9 +453,9 @@ def follow(i, g):
 def shape(i, g):
     """The corrections to the drawing itself; each is made once. finedetail.py calls this before it adds its own lines."""
     if i[-1] in 'TR':
-        return ends(i, follow(i[:-1], g) if i[-1] == 'T' else g)
+        return ends(i, follow(i[:-1], g) if i[-1] == 'T' else bodies(i, g))
     if i[-1] == 'F':
-        return g
+        return bodies(i, g)
     g = stubs(i, engines(stern(i, g)))
     g = carrier(g) if i == 'carrier' else pushboat(g) if i == 'pushboat' else steam(g) if i == 'lng' else g
     if i == 'roro':
@@ -387,6 +466,7 @@ def shape(i, g):
 def finish(s):
     s = re.sub(r'<!--pg-->.*?<!--end pg-->', '', s, flags=re.S); used = set()
     s = re.sub(r'(<sc-if value="\{\{is\.(\w+)\}\}"[^>]*>\s*)(<svg.*?</svg>)', lambda m: m.group(1) + light(shape(m.group(2), plain(m.group(3))), used), s, flags=re.S)
+    s = bulb_boxes(s)
     if MOVED:
         s = boxes(s)
     return s.replace('<!--end bd-->', '<!--end bd-->' + grads(used), 1)

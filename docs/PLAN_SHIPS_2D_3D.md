@@ -128,4 +128,5 @@ A shorter version is sessions 1, 2, 3, 6 and 8: 23 more ships, and the plainest 
 ## 9. After the plan: the finish of the 2D drawings (26 December 2026)
 
 A review of all side, top, front and rear views found flat surfaces, bare holds and roofs, hidden names on the sterns, and mistakes: on twelve ships the propeller stood on top of the engine room. `tools/drawings/polish.py` corrects these and gives all ships the same light. It added 40 kB to the compressed app file, on top of the 65 kB of section 2.
-Still plain: the hulls seen from ahead and astern, which share one simple shape.
+The hulls seen from ahead and astern shared one simple shape. They now show the ship's own bow and stern: `tools/drawings/sections.mjs` cuts eleven cross-sections from each 3D hull (six forward, five aft) and `polish.py` draws them in front of each other. 38 ships have them (the hopper barge only astern), and twelve bulbs got their true, tall shape. This added about 34 kB.
+The outline stays the widest section, so the numbers did not have to move. Without sections: the two catamarans, the sailing yacht, the platforms and barges, the submarine, the hopper barge from ahead (it is drawn open) and the wind turbine ship (a box by nature).
