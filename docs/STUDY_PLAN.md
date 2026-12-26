@@ -199,6 +199,16 @@ Built 26 December 2026, the last topic from the same review. A new lesson of nin
 - **Test:** `tools/tests/radio.test.mjs`.
 - **Still open:** a radio instructor or deck officer should read the lesson; native speakers should read the terms, above all emergency beacon, sea areas and medium wave.
 
+## Added after the plan: how a propeller works
+
+Built 26 December 2026, asked for by the site's owner. A new lesson of eight steps: a screw in wood and in water, pitch and slip, the blade as a wing, the twist, large and slow, fixed and adjustable blades, propeller walk, and nozzles, turning thrusters and waterjets. With a lab (choose pitch, turns and what holds the ship back; it finds her speed, the slip, the angle of the water on the blade, thrust, power and efficiency), five worked examples (109 in all), two groups of formulas, four check questions (121 in all), five key words and four glossary words (134 in all).
+
+- **Checked online:** the lab's polynomials were written down from memory, because the pages read did not hold the table. They match published values for a propeller with four blades to within the rounding (Helma 2020, J. Mar. Sci. Eng. 8(3) 211, read partly through a summary), and two others with three and five blades. Search summaries only: propeller walk, about 30% more pull with a nozzle and its loss above about 10 knots, and the size and weight of the largest propellers.
+- **From general knowledge:** the blade as a wing, what adjustable blades are used for, and waterjets for fast boats. Oosterveld and van Oossanen (1975) is named as a source but was not read in full.
+- **Simplified:** the lab keeps the wake fraction (0.30) and thrust deduction (0.20) the same at every speed, also in the headwind, where 30% more resistance is an example value. It leaves out cavitation and the propeller's scale effect. The angle of the water leaves out the flow that the propeller itself causes. Propeller walk is described for the usual right-handed propeller; its causes are still debated.
+- **Test:** `tools/tests/propeller.test.mjs`.
+- **Still open:** a naval architect or lecturer should check the lab; native speakers should read the terms, above all pitch, propeller walk and turning thruster.
+
 ## Content review of 26 December 2026
 
 Hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claude, not by an independent expert. Four statements were wrong or misleading and are corrected: a radar transponder answers X-band radar only; fishing vessels must not hinder anyone in a narrow channel (Rule 9 (c)); the 7 seconds between waves belong to 16 knots, not 8; VHF reaches about 15 to 20 miles between two large ships, not 20 to 30. The tests now check all four.

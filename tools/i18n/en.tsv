@@ -333,6 +333,23 @@ p1sdya	Who comes to help
 1azrpco	A rescue centre ashore leads the search. It sends helicopters and lifeboats, and it calls ships nearby. A master who can help must do so. This is one of the oldest rules of the sea, and it holds for anyone in danger. One vessel leads the others at the scene. They start at the most likely place and search in growing squares, because wind and current carry a raft away.
 17hij8o	Listen, and cancel mistakes
 ehwfca	In 1912 a large liner struck ice and called for help by radio. A ship not far away did not hear her: the only operator was asleep. Today ships must listen day and night. Most alerts turn out to be mistakes. If you send one by accident, do not just switch off. Stop the alert and say on channel 16 that it was false, or people will risk their lives for nothing. If it was a beacon, tell the rescue centre.
+60vlrb	How a propeller works
+1qt4mlc	A screw in water
+1e9mu6l	Turn a screw in wood and it moves forward, the same distance with every turn. A propeller has twisted blades too, and sailors also call it the screw. But wood stays where it is, and water does not. The blades throw water aft, and that pushes the ship ahead. So the propeller moves less far than a screw would.
+1fb039m	Pitch and slip
+1n98ked	The pitch is how far a propeller would move in one turn if nothing gave way. Here it is 6 m. At 100 turns a minute that would be 19.4 knots. The ship makes 17.5 knots, so she moves only 5.4 m in each turn. The missing part, here 10%, is called slip. Some slip is needed: without it, the blades would hardly push the water.
+vep148	Each blade is a wing
+13bg45w	Cut through a blade and you see the shape of a wing. It meets the water at a small angle. On its front side the pressure falls, and on its back side it rises. Together they push the blade forward: that is the thrust. A smaller part of the force holds the blade back, and the engine must work against it. In air, the wing of a plane does the same.
+18n6g6p	Why the blades are twisted
+8hnndj	In one turn every part of the blade moves the same way ahead, but the tip goes round a much larger circle. With a propeller of 6 m at 100 turns a minute, the tip races round at 113 km/h, and the part near the hub at only 34. So the blade stands steep near the hub and flatter towards the tip. That way each part meets the water at a good angle.
+1sg0r7s	Large and slow is best
+hvg9ws	Both propellers give the same thrust. The small one takes hold of little water and must throw it back fast. The energy in that fast water is lost. The large one pushes much more water, but gently. Even a perfect 4 m propeller could use only 61% of the power here, and one of 8 m 82%. The space under the stern sets the limit. The largest are about 10 m wide and weigh over 100 tonnes.
+yp7ag	Fixed or adjustable blades
+r979oy	Most large cargo ships have a propeller cast in one piece. To go astern, the engine must stop and turn the other way. On a controllable pitch propeller the blades turn on the hub while the shaft keeps turning. Flat blades give almost no thrust, and blades turned the other way pull the ship astern. Ferries and tugs like this, because they change speed so often.
+pmtgb3	The stern walks sideways
+17bkfh6	Going astern, most ships with one propeller do not back straight. Seen from astern, their propeller then turns to the left and throws swirling water forward. It hits the hull harder on the starboard side and pushes the stern to port, so the bow swings to starboard. This is called propeller walk. A good master plans for it, and even uses it to turn. Wind, or a ship already turning, can hide it.
+13nifq7	Other ways to push water
+r9gvps	A ring around the propeller, the nozzle, can give up to about 30% more pull at low speed. Tugs and trawlers use it, but above about 10 knots it holds a ship back. A thruster that turns all the way round pushes in any direction, so no rudder is needed. A waterjet sucks water in and shoots it out astern. Fast ferries and rescue boats use it. All of them do the same: push water one way to go the other.
 1dp9sxz	How a ship moves in waves
 13l4t60	Six motions
 18z9n8a	A ship at sea moves in six ways. She turns about three axes: rolling from side to side, pitching bow up and bow down, and yawing left and right. She also moves along them: up and down is heave, sideways is sway, forward and back is surge. Rolling is the largest, because a hull is long but narrow.
@@ -1082,6 +1099,52 @@ oghlq1	Sent by mistake?
 ik78yk	Stop the alert
 16y2ytu	Go to channel 16
 a49w9f	Say it was false
+oyo95f	In wood
+1opken6	Each turn: one full pitch
+16752j9	In water
+1hjjqhm	The water gives way
+12qg05e	One turn
+1kk7j0w	Pitch: 6 m
+1jjptia	The ship moves 5.4 m
+4vmjtg	Slip: 0.6 m
+21ncq4	The blade moves
+1m43eyn	Water flows past
+weg5eg	Low pressure
+1ra9bqc	High pressure
+k6r02s	The whole force
+1ii6znt	Holds it back
+15zjqg5	We cut here
+87kg8a	Tip
+1m3c8xi	113 km/h, 18°
+17pyed4	Middle
+166fhxs	68 km/h, 28°
+18qs7e3	Near the hub
+173ansk	34 km/h, 47°
+x8g33v	4 m wide
+fwfz8	Little water, fast
+kud94e	61% useful at best
+1q4ltz	8 m wide
+9m4ccm	Much water, gently
+12wk4gh	82% useful at best
+hfks3k	No thrust
+1pocxqi	Thrust ahead
+1p8srda	Thrust astern
+1x1ubgs	Fixed blades
+5g5is8	turn this way: ahead
+54wgdl	The other way:
+1wg8p6q	astern
+y1oyop	Seen from astern
+2aez28	Water hits the hull
+tf4q3e	Seen from above, going astern
+m794s5	Stern to port
+jw7bqo	Bow to starboard
+6hu1lx	Propeller walk
+1now8mx	Nozzle
+hawdg2	strong at low speed
+1f8m3or	Turning thruster
+8sgpko	pushes any way
+10hhkan	Waterjet
+10saich	for fast boats
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -1609,6 +1672,8 @@ qb8m2e	R. W. Rowe, The Shiphandler's Guide (The Nautical Institute)
 t6iecc	Textbook: propellers, cavitation, noise and vibration.
 1bcses7	SOLAS, Chapter II-1, Regulation 29
 yu2015	Steering gear: how fast and how far it must turn the rudder.
+1eye6xm	M. W. C. Oosterveld and P. van Oossanen, Further computer-analyzed data of the Wageningen B-screw series, International Shipbuilding Progress 22 (1975)
+v6ecry	The tests behind the lab: thrust and torque of a whole family of propellers.
 1nsks44	IMO Resolution MSC.137(76)
 1jy8ovl	Standards for ship manoeuvrability: turning circle, stopping and keeping course.
 1ml92vm	IACS Unified Requirement A1
@@ -2117,6 +2182,32 @@ vcmdy9	The path grows with the square of the number of legs. So the first positi
 kmvbuh	The power spreads over a sphere: 4 × π × {d}² ÷ 1,000,000 = {A} million km².
 1ll2k46	One million km² is a million million m². So {P} W ÷ {A} = {I} picowatts for each square metre.
 pvj2mf	Twice as far away, only a quarter arrives. That is enough, because the beacon sends on a quiet channel kept free for it.
+1qxiaep	A propeller {D} m wide makes {n} turns a minute. How fast does the tip of a blade go round, in km/h?
+1xi32gx	Way round in one second: π × {D} × {n} ÷ 60 = {u} m/s.
+1wyn6	In km/h: {u} × {c} = {k}.
+1xjpiuc	The faster the tip, the sooner it cavitates. That is one reason why large propellers turn slowly.
+1jrx4r	A ship must sail at {V} knots. Her propeller has a pitch of {P} m and works with a slip of {s}%. How many turns a minute must it make? One knot is {c} m/s.
+10wtfq2	Speed: {V} × {c} = {v} m/s.
+vxwow9	Way in one turn: {P} × (1 − {s} ÷ 100) = {q} m.
+5036kc	Turns: {v} ÷ {q} × 60 = {n} a minute.
+1pv9v7g	With more slip, for example against the wind, she needs more turns for the same speed.
+1xmkqaw	turns a minute
+1vnfi6k	A propeller has a pitch of {P} m and makes {n} turns a minute. The water reaches it at {v} m/s. At what angle, in degrees, does the water meet the blade at a distance of {r} m from the middle of the shaft?
+gfou2s	Way round in one turn: 2π × {r} = {c} m.
+19yd3r8	Angle of the blade: tan φ = {P} ÷ {c}, so φ = {a}°.
+1tk0ywf	The blade goes round at {c} × {n} ÷ 60 = {u} m/s.
+1q1m398	Angle of the water: tan β = {v} ÷ {u}, so β = {b}°.
+dghxw1	The water meets the blade at {a} − {b} = {x}°.
+19h5flr	This leaves out the water that the propeller itself sucks in, so the real angle is smaller. If the ship slows down, the angle grows.
+1f04fc2	Tests with a model give K_T = {K} for a propeller. The real one is {D} m wide and makes {n} turns a minute in sea water ({r} t/m³). Find its thrust in kN.
+11xh805	Turns per second: {n} ÷ 60 = {s}.
+42rau	T = K_T × ρ × n² × D⁴ = {K} × {r} × {s}² × {D}⁴ = {T} kN.
+1u42x3b	That is about the weight of {t} tonnes. The diameter counts with its fourth power: that is why designers want it as large as possible.
+14daf9b	Water reaches a propeller {D} m wide at {v} m/s. It makes {n} turns a second. For these conditions a diagram gives K_T = {T} and K_Q = {Q}. What percentage of the power in the shaft becomes useful thrust?
+xym2i5	Advance number: J = {v} ÷ ({n} × {D}) = {J}.
+92kx8s	η = J × K_T ÷ (2π × K_Q) = {J} × {T} ÷ (2π × {Q}) = {e}.
+sudxks	That is {a}%.
+110ms05	The rest goes into friction on the blades and into water left moving and swirling behind the ship.
 uo9vtz	Why does the field of a steel ship change when she turns?
 v690pt	The water takes away the magnetism on one side
 ae1xv4	The part caused by the Earth depends on her course
@@ -2359,6 +2450,25 @@ tspkto	Neither: both go slowly and take care
 18301jd	The one on the other's starboard side
 1k0tkpe	The one that sounds her signal first
 1rq45et	The order of who gives way counts only for ships that can see each other.
+1ftjqc1	A propeller has a pitch of 5 m. In one turn the ship moves 4.5 m. How large is the slip?
+91lba7	50%
+nd2j77	10%
+1387aci	Half a metre of the 5 m is missing, and 0.5 ÷ 5 is 10%.
+16u2d8y	A ship sails into a strong headwind with the same turns of the propeller. What happens to the slip?
+swwxym	It shrinks, because the blades push harder
+1qgp2c5	It grows, because she sails more slowly
+1bdbpmz	It stays the same, like the pitch
+rdn513	The pitch and the turns stay the same, but the ship moves less far in each turn.
+1be59dv	Why is a blade steeper near the hub than at the tip?
+q6eiu1	There the water is under more pressure
+11q6qsr	There it must be stronger to carry the load
+1wed6x5	There it goes round more slowly
+10v7ojt	Every part moves the same way ahead in one turn, but near the hub it goes round a smaller circle.
+3s61pu	A tug tows a heavy ship slowly. Which propeller helps her most?
+tcitt2	A small one that turns very fast
+618cla	A large one inside a nozzle
+1k352ly	A waterjet at the stern
+11fypla	At low speed much water, pushed gently, gives the most pull, and the nozzle adds to it.
 1rz8qj6	Why does a ship move forward when the propeller pushes water aft?
 1l6vmjp	The water closes in behind the stern and pushes her along
 4sp5hg	The water pushes the propeller forward with an equal force
@@ -2723,6 +2833,8 @@ ckje7h	A floating body pushes aside its own weight of water. Load 1,000 tonnes o
 1u7u822	Density is mass divided by volume. Sea water (about 1.025 t/m³) is denser than fresh water (1.000 t/m³), so the same ship has to push aside more volume of fresh water, and floats deeper.
 1m4ygsg	Forces on a beam
 o8crd7	A plank resting on two supports bends down in the middle: its top is squeezed and its bottom stretched. A hull bends the same way, with the water as the support.
+18v038w	Lift, momentum and efficiency
+1txzp5b	A blade makes lift like a wing: it bends the flow of water, and the water pushes back. Seen as a whole, thrust is the mass of water pushed each second times the speed it gains. The energy left in that water grows with the square of the speed. So it is better to push much water gently than little water fast.
 5h7471	Newton's third law
 9xjub3	Every force has an equal and opposite force. The propeller pushes water back, and the water pushes the propeller, and the ship, forward.
 5hy00o	Water finds its own level
@@ -2829,14 +2941,21 @@ ut0e0u	Microsecond (µs)
 14m61tq	Water that flows. It carries the ship along, whatever way she points.
 4btmyw	Course over the ground
 y63sq3	The direction in which the ship really moves, with wind and current included.
+jq4v4c	Hub
+kwc9v7	The middle of the propeller, where the blades meet the shaft.
+s3robe	Diameter
+qoqey3	The width of the circle that the tips of the blades draw.
+djyc6l	Wake
+1pcvq71	The water that the hull drags along with her. The propeller works in it.
+4q9pmo	The force on a wing or blade at right angles to the flow.
+qoubg2	Coefficient
+5kzbwz	A number without a unit. It lets you use tests with a small model for a large propeller.
 xe6ekx	Pitch
 y46q13	How far a propeller would move in one turn if the water were solid, like a screw in wood.
 1skrc23	Slip
 jvf5mb	The difference between that distance and how far the ship really moves, in percent.
 wvoosj	Torque
 j39o6c	A turning force: force times the length of the arm it works on.
-djyc6l	Wake
-1pcvq71	The water that the hull drags along with her. The propeller works in it.
 48ep2w	Efficiency
 1kd52o2	The useful part of the power, from 0 to 1.
 6tb9rx	Vapour pressure
@@ -3067,6 +3186,10 @@ r8srjy	c, D
 1lk6yts	pitch of the propeller (m) and its turns per second
 1vnrtam	Q_p, T_p
 108owrf	torque in the shaft (kN·m) and thrust of the propeller (kN)
+6d6rsu	J, K_T, K_Q
+1i3ot2a	advance number, thrust coefficient and torque coefficient of a propeller (no unit)
+1ptg40v	φ_p, β_w, r_p
+8v5noj	angle of the blade and angle of the water, at the distance r_p (m) from the middle of the shaft
 1l7rgz8	t, w_a
 23xpj5	thrust deduction and wake fraction (no unit)
 ycvjy8	σ_n, p_v
@@ -3250,6 +3373,16 @@ x1jqv0	Work is force times distance. In one turn a force on an arm r covers 2π�
 320uo8	C = T_p / (½ · ρ · v_a² · A)
 ghla9r	η = 2 / (1 + √(1 + C))
 1imhhck	The propeller is seen as a thin disc of area A that speeds up the water passing through it. Half of the extra speed comes before the disc and half behind it. The energy left in the faster water is lost, and that sets the limit η. A large, lightly loaded disc loses least.
+1m7v3e6	Angle of the blade and of the water
+13g7wao	tan φ_p = P / (2π · r_p)
+14xi6om	tan β_w = v_a / (2π · r_p · n_s)
+ikli7l	Unroll one turn: the blade goes 2π·r_p round and one pitch P ahead. In one second it goes 2π·r_p·n_s round, while the water comes in at v_a. The difference φ_p − β_w is the angle at which the water meets the blade, before the propeller itself bends the flow.
+11y8dfm	Thrust, torque and efficiency from tests
+1j7399s	J = v_a / (n_s · D_p)
+1gccdwu	T_p = K_T · ρ · n_s² · D_p⁴
+27hf6h	Q_p = K_Q · ρ · n_s² · D_p⁵
+elthhu	η = J · K_T / (2π · K_Q)
+1v65pej	Pressure grows with ρ·(n_s·D_p)² and area with D_p², so thrust goes with n_s²·D_p⁴; torque has one more length. The numbers K_T and K_Q depend on J and on the shape, so a small model gives them for the large propeller. Useful power is T_p·v_a, and the shaft gives 2π·n_s·Q_p: divide them and only J, K_T and K_Q are left.
 cx23u6	Cavitation number
 bssl3o	σ_n = (p_air + ρ · g · h_s − p_v) / (½ · ρ · V²)
 1vxz7er	V² = v_a² + (0.7 · π · D_p · n_s)²
@@ -3678,6 +3811,41 @@ inxnsv	This speed, and 10% slower
 18wuq59	Change
 13jyob6	How the numbers are worked out
 zwfbju	The resistance follows the method of Holtrop and Mennen (1982), which naval architects use for a first estimate. The three ships are typical sizes, not real ships. Calm, deep sea water, no wind and no current; at sea an engine needs a margin of about 15% more. The lab takes 170 g of fuel per kWh and a fixed propeller efficiency, and counts only the main engine.
+1bd5iul	Pitch: {m} m
+16x2gqg	The ship moves {m} m
+azo7qw	Slip: {p}%
+1wbjmec	One turn of the propeller: its pitch is {p} m and the ship moves {w} m
+1nfo14g	Water
+dlcmb5	Blade
+saifb6	A blade cut through: the water meets it at an angle of {a} degrees
+1bll6p4	Speed of the ship
+ikpczb	Slip of the ship
+cp8iw7	Slip in the water at the propeller
+191zyk	Angle between water and blade
+1yt25by	Power in the shaft
+yzdyn1	Power that becomes thrust
+1tix4ly	This needs {p}, but her engine gives only {m}. With so much pitch the engine could not turn this fast.
+fj25m6	Tied to the quay, she cannot move: the slip is 100%, the pull is large and no power is useful. Only the water moves.
+1edj3ms	Something holds her back: she sails more slowly, the slip grows and the water meets the blades at a larger angle.
+b3lwg0	Hardly any slip? The ship drags water along, so the propeller works in water that already moves with her. In that water the slip is much larger.
+1h144j7	A large pitch needs fewer turns for the same speed. Try to find 13 knots with a small pitch and with a large one, and compare the power.
+by394p	Advance number: J = v_a / (n · D) = {va} / ({n} × {D}) = {J}. It says how far the water moves in one turn, in propeller widths.
+1rjnrzw	Tests with this kind of propeller give K_T = {KT} and K_Q = {KQ} at this J and pitch.
+1t17du1	Thrust: T = K_T · ρ · n² · D⁴ = {T} kN, with ρ = {r} t/m³.
+hk50bo	Torque and power: Q = K_Q · ρ · n² · D⁵ = {Q} kN·m, and P = 2π · n · Q = {P}.
+bz2ls	Share that becomes thrust: η = J · K_T / (2π · K_Q) = {e}.
+4cpdmi	Try it: pitch and slip
+13rkpe9	Choose the pitch and the turns of the propeller. The lab finds the speed at which the thrust just balances the resistance, and shows the slip and the blade in the water. Then make it harder for the ship.
+14zfmbi	The ship
+19ysqgx	Clean hull, calm sea
+16af43t	Fouled hull, headwind
+1odvvc5	Tied to the quay
+1374pqi	Pitch of the propeller
+nyiabs	Turns a minute
+1srvhw7	One turn of the propeller
+96wjzb	The blade, cut through
+17jx85x	Results
+6ikol4	The propeller is 6.2 m wide with four blades. Its thrust and torque come from the Wageningen B series, tests in a towing tank that designers still use. The ship is the 180 m bulk carrier of the speed lab. The lab takes a wake fraction of 0.30 and a thrust deduction of 0.20 at every speed. Cavitation is left out.
 qsectb	Handling a ship
 9q2gnl	Cargo and stability
 1c643yw	Building and upkeep
@@ -4182,6 +4350,10 @@ zrse1	Bridge navigational watch alarm system: an alarm that checks every few min
 evd9ea	Emergency beacon that floats free when a ship sinks and sends her number to satellites, so that a rescue centre knows who needs help and where.
 tocfkq	Radar transponder (SART)
 gjzrt1	A small device for the liferaft. When an X-band radar touches it, it answers, and a line of 12 dots on that radar screen points to the raft.
+9o7h5a	How far a propeller would move in one turn if the water did not give way, like a screw in wood. The word also means the bow and stern going up and down in waves.
+mbpqox	The difference between the pitch and how far the ship really moves in one turn of the propeller, in percent.
+a9dlf4	The sideways push of a propeller on the stern. It is strongest going astern, and most ships with one propeller then swing their stern to port.
+1bbu8gv	A ring around a propeller that gives extra pull at low speed. Tugs and trawlers often have one.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”
