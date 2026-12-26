@@ -26,6 +26,7 @@ from study_navigation import NAV_EX, NAV_EX_COUNT
 from study_engine import ENG_EX, ENG_EX_COUNT
 from study_fire import FIR_EX, FIR_EX_COUNT
 from study_radio import RAD_EX, RAD_EX_COUNT
+from study_lifeboats import LFB_EX, LFB_EX_COUNT
 from study_enclosed import ENC_EX, ENC_EX_COUNT
 from study_propeller import PRL_CODE, PRL_EX, PRL_EX_COUNT, PRL_TPL
 from study_resist import RSL_CODE, RSL_EX, RSL_EX_COUNT, RSL_TPL
@@ -159,6 +160,8 @@ REFS = {
     'lifeboats': [
         ('SOLAS, Chapter III', 'Life-saving appliances and arrangements.'),
         ('LSA Code', 'International Life-Saving Appliance Code: lifeboats, liferafts and launching.'),
+        ('Transport Canada, TP 13822, Survival in Cold Waters', 'What cold water does to people, and how suits and rafts help.'),
+        ('IMO Circular MSC.1/Circ.1206', 'How to prevent accidents with lifeboats, above all with hooks and in drills.'),
     ],
     'helideck': [
         ('CAP 437, UK Civil Aviation Authority', 'Standards for offshore helicopter landing areas.'),
@@ -438,16 +441,16 @@ function exOf(id) {
             t('Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.')], ans: m, dec: 0, unit: 't' }; }
     ]
   };
-  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id), exCavFat(id), exProtect(id), exNavigation(id), exEngine(id), exFire(id), exRadio(id), exPropeller(id), exEnclosed(id));
+  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id), exCavFat(id), exProtect(id), exNavigation(id), exEngine(id), exFire(id), exRadio(id), exPropeller(id), exEnclosed(id), exLifeboats(id));
 }
 """
 
-EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'propeller', 'enclosed']
-EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT + CAV_EX_COUNT + PRO_EX_COUNT + NAV_EX_COUNT + ENG_EX_COUNT + FIR_EX_COUNT + RAD_EX_COUNT + PRL_EX_COUNT + ENC_EX_COUNT
+EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'propeller', 'enclosed', 'lifeboats']
+EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT + CAV_EX_COUNT + PRO_EX_COUNT + NAV_EX_COUNT + ENG_EX_COUNT + FIR_EX_COUNT + RAD_EX_COUNT + PRL_EX_COUNT + ENC_EX_COUNT + LFB_EX_COUNT
 
 
 def ex_js():
-    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n' + CAV_EX.strip() + '\n' + PRO_EX.strip() + '\n' + NAV_EX.strip() + '\n' + ENG_EX.strip() + '\n' + FIR_EX.strip() + '\n' + RAD_EX.strip() + '\n' + PRL_EX.strip() + '\n' + ENC_EX.strip() + '\n'
+    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n' + CAV_EX.strip() + '\n' + PRO_EX.strip() + '\n' + NAV_EX.strip() + '\n' + ENG_EX.strip() + '\n' + FIR_EX.strip() + '\n' + RAD_EX.strip() + '\n' + PRL_EX.strip() + '\n' + ENC_EX.strip() + '\n' + LFB_EX.strip() + '\n'
 
 
 def hs_js():
@@ -518,7 +521,7 @@ function hsBlock(comp, s) {
       all, score: tf('You got {n} of {m} right.', { n: nRight, m: qs.length }), scoreTip: nRight === qs.length ? t('Well done.') : t('Go through the steps of the lesson again, then try once more.'),
       retry: () => comp.setState((p) => ({ chk: Object.assign({}, p.chk, { [L.id]: [] }) })), retryLabel: t('Try again'),
       prog: progNote(L.id), print: () => hsPrint(L, qs, phys), printLabel: t('Print a worksheet'), printTip: t('Lesson, questions and a page of answers for the teacher.') },
-    prepOn: prep.length > 0, prepAlone: ['lights', 'damage', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'enclosed'].includes(L.id), prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
+    prepOn: prep.length > 0, prepAlone: ['lights', 'damage', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'enclosed', 'lifeboats'].includes(L.id), prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
 }
 """
 
