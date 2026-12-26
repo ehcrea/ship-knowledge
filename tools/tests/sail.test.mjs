@@ -310,7 +310,7 @@ for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
   within(F.FLEET.tanker.P.m / F.FLEET.coaster.P.m, 9, 12, 'about ten times as heavy'); within(F.FLEET.tanker.P.thrust / F.FLEET.coaster.P.thrust, 4.5, 5.5, 'about five times the push');
 }
 // Every lesson that offers exercises, and every exercise it offers, exists
-{ const T = PAGE.match(/const TRY_SAIL = (\{.*?\});/)[1]; for (const [l, ids] of Object.entries(eval('(' + T + ')'))) { ok(new RegExp('LESSON_N = \\{[^}]*\\b' + l + ': \\d').test(PAGE), l + ' exists'); for (const id of ids) ok(SAIL.exIds().includes(id), id + ' exists'); } }
+{ const T = PAGE.match(/const TRY_SAIL = (\{.*?\});/)[1]; for (const [l, ids] of Object.entries(eval('(' + T + ')'))) { ok(new RegExp('LESSON_N = \\{[^}]*\\b' + l + ': \\d').test(PAGE), l + ' exists'); for (const id of ids) ok(id === 'dive' || SAIL.exIds().includes(id), id + ' exists'); } }
 // Automatic quality: steps down when slow, climbs back at a steady 16.7 ms, and undoes steps that bring nothing
 {
   const go = (A, ft, secs) => { for (let i = 0; i < secs * 60; i++) { A.ft = typeof ft === 'function' ? ft(A) : ft; SAIL.autoQ(A, 1 / 60); } return A; };
@@ -318,5 +318,5 @@ for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
   near(go({ lvl: 2, low: 1 }, 0.0333, 60).r, 0, 0, 'a screen held at 30 Hz keeps the best picture');
 }
 // the map waits until the start box has closed
-if (!(src.indexOf('.full.greet .map{display:none}') > src.indexOf('.full .map{display:block}') && src.includes("classList.toggle('greet', on)") && PAGE.includes('.full.greet .map{display:none}'))) throw new Error('the map must be hidden while the start box is open'); n++;
+if (!(src.indexOf('.full.greet .map{display:none}') > src.indexOf('.full .map{display:block}') && src.includes("classList.toggle('greet', on)") && fs.readFileSync(new URL('../../game/sail.js', import.meta.url), 'utf8').includes('.full.greet .map{display:none}'))) throw new Error('the map must be hidden while the start box is open'); n++;
 console.log(n + ' checks passed');

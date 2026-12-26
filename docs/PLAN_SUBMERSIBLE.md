@@ -1,6 +1,6 @@
 # Plan: an exploration submersible and the ocean below
 
-Written on 26 December 2026. Session 1 (the vehicle in 2D and 3D, with her page), session 2 (the lesson on diving, with the depth lab) and session 3 (the ocean below, with the animals) are built; sessions 4 and 5 are not. It adds one vehicle, two lessons and a dive in "Set sail!".
+Written on 26 December 2026. Session 1 (the vehicle in 2D and 3D, with her page), session 2 (the lesson on diving, with the depth lab) session 3 (the ocean below, with the animals) and session 4 (the dive: the place, the craft and her steering) are built; session 5 is not. It adds one vehicle, two lessons and a dive in "Set sail!".
 The rules of [PLAN_SHIPS_2D_3D.md](PLAN_SHIPS_2D_3D.md) and [PLAN_SET_SAIL.md](PLAN_SET_SAIL.md) still apply.
 
 ## 1. Why
@@ -100,6 +100,12 @@ asks her to come up.
 - Water that turns blue-green and dim with depth, colours that come back in her lamps, drifting specks, light rays near the surface.
 - Physics: weight against lift, trim, thrusters in all directions, drag, a gentle current and the seabed.
 - Controls: keyboard, touch and gamepad, with separate up and down. Instruments: depth, height above the seabed, heading, speed, trim, sonar picture.
+
+**Built in session 4.** The games are `game/sail.js` and `game/dive.js`; the page only holds `tools/game/loader.js` with the names of the exercises. The dive
+takes her shape from the 3D model on her page and its tools from the sailing game (`kit`), so it adds about 23 kB. World and forces: `seabed`, `solid`, `step` in
+`tools/game/dive.js`. Two helpers are on at the start: "Keep depth" (the thrusters hold the depth where the pilot lets go) and "Trim help" (the crew sets the trim water).
+Two things are kinder than in real life: red light fades more slowly, so that she keeps some yellow, and the battery never falls below 12%.
+Not tried yet: a real phone and a real game controller.
 
 **Session 5, life and exercises**
 - Reef, wall, sand, wreck; a school of fish, turtle, manta ray, jellyfish, sea fans. They keep their distance and nothing attacks.
