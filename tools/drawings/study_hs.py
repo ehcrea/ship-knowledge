@@ -32,6 +32,16 @@ CHK = {
         ('You sent a distress alert by accident. What now?', ['Stop it and say on channel 16 that it was false', 'Switch the radio off and hope nobody noticed', 'Wait until the coast station calls you about it'],
          'Others may already be on their way. Switching off looks like a ship that has sunk.'),
     ],
+    'enclosed': [
+        ('The hatch of a tank has been open all morning. Is it safe to go in?', ['Only after the air is tested', 'Yes, fresh air has come in', 'Yes, if you hold your breath'],
+         'Bad air can stay at the bottom of a space with an open hatch. In one accident the air was good at the hatch and deadly at the foot of the ladder.'),
+        ('You are the attendant, and a colleague inside collapses. What do you do first?', ['Raise the alarm and stay outside', 'Climb down and pull them out', 'Go in with an escape mask on'],
+         'Whatever knocked them down will knock you down too. The rescue team come with their own air. An escape mask is only made for getting out.'),
+        ('Why can the air in an empty chain locker be deadly?', ['Rust has used up the oxygen', 'The chain gives off a poison', 'The air is too damp to breathe'],
+         'Iron takes oxygen from the air as it rusts. In a closed locker that can take less than a day.'),
+        ('Why does your nose not protect you from hydrogen sulphide?', ['It stops smelling the gas', 'The gas never had a smell', 'It only smells it when wet'],
+         'At first the gas smells of rotten eggs. At about 100 ppm the sense of smell fails, and people think that the gas has gone.'),
+    ],
     'fire': [
         ('You see a fire in a store room. What do you do first?', ['Press the alarm button', 'Look for a fire extinguisher', 'Open the door to let the smoke out'],
          'With the alarm, the whole crew starts to help. If you fight the fire alone and it wins, nobody knows. An open door gives it fresh air.'),
@@ -327,6 +337,7 @@ PHYS = {
     'magnet': ('Electromagnets', 'A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.'),
     'motions': ('Like a swing', 'Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.'),
     'radio': ('Radio waves and light', 'Radio waves and light are the same kind of wave and travel equally fast. The waves of marine VHF are about 2 m long. Such short waves hardly bend round the Earth. Long waves follow the ground much farther, which is why medium wave reaches beyond the horizon.'),
+    'enclosed': ('Rusting uses up oxygen', 'Iron, oxygen and water make rust: 4 Fe + 3 O₂ + 2 H₂O gives 2 Fe₂O₃·H₂O. You can see it with wet steel wool in a glass turned upside down in water. As the wool rusts, the water rises until it fills about a fifth of the glass, because that part of the air was oxygen.'),
     'fire': ('Why steam cools so well', 'Warming a kilogram of water from 20 to 100 °C takes about 335 kJ. Turning it into steam takes about 2,260 kJ more, almost seven times as much. So water cools a fire best when it turns into steam.'),
     'engine': ('Energy and efficiency', 'Energy is never lost, it only changes form. The energy in the fuel becomes heat, and the engine turns part of that heat into work. Efficiency is the useful part divided by all of it: about 50% here, and roughly 25 to 40% in a car.'),
     'navigation': ('Distance from speed and time', 'Light and radio waves travel 300,000 km in one second. Time how long a signal takes, multiply by the speed, and you know the distance. Radar does it with an echo, and GPS with the time a signal needs from a satellite.'),
@@ -388,6 +399,13 @@ PREP = {
         ('MMSI', 'The nine-digit number of a ship\'s radio, like a telephone number.'),
         ('Rescue centre', 'The office ashore that leads searches and rescues in its part of the sea.'),
         ('To drift', 'To be carried along by wind and current.'),
+    ],
+    'enclosed': [
+        ('ppm', 'Parts per million. 10,000 ppm is 1%.'),
+        ('Lower flammable limit (LFL)', 'The smallest share of a gas in air that can burn. A meter shows how close you are to it, in percent of this limit.'),
+        ('Exposure limit', 'The most of a poison that people may breathe during a working day.'),
+        ('Air change', 'Blowing in as much fresh air as the whole space holds.'),
+        ('Inert gas', 'A gas that does not let anything burn, such as nitrogen or cleaned exhaust gas. Nobody can live in it.'),
     ],
     'fire': [
         ('Fire triangle', 'Fuel, oxygen and heat. A fire needs all three.'),

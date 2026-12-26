@@ -5987,3 +5987,168 @@ mbpqox	Hatve ile geminin pervanenin bir turunda gerçekten aldığı yol arasın
 a9dlf4	Pervanenin kıçı yana itmesi. En güçlü olduğu an geri gidiştir; tek pervaneli gemilerin çoğunda kıç o zaman iskeleye kayar.
 1bbu8gv	Pervanenin çevresinde, düşük hızda fazladan çekiş veren halka. Römorkörlerde ve trol teknelerinde sık görülür.
 1m43eyn	Su akıp geçer
+bwoji9	Uyarmadan öldüren mahaller
+1r6zayx	Güvenemeyeceğin hava
+2njn4g	Temiz havanın %20,9'u oksijendir. Kapalı bir tankta veya ambarda bu oran çok daha düşük olabilir ve bunu kimse göremez, koklayamaz, hissedemez. %16'nın altında yavaş düşünür, beceriksizce hareket edersin. %10'un altında bayılabilirsin, %6'nın altında dakikalar içinde ölürsün. Vücudun seni uyarmaz, çünkü oksijenin azlığını değil, CO₂'nin fazlalığını hisseder. Birçok insan öylece yere düşer.
+56itzo	Nerede gizlenir
+16109ta	Kapalı mahal, az açıklığı olan, az temiz hava alan veya insanların içinde kalması için yapılmamış bir yerdir. Bir gemide bunlar tanklar, yük ambarları, zincirlikler, koferdamlar ve pompa daireleridir. Böyle bir yere kapıyla veya hava kanalıyla bağlı olan bir oda da sayılır, kapı kapalı olsa bile. Bu, mürettebatın her gün kullandığı bir depo olabilir.
+1rfmslb	Oksijeni ne tüketir
+1eopnet	Pas, havadaki oksijeni alır. 23 °C'de yapılan bir deneyde, kapalı bir zincirlikte oksijen 8 saat sonra %15'e, 17 saat sonra %10'a, 27 saat sonra %6'ya düştü. Kereste, kömür, tahıl ve hurda metal de oksijen tüketir. Tankerlerde ise yangını önlemek için bilerek inert gaz verilir. Yani dün güvenli olan bir yer bugün öldürebilir.
+xea06h	Zehirleyen gazlar
+rlwlnx	Hidrojen sülfür, H₂S, çürüyen atıklardan ve bazı petrollerden çıkar. Çürük yumurta gibi kokar, ama milyonda yaklaşık 100 parçada burun onu artık fark etmez. Karbon monoksit, CO, ve karbon dioksit, CO₂, kömür, odun ve tahıl gibi yüklerden çıkar ve kokusuzdur. Petrol buharı zehirlidir ve ayrıca patlayabilir. Burnun bir gaz ölçer değildir.
+oou7kl	Üstte iyi hava, altta kötü hava
+ist1lq	Önce havalandır, sonra ölç
+o0waji	Önce vantilatörler uzun süre temiz hava basar. Sonra ölçümler doğru olsun diye yaklaşık 10 dakika durdurulur. Hava dışarıdan, bir hortumla, her derinlikte ölçülür. Dördü de uygun olmalıdır: oksijen %20,9, CO₂ %0,5'in altında, yanıcı gaz yanabileceği miktarın %1'inin altında ve her zehir, iş için izin verilen sınırın yarısının altında.
+zhcp0g	İzin ve insanlar
+rerngj	Sorumlu bir zabit, bu yer ve bu iş için bir giriş izni imzalar. İzin en fazla 8 saat geçerlidir ve vantilatör durursa hemen biter. Kimse içeri tek başına girmez. İçerideki herkes bir gaz ölçer taşır. Bir kişi, yani gözcü, girişte kalır, içeridekilerle haberleşir ve oradan hiç ayrılmaz. Bir ölçer öterse veya vantilatör durursa herkes hemen dışarı çıkar.
+qaglg0	Yardım için asla içeri koşma
+15g9zwg	2007'de iki gemici bir zincirlikte bayıldı. Üçüncüsü onları kurtarmak için, yalnızca dışarı kaçmak için yapılmış küçük bir kaçış maskesiyle içeri girdi. Üçü de öldü. Bu tekrar tekrar oluyor, çünkü insan yardım etmek ister. Biri yığılırsa gözcü alarm verir ve dışarıda kalır. Nefesini tutmak işe yaramaz.
+1vomh99	Kurtarma nasıl yapılır
+1pcggym	Kurtarma ekibi solunum cihazı takar, kendi havasını sırtında taşır ve can halatı kullanır. Malzemeler, kimse içeri girmeden önce girişte hazır bekler: insanı yukarı çekecek bir vinç, bir sedye ve ilk yardım malzemesi. Vantilatör içeri temiz hava basar. Mürettebat bunu iki ayda bir uygulamalı çalışmalıdır, çünkü gerçek bir kazada yalnızca dakikalar vardır.
+rhhjnd	Temiz hava: %20,9
+azzfx9	%16 altı: yavaş, beceriksiz
+1ruieh4	%10 altı: bayılabilirsin
+ygkntk	%6 altı: dakikalarda ölüm
+18dtzw	İyi hava
+f0r2qq	Oksijen yok
+t32icl	İkisi de aynı görünür
+1ge7zoe	Zincirlik
+1909xbd	Depo
+142cb8q	Kapıyla bağlı
+xwhzpc	Oksijen, %
+lm22h7	8 saat sonra %15
+o004rg	17 saat sonra %10
+1uqexcu	27 saat sonra %6
+ly6dwo	Paslanan zincir
+1f3z1zn	Kereste, kömür ve tahıl
+d2lo2t	da oksijen tüketir
+1nq9vsk	H₂S
+10121dz	CO
+7n5oca	Petrol buharı
+5xw94c	Çürüyen atık
+13jrkr3	Kömür, odun
+duk21b	Odun, tahıl
+8ioaoy	Petrol tankları
+crjssz	Çürük yumurta,
+1bbmwk6	sonra koku yok
+1yfwfi9	Kokusuz
+1jnddov	Zehirli ve
+1fykhjk	patlayabilir
+1l3earu	Kereste
+12qaqpr	Kapakta %20,9
+ia9m3y	Güvertenin hemen altında %10
+1ns0e6n	Dipte %5 ila 6
+18pfsc6	Açık kapak kanıt değildir
+ust2h9	Hava bas, durdur, bekle
+1n2k2y8	Her derinlikte ölç
+1bawub	Oksijen: %20,9
+16bhdwz	CO₂: %0,5 altında
+1isjk0v	Yanıcı gaz: %1 altında
+tvudzz	Zehir: sınırın yarısı altında
+1ajziy9	Dördü de, yoksa giriş yok
+1bqxhle	Giriş izni
+k93z5g	En fazla 8 saat
+1irutr2	Asla tek başına
+s7m70p	Gözcü dışarıda
+ze2g2v	Vantilatör çalışır
+137ddfm	Gözcü
+bn61yj	Herkeste bir gaz ölçer
+z3oqbo	Üç kişi girdi, üçü de öldü
+19jnde4	İçeri girme
+itdkmt	Alarm ver
+q158ul	Kendi havası olan
+1lvw3ql	ekibi bekle
+1au2iak	Vinç
+zj41as	Hava sırtlarında
+18znhzx	Hemen ilk yardım
+1csekt	Bunu iki ayda bir
+1yabab9	uygulamalı çalış
+14ug1wa	IMO Kararı MSC.581(110)
+1rduo68	Kapalı mahallere giriş için 2025'ten beri geçerli dünya çapındaki tavsiyeler: ölçümler, sınırlar, izin, gözcü ve kurtarma; burada kullanılan pas deneyleri de içindedir.
+e48rwg	SOLAS, Kural XI-1/7 ve III/19
+1wc0yhm	Gemiler havayı ölçen aletler taşımalı, giriş ve kurtarma tatbikatı yapmalıdır.
+h55u83	MAIB, Güvenlik Bültenleri 2/2008 ve 3/2014
+1fadx5j	İngiliz kaza araştırmacılarının, bir zincirlikteki, bir tanktaki ve ambara bitişik mahallerdeki ölümler hakkındaki bültenleri.
+d007hf	{V} m³'lük bir safra tankı, içindeki hava ölçülmeden önce havalandırılmalıdır. Vantilatör saatte {Q} m³ hava basar ve gemi {n} hava değişimi ister. Vantilatör kaç saat çalışmalıdır?
+16cc03x	Gereken hava: {V} × {n} = {A} m³.
+2fkv0l	Süre: {A} ÷ {Q} = {T} saat.
+vwzb0z	Postaların arkasındaki köşeler ortaya göre daha az temiz hava alır. Yani bu süre yalnızca bir plandır: kararı saat değil, ölçümler verir.
+19f1fjb	{V} m³'lük bir mahaldeki havada yalnızca %{c} oksijen var. Vantilatör saatte, %{a} oksijen içeren {Q} m³ temiz hava basar ve bu hava içeridekiyle iyi karışır. {m} dakika sonra oksijen yüzde kaçtır?
+bvvoeu	Hava değişimi: {Q} × {m} ÷ 60 ÷ {V} = {n}.
+vylt41	Eski havadan kalan kısım: e^(−{n}) = {e}.
+pfenyv	Oksijen: {a} − ({a} − {c}) × {e} = %{x}.
+1n78rgc	%{a} değerinin altında kimse içeri giremez. Son kısım en uzun sürer, çünkü temiz hava, temiz havayı da dışarı iter.
+pkjdky	Kapalı bir zincirlikte, %{a} oksijen içeren {V} m³ hava var. Pas, oksijeni %{x} kalana kadar alır. Kaç kilogram demir paslanmıştır? Bir m³ oksijen {d} kg gelir ve 1 kg demir bunun {o} kg'ını alır.
+lv2xic	Diğer gazlar kalır: {V} × {b} ÷ 100. Sonunda bunlar kalan havanın %{y} kadarıdır, yani {V} × {b} ÷ {y} = {g} m³ kalır.
+on45bw	Giden oksijen: {V} − {g} = {r} m³, yani {r} × {d} = {m} kg.
+1xi5m3e	Demir: {m} ÷ {o} = {k} kg.
+1xd43xk	Bu, zincirin ve duvarların üzerinde ince bir pas tabakasıdır. Fark etmezsin bile.
+1d3u6xe	{V} m³'lük bir pompa dairesine hidrojen sülfür sızar ve havayla karışır. {p} ppm için bu gazdan kaç litre yeter? Bir ppm, milyonda bir parçadır.
+1olfbv5	Dairenin litre olarak hacmi: {V} × {M} = {V} bin litre.
+u6woyk	Gaz: {V} × {M} × {p} ÷ {N} = {L} litre.
+ycc2m5	Koca bir dairede bu kadar az gaz bile tehlikeli olmaya yeter. Yaklaşık 100 ppm'de burun kokuyu artık almaz, 500 ppm'de ise insanlar dakikalar içinde yığılır.
+1m9cxpk	litre
+bah0ja	benzin buharı
+1q19ttq	propan
+19mfo2f	metan
+1k9fb2t	hidrojen
+jvn38v	Bir ölçer, {nm} için %{x} LFL gösteriyor. Bu gaz, havanın %{g} kadarını oluşturduğunda yanmaya başlayabilir: bu, alt yanma sınırıdır (LFL). Havada bu gazdan kaç ppm var?
+18lwkh8	Havadaki pay: {x} ÷ 100 × {g} = %{v}.
+1r6vu7a	Yüzde bir, {k} ppm eder: {v} × {k} = {p} ppm.
+1i2x032	İçeri girmek için ölçer %1 LFL'nin altını göstermelidir. Daha fazlası, bir yerden hâlâ gaz geldiği anlamına gelir.
+1jaeap0	Bir tankın kapağı bütün sabah açık kaldı. İçeri girmek güvenli mi?
+151kr	Ancak hava ölçüldükten sonra
+1wh7bdn	Evet, içeri temiz hava girdi
+1e98xq6	Evet, nefesini tutarsan
+clipog	Kapağı açık bir mahalde bile dipte kötü hava kalabilir. Bir kazada hava kapakta iyi, merdivenin dibinde ise ölümcüldü.
+13h0e4z	Gözcüsün ve içerideki bir iş arkadaşın yığıldı. Önce ne yaparsın?
+1j3v5ss	İçeri inip onu dışarı çekerim
+1fwf5wt	Kaçış maskesiyle içeri girerim
+16zct46	Alarm verip dışarıda kalırım
+1rutpbk	Onu deviren şey seni de devirir. Kurtarma ekibi kendi havasıyla gelir. Kaçış maskesi yalnızca dışarı çıkmak için yapılmıştır.
+vg4ret	Boş bir zincirlikteki hava neden ölümcül olabilir?
+8y4x4j	Zincir zehirli gaz çıkarır
+5dsr72	Pas oksijeni tüketmiştir
+1rx1scw	Hava solunamayacak kadar nemlidir
+qjtp9j	Demir paslanırken havadan oksijen alır. Kapalı bir zincirlikte bu bir günden kısa sürebilir.
+1nqhwgw	Burnun seni hidrojen sülfürden neden korumaz?
+nkj10o	Bir süre sonra kokuyu almaz
+fweuwq	Gazın zaten hiç kokusu yoktur
+19ien1h	Yalnızca ıslakken koku alır
+xf3w41	Gaz önce çürük yumurta gibi kokar. Yaklaşık 100 ppm'de koku duyusu çalışmaz olur ve insanlar gazın gittiğini sanır.
+184dbys	Paslanma oksijen tüketir
+5djmor	Demir, oksijen ve su pas oluşturur: 4 Fe + 3 O₂ + 2 H₂O, 2 Fe₂O₃·H₂O verir. Bunu, suya ters çevrilmiş bir bardağın içindeki ıslak çelik yünüyle görebilirsin. Çelik yünü paslandıkça su yükselir ve sonunda bardağın yaklaşık beşte birini doldurur, çünkü havanın o kısmı oksijendi.
+ls31pc	ppm
+11zhxpe	Milyonda bir parça. 10.000 ppm, %1 eder.
+1wy0c7r	Alt yanma sınırı (LFL)
+1x2l1at	Bir gazın havada yanabildiği en küçük pay. Ölçer, bu sınıra ne kadar yakın olduğunu sınırın yüzdesi olarak gösterir.
+1h822kj	Maruz kalma sınırı
+1dkb3wi	İnsanların bir iş günü boyunca soluyabileceği en yüksek zehir miktarı.
+pi7p7x	Hava değişimi
+5tlwmt	İçeriye, mahallin tümünün aldığı kadar temiz hava basmak.
+105jqb6	Hiçbir şeyin yanmasına izin vermeyen gaz; örneğin azot veya temizlenmiş egzoz gazı. İçinde kimse yaşayamaz.
+1c1yj4c	V_r, Q_f, n_a
+zpa7is	kapalı mahallin hacmi (m³), vantilatörün bastığı temiz hava (m³/saat) ve hava değişimi sayısı
+gce68b	o_0, o_1, o_a
+1szycpw	kapalı mahalde başlangıçtaki ve sondaki oksijen ile temiz havadaki oksijen (%20,9)
+azngbx	Kapalı mahaller
+pkttqk	Bir mahalli havalandırmak
+15keto8	n_a = Q_f · süre / V_r
+1zmhtx	o_1 = o_a − (o_a − o_0) · e^(−n_a)
+131di81	Temiz hava hemen karışırsa, temiz havayla olan fark, farkın kendisiyle orantılı bir hızla azalır: d(o_a − o)/dt = −(Q_f / V_r) · (o_a − o). Çözüm bir üstel fonksiyondur. Gerçek mahallerde kötü karışan köşeler vardır, bu yüzden kararı ölçümler verir.
+1e6v3b2	Pasın tükettiği oksijen
+5zpe5q	giden oksijen = V_r · (o_a − o_1) / (100 − o_1)
+zj51ij	demir = oksijen (kg) / 0,43
+mbddvh	Azot ve argon, yani havanın yüzde 100 − o_a kadarı, kalır. Sonunda bunlar kalan havanın yüzde 100 − o_1 kadarıdır. Fe₂O₃ içinde 112 g demir 48 g oksijen tutar; 0,43 buradan gelir.
+y0qs2n	Bir gazın küçük payları
+kt9g5b	ppm = 10⁶ · gaz hacmi / V_r
+avyno	ppm = 100 · gösterge (% LFL) · LFL (%)
+ep3qut	Yüzde bir, 10.000 ppm eder. Yanıcı gaz ölçeri, alt yanma sınırının yüzdesini gösterir; bu sınırın kendisi de havanın bir yüzdesidir: yüzdenin yüzdesi 100'e böler.
+ji2c34	Gemide güvenlik
+1vcvbm4	Kapalı mahal
+1auoerf	Az açıklığı olan, az temiz hava alan veya insanların içinde kalması için yapılmamış yer; örneğin tank, ambar veya zincirlik. İçindeki hava ölümcül olabilir.
+pur0xr	Adı yazılı kişilerin tek bir iş için kapalı bir mahalle girmesine izin veren imzalı form. Hava ölçümlerini ve kurtarma malzemesini listeler, en fazla 8 saat geçerlidir.
+u7cu6s	Kapalı bir mahallin girişinde duran, içeridekilerle haberleşen ve alarm veren kişi. Gözcü yardım için asla tek başına içeri girmez.
+1hyyvhr	Gaz ölçer
+1rjwke9	Oksijeni ve tehlikeli gazları ölçen ve alarm veren küçük alet. Kapalı bir mahalde herkes bir tane taşır.
+ueuy0n	2014'te kereste dolu bir ambarın yanındaki küçük bir mahalde üç kişi öldü. Hava sonradan ölçüldü. Açık kapakta %20,9 oksijen vardı, güvertenin hemen altında %10, merdivenin dibinde ise yalnızca %5 ila 6. Açık bir kapak bir yeri güvenli yapmaz. Merdivenden üç basamak inmek bile fazla olabilir.

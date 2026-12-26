@@ -350,6 +350,25 @@ pmtgb3	The stern walks sideways
 17bkfh6	Going astern, most ships with one propeller do not back straight. Seen from astern, their propeller then turns to the left and throws swirling water forward. It hits the hull harder on the starboard side and pushes the stern to port, so the bow swings to starboard. This is called propeller walk. A good master plans for it, and even uses it to turn. Wind, or a ship already turning, can hide it.
 13nifq7	Other ways to push water
 r9gvps	A ring around the propeller, the nozzle, can give up to about 30% more pull at low speed. Tugs and trawlers use it, but above about 10 knots it holds a ship back. A thruster that turns all the way round pushes in any direction, so no rudder is needed. A waterjet sucks water in and shoots it out astern. Fast ferries and rescue boats use it. All of them do the same: push water one way to go the other.
+bwoji9	Spaces that kill without warning
+1r6zayx	Air you cannot trust
+2njn4g	Fresh air is 20.9% oxygen. In a closed tank or hold it can be far less, and nobody can see, smell or feel it. Below 16% you think slowly and move clumsily. Below 10% you may pass out, and below 6% you die within minutes. Your body does not warn you, because it feels too much CO₂, not too little oxygen. Many people simply fall down.
+56itzo	Where it hides
+16109ta	An enclosed space has few openings, or little fresh air, or was never made for people to stay in. On a ship that means tanks, cargo holds, chain lockers, cofferdams and pump rooms. A room joined to such a space by a door or an air duct counts too, even if the door is shut. That can be a store the crew use every day.
+1rfmslb	What eats the oxygen
+1eopnet	Rust takes oxygen out of the air. In a test at 23 °C, a closed chain locker was down to 15% after 8 hours, 10% after 17 hours and 6% after 27 hours. Timber, coal, grain and scrap metal use up oxygen as well. On tankers, inert gas is put in on purpose to keep out fire. So a space that was safe yesterday can kill today.
+xea06h	Gases that poison
+rlwlnx	Hydrogen sulphide, H₂S, comes from rotting waste and some oils. It smells of rotten eggs, but at about 100 parts in a million the nose stops noticing it. Carbon monoxide, CO, and carbon dioxide, CO₂, come from cargoes such as coal, wood and grain, and have no smell. Oil vapour is poisonous and can also explode. Your nose is no gas meter.
+oou7kl	Good air above, bad air below
+ueuy0n	In 2014 three people died in a small space next to a hold full of timber. The air was measured afterwards. At the open hatch it held 20.9% oxygen, just below the deck 10%, and at the foot of the ladder only 5 to 6%. An open hatch does not make a space safe. Three steps down the ladder can be too many.
+ist1lq	Air it, then test it
+o0waji	First, fans blow fresh air in for a long time. Then they are stopped for about 10 minutes, so that the readings are true. The air is tested from outside, through a hose, at every depth. All four must be right: oxygen 20.9%, CO₂ under 0.5%, burnable gas under 1% of the amount that can burn, and each poison under half its limit for work.
+zhcp0g	The permit and the people
+rerngj	An officer in charge signs an entry permit for this space and this job. It lasts at most 8 hours, and it ends at once if the fan stops. Nobody goes in alone. Everyone inside wears a gas meter. One person, the attendant, stays at the entrance, keeps in contact and never leaves. If a meter sounds or the fan stops, all come out at once.
+qaglg0	Never rush in to help
+15g9zwg	In 2007 two seamen were overcome in a chain locker. A third went in to save them, with a small escape mask that is only made for getting out. All three died. This happens again and again, because helping is what people do. If someone collapses, the attendant raises the alarm and stays outside. Holding your breath does not work.
+1vomh99	How a rescue works
+1pcggym	The rescue team wear breathing apparatus, with their own air on their backs, and lifelines. The gear waits at the entrance before anyone goes in: a hoist to lift a person out, a stretcher and first aid gear. The fan blows in fresh air. Crews must practise this every two months, because in a real accident there are only minutes.
 1dp9sxz	How a ship moves in waves
 13l4t60	Six motions
 18z9n8a	A ship at sea moves in six ways. She turns about three axes: rolling from side to side, pitching bow up and bow down, and yawing left and right. She also moves along them: up and down is heave, sideways is sway, forward and back is surge. Rolling is the largest, because a hull is long but narrow.
@@ -1145,6 +1164,67 @@ hawdg2	strong at low speed
 8sgpko	pushes any way
 10hhkan	Waterjet
 10saich	for fast boats
+rhhjnd	Fresh air: 20.9%
+azzfx9	Under 16%: slow, clumsy
+1ruieh4	Under 10%: you may pass out
+ygkntk	Under 6%: death in minutes
+18dtzw	Good air
+f0r2qq	No oxygen
+t32icl	They look the same
+1jxtttm	Cofferdam
+10fd2u0	Cargo hold
+1ge7zoe	Chain locker
+1909xbd	Store room
+142cb8q	Joined by a door
+xwhzpc	Oxygen, %
+txf04	hours
+lm22h7	15% after 8 hours
+o004rg	10% after 17 hours
+1uqexcu	6% after 27 hours
+ly6dwo	Rusting chain
+1f3z1zn	Timber, coal and grain
+d2lo2t	use up oxygen too
+1nq9vsk	H₂S
+10121dz	CO
+7n5oca	Oil vapour
+5xw94c	Rotting waste
+13jrkr3	Coal, wood
+duk21b	Wood, grain
+8ioaoy	Oil tanks
+crjssz	Rotten eggs,
+1bbmwk6	then no smell
+1yfwfi9	No smell
+1jnddov	Poison, and it
+1fykhjk	can explode
+1l3earu	Timber
+12qaqpr	20.9% at the hatch
+ia9m3y	10% just below the deck
+1ns0e6n	5 to 6% at the bottom
+18pfsc6	An open hatch proves nothing
+ust2h9	Blow in air, stop, wait
+1n2k2y8	Test at every depth
+1bawub	Oxygen: 20.9%
+16bhdwz	CO₂: under 0.5%
+1isjk0v	Burnable gas: under 1%
+tvudzz	Poison: under half limit
+1ajziy9	All four, or nobody goes in
+1bqxhle	Entry permit
+k93z5g	At most 8 hours
+1irutr2	Never alone
+s7m70p	Attendant outside
+ze2g2v	Fan keeps running
+137ddfm	Attendant
+bn61yj	A gas meter on each person
+z3oqbo	Three went in, three died
+19jnde4	Do not go in
+itdkmt	Raise the alarm
+q158ul	Wait for the team
+1lvw3ql	with their own air
+1au2iak	Hoist
+zj41as	Air on their backs
+18znhzx	First aid at once
+1csekt	Practise it
+1yabab9	every two months
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -1484,6 +1564,12 @@ eqaqf8	The weather criterion: wind from the side and rolling in waves.
 1afohl1	How searches and rescues at sea are organised: rescue centres, leading at the scene and search patterns.
 1nlfz6k	Recommendation ITU-R M.628
 5vci21	What a radar transponder must do: its dots on the radar, its height and its battery.
+14ug1wa	IMO Resolution MSC.581(110)
+1rduo68	The world-wide advice since 2025 on entering enclosed spaces: tests, limits, permit, attendant and rescue, with the rust tests used here.
+e48rwg	SOLAS, Regulations XI-1/7 and III/19
+1wc0yhm	Ships must carry instruments to test the air, and practise entry and rescue.
+h55u83	MAIB, Safety Bulletins 2/2008 and 3/2014
+1fadx5j	The British accident investigators on the deaths in a chain locker, a tank and spaces next to a hold.
 198k3y3	SOLAS, Chapter II-2
 qwx1fb	Rules for fire protection, detection and fire fighting: fire walls, dampers, hoses, pumps and fire teams.
 5jcl6e	FSS Code, Chapter 5
@@ -1989,7 +2075,6 @@ ujtth0	Height = low water + range × (1 − cos u) ÷ 2, so cos u = 1 − 2 × (
 98wrpm	u = {u}°.
 vfa3ef	Time = {u} ÷ 180 × {D} = {h} hours.
 atkssb	The master adds some time for safety, in case the water is lower than predicted.
-txf04	hours
 19vk81h	A ship sails at {V} knots through the water and wants to move along a course of {k}°. A current of {c} knots pushes her straight to the left. What course must she steer?
 wcecp4	A ship sails at {V} knots through the water and wants to move along a course of {k}°. A current of {c} knots pushes her straight to the right. What course must she steer?
 1dmeyu4	Part of her speed must cancel the current: {V} × sin u = {c}.
@@ -2208,6 +2293,33 @@ xym2i5	Advance number: J = {v} ÷ ({n} × {D}) = {J}.
 92kx8s	η = J × K_T ÷ (2π × K_Q) = {J} × {T} ÷ (2π × {Q}) = {e}.
 sudxks	That is {a}%.
 110ms05	The rest goes into friction on the blades and into water left moving and swirling behind the ship.
+d007hf	A ballast tank of {V} m³ must be aired before anyone may test it. The fan blows in {Q} m³ an hour, and the ship asks for {n} air changes. How many hours must the fan run?
+16cc03x	Air needed: {V} × {n} = {A} m³.
+2fkv0l	Time: {A} ÷ {Q} = {T} hours.
+vwzb0z	Corners behind frames get less fresh air than the middle. So the time is only a plan: the tests decide, not the clock.
+19f1fjb	The air in a space of {V} m³ holds only {c}% oxygen. A fan blows in {Q} m³ of fresh air an hour, with {a}% oxygen, and it mixes well with the air inside. What percentage of oxygen is there after {m} minutes?
+bvvoeu	Air changes: {Q} × {m} ÷ 60 ÷ {V} = {n}.
+vylt41	Part of the old air that is left: e^(−{n}) = {e}.
+pfenyv	Oxygen: {a} − ({a} − {c}) × {e} = {x}%.
+1n78rgc	Nobody may go in below {a}%. The last bit takes longest, because fresh air also pushes out fresh air.
+pkjdky	A closed chain locker holds {V} m³ of air with {a}% oxygen. Rust takes oxygen out until {x}% is left. How many kilograms of iron have rusted? One m³ of oxygen weighs {d} kg, and 1 kg of iron takes up {o} kg of it.
+lv2xic	The other gases stay: {V} × {b} ÷ 100. At the end they are {y}% of what is left, so {V} × {b} ÷ {y} = {g} m³ is left.
+on45bw	Oxygen gone: {V} − {g} = {r} m³, or {r} × {d} = {m} kg.
+1xi5m3e	Iron: {m} ÷ {o} = {k} kg.
+1xd43xk	That is a thin layer of rust on the chain and the walls. You would not notice it.
+1d3u6xe	Hydrogen sulphide leaks into a pump room of {V} m³ and mixes with the air. How many litres of the gas are enough for {p} ppm? One ppm is one part in a million.
+1olfbv5	The room in litres: {V} × {M} = {V} thousand litres.
+u6woyk	Gas: {V} × {M} × {p} ÷ {N} = {L} litres.
+ycc2m5	So little gas in a whole room is enough to be dangerous. At about 100 ppm the nose no longer smells it, and at 500 ppm people collapse within minutes.
+1m9cxpk	litres
+bah0ja	petrol vapour
+1q19ttq	propane
+19mfo2f	methane
+1k9fb2t	hydrogen
+jvn38v	A meter shows {x}% LFL for {nm}. This gas can burn from {g}% of the air upwards: that is its lower flammable limit, or LFL. How many ppm of the gas are in the air?
+18lwkh8	Share of the air: {x} ÷ 100 × {g} = {v}%.
+1r6vu7a	One percent is {k} ppm: {v} × {k} = {p} ppm.
+1i2x032	To go in, the meter must show less than 1% LFL. More than that means that gas is still coming from somewhere.
 uo9vtz	Why does the field of a steel ship change when she turns?
 v690pt	The water takes away the magnetism on one side
 ae1xv4	The part caused by the Earth depends on her course
@@ -2258,6 +2370,26 @@ wwis75	Stop it and say on channel 16 that it was false
 xdc0gc	Switch the radio off and hope nobody noticed
 1531r23	Wait until the coast station calls you about it
 nnne3z	Others may already be on their way. Switching off looks like a ship that has sunk.
+1jaeap0	The hatch of a tank has been open all morning. Is it safe to go in?
+151kr	Only after the air is tested
+1wh7bdn	Yes, fresh air has come in
+1e98xq6	Yes, if you hold your breath
+clipog	Bad air can stay at the bottom of a space with an open hatch. In one accident the air was good at the hatch and deadly at the foot of the ladder.
+13h0e4z	You are the attendant, and a colleague inside collapses. What do you do first?
+1j3v5ss	Climb down and pull them out
+1fwf5wt	Go in with an escape mask on
+16zct46	Raise the alarm and stay outside
+1rutpbk	Whatever knocked them down will knock you down too. The rescue team come with their own air. An escape mask is only made for getting out.
+vg4ret	Why can the air in an empty chain locker be deadly?
+8y4x4j	The chain gives off a poison
+5dsr72	Rust has used up the oxygen
+1rx1scw	The air is too damp to breathe
+qjtp9j	Iron takes oxygen from the air as it rusts. In a closed locker that can take less than a day.
+1nqhwgw	Why does your nose not protect you from hydrogen sulphide?
+nkj10o	It stops smelling the gas
+fweuwq	The gas never had a smell
+19ien1h	It only smells it when wet
+xf3w41	At first the gas smells of rotten eggs. At about 100 ppm the sense of smell fails, and people think that the gas has gone.
 uxdoq2	You see a fire in a store room. What do you do first?
 1ytgctd	Look for a fire extinguisher
 1uiaxhi	Press the alarm button
@@ -2810,6 +2942,8 @@ yo7lyh	A current in a coil makes a magnetic field, and turning the current round
 3yy0m7	Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.
 15shdw7	Radio waves and light
 1ailn7e	Radio waves and light are the same kind of wave and travel equally fast. The waves of marine VHF are about 2 m long. Such short waves hardly bend round the Earth. Long waves follow the ground much farther, which is why medium wave reaches beyond the horizon.
+184dbys	Rusting uses up oxygen
+5djmor	Iron, oxygen and water make rust: 4 Fe + 3 O₂ + 2 H₂O gives 2 Fe₂O₃·H₂O. You can see it with wet steel wool in a glass turned upside down in water. As the wool rusts, the water rises until it fills about a fifth of the glass, because that part of the air was oxygen.
 ubk8eh	Why steam cools so well
 16dd5qr	Warming a kilogram of water from 20 to 100 °C takes about 335 kJ. Turning it into steam takes about 2,260 kJ more, almost seven times as much. So water cools a fire best when it turns into steam.
 1j5ubt	Energy and efficiency
@@ -2901,6 +3035,15 @@ mvv06x	The nine-digit number of a ship's radio, like a telephone number.
 kh9vpi	The office ashore that leads searches and rescues in its part of the sea.
 rombev	To drift
 1ga2wr7	To be carried along by wind and current.
+ls31pc	ppm
+11zhxpe	Parts per million. 10,000 ppm is 1%.
+1wy0c7r	Lower flammable limit (LFL)
+1x2l1at	The smallest share of a gas in air that can burn. A meter shows how close you are to it, in percent of this limit.
+1h822kj	Exposure limit
+1dkb3wi	The most of a poison that people may breathe during a working day.
+pi7p7x	Air change
+5tlwmt	Blowing in as much fresh air as the whole space holds.
+105jqb6	A gas that does not let anything burn, such as nitrogen or cleaned exhaust gas. Nobody can live in it.
 m9t0h3	Fire triangle
 tygnvj	Fuel, oxygen and heat. A fire needs all three.
 192723j	Fire wall
@@ -3250,6 +3393,10 @@ wxvfn	V_g, f_g, v_g
 adds6z	volume of the space (m³), share the gas must fill, and volume of 1 kg of CO₂ gas (0.56 m³/kg)
 14dy97s	V_b, p_f, p_r, u_b
 1rohbyz	volume of an air cylinder (litres), its pressure at the start and at the end (bar) and air used per minute (litres)
+1c1yj4c	V_r, Q_f, n_a
+zpa7is	volume of a closed space (m³), fresh air from a fan (m³/h) and number of air changes
+gce68b	o_0, o_1, o_a
+1szycpw	oxygen in a closed space at the start and at the end, and in fresh air (20.9%)
 1kwcwv3	d_n, p_n
 nlbs95	opening of a nozzle (m) and pressure just before it (Pa)
 tuh3x8	q_s, T_s
@@ -3442,6 +3589,19 @@ s5pcql	Water from a nozzle
 1hnq4in	Heat taken away by steam
 fub2lk	heat (kW) = q_s · (4.2 · (100 − T_s) + 2257)
 171q42c	Each kilogram takes 4.2 kJ for every degree up to 100 °C, and then 2257 kJ to become steam. That last part is by far the larger.
+azngbx	Enclosed spaces
+pkttqk	Airing a space
+15keto8	n_a = Q_f · time / V_r
+1zmhtx	o_1 = o_a − (o_a − o_0) · e^(−n_a)
+131di81	If the fresh air mixes at once, the difference from fresh air shrinks at a rate that follows the difference itself: d(o_a − o)/dt = −(Q_f / V_r) · (o_a − o). The solution is an exponential. Real spaces have corners that mix badly, so the tests decide.
+1e6v3b2	Oxygen used up by rust
+5zpe5q	oxygen gone = V_r · (o_a − o_1) / (100 − o_1)
+zj51ij	iron = oxygen (kg) / 0.43
+mbddvh	The nitrogen and argon, 100 − o_a percent of the air, stay. At the end they are 100 − o_1 percent of what is left. In Fe₂O₃, 112 g of iron hold 48 g of oxygen, which gives 0.43.
+y0qs2n	Small shares of a gas
+kt9g5b	ppm = 10⁶ · volume of gas / V_r
+avyno	ppm = 100 · reading (% LFL) · LFL (%)
+ep3qut	One percent is 10,000 ppm. A meter for burnable gas shows a percentage of the lower flammable limit, which is itself a percentage of the air: % of % divides by 100.
 1lv04hv	Navigation
 i97emq	Distance and course over a short stretch
 1rrggs0	east = Δλ · cos φ_m
@@ -4159,7 +4319,6 @@ zw00rx	A deep plate or beam that carries the stiffeners, like the centre girder 
 a87cfg	The sloping ballast tanks in the lower and upper corners of a bulk carrier's hold. The slopes guide the cargo to the middle and stop grain from shifting.
 1l0ixot	Sheer and camber
 urg9q0	Sheer is the upward curve of the deck towards the bow and stern; camber is the curve across the deck, higher in the middle, so water runs off to the sides.
-1jxtttm	Cofferdam
 1iahvui	A narrow empty space between two tanks or bulkheads. It keeps different liquids apart, for example fuel and drinking water, so a leak cannot mix them.
 1457uvd	Scantlings
 w4ad85	The sizes of the structural parts: plate thicknesses and the dimensions of frames, longitudinals and girders. They are worked out from the rules of a classification society.
@@ -4336,13 +4495,19 @@ rhxd0l	Automatic identification system: a radio on every large ship that sends i
 zrse1	Bridge navigational watch alarm system: an alarm that checks every few minutes that the officer on watch is awake, and calls other officers if no one answers.
 1le9ie1	Voyage data recorder (VDR)
 1sz8e1u	The ship's “black box”: it records the position, radar, alarms, radio calls and voices on the bridge, so accident investigators can find out what happened.
-6lusnx	Fire safety
+ji2c34	Safety on board
 1cptjgc	Breathing apparatus
 1l7exl9	A mask with a cylinder of compressed air on the back, so that a person can breathe in smoke. The cylinder lasts about 30 minutes.
 1y90llo	Boundary cooling
 1y447y0	Spraying water on the walls and decks around a fire, so that the heat does not light things in the next room.
 1nfl1q2	Fire damper
 1b8p0iz	A flap in an air duct that shuts in a fire, so that smoke and flames cannot travel through the duct and no fresh air reaches the fire.
+1vcvbm4	Enclosed space
+1auoerf	A space with few openings or little fresh air, or not made for people to stay in, such as a tank, a hold or a chain locker. The air in it may be deadly.
+pur0xr	A signed form that allows named people to go into an enclosed space for one job. It lists the air tests and the rescue gear, and lasts at most 8 hours.
+u7cu6s	The person who stays at the entrance of an enclosed space, keeps in contact with those inside and raises the alarm. The attendant never goes in alone to help.
+1hyyvhr	Gas meter
+1rjwke9	A small instrument that measures oxygen and dangerous gases and sounds an alarm. Everyone in an enclosed space wears one.
 1e5u2tf	The spoken distress call: a ship or a person is in grave danger and needs help at once. It is said three times.
 1wdni1	DSC
 13k1ryq	Digital selective calling: a radio sends a short digital message by itself. The red button sends the ship's number, position and time to everyone in reach.
@@ -4822,7 +4987,6 @@ ympx3w	80,000 dwt, no cargo gear
 11g1pr9	160,000 dwt, no cargo gear
 ed8ujv	Hatch covers
 5b3cov	Large steel lids over the hatch openings. They keep the cargo dry at sea and roll or fold aside for loading.
-10fd2u0	Cargo hold
 1x0h5sq	One of the seven holds. The cargo is poured in loose and forms a heap; the sloping tank tops guide it to the centre so the grab can reach it all.
 1tyi06h	Upper (topside) ballast tank
 ymh4sq	A ballast tank in the upper corner of the hold. Filled with water it lifts the centre of gravity when the ship carries heavy ore, so the ship does not roll too sharply.

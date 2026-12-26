@@ -26,6 +26,7 @@ from study_navigation import NAV_EX, NAV_EX_COUNT
 from study_engine import ENG_EX, ENG_EX_COUNT
 from study_fire import FIR_EX, FIR_EX_COUNT
 from study_radio import RAD_EX, RAD_EX_COUNT
+from study_enclosed import ENC_EX, ENC_EX_COUNT
 from study_propeller import PRL_CODE, PRL_EX, PRL_EX_COUNT, PRL_TPL
 from study_resist import RSL_CODE, RSL_EX, RSL_EX_COUNT, RSL_TPL
 from study_hydro import HYD_CODE, HYD_EX, HYD_EX_COUNT, HYD_TPL
@@ -92,6 +93,11 @@ REFS = {
         ('SOLAS, Chapter IV', 'The radios ships must carry in each sea area, and the watch they must keep.'),
         ('IAMSAR Manual', 'How searches and rescues at sea are organised: rescue centres, leading at the scene and search patterns.'),
         ('Recommendation ITU-R M.628', 'What a radar transponder must do: its dots on the radar, its height and its battery.'),
+    ],
+    'enclosed': [
+        ('IMO Resolution MSC.581(110)', 'The world-wide advice since 2025 on entering enclosed spaces: tests, limits, permit, attendant and rescue, with the rust tests used here.'),
+        ('SOLAS, Regulations XI-1/7 and III/19', 'Ships must carry instruments to test the air, and practise entry and rescue.'),
+        ('MAIB, Safety Bulletins 2/2008 and 3/2014', 'The British accident investigators on the deaths in a chain locker, a tank and spaces next to a hold.'),
     ],
     'fire': [
         ('SOLAS, Chapter II-2', 'Rules for fire protection, detection and fire fighting: fire walls, dampers, hoses, pumps and fire teams.'),
@@ -432,16 +438,16 @@ function exOf(id) {
             t('Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.')], ans: m, dec: 0, unit: 't' }; }
     ]
   };
-  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id), exCavFat(id), exProtect(id), exNavigation(id), exEngine(id), exFire(id), exRadio(id), exPropeller(id));
+  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id), exCavFat(id), exProtect(id), exNavigation(id), exEngine(id), exFire(id), exRadio(id), exPropeller(id), exEnclosed(id));
 }
 """
 
-EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'propeller']
-EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT + CAV_EX_COUNT + PRO_EX_COUNT + NAV_EX_COUNT + ENG_EX_COUNT + FIR_EX_COUNT + RAD_EX_COUNT + PRL_EX_COUNT
+EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'propeller', 'enclosed']
+EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT + CAV_EX_COUNT + PRO_EX_COUNT + NAV_EX_COUNT + ENG_EX_COUNT + FIR_EX_COUNT + RAD_EX_COUNT + PRL_EX_COUNT + ENC_EX_COUNT
 
 
 def ex_js():
-    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n' + CAV_EX.strip() + '\n' + PRO_EX.strip() + '\n' + NAV_EX.strip() + '\n' + ENG_EX.strip() + '\n' + FIR_EX.strip() + '\n' + RAD_EX.strip() + '\n' + PRL_EX.strip() + '\n'
+    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n' + CAV_EX.strip() + '\n' + PRO_EX.strip() + '\n' + NAV_EX.strip() + '\n' + ENG_EX.strip() + '\n' + FIR_EX.strip() + '\n' + RAD_EX.strip() + '\n' + PRL_EX.strip() + '\n' + ENC_EX.strip() + '\n'
 
 
 def hs_js():
@@ -512,7 +518,7 @@ function hsBlock(comp, s) {
       all, score: tf('You got {n} of {m} right.', { n: nRight, m: qs.length }), scoreTip: nRight === qs.length ? t('Well done.') : t('Go through the steps of the lesson again, then try once more.'),
       retry: () => comp.setState((p) => ({ chk: Object.assign({}, p.chk, { [L.id]: [] }) })), retryLabel: t('Try again'),
       prog: progNote(L.id), print: () => hsPrint(L, qs, phys), printLabel: t('Print a worksheet'), printTip: t('Lesson, questions and a page of answers for the teacher.') },
-    prepOn: prep.length > 0, prepAlone: ['lights', 'damage', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio'].includes(L.id), prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
+    prepOn: prep.length > 0, prepAlone: ['lights', 'damage', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'enclosed'].includes(L.id), prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
 }
 """
 

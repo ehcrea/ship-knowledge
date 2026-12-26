@@ -231,7 +231,7 @@ def glossary():
     s = open(P, encoding='utf-8').read()
     s = re.sub(r'\n  /\*G:fire\*/.*?/\*end G:fire\*/', '', s, flags=re.S)
     e = s.index('\n];', s.index('const GLOSS = ['))
-    rows = '\n'.join('  { id: "%s", cat: "Fire safety", term: "%s", def: "%s", kw: %s },' % (i, a, d, json.dumps(k)) for i, a, d, k in TERMS)
+    rows = '\n'.join('  { id: "%s", cat: "Safety on board", term: "%s", def: "%s", kw: %s },' % (i, a, d, json.dumps(k)) for i, a, d, k in TERMS)
     open(P, 'w', encoding='utf-8').write(s[:e] + '\n  /*G:fire*/\n' + rows + '\n  /*end G:fire*/' + s[e:])
 
 
