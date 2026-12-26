@@ -6,7 +6,7 @@
   const norm = (a) => { const l = Math.hypot(a[0], a[1], a[2]) || 1; return [a[0] / l, a[1] / l, a[2] / l]; };
   const hex0 = (c) => [parseInt(c.slice(1, 3), 16), parseInt(c.slice(3, 5), 16), parseInt(c.slice(5, 7), 16)];
 
-  const PAINT = 0, METAL = 1, GLASS = 2, MATTE = 3;
+  const PAINT = 0, METAL = 1, GLASS = 2, MATTE = 3, CLEAR = 4; // CLEAR: a dome one looks through (give its plates an opacity below 1)
   const MATS = { '#22323D': GLASS, '#16324A': GLASS, '#123B2E': GLASS, '#1C3A2E': GLASS, '#BFD9E6': GLASS, '#9CC3D5': GLASS, '#A9B4BA': METAL, '#B4C8D3': METAL, '#B08D57': METAL, '#A07F4C': METAL,
     '#8A6E4B': MATTE, '#7A5F3F': MATTE, '#D8B46A': MATTE, '#CFC8B6': MATTE, '#33505F': MATTE, '#C8B48A': MATTE };
   const HEX = new Map(), hex = (c) => { let v = HEX.get(c); if (!v) HEX.set(c, v = hex0(c)); return v; }; // the same colour gives the same array
@@ -407,7 +407,7 @@
     for (const [k, q] of [['-', y - 0.02], ['+', y + 2.42]]) if (out.includes(k)) for (let i = 1; i < 6; i++) { const a = x + len * i / 6; G.slab([a - 0.1, q - 0.02, z + 0.25], [a + 0.1, q + 0.02, z + 2.3], Object.assign({}, o, { co: '#5C6B75' })); }
     if (cool) { G.slab([x - 0.05, y + 0.25, z + 0.3], [x, y + 2.15, z + 2.3], Object.assign({}, o, { co: '#8C979D' })); G.slab([x - 0.1, y + 0.6, z + 1.3], [x - 0.05, y + 1.8, z + 2.1], Object.assign({}, o, { co: INK })); }
   }
-  const KIT = { form, shell, bulkhead, floor, house, funnel, engine, boat, crane, moor, anchors, twin, stern, tanks, lines, manifold, deckrail, fore, thruster, freefall, hatch, box, GLASS, HEX, INK, KEEL, MATS, MATTE, METAL, PAINT, PALE, SEABLUE, builder, clamp, cross, decking, dot, finish, gear, hex, hex0, norm, panes, plating, screw, shapes, soft, steps, sub, wing, yard };
+  const KIT = { CLEAR, form, shell, bulkhead, floor, house, funnel, engine, boat, crane, moor, anchors, twin, stern, tanks, lines, manifold, deckrail, fore, thruster, freefall, hatch, box, GLASS, HEX, INK, KEEL, MATS, MATTE, METAL, PAINT, PALE, SEABLUE, builder, clamp, cross, decking, dot, finish, gear, hex, hex0, norm, panes, plating, screw, shapes, soft, steps, sub, wing, yard };
   const model = (id) => BUILT[id] || (BUILT[id] = finish(MODELS[id]()));
   const V = { yaw: -0.72, pitch: 0.4, zoom: 1, part: 0, hover: 0, numbers: true, peel: 0, spread: 0, spreadTo: 0, cv: null, ui: null, gl: null, M: null, dirty: false, dots: [], cw: 1000, ch: 560, name: String, pick: () => {} };
   const hidden = (n) => V.M.tag[n] && V.M.tag[n] <= V.peel;
@@ -469,7 +469,7 @@
     + 'vec3 c=b*(mix(vec3(.45,.44,.43),vec3(.56,.585,.61),up)+vec3(.47,.455,.42)*k+.09*max(dot(n,v),0.));'
     + 'float h=max(dot(n,normalize(lv+v)),0.),f=pow(1.-max(dot(n,v),0.),4.);vec3 r=mix(vec3(.55,.57,.58),vec3(.84,.90,.94),smoothstep(-.2,.6,dot(reflect(-v,n),uv)));'
     + 'if(m<.5)c+=.10*pow(h,28.)*k+r*f*.07;else if(m<1.5)c=mix(c,c*.5+r*b*.6,.55)+.26*pow(h,48.)*k;else if(m<2.5)c=mix(c,r,.10+.45*f)+.5*pow(h,120.)*k;'
-    + 'c=mix(c,.72+.28*(1.-exp((.72-c)/.28)),step(.72,c));float g=abs(vm.x-sel)<.5?.6:(abs(vm.x-hov)<.5?.35:0.);gl_FragColor=vec4(mix(c,vec3(.878,.482,.165)*(.62+.42*k+.1*up),g),alpha);}';
+    + 'c=mix(c,.72+.28*(1.-exp((.72-c)/.28)),step(.72,c));float g=abs(vm.x-sel)<.5?.6:(abs(vm.x-hov)<.5?.35:0.);if(m>3.5)gl_FragColor=vec4(mix(mix(b,vec3(1.),.5*r.g+.5*pow(h,60.)),vec3(.93,.52,.18),g*1.4),.07+g*.12+.6*f+.6*pow(h,90.)*k);else gl_FragColor=vec4(mix(c,vec3(.878,.482,.165)*(.62+.42*k+.1*up),g),alpha);}';
   const DS = 'varying vec3 vs,vm;uniform float peel;void main(){' + PEEL + 'vec4 q=fract(clamp(vs.z*.5+.5,0.,.9999)*vec4(1.,255.,65025.,16581375.));gl_FragColor=q-q.yzww*vec4(1./255.,1./255.,1./255.,0.);}';
   function setup(cv) {
     const gl = cv.getContext('webgl', { antialias: true, premultipliedAlpha: false });

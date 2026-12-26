@@ -77,5 +77,9 @@ for (const [id, k, part, L0, B0] of [['jackup', 1.75, 11, 70, 62], ['semisub', 1
   const p = model(id).polys.filter((q) => q.n0 === part && /^pr/.test(q.sm || '')).flatMap((q) => q.p), of = (i) => (Math.max(...p.map((v) => v[i])) - Math.min(...p.map((v) => v[i]))) / k;
   ok(id + ' length', Math.abs(of(2) - L0) < L0 * 0.01, of(2)); ok(id + ' breadth', Math.abs(of(0) - B0) < B0 * 0.01, of(0));
 }
+// the submersible: her overall size, and a sphere one can look through with her crew inside it
+if (mine('submersible')) { const M = model('submersible'), p = M.polys.flatMap((q) => q.p), of = (i) => (Math.max(...p.map((v) => v[i])) - Math.min(...p.map((v) => v[i]))) / 50;
+  for (const [i, w, L] of [[2, 'length', 4.6], [0, 'breadth', 2.9], [1, 'height', 2.5]]) ok('submersible ' + w, Math.abs(of(i) - L) < 0.06, of(i));
+  ok('submersible clear sphere', M.polys.filter((q) => q.n0 === 1).every((q) => q.a < 1 && q.mt === 4)); ok('submersible crew inside the sphere', M.polys.filter((q) => q.n0 === 3).every((q) => q.p.every((v) => Math.hypot(v[0], v[1] - 67.5, v[2] - 37.5) < 52))); }
 console.log(`${n} checks, ${bad} failed`);
 process.exit(bad ? 1 : 0);

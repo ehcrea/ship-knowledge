@@ -1280,6 +1280,7 @@ prcfr3	a drill for everyone
 1k1a3uh	before anyone boards
 ch8c22	Hook
 v3x7ah	Safety strap
+zbzpc1	The {ship} is shorter than a bus ({len}).
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
 1jeg56i	The {ship} is about as long as a bus ({len}).
@@ -1789,6 +1790,10 @@ vlvj0h	Planning, laying and repairing cables on the sea floor.
 eqiojj	A safety standard for navy surface ships, based on the IMO rules.
 1yiss13	K. J. Rawson and E. C. Tupper, Basic Ship Theory (Butterworth-Heinemann)
 yqzm0r	Textbook: stability, strength and design of ships, warships included.
+cviyuj	IMO MSC/Circ.981
+n12vdf	Guidelines for the design, construction and operation of passenger submersible craft.
+1q19wft	R. F. Busby, Manned Submersibles (Office of the Oceanographer of the Navy, 1976)
+uh3gu6	Textbook: pressure hulls, ballast, life support and the history of small submersibles.
 ypniv1	R. Burcher and L. Rydill, Concepts in Submarine Design (Cambridge University Press)
 2w48zy	Textbook: hull, buoyancy, propulsion and layout of submarines.
 luc46k	IMO Intact Stability Code 2008 (IS Code), Part A, 2.3
@@ -4181,6 +4186,7 @@ maq8ic	Type of ship
 1omqhoh	{i} of {n}
 z566ko	Part {n} on the {ship}
 mbtrw5	Glossary
+ig9vv2	Ship anatomy
 cjza8h	Correct
 978jqg	Your answer
 1478gr2	{p} correct · streak {s} · best {b}
@@ -4278,7 +4284,6 @@ e9bumu	Drawings are simplified schematics, not to scale.
 2kiv4e	Turn the ship one way
 1kj5h4z	Turn the ship the other way
 16us7mj	Language
-ig9vv2	Ship anatomy
 4ls90e	Ship structure
 rgxuoa	More from the author
 1vqtjrz	Step {n} of {m}
@@ -4324,6 +4329,9 @@ cms19o	Section
 156lxlv	3D model
 icvydn	Peel away
 rcgk2q	Complete
+uu1a2r	Panels off
+76w5xf	Floats off
+112jpu5	Sphere off
 38ijor	Hatch cover off
 9plk7x	Deck off
 1em2b5v	Tanks opened
@@ -5451,6 +5459,50 @@ dcbxof	Engine rooms (gas turbines)
 10irsvi	Two separate engine rooms with gas turbines, so one hit cannot stop the ship.
 9r3i0o	Bow sonar
 1a8aryo	A sonar in a dome under the bow that listens for submarines.
+# ship submersible
+92fn8h	Exploration submersible
+10ynar5	Three-person exploration submersible
+1qpapnb	Research vessels
+1ad3ft8	A submersible is a small submarine that needs a mother ship to carry her, lift her into the water and stay near. The crew looks out through a clear sphere, breathes ordinary air and can stop beside a reef or a wreck. She works down to about 300 m, far deeper than ordinary divers go.
+18ow4gq	1 pilot and 2 passengers
+9y7ou3	Greatest depth
+fqdx6k	about 300 m
+132x7s8	about 3 knots
+o4l6gb	Reserve air
+vekbq	about 96 hours
+pudkpv	Clear sphere
+n50mzx	The crew sits in a thick ball of clear acrylic. A ball spreads the pressure of the water evenly, so it is the strongest shape. Inside, the air stays at the same pressure as on land.
+trw0ni	The only way in and out. The water presses the lid onto its seat, so it closes tighter the deeper she goes.
+14qvd1i	Seats and controls
+rqocdz	The pilot sits behind and steers with a joystick. The two passengers sit in front, with the best view.
+ncqoej	Outer panels
+xwxtc5	Light panels that give her a smooth outside and protect the equipment. They are not watertight: water flows in and out through the slots, so the pressure cannot crush them.
+7z4cad	Side floats with ballast tanks
+9so1nl	At the surface these tanks hold air and carry her high in the water. To dive, the valves on top let the air out and water comes in from below.
+1dr2wtr	Trim tank
+15nc1z5	A small, strong tank. By letting in or pumping out a little water, the pilot makes her exactly as heavy as the water she pushes aside. Then she neither sinks nor rises.
+1gngdbq	Batteries
+20fl47	Battery cells in strong tubes. They feed the thrusters, the lamps and the equipment for a dive of several hours.
+kt71uq	Main thrusters
+157fjom	Two electric propellers at the stern. Together they push her ahead or astern; one stronger than the other turns her.
+5l4jt4	Upright and side thrusters
+d38nnc	Upright propellers move her up and down, and one in a tunnel moves her sideways. So she can stay still in front of something, even in a light current.
+1vchfw4	Drop weight
+fw3njv	A heavy block that hangs from a hook under the sphere. In an emergency the pilot lets it go, and she rises by herself, even without power.
+mz68zl	Oxygen and air bottles
+62vb7d	Oxygen for the crew to breathe, and compressed air to blow the water out of the ballast tanks.
+fu5hdz	CO₂ absorber
+tgnq4p	A fan blows the cabin air through a chemical that takes out the carbon dioxide people breathe out. Oxygen is added from the bottles.
+ge14al	Robot arm
+111lazm	An arm with joints and a gripper. The pilot uses it to pick up a stone, a shell or a water sample from outside.
+1fbmkqb	Sample basket
+1slrs7y	What the arm picks up travels home in here: bottles with water and a box for stones and shells.
+99gcbp	Lamps and cameras
+y4wbm	Below a few tens of metres it is dim and nearly everything looks blue. The lamps bring the colours back, and cameras record the dive.
+oikor2	Sonar and underwater telephone
+1y9rjhy	The sonar shows the bottom and obstacles beyond the light. Radio waves hardly travel through sea water, so she talks to the mother ship by sound.
+a2e923	Lifting points
+1emg4x2	Strong eyes for the slings of the crane. The mother ship lifts her into the water and back on deck.
 # ship submarine
 j5r8fr	Submarine
 19uua9z	Diesel-electric submarine (SSK)
@@ -5475,7 +5527,6 @@ j7cwcx	A pipe that draws in air at periscope depth, so the diesel generators can
 jxp6mv	Racks with spare torpedoes and missiles, ready to load into the tubes.
 1wbk27d	Bow sonar and torpedo tubes
 ow60i8	Torpedo tubes in the bow, and the sonar around them that listens for ships and submarines.
-1gngdbq	Batteries
 yni58o	Hundreds of large battery cells that power the submarine when it is submerged.
 1ocxowr	Diesel generators
 7hdd4g	Diesel engines driving generators that recharge the batteries while snorkelling.
@@ -5624,7 +5675,6 @@ i7zxs5	Interceptors
 # ship research
 pld6n2	Research vessel
 1psl40z	Oceanographic research vessel
-1qpapnb	Research vessels
 m6j8q0	A floating laboratory for scientists who study the sea, the seabed and the weather. It carries winches and gantries to lower instruments deep into the water, sonars to map the seabed, and labs where samples are examined at once.
 1oz7yps	Work
 e1wdmc	water sampling, seabed mapping, fisheries research
