@@ -220,11 +220,20 @@ Built 26 December 2026, from the content review below. A new lesson of nine step
 - **Test:** `tools/tests/enclosed.test.mjs`.
 - **Still open:** a ship's officer or safety instructor should read the lesson; native speakers should read the terms, above all attendant, entry permit and lower flammable limit.
 
+## Expanded after the plan: lifeboats and liferafts
+
+Done 26 December 2026, from the content review below. The lesson went from four steps to ten: the general alarm, lifejacket and immersion suit, places in the boats, free fall, lowering a boat on two wires, throwing a liferaft, getting in and turning a raft over, cold water, waiting for help, and drills. With five worked examples (119 in all), two more check questions (127 in all), five key words, a physics link, three formulas and four glossary words (142 in all).
+
+- **Read in the source:** the LSA Code (2017 edition) for lifejackets, suits, davits, hooks, liferafts and rations; the United States rules in 46 CFR 199, which follow SOLAS chapter III, for drills and the number of places.
+- **Read only in search summaries:** the 1-10-1 rule for cold water, and that hooks cause many accidents in drills. The advice on drinking nothing on the first day, on turning a raft over and on seasickness tablets is common teaching that was not looked up.
+- **To check by an expert:** the whole lesson, by a ship's officer or safety instructor.
+- **Test:** `tools/tests/lifeboats.test.mjs`.
+
 ## Content review of 26 December 2026
 
 Hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claude, not by an independent expert. Four statements were wrong or misleading and are corrected: a radar transponder answers X-band radar only; fishing vessels must not hinder anyone in a narrow channel (Rule 9 (c)); the 7 seconds between waves belong to 16 knots, not 8; VHF reaches about 15 to 20 miles between two large ships, not 20 to 30. The tests now check all four.
 
-- **Still open:** more depth in the 18 lessons with only four steps, above all lifeboats and stability; crew fatigue, weather and safety management; a check by a ship's officer or lecturer and by native speakers.
+- **Still open:** more depth in the 17 lessons with only four steps, above all stability; crew fatigue, weather and safety management; a check by a ship's officer or lecturer and by native speakers.
 
 ## Not planned
 

@@ -249,6 +249,10 @@ CHK = {
          'Facing aft, they are pressed into their seats when the boat hits the water.'),
         ('What sets a liferaft free if the ship sinks before it is thrown over?', ['A hydrostatic release', 'A signal from the bridge', 'A timer in the canister'],
          'A few metres under water it lets the canister go, and the raft floats up and inflates.'),
+        ('You fall into very cold water in a lifejacket. What do you do first?', ['Float until you breathe calmly', 'Swim hard to keep warm', 'Take off your heavy clothes'],
+         'For about a minute you gasp and cannot control your breath. Whoever swims then may breathe in water. Clothes hold some warmth, so keep them on.'),
+        ('When may the two hooks of a lifeboat open?', ['Together, with the boat afloat', 'One by one, the front one first', 'Just before the boat is afloat'],
+         'If only one opens, or both open too high, the boat falls or hangs from one end. That has killed people in drills.'),
     ],
     'helideck': [
         ('Why does a helicopter land into the wind?', ['The wind gives the rotor extra lift', 'The wind helps to cool the engines', "The pilot can then see the ship's bow"],
@@ -337,6 +341,7 @@ PHYS = {
     'magnet': ('Electromagnets', 'A current in a coil makes a magnetic field, and turning the current round turns the field round. Two equal fields in opposite directions cancel. Degaussing is just that, on the scale of a ship.'),
     'motions': ('Like a swing', 'Push a swing each time it comes back to you, and small pushes make it go high. Push at the wrong moment and it slows down. This is resonance. Waves are the pushes, and the ship is the swing.'),
     'radio': ('Radio waves and light', 'Radio waves and light are the same kind of wave and travel equally fast. The waves of marine VHF are about 2 m long. Such short waves hardly bend round the Earth. Long waves follow the ground much farther, which is why medium wave reaches beyond the horizon.'),
+    'lifeboats': ('Heat flows faster into water', 'Water conducts heat about 25 times better than still air, so water of 10 °C cools you far faster than air of 10 °C. A suit works because the air in its foam and in your clothes conducts badly. Feel it yourself: a metal spoon and a wooden one in the same room are equally warm, but the metal feels colder.'),
     'enclosed': ('Rusting uses up oxygen', 'Iron, oxygen and water make rust: 4 Fe + 3 O₂ + 2 H₂O gives 2 Fe₂O₃·H₂O. You can see it with wet steel wool in a glass turned upside down in water. As the wool rusts, the water rises until it fills about a fifth of the glass, because that part of the air was oxygen.'),
     'fire': ('Why steam cools so well', 'Warming a kilogram of water from 20 to 100 °C takes about 335 kJ. Turning it into steam takes about 2,260 kJ more, almost seven times as much. So water cools a fire best when it turns into steam.'),
     'engine': ('Energy and efficiency', 'Energy is never lost, it only changes form. The energy in the fuel becomes heat, and the engine turns part of that heat into work. Efficiency is the useful part divided by all of it: about 50% here, and roughly 25 to 40% in a car.'),
@@ -399,6 +404,13 @@ PREP = {
         ('MMSI', 'The nine-digit number of a ship\'s radio, like a telephone number.'),
         ('Rescue centre', 'The office ashore that leads searches and rescues in its part of the sea.'),
         ('To drift', 'To be carried along by wind and current.'),
+    ],
+    'lifeboats': [
+        ('Survival craft', 'A lifeboat or a liferaft: anything made to keep people alive after they leave the ship.'),
+        ('Fall', 'The wire on which a lifeboat hangs and is lowered.'),
+        ('Painter', 'The line that ties a raft to the ship. Pulling it hard opens the gas bottle.'),
+        ('Trim and list', 'How far a ship leans: trim is to the bow or stern, list is to one side.'),
+        ('Hypothermia', 'The inside of the body has cooled below 35 °C. Thinking and moving get worse, and later the heart fails.'),
     ],
     'enclosed': [
         ('ppm', 'Parts per million. 10,000 ppm is 1%.'),
