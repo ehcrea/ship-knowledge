@@ -20,6 +20,7 @@ const H3D = (() => {
       if (busy[id]) return;
       busy[id] = true; load(id).then(() => true, () => false).then((ok) => { busy[id] = false; done(id, ok); });
     },
+    mesh: (id) => load(id).then(() => core.test.meshes(core.test.model(id))), // the triangles of a model, for the dive in Set sail!
     zoomBy(f) { if (core) core.zoomBy(f); }, reset() { if (core) core.reset(); }, turnTo(a, b, c) { if (core) core.turnTo(a, b, c); },
   };
 })();

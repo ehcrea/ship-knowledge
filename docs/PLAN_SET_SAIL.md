@@ -53,8 +53,8 @@ every part the player uses already has a name and a description on the site.
 ## 4. How it is built
 
 - `tools/game/sail.js`: the whole game (physics, drawing, input, exercises) in one IIFE that exposes `SAIL`.
-- `tools/game/sail.py`: installs it in `design/project/Main.dc.html` between `/*sail*/` and `/*end sail*/`. Edit
-  `sail.js`, never that block.
+- `tools/game/sail.py`: publishes it as `game/sail.js`, fetched when the page opens, and puts the loader (`loader.js`) in
+  `design/project/Main.dc.html` between `/*sail*/` and `/*end sail*/`. Edit `sail.js` and `loader.js`, never the published file or that block.
 - The page's buttons and text live in the template; the canvas and the instruments belong to the game.
 - `tools/tests/sail.test.mjs`: the physics and the exercises tested in Node, without a browser.
 - Keep the physics free of the page (`SAIL.sim`), so the tests and the autopilot can run it.

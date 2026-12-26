@@ -48,6 +48,7 @@ const add = (sec, x) => { if (typeof x === 'string' && x.trim()) out.push([sec, 
 const script = s.slice(s.indexOf('<script type="text/x-dc"'));
 const lit = /\bt[f]?\('((?:[^'\\]|\\.)*)'/g; let m;
 while ((m = lit.exec(script))) add('ui', m[1].replace(/\\'/g, "'"));
+for (const f of ['sail.js', 'sail_page.js', 'dive.js']) { const g = fs.readFileSync(process.argv[2] + '/' + f, 'utf8'); while ((m = lit.exec(g))) add('ui', m[1].replace(/\\'/g, "'")); } // the games have files of their own
 SVGT.forEach((x) => add('ui', x));
 Object.values(KICK).forEach((x) => add('ui', x));
 Object.values(NOUN).forEach((x) => add('ui', x));
@@ -66,7 +67,7 @@ SHIPS.forEach((sh) => {
 });
 process.stdout.write(JSON.stringify(out));
 '''
-    raw = subprocess.run(['node', '-e', js, MAIN], capture_output=True, text=True, check=True).stdout
+    raw = subprocess.run(['node', '-e', js, MAIN, os.path.join(HERE, '..', 'game')], capture_output=True, text=True, check=True).stdout
     seen, out = set(), []
     for sec, text in json.loads(raw):
         if text not in seen:

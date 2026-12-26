@@ -1,4 +1,4 @@
-// Set sail!: a 3D sailing game. Plain WebGL, no library. Installed into the page by sail.py; edit this file, not that block.
+// Set sail!: a 3D sailing game. Plain WebGL, no library. Published as game/sail.js by sail.py; edit this file, not that one.
 // Sessions 1 to 10 of docs/PLAN_SET_SAIL.md: the sea, the yacht, the physics of sailing, the bay, the instruments and controls, the exercises, the anchor, other boats, the weather, the time of day, the coaster, and the tug and the tanker.
 // The physics is simplified but true to the lessons; its numbers are those of a typical cruising yacht, not of a real one.
 //
@@ -1575,6 +1575,8 @@ const SAIL = ((t) => {
     start(where) { if (G0.btn) hello(false); if (!where && G0.X) return API.exercise(G0.X.id); G0.X = null; G0.demo = false; G0.jump = true; G0.tip = null; G0.gearNow = -1; const S = G0.S; where = G0.where = where || G0.where; G0.fast = false; G0.track = []; G0.sheetTo = null; [G0.S, G0.C] = begin(where, 'moderate', S && { ...S.wind }, G0.kind); if (where === 'anchor') G0.mode = 'chain'; else if (G0.mode === 'chain') G0.mode = 'sheets'; if (S) { G0.S.sea = S.sea; G0.S.seaTo = S.seaTo; G0.S.windTo = S.windTo; } G0.eye = null; G0.trail = []; G0.msg = ''; tellPage(); },
     onChange(fn) { G0.onChange = fn; },
     get raw() { return G0; },
+    // what the dive borrows (dive.js)
+    kit: { add, sub, mul, dot, cross, norm, clamp, sstep, TAU, RAD, KT, G, turn, rgb, persp, look, mm, skin, tube, quad, autoQ, LEVELS, svg, PIC, pen, num1, FACE, STILL, COARSE, has, QS, CSS },
     // For tests. bench: milliseconds to draw one frame, waiting for the graphics card, so it also works in a hidden window.
     bench(n, w, h, lvl, real) { // real: the whole scene as it is now, with the land, instead of open water
       const R = G0.R, { gl } = R, cv = G0.cv; cv.width = w; cv.height = h; const S = real ? G0.S : newState(mkSea(G0.S.sea.id, G0.S.sea.from)), px = new Uint8Array(4), one = () => { if (!real) advance(S, G0.C, 1 / 60); const V = between(S); if (real) V.trail = G0.trail; V.light = pack(G0.light || lightOf('day', 'clear'), V.t); paint(R, V, camera(V, axes(V), 1 / 60), w, h, LEVELS[lvl].seg); };

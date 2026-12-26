@@ -1389,272 +1389,26 @@ iumml1	This vessel
 1i84mn4	Person
 1cf15s3	Length overall of this ship.
 1fpxt5y	Typical length overall for this type of vessel. The drawings are not to scale.
-10kbwoc	Under engine. The rudder works best with water flowing past it.
-1swi031	The sails are down. Hoist them or start the engine.
-1yz98np	No wind: the sails hang. Use the engine.
-1fgg9pm	Head to wind: the yacht has stopped. Let her drift back with the wheel turned to one side, and the bow will turn away.
-zdec26	Too close to the wind: the sails flap and she slows down. Turn away from the wind.
-34uetm	She heels a lot. Let the sheets out or take in a reef.
-dasil1	The sails flap. Pull the sheets in or turn away from the wind.
-16j8lj7	The sheets are too tight. Let them out until the sails begin to flap, then pull in a little.
-sw7tsa	Tied up at the pontoon. Start the engine ahead and the lines are let go. The way out is to the west, between the two lights.
-b80m4p	The keel has touched the ground and the yacht is stuck. Lower the sails and go astern, or start again.
-63cqum	She has touched something. Stop the engine, look around and push off slowly.
-1h2uskw	That was a hard knock. In a harbour, go no faster than a person walks. You can start again.
-1wx4ewo	The water is getting shallow. This yacht needs 2.3 m: turn towards darker water.
-1adm7v5	You are leaving the bay. Turn round to sail back.
-17jnyfq	At anchor. The chain lies on the ground and keeps the pull on the anchor flat. Press K or the anchor button to bring it up.
-srchn	The anchor drags over the ground. Let out more chain.
-12si32n	Too fast to anchor. Stop the yacht first.
-1faz6nl	To tie up, lie still beside the pontoon, about a boat's width away.
-1gvmyf	You have control.
-1wj8zuf	Fog: go slowly and keep a good lookout. Near the red and white buoy you can hear its bell.
-rp5wiv	Under way. She answers slowly: steer early, and stop early.
-5fwjai	The engine is stopped, but she glides on for a long way.
-u5tg3g	The propeller works astern. She loses speed only little by little, and her bow swings to starboard.
-f817kv	Going astern. The rudder hardly works now.
-5vvm0h	She is turning. Put the rudder back early, because she keeps on turning for a while.
-1vnfu59	She lies still. Start the engine, or push her bow round with the bow thruster.
-zd5m63	The bow thruster pushes her bow sideways.
-1je1t05	At this speed the bow thruster hardly works. Steer with the rudder.
-1ffdupl	Under way. A tug answers at once: her propellers turn to push the way you steer.
-g2p6cy	The engines are stopped. Her propellers still steer her a little, like rudders.
-13v2cqq	Her propellers pull backwards with nearly full force, so she stops in about her own length.
-1gznlvy	Going astern. A tug steers just as well this way.
-1itmnov	She lies still. Turn her on the spot, or start the engines.
-8btppe	Her two propellers push in different directions, so she turns on the spot.
-1o3xyzo	She lies still. She has no bow thruster: in a harbour, tugs turn her.
-xtpm93	The ship has run aground. Go astern, or start again.
-d2gdgq	The water is getting shallow. This ship needs {n} m, and the harbour is not deep enough for her: turn towards darker water.
-18hhy39	She has run over a buoy. Keep clear of them.
-166bqdk	That was a hard knock. You can start again.
-5p9tya	You are leaving the bay. Turn round early: she needs a lot of room.
-vvx5xe	The wind is almost straight behind. Turn further and the boom swings across: a gybe.
-1tp2ffn	Running: the wind comes from behind, so it feels weak on board.
-1dgo27t	Reaching: with the wind from the side she sails fastest.
-o0t0zx	Close-hauled: the keel turns the sideways pull of the sails into forward motion.
 5azw98	Leave the harbour
-8xm8tw	Start the engine ahead. The lines are let go.
-d27how	Motor slowly to the west and out between the two lights.
-1tt6enk	Follow the channel between the red and the green buoys until you pass the last pair.
-5we6hz	A rudder only steers when water flows past it, so a yacht needs a little speed before she turns. Going out to sea you had the red buoys on your right and the green ones on your left; coming home it is the other way round. In the Americas, Japan, South Korea and the Philippines the two colours are swapped.
 1ap07tu	Set the sails
-sj7jsf	With the engine running, turn the bow into the wind: towards the arrows on the wind dial.
-lpcgdt	Hoist the sails.
-12o2ea1	Turn away from the wind until both sails fill.
-16p0saj	Stop the engine and sail on.
-hok5q0	Head to wind the sails only flap, so they are easy to hoist. Once she turns away from the wind they fill, and she sails on without the engine.
 3xk7mf	Find the trim
-1fdih71	Sail help is off. Let the sheets out until the mainsail begins to flap.
-l6v27z	Pull the sheets in, only until the flapping stops.
-16jt0ra	Turn about 30° further away from the wind and trim again.
-1kewxg5	A sail pulls best when it is let out as far as it will go without flapping. Pulled in too far it mostly pushes her sideways. Each time you change course or the wind turns, trim again.
 n7fkq8	Points of sail
-1lus6yo	Close-hauled: sail as close to the wind as you can with full sails, and hold your course.
-1ucerps	Beam reach: turn until the true wind comes straight from the side, and hold your course.
-rxrb1v	Running: turn until the wind comes from behind, and hold your course.
-sx81eu	Close-hauled you sailed {a} knots, on a beam reach {b} and running {c}. The beam reach is the fastest here. Running, she sails away from the wind, so the wind on board is weaker and pulls less.
 15u2cfw	Tack
-1ds0u7h	Sail close-hauled until she makes 5 knots.
-ja254w	Turn the bow through the wind in one steady turn, towards the arrows on the wind dial.
-ebkja7	Straighten up when the sails fill on the other side, and gather speed.
-b7kl3a	In a tack the bow turns through the wind and the sails change sides. She has no drive while she points into the wind, so she needs speed to get through. If she stops halfway, let her drift back with the wheel turned to one side until the bow turns away.
 1fmgy8x	Gybe with care
-1dk3mix	Sail help is off. Pull the sheets in until the boom is near the middle.
-1lp7b91	Turn the stern slowly through the wind until the boom swings across.
-v6ap7y	Let the sheets out again on the other side.
-1h3rway	This time the boom came across hard. Pull it in further before you turn.
-wezm18	The boom came across gently, because it had only a short way to go.
-1w49f5s	In a gybe the stern turns through the wind. A boom that is far out swings across with great force and can hurt people and break the rig, so pull it in first.
 1md3x6v	Sail to windward
-1l8fqm4	The yellow buoy lies straight upwind; the orange dot on the wind dial shows where. Sail close-hauled.
-1ueqkji	Tack when the buoy lies well to the side.
-1gzgf8y	Tack again when you need to, until you are close to the buoy. Do not use the engine.
-12grwmg	No boat can sail straight into the wind, so you zigzag: this is called beating to windward. You sailed {a} m to a buoy that was {b} m away.
 cxalnk	Too much wind
-1vzdgf3	The wind is strong. Sail on and watch how far she heels.
-1k9c6ui	Take in two reefs.
-qqiq9k	Hold your course and compare.
-168ccej	Before, she heeled {a}° at {b} knots; with two reefs {c}° at {d} knots. A reef makes the sails smaller and lower, so she stands up straighter and loses little speed. Reef early, before you need to.
 yjjtus	Drop the anchor
-1wpgllm	Motor slowly into the wind to the orange marker behind the islet, and stop there.
-148cyta	Let go the anchor.
-ogr640	Let out more chain while she drifts back: about 5 times the depth.
-5xw4zv	Run the engine astern at about half power and see that the anchor holds.
-ey3zkj	{a} m of chain lie out, {b} times the height from the ground to her bow. The anchor holds because much of the chain lies on the ground and pulls it along the bottom, not up. On short chain it is lifted and drags.
 b3kfgr	Who gives way?
-kz31vv	The yacht on your right has the wind on her starboard side, you have it on your port side. Give way: pass behind her stern.
-1n2ptgo	Well done. Turn back to a heading of 320° and hold it.
-imz785	A motor boat comes from the right. Under sail you have right of way: hold your course and speed, and watch her.
-1h8exc	When two yachts sail on different tacks, the one with the wind on her port side gives way. A boat under engine usually gives way to one under sail. But whoever overtakes keeps clear, and in a narrow channel a yacht must not hinder large ships. The one with right of way holds her course and speed, so that the other can plan. If the other can no longer avoid a collision alone, you must act too.
 1vqaurs	Back alongside
-14xrik2	Go in slowly under engine towards the free side of the first pontoon, at walking pace.
-e3jlom	Come parallel to the pontoon and stop with a short burst astern.
-s1vwqr	Make the lines fast.
-1ksu3e5	Slow is safe: at walking pace the yacht still steers, and a short burst astern stops her. Without speed the rudder does nothing, so line her up early. The lines along her side, the springs, keep her from moving ahead and astern.
 1ihxsp9	Night entry
-139mnp1	Steer for the white light that is on for 2 seconds and off for 2. It marks safe water.
-17wm71j	Enter the channel: green flashes on your right, red ones on your left.
-1nn5u6x	Follow the pairs of lights to the harbour.
-3i5d1h	Go in between the steady red and the steady green light.
-fzyw60	At night you know a buoy by the colour and rhythm of its light, and the chart tells you what they mean. Two white flashes close together mark a danger. Your own lights show others where you are heading: red on the port side, green on the starboard side, white astern, and one more white light ahead when the engine drives her.
 1bb8irp	Stop a heavy ship
-agadrl	This coaster weighs about 4,800 tonnes. Set the engine full ahead until she makes 10 knots.
-14fex52	Now stop her: set the engine full astern, and wait until she lies still.
-1ym6i3i	Stop the engine, or she will go astern.
-ctn7b1	From {v} knots she needed {a} m to stop, {b} times her own length, and it took {c} minutes. A heavy ship keeps going, because her propeller is small for her weight. Going astern, it also pushes her stern to port, so her bow swung {d}° to starboard.
 1v2xtqc	Turn a heavy ship
-1prywvt	Put the rudder hard over to one side and hold it there.
-1apuw7i	Hold the rudder until her heading has changed by 90°.
-13n2par	Hold on until she points back the way she came.
-a6rz2x	She went {a} m ahead before her heading had changed by 90°: that is the advance. After 180° she lay {b} m to the side: the tactical diameter. The turn also took speed off her, from {c} to {d} knots. So a big ship must begin her turn early.
 1vhf878	Use the bow thruster
-qds88b	She lies still, so the rudder does nothing. Push the bow round with the bow thruster until her heading has changed by 45°.
-1r6fu4r	Stop the turn: push the bow the other way until she lies still, then let go.
-1xr41ry	Set the engine ahead. When she makes more than 6 knots, push with the bow thruster again and feel how little it does.
-xebuqj	Lying still, the bow thruster turned her at up to {a}° a minute. At {b} knots it hardly moved her: the water that rushes past the tunnel takes its force away. With the rudder it is the other way round, because it needs flowing water. So a ship steers with her rudder at sea and with her thruster beside the quay.
 owg6cv	Drive a harbour tug
-g27ljb	She lies still. Push her bow round, always to the same side, until she has turned right round.
-1d19naw	Now set the engines full ahead until she makes 10 knots.
-102gvak	Set the engines full astern until she lies still.
-ren95i	She turned right round in {a} seconds and moved only {b} m while she did it. From {v} knots she stopped in {c} m, {d} times her own length. A tug is small, but her engines are very strong. Her two propellers hang under her stern and turn all the way round, so she can push in any direction. That is how tugs turn and stop large ships in a harbour.
 kquiy1	Stop a tanker in time
-wu0ekj	This loaded tanker weighs about 50,000 tonnes. The marker is 1,600 m ahead. Hold her course and stop the engine in good time.
-i9wi1h	Bring her to a stop within 150 m of the marker. Use the engine astern when you need it. Time ×4 makes the wait shorter.
-10yskz9	You stopped the engine {a} m before the marker at {v} knots, and {c} minutes later she lay still. She weighs about ten times as much as the coaster, but her engine is only about five times as strong. Even with the engine full astern she needs about 1,000 m to stop from 10 knots. So her crew plan every stop long before, and tugs help her in the harbour.
-4qnh1n	You crossed ahead of her, so she had to look out for you. Turn away early and clearly, and pass behind her stern.
-64u3pi	That was too close. Turn away earlier, so that the other crew can see what you do.
-1j9pk8t	You have right of way here, so hold your course: if you turn, the other boat cannot tell what you will do.
-6vpdb	That is how it is done
-13cn9g1	Done
-8c2x8	Demonstration
-ntlf0f	Distance: {n} m
-r2pvor	Chain: {n} m, {x} times the depth
-xd8vv6	Start the exercise again
-1p7lcgc	Now you
-1padbm0	Next
-qf8mgo	Exercises
-a23t45	Sail on
-1qj6uc9	Sail freely
-1l0xxoj	Close
-1ern8e8	{n} knots
-5t2l46	flapping
-180e37p	too tight
-1046e7b	too loose
-1xgxm1k	good
-h4k3yt	down
-ihgmv8	no wind
-nlclkm	behind the mainsail
-e4c6zg	°/min
-9erw0c	{n} m
-ksivam	N E S W
-1kc6fv5	N
-1aeugy	Clear
-w4v2n9	Cloudy
-2q0iyb	Rain
-18vf1b	Fog
-ra17if	Dawn
-1c4imrh	Midday
-iz6qh4	Dusk
-130fke9	Night
-2xnnkw	Moderate
-3sm2ze	Strong
-foszvb	Change the view
-jteckl	Show wind and forces
-1q4eyv8	Time
-18zom7d	Wind, weather and more
-cruavq	Steer to port
-12b62zz	Steer to starboard
-n5qi7e	Push the bow to port
-1ghq67n	Push the bow to starboard
-1engc7w	Go on
-j4z771	Pause
-16t0irr	Start again
-1t128ur	Leave full screen
-lvozxc	Full screen
-khu223	Lower the sails
-5ctccl	Hoist the sails
-vlizn8	Take in a reef
-1povdhk	Shake out a reef
-57y49r	Sail help
-19nap8c	Bring up the anchor
-5aj1yc	Let go the anchor
-1bgea4	Let go the lines
-zskltr	Make the lines fast
-3ywr4q	Show me
-1gslb2z	Vessel
-sk09wz	Weather
-v92qmr	Time of day
-k361qr	From behind
-zyy234	On board
-28zzfa	Under water
-1yfqacl	Sails
-4zezbm	Reef in
-2dmu17	Reef out
-12bghr0	Lines
-19wckv0	Turn on the spot
-1f8z21e	Take the wheel
-hwzf3r	Steer with the two arrows, or drag sideways on the picture. The lever on the right works the engine.
-ptuyb7	Steer with the two arrows, or drag sideways on the picture. The crew trims the sails until you take over.
-1u3khl0	Learn step by step
-3kpdjc	Watch a demonstration
-1k05n39	Pull in
-13eb9te	Let out
-1ovbg4b	Engine
-2h4cja	Chain
-l3t29	Sheets
-806v5p	Change what the slider works
-1iia1j	The 3D picture cannot be shown: this browser or device has no WebGL.
-q0bz9g	A 3D picture of a coaster on the sea. Click it, then steer with the arrow keys.
-1sfzt4e	A 3D picture of a harbour tug on the sea. Click it, then steer with the arrow keys.
-14hsk74	A 3D picture of a tanker on the sea. Click it, then steer with the arrow keys.
-ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
-1xz14fp	Heading
-vix7q5	Propellers
-hqrq5z	Rate of turn
-16vqs3j	Heel
-16kq6y1	True wind
-w2227k	Wind on board
-x4lfid	Mainsail
-eitpb1	Genoa
-70iyi7	Sail force
-1ea5zwn	Forward part
-rg26bb	Keel force
-19jjcte	The tug from above, with her bow up, the way her two propellers point, their push to the side and how fast she turns. The full arrow is the true wind.
-amfx9j	The ship from above, with her bow up, her rudder, the push of the bow thruster and how fast she turns. The full arrow is the true wind.
-5tl0e3	Wind dial: the boat in the middle with her bow up. The full arrow is the true wind, the open arrow the wind on board. No boat can sail in the shaded part.
-y8hfud	Map of the bay, north up
-q8jzw0	Yacht
-zqwyuu	Coaster
-15qjyrw	Harbour tug
-1oi1r36	Tanker
-1l75yap	ahead {n}%
-1ihe2sl	astern {n}%
-1bicsne	off
-143qms3	What you learned
-1vl3lhq	Open the lesson
-fh0g2u	All controls
-6nj4eg	Keys and controller
-18nz86k	To look around, drag with the right mouse button, or with two fingers in full screen. There the mouse wheel zooms too. Changing the view turns the picture straight again.
-ky4lc5	Stop
-d99kfm	Anchor and lines
-6qqtkh	Less chain
-1xzzxbd	More chain
-voycnp	In the bay
-zh5o6x	At anchor
-1kot296	In the harbour
-1viasx7	Picture and sound
-lr6alx	Drag sideways on the picture to steer. Let go, and she steadies on her course. She weighs only about 800 tonnes and her engines are very strong, so she answers at once.
-186zhvo	Drag sideways on the picture to steer. Let go, and she steadies on her course. She weighs about 50,000 tonnes, so every turn and every stop takes minutes. Time ×4 helps you wait.
-1vdpv07	Drag sideways on the picture to steer. Let go, and she steadies on her course. She weighs about 4,800 tonnes, so think ahead: whatever you order, she answers slowly.
-1gyx4pf	Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.
-1toi05f	Controller: the left stick steers, up and down on the D-pad run the engine.
-1j0a5f4	Controller: the left stick steers, the triggers push the bow to port and to starboard, up and down on the D-pad run the engine.
-1cxn031	Controller: the left stick steers, the triggers pull the sheets in and let them out, up and down on the D-pad run the engine, left hoists or lowers the sails, the shoulder buttons reef.
-nvj5k0	Keys: ← and → steer, ↑ and ↓ run the engine ahead and astern, 0 stops it, C changes the view, U changes the weather, J the time of day, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, P pauses, Backspace starts again. Click the picture first.
-qp96f1	Keys: ← and → steer, ↑ and ↓ run the engine ahead and astern, 0 stops it, 1 and 2 push the bow to port and to starboard, C changes the view, U changes the weather, J the time of day, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, P pauses, Backspace starts again. Click the picture first.
-7mv4q2	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, U changes the weather, J the time of day, V shows wind and forces, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, K drops and lifts the anchor, M makes the lines fast, P pauses, Backspace starts again. Click the picture first.
-1a0ysht	The sailing is simplified but true to the lessons, and does not replace training. Nothing about the exercises is stored.
+6h8ior	The game could not be loaded. Check your connection.
+13l5gd4	Loading the game…
+982hh6	Try again
 1f8dewm	IACS Common Structural Rules for Bulk Carriers and Oil Tankers (CSR BC & OT)
 15cqk7u	The classification societies' rules for the hull structure of bulk carriers and tankers: plate thicknesses, stiffeners and strength.
 7ifgvp	SOLAS, Chapter II-1, Regulation 9
@@ -3220,6 +2974,7 @@ vja9zz	The boom
 hy3u8	The keel works like a wing in the water and holds against the sideways pull of the sails.
 lzjbg6	The front edge of the sail flaps. What does the crew do?
 yn1twj	Let the sheet out until the whole sail flaps
+vlizn8	Take in a reef
 tjjdjd	Pull the sheet in until it just stops
 k8ns1l	A flapping luff means the sail is too far out for this course.
 1xqxwx7	Why can a gybe be dangerous?
@@ -3429,6 +3184,7 @@ q76x7a	Catenary
 s534ut	How far the ship moves ahead, from rudder over until her heading has changed by 90°.
 1y0ewmz	Wheel-over point
 sxdmt2	The place where the rudder must go over to end up on the new course.
+hqrq5z	Rate of turn
 pineil	How many degrees the heading changes in a minute.
 se65av	Drift angle
 1mw9sca	The angle between where the ship points and where she moves.
@@ -3525,6 +3281,7 @@ i6uaif	Fast ship
 1ge5og	Give way, she is on your starboard side
 1y9fc6y	Turn to port to make room for her
 44f598	She comes from more than 22.5° behind your beam, so she is overtaking and must keep clear of you (Rule 13).
+q8jzw0	Yacht
 6fx38w	You are under engine in open water. A yacht under sail comes from your left. What do you do?
 rr3qkm	Keep your course and speed: she comes from your port side
 dueuej	Sound two long blasts so that she turns away from you
@@ -3875,6 +3632,7 @@ ro2awx	rate (° per minute) = (v / R) · 180 / (60 · π)
 kttfh4	Width in a bend
 1n7w9f2	width = L · sin β + B · cos β
 chbyau	Seen from above the ship is a rectangle, turned by the drift angle β from the way she moves. Both sides are projected across her path.
+1ovbg4b	Engine
 1mm3d1w	Power of an engine
 1d2l73b	V_s = π · b_c² / 4 · s_p
 1gn2z4h	two-stroke: P_B = p_e · V_s · n_s · z_c
@@ -4064,6 +3822,7 @@ j1nifa	Pumping time
 rhehvy	slot = BB RR TT
 15d9spu	Σ m (stack) ≤ allowed stack weight
 1cd9i99	Bay along the ship, row across it from the centre line (odd to starboard, even to port), tier upwards (02, 04 … in the hold, 82 and up on deck). The hatch cover and the corner posts limit what a stack may weigh.
+13cn9g1	Done
 i71d6o	{n} steps
 2u9im	{a} of {n} steps
 6althw	{a} of {n} questions
@@ -4111,7 +3870,6 @@ pu4ah7	Quick questions on this lesson. Pick an answer to see whether it is right
 oz00e4	You got {n} of {m} right.
 ul7ubf	Well done.
 1y9eubq	Go through the steps of the lesson again, then try once more.
-982hh6	Try again
 omflbj	Print a worksheet
 11qbvtd	Lesson, questions and a page of answers for the teacher.
 2w8uxz	Before you start: key words
@@ -4436,7 +4194,9 @@ nob8ey	none: it is night
 11vxfyc	Try it: a dive past eight animals
 16w8rxb	Choose an animal, or move the depth yourself. Then switch to night and see who has moved.
 1isipsa	Animals
+v92qmr	Time of day
 kcgjh9	Day
+130fke9	Night
 1vtiyp5	Depth in the sea
 92xvl0	{a} at {z} m.
 1q292yo	The sea at {z} m: {w}.
@@ -4544,6 +4304,7 @@ onrqou	About
 qz90lz	Explore ships
 7gus1i	Pick a picture to look inside: every part has a name and a job.
 1h1jj8i	Short animations of how ships moor, dock, pass through locks, keep clear of each other, move and turn, anchor, load cargo and stay upright, and how crews fish, take a pilot on board and leave a ship in an emergency. Let them play, or go step by step.
+r8z8if	A small submersible above a coral reef, in 3D. Nothing is scored: take her down and look around.
 fzsubk	A sailing yacht, a heavy coaster, a harbour tug and a tanker on the open water, in 3D. Nothing is scored: take the wheel and see what they do.
 1j9p8k1	What this site is, who made it, and where to find more.
 klbw1y	A formula sheet with every formula behind the lessons and labs, exam mode with a marked test drawn from all the worked examples, and your own progress.
@@ -4558,6 +4319,7 @@ klbw1y	A formula sheet with every formula behind the lessons and labs, exam mode
 9le630	Hide the ship list
 1my67ih	Ship list
 13g48mx	Vessel details
+1l0xxoj	Close
 fh1l5v	Sources and rules
 dxrzj	The main rules and books behind this page. The guide simplifies them: for study or work, read the source itself.
 1f6ps99	Previous part
@@ -4596,8 +4358,12 @@ e9bumu	Drawings are simplified schematics, not to scale.
 16us7mj	Language
 4ls90e	Ship structure
 rgxuoa	More from the author
+4bct32	Where do you want to go?
+m5kmqk	On the water
+28zzfa	Under water
 1vqtjrz	Step {n} of {m}
 g2buxe	Try it in Set sail!
+dybr4d	Dive with the submersible
 84odjq	Lessons
 1e75gtp	Show earlier lessons
 19b81dc	Show more lessons
@@ -4608,6 +4374,7 @@ nf59k0	The animations are simplified to show the idea. They are not to scale, an
 1mot8sa	Previous step
 1bhqoze	Next step
 1ywsgdu	Replay
+j4z771	Pause
 bk85tv	Play
 popbel	About this site
 15hxgmu	Author
@@ -4687,6 +4454,302 @@ za6jxo	Parts on this drawing
 13wndei	{title} · {n} items
 1gq1ozj	Hide numbers
 1jn8gki	Show numbers
+10kbwoc	Under engine. The rudder works best with water flowing past it.
+1swi031	The sails are down. Hoist them or start the engine.
+1yz98np	No wind: the sails hang. Use the engine.
+1fgg9pm	Head to wind: the yacht has stopped. Let her drift back with the wheel turned to one side, and the bow will turn away.
+zdec26	Too close to the wind: the sails flap and she slows down. Turn away from the wind.
+34uetm	She heels a lot. Let the sheets out or take in a reef.
+dasil1	The sails flap. Pull the sheets in or turn away from the wind.
+16j8lj7	The sheets are too tight. Let them out until the sails begin to flap, then pull in a little.
+sw7tsa	Tied up at the pontoon. Start the engine ahead and the lines are let go. The way out is to the west, between the two lights.
+b80m4p	The keel has touched the ground and the yacht is stuck. Lower the sails and go astern, or start again.
+63cqum	She has touched something. Stop the engine, look around and push off slowly.
+1h2uskw	That was a hard knock. In a harbour, go no faster than a person walks. You can start again.
+1wx4ewo	The water is getting shallow. This yacht needs 2.3 m: turn towards darker water.
+1adm7v5	You are leaving the bay. Turn round to sail back.
+17jnyfq	At anchor. The chain lies on the ground and keeps the pull on the anchor flat. Press K or the anchor button to bring it up.
+srchn	The anchor drags over the ground. Let out more chain.
+12si32n	Too fast to anchor. Stop the yacht first.
+1faz6nl	To tie up, lie still beside the pontoon, about a boat's width away.
+1gvmyf	You have control.
+1wj8zuf	Fog: go slowly and keep a good lookout. Near the red and white buoy you can hear its bell.
+rp5wiv	Under way. She answers slowly: steer early, and stop early.
+5fwjai	The engine is stopped, but she glides on for a long way.
+u5tg3g	The propeller works astern. She loses speed only little by little, and her bow swings to starboard.
+f817kv	Going astern. The rudder hardly works now.
+5vvm0h	She is turning. Put the rudder back early, because she keeps on turning for a while.
+1vnfu59	She lies still. Start the engine, or push her bow round with the bow thruster.
+zd5m63	The bow thruster pushes her bow sideways.
+1je1t05	At this speed the bow thruster hardly works. Steer with the rudder.
+1ffdupl	Under way. A tug answers at once: her propellers turn to push the way you steer.
+g2p6cy	The engines are stopped. Her propellers still steer her a little, like rudders.
+13v2cqq	Her propellers pull backwards with nearly full force, so she stops in about her own length.
+1gznlvy	Going astern. A tug steers just as well this way.
+1itmnov	She lies still. Turn her on the spot, or start the engines.
+8btppe	Her two propellers push in different directions, so she turns on the spot.
+1o3xyzo	She lies still. She has no bow thruster: in a harbour, tugs turn her.
+xtpm93	The ship has run aground. Go astern, or start again.
+d2gdgq	The water is getting shallow. This ship needs {n} m, and the harbour is not deep enough for her: turn towards darker water.
+18hhy39	She has run over a buoy. Keep clear of them.
+166bqdk	That was a hard knock. You can start again.
+5p9tya	You are leaving the bay. Turn round early: she needs a lot of room.
+vvx5xe	The wind is almost straight behind. Turn further and the boom swings across: a gybe.
+1tp2ffn	Running: the wind comes from behind, so it feels weak on board.
+1dgo27t	Reaching: with the wind from the side she sails fastest.
+o0t0zx	Close-hauled: the keel turns the sideways pull of the sails into forward motion.
+8xm8tw	Start the engine ahead. The lines are let go.
+d27how	Motor slowly to the west and out between the two lights.
+1tt6enk	Follow the channel between the red and the green buoys until you pass the last pair.
+5we6hz	A rudder only steers when water flows past it, so a yacht needs a little speed before she turns. Going out to sea you had the red buoys on your right and the green ones on your left; coming home it is the other way round. In the Americas, Japan, South Korea and the Philippines the two colours are swapped.
+sj7jsf	With the engine running, turn the bow into the wind: towards the arrows on the wind dial.
+lpcgdt	Hoist the sails.
+12o2ea1	Turn away from the wind until both sails fill.
+16p0saj	Stop the engine and sail on.
+hok5q0	Head to wind the sails only flap, so they are easy to hoist. Once she turns away from the wind they fill, and she sails on without the engine.
+1fdih71	Sail help is off. Let the sheets out until the mainsail begins to flap.
+l6v27z	Pull the sheets in, only until the flapping stops.
+16jt0ra	Turn about 30° further away from the wind and trim again.
+1kewxg5	A sail pulls best when it is let out as far as it will go without flapping. Pulled in too far it mostly pushes her sideways. Each time you change course or the wind turns, trim again.
+1lus6yo	Close-hauled: sail as close to the wind as you can with full sails, and hold your course.
+1ucerps	Beam reach: turn until the true wind comes straight from the side, and hold your course.
+rxrb1v	Running: turn until the wind comes from behind, and hold your course.
+sx81eu	Close-hauled you sailed {a} knots, on a beam reach {b} and running {c}. The beam reach is the fastest here. Running, she sails away from the wind, so the wind on board is weaker and pulls less.
+1ds0u7h	Sail close-hauled until she makes 5 knots.
+ja254w	Turn the bow through the wind in one steady turn, towards the arrows on the wind dial.
+ebkja7	Straighten up when the sails fill on the other side, and gather speed.
+b7kl3a	In a tack the bow turns through the wind and the sails change sides. She has no drive while she points into the wind, so she needs speed to get through. If she stops halfway, let her drift back with the wheel turned to one side until the bow turns away.
+1dk3mix	Sail help is off. Pull the sheets in until the boom is near the middle.
+1lp7b91	Turn the stern slowly through the wind until the boom swings across.
+v6ap7y	Let the sheets out again on the other side.
+1h3rway	This time the boom came across hard. Pull it in further before you turn.
+wezm18	The boom came across gently, because it had only a short way to go.
+1w49f5s	In a gybe the stern turns through the wind. A boom that is far out swings across with great force and can hurt people and break the rig, so pull it in first.
+1l8fqm4	The yellow buoy lies straight upwind; the orange dot on the wind dial shows where. Sail close-hauled.
+1ueqkji	Tack when the buoy lies well to the side.
+1gzgf8y	Tack again when you need to, until you are close to the buoy. Do not use the engine.
+12grwmg	No boat can sail straight into the wind, so you zigzag: this is called beating to windward. You sailed {a} m to a buoy that was {b} m away.
+1vzdgf3	The wind is strong. Sail on and watch how far she heels.
+1k9c6ui	Take in two reefs.
+qqiq9k	Hold your course and compare.
+168ccej	Before, she heeled {a}° at {b} knots; with two reefs {c}° at {d} knots. A reef makes the sails smaller and lower, so she stands up straighter and loses little speed. Reef early, before you need to.
+1wpgllm	Motor slowly into the wind to the orange marker behind the islet, and stop there.
+148cyta	Let go the anchor.
+ogr640	Let out more chain while she drifts back: about 5 times the depth.
+5xw4zv	Run the engine astern at about half power and see that the anchor holds.
+ey3zkj	{a} m of chain lie out, {b} times the height from the ground to her bow. The anchor holds because much of the chain lies on the ground and pulls it along the bottom, not up. On short chain it is lifted and drags.
+kz31vv	The yacht on your right has the wind on her starboard side, you have it on your port side. Give way: pass behind her stern.
+1n2ptgo	Well done. Turn back to a heading of 320° and hold it.
+imz785	A motor boat comes from the right. Under sail you have right of way: hold your course and speed, and watch her.
+1h8exc	When two yachts sail on different tacks, the one with the wind on her port side gives way. A boat under engine usually gives way to one under sail. But whoever overtakes keeps clear, and in a narrow channel a yacht must not hinder large ships. The one with right of way holds her course and speed, so that the other can plan. If the other can no longer avoid a collision alone, you must act too.
+14xrik2	Go in slowly under engine towards the free side of the first pontoon, at walking pace.
+e3jlom	Come parallel to the pontoon and stop with a short burst astern.
+s1vwqr	Make the lines fast.
+1ksu3e5	Slow is safe: at walking pace the yacht still steers, and a short burst astern stops her. Without speed the rudder does nothing, so line her up early. The lines along her side, the springs, keep her from moving ahead and astern.
+139mnp1	Steer for the white light that is on for 2 seconds and off for 2. It marks safe water.
+17wm71j	Enter the channel: green flashes on your right, red ones on your left.
+1nn5u6x	Follow the pairs of lights to the harbour.
+3i5d1h	Go in between the steady red and the steady green light.
+fzyw60	At night you know a buoy by the colour and rhythm of its light, and the chart tells you what they mean. Two white flashes close together mark a danger. Your own lights show others where you are heading: red on the port side, green on the starboard side, white astern, and one more white light ahead when the engine drives her.
+agadrl	This coaster weighs about 4,800 tonnes. Set the engine full ahead until she makes 10 knots.
+14fex52	Now stop her: set the engine full astern, and wait until she lies still.
+1ym6i3i	Stop the engine, or she will go astern.
+ctn7b1	From {v} knots she needed {a} m to stop, {b} times her own length, and it took {c} minutes. A heavy ship keeps going, because her propeller is small for her weight. Going astern, it also pushes her stern to port, so her bow swung {d}° to starboard.
+1prywvt	Put the rudder hard over to one side and hold it there.
+1apuw7i	Hold the rudder until her heading has changed by 90°.
+13n2par	Hold on until she points back the way she came.
+a6rz2x	She went {a} m ahead before her heading had changed by 90°: that is the advance. After 180° she lay {b} m to the side: the tactical diameter. The turn also took speed off her, from {c} to {d} knots. So a big ship must begin her turn early.
+qds88b	She lies still, so the rudder does nothing. Push the bow round with the bow thruster until her heading has changed by 45°.
+1r6fu4r	Stop the turn: push the bow the other way until she lies still, then let go.
+1xr41ry	Set the engine ahead. When she makes more than 6 knots, push with the bow thruster again and feel how little it does.
+xebuqj	Lying still, the bow thruster turned her at up to {a}° a minute. At {b} knots it hardly moved her: the water that rushes past the tunnel takes its force away. With the rudder it is the other way round, because it needs flowing water. So a ship steers with her rudder at sea and with her thruster beside the quay.
+g27ljb	She lies still. Push her bow round, always to the same side, until she has turned right round.
+1d19naw	Now set the engines full ahead until she makes 10 knots.
+102gvak	Set the engines full astern until she lies still.
+ren95i	She turned right round in {a} seconds and moved only {b} m while she did it. From {v} knots she stopped in {c} m, {d} times her own length. A tug is small, but her engines are very strong. Her two propellers hang under her stern and turn all the way round, so she can push in any direction. That is how tugs turn and stop large ships in a harbour.
+wu0ekj	This loaded tanker weighs about 50,000 tonnes. The marker is 1,600 m ahead. Hold her course and stop the engine in good time.
+i9wi1h	Bring her to a stop within 150 m of the marker. Use the engine astern when you need it. Time ×4 makes the wait shorter.
+10yskz9	You stopped the engine {a} m before the marker at {v} knots, and {c} minutes later she lay still. She weighs about ten times as much as the coaster, but her engine is only about five times as strong. Even with the engine full astern she needs about 1,000 m to stop from 10 knots. So her crew plan every stop long before, and tugs help her in the harbour.
+4qnh1n	You crossed ahead of her, so she had to look out for you. Turn away early and clearly, and pass behind her stern.
+64u3pi	That was too close. Turn away earlier, so that the other crew can see what you do.
+1j9pk8t	You have right of way here, so hold your course: if you turn, the other boat cannot tell what you will do.
+6vpdb	That is how it is done
+8c2x8	Demonstration
+ntlf0f	Distance: {n} m
+r2pvor	Chain: {n} m, {x} times the depth
+xd8vv6	Start the exercise again
+1p7lcgc	Now you
+1padbm0	Next
+qf8mgo	Exercises
+a23t45	Sail on
+1qj6uc9	Sail freely
+1ern8e8	{n} knots
+5t2l46	flapping
+180e37p	too tight
+1046e7b	too loose
+1xgxm1k	good
+h4k3yt	down
+ihgmv8	no wind
+nlclkm	behind the mainsail
+e4c6zg	°/min
+9erw0c	{n} m
+ksivam	N E S W
+1kc6fv5	N
+1aeugy	Clear
+w4v2n9	Cloudy
+2q0iyb	Rain
+18vf1b	Fog
+ra17if	Dawn
+1c4imrh	Midday
+iz6qh4	Dusk
+2xnnkw	Moderate
+3sm2ze	Strong
+foszvb	Change the view
+jteckl	Show wind and forces
+1q4eyv8	Time
+18zom7d	Wind, weather and more
+cruavq	Steer to port
+12b62zz	Steer to starboard
+n5qi7e	Push the bow to port
+1ghq67n	Push the bow to starboard
+1engc7w	Go on
+16t0irr	Start again
+1t128ur	Leave full screen
+lvozxc	Full screen
+khu223	Lower the sails
+5ctccl	Hoist the sails
+1povdhk	Shake out a reef
+57y49r	Sail help
+19nap8c	Bring up the anchor
+5aj1yc	Let go the anchor
+1bgea4	Let go the lines
+zskltr	Make the lines fast
+3ywr4q	Show me
+1gslb2z	Vessel
+sk09wz	Weather
+k361qr	From behind
+zyy234	On board
+1yfqacl	Sails
+4zezbm	Reef in
+2dmu17	Reef out
+12bghr0	Lines
+19wckv0	Turn on the spot
+1f8z21e	Take the wheel
+hwzf3r	Steer with the two arrows, or drag sideways on the picture. The lever on the right works the engine.
+ptuyb7	Steer with the two arrows, or drag sideways on the picture. The crew trims the sails until you take over.
+1u3khl0	Learn step by step
+3kpdjc	Watch a demonstration
+1k05n39	Pull in
+13eb9te	Let out
+2h4cja	Chain
+l3t29	Sheets
+806v5p	Change what the slider works
+1iia1j	The 3D picture cannot be shown: this browser or device has no WebGL.
+q0bz9g	A 3D picture of a coaster on the sea. Click it, then steer with the arrow keys.
+1sfzt4e	A 3D picture of a harbour tug on the sea. Click it, then steer with the arrow keys.
+14hsk74	A 3D picture of a tanker on the sea. Click it, then steer with the arrow keys.
+ew6wgt	A 3D picture of a sailing yacht on the sea. Click it, then steer with the arrow keys.
+1xz14fp	Heading
+vix7q5	Propellers
+16vqs3j	Heel
+16kq6y1	True wind
+w2227k	Wind on board
+x4lfid	Mainsail
+eitpb1	Genoa
+70iyi7	Sail force
+1ea5zwn	Forward part
+rg26bb	Keel force
+19jjcte	The tug from above, with her bow up, the way her two propellers point, their push to the side and how fast she turns. The full arrow is the true wind.
+amfx9j	The ship from above, with her bow up, her rudder, the push of the bow thruster and how fast she turns. The full arrow is the true wind.
+5tl0e3	Wind dial: the boat in the middle with her bow up. The full arrow is the true wind, the open arrow the wind on board. No boat can sail in the shaded part.
+y8hfud	Map of the bay, north up
+zqwyuu	Coaster
+15qjyrw	Harbour tug
+1oi1r36	Tanker
+1l75yap	ahead {n}%
+1ihe2sl	astern {n}%
+1bicsne	off
+143qms3	What you learned
+1vl3lhq	Open the lesson
+fh0g2u	All controls
+6nj4eg	Keys and controller
+18nz86k	To look around, drag with the right mouse button, or with two fingers in full screen. There the mouse wheel zooms too. Changing the view turns the picture straight again.
+ky4lc5	Stop
+d99kfm	Anchor and lines
+6qqtkh	Less chain
+1xzzxbd	More chain
+voycnp	In the bay
+zh5o6x	At anchor
+1kot296	In the harbour
+1viasx7	Picture and sound
+lr6alx	Drag sideways on the picture to steer. Let go, and she steadies on her course. She weighs only about 800 tonnes and her engines are very strong, so she answers at once.
+186zhvo	Drag sideways on the picture to steer. Let go, and she steadies on her course. She weighs about 50,000 tonnes, so every turn and every stop takes minutes. Time ×4 helps you wait.
+1vdpv07	Drag sideways on the picture to steer. Let go, and she steadies on her course. She weighs about 4,800 tonnes, so think ahead: whatever you order, she answers slowly.
+1gyx4pf	Drag sideways on the picture to steer. Let go, and she keeps her course. With sail help on, the crew trims the sheets for you; pull a sheet yourself and you take over.
+1toi05f	Controller: the left stick steers, up and down on the D-pad run the engine.
+1j0a5f4	Controller: the left stick steers, the triggers push the bow to port and to starboard, up and down on the D-pad run the engine.
+1cxn031	Controller: the left stick steers, the triggers pull the sheets in and let them out, up and down on the D-pad run the engine, left hoists or lowers the sails, the shoulder buttons reef.
+nvj5k0	Keys: ← and → steer, ↑ and ↓ run the engine ahead and astern, 0 stops it, C changes the view, U changes the weather, J the time of day, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, P pauses, Backspace starts again. Click the picture first.
+qp96f1	Keys: ← and → steer, ↑ and ↓ run the engine ahead and astern, 0 stops it, 1 and 2 push the bow to port and to starboard, C changes the view, U changes the weather, J the time of day, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, P pauses, Backspace starts again. Click the picture first.
+7mv4q2	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, U changes the weather, J the time of day, V shows wind and forces, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, K drops and lifts the anchor, M makes the lines fast, P pauses, Backspace starts again. Click the picture first.
+1a0ysht	The sailing is simplified but true to the lessons, and does not replace training. Nothing about the exercises is stored.
+16nz4sv	She floats beside the mother ship, held up by the air in her ballast tanks. Let the air out to dive.
+d54ccw	Water fills the ballast tanks and she goes down.
+pqrtm4	Air pushes the water out of the ballast tanks. It grows on the way up, because the pressure falls.
+130vsnr	She cannot go down with air in her tanks. Choose “Dive” first.
+6vzhq7	She touched the reef. Corals break easily and grow slowly, so keep clear of them.
+1l4qh7u	She touched the wreck. Stay a few metres away: steel edges and old ropes can hold a craft fast.
+1l2d5c	She came down hard on the sand. Go down slowly near the bottom.
+707nlj	She touched the mother ship. Keep clear of her hull and propellers.
+1xd0r90	She stands on the sand. Go up a little before you sail on.
+1umsxqg	The battery is getting low. The mother ship asks you to come up.
+hy5exj	You are far from the mother ship. Turn back to her.
+1xkz5bu	The mother ship says that the surface is clear. Come up slowly.
+jowjoj	Colder, heavier water begins here, and it lifts her more. She needs a little more trim water.
+108rqat	She is too light and rises. Take in trim water.
+8c5nt8	She is too heavy and sinks. Pump out trim water.
+1y2qlxi	She is too light, so the thrusters push her down. Take in trim water.
+19xuyt	She is too heavy, so the thrusters hold her up. Pump out trim water.
+m9dnb	The water has taken away the red light. Switch on the lamps, and the colours come back.
+1541e6q	She hangs still: she weighs as much as the water she pushes aside.
+ypu2pu	floats
+1k50z6l	balanced
+15mwhld	Mother ship: {n} m, course {c}
+1cwzwno	Go up
+ikr0w0	Up
+1kxk42p	Go down
+19o4rhx	Down
+244pjf	Let the air out of the ballast tanks
+ahr688	Blow air into the ballast tanks
+1d0s7av	Dive
+wtamqk	Surface
+1ohpa0o	Lamps
+1a2m47y	Hold the depth
+11e4wu5	Keep depth
+k59sy0	Take in trim water
+jrnyyo	Trim +
+k7n6se	Pump out trim water
+zn4i2j	Trim −
+kt71uq	Main thrusters
+3iz3oz	Depth below the surface
+wy1bls	Above the bottom
+10mxooe	Battery
+z9u2i	Trim water
+kxxksr	Balance
+13t8sfr	Turn with the two arrows, go up and down with the buttons on the right, and sail ahead with the lever. You can also drag on the picture. When you let go, she keeps her depth.
+1qne7lq	Start the dive
+186hb75	Look around first
+94znej	A 3D picture of a small submersible above a coral reef. Click it, then steer with the arrow keys.
+5veqiw	Sonar: what is around her, seen from above with her bow up. Orange stands as high as she is, green lies below her, the white dot is the mother ship.
+1q49zz	To look around, drag with the right mouse button, or with two fingers.
+dir5ag	Trim help
+obmxhj	Turn and move sideways
+1k93ng8	Move to port
+1rt9kh5	Move to starboard
+qdvq5l	Picture
+14jh0sq	Air in the ballast tanks makes her float, and water in them lets her go down. The trim tank does the fine work: with the right amount of water in it, she hangs still. With trim help on, the crew does that for you. Try it with both helpers off.
+19rydoq	Keys: ← and → turn, ↑ and ↓ work the main thrusters, 0 stops them, R and V (or Page Up and Page Down) go up and down, 1 and 2 move her sideways, B lets the air out or blows the tanks, T and G take in and pump out trim water, H holds the depth, L is the lamps, C changes the view, F is full screen, P pauses, Backspace starts again. Click the picture first. Controller: the left stick turns and drives, the right stick goes up, down and sideways.
+1n6mvc3	The place is made up, and the diving is simplified. The old cargo ship was cleaned and sunk on purpose, to become a reef.
 1mucpah	FRONT VIEW
 5r5wp0	REAR VIEW
 1sii26l	TOP VIEW
@@ -5816,7 +5879,6 @@ xwxtc5	Light panels that give her a smooth outside and protect the equipment. Th
 15nc1z5	A small, strong tank. By letting in or pumping out a little water, the pilot makes her exactly as heavy as the water she pushes aside. Then she neither sinks nor rises.
 1gngdbq	Batteries
 20fl47	Battery cells in strong tubes. They feed the thrusters, the lamps and the equipment for a dive of several hours.
-kt71uq	Main thrusters
 157fjom	Two electric propellers at the stern. Together they push her ahead or astern; one stronger than the other turns her.
 5l4jt4	Upright and side thrusters
 d38nnc	Upright propellers move her up and down, and one in a tunnel moves her sideways. So she can stay still in front of something, even in a light current.
