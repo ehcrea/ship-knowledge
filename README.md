@@ -115,4 +115,6 @@ The ship drawings are simplified schematics drawn for this project, not to scale
 
 ## License
 
-[MIT](LICENSE) © 2026 E. Tozlu ([ehcrea](https://ehcrea.com)).
+© 2026 E. Tozlu ([ehcrea](https://ehcrea.com)). Licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/); the full text is in [LICENSE](LICENSE). You may copy and share this work for non-commercial use, as long as you name the author, link to the license and do not share changed versions.
+
+The fonts Archivo and Inter in `fonts/` keep their own license, SIL OFL 1.1.
