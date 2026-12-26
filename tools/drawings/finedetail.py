@@ -1521,7 +1521,10 @@ def ends(i, g):
         return g, None
     k = g.find('<g pointer-events="none" transform="translate(221 1)')   # below the label with the name of the view
     k = k if k > 0 else g.rindex('</svg>')
-    return g[:k] + f'<g class="fd-o">{ENDS[i]()}</g>' + g[k:], True
+    more = ENDS[i]()
+    if 'data-body' in g:                                          # the bow has its true sections: no fan of lines over them
+        more = re.sub(r'<path d="(?:M[\d.]+ [\d.]+ Q[\d.]+ [\d.]+ (?:495|505) [\d.]+ ?){2,}"[^>]*></path>', '', more)
+    return g[:k] + f'<g class="fd-o">{more}</g>' + g[k:], True
 
 
 def strip(g):
