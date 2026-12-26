@@ -209,11 +209,22 @@ Built 26 December 2026, asked for by the site's owner. A new lesson of eight ste
 - **Test:** `tools/tests/propeller.test.mjs`.
 - **Still open:** a naval architect or lecturer should check the lab; native speakers should read the terms, above all pitch, propeller walk and turning thruster.
 
+## Added after the plan: enclosed spaces
+
+Built 26 December 2026, from the content review below. A new lesson of nine steps: air you cannot trust, where it hides, what eats the oxygen, poisonous gases, good air above and bad air below, airing and testing, the permit and the people, never rushing in, and how a rescue works. With five worked examples (114 in all), three groups of formulas, four check questions (125 in all), five key words and four glossary words. The glossary group "Fire safety" is now "Safety on board".
+
+- **Read in the source:** IMO resolution MSC.581(110) in full: the definition, the four limits, stopping the fan for about 10 minutes, the permit of at most 8 hours, the attendant, the ban on escape devices for entry, and the oxygen left in a closed chain locker at 23 °C (appendix 4). MAIB Safety Bulletins 2/2008 (three deaths in a chain locker) and 3/2014 (20.9%, 10% and 5 to 6% oxygen at three depths). OSHA's page on hydrogen sulphide.
+- **Checked in search summaries only:** what less than 16, 10 and 6% oxygen does to people (NIOSH).
+- **From general knowledge:** a drill every two months (SOLAS III/19), the lower flammable limits in the example, and the steel wool experiment. SOLAS is named as a source but was not read in full.
+- **Simplified:** the effects of low oxygen differ from person to person. The air in the examples mixes perfectly, and the real tank does not. Left out are fumigated cargoes, too much oxygen, nitrogen on gas and chemical tankers, and entry with breathing apparatus into a space known to be unsafe.
+- **Test:** `tools/tests/enclosed.test.mjs`.
+- **Still open:** a ship's officer or safety instructor should read the lesson; native speakers should read the terms, above all attendant, entry permit and lower flammable limit.
+
 ## Content review of 26 December 2026
 
 Hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claude, not by an independent expert. Four statements were wrong or misleading and are corrected: a radar transponder answers X-band radar only; fishing vessels must not hinder anyone in a narrow channel (Rule 9 (c)); the 7 seconds between waves belong to 16 knots, not 8; VHF reaches about 15 to 20 miles between two large ships, not 20 to 30. The tests now check all four.
 
-- **Still open:** a lesson on enclosed spaces; more depth in the 18 lessons with only four steps, above all lifeboats and stability; crew fatigue, weather and safety management; a check by a ship's officer or lecturer and by native speakers.
+- **Still open:** more depth in the 18 lessons with only four steps, above all lifeboats and stability; crew fatigue, weather and safety management; a check by a ship's officer or lecturer and by native speakers.
 
 ## Not planned
 

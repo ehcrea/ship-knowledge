@@ -34,7 +34,7 @@ const arr = (k) => JSON.parse(py.match(new RegExp('^' + k + ' = (\\(.*?\\)) *(#.
 // what puts out what: one mark for each fire and each means, and water never on oil or live electrics
 { const rows = [...py.match(/^ROWS = (.*?) {2,}#/m)[1].matchAll(/\('(\w+)', '(\w+)'\)/g)]; ok('four fires', rows.length === 4); for (const [, k, v] of rows) { ok('four marks', v.length === 4, k); if (k === 'oil' || k === 'elec') ok('no water jet', v[0] === 'n', k); } }
 // wired in: steps, list of lessons, glossary words, labels
-ok('nine steps', s.includes('fire: 9')); ok('in the list', /'fire', 'lifeboats'/.test(s)); const words = s.match(/id: 'fire', cls[^\]]*words: \[([^\]]*)\]/)[1].match(/[\w-]+/g);
+ok('nine steps', s.includes('fire: 9')); ok('in the list', /'fire', 'enclosed', 'lifeboats'/.test(s)); const words = s.match(/id: 'fire', cls[^\]]*words: \[([^\]]*)\]/)[1].match(/[\w-]+/g);
 for (const w of words) ok('glossary ' + w, new RegExp(`id: ["']${w}["']`).test(s), w);
 { const keys = new Set([...s.matchAll(/\{\{an\.l\.(fi_\w+)\}\}/g)].map((m) => m[1])), defs = new Set([...s.matchAll(/\b(fi_\w+): t\(/g)].map((m) => m[1])); ok('labels', keys.size > 40); near('labels used and defined', keys.size, defs.size, 0); for (const q of keys) ok('label ' + q, defs.has(q), q); }
 console.log(`${n} checks, ${bad} failed`);
