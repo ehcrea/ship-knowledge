@@ -26,6 +26,7 @@ from study_navigation import NAV_EX, NAV_EX_COUNT
 from study_engine import ENG_EX, ENG_EX_COUNT
 from study_fire import FIR_EX, FIR_EX_COUNT
 from study_radio import RAD_EX, RAD_EX_COUNT
+from study_propeller import PRL_CODE, PRL_EX, PRL_EX_COUNT, PRL_TPL
 from study_resist import RSL_CODE, RSL_EX, RSL_EX_COUNT, RSL_TPL
 from study_hydro import HYD_CODE, HYD_EX, HYD_EX_COUNT, HYD_TPL
 from study_prog import PROG_CODE
@@ -249,6 +250,7 @@ SRC = {
     'ROWE': ("R. W. Rowe, The Shiphandler's Guide (The Nautical Institute)", 'Textbook: pivot point, turning, berthing and anchoring.'),
     'CARL': ('J. S. Carlton, Marine Propellers and Propulsion (Butterworth-Heinemann)', 'Textbook: propellers, cavitation, noise and vibration.'),
     'MOLL': ('A. F. Molland, S. R. Turnock and D. A. Hudson, Ship Resistance and Propulsion (Cambridge University Press)', 'Textbook: friction, waves, propellers and power.'),
+    'BSER': ('M. W. C. Oosterveld and P. van Oossanen, Further computer-analyzed data of the Wageningen B-screw series, International Shipbuilding Progress 22 (1975)', 'The tests behind the lab: thrust and torque of a whole family of propellers.'),
     'STEER': ('SOLAS, Chapter II-1, Regulation 29', 'Steering gear: how fast and how far it must turn the rudder.'),
     'MANO': ('IMO Resolution MSC.137(76)', 'Standards for ship manoeuvrability: turning circle, stopping and keeping course.'),
     'URA': ('IACS Unified Requirement A1', 'Anchoring equipment: how heavy the anchors and how long the chains must be.'),
@@ -306,6 +308,7 @@ hopper LONDON DR68
 floatingdock LRD EYR
 docking HENS MEG ROWE
 propulsion MOLL CARL STEER
+propeller CARL MOLL BSER
 turning MANO ROWE
 anchoring URA ROWE
 locks PIANC
@@ -429,16 +432,16 @@ function exOf(id) {
             t('Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.')], ans: m, dec: 0, unit: 't' }; }
     ]
   };
-  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id), exCavFat(id), exProtect(id), exNavigation(id), exEngine(id), exFire(id), exRadio(id));
+  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id), exCavFat(id), exProtect(id), exNavigation(id), exEngine(id), exFire(id), exRadio(id), exPropeller(id));
 }
 """
 
-EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio']
-EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT + CAV_EX_COUNT + PRO_EX_COUNT + NAV_EX_COUNT + ENG_EX_COUNT + FIR_EX_COUNT + RAD_EX_COUNT
+EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'propeller']
+EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT + CAV_EX_COUNT + PRO_EX_COUNT + NAV_EX_COUNT + ENG_EX_COUNT + FIR_EX_COUNT + RAD_EX_COUNT + PRL_EX_COUNT
 
 
 def ex_js():
-    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n' + CAV_EX.strip() + '\n' + PRO_EX.strip() + '\n' + NAV_EX.strip() + '\n' + ENG_EX.strip() + '\n' + FIR_EX.strip() + '\n' + RAD_EX.strip() + '\n'
+    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n' + CAV_EX.strip() + '\n' + PRO_EX.strip() + '\n' + NAV_EX.strip() + '\n' + ENG_EX.strip() + '\n' + FIR_EX.strip() + '\n' + RAD_EX.strip() + '\n' + PRL_EX.strip() + '\n'
 
 
 def hs_js():
@@ -1034,9 +1037,9 @@ LSL_TPL = """<!--SRC:lsl--><sc-if value="{{lsl.on}}" hint-placeholder-val="{{ fa
 # one-line hooks into the Component, each with a //STUDY tag and an anchor it goes after
 HOOKS = [
     ("wordsLabel: t('Words in this lesson:'),", " refs: refsOf(L.id), hasRefs: refsOf(L.id).length > 0, //STUDY"),
-    ("details: det, hasDetails: det.length > 0,", " refs: refsOf(S.id), hasRefs: refsOf(S.id).length > 0, lab: stabLab(this, s), ex: exBlock(this, s), lsl: strengthLab(this, s), hyd: hydroLab(this, s), rsl: speedLab(this, s), hs: hsBlock(this, s), road: roadBlock(this, s), //STUDY"),
+    ("details: det, hasDetails: det.length > 0,", " refs: refsOf(S.id), hasRefs: refsOf(S.id).length > 0, lab: stabLab(this, s), ex: exBlock(this, s), lsl: strengthLab(this, s), hyd: hydroLab(this, s), rsl: speedLab(this, s), prl: propLab(this, s), hs: hsBlock(this, s), road: roadBlock(this, s), //STUDY"),
     ("details: t('Vessel details'), close: t('Close'),", " refs: t('Sources and rules'), refsNote: t('The main rules and books behind this page. The guide simplifies them: for study or work, read the source itself.'), //STUDY"),
-    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {}, lsl: { h: [8000, 8000, 8000, 8000, 8000, 8000, 8000], db: 0, fp: 0, ap: 0 }, hyd: { T: 10, KG: 10.5 }, rsl: { ship: 'bulk', v: { bulk: 14, box: 21, coaster: 11 }, foul: 0, nm: 5000 }, chk: {}, road: { i: 0, p: [] }, sTab: 'formulas', exam: null /*STUDY*/"),
+    ("lplay: true, lend: false, lnonce: 0", ", lab: { type: 'ore', cargo: 40000, db: 3000, ts: 0, deck: 0, heel: 20 }, ex: {}, lsl: { h: [8000, 8000, 8000, 8000, 8000, 8000, 8000], db: 0, fp: 0, ap: 0 }, hyd: { T: 10, KG: 10.5 }, rsl: { ship: 'bulk', v: { bulk: 14, box: 21, coaster: 11 }, foul: 0, nm: 5000 }, prl: { P: 4.4, n: 105, load: 'calm' }, chk: {}, road: { i: 0, p: [] }, sTab: 'formulas', exam: null /*STUDY*/"),
 ]
 
 
@@ -1044,11 +1047,11 @@ if __name__ == '__main__':
     s = open(P, encoding='utf-8').read()
     # code
     s = re.sub(r'/\*STUDY\*/\n.*?/\*end STUDY\*/\n', '', s, flags=re.S)
-    code = '/*STUDY*/\n' + refs_js() + ex_js() + hs_js() + road_js(js, order) + bsc_js(js, EX_LESSONS) + PROG_CODE.strip() + '\n' + HS_CODE.strip() + '\n' + ROAD_CODE.strip() + '\n' + BSC_CODE.strip() + '\n' + CODE.strip() + '\n' + HYD_CODE.strip() + '\n' + RSL_CODE.strip() + '\n/*end STUDY*/\n'
+    code = '/*STUDY*/\n' + refs_js() + ex_js() + hs_js() + road_js(js, order) + bsc_js(js, EX_LESSONS) + PROG_CODE.strip() + '\n' + HS_CODE.strip() + '\n' + ROAD_CODE.strip() + '\n' + BSC_CODE.strip() + '\n' + CODE.strip() + '\n' + HYD_CODE.strip() + '\n' + RSL_CODE.strip() + '\n' + PRL_CODE.strip() + '\n/*end STUDY*/\n'
     a = s.index('/*H3D*/')
     s = s[:a] + code + s[a:]
     # templates
-    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex|lsl|hyd|rsl|phys|chk|road|prep|study)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
+    s = re.sub(r'<!--SRC:(ship|lesson|lab|ex|lsl|hyd|rsl|prl|phys|chk|road|prep|study)-->.*?<!--end SRC:\1-->\n?', '', s, flags=re.S)
     det = '{{f.v}}</dd></div>\n</sc-for>\n</dl>\n'
     assert s.count(det) == 1
     s = s.replace(det, det + SRC_SHIP + '\n')
@@ -1057,7 +1060,7 @@ if __name__ == '__main__':
     s = s[:i] + SRC_LESSON + '\n' + s[i:]
     note = '<p style="margin: 0; font-size: 13px; color: #4A5A66">{{an.note}}</p>\n'
     assert s.count(note) == 1
-    s = s.replace(note, PHYS_TPL + '\n' + ROAD_TPL + '\n' + CHK_TPL + '\n' + LAB_TPL + '\n' + LSL_TPL + '\n' + HYD_TPL.replace('@PREP@', PREP_TPL) + '\n' + RSL_TPL.replace('@PREP@', PREP_TPL) + '\n' + PREP_ALONE_TPL + '\n' + EX_TPL + '\n' + note)
+    s = s.replace(note, PHYS_TPL + '\n' + ROAD_TPL + '\n' + CHK_TPL + '\n' + LAB_TPL + '\n' + LSL_TPL + '\n' + HYD_TPL.replace('@PREP@', PREP_TPL) + '\n' + RSL_TPL.replace('@PREP@', PREP_TPL) + '\n' + PRL_TPL.replace('@PREP@', PREP_TPL) + '\n' + PREP_ALONE_TPL + '\n' + EX_TPL + '\n' + note)
     # hooks
     s = re.sub(r', lab: \{[^\n]*?/\*STUDY\*/', '', s)
     s = re.sub(r' refs: [^\n]*?//STUDY', '', s)
@@ -1073,4 +1076,4 @@ if __name__ == '__main__':
         assert s.count(anchor) == 1, anchor
         s = s.replace(anchor, anchor + '/*STAB*/' + add + '/*end STAB*/')
     open(P, 'w', encoding='utf-8').write(s)
-    print('study layer written:', sum(len(v) for v in REFS.values()), 'references on', len(REFS), 'pages and lessons,', EX_COUNT, 'worked examples on', len(EX_LESSONS), 'lessons, the stability, strength, hydrostatics and speed labs')
+    print('study layer written:', sum(len(v) for v in REFS.values()), 'references on', len(REFS), 'pages and lessons,', EX_COUNT, 'worked examples on', len(EX_LESSONS), 'lessons, the stability, strength, hydrostatics, speed and propeller labs')

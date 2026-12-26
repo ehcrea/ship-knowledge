@@ -5815,3 +5815,175 @@ gjzrt1	Ein kleines Gerät für die Rettungsinsel. Trifft ein X-Band-Radar darauf
 3n4adq	Jedes Schiff hält sich nahe am Rand auf seiner eigenen Steuerbordseite. Boote unter 20 m und Segelfahrzeuge dürfen ein Schiff nicht behindern, das nur in der Fahrrinne sicher fahren kann. Fischende Fahrzeuge dürfen niemanden behindern, der in der Fahrrinne fährt. Darum wartet die Yacht hier, auch unter Segeln. Vor einer Biegung, die du nicht einsehen kannst, gibst du einen langen Ton. Ein Schiff, das entgegenkommt, antwortet mit einem langen Ton.
 tbs7a1	Kommen die Wellen im Takt der eigenen Rollperiode, gibt jede ein wenig dazu, und das Rollen wächst: Resonanz. Bei 16 Knoten mit diesen Wellen schräg von hinten passiert genau das: 16 Sekunden. Die Lösung ist, den Rhythmus zu brechen. Wird das Schiff auf 8 Knoten langsamer, kommt alle 12 Sekunden eine Welle. Behält es 16 Knoten und dreht den Wellen entgegen, alle 7.
 hw2lbv	Das Kurzstreckenfunkgerät des Schiffes, um mit anderen Schiffen, Lotsen, Schleppern und der Hafenkontrolle zu sprechen. Es reicht etwa 15 bis 20 Seemeilen zu einem anderen großen Schiff und 20 bis 30 zu einer Küstenfunkstelle mit hoher Antenne. Kanal 16 ist für Anrufe und Seenot, und die rote DSC-Taste sendet einen Notalarm mit der Position des Schiffes.
+60vlrb	Wie ein Propeller funktioniert
+1qt4mlc	Eine Schraube im Wasser
+1e9mu6l	Dreh eine Schraube in Holz, und sie kommt voran, bei jeder Umdrehung gleich weit. Auch ein Propeller hat verdrehte Flügel, und Seeleute nennen ihn auch Schraube. Aber Holz bleibt, wo es ist, Wasser nicht. Die Flügel werfen Wasser nach hinten, und das schiebt das Schiff voran. Darum kommt der Propeller weniger weit als eine Schraube.
+1fb039m	Steigung und Slip
+1n98ked	Die Steigung ist der Weg, den ein Propeller in einer Umdrehung zurücklegen würde, wenn nichts nachgäbe. Hier sind es 6 m. Bei 100 Umdrehungen pro Minute wären das 19,4 Knoten. Das Schiff fährt 17,5 Knoten, kommt also pro Umdrehung nur 5,4 m voran. Der fehlende Teil, hier 10%, heißt Slip. Etwas Slip ist nötig: Ohne ihn würden die Flügel das Wasser kaum schieben.
+vep148	Jeder Flügel ist eine Tragfläche
+13bg45w	Schneide einen Flügel durch, und du siehst die Form einer Tragfläche. Er trifft in einem kleinen Winkel auf das Wasser. Auf der Vorderseite sinkt der Druck, auf der Rückseite steigt er. Zusammen schieben sie den Flügel voran: Das ist der Schub. Ein kleinerer Teil der Kraft hält den Flügel zurück, und dagegen muss die Maschine arbeiten. In der Luft macht die Tragfläche eines Flugzeugs dasselbe.
+18n6g6p	Warum die Flügel verdreht sind
+8hnndj	In einer Umdrehung kommt jeder Teil des Flügels gleich weit voran, aber die Spitze läuft auf einem viel größeren Kreis. Bei einem Propeller von 6 m mit 100 Umdrehungen pro Minute rast die Spitze mit 113 km/h herum, der Teil nahe der Nabe nur mit 34. Darum steht der Flügel an der Nabe steil und zur Spitze hin flacher. So trifft jeder Teil in einem guten Winkel auf das Wasser.
+1sg0r7s	Groß und langsam ist am besten
+hvg9ws	Beide Propeller geben denselben Schub. Der kleine fasst wenig Wasser und muss es schnell nach hinten werfen. Die Energie in diesem schnellen Wasser geht verloren. Der große schiebt viel mehr Wasser, aber sanft. Selbst ein perfekter Propeller von 4 m könnte hier nur 61% der Leistung nutzen, einer von 8 m 82%. Der Platz unter dem Heck setzt die Grenze. Die größten sind etwa 10 m breit und wiegen über 100 Tonnen.
+yp7ag	Feste oder verstellbare Flügel
+r979oy	Die meisten großen Frachtschiffe haben einen Propeller, der in einem Stück gegossen ist. Um rückwärts zu fahren, muss die Maschine stoppen und andersherum drehen. Beim Verstellpropeller drehen sich die Flügel auf der Nabe, während die Welle weiterläuft. Flach gestellte Flügel geben fast keinen Schub, und andersherum gestellte ziehen das Schiff zurück. Fähren und Schlepper nutzen das gern, weil sie so oft die Geschwindigkeit ändern.
+pmtgb3	Das Heck wandert zur Seite
+17bkfh6	Rückwärts fahren die meisten Schiffe mit einem Propeller nicht gerade. Von achtern gesehen dreht ihr Propeller dann nach links und wirft wirbelndes Wasser nach vorn. Es trifft den Rumpf an Steuerbord stärker und schiebt das Heck nach Backbord, also schwingt der Bug nach Steuerbord. Das heißt Radeffekt. Ein guter Kapitän plant ihn ein und nutzt ihn sogar zum Drehen. Wind oder ein Schiff, das schon dreht, kann ihn verdecken.
+13nifq7	Andere Wege, Wasser zu schieben
+r9gvps	Ein Ring um den Propeller, die Düse, kann bei langsamer Fahrt bis zu etwa 30% mehr Zugkraft geben. Schlepper und Trawler nutzen sie, aber über etwa 10 Knoten bremst sie ein Schiff. Ein Ruderpropeller, der sich ganz herumdreht, schiebt in jede Richtung, darum braucht es kein Ruder. Ein Waterjet saugt Wasser an und schießt es nach hinten. Schnelle Fähren und Rettungsboote nutzen ihn. Alle tun dasselbe: Wasser in die eine Richtung schieben, um in die andere zu fahren.
+oyo95f	In Holz
+1opken6	Jede Umdrehung: eine volle Steigung
+16752j9	Im Wasser
+1hjjqhm	Das Wasser gibt nach
+12qg05e	Eine Umdrehung
+1kk7j0w	Steigung: 6 m
+1jjptia	Das Schiff kommt 5,4 m voran
+4vmjtg	Slip: 0,6 m
+21ncq4	Der Flügel läuft
+weg5eg	Unterdruck
+1ra9bqc	Überdruck
+k6r02s	Die ganze Kraft
+1ii6znt	Hält zurück
+15zjqg5	Schnitt hier
+87kg8a	Spitze
+1m3c8xi	113 km/h, 18°
+17pyed4	Mitte
+166fhxs	68 km/h, 28°
+18qs7e3	Nahe der Nabe
+173ansk	34 km/h, 47°
+x8g33v	4 m breit
+fwfz8	Wenig Wasser, schnell
+kud94e	höchstens 61% nutzbar
+1q4ltz	8 m breit
+9m4ccm	Viel Wasser, sanft
+12wk4gh	höchstens 82% nutzbar
+hfks3k	Kein Schub
+1pocxqi	Schub voraus
+1p8srda	Schub zurück
+1x1ubgs	Feste Flügel
+5g5is8	so herum: voraus
+54wgdl	Andersherum:
+1wg8p6q	zurück
+y1oyop	Von achtern gesehen
+2aez28	Wasser am Rumpf
+tf4q3e	Von oben gesehen, rückwärts
+m794s5	Heck nach Backbord
+jw7bqo	Bug nach Steuerbord
+6hu1lx	Radeffekt
+1now8mx	Düse
+hawdg2	stark bei langsamer Fahrt
+1f8m3or	Ruderpropeller
+8sgpko	schiebt in jede Richtung
+10hhkan	Waterjet
+10saich	für schnelle Boote
+1eye6xm	M. W. C. Oosterveld und P. van Oossanen, Further computer-analyzed data of the Wageningen B-screw series, International Shipbuilding Progress 22 (1975)
+v6ecry	Die Versuche hinter dem Labor: Schub und Drehmoment einer ganzen Propellerfamilie.
+1qxiaep	Ein Propeller von {D} m Breite macht {n} Umdrehungen pro Minute. Wie schnell läuft die Spitze eines Flügels herum, in km/h?
+1xi32gx	Weg auf dem Kreis in einer Sekunde: π × {D} × {n} ÷ 60 = {u} m/s.
+1wyn6	In km/h: {u} × {c} = {k}.
+1xjpiuc	Je schneller die Spitze, desto früher kavitiert sie. Das ist ein Grund, warum große Propeller langsam drehen.
+1jrx4r	Ein Schiff soll {V} Knoten fahren. Sein Propeller hat eine Steigung von {P} m und arbeitet mit einem Slip von {s}%. Wie viele Umdrehungen pro Minute muss er machen? Ein Knoten sind {c} m/s.
+10wtfq2	Geschwindigkeit: {V} × {c} = {v} m/s.
+vxwow9	Weg in einer Umdrehung: {P} × (1 − {s} ÷ 100) = {q} m.
+5036kc	Umdrehungen: {v} ÷ {q} × 60 = {n} pro Minute.
+1pv9v7g	Mit mehr Slip, zum Beispiel gegen den Wind, braucht es für dieselbe Geschwindigkeit mehr Umdrehungen.
+1xmkqaw	Umdrehungen pro Minute
+1vnfi6k	Ein Propeller hat eine Steigung von {P} m und macht {n} Umdrehungen pro Minute. Das Wasser erreicht ihn mit {v} m/s. In welchem Winkel, in Grad, trifft das Wasser {r} m von der Wellenmitte entfernt auf den Flügel?
+gfou2s	Weg auf dem Kreis in einer Umdrehung: 2π × {r} = {c} m.
+19yd3r8	Winkel des Flügels: tan φ = {P} ÷ {c}, also φ = {a}°.
+1tk0ywf	Der Flügel läuft mit {c} × {n} ÷ 60 = {u} m/s herum.
+1q1m398	Winkel des Wassers: tan β = {v} ÷ {u}, also β = {b}°.
+dghxw1	Das Wasser trifft mit {a} − {b} = {x}° auf den Flügel.
+19h5flr	Das Wasser, das der Propeller selbst ansaugt, ist hier weggelassen, der echte Winkel ist also kleiner. Wird das Schiff langsamer, wächst der Winkel.
+1f04fc2	Versuche mit einem Modell ergeben K_T = {K} für einen Propeller. Der echte ist {D} m breit und macht {n} Umdrehungen pro Minute in Seewasser ({r} t/m³). Berechne seinen Schub in kN.
+11xh805	Umdrehungen pro Sekunde: {n} ÷ 60 = {s}.
+42rau	T = K_T × ρ × n² × D⁴ = {K} × {r} × {s}² × {D}⁴ = {T} kN.
+1u42x3b	Das ist etwa das Gewicht von {t} Tonnen. Der Durchmesser zählt mit der vierten Potenz: Darum wollen Konstrukteure ihn so groß wie möglich.
+14daf9b	Wasser erreicht einen {D} m breiten Propeller mit {v} m/s. Er macht {n} Umdrehungen pro Sekunde. Für diese Bedingungen gibt ein Diagramm K_T = {T} und K_Q = {Q} an. Wie viel Prozent der Leistung in der Welle werden zu nützlichem Schub?
+xym2i5	Fortschrittsziffer: J = {v} ÷ ({n} × {D}) = {J}.
+92kx8s	η = J × K_T ÷ (2π × K_Q) = {J} × {T} ÷ (2π × {Q}) = {e}.
+sudxks	Das sind {a}%.
+110ms05	Der Rest geht in Reibung an den Flügeln und in Wasser, das hinter dem Schiff weiterströmt und wirbelt.
+1ftjqc1	Ein Propeller hat eine Steigung von 5 m. In einer Umdrehung kommt das Schiff 4,5 m voran. Wie groß ist der Slip?
+91lba7	50%
+nd2j77	10%
+1387aci	Von den 5 m fehlt ein halber Meter, und 0,5 ÷ 5 sind 10%.
+16u2d8y	Ein Schiff fährt mit unveränderter Propellerdrehzahl in starken Gegenwind. Was passiert mit dem Slip?
+swwxym	Er sinkt, weil die Flügel stärker schieben
+1qgp2c5	Er wächst, weil das Schiff langsamer fährt
+1bdbpmz	Er bleibt gleich, genau wie die Steigung
+rdn513	Steigung und Drehzahl bleiben gleich, aber das Schiff kommt pro Umdrehung weniger weit.
+1be59dv	Warum steht ein Flügel an der Nabe steiler als an der Spitze?
+q6eiu1	Dort steht das Wasser unter mehr Druck
+11q6qsr	Dort muss er stärker sein, um die Last zu tragen
+1wed6x5	Dort läuft er langsamer herum
+10v7ojt	Jeder Teil kommt pro Umdrehung gleich weit voran, aber nahe der Nabe läuft er auf einem kleineren Kreis.
+3s61pu	Ein Schlepper zieht langsam ein schweres Schiff. Welcher Propeller hilft ihm am meisten?
+tcitt2	Ein kleiner, der sehr schnell dreht
+618cla	Ein großer in einer Düse
+1k352ly	Ein Waterjet am Heck
+11fypla	Bei langsamer Fahrt gibt viel Wasser, sanft geschoben, die meiste Zugkraft, und die Düse legt noch etwas drauf.
+18v038w	Auftrieb, Impuls und Wirkungsgrad
+1txzp5b	Ein Propellerflügel erzeugt Auftrieb wie eine Tragfläche: Er lenkt die Strömung ab, und das Wasser drückt zurück. Als Ganzes ist Schub die Masse des Wassers, das jede Sekunde geschoben wird, mal der Geschwindigkeit, die es dazugewinnt. Die Energie, die in diesem Wasser bleibt, wächst mit dem Quadrat der Geschwindigkeit. Darum ist es besser, viel Wasser sanft zu schieben als wenig Wasser schnell.
+jq4v4c	Nabe
+kwc9v7	Die Mitte des Propellers, wo die Flügel auf die Welle treffen.
+s3robe	Durchmesser
+qoqey3	Die Breite des Kreises, den die Flügelspitzen beschreiben.
+4q9pmo	Die Kraft auf eine Tragfläche oder einen Flügel, quer zur Strömung.
+qoubg2	Beiwert
+5kzbwz	Eine Zahl ohne Einheit. Mit ihr kannst du Versuche mit einem kleinen Modell für einen großen Propeller nutzen.
+6d6rsu	J, K_T, K_Q
+1i3ot2a	Fortschrittsziffer, Schubbeiwert und Drehmomentbeiwert eines Propellers (ohne Einheit)
+1ptg40v	φ_p, β_w, r_p
+8v5noj	Winkel des Flügels und Winkel des Wassers im Abstand r_p (m) von der Wellenmitte
+1m7v3e6	Winkel des Flügels und des Wassers
+13g7wao	tan φ_p = P / (2π · r_p)
+14xi6om	tan β_w = v_a / (2π · r_p · n_s)
+ikli7l	Rolle eine Umdrehung ab: Der Flügel läuft 2π·r_p herum und eine Steigung P voran. In einer Sekunde läuft er 2π·r_p·n_s herum, während das Wasser mit v_a ankommt. Die Differenz φ_p − β_w ist der Winkel, in dem das Wasser auf den Flügel trifft, bevor der Propeller selbst die Strömung ablenkt.
+11y8dfm	Schub, Drehmoment und Wirkungsgrad aus Versuchen
+1j7399s	J = v_a / (n_s · D_p)
+1gccdwu	T_p = K_T · ρ · n_s² · D_p⁴
+27hf6h	Q_p = K_Q · ρ · n_s² · D_p⁵
+elthhu	η = J · K_T / (2π · K_Q)
+1v65pej	Druck wächst mit ρ·(n_s·D_p)² und Fläche mit D_p², also geht Schub mit n_s²·D_p⁴; beim Drehmoment kommt noch eine Länge dazu. Die Zahlen K_T und K_Q hängen von J und von der Form ab, darum liefert ein kleines Modell sie für den großen Propeller. Nutzleistung ist T_p·v_a, und die Welle gibt 2π·n_s·Q_p: Teile sie, und nur J, K_T und K_Q bleiben übrig.
+1bd5iul	Steigung: {m} m
+16x2gqg	Das Schiff kommt {m} m voran
+azo7qw	Slip: {p}%
+1wbjmec	Eine Umdrehung des Propellers: Die Steigung ist {p} m, und das Schiff kommt {w} m voran
+1nfo14g	Wasser
+dlcmb5	Flügel
+saifb6	Ein durchgeschnittener Flügel: Das Wasser trifft in einem Winkel von {a} Grad auf ihn
+1bll6p4	Geschwindigkeit des Schiffs
+ikpczb	Slip des Schiffs
+cp8iw7	Slip im Wasser am Propeller
+191zyk	Winkel zwischen Wasser und Flügel
+1yt25by	Leistung in der Welle
+yzdyn1	Leistung, die zu Schub wird
+1tix4ly	Dafür braucht es {p}, aber die Maschine liefert nur {m}. Mit so viel Steigung könnte sie nicht so schnell drehen.
+fj25m6	Am Kai festgemacht kann sich das Schiff nicht bewegen: Der Slip ist 100%, die Zugkraft ist groß, und keine Leistung ist nützlich. Nur das Wasser bewegt sich.
+1edj3ms	Etwas hält das Schiff zurück: Es fährt langsamer, der Slip wächst, und das Wasser trifft in einem größeren Winkel auf die Flügel.
+b3lwg0	Kaum Slip? Das Schiff schleppt Wasser mit, darum arbeitet der Propeller in Wasser, das sich schon mit ihm bewegt. In diesem Wasser ist der Slip viel größer.
+1h144j7	Eine große Steigung braucht für dieselbe Geschwindigkeit weniger Umdrehungen. Versuche, 13 Knoten mit einer kleinen und mit einer großen Steigung zu erreichen, und vergleiche die Leistung.
+by394p	Fortschrittsziffer: J = v_a / (n · D) = {va} / ({n} × {D}) = {J}. Sie sagt, wie viele Propellerdurchmesser das Wasser in einer Umdrehung zurücklegt.
+1rjnrzw	Versuche mit dieser Art Propeller ergeben K_T = {KT} und K_Q = {KQ} bei diesem J und dieser Steigung.
+1t17du1	Schub: T = K_T · ρ · n² · D⁴ = {T} kN, mit ρ = {r} t/m³.
+hk50bo	Drehmoment und Leistung: Q = K_Q · ρ · n² · D⁵ = {Q} kN·m, und P = 2π · n · Q = {P}.
+bz2ls	Anteil, der zu Schub wird: η = J · K_T / (2π · K_Q) = {e}.
+4cpdmi	Probier es aus: Steigung und Slip
+13rkpe9	Wähle Steigung und Umdrehungen des Propellers. Das Labor findet die Geschwindigkeit, bei der der Schub den Widerstand gerade ausgleicht, und zeigt den Slip und den Flügel im Wasser. Mach es dem Schiff danach schwerer.
+14zfmbi	Das Schiff
+19ysqgx	Sauberer Rumpf, ruhige See
+16af43t	Bewachsener Rumpf, Gegenwind
+1odvvc5	Am Kai festgemacht
+1374pqi	Steigung des Propellers
+nyiabs	Umdrehungen pro Minute
+1srvhw7	Eine Umdrehung des Propellers
+96wjzb	Der Flügel im Schnitt
+17jx85x	Ergebnisse
+6ikol4	Der Propeller ist 6,2 m breit und hat vier Flügel. Schub und Drehmoment stammen aus der Wageningen-B-Serie, Versuchen im Schlepptank, die Konstrukteure noch heute nutzen. Das Schiff ist der 180 m lange Massengutfrachter aus dem Geschwindigkeitslabor. Das Labor rechnet bei jeder Geschwindigkeit mit einer Nachstromziffer von 0,30 und einer Sogziffer von 0,20. Kavitation ist weggelassen.
+9o7h5a	Der Weg, den ein Propeller in einer Umdrehung zurücklegen würde, wenn das Wasser nicht nachgäbe, wie eine Schraube in Holz.
+mbpqox	Der Unterschied zwischen der Steigung und dem Weg, den das Schiff in einer Umdrehung des Propellers wirklich zurücklegt, in Prozent.
+a9dlf4	Der seitliche Druck eines Propellers auf das Heck. Rückwärts ist er am stärksten, und bei den meisten Schiffen mit einem Propeller schwingt das Heck dann nach Backbord.
+1bbu8gv	Ein Ring um einen Propeller, der bei langsamer Fahrt zusätzliche Zugkraft gibt. Schlepper und Trawler haben oft einen.
+1m43eyn	Wasser strömt vorbei

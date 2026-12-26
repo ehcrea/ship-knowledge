@@ -5815,3 +5815,175 @@ gjzrt1	Can salı için küçük bir cihaz. Bir X-bant radar ona ulaştığında 
 3n4adq	Her gemi kendi sancak tarafındaki kenara yakın gider. Boyu 20 m’den kısa tekneler ve yelkenliler, yalnızca kanalın içinde güvenle gidebilen bir gemiyi engellememelidir. Balık avlayan gemiler ise kanalda giden hiç kimseyi engellememelidir. Bu yüzden burada yat, yelkenle gitse bile bekler. Ötesini göremediğin bir dönemeçte bir uzun düdük çal. Karşıdan gelen gemi de bir uzun düdükle yanıt verir.
 tbs7a1	Dalgalar geminin kendi yalpa periyoduna uyarsa her biri biraz ekler ve yalpa büyür: rezonans. 16 knot hızda, bu dalgalar arkadan açıyla gelince tam da bu olur: 16 saniye. Çare, ritmi bozmaktır. 8 knota yavaşlarsa dalgalarla 12 saniyede bir karşılaşır. 16 knotta kalıp dalgalara doğru dönerse 7 saniyede bir.
 hw2lbv	Geminin kısa menzilli telsizi; diğer gemiler, kılavuzlar, römorkörler ve liman kontrolüyle konuşmak için. Başka bir büyük gemiye yaklaşık 15 ila 20, yüksek antenli bir kıyı istasyonuna 20 ila 30 deniz mili ulaşır. Kanal 16 çağrı ve tehlike kanalıdır; kırmızı DSC düğmesi geminin mevkiiyle birlikte bir tehlike alarmı gönderir.
+60vlrb	Bir pervane nasıl çalışır
+1qt4mlc	Sudaki vida
+1e9mu6l	Bir vidayı tahtada çevirirsen ilerler, her turda aynı mesafe kadar. Pervanenin de burulmuş kanatları vardır; İngilizcede denizciler ona vida da der. Ama tahta yerinde durur, su durmaz. Kanatlar suyu geriye atar ve bu, gemiyi ileri iter. Bu yüzden pervane bir vidadan daha az ilerler.
+1fb039m	Hatve ve kayma
+1n98ked	Hatve, hiçbir şey geri çekilmeseydi pervanenin bir turda ne kadar ilerleyeceğidir. Burada 6 m. Dakikada 100 turda bu 19,4 knot olurdu. Gemi 17,5 knot yapıyor, yani her turda yalnızca 5,4 m ilerliyor. Eksik kalan kısma, burada %10, kayma denir. Biraz kayma gerekir: o olmadan kanatlar suyu neredeyse hiç itmezdi.
+vep148	Her kanat bir uçak kanadı gibidir
+13bg45w	Pervane kanadını kesersen bir uçak kanadının şeklini görürsün. Suyla küçük bir açıyla karşılaşır. Ön yüzünde basınç düşer, arka yüzünde yükselir. İkisi birlikte kanadı ileri iter: itme budur. Kuvvetin daha küçük bir kısmı kanadı geri tutar ve makine buna karşı çalışmalıdır. Havada uçağın kanadı da aynısını yapar.
+18n6g6p	Kanatlar neden burulmuştur
+8hnndj	Bir turda kanadın her yeri aynı mesafe ilerler, ama uç çok daha büyük bir daire çizer. Dakikada 100 tur dönen 6 m çapındaki bir pervanede uç 113 km/sa hızla döner, göbeğe yakın kısım ise yalnızca 34 ile. Bu yüzden kanat göbeğin yanında dik, uca doğru daha yatıktır. Böylece her kısım suyla iyi bir açıyla karşılaşır.
+1sg0r7s	Büyük ve yavaş olan en iyisidir
+hvg9ws	İki pervane de aynı itmeyi verir. Küçük olan az su yakalar ve onu hızla geriye atmak zorundadır. O hızlı sudaki enerji kaybolur. Büyük olan çok daha fazla suyu iter, ama yavaşça. Kusursuz bir 4 m pervane bile burada gücün yalnızca %61'ini kullanabilirdi, 8 m olan ise %82'sini. Sınırı kıçın altındaki yer belirler. En büyükleri yaklaşık 10 m çapındadır ve 100 tondan ağırdır.
+yp7ag	Sabit ya da ayarlanabilir kanatlar
+r979oy	Büyük yük gemilerinin çoğunda pervane tek parça dökülmüştür. Geri gitmek için makine durmalı ve ters yöne dönmelidir. Piç kontrollü pervanede ise şaft dönmeye devam ederken kanatlar göbeğin üstünde döner. Yatık kanatlar neredeyse hiç itme vermez, öbür yöne çevrilen kanatlar gemiyi geriye çeker. Feribotlar ve römorkörler bunu sever, çünkü hızlarını çok sık değiştirirler.
+pmtgb3	Kıç yana yürür
+17bkfh6	Tek pervaneli gemilerin çoğu geri giderken düz gitmez. Kıçtan bakınca pervaneleri o zaman sola döner ve dönen suyu ileri atar. Bu su gövdeye sancak tarafında daha sert çarpar ve kıçı iskeleye iter, böylece baş sancağa döner. Buna pervane yürütmesi denir. İyi bir kaptan bunu hesaba katar, hatta dönmek için kullanır. Rüzgâr ya da zaten dönmekte olan bir gemi bunu gizleyebilir.
+13nifq7	Suyu itmenin başka yolları
+r9gvps	Pervanenin çevresindeki bir halka, yani nozul, düşük hızda yaklaşık %30'a kadar daha fazla çekiş verebilir. Römorkörler ve trol tekneleri onu kullanır, ama yaklaşık 10 knotun üstünde gemiyi yavaşlatır. Çepeçevre dönen bir itici her yöne iter, bu yüzden dümen gerekmez. Su jeti suyu emer ve geriye fışkırtır. Hızlı feribotlar ve kurtarma botları onu kullanır. Hepsi aynı şeyi yapar: öbür yöne gitmek için suyu bir yöne iter.
+oyo95f	Tahtada
+1opken6	Her tur: tam bir hatve
+16752j9	Suda
+1hjjqhm	Su geri çekilir
+12qg05e	Bir tur
+1kk7j0w	Hatve: 6 m
+1jjptia	Gemi 5,4 m ilerler
+4vmjtg	Kayma: 0,6 m
+21ncq4	Kanadın hareketi
+weg5eg	Düşük basınç
+1ra9bqc	Yüksek basınç
+k6r02s	Toplam kuvvet
+1ii6znt	Geri tutar
+15zjqg5	Kesit burada
+87kg8a	Uç
+1m3c8xi	113 km/sa, 18°
+17pyed4	Orta
+166fhxs	68 km/sa, 28°
+18qs7e3	Göbeğe yakın
+173ansk	34 km/sa, 47°
+x8g33v	4 m çapında
+fwfz8	Az su, hızlı
+kud94e	en iyi %61 yararlı
+1q4ltz	8 m çapında
+9m4ccm	Çok su, yavaş
+12wk4gh	en iyi %82 yararlı
+hfks3k	İtme yok
+1pocxqi	İleri itme
+1p8srda	Geri itme
+1x1ubgs	Sabit kanatlar
+5g5is8	bu yöne döner: ileri
+54wgdl	Öbür yöne:
+1wg8p6q	geri
+y1oyop	Kıçtan bakış
+2aez28	Su gövdeye çarpar
+tf4q3e	Yukarıdan bakış, geri giderken
+m794s5	Kıç iskeleye
+jw7bqo	Baş sancağa
+6hu1lx	Pervane yürütmesi
+1now8mx	Nozul
+hawdg2	düşük hızda güçlü
+1f8m3or	Dönen itici
+8sgpko	her yöne iter
+10hhkan	Su jeti
+10saich	hızlı tekneler için
+1eye6xm	M. W. C. Oosterveld ve P. van Oossanen, Further computer-analyzed data of the Wageningen B-screw series, International Shipbuilding Progress 22 (1975)
+v6ecry	Laboratuvarın arkasındaki deneyler: bütün bir pervane ailesinin itmesi ve torku.
+1qxiaep	{D} m çapındaki bir pervane dakikada {n} tur dönüyor. Kanat ucu km/sa olarak ne kadar hızlı döner?
+1xi32gx	Bir saniyede çevre boyunca yol: π × {D} × {n} ÷ 60 = {u} m/s.
+1wyn6	km/sa olarak: {u} × {c} = {k}.
+1xjpiuc	Uç ne kadar hızlıysa kavitasyon o kadar erken başlar. Büyük pervanelerin yavaş dönmesinin bir nedeni budur.
+1jrx4r	Bir gemi {V} knot hızla gitmeli. Pervanesinin hatvesi {P} m ve %{s} kaymayla çalışıyor. Pervane dakikada kaç tur dönmeli? Bir knot {c} m/s'dir.
+10wtfq2	Hız: {V} × {c} = {v} m/s.
+vxwow9	Bir turda alınan yol: {P} × (1 − {s} ÷ 100) = {q} m.
+5036kc	Devir: {v} ÷ {q} × 60 = dakikada {n}.
+1pv9v7g	Kayma artarsa, örneğin rüzgâra karşı, aynı hız için daha çok tur gerekir.
+1xmkqaw	tur/dakika
+1vnfi6k	Bir pervanenin hatvesi {P} m ve dakikada {n} tur dönüyor. Su ona {v} m/s hızla geliyor. Şaftın ortasından {r} m uzakta su kanatla kaç derecelik bir açıyla karşılaşır?
+gfou2s	Bir turda çevre boyunca yol: 2π × {r} = {c} m.
+19yd3r8	Kanadın açısı: tan φ = {P} ÷ {c}, yani φ = {a}°.
+1tk0ywf	Kanat {c} × {n} ÷ 60 = {u} m/s hızla döner.
+1q1m398	Suyun açısı: tan β = {v} ÷ {u}, yani β = {b}°.
+dghxw1	Su kanatla {a} − {b} = {x}° açıyla karşılaşır.
+19h5flr	Burada pervanenin kendisinin emdiği su hesaba katılmadı, bu yüzden gerçek açı daha küçüktür. Gemi yavaşlarsa açı büyür.
+1f04fc2	Bir modelle yapılan deneyler bir pervane için K_T = {K} veriyor. Gerçeği {D} m çapında ve deniz suyunda ({r} t/m³) dakikada {n} tur dönüyor. İtmesini kN olarak bul.
+11xh805	Saniyedeki devir: {n} ÷ 60 = {s}.
+42rau	T = K_T × ρ × n² × D⁴ = {K} × {r} × {s}² × {D}⁴ = {T} kN.
+1u42x3b	Bu, yaklaşık {t} tonun ağırlığıdır. Çap dördüncü kuvvetiyle etki eder: tasarımcıların onu olabildiğince büyük istemesinin nedeni budur.
+14daf9b	Su, {D} m çapındaki bir pervaneye {v} m/s hızla geliyor. Pervane saniyede {n} tur dönüyor. Bu koşullar için bir diyagram K_T = {T} ve K_Q = {Q} veriyor. Şafttaki gücün yüzde kaçı yararlı itmeye dönüşür?
+xym2i5	İlerleme sayısı: J = {v} ÷ ({n} × {D}) = {J}.
+92kx8s	η = J × K_T ÷ (2π × K_Q) = {J} × {T} ÷ (2π × {Q}) = {e}.
+sudxks	Bu, %{a} demektir.
+110ms05	Kalanı kanatlardaki sürtünmeye ve geminin arkasında akan ve dönen suya gider.
+1ftjqc1	Bir pervanenin hatvesi 5 m. Gemi bir turda 4,5 m ilerliyor. Kayma ne kadar?
+91lba7	%50
+nd2j77	%10
+1387aci	5 metrenin yarım metresi eksik ve 0,5 ÷ 5 = %10.
+16u2d8y	Bir gemi pervane devrini değiştirmeden sert bir baş rüzgârına giriyor. Kaymaya ne olur?
+swwxym	Azalır, çünkü kanatlar daha sert iter
+1qgp2c5	Artar, çünkü gemi daha yavaş gider
+1bdbpmz	Hatve gibi, o da aynı kalır
+rdn513	Hatve ve devir aynı kalır, ama gemi her turda daha az yol alır.
+1be59dv	Kanat neden göbeğin yanında uçtakinden daha diktir?
+q6eiu1	Orada su daha yüksek basınç altındadır
+11q6qsr	Orada yükü taşımak için daha güçlü olmalıdır
+1wed6x5	Orada daha yavaş döner
+10v7ojt	Her kısım bir turda aynı mesafe ilerler, ama göbeğin yanında daha küçük bir daire çizer.
+3s61pu	Bir römorkör ağır bir gemiyi yavaşça çekiyor. Ona en çok hangi pervane yardım eder?
+tcitt2	Çok hızlı dönen küçük bir pervane
+618cla	Nozul içinde büyük bir pervane
+1k352ly	Kıçta bir su jeti
+11fypla	Düşük hızda en çok çekişi yavaşça itilen çok su verir; nozul buna ekleme yapar.
+18v038w	Kaldırma, momentum ve verim
+1txzp5b	Pervane kanadı bir uçak kanadı gibi kaldırma kuvveti üretir: suyun akışını büker, su da karşılık olarak iter. Bütün olarak bakınca itme, her saniye itilen su kütlesi çarpı kazandığı hızdır. O suda kalan enerji hızın karesiyle büyür. Bu yüzden çok suyu yavaşça itmek, az suyu hızla itmekten iyidir.
+jq4v4c	Göbek
+kwc9v7	Pervanenin ortası; kanatlar burada şaftla buluşur.
+s3robe	Çap
+qoqey3	Kanat uçlarının çizdiği dairenin genişliği.
+4q9pmo	Bir kanada akışa dik yönde etki eden kuvvet.
+qoubg2	Katsayı
+5kzbwz	Birimi olmayan bir sayı. Küçük bir modelle yapılan deneyleri büyük bir pervane için kullanmanı sağlar.
+6d6rsu	J, K_T, K_Q
+1i3ot2a	bir pervanenin ilerleme sayısı, itme katsayısı ve tork katsayısı (birimsiz)
+1ptg40v	φ_p, β_w, r_p
+8v5noj	şaftın ortasından r_p (m) uzaklıkta kanadın açısı ve suyun açısı
+1m7v3e6	Kanadın ve suyun açısı
+13g7wao	tan φ_p = P / (2π · r_p)
+14xi6om	tan β_w = v_a / (2π · r_p · n_s)
+ikli7l	Bir turu düz aç: kanat çevre boyunca 2π·r_p, ileriye doğru bir hatve P gider. Bir saniyede çevre boyunca 2π·r_p·n_s yol alır, su ise v_a ile gelir. φ_p − β_w farkı, pervanenin kendisi akışı bükmeden önce suyun kanatla karşılaştığı açıdır.
+11y8dfm	Deneylerden itme, tork ve verim
+1j7399s	J = v_a / (n_s · D_p)
+1gccdwu	T_p = K_T · ρ · n_s² · D_p⁴
+27hf6h	Q_p = K_Q · ρ · n_s² · D_p⁵
+elthhu	η = J · K_T / (2π · K_Q)
+1v65pej	Basınç ρ·(n_s·D_p)² ile, alan D_p² ile büyür; bu yüzden itme n_s²·D_p⁴ ile artar, torkta bir uzunluk daha vardır. K_T ve K_Q sayıları J'ye ve şekle bağlıdır, bu yüzden küçük bir model onları büyük pervane için de verir. Yararlı güç T_p·v_a'dır, şaft ise 2π·n_s·Q_p verir: ikisini böl, geriye yalnızca J, K_T ve K_Q kalır.
+1bd5iul	Hatve: {m} m
+16x2gqg	Gemi {m} m ilerler
+azo7qw	Kayma: %{p}
+1wbjmec	Pervanenin bir turu: hatvesi {p} m, gemi {w} m ilerliyor
+1nfo14g	Su
+dlcmb5	Kanat
+saifb6	Kesilmiş bir pervane kanadı: su onunla {a} derecelik bir açıyla karşılaşıyor
+1bll6p4	Geminin hızı
+ikpczb	Geminin kayması
+cp8iw7	Pervanedeki suya göre kayma
+191zyk	Su ile kanat arasındaki açı
+1yt25by	Şafttaki güç
+yzdyn1	İtmeye dönüşen güç
+1tix4ly	Bunun için {p} gerekir, ama makinesi yalnızca {m} verir. Bu kadar hatveyle makine bu kadar hızlı dönemezdi.
+fj25m6	Rıhtıma bağlıyken gemi hareket edemez: kayma %100, çekiş büyük ve gücün hiçbiri yararlı değil. Yalnızca su hareket eder.
+1edj3ms	Bir şey gemiyi geri tutuyor: daha yavaş gidiyor, kayma artıyor ve su kanatlarla daha büyük bir açıyla karşılaşıyor.
+b3lwg0	Neredeyse hiç kayma yok mu? Gemi suyu peşinden sürükler, bu yüzden pervane zaten onunla birlikte hareket eden suda çalışır. O suya göre kayma çok daha büyüktür.
+1h144j7	Büyük hatve aynı hız için daha az tur ister. 13 knotu bir küçük, bir de büyük hatveyle bulmayı dene ve gücü karşılaştır.
+by394p	İlerleme sayısı: J = v_a / (n · D) = {va} / ({n} × {D}) = {J}. Suyun bir turda kaç pervane çapı ilerlediğini söyler.
+1rjnrzw	Bu tür pervaneyle yapılan deneyler, bu J ve hatve için K_T = {KT} ve K_Q = {KQ} veriyor.
+1t17du1	İtme: T = K_T · ρ · n² · D⁴ = {T} kN, ρ = {r} t/m³ ile.
+hk50bo	Tork ve güç: Q = K_Q · ρ · n² · D⁵ = {Q} kN·m ve P = 2π · n · Q = {P}.
+bz2ls	İtmeye dönüşen pay: η = J · K_T / (2π · K_Q) = {e}.
+4cpdmi	Dene: hatve ve kayma
+13rkpe9	Pervanenin hatvesini ve devrini seç. Laboratuvar, itmenin direnci tam dengelediği hızı bulur; kaymayı ve sudaki kanadı gösterir. Sonra geminin işini zorlaştır.
+14zfmbi	Gemi
+19ysqgx	Temiz tekne, sakin deniz
+16af43t	Kirli tekne, baş rüzgârı
+1odvvc5	Rıhtıma bağlı
+1374pqi	Pervanenin hatvesi
+nyiabs	Dakikadaki tur sayısı
+1srvhw7	Pervanenin bir turu
+96wjzb	Kanadın kesiti
+17jx85x	Sonuçlar
+6ikol4	Pervane 6,2 m çapında ve dört kanatlı. İtmesi ve torku, tasarımcıların hâlâ kullandığı model havuzu deneylerinden, Wageningen B serisinden gelir. Gemi, hız laboratuvarındaki 180 m'lik dökme yük gemisidir. Laboratuvar her hızda 0,30 iz katsayısı ve 0,20 itme azalması kullanır. Kavitasyon hesaba katılmaz.
+9o7h5a	Su geri çekilmeseydi pervanenin bir turda ne kadar ilerleyeceği; tahtadaki bir vida gibi. Piç de denir.
+mbpqox	Hatve ile geminin pervanenin bir turunda gerçekten aldığı yol arasındaki fark, yüzde olarak.
+a9dlf4	Pervanenin kıçı yana itmesi. En güçlü olduğu an geri gidiştir; tek pervaneli gemilerin çoğunda kıç o zaman iskeleye kayar.
+1bbu8gv	Pervanenin çevresinde, düşük hızda fazladan çekiş veren halka. Römorkörlerde ve trol teknelerinde sık görülür.
+1m43eyn	Su akıp geçer

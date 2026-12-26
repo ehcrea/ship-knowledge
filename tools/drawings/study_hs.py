@@ -132,6 +132,16 @@ CHK = {
         ('Two ships are close to each other in thick fog. Which one has right of way?', ['Neither: both go slowly and take care', 'The one on the other\'s starboard side', 'The one that sounds her signal first'],
          'The order of who gives way counts only for ships that can see each other.'),
     ],
+    'propeller': [
+        ('A propeller has a pitch of 5 m. In one turn the ship moves 4.5 m. How large is the slip?', ['10%', '50%', '90%'],
+         'Half a metre of the 5 m is missing, and 0.5 ÷ 5 is 10%.'),
+        ('A ship sails into a strong headwind with the same turns of the propeller. What happens to the slip?', ['It grows, because she sails more slowly', 'It shrinks, because the blades push harder', 'It stays the same, like the pitch'],
+         'The pitch and the turns stay the same, but the ship moves less far in each turn.'),
+        ('Why is a blade steeper near the hub than at the tip?', ['There it goes round more slowly', 'There the water is under more pressure', 'There it must be stronger to carry the load'],
+         'Every part moves the same way ahead in one turn, but near the hub it goes round a smaller circle.'),
+        ('A tug tows a heavy ship slowly. Which propeller helps her most?', ['A large one inside a nozzle', 'A small one that turns very fast', 'A waterjet at the stern'],
+         'At low speed much water, pushed gently, gives the most pull, and the nozzle adds to it.'),
+    ],
     'propulsion': [
         ('Why does a ship move forward when the propeller pushes water aft?', ['The water pushes the propeller forward with an equal force', 'The water closes in behind the stern and pushes her along', 'The water thrown aft pushes on the water behind her'],
          'Every push has an equal and opposite push back: that reaction is the thrust.'),
@@ -329,6 +339,7 @@ PHYS = {
     'cargo': ('Archimedes\' principle', 'A floating body pushes aside its own weight of water. Load 1,000 tonnes of cargo and the ship sinks until she pushes aside 1,000 tonnes more water.'),
     'loadline': ('Density', 'Density is mass divided by volume. Sea water (about 1.025 t/m³) is denser than fresh water (1.000 t/m³), so the same ship has to push aside more volume of fresh water, and floats deeper.'),
     'hogsag': ('Forces on a beam', 'A plank resting on two supports bends down in the middle: its top is squeezed and its bottom stretched. A hull bends the same way, with the water as the support.'),
+    'propeller': ('Lift, momentum and efficiency', 'A blade makes lift like a wing: it bends the flow of water, and the water pushes back. Seen as a whole, thrust is the mass of water pushed each second times the speed it gains. The energy left in that water grows with the square of the speed. So it is better to push much water gently than little water fast.'),
     'propulsion': ('Newton\'s third law', 'Every force has an equal and opposite force. The propeller pushes water back, and the water pushes the propeller, and the ship, forward.'),
     'locks': ('Water finds its own level', 'Connected water flows from high to low until both levels are equal. That is why the chamber fills from the higher canal with no pump.'),
     'corrosion': ('Oxidation and the reactivity series', 'Rust forms when iron reacts with oxygen and water. Zinc is higher in the reactivity series than iron, so it reacts first and protects the steel. Two metals in salt water also form a simple battery, like a lemon with a nail and a copper coin in it.'),
@@ -406,6 +417,13 @@ PREP = {
         ('Waypoint', 'A point on the route where the course changes.'),
         ('Current', 'Water that flows. It carries the ship along, whatever way she points.'),
         ('Course over the ground', 'The direction in which the ship really moves, with wind and current included.'),
+    ],
+    'propeller': [
+        ('Hub', 'The middle of the propeller, where the blades meet the shaft.'),
+        ('Diameter', 'The width of the circle that the tips of the blades draw.'),
+        ('Wake', 'The water that the hull drags along with her. The propeller works in it.'),
+        ('Lift', 'The force on a wing or blade at right angles to the flow.'),
+        ('Coefficient', 'A number without a unit. It lets you use tests with a small model for a large propeller.'),
     ],
     'propulsion': [
         ('Pitch', 'How far a propeller would move in one turn if the water were solid, like a screw in wood.'),
