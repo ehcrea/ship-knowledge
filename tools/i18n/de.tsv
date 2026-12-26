@@ -6331,3 +6331,166 @@ oikor2	Sonar und Unterwassertelefon
 1y9rjhy	Das Sonar zeigt den Grund und Hindernisse jenseits des Lichts. Funkwellen kommen durch Meerwasser kaum hindurch, darum spricht das Boot über Schall mit dem Mutterschiff.
 a2e923	Hebepunkte
 1emg4x2	Starke Ösen für die Anschlagseile des Krans. Das Mutterschiff hebt das Boot daran ins Wasser und zurück an Deck.
+1fjrhvq	Wie ein Tauchboot taucht
+11mssv8	Schwimmend neben dem Mutterschiff
+1cjlp1n	Ein Kran setzt das Tauchboot ins Wasser. Die Ballasttanks in den seitlichen Schwimmern sind voller Luft, darum schwimmt es wie ein Boot, mit der Luke über Wasser. Es wiegt 8 Tonnen, also schiebt es 8 Tonnen Wasser beiseite. Das ist das archimedische Prinzip, und es gilt für jedes Schiff. Der Pilot schließt die Luke und prüft Funk, Luft und Dichtungen.
+m4jiu1	Das Wasser hereinlassen
+1c8dpay	Der Pilot öffnet Ventile oben auf den Ballasttanks. Die Luft entweicht, und durch Öffnungen unten kommt Wasser herein. Jetzt ist das Boot etwas schwerer als das Wasser, das es beiseiteschiebt, und sinkt langsam. Die Öffnungen bleiben offen, darum drückt das Wasser im Tank genauso stark wie draußen. Deshalb können Ballasttanks leicht und dünn sein.
+1cmtok1	Still schweben
+qh70mr	Jetzt macht der kleine Regeltank die Feinarbeit. Er nimmt etwas Wasser auf oder pumpt etwas hinaus, bis das Boot genau so viel wiegt wie das Wasser, das es beiseiteschiebt. Dann sinkt es nicht und steigt nicht und kann neben einem Riff stehen bleiben. Kleine Antriebe gleichen den Rest aus. Salzwasser trägt etwa 200 kg mehr als Süßwasser, darum wird das Boot für jedes Meer neu austariert.
+j81tlg	Unter Druck
+1wu1cso	Alle 10 m Wasser bringen etwa 1 bar mehr. In 300 m Tiefe drückt das Wasser auf diese 2,1-m-Kugel mit dem Gewicht von etwa 1.065 Tonnen. In einer Kugel verteilt sich diese Last gleichmäßig auf die ganze Wand. Eine flache Wand würde sich nach innen biegen. Darum sitzen Menschen in einer Kugel oder in einer Röhre mit runden Enden. Die Bälle links zeigen, wie dieselbe Luft auf dem Weg nach unten zusammengedrückt wird.
+39950o	Atmen bei normalem Druck
+ffb1ba	In der Kugel bleibt der Druck wie an der Oberfläche. Flaschen geben Sauerstoff dazu: Die Regeln rechnen mit etwa 28 Litern pro Stunde und Person. Ein Ventilator bläst die Luft durch einen Stoff, der CO₂ aufnimmt, denn zu viel davon ist gefährlich. Wer mit Flasche taucht, atmet Luft mit dem Druck des Wassers und muss nach einem langen oder tiefen Tauchgang langsam auftauchen, mit Pausen. Diese Besatzung kann direkt nach oben.
+1gwgqbl	Immer ein Weg nach oben
+3fhwqd	Der Pilot pumpt Wasser aus dem Regeltank und lässt das Boot von den Antrieben nach oben schieben. Nahe der Oberfläche bläst Druckluft die Ballasttanks leer. Und wenn der ganze Strom ausfällt, löst der Pilot ein schweres Gewicht, und das Boot steigt von selbst. Diese Wege hängen nicht voneinander ab, also kann ein einzelner Fehler es nicht unten halten. Hängt es in einem Netz oder Wrack fest, gibt Luft für etwa 96 Stunden den Helfern Zeit.
+qivv7o	Mutterschiff
+ym9e81	voller Luft
+l3awbw	Es schwimmt
+1h8o0v	Luft entweicht
+g8zuj4	Unten offen
+bpzgao	(vergrößert)
+10433k	Etwas rein oder raus
+zauodo	0 m: 1 bar
+vfne3y	100 m: 11 bar
+15d6z6s	200 m: 21 bar
+1wf3efq	300 m: 31 bar
+dfx82b	Eine Kugel verteilt
+1a7ae5v	die Last gleichmäßig
+6uitz	Flache Wände
+pmggyc	biegen sich ein
+ne5n4t	Taucher müssen
+vp8j0	langsam auftauchen
+sbcz2r	Innen normaler Druck
+1j9sga8	Sauerstoff hinein
+i8xxv1	CO₂ heraus
+1u4gtsm	1 Antriebe
+13e18nt	2 Luft in
+u9xyr9	die Tanks
+ik0rts	3 Gewicht abwerfen
+1ufz429	R. C. Smith and K. S. Baker, Optical properties of the clearest natural waters, Applied Optics 20 (1981)
+81jdz1	Wie schnell jede Lichtfarbe im klarsten Meerwasser schwächer wird; im Tiefenlabor verwendet.
+r6a6su	Ein Tauchboot mit einer durchsichtigen Kugel von {D} m Breite taucht in Meerwasser von {r} kg/m³ auf {z} m. Mit dem Gewicht von wie vielen Tonnen drückt das Wasser auf den Kreis, den du von einer Seite siehst? Nimm g = {g} m/s².
+1q05b56	Druck: {r} × {g} × {z} = {p} MPa.
+rev6pl	Fläche des Kreises: π/4 × {D}² = {A} m².
+1w8ym7y	Kraft: {p} × {A} = {F} MN.
+12w0ess	Als Gewicht: {F} × 1000 ÷ {g} = {m} t.
+z8ubt	Dieselbe Kraft drückt auch von der anderen Seite, darum schiebt sie das Boot nicht weg. Sie presst die Wand zusammen.
+13yuogc	Ein Tauchboot von {m} t schwebt still in Süßwasser ({a} kg/m³). Jetzt taucht es in Wasser von {b} kg/m³. Wie viele Kilo Wasser muss der Regeltank zusätzlich aufnehmen, damit es wieder still schwebt?
+12ksebt	Es schiebt {k} ÷ {a} = {V} m³ Wasser beiseite.
+1xqgfoe	Im Salzwasser wiegt dieses Volumen {V} × {b} = {L} kg.
+1ctpr3a	Der Auftrieb ist um {L} − {k} = {d} kg gewachsen, also muss das Boot {d} kg Wasser aufnehmen.
+ph0de	Ein beladenes Schiff merkt dasselbe: Im Meer schwimmt es etwas höher als im Fluss.
+1di7q91	Ein Tauchboot schiebt {V} m³ Meerwasser beiseite ({r} t/m³). Mit Besatzung und leerem Regeltank wiegt es {M} t. Wie viele Liter Meerwasser muss der Regeltank aufnehmen, damit es still schwebt?
+1s3hcyw	Auftrieb: {V} × {r} = {L} t.
+1om55z	Fehlendes Gewicht: {L} − {M} t = {d} kg.
+1h65oka	Ein Liter Meerwasser wiegt {r} kg: {d} ÷ {r} = {x} Liter.
+h5sriv	Ein Gast, der 20 kg mehr wiegt, ändert das Ergebnis. Darum fragt der Pilot vor dem Tauchgang nach dem Gewicht von allen.
+1318siu	Ein Tauchboot hat {n} Menschen an Bord und muss Sauerstoff für {h} Stunden dabeihaben. Die Regeln rechnen mit {u} Litern pro Stunde und Person bei normalem Druck. Die Flaschen werden auf {P} bar gefüllt. Wie viele Liter müssen die Flaschen zusammen fassen?
+111dxjo	Sauerstoff: {n} × {h} × {u} = {O} Liter bei normalem Druck.
+7bmc36	Bei {P} bar braucht dasselbe Gas etwa {P}-mal weniger Platz: {O} ÷ {P} = {x} Liter.
+1vklo9n	Das ist etwas zu einfach: Eine Flasche lässt sich nicht ganz leeren, und Gas unter hohem Druck verhält sich nicht ideal. Echte Tauchboote haben mehr dabei.
+i0tgik	rot
+jc9giz	orange
+1let6x	gelb
+b5mm4	grün
+10cd4ul	blau
+beefd8	Im klarsten Meerwasser wird Licht einer Farbe ({c}) mit K = {K} pro Meter schwächer. Der Anteil, der in der Tiefe z übrig ist, beträgt e^(−K × z). In welcher Tiefe sind noch {P} % übrig?
+18m5i4c	{P} % sind übrig, wenn e^(−K × z) = {P} ÷ 100.
+1vt46o6	Also K × z = ln(100 ÷ {P}) = {n}.
+1aeox0q	z = {n} ÷ {K} = {x} m.
+1clxy4b	Rot verschwindet zuerst, Blau kommt am tiefsten. Darum sieht das tiefe Meer blau aus, und darum haben Taucher und Tauchboote Lampen dabei.
+7091dn	Warum darf ein Ballasttank dünn sein, während die Besatzung in einer starken Kugel sitzt?
+ijkhbj	Der Tank ist unten offen, das Wasser drückt auch innen
+lmiz6n	Der Tank ist voller Luft, und diese trägt die Last
+1l6q565	Der Tank sitzt tiefer, wo das Wasser weniger drückt
+hskg6e	Bei gleichem Druck auf beiden Seiten muss die Wand des Tanks fast nichts tragen.
+1n841ea	Das Boot sinkt sehr langsam, aber der Pilot will still schweben. Was hilft?
+14kgb0y	Mehr Wasser in den Regeltank lassen
+bgg3a	Etwas Wasser aus dem Regeltank pumpen
+1ij1wc5	Die Ventile der Ballasttanks öffnen
+1mrf97e	Das Boot ist etwas zu schwer. Weniger Wasser im Regeltank macht es leichter, bis Gewicht und Auftrieb gleich sind.
+17pdcrj	Wie stark drückt das Wasser in 200 m Tiefe, zusätzlich zum Luftdruck?
+e5ruwb	Mit etwa 2 bar
+11m5z4r	Mit etwa 200 bar
+1mr6hx3	Mit etwa 20 bar
+wfnlu3	Alle 10 m bringen etwa 1 bar mehr, also bringen 200 m etwa 20.
+oha0l9	Warum darf diese Besatzung direkt nach oben, wer tief mit Flasche taucht aber nicht?
+4uo99d	Sie atmet Luft bei normalem Druck
+1et8p7v	Sie hat viel mehr Sauerstoff dabei
+1imr5js	Sie steigt langsamer als beim Flaschentauchen
+13b2nh5	Ihr Körper hat nie zusätzliches Gas aufgenommen, weil sich der Druck in der Kugel nicht geändert hat.
+1f7is1m	Druck im Wasser
+15ablk0	Wasser drückt mit dem Gewicht des ganzen Wassers darüber: Druck ist Dichte mal g mal Tiefe. Wie breit das Meer ist, spielt keine Rolle, nur wie tief du bist. Der Druck wirkt in jede Richtung, auch nach oben. Unter einem Körper ist er etwas höher als darüber, und dieser Unterschied ist der Auftrieb, den Archimedes gefunden hat.
+3kpbgf	Der Druck des Wassers nach oben auf alles, was darin ist. Er ist so groß wie das Gewicht des beiseitegeschobenen Wassers.
+v8lf9k	Hier: ein Boot genau so schwer machen wie das Wasser, das es beiseiteschiebt.
+1uy6o9t	Ventil
+1r44hqg	Ein Hahn, der ein Rohr oder eine Öffnung öffnet oder schließt.
+3ccet7	Ein kleiner Propeller, der ein Fahrzeug nach oben, unten oder zur Seite schiebt.
+oxr0cd	K_c, z_d
+1i88vjm	wie schnell eine Lichtfarbe schwächer wird (pro Meter) und Tiefe (m)
+1l6boe7	V_o, n_p, t_h, P_o
+18aokhc	Volumen der Sauerstoffflaschen (Liter), Menschen an Bord, Stunden und Druck in den Flaschen (bar)
+yktngl	Tauchboote
+1ya8ck3	Druck und Kraft auf eine Kugel
+11xt7zz	p = ρ · g · z_d
+1c7s27y	Kraft = p · π/4 · D²
+xffyjm	Eine Wassersäule von einem Quadratmeter und der Tiefe z_d hat die Masse ρ · z_d, und ihr Gewicht ruht auf diesem Quadratmeter. Auf eine Kugel wirkt der Druck überall senkrecht zur Wand. Zähle nur die Anteile zusammen, die in eine Richtung zeigen: Übrig bleibt der Druck mal der Kreis, den du von dieser Seite siehst.
+1y7cdvv	Wasser im Regeltank zum Schweben
+9lb19k	Regelwasser (t) = ρ · ∇ − Masse ohne Regelwasser
+zqjqqn	Das Boot schwebt still, wenn seine Masse gleich der des beiseitegeschobenen Wassers ist, ρ · ∇. Eine Änderung Δρ der Dichte ändert den Auftrieb um Δρ · ∇, darum muss es in salzigerem oder süßerem Wasser neu austariert werden.
+nvtp3s	Sauerstoff als Reserve
+1o1327k	V_o = 28.3 · n_p · t_h / P_o
+12qctz	Die IMO-Richtlinien rechnen mit 28,3 Litern pro Stunde und Person bei normalem Druck. Bei P_o bar braucht dasselbe Gas etwa P_o-mal weniger Platz. Gas, das in der Flasche bleibt, ist nicht berücksichtigt.
+18b1zm6	Licht unter Wasser
+suu13q	übriges Licht = e^(−K_c · z_d)
+1aho0g4	Jeder Meter Wasser nimmt denselben Anteil des Lichts weg, das ihn erreicht. Das ergibt eine Exponentialkurve, wie bei etwas, das jedes Jahr denselben Prozentsatz verliert. K_c ist je nach Farbe sehr verschieden.
+19d4ccc	Rot
+vrisqz	Orange
+1ofl561	Gelb
+1azd270	Grün
+1svzzzh	Blau
+1k91psu	Das Boot schwebt still
+14cuvz1	Das Boot sinkt
+14x2gtr	Das Boot steigt
+m3bp68	Das Tauchboot in {z} m Tiefe. {w}.
+19lcs43	Druck des Wassers
+137bddg	Mit der Luft darüber
+fy4sej	Kraft auf die Kugel
+ou3zni	Das ist das Gewicht von
+ta2hlx	Ein Liter Luft von oben wird zu
+lktzck	Gewicht des Bootes
+md0yb5	Auftrieb
+7ghijr	Gewicht und Auftrieb sind gleich. Die letzten paar Kilo können die Antriebe ausgleichen.
+1c2ptv8	Das Boot ist {k} kg zu schwer. Pumpe etwas Wasser aus dem Regeltank.
+108fz27	Das Boot ist {k} kg zu leicht, also steigt es. Das klappt auch ganz ohne Strom.
+lreut9	Das Boot ist {k} kg zu leicht. Lass etwas Wasser in den Regeltank.
+1p7siz	Süßwasser ist leichter, darum trägt es etwa 200 kg weniger. Dieselbe Füllung passt nicht mehr.
+1pj5jvp	Hier unten ist fast nur blaues Licht übrig. Ohne Lampen sieht ein roter Fisch schwarz aus.
+tg5lvq	Das rote Licht ist so gut wie weg: Ein roter Fisch sieht fast schwarz aus. Das Licht der Lampen bringt die Farben zurück.
+1czr7hs	Druck: p = ρ · g · z = {r} × {g} × {z} ÷ 1000 = {p} kPa, also {b} bar.
+ezxuky	Der Kreis, den du beim Blick auf die Kugel siehst, hat π/4 × D² = {A} m². Die Kraft darauf ist p × Fläche = {F} MN.
+n5u5s1	Auftrieb: Das Boot schiebt {V} m³ Wasser beiseite, und das wiegt {V} × {r} = {L} kg.
+1bidx2d	Gewicht: Boot, Besatzung und {l} Liter im Regeltank wiegen zusammen {W} kg.
+mb1zcv	Licht: Der übrige Anteil des roten Lichts ist e^(−K × z), mit K = {k} pro Meter: {T}.
+raixy8	Probier es aus: bis 300 m Tiefe
+11gbyif	Wähle eine Tiefe und sieh, was das Wasser mit Druck, Licht und Farben macht. Finde dann heraus, mit wie viel Wasser im Regeltank das Boot still schwebt, zuerst im Meer und dann in einem See.
+7v8l4z	Das Wasser
+8xnd8y	Im Meer
+xv0oeg	In einem See
+116jetl	Gewicht abwerfen
+zdtw6w	Wasser im Regeltank
+2pa3f5	Farben, die vom Tageslicht übrig sind
+1y6up19	Das Boot und seine Gewichte sind Beispiele: 8 Tonnen, ein Regeltank von 300 Litern und ein Abwurfgewicht von 250 kg. Das Licht gilt für das klarste Ozeanwasser, in den meisten Meeren verschwinden die Farben also früher. Dass Wasser und Boot in der Tiefe etwas zusammengedrückt werden, ist nicht berücksichtigt.
+1y1yg6s	Tauchboot (Submersible)
+sook1o	Ein kleines Fahrzeug, das unter Wasser arbeitet und ein Mutterschiff braucht, das es trägt, ins Wasser setzt, wieder herausholt und in der Nähe bleibt. Ein U-Boot kann allein fahren.
+1fv58t	Druckkörper
+1hbgfbr	Die starke Hülle eines U-Boots oder Tauchboots, die den Druck des Wassers von den Menschen innen fernhält. Die beste Form ist eine Kugel.
+s0sh6f	Ein schweres Gewicht unter einem Tauchboot, das der Pilot lösen kann. Ohne dieses Gewicht ist das Boot leichter als das Wasser und steigt auf, auch ohne Strom.
+1jxsrek	Dekompression
+1rq62es	Langsam von hohem zu normalem Druck zurückkehren, damit das Gas, das der Körper beim Tauchen aufgenommen hat, ohne Blasen entweichen kann.
+1io7l32	Kraft auf jeden Quadratmeter. Oft in Bar angegeben: Die Luft um uns drückt mit etwa 1 bar.
+zbmbch	Kleiner Antrieb
+1up09c5	Tauchtiefe
+1e3250g	Hier unten ist fast nur blaues Licht übrig. Der rote Fisch im Lampenlicht ist rot, derselbe Fisch daneben sieht schwarz aus.
+uy52ed	Das rote Licht ist so gut wie weg. Vergleiche die beiden roten Fische: Nur das Licht der Lampen bringt die Farbe zurück.

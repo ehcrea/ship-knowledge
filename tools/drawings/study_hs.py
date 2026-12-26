@@ -142,6 +142,16 @@ CHK = {
         ('Two ships are close to each other in thick fog. Which one has right of way?', ['Neither: both go slowly and take care', 'The one on the other\'s starboard side', 'The one that sounds her signal first'],
          'The order of who gives way counts only for ships that can see each other.'),
     ],
+    'dive': [
+        ('Why can a ballast tank be thin, while the crew sit in a strong sphere?', ['The tank is open below, so water presses inside too', 'The tank is filled with air, which carries the load', 'The tank sits lower, where the water presses less'],
+         'With equal pressure on both sides, the wall of the tank has almost nothing to carry.'),
+        ('She sinks very slowly, but the pilot wants to hang still. What helps?', ['Taking more water into the trim tank', 'Pumping some water out of the trim tank', 'Opening the valves of the ballast tanks'],
+         'She is a little too heavy. Less water in the trim tank makes her lighter, until weight and lift are equal.'),
+        ('How strongly does the water press at 200 m, above the pressure of the air?', ['With about 2 bar', 'With about 200 bar', 'With about 20 bar'],
+         'Every 10 m adds about 1 bar, so 200 m adds about 20.'),
+        ('Why may this crew come straight up, while a deep diver may not?', ['They breathe air at normal pressure', 'They carry much more oxygen along', 'They rise more slowly than a diver does'],
+         'Their bodies never took up extra gas, because the pressure in the sphere did not change.'),
+    ],
     'propeller': [
         ('A propeller has a pitch of 5 m. In one turn the ship moves 4.5 m. How large is the slip?', ['10%', '50%', '90%'],
          'Half a metre of the 5 m is missing, and 0.5 ÷ 5 is 10%.'),
@@ -355,6 +365,7 @@ PHYS = {
     'cargo': ('Archimedes\' principle', 'A floating body pushes aside its own weight of water. Load 1,000 tonnes of cargo and the ship sinks until she pushes aside 1,000 tonnes more water.'),
     'loadline': ('Density', 'Density is mass divided by volume. Sea water (about 1.025 t/m³) is denser than fresh water (1.000 t/m³), so the same ship has to push aside more volume of fresh water, and floats deeper.'),
     'hogsag': ('Forces on a beam', 'A plank resting on two supports bends down in the middle: its top is squeezed and its bottom stretched. A hull bends the same way, with the water as the support.'),
+    'dive': ('Pressure in water', 'Water presses with the weight of all the water above it: pressure is density times g times depth. It does not matter how wide the sea is, only how deep you are. The pressure works in every direction, also upwards. Below a body it is a little higher than above it, and that difference is the lift that Archimedes found.'),
     'propeller': ('Lift, momentum and efficiency', 'A blade makes lift like a wing: it bends the flow of water, and the water pushes back. Seen as a whole, thrust is the mass of water pushed each second times the speed it gains. The energy left in that water grows with the square of the speed. So it is better to push much water gently than little water fast.'),
     'propulsion': ('Newton\'s third law', 'Every force has an equal and opposite force. The propeller pushes water back, and the water pushes the propeller, and the ship, forward.'),
     'locks': ('Water finds its own level', 'Connected water flows from high to low until both levels are equal. That is why the chamber fills from the higher canal with no pump.'),
@@ -447,6 +458,13 @@ PREP = {
         ('Waypoint', 'A point on the route where the course changes.'),
         ('Current', 'Water that flows. It carries the ship along, whatever way she points.'),
         ('Course over the ground', 'The direction in which the ship really moves, with wind and current included.'),
+    ],
+    'dive': [
+        ('Pressure', 'Force on each square metre. It is often given in bar: the air around us presses with about 1 bar.'),
+        ('Buoyancy', 'The upward push of the water on everything in it. It is as large as the weight of the water pushed aside.'),
+        ('Trim', 'Here: making a craft exactly as heavy as the water she pushes aside.'),
+        ('Valve', 'A tap that opens or closes a pipe or an opening.'),
+        ('Small thruster', 'A small propeller that pushes a craft up, down or sideways.'),
     ],
     'propeller': [
         ('Hub', 'The middle of the propeller, where the blades meet the shaft.'),

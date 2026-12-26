@@ -1,6 +1,6 @@
 # Plan: an exploration submersible and the ocean below
 
-Written on 26 December 2026. Session 1 (the vehicle in 2D and 3D, with her page) is built; sessions 2 to 5 are not. It adds one vehicle, two lessons and a dive in "Set sail!".
+Written on 26 December 2026. Session 1 (the vehicle in 2D and 3D, with her page) and session 2 (the lesson on diving, with the depth lab) are built; sessions 3 to 5 are not. It adds one vehicle, two lessons and a dive in "Set sail!".
 The rules of [PLAN_SHIPS_2D_3D.md](PLAN_SHIPS_2D_3D.md) and [PLAN_SET_SAIL.md](PLAN_SET_SAIL.md) still apply.
 
 ## 1. Why
@@ -135,11 +135,13 @@ An earlier lesson added about 27 kB to the first page, so the numbers are based 
 - Reef manta ray, deepest known dive 672 m: [Lassauce and others, 2020](https://research.mantatrust.org/lassauce-et-al-2020)
 - Cold-water coral, 39 to 3,380 m; Røst Reef at 300 to 400 m: [Wikipedia](https://en.wikipedia.org/wiki/Lophelia)
 
+- How fast each colour of light fades in the clearest sea water: Smith and Baker, Applied Optics 20 (1981), table 1. 1% of red light is left at about 13 m, 1% of blue at about 260 m
+- Oxygen: 28.3 litres an hour for each person, 18 to 23% in the cabin, at most 0.5% CO₂: [comparison of standards, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11499119/)
+- Not confirmed: how much a craft of this size can trim (the lab calls its 300 litres an example) and how the oxygen supply is controlled (left out)
+
 **Still open, to be checked before it is written on the site**
 - the depth of the thermocline: sources differ (200 to 1,000 m, or to 1,500 m), and it changes with place and season
 - a typical depth for hydrothermal vents, and how deep green turtles dive
-- how fast each colour of light disappears
-- how much a craft of this size can trim, and how its oxygen supply is controlled
 - average salinity from a first-hand source
 
 What cannot be confirmed is left out.

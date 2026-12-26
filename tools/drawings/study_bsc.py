@@ -94,6 +94,8 @@ SYMBOLS = [
     ('s_t, n_l', 'distance between the tracks of a search (nautical miles) and number of legs (an even number)'),
     ('P_s, r_s', 'power of a sender (W) and distance to it (m)'),
     ('t_e, c', 'time until the echo is back (s) and speed of light (m/s)'),
+    ('K_c, z_d', 'how fast one colour of light fades (per metre) and depth (m)'),
+    ('V_o, n_p, t_h, P_o', 'volume of the oxygen bottles (litres), people on board, hours, and pressure in the bottles (bar)'),
     ('H, e', 'energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)'),
 ]
 
@@ -336,6 +338,20 @@ SHEET = [
         ('Field far from a ship', ['B₂ = B₁ · (r₁ / r₂)³'],
          'From far away a ship looks like one small magnet with two poles. Their fields nearly cancel, and what is left falls with the third power of the distance. It holds from about one ship length away.',
          'magnet'),
+    ]),
+    ('Submersibles', [
+        ('Pressure and force on a sphere', ['p = ρ · g · z_d', 'force = p · π/4 · D²'],
+         'A column of water one metre square and z_d deep has the mass ρ · z_d, and its weight rests on that square metre. On a sphere the pressure works at right angles to the wall everywhere. Add up only the parts that point one way, and what is left is the pressure times the circle you see from that side.',
+         'dive'),
+        ('Trim water for hanging still', ['trim water (t) = ρ · ∇ − mass without trim water'],
+         'She hangs still when her mass equals that of the water she pushes aside, ρ · ∇. A change of density Δρ changes the lift by Δρ · ∇, so she must be trimmed again in water that is more or less salt.',
+         'dive'),
+        ('Oxygen in reserve', ['V_o = 28.3 · n_p · t_h / P_o'],
+         'The IMO guidelines count on 28.3 litres an hour for each person at normal pressure. At P_o bar the same gas takes about P_o times less room. Gas that stays behind in the bottle is left out.',
+         'dive'),
+        ('Light under water', ['light left = e^(−K_c · z_d)'],
+         'Every metre of water takes away the same part of the light that reaches it. That gives an exponential curve, just as with a thing that loses the same percentage every year. K_c differs a lot from colour to colour.',
+         'dive'),
     ]),
     ('Fuel and emissions', [
         ('CO₂ of a voyage', ['CO₂ = m · c', 'heavy fuel oil: c = 3.114', 'LNG: c = 2.750', 'methanol: c = 1.375'],

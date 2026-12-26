@@ -6331,3 +6331,166 @@ oikor2	Sonar en onderwatertelefoon
 1y9rjhy	De sonar toont de bodem en obstakels voorbij het licht. Radiogolven komen nauwelijks door zeewater, dus ze praat met het moederschip via geluid.
 a2e923	Hijspunten
 1emg4x2	Sterke ogen voor de stroppen van de kraan. Het moederschip zet haar zo in het water en tilt haar weer aan dek.
+1fjrhvq	Hoe een duikboot duikt
+11mssv8	Drijvend naast het moederschip
+1cjlp1n	Een kraan zet de duikboot in het water. De ballasttanks in de drijvers aan de zijkanten zitten vol lucht, dus ze drijft als een gewone boot, met haar luik boven water. Ze weegt 8 ton, dus ze duwt 8 ton water opzij. Dat is de wet van Archimedes, en die geldt voor elk schip. De piloot sluit het luik en controleert de radio, de lucht en de afdichtingen.
+m4jiu1	Het water binnenlaten
+1c8dpay	De piloot opent kleppen boven op de ballasttanks. De lucht ontsnapt, en door openingen onderin komt water binnen. Nu is ze iets zwaarder dan het water dat ze opzij duwt, en zakt ze langzaam. De openingen blijven open, dus het water in een tank drukt even hard als het water erbuiten. Daarom kunnen ballasttanks licht en dun zijn.
+1cmtok1	Stil blijven hangen
+qh70mr	Nu doet de kleine trimtank het fijne werk. Die neemt een beetje water in of pompt een beetje weg, tot ze precies evenveel weegt als het water dat ze opzij duwt. Dan zakt ze niet en stijgt ze niet, en kan ze stilhangen bij een rif. Kleine schroeven corrigeren de rest. Zout water draagt ongeveer 200 kg meer dan zoet water, dus voor elke zee wordt ze opnieuw getrimd.
+j81tlg	Onder druk
+1wu1cso	Elke 10 m water voegt ongeveer 1 bar toe. Op 300 m drukt het water op deze bol van 2,1 m met het gewicht van ongeveer 1.065 ton. In een bol verdeelt die last zich gelijk over de hele wand. Een vlakke wand zou naar binnen buigen. Daarom zitten mensen in een bol, of in een buis met ronde uiteinden. De ballen links laten zien hoe dezelfde lucht op weg naar beneden wordt samengeperst.
+39950o	Ademen bij normale druk
+ffb1ba	In de bol blijft de druk zoals aan de oppervlakte. Flessen voegen zuurstof toe: de regels rekenen op ongeveer 28 liter per uur per persoon. Een ventilator blaast de lucht door een stof die CO₂ opneemt, want te veel daarvan is gevaarlijk. Een duiker ademt lucht met dezelfde druk als het water. Na een lange of diepe duik moet een duiker langzaam omhoog, met stops. Deze bemanning kan rechtstreeks naar boven.
+1gwgqbl	Altijd een weg omhoog
+3fhwqd	De piloot pompt trimwater weg en laat de schroeven haar omhoog duwen. Dicht bij de oppervlakte blaast perslucht de ballasttanks leeg. En valt alle stroom uit, dan laat de piloot een zwaar gewicht los en drijft ze vanzelf omhoog. Deze manieren hangen niet van elkaar af, dus één storing kan haar niet beneden houden. Zit ze vast in een net of een wrak, dan geeft lucht voor ongeveer 96 uur helpers de tijd.
+qivv7o	Moederschip
+ym9e81	vol lucht
+l3awbw	Ze drijft
+1h8o0v	Lucht ontsnapt
+g8zuj4	Open aan de onderkant
+bpzgao	(vergroot)
+10433k	Een beetje in of uit
+zauodo	0 m: 1 bar
+vfne3y	100 m: 11 bar
+15d6z6s	200 m: 21 bar
+1wf3efq	300 m: 31 bar
+dfx82b	Een bol verdeelt
+1a7ae5v	de last gelijk
+6uitz	Vlakke wanden
+pmggyc	buigen naar binnen
+ne5n4t	Een duiker moet
+vp8j0	langzaam omhoog
+sbcz2r	Binnen normale druk
+1j9sga8	Zuurstof erin
+i8xxv1	CO₂ eruit
+1u4gtsm	1 Schroeven
+13e18nt	2 Lucht in
+u9xyr9	de tanks
+ik0rts	3 Gewicht loslaten
+1ufz429	R. C. Smith and K. S. Baker, Optical properties of the clearest natural waters, Applied Optics 20 (1981)
+81jdz1	Hoe snel elke kleur licht verdwijnt in het helderste zeewater; gebruikt in het dieptelab.
+r6a6su	Een duikboot met een doorzichtige bol van {D} m breed duikt naar {z} m in zeewater van {r} kg/m³. Met het gewicht van hoeveel ton drukt het water op de cirkel die je van één kant ziet? Neem g = {g} m/s².
+1q05b56	Druk: {r} × {g} × {z} = {p} MPa.
+rev6pl	Oppervlak van de cirkel: π/4 × {D}² = {A} m².
+1w8ym7y	Kracht: {p} × {A} = {F} MN.
+12w0ess	Als gewicht: {F} × 1000 ÷ {g} = {m} t.
+z8ubt	Dezelfde kracht drukt ook van de andere kant, dus ze wordt niet weggeduwd. De wand wordt samengedrukt.
+13yuogc	Een duikboot van {m} t hangt stil in zoet water ({a} kg/m³). Nu duikt ze in water van {b} kg/m³. Hoeveel kilo extra trimwater heeft ze nodig om weer stil te hangen?
+12ksebt	Ze duwt {k} ÷ {a} = {V} m³ water opzij.
+1xqgfoe	In het zoute water weegt dat volume {V} × {b} = {L} kg.
+1ctpr3a	De opwaartse kracht is met {L} − {k} = {d} kg gegroeid, dus ze moet {d} kg water innemen.
+ph0de	Een geladen schip merkt hetzelfde: op zee drijft het iets hoger dan op een rivier.
+1di7q91	Een duikboot duwt {V} m³ zeewater opzij ({r} t/m³). Met haar bemanning en een lege trimtank weegt ze {M} t. Hoeveel liter zeewater moet de trimtank innemen om haar stil te laten hangen?
+1s3hcyw	Opwaartse kracht: {V} × {r} = {L} t.
+1om55z	Ontbrekend gewicht: {L} − {M} t = {d} kg.
+1h65oka	Eén liter zeewater weegt {r} kg: {d} ÷ {r} = {x} liter.
+h5sriv	Een bezoeker die 20 kg meer weegt, verandert het antwoord. Daarom vraagt de piloot vóór de duik naar ieders gewicht.
+1318siu	Een duikboot heeft {n} mensen aan boord en moet zuurstof voor {h} uur bij zich hebben. De regels rekenen op {u} liter per uur per persoon, bij normale druk. De flessen worden gevuld tot {P} bar. Hoeveel liter moet de inhoud van de flessen samen zijn?
+111dxjo	Zuurstof: {n} × {h} × {u} = {O} liter bij normale druk.
+7bmc36	Bij {P} bar neemt hetzelfde gas ongeveer {P} keer minder ruimte in: {O} ÷ {P} = {x} liter.
+1vklo9n	Dit is iets te eenvoudig: een fles kan niet helemaal leeg, en gas onder hoge druk gedraagt zich niet ideaal. Echte duikboten nemen meer mee.
+i0tgik	rood
+jc9giz	oranje
+1let6x	geel
+b5mm4	groen
+10cd4ul	blauw
+beefd8	In het helderste zeewater verdwijnt licht van één kleur ({c}) met K = {K} per meter. Het deel dat op diepte z over is, is e^(−K × z). Op welke diepte is er nog {P}% over?
+18m5i4c	Er is {P}% over als e^(−K × z) = {P} ÷ 100.
+1vt46o6	Dus K × z = ln(100 ÷ {P}) = {n}.
+1aeox0q	z = {n} ÷ {K} = {x} m.
+1clxy4b	Rood verdwijnt het eerst en blauw komt het diepst. Daarom ziet de diepe zee er blauw uit, en daarom hebben duikers en duikboten lampen bij zich.
+7091dn	Waarom mag een ballasttank dun zijn, terwijl de bemanning in een sterke bol zit?
+ijkhbj	De tank is onderaan open, dus water drukt ook binnen
+lmiz6n	De tank zit vol lucht, en die lucht draagt de last
+1l6q565	De tank zit lager, waar het water minder drukt
+hskg6e	Met gelijke druk aan beide kanten hoeft de wand van de tank bijna niets te dragen.
+1n841ea	Ze zakt heel langzaam, maar de piloot wil stil blijven hangen. Wat helpt?
+14kgb0y	Meer water in de trimtank laten
+bgg3a	Wat water uit de trimtank pompen
+1ij1wc5	De kleppen van de ballasttanks openen
+1mrf97e	Ze is iets te zwaar. Minder water in de trimtank maakt haar lichter, tot gewicht en opwaartse kracht gelijk zijn.
+17pdcrj	Hoe hard drukt het water op 200 m, boven op de luchtdruk?
+e5ruwb	Met ongeveer 2 bar
+11m5z4r	Met ongeveer 200 bar
+1mr6hx3	Met ongeveer 20 bar
+wfnlu3	Elke 10 m voegt ongeveer 1 bar toe, dus 200 m ongeveer 20.
+oha0l9	Waarom mag deze bemanning rechtstreeks omhoog, en een diepe duiker niet?
+4uo99d	Ze ademen lucht van normale druk
+1et8p7v	Ze hebben veel meer zuurstof bij zich
+1imr5js	Ze stijgen langzamer dan een duiker
+13b2nh5	Hun lichaam nam nooit extra gas op, want de druk in de bol veranderde niet.
+1f7is1m	Druk in water
+15ablk0	Water drukt met het gewicht van al het water erboven: druk is dichtheid maal g maal diepte. Het maakt niet uit hoe breed de zee is, alleen hoe diep je bent. De druk werkt in elke richting, ook omhoog. Onder een voorwerp is hij iets hoger dan erboven, en dat verschil is de opwaartse kracht die Archimedes vond.
+3kpbgf	De duw omhoog van het water op alles wat erin zit. Hij is zo groot als het gewicht van het water dat opzij is geduwd.
+v8lf9k	Hier: een duikboot precies even zwaar maken als het water dat ze opzij duwt.
+1uy6o9t	Klep
+1r44hqg	Een kraan die een pijp of een opening opent of sluit.
+3ccet7	Een kleine schroef die een vaartuig omhoog, omlaag of opzij duwt.
+oxr0cd	K_c, z_d
+1i88vjm	hoe snel één kleur licht verdwijnt (per meter) en diepte (m)
+1l6boe7	V_o, n_p, t_h, P_o
+18aokhc	inhoud van de zuurstofflessen (liter), mensen aan boord, uren, en druk in de flessen (bar)
+yktngl	Duikboten
+1ya8ck3	Druk en kracht op een bol
+11xt7zz	p = ρ · g · z_d
+1c7s27y	kracht = p · π/4 · D²
+xffyjm	Een kolom water van een vierkante meter en z_d diep heeft de massa ρ · z_d, en zijn gewicht rust op die vierkante meter. Op een bol werkt de druk overal loodrecht op de wand. Tel alleen de delen op die één kant op wijzen, en er blijft over: de druk maal de cirkel die je van die kant ziet.
+1y7cdvv	Trimwater om stil te hangen
+9lb19k	trimwater (t) = ρ · ∇ − massa zonder trimwater
+zqjqqn	Ze hangt stil als haar massa gelijk is aan die van het water dat ze opzij duwt, ρ · ∇. Een verandering Δρ van de dichtheid verandert de opwaartse kracht met Δρ · ∇, dus in zouter of zoeter water moet ze opnieuw worden getrimd.
+nvtp3s	Zuurstof in reserve
+1o1327k	V_o = 28.3 · n_p · t_h / P_o
+12qctz	De IMO-richtlijnen rekenen op 28,3 liter per uur per persoon bij normale druk. Bij P_o bar neemt hetzelfde gas ongeveer P_o keer minder ruimte in. Gas dat in de fles achterblijft, is weggelaten.
+18b1zm6	Licht onder water
+suu13q	licht dat over is = e^(−K_c · z_d)
+1aho0g4	Elke meter water neemt hetzelfde deel weg van het licht dat er aankomt. Dat geeft een exponentiële kromme, net als bij iets dat elk jaar hetzelfde percentage verliest. K_c verschilt sterk per kleur.
+19d4ccc	Rood
+vrisqz	Oranje
+1ofl561	Geel
+1azd270	Groen
+1svzzzh	Blauw
+1k91psu	Ze hangt stil
+14cuvz1	Ze zakt
+14x2gtr	Ze stijgt
+m3bp68	De duikboot op {z} m. {w}.
+19lcs43	Druk van het water
+137bddg	Met de lucht erboven
+fy4sej	Kracht op de bol
+ou3zni	Dat is het gewicht van
+ta2hlx	Een liter lucht van boven wordt
+lktzck	Haar gewicht
+md0yb5	Opwaartse kracht
+7ghijr	Gewicht en opwaartse kracht zijn gelijk. De schroeven kunnen de laatste paar kilo corrigeren.
+1c2ptv8	Ze is {k} kg te zwaar. Pomp wat water uit de trimtank.
+108fz27	Ze is {k} kg te licht, dus ze stijgt. Dat werkt ook zonder stroom.
+lreut9	Ze is {k} kg te licht. Laat wat water in de trimtank.
+1p7siz	Zoet water is lichter, dus het draagt ongeveer 200 kg minder. Dezelfde trim klopt niet meer.
+1pj5jvp	Hier is bijna alleen blauw licht over. Zonder haar lampen ziet een rode vis er zwart uit.
+tg5lvq	Het rode licht is zo goed als weg: een rode vis lijkt bijna zwart. Het licht van haar lampen brengt de kleuren terug.
+1czr7hs	Druk: p = ρ · g · z = {r} × {g} × {z} ÷ 1000 = {p} kPa, of {b} bar.
+ezxuky	De cirkel die je ziet als je naar de bol kijkt, is π/4 × D² = {A} m². De kracht erop is p × oppervlak = {F} MN.
+n5u5s1	Opwaartse kracht: ze duwt {V} m³ water opzij, en dat weegt {V} × {r} = {L} kg.
+1bidx2d	Gewicht: duikboot, bemanning en {l} liter trimwater wegen samen {W} kg.
+mb1zcv	Licht: het deel van het rode licht dat over is, is e^(−K × z), met K = {k} per meter: {T}.
+raixy8	Probeer het: tot 300 m diep
+11gbyif	Kies een diepte en kijk wat het water doet met druk, licht en kleuren. Zoek dan hoeveel trimwater haar stil laat hangen, eerst in zee en daarna in een meer.
+7v8l4z	Het water
+8xnd8y	In zee
+xv0oeg	In een meer
+116jetl	Gewicht loslaten
+zdtw6w	Water in de trimtank
+2pa3f5	Kleuren die van het daglicht over zijn
+1y6up19	De duikboot en haar gewichten zijn voorbeelden: 8 ton, een trimtank van 300 liter en een afwerpgewicht van 250 kg. Het licht geldt voor het helderste oceaanwater, dus in de meeste zeeën verdwijnen de kleuren eerder. Dat water en duikboot op diepte iets worden samengedrukt, is weggelaten.
+1y1yg6s	Duikboot (submersible)
+sook1o	Een klein vaartuig dat onder water werkt en een moederschip nodig heeft om haar te vervoeren, in en uit het water te tillen en in de buurt te blijven. Een onderzeeboot kan zelfstandig varen.
+1fv58t	Drukromp
+1hbgfbr	De sterke schil van een onderzeeboot of duikboot die de druk van het water bij de mensen binnen weghoudt. De beste vorm is een bol.
+s0sh6f	Een zwaar gewicht onder een duikboot dat de piloot kan loslaten. Zonder dat gewicht is ze lichter dan het water en drijft ze omhoog, ook zonder stroom.
+1jxsrek	Decompressie
+1rq62es	Langzaam teruggaan van hoge naar normale druk, zodat het gas dat het lichaam van een duiker heeft opgenomen, eruit kan zonder bellen te vormen.
+1io7l32	Kracht op elke vierkante meter. Vaak in bar: de lucht om ons heen drukt met ongeveer 1 bar.
+zbmbch	Kleine schroef
+1up09c5	Duikdiepte
+1e3250g	Hier is bijna alleen blauw licht over. De rode vis in het licht van haar lampen is rood, dezelfde vis ernaast lijkt zwart.
+uy52ed	Het rode licht is zo goed als weg. Vergelijk de twee rode vissen: alleen het licht van haar lampen brengt de kleur terug.

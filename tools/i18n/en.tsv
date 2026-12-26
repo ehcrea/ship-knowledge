@@ -362,6 +362,19 @@ pmtgb3	The stern walks sideways
 17bkfh6	Going astern, most ships with one propeller do not back straight. Seen from astern, their propeller then turns to the left and throws swirling water forward. It hits the hull harder on the starboard side and pushes the stern to port, so the bow swings to starboard. This is called propeller walk. A good master plans for it, and even uses it to turn. Wind, or a ship already turning, can hide it.
 13nifq7	Other ways to push water
 r9gvps	A ring around the propeller, the nozzle, can give up to about 30% more pull at low speed. Tugs and trawlers use it, but above about 10 knots it holds a ship back. A thruster that turns all the way round pushes in any direction, so no rudder is needed. A waterjet sucks water in and shoots it out astern. Fast ferries and rescue boats use it. All of them do the same: push water one way to go the other.
+1fjrhvq	How a submersible dives
+11mssv8	Afloat beside the mother ship
+1cjlp1n	A crane lifts the submersible into the water. The ballast tanks in her side floats are full of air, so she floats like a boat, with her hatch above the water. She weighs 8 tonnes, so she pushes 8 tonnes of water aside. That is Archimedes' principle, and it holds for every ship. The pilot closes the hatch and checks the radio, the air and the seals.
+m4jiu1	Letting the water in
+1c8dpay	The pilot opens valves on top of the ballast tanks. The air escapes, and water comes in through openings below. Now she is a little heavier than the water she pushes aside, and sinks slowly. The openings stay open, so the water inside a tank presses as hard as the water outside. That is why ballast tanks can be light and thin.
+1cmtok1	Hanging still
+qh70mr	Now the small trim tank does the fine work. It takes in a little water, or pumps a little out, until she weighs exactly as much as the water she pushes aside. Then she neither sinks nor rises, and can stop beside a reef. Small thrusters correct the rest. Salt water carries her about 200 kg better than fresh water, so she is trimmed again for every sea.
+j81tlg	Under pressure
+1wu1cso	Every 10 m of water adds about 1 bar. At 300 m the water presses on this 2.1 m sphere with the weight of about 1,065 tonnes. In a sphere that load spreads evenly through the whole wall. A flat wall would bend inwards. That is why people sit in a sphere, or in a tube with round ends. The balls on the left show how the same air is squeezed on the way down.
+39950o	Breathing at normal pressure
+ffb1ba	Inside the sphere the pressure stays as it is at the surface. Bottles add oxygen: the rules count on about 28 litres an hour for each person. A fan blows the air through a material that takes up CO₂, because too much of it is dangerous. A diver breathes air as strongly pressed as the water. After a long or deep dive, a diver must come up slowly, with stops. This crew can come straight up.
+1gwgqbl	Always a way up
+3fhwqd	The pilot pumps out trim water and lets the thrusters push her up. Close to the surface, compressed air blows the ballast tanks empty. And if all power fails, the pilot lets go of a heavy weight, and she floats up by herself. These ways do not depend on each other, so one fault cannot keep her down. If she is caught in a net or a wreck, air for about 96 hours gives helpers time.
 bwoji9	Spaces that kill without warning
 1r6zayx	Air you cannot trust
 2njn4g	Fresh air is 20.9% oxygen. In a closed tank or hold it can be far less, and nobody can see, smell or feel it. Below 16% you think slowly and move clumsily. Below 10% you may pass out, and below 6% you die within minutes. Your body does not warn you, because it feels too much CO₂, not too little oxygen. Many people simply fall down.
@@ -1280,6 +1293,31 @@ prcfr3	a drill for everyone
 1k1a3uh	before anyone boards
 ch8c22	Hook
 v3x7ah	Safety strap
+qivv7o	Mother ship
+ym9e81	full of air
+l3awbw	She floats
+1h8o0v	Air escapes
+g8zuj4	Open below
+1dr2wtr	Trim tank
+bpzgao	(enlarged)
+10433k	A little in or out
+zauodo	0 m: 1 bar
+vfne3y	100 m: 11 bar
+15d6z6s	200 m: 21 bar
+1wf3efq	300 m: 31 bar
+dfx82b	A sphere shares
+1a7ae5v	the load evenly
+6uitz	Flat walls
+pmggyc	bend inwards
+ne5n4t	A diver must
+vp8j0	come up slowly
+sbcz2r	Normal pressure inside
+1j9sga8	Oxygen in
+i8xxv1	CO₂ taken up
+1u4gtsm	1 Thrusters
+13e18nt	2 Air into
+u9xyr9	the tanks
+ik0rts	3 Drop the weight
 zbzpc1	The {ship} is shorter than a bus ({len}).
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
@@ -1790,10 +1828,6 @@ vlvj0h	Planning, laying and repairing cables on the sea floor.
 eqiojj	A safety standard for navy surface ships, based on the IMO rules.
 1yiss13	K. J. Rawson and E. C. Tupper, Basic Ship Theory (Butterworth-Heinemann)
 yqzm0r	Textbook: stability, strength and design of ships, warships included.
-cviyuj	IMO MSC/Circ.981
-n12vdf	Guidelines for the design, construction and operation of passenger submersible craft.
-1q19wft	R. F. Busby, Manned Submersibles (Office of the Oceanographer of the Navy, 1976)
-uh3gu6	Textbook: pressure hulls, ballast, life support and the history of small submersibles.
 ypniv1	R. Burcher and L. Rydill, Concepts in Submarine Design (Cambridge University Press)
 2w48zy	Textbook: hull, buoyancy, propulsion and layout of submarines.
 luc46k	IMO Intact Stability Code 2008 (IS Code), Part A, 2.3
@@ -1824,6 +1858,12 @@ t6iecc	Textbook: propellers, cavitation, noise and vibration.
 yu2015	Steering gear: how fast and how far it must turn the rudder.
 1eye6xm	M. W. C. Oosterveld and P. van Oossanen, Further computer-analyzed data of the Wageningen B-screw series, International Shipbuilding Progress 22 (1975)
 v6ecry	The tests behind the lab: thrust and torque of a whole family of propellers.
+cviyuj	IMO MSC/Circ.981
+n12vdf	Guidelines for the design, construction and operation of passenger submersible craft.
+1q19wft	R. F. Busby, Manned Submersibles (Office of the Oceanographer of the Navy, 1976)
+uh3gu6	Textbook: pressure hulls, ballast, life support and the history of small submersibles.
+1ufz429	R. C. Smith and K. S. Baker, Optical properties of the clearest natural waters, Applied Optics 20 (1981)
+81jdz1	How fast each colour of light fades in the clearest sea water; used in the depth lab.
 1nsks44	IMO Resolution MSC.137(76)
 1jy8ovl	Standards for ship manoeuvrability: turning circle, stopping and keeping course.
 1ml92vm	IACS Unified Requirement A1
@@ -2357,6 +2397,37 @@ xym2i5	Advance number: J = {v} ÷ ({n} × {D}) = {J}.
 92kx8s	η = J × K_T ÷ (2π × K_Q) = {J} × {T} ÷ (2π × {Q}) = {e}.
 sudxks	That is {a}%.
 110ms05	The rest goes into friction on the blades and into water left moving and swirling behind the ship.
+r6a6su	A submersible with a clear sphere {D} m wide dives to {z} m in sea water of {r} kg/m³. With the weight of how many tonnes does the water press on the circle that you see from one side? Take g = {g} m/s².
+1q05b56	Pressure: {r} × {g} × {z} = {p} MPa.
+rev6pl	Area of the circle: π/4 × {D}² = {A} m².
+1w8ym7y	Force: {p} × {A} = {F} MN.
+12w0ess	As a weight: {F} × 1000 ÷ {g} = {m} t.
+z8ubt	The same force presses on the other side too, so it does not push her along. It squeezes the wall.
+13yuogc	A submersible of {m} t hangs still in fresh water ({a} kg/m³). Now she dives in water of {b} kg/m³. How many kilos of extra trim water does she need to hang still again?
+12ksebt	She pushes {k} ÷ {a} = {V} m³ of water aside.
+1xqgfoe	In the salt water that volume weighs {V} × {b} = {L} kg.
+1ctpr3a	The lift has grown by {L} − {k} = {d} kg, so she must take in {d} kg of water.
+ph0de	A loaded ship feels the same: she floats a little higher in the sea than in a river.
+1di7q91	A submersible pushes {V} m³ of sea water aside ({r} t/m³). With her crew and an empty trim tank she weighs {M} t. How many litres of sea water must the trim tank take in to make her hang still?
+1s3hcyw	Lift: {V} × {r} = {L} t.
+1om55z	Missing weight: {L} − {M} t = {d} kg.
+1h65oka	One litre of sea water weighs {r} kg: {d} ÷ {r} = {x} litres.
+h5sriv	A visitor who weighs 20 kg more changes the answer. So the pilot asks for everybody's weight before the dive.
+1m9cxpk	litres
+1318siu	A submersible carries {n} people and must keep oxygen for {h} hours. The rules count on {u} litres an hour for each person, at normal pressure. The bottles are filled to {P} bar. How many litres must the bottles hold together?
+111dxjo	Oxygen: {n} × {h} × {u} = {O} litres at normal pressure.
+7bmc36	At {P} bar the same gas takes about {P} times less room: {O} ÷ {P} = {x} litres.
+1vklo9n	This is a little too simple: a bottle cannot be emptied completely, and gas at high pressure is not perfect. Real craft carry more.
+i0tgik	red
+jc9giz	orange
+1let6x	yellow
+b5mm4	green
+10cd4ul	blue
+beefd8	In the clearest sea water, light of one colour ({c}) fades with K = {K} per metre. The part that is left at depth z is e^(−K × z). At what depth is {P}% left?
+18m5i4c	{P}% is left when e^(−K × z) = {P} ÷ 100.
+1vt46o6	So K × z = ln(100 ÷ {P}) = {n}.
+1aeox0q	z = {n} ÷ {K} = {x} m.
+1clxy4b	Red goes first and blue goes deepest. That is why the deep sea looks blue, and why divers and submersibles carry lamps.
 d007hf	A ballast tank of {V} m³ must be aired before anyone may test it. The fan blows in {Q} m³ an hour, and the ship asks for {n} air changes. How many hours must the fan run?
 16cc03x	Air needed: {V} × {n} = {A} m³.
 2fkv0l	Time: {A} ÷ {Q} = {T} hours.
@@ -2375,7 +2446,6 @@ on45bw	Oxygen gone: {V} − {g} = {r} m³, or {r} × {d} = {m} kg.
 1olfbv5	The room in litres: {V} × {M} = {V} thousand litres.
 u6woyk	Gas: {V} × {M} × {p} ÷ {N} = {L} litres.
 ycc2m5	So little gas in a whole room is enough to be dangerous. At about 100 ppm the nose no longer smells it, and at 500 ppm people collapse within minutes.
-1m9cxpk	litres
 bah0ja	petrol vapour
 1q19ttq	propane
 19mfo2f	methane
@@ -2670,6 +2740,26 @@ tspkto	Neither: both go slowly and take care
 18301jd	The one on the other's starboard side
 1k0tkpe	The one that sounds her signal first
 1rq45et	The order of who gives way counts only for ships that can see each other.
+7091dn	Why can a ballast tank be thin, while the crew sit in a strong sphere?
+lmiz6n	The tank is filled with air, which carries the load
+ijkhbj	The tank is open below, so water presses inside too
+1l6q565	The tank sits lower, where the water presses less
+hskg6e	With equal pressure on both sides, the wall of the tank has almost nothing to carry.
+1n841ea	She sinks very slowly, but the pilot wants to hang still. What helps?
+14kgb0y	Taking more water into the trim tank
+bgg3a	Pumping some water out of the trim tank
+1ij1wc5	Opening the valves of the ballast tanks
+1mrf97e	She is a little too heavy. Less water in the trim tank makes her lighter, until weight and lift are equal.
+17pdcrj	How strongly does the water press at 200 m, above the pressure of the air?
+e5ruwb	With about 2 bar
+11m5z4r	With about 200 bar
+1mr6hx3	With about 20 bar
+wfnlu3	Every 10 m adds about 1 bar, so 200 m adds about 20.
+oha0l9	Why may this crew come straight up, while a deep diver may not?
+4uo99d	They breathe air at normal pressure
+1et8p7v	They carry much more oxygen along
+1imr5js	They rise more slowly than a diver does
+13b2nh5	Their bodies never took up extra gas, because the pressure in the sphere did not change.
 1ftjqc1	A propeller has a pitch of 5 m. In one turn the ship moves 4.5 m. How large is the slip?
 91lba7	50%
 nd2j77	10%
@@ -3067,6 +3157,8 @@ ckje7h	A floating body pushes aside its own weight of water. Load 1,000 tonnes o
 1u7u822	Density is mass divided by volume. Sea water (about 1.025 t/m³) is denser than fresh water (1.000 t/m³), so the same ship has to push aside more volume of fresh water, and floats deeper.
 1m4ygsg	Forces on a beam
 o8crd7	A plank resting on two supports bends down in the middle: its top is squeezed and its bottom stretched. A hull bends the same way, with the water as the support.
+1f7is1m	Pressure in water
+15ablk0	Water presses with the weight of all the water above it: pressure is density times g times depth. It does not matter how wide the sea is, only how deep you are. The pressure works in every direction, also upwards. Below a body it is a little higher than above it, and that difference is the lift that Archimedes found.
 18v038w	Lift, momentum and efficiency
 1txzp5b	A blade makes lift like a wing: it bends the flow of water, and the water pushes back. Seen as a whole, thrust is the mass of water pushed each second times the speed it gains. The energy left in that water grows with the square of the speed. So it is better to push much water gently than little water fast.
 5h7471	Newton's third law
@@ -3194,6 +3286,14 @@ ut0e0u	Microsecond (µs)
 14m61tq	Water that flows. It carries the ship along, whatever way she points.
 4btmyw	Course over the ground
 y63sq3	The direction in which the ship really moves, with wind and current included.
+1io7l32	Force on each square metre. It is often given in bar: the air around us presses with about 1 bar.
+3kpbgf	The upward push of the water on everything in it. It is as large as the weight of the water pushed aside.
+1w6qynd	Trim
+v8lf9k	Here: making a craft exactly as heavy as the water she pushes aside.
+1uy6o9t	Valve
+1r44hqg	A tap that opens or closes a pipe or an opening.
+zbmbch	Small thruster
+3ccet7	A small propeller that pushes a craft up, down or sideways.
 jq4v4c	Hub
 kwc9v7	The middle of the propeller, where the blades meet the shaft.
 s3robe	Diameter
@@ -3529,6 +3629,10 @@ d0r1fz	P_s, r_s
 1gp5h2v	power of a sender (W) and distance to it (m)
 7aadak	t_e, c
 3rs5oa	time until the echo is back (s) and speed of light (m/s)
+oxr0cd	K_c, z_d
+1i88vjm	how fast one colour of light fades (per metre) and depth (m)
+1l6boe7	V_o, n_p, t_h, P_o
+18aokhc	volume of the oxygen bottles (litres), people on board, hours, and pressure in the bottles (bar)
 1idmw6a	H, e
 1f94bda	energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)
 18o0vug	Hydrostatics
@@ -3553,7 +3657,6 @@ ryksv7	Put the underwater hull in a box of the same length, breadth and draught:
 7baxqy	Simpson's first rule
 1k6wtf2	area = h/3 · (y₀ + 4y₁ + 2y₂ + 4y₃ + y₄)
 f5id7h	A parabola is drawn through each group of three points, and the area under a parabola is known exactly: h/3 · (1, 4, 1). Joining the groups gives 1, 4, 2, 4, 1. It needs an odd number of points. For a waterplane given by half-breadths, double the result.
-1w6qynd	Trim
 1cwf8sb	MCTC = Δ · GM_L / (100 · L) ≈ ρ · I_L / (100 · L)
 1u2fj4	change of trim (cm) = w · d / MCTC
 vc6had	Moving a weight w a distance d along the ship gives a trimming moment w·d. She turns about F until the righting moment lengthwise, Δ·GM_L·(trim / L), balances it. For a trim of 1 cm that is Δ·GM_L/(100·L). GM_L is nearly BM_L = I_L/∇, because KB − KG is small beside it.
@@ -3791,6 +3894,20 @@ kp72i	Each short piece of cable adds a little field, and all pieces are at the s
 1swbz15	Field far from a ship
 qgeimm	B₂ = B₁ · (r₁ / r₂)³
 n96kie	From far away a ship looks like one small magnet with two poles. Their fields nearly cancel, and what is left falls with the third power of the distance. It holds from about one ship length away.
+yktngl	Submersibles
+1ya8ck3	Pressure and force on a sphere
+11xt7zz	p = ρ · g · z_d
+1c7s27y	force = p · π/4 · D²
+xffyjm	A column of water one metre square and z_d deep has the mass ρ · z_d, and its weight rests on that square metre. On a sphere the pressure works at right angles to the wall everywhere. Add up only the parts that point one way, and what is left is the pressure times the circle you see from that side.
+1y7cdvv	Trim water for hanging still
+9lb19k	trim water (t) = ρ · ∇ − mass without trim water
+zqjqqn	She hangs still when her mass equals that of the water she pushes aside, ρ · ∇. A change of density Δρ changes the lift by Δρ · ∇, so she must be trimmed again in water that is more or less salt.
+nvtp3s	Oxygen in reserve
+1o1327k	V_o = 28.3 · n_p · t_h / P_o
+12qctz	The IMO guidelines count on 28.3 litres an hour for each person at normal pressure. At P_o bar the same gas takes about P_o times less room. Gas that stays behind in the bottle is left out.
+18b1zm6	Light under water
+suu13q	light left = e^(−K_c · z_d)
+1aho0g4	Every metre of water takes away the same part of the light that reaches it. That gives an exponential curve, just as with a thing that loses the same percentage every year. K_c differs a lot from colour to colour.
 1znnac	Fuel and emissions
 142wmt0	CO₂ of a voyage
 1ke6tlf	CO₂ = m · c
@@ -4132,6 +4249,44 @@ nyiabs	Turns a minute
 96wjzb	The blade, cut through
 17jx85x	Results
 6ikol4	The propeller is 6.2 m wide with four blades. Its thrust and torque come from the Wageningen B series, tests in a towing tank that designers still use. The ship is the 180 m bulk carrier of the speed lab. The lab takes a wake fraction of 0.30 and a thrust deduction of 0.20 at every speed. Cavitation is left out.
+19d4ccc	Red
+vrisqz	Orange
+1ofl561	Yellow
+1azd270	Green
+1svzzzh	Blue
+1k91psu	She hangs still
+14cuvz1	She sinks
+14x2gtr	She rises
+m3bp68	The submersible at {z} m. {w}.
+19lcs43	Pressure of the water
+137bddg	With the air above it
+fy4sej	Force on the sphere
+ou3zni	That is the weight of
+ta2hlx	A litre of air from the surface becomes
+lktzck	Her weight
+md0yb5	Her lift
+7ghijr	Weight and lift are equal. The thrusters can correct the last few kilos.
+1c2ptv8	She is {k} kg too heavy. Pump some water out of the trim tank.
+108fz27	She is {k} kg too light, so she rises. That also works without any power.
+lreut9	She is {k} kg too light. Let some water into the trim tank.
+1p7siz	Fresh water is lighter, so it carries her about 200 kg less. The same trim no longer fits.
+1e3250g	Down here almost only blue light is left. The red fish in her lamp light is red, the same fish beside it looks black.
+uy52ed	The red light is as good as gone. Compare the two red fish: only the light of her lamps brings the colour back.
+1czr7hs	Pressure: p = ρ · g · z = {r} × {g} × {z} ÷ 1000 = {p} kPa, or {b} bar.
+ezxuky	The circle you see when you look at the sphere is π/4 × D² = {A} m². The force on it is p × area = {F} MN.
+n5u5s1	Lift: she pushes {V} m³ of water aside, and that weighs {V} × {r} = {L} kg.
+1bidx2d	Weight: craft, crew and {l} litres of trim water are {W} kg together.
+mb1zcv	Light: the part of the red light that is left is e^(−K × z), with K = {k} per metre: {T}.
+raixy8	Try it: down to 300 m
+11gbyif	Choose a depth and see what the water does to pressure, light and colours. Then find the amount of trim water that makes her hang still, first in the sea and then in a lake.
+7v8l4z	The water
+8xnd8y	In the sea
+xv0oeg	In a lake
+116jetl	Drop the weight
+1up09c5	Diving depth
+zdtw6w	Water in the trim tank
+2pa3f5	Colours left from daylight
+1y6up19	The craft and her weights are examples: 8 tonnes, a trim tank of 300 litres and a drop weight of 250 kg. Light is taken for the clearest ocean water, so in most seas the colours fade sooner. The small squeeze of water and craft at depth is left out.
 qsectb	Handling a ship
 9q2gnl	Cargo and stability
 1c643yw	Building and upkeep
@@ -4653,6 +4808,14 @@ gjzrt1	A small device for the liferaft. When an X-band radar touches it, it answ
 mbpqox	The difference between the pitch and how far the ship really moves in one turn of the propeller, in percent.
 a9dlf4	The sideways push of a propeller on the stern. It is strongest going astern, and most ships with one propeller then swing their stern to port.
 1bbu8gv	A ring around a propeller that gives extra pull at low speed. Tugs and trawlers often have one.
+1y1yg6s	Submersible
+sook1o	A small craft that works under water and needs a mother ship to carry her, lift her in and out and stay near. A submarine can sail by herself.
+1fv58t	Pressure hull
+1hbgfbr	The strong shell of a submarine or submersible that keeps the pressure of the water away from the people inside. The best shape is a sphere.
+1vchfw4	Drop weight
+s0sh6f	A heavy weight under a submersible that the pilot can let go. Without it she is lighter than the water and floats up, even without power.
+1jxsrek	Decompression
+1rq62es	Coming back slowly from high to normal pressure, so that the gas taken up by a diver's body can leave it without forming bubbles.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”
@@ -5479,7 +5642,6 @@ ncqoej	Outer panels
 xwxtc5	Light panels that give her a smooth outside and protect the equipment. They are not watertight: water flows in and out through the slots, so the pressure cannot crush them.
 7z4cad	Side floats with ballast tanks
 9so1nl	At the surface these tanks hold air and carry her high in the water. To dive, the valves on top let the air out and water comes in from below.
-1dr2wtr	Trim tank
 15nc1z5	A small, strong tank. By letting in or pumping out a little water, the pilot makes her exactly as heavy as the water she pushes aside. Then she neither sinks nor rises.
 1gngdbq	Batteries
 20fl47	Battery cells in strong tubes. They feed the thrusters, the lamps and the equipment for a dive of several hours.
@@ -5487,7 +5649,6 @@ kt71uq	Main thrusters
 157fjom	Two electric propellers at the stern. Together they push her ahead or astern; one stronger than the other turns her.
 5l4jt4	Upright and side thrusters
 d38nnc	Upright propellers move her up and down, and one in a tunnel moves her sideways. So she can stay still in front of something, even in a light current.
-1vchfw4	Drop weight
 fw3njv	A heavy block that hangs from a hook under the sphere. In an emergency the pilot lets it go, and she rises by herself, even without power.
 mz68zl	Oxygen and air bottles
 62vb7d	Oxygen for the crew to breathe, and compressed air to blow the water out of the ballast tanks.
