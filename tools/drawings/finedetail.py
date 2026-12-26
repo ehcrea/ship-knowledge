@@ -8,6 +8,8 @@ Run it after changes to a side view and before home.py, which copies the contain
 import pathlib
 import re
 
+import polish
+
 import detail as D
 
 P = pathlib.Path(__file__).resolve().parents[2] / 'design' / 'project' / 'Main.dc.html'
@@ -133,6 +135,27 @@ def tanker():
     return {'in': er, 'over': h + deck + pipes + man + winch(905, 148) + bitts(936, 146) + bitts(66, 160)}
 
 
+def uptake_in(x, y0, y1):
+    """The exhaust pipe inside the hull, from the engine to the deck."""
+    return f'<path d="M{x} {y0} V{y1}" stroke="{N}" stroke-width="7"></path><path d="M{x} {y0} V{y1}" stroke="{STEEL}" stroke-width="5"></path><path d="M{x - 4.5} {y1 + 14} h9 M{x - 4.5} {y1 + 34} h9" stroke="{N}" stroke-width="1"></path>'
+
+
+def bulk():
+    # holds filled to a wide heap, a ladder and frames in each; hatch coamings and ribs; the floors of the engine room
+    t = ''
+    for k in range(7):
+        a = 232 + 88 * k; top = 176 if k % 2 == 0 else 188
+        t += f'<path d="M{a} 266 V{top + 28} L{a + 34} {top + 4} Q{a + 42} {top - 1} {a + 50} {top + 4} L{a + 84} {top + 28} V266 Z" fill="#8B7B66" stroke="{N}" stroke-opacity=".5" stroke-width="1"></path>'
+        t += f'<path d="M{a + 43} {top + 1} L{a + 50} {top + 4} L{a + 84} {top + 28} V266 H{a + 62} Q{a + 66} {top + 40} {a + 43} {top + 1} Z" fill="{N}" fill-opacity=".13"></path>'
+        t += '<path d="' + ' '.join(f'M{a + 8 + (j * 29 + k * 13) % 70} {top + 50 + (j * 17) % (212 - top)} h{2 + j % 3}' for j in range(16)) + f'" stroke="{N}" stroke-opacity=".35" stroke-width="1.5" stroke-linecap="round"></path>'
+        t += '<path d="' + ' '.join(f'M{a + q} 148 V{top + 12}' for q in (22, 62)) + f'" stroke="{N}" stroke-opacity=".12" stroke-width="3"></path>'
+        t += f'<path d="M{a + 4} 148 V{top + 25} M{a + 9} 148 V{top + 21} ' + ' '.join(f'M{a + 4} {y} h5' for y in range(153, top + 21, 6)) + f'" stroke="{STEEL}" stroke-width="1"></path>'
+        t += '<path d="' + ' '.join(f'M{a + 8 + q} 125 v12' for q in (8, 17, 26, 42, 51, 60)) + f'" stroke="{N}" stroke-opacity=".3" stroke-width="1.2"></path><path d="M{a + 4} 141 h76" stroke="{STEEL}" stroke-width="2.4"></path>'
+    er = platform(74, 206, 176, (82, 112)) + platform(74, 206, 201, (82,)) + uptake_in(192, 218, 148)
+    h = floors(66, 170, (76, 94, 112)) + door(72, 140) + door(157, 140) + buoy(112, 131) + buoy(128, 131)
+    return {'over': t + er + bottomfloors(246, 846, 268, 16, (740,)) + h + winch(906, 126) + bitts(938, 126) + bitts(66, 140)}
+
+
 def vlcc():
     # inside: web frames, a ladder, the suction pipe and heating coils in every tank, the floors of the double bottom, levels in the engine room
     t = ''
@@ -142,7 +165,7 @@ def vlcc():
         t += f'<path d="M{x + 7} 167 V266 M{x + 12} 167 V266 ' + ' '.join(f'M{x + 7} {y} h5' for y in range(172, 266, 6)) + f'" stroke="{STEEL}" stroke-width="1"></path>'
         t += f'<path d="M{x + 107} 160 V262 M{x + 101} 262 h12 M{x + 98} 266 h18" stroke="{STEEL}" stroke-width="2.6"></path><path d="M{x + 18} 264 ' + ' '.join('q4 -5 8 0' for _ in range(9)) + f'" stroke="{RED}" stroke-width="1.5" fill="none"></path>'
     t += '<path d="' + ' '.join(f'M{x} 269 V285' for x in range(256, 846, 20) if abs(x - 740) > 14) + f'" stroke="{INK}" stroke-opacity=".45" stroke-width="1.6"></path>'
-    t += f'<path d="M76 196 H172 M98 218 H122 M156 218 H172" stroke="{GREY}" stroke-width="2.4"></path>' + rail(76, 172, 195, 8, GREY) + f'<rect x="82" y="184" width="22" height="11" rx="1.5" fill="#5E7F6A" stroke="{N}" stroke-width=".9"></rect><rect x="134" y="184" width="22" height="11" rx="1.5" fill="#5E7F6A" stroke="{N}" stroke-width=".9"></rect>'
+    t += f'<path d="M76 196 H172 M76 217 H172" stroke="{GREY}" stroke-width="2.4"></path>' + rail(76, 172, 195, 8, GREY) + f'<rect x="82" y="184" width="22" height="11" rx="1.5" fill="#5E7F6A" stroke="{N}" stroke-width=".9"></rect><rect x="134" y="184" width="22" height="11" rx="1.5" fill="#5E7F6A" stroke="{N}" stroke-width=".9"></rect>'
     # on deck: tank hatches, pressure valves, winches, the gauge on the manifold, doors, radars, a satellite dome
     o = ''.join(f'<path d="M{x} 160 v-6 h13 v6 Z" fill="{GREY}" stroke="{N}" stroke-width="1"></path><path d="M{x - 2} 154 h17" stroke="{N}" stroke-width="2"></path><path d="M{x + 26} 160 V146" stroke="{PALE}" stroke-width="2.4"></path><circle cx="{x + 26}" cy="145" r="2.8" fill="{RED}" stroke="{N}" stroke-width=".8"></circle>' for x in (262, 384, 640, 780))
     o += winch(448, 160) + winch(706, 160) + winch(905, 149) + bitts(940, 147) + bitts(66, 160) + rail(856, 890, 150) + floors(64, 164, (102, 120, 139)) + door(70, 159) + door(150, 159) + buoy(118, 150) + buoy(142, 150)
@@ -990,14 +1013,16 @@ def hopper():
     walk = rail(312, 832, 130, 9, GREY) + ''.join(f'<path d="M{x} 142 v8" stroke="{GREY}" stroke-width="2"></path>' for x in range(270, 850, 40)) + line('M256 146 H846', RED, 2)
     ho = floors(66, 210, (116,)) + door(66, 126, 6, 13) + buoy(190, 126) + door(180, 78, 6, 13) + dome(104, 52, 4) + rail(150, 206, 96, 8, GREY) + raft(168, 96) + reelh(886, 132)
     ram = ''.join(f'<circle cx="{x}" cy="{y}" r="3.4" fill="{GREY}" stroke="{N}"></circle>' for x, y in ((262, 128), (302, 96), (800, 128), (840, 96)))
-    return {'in': fender(54, 246, 158) + fender(854, 946, 158), 'over': walk + ho + ram}
+    er = platform(74, 216, 190, (84, 116, 148)) + uptake_in(203, 219, 162)
+    sand = '<path d="' + ' '.join(f'M{258 + (j * j * 37 + j * 211) % 582} {182 + (j * j * 13 + j * 53) % 90} h{2 + j % 3}' for j in range(90)) + f'" stroke="{N}" stroke-opacity=".28" stroke-width="1.5" stroke-linecap="round"></path><path d="M252 171 Q420 160 560 168 T848 172" stroke="#7FB3C8" stroke-width="3" stroke-opacity=".8" fill="none"></path>'
+    return {'in': fender(54, 246, 158) + fender(854, 946, 158), 'over': walk + ho + ram + er + sand}
 
 
 def pushboat():
     barge = seams(range(580, 1000, 70), 214, 262) + line('M500 214 H1000', N, 1.2) + bitts(516, 190) + bitts(990, 190) + line('M552 190 v-5 M640 190 v-5 M730 190 v-5 M820 190 v-5 M910 190 v-5', GREY, 3)
     ho = floors(154, 296, (174,)) + door(154, 186, 6, 13) + door(284, 186, 6, 13) + buoy(230, 190) + rail(152, 298, 152, 8, GREY) + vent(180, 152) + uptake(196, 126, 14, 26) + raft(236, 152) + ''.join(f'<path d="M337 {y} h5" stroke="{GREY}" stroke-width="1.4"></path>' for y in range(100, 198, 7)) + line('M342 98 V198', GREY, 1.4)
     wh = door(274, 80, 7, 14) + dome(288, 56, 4) + line('M372 56 v-14', N, 1.6) + rail(262, 398, 98, 7, GREY)
-    return {'in': fender(64, 466, 210), 'over': barge + ho + wh + tyres((350, 385, 420, 455), 218) + bitts(400, 200)}
+    return {'in': fender(64, 466, 210), 'over': barge + ho + wh + tyres((414, 436, 458), 218) + bitts(400, 200)}
 
 
 def fireboat():
@@ -1372,7 +1397,7 @@ def yachtO():
     return teak + pit + wheel + house + winch_ + rails + main + jib_ + line('M500 186 L494 92 M500 186 L494 280', N, 1) + f'<circle cx="500" cy="186" r="8" fill="{GREY}" stroke="{N}" stroke-width="1.4"></circle>'
 
 
-EXTRA = {'vlcc': vlcc, 'capricorn': capricorn, 'lng': lng, 'lpg': lpg, 'reefer': reefer, 'coaster': coaster, 'heavylift': heavylift, 'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso, 'ferry': ferry, 'roro': roro, 'pctc': pctc, 'cruise': cruise, 'cattle': cattle, 'ahts': ahts, 'psv': psv, 'dsv': dsv, 'errv': errv, 'seismic': seismic, 'cableship': cableship, 'research': research, 'jackup': jackup, 'semisub': semisub, 'cranevessel': cranevessel, 'wtiv': wtiv, 'floatingdock': floatingdock}
+EXTRA = {'bulk': bulk, 'vlcc': vlcc, 'capricorn': capricorn, 'lng': lng, 'lpg': lpg, 'reefer': reefer, 'coaster': coaster, 'heavylift': heavylift, 'tug': tug, 'container': container, 'tanker': tanker, 'drillship': drillship, 'pipelay': pipelay, 'fpso': fpso, 'ferry': ferry, 'roro': roro, 'pctc': pctc, 'cruise': cruise, 'cattle': cattle, 'ahts': ahts, 'psv': psv, 'dsv': dsv, 'errv': errv, 'seismic': seismic, 'cableship': cableship, 'research': research, 'jackup': jackup, 'semisub': semisub, 'cranevessel': cranevessel, 'wtiv': wtiv, 'floatingdock': floatingdock}
 TOP = {'vlccT': vlccT, 'tankerT': tankerT, 'capricornT': capricornT, 'lngT': lngT, 'lpgT': lpgT, 'reeferT': reeferT, 'coasterT': coasterT, 'heavyliftT': heavyliftT, 'ferryT': ferryT, 'roroT': roroT}
 OVER = {'capricornT': capricornO, 'lngT': lngO, 'lpgT': lpgO, 'coasterT': coasterO, 'heavyliftT': heavyliftO, 'ferryT': ferryO, 'roroT': roroO, 'pctcT': pctcO, 'cruiseT': cruiseO, 'cattleT': cattleO, 'ahtsT': ahtsO, 'psvT': psvO, 'dsvT': dsvO, 'errvT': errvO, 'seismicT': seismicO, 'drillshipT': drillshipO, 'pipelayT': pipelayO, 'fpsoT': fpsoO, 'cableshipT': cableshipO, 'researchT': researchO, 'jackupT': jackupO, 'semisubT': semisubO, 'cranevesselT': cranevesselO, 'wtivT': wtivO, 'floatingdockT': floatingdockO}      # on top of what stands on deck
 ENDS = {'lngF': lngF, 'lpgF': lpgF, 'lpgR': lpgR, 'reeferF': reeferF, 'coasterF': coasterF, 'heavyliftF': heavyliftF, 'coasterR': coasterR, 'pctcF': pctcF, 'pctcR': pctcR, 'cruiseF': cruiseE, 'cruiseR': cruiseE, 'cattleF': cattleF, 'cattleR': cattleR, 'roroF': roroF, 'roroR': roroR, 'ferryF': ferryF, 'ferryR': ferryR, 'ahtsF': ahtsF, 'ahtsR': ahtsR, 'psvF': offF, 'psvR': psvR, 'dsvF': offF, 'dsvR': dsvR, 'errvF': offF, 'errvR': errvR, 'seismicF': seismicF, 'seismicR': seismicR, 'drillshipF': specF, 'pipelayF': specF, 'pipelayR': pipelayR, 'cableshipF': cableF, 'cableshipR': cableR, 'fpsoF': fpsoF, 'fpsoR': fpsoF, 'researchF': researchF, 'researchR': researchR, 'jackupF': jackupE, 'jackupR': lambda: jackupE(True), 'semisubF': semisubE, 'semisubR': semisubE, 'cranevesselF': cranevesselE, 'cranevesselR': lambda: cranevesselE(True), 'wtivF': wtivE, 'wtivR': lambda: wtivE(True), 'floatingdockF': floatingdockE, 'floatingdockR': floatingdockE}
@@ -1482,7 +1507,9 @@ def top(i, g):
         if w > 40 and h > 50:
             dome = lambda u, v, q: f'<circle cx="{F(u + 1.8)}" cy="{F(v + 2)}" r="{q}" fill="#04121C" fill-opacity=".25"></circle><circle cx="{F(u)}" cy="{F(v)}" r="{q}" fill="{W}" stroke="{N}" stroke-width="1"></circle><circle cx="{F(u - q * .3)}" cy="{F(v - q * .3)}" r="{F(q * .3)}" fill="#FFF"></circle>'
             u = x + w - 15
-            roof = f'<g class="fd-r"><path d="M{F(u)} {F(c - 11)} v22" stroke="{GREY}" stroke-width="3" stroke-linecap="round"></path><circle cx="{F(u)}" cy="{F(c)}" r="2.6" fill="{N}"></circle>' + dome(u, c - h * .27, 4.2) + dome(u, c + h * .27, 3) + '</g>'
+            gear = ''.join(f'<rect x="{F(x + 9)}" y="{F(v)}" width="13" height="9" rx="1.500" fill="{STEEL}" stroke="{N}" stroke-width=".9"></rect><path d="M{F(x + 12)} {F(v + 3)} h7 M{F(x + 12)} {F(v + 6)} h7" stroke="{N}" stroke-width=".9"></path>' for v in (y + 9, y + h - 18)) if i not in ('yachtT', 'cruiseT', 'floatingdockT') else ''
+            gear += f'<path d="M{F(x + 3)} {F(y + h * .3)} H{F(x + w - 26)} M{F(x + 3)} {F(y + h * .7)} H{F(x + w - 26)} M{F(x + w * .62)} {F(y + 3)} V{F(y + h - 3)}" stroke="{N}" stroke-opacity=".16" stroke-width="1"></path>'
+            roof = f'<g class="fd-r">' + gear + f'<path d="M{F(u)} {F(c - 11)} v22" stroke="{GREY}" stroke-width="3" stroke-linecap="round"></path><circle cx="{F(u)}" cy="{F(c)}" r="2.6" fill="{N}"></circle>' + dome(u, c - h * .27, 4.2) + dome(u, c + h * .27, 3) + '</g>'
     g = g[:m.start()] + f'<g class="fd-w"><path d="{m.group(1)}" transform="translate(8 10)" fill="#04121C" fill-opacity=".26"></path></g>' + m.group(0) + f'<g class="fd-m">{out}</g>' + rest
     more = OVER.get(i, str)()
     return g[:g.rindex('</svg>')] + (f'<g class="fd-o">{more}</g>' if more else '') + roof + '</svg>', True
@@ -1512,12 +1539,12 @@ def strip(g):
 
 
 if __name__ == '__main__':
-    s = P.read_text(encoding='utf-8'); done, left, n0 = [], [], len(s)
+    s = polish.plain(P.read_text(encoding='utf-8')); done, left, n0 = [], [], len(s)
 
     def one(m):
-        f = m.group(2)[-1]; g, ok = (top if f == 'T' else fine)(m.group(2), strip(m.group(3))) if f not in 'FR' else ends(m.group(2), strip(m.group(3)))
+        f = m.group(2)[-1]; g, ok = (top if f == 'T' else fine)(m.group(2), polish.shape(m.group(2), strip(m.group(3)))) if f not in 'FR' else ends(m.group(2), polish.shape(m.group(2), strip(m.group(3))))
         (done if ok else left if ok is False else []).append(m.group(2))
         return m.group(1) + g
     s = re.sub(r'(<sc-if value="\{\{is\.(\w+)\}\}"[^>]*>\s*)(<svg.*?</svg>)', one, s, flags=re.S)
-    P.write_text(s, encoding='utf-8')
+    s = polish.finish(s); P.write_text(s, encoding='utf-8')
     print(f'fine detail on {len(done)} side and top views, not on: {" ".join(left)}; {(len(s) - n0) / 1000:+.0f} kB')

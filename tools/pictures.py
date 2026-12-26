@@ -20,7 +20,7 @@ OUT = ROOT / 'pics'
 CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 s = SRC.read_text(encoding='utf-8')
 css = re.search(r'<helmet>(.*?)</helmet>', s, re.S).group(1)
-defs = re.search(r'<!--bd-->.*?<!--end bd-->', s, re.S).group(0)
+defs = ''.join(re.search(f'<!--{k}-->.*?<!--end {k}-->', s, re.S).group(0) for k in ('bd', 'pg'))
 
 # The step whose picture tells the lesson best; the others use step 3.
 STEP = {'lifeboats': 7, 'enclosed': 5, 'propeller': 4, 'radio': 7, 'fire': 7, 'lights': 2, 'cargo': 3, 'stability': 3, 'hydro': 3, 'damage': 1, 'environment': 5, 'tides': 3, 'motions': 4, 'resist': 2, 'loadline': 2, 'helideck': 3, 'materials': 2, 'sailing': 4, 'mooring': 5, 'shipbuild': 4, 'trawl': 3, 'magnet': 4, 'navigation': 6, 'engine': 5}
