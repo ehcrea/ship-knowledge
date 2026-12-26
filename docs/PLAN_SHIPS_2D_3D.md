@@ -124,3 +124,8 @@ the plan is changed before 43 more follow.
 
 Session 1 must come first. Sessions 2 to 9 do not depend on each other. The suggested order puts the best-known ships early.
 A shorter version is sessions 1, 2, 3, 6 and 8: 23 more ships, and the plainest drawings improved.
+
+## 9. After the plan: the finish of the 2D drawings (26 December 2026)
+
+A review of all side, top, front and rear views found flat surfaces, bare holds and roofs, hidden names on the sterns, and mistakes: on twelve ships the propeller stood on top of the engine room. `tools/drawings/polish.py` corrects these and gives all ships the same light. It added 40 kB to the compressed app file, on top of the 65 kB of section 2.
+Still plain: the hulls seen from ahead and astern, which share one simple shape.
