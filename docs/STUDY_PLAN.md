@@ -240,6 +240,19 @@ Built 26 December 2026, as session 2 of [PLAN_SUBMERSIBLE.md](PLAN_SUBMERSIBLE.m
 - **Test:** `tools/tests/dive.test.mjs`.
 - **Still open:** a submersible pilot or engineer should read the lesson; native speakers should read the terms, above all trim tank, drop weight and pressure hull.
 
+## Added after the plan: the ocean below
+
+Built 26 December 2026, as session 3 of [PLAN_SUBMERSIBLE.md](PLAN_SUBMERSIBLE.md). Seven steps (light, warm and cold, salt, sound, the seabed, life without the sun, how we know), a dive past eight animals by day and by night, four worked examples (128 in all), two formulas, four check questions (135 in all) and eight glossary words.
+
+- **Read in the source:** NOAA on the thermocline, 35 g of salt, marine snow, vents (found in 1977), corals (18 °C) and living light (80% of the animals in open water between 200 and 1,000 m); WHOI on the helmet jellyfish; the summary of Lassauce and others (2020) on the manta ray (672 m); Wikipedia on lanternfish lights.
+- **Read in search summaries only:** vents at about 2,100 m and tube worms over 2 m (NOAA), tube worms at 2,000 to 3,000 m (BOEM), about 1,000 years for one round (NOAA), the floats (NOAA, WHOI), depths of the lanternfish (Wikipedia), turtle dives to 44 m (a study at two nesting beaches in Australia), deep plains (a textbook), depth of the Mariana Trench (NOAA).
+- **General knowledge:** the two formulas for the speed of sound (they agree to within 1 m/s down to 1,000 m, and the check value of Mackenzie is met), the average effect of temperature and salt on density, the lamp of the anglerfish, tube worms without a mouth.
+- **Our own example values:** the temperatures of a warm sea, and one depth for each animal within the range given.
+- **Left out, because no source was read:** how much of our oxygen comes from plankton, the salt content of the Mediterranean, the greatest depth of a green turtle.
+- **Cut to stay within 32 kB:** a worked example on marine snow, and glossary entries for ridge and trench, which the lesson explains itself.
+- **Test:** `tools/tests/ocean.test.mjs`.
+- **Still open:** a marine biologist or oceanographer should read the lesson; native speakers should read the names of the animals.
+
 ## Content review of 26 December 2026
 
 Hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claude, not by an independent expert. Four statements were wrong or misleading and are corrected: a radar transponder answers X-band radar only; fishing vessels must not hinder anyone in a narrow channel (Rule 9 (c)); the 7 seconds between waves belong to 16 knots, not 8; VHF reaches about 15 to 20 miles between two large ships, not 20 to 30. The tests now check all four.

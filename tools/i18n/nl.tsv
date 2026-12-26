@@ -121,7 +121,7 @@ bhurdo	Het voorste uiteinde van een schip.
 1obxazl	Achtersteven
 iy23vd	Het achterste uiteinde van een schip. Roer en schroeven zitten meestal hier.
 gkqqzn	Bakboord en stuurboord
-13ab6an	Links en rechts, gezien door iemand aan boord die naar de boeg kijkt. Ze blijven hetzelfde, welke kant je ook op draait. ’s Nachts voert bakboord een rood licht en stuurboord een groen. Stuurboord komt van het oude stuurboord: de stuurriem die aan de rechterkant hing.
+13ab6an	Links en rechts, gezien door iemand aan boord die naar de boeg kijkt. Ze blijven hetzelfde, welke kant je ook op draait. ’s Nachts voert bakboord een rood licht en stuurboord een groen. Stuurboord is de kant (het boord) waar vroeger het stuur zat: een stuurriem die aan de rechterkant hing.
 1kifsbn	Vooruit en achteruit
 8ep3vb	Voorlijk betekent naar de boeg toe, achterlijk naar de achtersteven. Een schip dat vooruit vaart beweegt naar voren; slaat het achteruit, dan beweegt het naar achteren.
 njyg84	Midscheeps
@@ -177,7 +177,7 @@ ct5tqf	Lading
 cqyh94	Ruim
 1u98foh	Een grote laadruimte in de romp, onder het hoofddek.
 1a9s81	Luik
-1vjfff8	De opening in het dek boven een ruim, afgesloten met stalen luikdeksels. De verhoogde rand eromheen is de luikhoofdrand (luiksüll).
+1vjfff8	De opening in het dek boven een ruim, afgesloten met stalen luikdeksels. De verhoogde rand eromheen heet het luikhoofd.
 bpwin9	TEU
 zlj6vs	Twenty-foot equivalent unit: de ruimte van één standaardcontainer van 20 voet. Een schip van 3.604 TEU kan er 3.604 van vervoeren, of ongeveer half zoveel van 40 voet.
 z6uwgq	Ro-ro
@@ -6494,3 +6494,203 @@ zbmbch	Kleine schroef
 1up09c5	Duikdiepte
 1e3250g	Hier is bijna alleen blauw licht over. De rode vis in het licht van haar lampen is rood, dezelfde vis ernaast lijkt zwart.
 uy52ed	Het rode licht is zo goed als weg. Vergelijk de twee rode vissen: alleen het licht van haar lampen brengt de kleur terug.
+1121mpn	De oceaan onder ons
+1ruaqmn	Water slokt licht op, en rood verdwijnt het eerst. Zelfs in de helderste zee is op 13 m nog maar 1% van het rode licht over, en op ongeveer 260 m nog 1% van het blauwe. Tot 200 m ligt de zonlichtzone. Daar leven kleine, zwevende plantjes, en bijna al het leven in zee hangt van ze af. De schemerzone loopt tot 1.000 m. Daaronder ligt de middernachtzone, waar de zon nooit komt.
+1gnb7h1	Warm en koud
+1wla7b	Zon en wind maken bovenin een warme, gemengde laag. Daaronder daalt de temperatuur snel: dat is de thermocline. In een groot deel van de oceaan eindigt die rond 1.000 m. Dieper is het water ongeveer 0 tot 4 °C, zelfs in de tropen. De thermocline heeft geen vaste diepte. Ze verandert met de plaats en het seizoen, en bij de polen is er nauwelijks een.
+idlyg1	Zout
+1p3e0ow	In een kilo zeewater zit ongeveer 35 g zout. Kou maakt water zwaarder, en zout ook. Als de zee bevriest, blijft het meeste zout in het water achter. Dat koude, zoute water zinkt, verspreidt zich langzaam over de bodem en komt ver weg weer omhoog. Eén ronde door alle oceanen duurt ongeveer 1.000 jaar.
+1qtn0u0	Licht verdwijnt binnen een paar honderd meter, maar geluid komt ver. In zee gaat het ongeveer 1.500 m/s, ruim vier keer zo snel als in lucht. Warmte en druk maken het allebei sneller. Daarom is het in veel zeeën rond 1.000 m het langzaamst: te diep voor warmte, niet diep genoeg voor de hoogste druk. Geluid buigt naar die laag toe, blijft erin en kan een hele oceaan oversteken.
+utsp6q	De zeebodem
+u64dir	Rond het land ligt het plat, meestal minder dan 200 m diep. Aan de rand daalt de helling naar de diepe vlakten, ongeveer 4.000 tot 6.000 m onder het oppervlak. Daaruit rijzen onderzeese bergen op, meestal oude vulkanen. Waar twee platen van de aarde uit elkaar gaan, ligt een rug. Waar de ene onder de andere schuift, ligt een trog. De diepste, de Marianentrog, gaat ongeveer 11.000 m diep. De tekening is veel te steil.
+1qjl8ke	Leven zonder zon
+7jaj6q	In 1977 vonden onderzoekers bij de Galápagoseilanden hete bronnen op de zeebodem. Zeewater zakt in spleten, wordt diep in het gesteente verhit en komt er weer uit, soms heter dan 370 °C. Door de hoge druk wordt het geen stoom, zoals aan het oppervlak zou gebeuren. Bacteriën leven van de stoffen in dit water, en kokerwormen en mosselen leven van de bacteriën. De meeste van deze bronnen liggen op ongeveer 2.100 m.
+12j7zpe	Hoe we dit weten
+7zthac	Een schip brengt de zeebodem in kaart met een waaier van geluid. Door de oceanen drijven ongeveer 4.000 meetboeien. Elke tien dagen zakt elke boei naar 2.000 m, meet op weg naar boven temperatuur en zout, en stuurt de getallen via een satelliet. Flessen aan een kabel halen water omhoog, en robots aan een kabel sturen beelden. Toch was in april 2026 nog maar 28,7% van de zeebodem precies in kaart gebracht.
+1dbascw	Zonlichtzone
+10kfyxt	Schemerzone
+12n6b09	Middernachtzone
+1fhgqe6	200 m
+9ilk1j	1.000 m
+1ashv0w	0 m
+h8d5nf	100 m
+1xbbh0h	300 m
+15gok8s	0 °C
+lrqt6d	10 °C
+qvtyj0	20 °C
+13c1k8y	2.000 m
+1ghvb74	1% van elke kleur over
+1ur95cy	Warm en gemengd
+t9umvx	Thermocline:
+69rfb4	snel kouder
+1dj7mzi	Koud en donker,
+k7bsgw	ongeveer 0 tot 4 °C
+ksoexj	1 kg zeewater
+jkb7pn	Ongeveer 35 g
+1k9usqd	daarvan is zout
+jfxu3f	IJs: het zout blijft achter
+1kkal4u	Koud, zout
+hkbqo	water zinkt
+zlbbvz	Eén ronde: circa 1.000 jaar
+329haq	Geluidssnelheid
+ezei8f	Warm: sneller
+1iowo2b	Hoge druk: sneller
+18p6k9o	Hier het langzaamst: geluid blijft erin
+1cv05b7	Plat
+1bn2qw	Helling
+i27bvj	Diepe vlakte
+zcj9zd	Onderzeese berg
+1rcg1zk	Rug
+1akqimf	Trog
+152cy7a	Heter dan 370 °C
+z5armz	Kokerwormen
+17alz54	Bacteriën leven
+1s5c9pt	van chemische stoffen
+1ge0ohq	Zeewater gaat erin
+15pgue1	Een waaier van geluid
+1pib5sm	Een boei
+2hw890	meet
+15lcxn7	Watermonsters
+1cdskmy	Robot aan een kabel
+1q2dcgs	NOAA Ocean Service and Ocean Exploration, Ocean facts
+1jc89iz	Korte, gecontroleerde antwoorden over de thermocline, zout, hete bronnen, zeesneeuw en levend licht (Engels).
+1quc80f	R. H. Stewart, Introduction to Physical Oceanography (Texas A&M University)
+xvby2k	Gratis leerboek: temperatuur, zout, dichtheid, stromingen en geluid in zee.
+7jtj1z	K. V. Mackenzie, Nine-term equation for sound speed in the oceans, Journal of the Acoustical Society of America 70 (1981)
+1s838ka	De formule achter de geluidssnelheid in de duik langs de dieren.
+1o2otgk	Een onderzoeksschip stuurt een geluidspuls naar de zeebodem. De echo is na {T} s terug. Het geluid gaat hier {c} m/s. Hoe diep is de zee?
+he7pb9	Weg van het geluid: {c} × {T} = {x} m.
+1oy5zjp	Dat is heen en terug, dus de diepte is {x} ÷ 2 = {d} m.
+1kt8f48	In diep water duurt één echo vele seconden. Dat is een van de redenen waarom het in kaart brengen van de zeebodem zo langzaam gaat.
+162rbx	Het water is {T} °C op een diepte van {z} m en bevat {S} g zout per kilo. Hoe snel gaat geluid daar? Gebruik c = 1449,2 + 4,6 T − 0,055 T² + 0,00029 T³ + (1,34 − 0,01 T)(S − 35) + 0,016 z.
+1azia16	Warmte: 4,6 T − 0,055 T² + 0,00029 T³ = {a} m/s.
+1wzuihh	Zout: (1,34 − 0,01 T)(S − 35) = {b} m/s.
+1tk3jym	Diepte: 0,016 × {z} = {p} m/s.
+qc8c4w	Samen: {k} + {a} + {b} + {p} = {x} m/s.
+1dd21g	Eén graad rond 5 °C telt even zwaar als ongeveer 250 m diepte. Daarom buigt de thermocline geluid zo sterk af.
+1mybsxn	Oppervlaktewater is {T1} °C met {S1} g zout per kilo. Diep water is {T2} °C met {S2} g. Een kubieke meter wordt ongeveer {u} kg zwaarder voor elke graad kouder, en {v} kg zwaarder voor elke gram zout meer. Hoeveel zwaarder is een kubieke meter van het diepe water, zonder het effect van de druk?
+4a6wtw	Kouder: {dT} × {u} = {a} kg zwaarder.
+9nrb9q	Minder zout: {dS} × {v} = {b} kg lichter.
+1130psn	Samen: {a} − {b} = {x} kg zwaarder.
+79nqpv	Het is maar een paar kilo op meer dan duizend, maar genoeg om de oceaan in lagen te houden. In koud water telt een graad minder, dus dit is een gemiddelde.
+sr5s0r	Een meetboei van {m} kg zweeft vlak onder het oppervlak, waar het water {a} kg/m³ is. Ze moet zweven op 2.000 m, waar het samengeperste water {b} kg/m³ is. Hoeveel milliliter moet haar volume kleiner worden?
+18hcwp6	Volume aan het oppervlak: {m} × 1000 ÷ {a} = {V1} liter.
+1x2wlcv	Volume op 2.000 m: {m} × 1000 ÷ {b} = {V2} liter.
+19zwcn0	Verschil: {V1} − {V2} liter = {x} ml.
+fqa4he	De boei doet dit door olie uit een rubberen blaas aan de buitenkant naar binnen te pompen. Het water perst ook de boei zelf een beetje samen, dus in werkelijkheid heeft de pomp minder te doen.
+1t6490s	Een vlok zeesneeuw zinkt {v} m per dag. De zeebodem ligt op {z} m, en een stroming van {u} cm/s neemt de vlok mee. Hoeveel kilometer verderop komt hij neer?
+1joz8jb	Tijd om te zinken: {z} ÷ {v} = {n} dagen.
+jghbvy	De stroming legt per dag {u} ÷ 100 × {s} ÷ 1000 = {k} km af.
+drj2an	Afstand: {k} × {n} = {x} km.
+l15q2i	Het voedsel van de diepzee groeide dus vaak ergens anders.
+1oqw3n2	Een rode garnaal leeft op 500 m. Hoe ziet een vis hem daar?
+1ayndt9	Felrood, omdat hij afsteekt tegen het blauw
+a595e3	Zwart, omdat daar geen rood licht komt
+1wqgjcq	Blauw, omdat hij het licht van boven weerkaatst
+rsdg3i	Iets ziet er alleen rood uit als er rood licht op valt. Na 13 m is dat bijna allemaal weg.
+1n471xm	Twee waterlagen zijn even zout. Welke ligt onder de andere?
+1j5efwe	De warmste
+144g9nl	De koudste
+lo9sxu	Die er het eerst was
+bin0o5	Koud water is zwaarder, dus het zinkt onder warm water.
+kplvus	Waarom is geluid in veel zeeën rond 1.000 m het langzaamst?
+bnivzl	Het water daar bevat het meeste zout
+o6528f	Het is er koud, en de druk is er nog niet op zijn hoogst
+ve90dd	Er komt geen licht, dus het geluid verliest zijn energie
+15b8h62	Boven die diepte maakt warmte het geluid sneller, eronder doet de druk dat.
+f1m2zw	Waar hangt het leven bij een hete bron op de zeebodem van af?
+y2tgnc	Van planten die het licht van de lava gebruiken
+1jkhb3n	Van vissen die voedsel van boven brengen
+1innesi	Van bacteriën die van chemische stoffen leven
+1daw6kh	Er is geen zonlicht voor planten. De bacteriën halen hun energie uit stoffen in het hete water.
+drx3hn	Dichtheid, lagen en geluid
+k9iqu2	Koud water en zout water hebben meer massa per liter, dus ze liggen onder warm en zoeter water. Het kost energie om zulke lagen te mengen, en daarom blijven ze bestaan. Geluid is een drukgolf. Waar de snelheid met de diepte verandert, buigt de golf naar de langzamere laag, net zoals licht buigt als het van lucht in glas gaat.
+150zatf	Hoeveel massa er in een bepaald volume zit, hier in kilo per kubieke meter.
+gi87tw	Echo
+urf3m6	Geluid dat ergens tegen kaatst en terugkomt.
+1ywfkyn	Water dat stroomt. Het neemt alles mee wat erin drijft of zinkt.
+1702v8j	Plaat
+fwoubz	Een van de enorme stukken waaruit de buitenste schil van de aarde bestaat. Ze bewegen een paar centimeter per jaar.
+dsy6jc	T_s, S_s
+e4jjni	c_s, t_s
+1o03eua	temperatuur van zeewater (°C) en gram zout per kilo
+h2zue3	geluidssnelheid in zeewater (m/s) en tijd tot de echo terug is (s)
+kj90k2	De oceaan
+1owdaiq	Diepte uit een echo
+1wv1y6u	z_d = c_s · t_s / 2
+ppcc7s	Het geluid gaat omlaag en komt terug, dus het legt de diepte twee keer af. c_s is ongeveer 1.500 m/s; voor een precieze diepte wordt het ter plekke gemeten.
+1q9w1yp	Geluidssnelheid in zee
+nfz4mx	c_s = 1449,2 + 4,6 T_s − 0,055 T_s² + 0,00029 T_s³ + (1,34 − 0,01 T_s)(S_s − 35) + 0,016 z_d
+wtry8t	Niet afgeleid maar aangepast aan metingen (Medwin 1975), en goed tot ongeveer 1.000 m. Bovenin maakt warmte het geluid sneller en diep beneden doet de druk dat, dus de laagste snelheid ligt ertussenin.
+1cmlpq1	Zwaarder en lichter zeewater
+c7v3tz	Δρ ≈ −0,17 · ΔT_s + 0,78 · ΔS_s (kg/m³)
+kblrrc	Rond 10 °C en 35 g zout verandert de dichtheid bijna gelijkmatig met temperatuur en zout, dus een rechte lijn is goed genoeg. In water dicht bij het vriespunt telt temperatuur minder. Het effect van de druk is weggelaten.
+1y34y6m	Soepschildpad
+1c7jhdr	Meestal in ondiep water; bij één neststrand zijn duiken tot 44 m gemeten
+7ve3sm	Een volwassen schildpad graast op zeegras. Ze ademt lucht, dus tussen de duiken moet ze naar boven.
+1rhj6mc	Rifvissen en koralen
+1lgza4x	Van het oppervlak tot enkele tientallen meters
+944vgi	Rifkoralen hebben helder, zonnig water van minstens 18 °C nodig, omdat kleine algen in het koraal van licht leven. De vissen vinden voedsel en beschutting tussen de takken.
+1bkq7q8	Rifmanta
+1s661ix	Vaak dicht bij het oppervlak; de diepste gemeten duik is 672 m
+ygc7u3	Ze filtert met haar brede bek plankton uit het water. De diepe duiken waren meestal 's nachts, waarschijnlijk om te eten.
+mp3obc	Koudwaterkoraal
+1q9e6ka	Van 39 tot meer dan 3.000 m; grote riffen voor Noorwegen op 300 tot 400 m
+w3ctk4	Het leeft zonder zonlicht en vangt zijn voedsel uit de stroming. Het groeit heel langzaam, dus een rif dat door een sleepnet is gebroken, heeft heel lang nodig.
+jpbpj9	Lantaarnvis
+gpwsxq	Overdag 300 tot 1.500 m, 's nachts 10 tot 100 m
+m7u40s	Hij stijgt elke avond om te eten en gaat voor het licht wordt weer omlaag. Rijen kleine lichtjes op zijn buik passen bij het licht van boven, zodat jagers onder hem hem nauwelijks zien.
+1tp8fz6	Helmkwal
+1xaiq43	Overdag in de schemerzone, 's nachts hoger
+3j16nh	Zonlicht beschadigt zijn rode kleur, dus hij blijft in het donker. Daar beneden lijkt rood zwart. Als iets hem aanraakt, flitst hij blauwgroen.
+rh20x2	Diepzeehengelvis
+1m9u07i	Van 300 tot 4.000 m
+1kmyoqx	Het vrouwtje draagt een lampje aan een hengel voor haar bek. Bacteriën maken het licht. In het donker lokt het prooien dichterbij.
+1sruj9s	Reuzenkokerwormen
+30hgee	Bij hete bronnen, meestal 2.000 tot 3.000 m diep
+djcyzd	Ze kunnen langer dan 2 m worden en hebben geen mond. Bacteriën in hun lichaam maken voedsel van de stoffen in het hete water.
+1w4omev	Hier is genoeg licht voor planten, dus het meeste voedsel in zee ontstaat hier.
+1ez7k55	Er is een beetje blauw licht, te zwak voor planten. Ongeveer 80% van de dieren in het open water kan hier zelf licht maken.
+u3ey2a	Helemaal geen zonlicht. De meeste dieren leven van zeesneeuw: stukjes dode planten en dieren die van boven naar beneden zinken, vaak wekenlang.
+nob8ey	geen: het is nacht
+1c6lasb	geen
+118nn8n	Zone
+1ujnkyd	Temperatuur
+10wzo8e	Blauw daglicht over
+11vxfyc	Probeer het: een duik langs acht dieren
+16w8rxb	Kies een dier, of verander zelf de diepte. Schakel dan over naar nacht en kijk wie er is verhuisd.
+1isipsa	Dieren
+kcgjh9	Dag
+1vtiyp5	Diepte in zee
+92xvl0	{a} op {z} m.
+1q292yo	De zee op {z} m: {w}.
+1khh1sl	300 m: dieper gaat onze duikboot niet
+14xshzl	De tekening is bovenin uitgerekt en de dieren zijn niet op schaal. De diepten komen uit metingen, maar dieren bewegen, dus elk dier is op één voorbeelddiepte getekend. De temperatuur is een voorbeeld van een warme zee.
+quwh2g	Plankton
+1wom265	Kleine planten en dieren die met het water meedrijven. Bijna al het leven in zee hangt ervan af.
+1v66b91	Thermocline
+n5mhs5	De laag in zee waar de temperatuur snel daalt met de diepte, tussen het warme water bovenin en het koude diepe water.
+7ezk1c	Zoutgehalte
+18tzqpc	Hoeveel zout er in het water zit. In de oceaan is dat ongeveer 35 g per kilo.
+19jljtm	Continentaal plat
+11uywl2	De ondiepe rand van een continent onder zee, meestal minder dan 200 m diep.
+ceo85f	Een berg op de zeebodem die niet tot het oppervlak reikt. De meeste zijn oude vulkanen.
+n9vakx	Mid-oceanische rug
+1thacd0	Een lange bergketen op de zeebodem, waar twee platen van de aarde uit elkaar gaan en nieuw gesteente ontstaat.
+yulgat	Diepzeetrog
+ghyy2r	Een lang, smal en heel diep dal in de zeebodem, waar de ene plaat van de aarde onder de andere schuift.
+u18j0f	Hydrothermale bron
+1h0t5lq	Een hete bron op de zeebodem. Het water voert stoffen uit het gesteente mee, en bacteriën leven daarvan.
+l3y4xs	Bioluminescentie
+veucxr	Licht dat een levend wezen zelf maakt. In de schemerzone kan ongeveer 80% van de dieren in het open water dat.
+1julzo2	Zeesneeuw
+jbkqxt	Stukjes dode planten en dieren die als sneeuw uit het bovenste water zinken. Veel dieren in de diepzee leven ervan.
+vx8zdq	Rond het land ligt het plat, meestal minder dan 200 m diep. Aan de rand daalt de helling naar de diepe vlakten, ongeveer 4.000 tot 6.000 m onder het oppervlak. Daaruit rijzen onderzeese bergen op, meestal oude vulkanen. Waar twee platen van de aarde uit elkaar gaan, ligt een rug. Waar de ene onder de andere schuift, ligt een trog. De diepste, de Marianentrog, gaat ongeveer 11.000 m diep.
+1e3jtw7	T_s, S_s, c_s
+f5pdaj	temperatuur van zeewater (°C), gram zout per kilo en geluidssnelheid (m/s)
+f9gzxv	De tekening is bovenin uitgerekt en de dieren zijn niet op schaal. Ze bewegen, dus elk dier is op een voorbeelddiepte getekend. De temperatuur is een voorbeeld van een warme zee.
+jr8rey	Korte, gecontroleerde antwoorden over de zee (Engels).
+va5ikk	Gratis leerboek over de zee.
+12gyevn	De geluidssnelheid in deze les.
+1409oup	Koud water en zout water hebben meer massa per liter, dus ze liggen onder warm en zoeter water. Geluid is een drukgolf. Waar de snelheid met de diepte verandert, buigt de golf naar de langzamere laag, net zoals licht buigt als het van lucht in glas gaat.
+4cbey4	Een rechte lijn die goed past rond 10 °C en 35 g zout. In water dicht bij het vriespunt telt temperatuur minder. Het effect van de druk is weggelaten.

@@ -95,6 +95,7 @@ SYMBOLS = [
     ('P_s, r_s', 'power of a sender (W) and distance to it (m)'),
     ('t_e, c', 'time until the echo is back (s) and speed of light (m/s)'),
     ('K_c, z_d', 'how fast one colour of light fades (per metre) and depth (m)'),
+    ('T_s, S_s, c_s', 'temperature of sea water (°C), grams of salt in a kilogram, and speed of sound (m/s)'),
     ('V_o, n_p, t_h, P_o', 'volume of the oxygen bottles (litres), people on board, hours, and pressure in the bottles (bar)'),
     ('H, e', 'energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)'),
 ]
@@ -352,6 +353,14 @@ SHEET = [
         ('Light under water', ['light left = e^(−K_c · z_d)'],
          'Every metre of water takes away the same part of the light that reaches it. That gives an exponential curve, just as with a thing that loses the same percentage every year. K_c differs a lot from colour to colour.',
          'dive'),
+    ]),
+    ('The ocean', [
+        ('Speed of sound in the sea', ['c_s = 1449.2 + 4.6 T_s − 0.055 T_s² + 0.00029 T_s³ + (1.34 − 0.01 T_s)(S_s − 35) + 0.016 z_d'],
+         'Not derived but fitted to measurements (Medwin 1975), and good down to about 1,000 m. Warmth makes the sound faster near the surface and pressure makes it faster deep down, so the lowest speed lies in between.',
+         'ocean'),
+        ('Heavier and lighter sea water', ['Δρ ≈ −0.17 · ΔT_s + 0.78 · ΔS_s (kg/m³)'],
+         'A straight line that fits well near 10 °C and 35 g of salt. In water close to freezing, temperature counts for less. The effect of pressure is left out.',
+         'ocean'),
     ]),
     ('Fuel and emissions', [
         ('CO₂ of a voyage', ['CO₂ = m · c', 'heavy fuel oil: c = 3.114', 'LNG: c = 2.750', 'methanol: c = 1.375'],

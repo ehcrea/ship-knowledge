@@ -375,6 +375,21 @@ j81tlg	Under pressure
 ffb1ba	Inside the sphere the pressure stays as it is at the surface. Bottles add oxygen: the rules count on about 28 litres an hour for each person. A fan blows the air through a material that takes up CO₂, because too much of it is dangerous. A diver breathes air as strongly pressed as the water. After a long or deep dive, a diver must come up slowly, with stops. This crew can come straight up.
 1gwgqbl	Always a way up
 3fhwqd	The pilot pumps out trim water and lets the thrusters push her up. Close to the surface, compressed air blows the ballast tanks empty. And if all power fails, the pilot lets go of a heavy weight, and she floats up by herself. These ways do not depend on each other, so one fault cannot keep her down. If she is caught in a net or a wreck, air for about 96 hours gives helpers time.
+1121mpn	The ocean below
+12iob7z	Light
+1ruaqmn	Water swallows light, and red goes first. Even in the clearest sea only 1% of the red light is left at 13 m, and 1% of the blue at about 260 m. Down to 200 m lies the sunlit zone. Tiny floating plants live there, and almost all life in the sea depends on them. The twilight zone goes down to 1,000 m. Below it lies the midnight zone, where the sun never reaches.
+1gnb7h1	Warm and cold
+1wla7b	Sun and wind make a warm, mixed layer on top. Below it the temperature falls quickly: that is the thermocline. In much of the ocean it ends near 1,000 m. Deeper down the water is about 0 to 4 °C, even in the tropics. The thermocline has no fixed depth. It changes with the place and the season, and near the poles there is hardly one.
+idlyg1	Salt
+1p3e0ow	A kilogram of sea water holds about 35 g of salt. Cold makes water heavier, and so does salt. When the sea freezes, most of the salt stays behind in the water. That cold, salty water sinks, spreads slowly along the bottom and comes up again far away. One round through all the oceans takes about 1,000 years.
+1dvvwok	Sound
+1qtn0u0	Light fades within a few hundred metres, but sound travels far. In the sea it goes about 1,500 m/s, more than four times as fast as in air. Warmth and pressure both make it faster. So in many seas it is slowest near 1,000 m: too deep for warmth, not deep enough for the highest pressure. Sound bends towards that layer and stays in it, and can cross a whole ocean.
+utsp6q	The seabed
+vx8zdq	Around the land lies the shelf, mostly less than 200 m deep. At its edge the slope goes down to the deep plains, about 4,000 to 6,000 m below the surface. Seamounts rise from them, and most are old volcanoes. Where two plates of the Earth move apart, there is a ridge. Where one slides under another, there is a trench. The deepest, the Mariana Trench, goes down about 11,000 m.
+1qjl8ke	Life without the sun
+7jaj6q	In 1977 researchers near the Galápagos Islands found hot springs on the seabed. Sea water sinks into cracks, is heated deep in the rock and comes out again, sometimes at more than 370 °C. The high pressure keeps it from turning into steam as it would at the surface. Bacteria live on the chemicals in this water, and tube worms and mussels live on the bacteria. Most of these vents lie at about 2,100 m.
+12j7zpe	How we know
+7zthac	A ship maps the seabed with a fan of sound. About 4,000 floats drift through the oceans. Every ten days each one sinks to 2,000 m, measures temperature and salt on the way up, and sends the numbers by satellite. Bottles on a cable bring water up, and robots on a cable send pictures. Even so, only 28.7% of the seabed had been mapped in detail by April 2026.
 bwoji9	Spaces that kill without warning
 1r6zayx	Air you cannot trust
 2njn4g	Fresh air is 20.9% oxygen. In a closed tank or hold it can be far less, and nobody can see, smell or feel it. Below 16% you think slowly and move clumsily. Below 10% you may pass out, and below 6% you die within minutes. Your body does not warn you, because it feels too much CO₂, not too little oxygen. Many people simply fall down.
@@ -1318,6 +1333,51 @@ i8xxv1	CO₂ taken up
 13e18nt	2 Air into
 u9xyr9	the tanks
 ik0rts	3 Drop the weight
+1dbascw	Sunlit zone
+10kfyxt	Twilight zone
+12n6b09	Midnight zone
+1fhgqe6	200 m
+9ilk1j	1,000 m
+1ashv0w	0 m
+h8d5nf	100 m
+1xbbh0h	300 m
+1ghvb74	1% of each colour left
+1ur95cy	Warm and mixed
+t9umvx	Thermocline:
+69rfb4	quickly colder
+1dj7mzi	Cold and dark,
+k7bsgw	about 0 to 4 °C
+15gok8s	0 °C
+lrqt6d	10 °C
+qvtyj0	20 °C
+13c1k8y	2,000 m
+ksoexj	1 kg of sea water
+jkb7pn	About 35 g
+1k9usqd	of it is salt
+jfxu3f	Ice: the salt stays behind
+1kkal4u	Cold, salty
+hkbqo	water sinks
+zlbbvz	One round: about 1,000 years
+329haq	Speed of sound
+ezei8f	Warm: faster
+1iowo2b	High pressure: faster
+18p6k9o	Slowest here: sound stays in
+1cv05b7	Shelf
+1bn2qw	Slope
+i27bvj	Deep plain
+zcj9zd	Seamount
+1rcg1zk	Ridge
+1akqimf	Trench
+152cy7a	More than 370 °C
+z5armz	Tube worms
+17alz54	Bacteria live
+1s5c9pt	on chemicals
+1ge0ohq	Sea water goes in
+15pgue1	A fan of sound
+1pib5sm	A float
+2hw890	measures
+15lcxn7	Water samples
+1cdskmy	Robot on a cable
 zbzpc1	The {ship} is shorter than a bus ({len}).
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
@@ -1497,7 +1557,6 @@ ra17if	Dawn
 1c4imrh	Midday
 iz6qh4	Dusk
 130fke9	Night
-12iob7z	Light
 2xnnkw	Moderate
 3sm2ze	Strong
 foszvb	Change the view
@@ -1508,7 +1567,6 @@ cruavq	Steer to port
 12b62zz	Steer to starboard
 n5qi7e	Push the bow to port
 1ghq67n	Push the bow to starboard
-1dvvwok	Sound
 1engc7w	Go on
 j4z771	Pause
 16t0irr	Start again
@@ -1864,6 +1922,12 @@ n12vdf	Guidelines for the design, construction and operation of passenger submer
 uh3gu6	Textbook: pressure hulls, ballast, life support and the history of small submersibles.
 1ufz429	R. C. Smith and K. S. Baker, Optical properties of the clearest natural waters, Applied Optics 20 (1981)
 81jdz1	How fast each colour of light fades in the clearest sea water; used in the depth lab.
+1q2dcgs	NOAA Ocean Service and Ocean Exploration, Ocean facts
+jr8rey	Short, checked answers about the sea.
+1quc80f	R. H. Stewart, Introduction to Physical Oceanography (Texas A&M University)
+va5ikk	Free textbook about the sea.
+7jtj1z	K. V. Mackenzie, Nine-term equation for sound speed in the oceans, Journal of the Acoustical Society of America 70 (1981)
+12gyevn	The speed of sound used in this lesson.
 1nsks44	IMO Resolution MSC.137(76)
 1jy8ovl	Standards for ship manoeuvrability: turning circle, stopping and keeping course.
 1ml92vm	IACS Unified Requirement A1
@@ -2428,6 +2492,25 @@ beefd8	In the clearest sea water, light of one colour ({c}) fades with K = {K} p
 1vt46o6	So K × z = ln(100 ÷ {P}) = {n}.
 1aeox0q	z = {n} ÷ {K} = {x} m.
 1clxy4b	Red goes first and blue goes deepest. That is why the deep sea looks blue, and why divers and submersibles carry lamps.
+1o2otgk	A research ship sends a pulse of sound to the seabed. The echo is back after {T} s. Sound travels at {c} m/s here. How deep is the sea?
+he7pb9	Way of the sound: {c} × {T} = {x} m.
+1oy5zjp	That is down and up again, so the depth is {x} ÷ 2 = {d} m.
+162rbx	The water is {T} °C at a depth of {z} m and holds {S} g of salt in a kilogram. How fast is sound there? Use c = 1449.2 + 4.6 T − 0.055 T² + 0.00029 T³ + (1.34 − 0.01 T)(S − 35) + 0.016 z.
+1azia16	Warmth: 4.6 T − 0.055 T² + 0.00029 T³ = {a} m/s.
+1wzuihh	Salt: (1.34 − 0.01 T)(S − 35) = {b} m/s.
+1tk3jym	Depth: 0.016 × {z} = {p} m/s.
+qc8c4w	Together: {k} + {a} + {b} + {p} = {x} m/s.
+1dd21g	One degree near 5 °C counts as much as about 250 m of depth. That is why the thermocline bends sound so strongly.
+1mybsxn	Surface water is {T1} °C with {S1} g of salt in a kilogram. Deep water is {T2} °C with {S2} g. A cubic metre gets about {u} kg heavier for each degree colder, and {v} kg heavier for each gram more salt. How much heavier is a cubic metre of the deep water, without the effect of pressure?
+4a6wtw	Colder: {dT} × {u} = {a} kg heavier.
+9nrb9q	Less salt: {dS} × {v} = {b} kg lighter.
+1130psn	Together: {a} − {b} = {x} kg heavier.
+79nqpv	It is only a few kilos on more than a thousand, but enough to keep the ocean in layers. The effect of one degree is smaller in cold water, so this is an average.
+sr5s0r	A float of {m} kg hangs still near the surface, where the water is {a} kg/m³. It must hang still at 2,000 m, where the pressed water is {b} kg/m³. By how many millilitres must its volume shrink?
+18hcwp6	Volume at the surface: {m} × 1000 ÷ {a} = {V1} litres.
+1x2wlcv	Volume at 2,000 m: {m} × 1000 ÷ {b} = {V2} litres.
+19zwcn0	Difference: {V1} − {V2} litres = {x} ml.
+fqa4he	The float does this by pumping oil from a rubber bladder outside into its body. The water also squeezes the float itself a little, so in reality the pump has less to do.
 d007hf	A ballast tank of {V} m³ must be aired before anyone may test it. The fan blows in {Q} m³ an hour, and the ship asks for {n} air changes. How many hours must the fan run?
 16cc03x	Air needed: {V} × {n} = {A} m³.
 2fkv0l	Time: {A} ÷ {Q} = {T} hours.
@@ -2760,6 +2843,26 @@ oha0l9	Why may this crew come straight up, while a deep diver may not?
 1et8p7v	They carry much more oxygen along
 1imr5js	They rise more slowly than a diver does
 13b2nh5	Their bodies never took up extra gas, because the pressure in the sphere did not change.
+1oqw3n2	A red shrimp lives at 500 m. How does it look to a fish there?
+1ayndt9	Bright red, because it stands out against blue
+a595e3	Black, because no red light gets there
+1wqgjcq	Blue, because it reflects the light from above
+rsdg3i	Something looks red only when red light falls on it. Almost all of that is gone after 13 m.
+1n471xm	Two layers of water are equally salty. Which one lies below the other?
+1j5efwe	The warmer one
+144g9nl	The colder one
+lo9sxu	The one that arrived first
+bin0o5	Cold water is heavier, so it sinks under warm water.
+kplvus	Why is sound slowest near 1,000 m in many seas?
+bnivzl	The water there holds the most salt
+o6528f	It is cold there, and the pressure is not yet at its highest
+ve90dd	No light gets there, so the sound loses its energy
+15b8h62	Warmth makes sound faster above that depth, and pressure makes it faster below.
+f1m2zw	What does life at a hot spring on the seabed depend on?
+y2tgnc	On plants that use the glow of the lava
+1jkhb3n	On fish that bring food from the surface
+1innesi	On bacteria that live on chemicals
+1daw6kh	There is no sunlight for plants. The bacteria take their energy from chemicals in the hot water.
 1ftjqc1	A propeller has a pitch of 5 m. In one turn the ship moves 4.5 m. How large is the slip?
 91lba7	50%
 nd2j77	10%
@@ -3157,6 +3260,8 @@ ckje7h	A floating body pushes aside its own weight of water. Load 1,000 tonnes o
 1u7u822	Density is mass divided by volume. Sea water (about 1.025 t/m³) is denser than fresh water (1.000 t/m³), so the same ship has to push aside more volume of fresh water, and floats deeper.
 1m4ygsg	Forces on a beam
 o8crd7	A plank resting on two supports bends down in the middle: its top is squeezed and its bottom stretched. A hull bends the same way, with the water as the support.
+drx3hn	Density, layers and sound
+1409oup	Cold water and salty water have more mass in every litre, so they lie below warm and fresher water. Sound is a wave of pressure. Where its speed changes with depth, the wave bends towards the slower layer, just as light bends when it goes from air into glass.
 1f7is1m	Pressure in water
 15ablk0	Water presses with the weight of all the water above it: pressure is density times g times depth. It does not matter how wide the sea is, only how deep you are. The pressure works in every direction, also upwards. Below a body it is a little higher than above it, and that difference is the lift that Archimedes found.
 18v038w	Lift, momentum and efficiency
@@ -3631,6 +3736,8 @@ d0r1fz	P_s, r_s
 3rs5oa	time until the echo is back (s) and speed of light (m/s)
 oxr0cd	K_c, z_d
 1i88vjm	how fast one colour of light fades (per metre) and depth (m)
+1e3jtw7	T_s, S_s, c_s
+f5pdaj	temperature of sea water (°C), grams of salt in a kilogram, and speed of sound (m/s)
 1l6boe7	V_o, n_p, t_h, P_o
 18aokhc	volume of the oxygen bottles (litres), people on board, hours, and pressure in the bottles (bar)
 1idmw6a	H, e
@@ -3908,6 +4015,13 @@ nvtp3s	Oxygen in reserve
 18b1zm6	Light under water
 suu13q	light left = e^(−K_c · z_d)
 1aho0g4	Every metre of water takes away the same part of the light that reaches it. That gives an exponential curve, just as with a thing that loses the same percentage every year. K_c differs a lot from colour to colour.
+kj90k2	The ocean
+1q9w1yp	Speed of sound in the sea
+nfz4mx	c_s = 1449.2 + 4.6 T_s − 0.055 T_s² + 0.00029 T_s³ + (1.34 − 0.01 T_s)(S_s − 35) + 0.016 z_d
+wtry8t	Not derived but fitted to measurements (Medwin 1975), and good down to about 1,000 m. Warmth makes the sound faster near the surface and pressure makes it faster deep down, so the lowest speed lies in between.
+1cmlpq1	Heavier and lighter sea water
+c7v3tz	Δρ ≈ −0.17 · ΔT_s + 0.78 · ΔS_s (kg/m³)
+4cbey4	A straight line that fits well near 10 °C and 35 g of salt. In water close to freezing, temperature counts for less. The effect of pressure is left out.
 1znnac	Fuel and emissions
 142wmt0	CO₂ of a voyage
 1ke6tlf	CO₂ = m · c
@@ -4287,6 +4401,47 @@ xv0oeg	In a lake
 zdtw6w	Water in the trim tank
 2pa3f5	Colours left from daylight
 1y6up19	The craft and her weights are examples: 8 tonnes, a trim tank of 300 litres and a drop weight of 250 kg. Light is taken for the clearest ocean water, so in most seas the colours fade sooner. The small squeeze of water and craft at depth is left out.
+1y34y6m	Green turtle
+1c7jhdr	Mostly in shallow water; dives to 44 m were measured near one nesting beach
+7ve3sm	A grown turtle grazes on seagrass. She breathes air, so she must come up between dives.
+1rhj6mc	Reef fish and corals
+1lgza4x	From the surface to some tens of metres
+944vgi	Reef corals need clear, sunlit water of at least 18 °C, because tiny algae in them live on light. The fish find food and shelter between the branches.
+1bkq7q8	Reef manta ray
+1s661ix	Often near the surface; the deepest dive measured is 672 m
+ygc7u3	She filters plankton out of the water with her wide mouth. The deep dives were mostly at night, probably to feed.
+mp3obc	Cold-water coral
+1q9e6ka	From 39 to more than 3,000 m; large reefs off Norway at 300 to 400 m
+w3ctk4	It lives without sunlight and catches its food from the current. It grows very slowly, so a reef broken by a trawl net needs a very long time.
+jpbpj9	Lanternfish
+gpwsxq	By day 300 to 1,500 m, at night 10 to 100 m
+m7u40s	It rises every evening to feed and goes down again before daylight. Rows of small lights on its belly match the light from above, so hunters below hardly see it.
+1tp8fz6	Helmet jellyfish
+1xaiq43	By day in the twilight zone, at night higher up
+3j16nh	Sunlight harms its red colour, so it stays in the dark. Down there red looks black. When something touches it, it flashes blue-green.
+rh20x2	Deep-sea anglerfish
+1m9u07i	From 300 to 4,000 m
+1kmyoqx	The female carries a small lamp on a rod in front of her mouth. Bacteria make the light. In the dark it draws prey close.
+1sruj9s	Giant tube worms
+30hgee	At hot springs, mostly 2,000 to 3,000 m down
+djcyzd	They can grow longer than 2 m and have no mouth. Bacteria inside them make food from the chemicals in the hot water.
+1w4omev	Here there is enough light for plants, so most of the food in the sea is made here.
+1ez7k55	There is a little blue light, too weak for plants. About 80% of the animals in the open water here can make light themselves.
+u3ey2a	No sunlight at all. Most animals live on marine snow: bits of dead plants and animals that sink down from above, often for weeks.
+1c6lasb	none
+nob8ey	none: it is night
+118nn8n	Zone
+1ujnkyd	Temperature
+10wzo8e	Blue daylight left
+11vxfyc	Try it: a dive past eight animals
+16w8rxb	Choose an animal, or move the depth yourself. Then switch to night and see who has moved.
+1isipsa	Animals
+kcgjh9	Day
+1vtiyp5	Depth in the sea
+92xvl0	{a} at {z} m.
+1q292yo	The sea at {z} m: {w}.
+1khh1sl	300 m: our submersible stops here
+f9gzxv	The picture is stretched near the surface, and the animals are not to scale. They move about, so each one is drawn at an example depth. The temperature is an example of a warm sea.
 qsectb	Handling a ship
 9q2gnl	Cargo and stability
 1c643yw	Building and upkeep
@@ -4816,6 +4971,21 @@ sook1o	A small craft that works under water and needs a mother ship to carry her
 s0sh6f	A heavy weight under a submersible that the pilot can let go. Without it she is lighter than the water and floats up, even without power.
 1jxsrek	Decompression
 1rq62es	Coming back slowly from high to normal pressure, so that the gas taken up by a diver's body can leave it without forming bubbles.
+quwh2g	Plankton
+1wom265	Tiny plants and animals that drift with the water. Almost all life in the sea depends on them.
+1v66b91	Thermocline
+n5mhs5	The layer in the sea where the temperature falls quickly with depth, between the warm water on top and the cold deep water.
+7ezk1c	Salinity
+18tzqpc	How much salt is in the water. The ocean holds about 35 g in every kilogram.
+19jljtm	Continental shelf
+11uywl2	The shallow edge of a continent under the sea, mostly less than 200 m deep.
+ceo85f	A mountain that stands on the seabed and does not reach the surface. Most are old volcanoes.
+u18j0f	Hydrothermal vent
+1h0t5lq	A hot spring on the seabed. Its water carries chemicals from the rock, and bacteria live on them.
+l3y4xs	Bioluminescence
+veucxr	Light made by a living thing. In the twilight zone about 80% of the animals in the open water can do it.
+1julzo2	Marine snow
+jbkqxt	Bits of dead plants and animals that sink from the upper water like snow. Many animals of the deep sea live on it.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”
