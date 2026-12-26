@@ -38,7 +38,7 @@ An interactive guide to ships, boats and offshore units.
 - **Set sail!:** a 3D game with the site's own sailing yacht, a heavy coaster, a harbour tug and a tanker in a made-up bay. Seventeen short exercises cover sailing, anchoring, rules of the road, mooring, a night entry, how slowly a heavy ship stops and turns, and how a tug turns on the spot. "Show me" does each one for you. You choose the wind, the weather and the time of day. It works with a keyboard, mouse, touch screen or controller. Nothing is scored or stored, and it does not replace training.
 - **Study:** a formula sheet with derivations, exam mode with the worked examples, and "My progress", which is kept only on the visitor's own device.
 - **Search:** across all part names and descriptions, and the glossary.
-- **About:** what the site is, the author (E. Tozlu · ehcrea.com), links to ehcrea.studio on Instagram and Facebook, the other tools at tools.ehcrea.com, the license and the source on GitHub, and a disclaimer.
+- **About:** what the site is, the author (E. Tozlu · ehcrea.com), links to ehcrea.studio on Instagram, Facebook and TikTok (also in the footer of every page), the other tools at tools.ehcrea.com, the license and the source on GitHub, and a disclaimer.
 - **Languages:** English, Turkish, Dutch and German, switched with the EN / TR / NL / DE buttons at the top. The choice is remembered; `?lang=tr` in the address opens a language directly. The words in the drawings and the flags on the ships follow the language.
 - **Links:** the address follows what you look at, so any ship, view and part can be shared. Examples:
   - `#ferry/12`: the ferry, side view, part 12.
