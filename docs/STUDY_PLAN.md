@@ -229,6 +229,17 @@ Done 26 December 2026, from the content review below. The lesson went from four 
 - **To check by an expert:** the whole lesson, by a ship's officer or safety instructor.
 - **Test:** `tools/tests/lifeboats.test.mjs`.
 
+## Added after the plan: how a submersible dives
+
+Built 26 December 2026, as session 2 of [PLAN_SUBMERSIBLE.md](PLAN_SUBMERSIBLE.md). A lesson of six steps (afloat, letting the water in, hanging still, pressure, breathing, coming up), a depth lab, five worked examples (124 in all), four formulas, four check questions (131 in all), five key words and four glossary words.
+
+- **Read in the source:** how fast each colour fades in the clearest ocean water, Smith and Baker (1981), table 1, for 650, 600, 580, 530 and 470 nm. Oxygen of 28.3 litres an hour for each person from IMO MSC/Circ.981, read in a comparison of the standards (Jiang and others 2024, Frontiers in Physiology), not in the guideline itself.
+- **Read in search summaries or an encyclopedia only:** open ballast tanks, trim tank and drop weight, and that a crew at normal pressure needs no decompression.
+- **Our own example values, marked as such in the lab:** 8 t, 250 of 300 litres in the trim tank, a drop weight of 250 kg.
+- **Simplified:** water and craft are squeezed a little at depth, which changes the balance by some kilos; this is left out. Most seas are less clear than the lab. The colours of the circles are a drawing, not a measurement of what an eye sees. How the oxygen supply is controlled is not explained, because no source was read for it.
+- **Test:** `tools/tests/dive.test.mjs`.
+- **Still open:** a submersible pilot or engineer should read the lesson; native speakers should read the terms, above all trim tank, drop weight and pressure hull.
+
 ## Content review of 26 December 2026
 
 Hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claude, not by an independent expert. Four statements were wrong or misleading and are corrected: a radar transponder answers X-band radar only; fishing vessels must not hinder anyone in a narrow channel (Rule 9 (c)); the 7 seconds between waves belong to 16 knots, not 8; VHF reaches about 15 to 20 miles between two large ships, not 20 to 30. The tests now check all four.

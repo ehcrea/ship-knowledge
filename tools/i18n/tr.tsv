@@ -6331,3 +6331,166 @@ oikor2	Sonar ve su altı telefonu
 1y9rjhy	Sonar, ışığın ulaşmadığı yerdeki dibi ve engelleri gösterir. Radyo dalgaları deniz suyunda neredeyse hiç ilerlemez, bu yüzden araç ana gemiyle ses dalgalarıyla konuşur.
 a2e923	Kaldırma noktaları
 1emg4x2	Vincin sapanları için sağlam halkalar. Ana gemi aracı bunlardan tutup suya indirir ve güverteye geri alır.
+1fjrhvq	Bir keşif denizaltısı nasıl dalar?
+11mssv8	Ana geminin yanında yüzerken
+1cjlp1n	Bir vinç aracı suya indirir. Yan yüzerlerindeki safra tankları hava doludur, bu yüzden araç bir tekne gibi yüzer ve giriş kapağı suyun üstünde kalır. Ağırlığı 8 tondur, yani 8 ton suyu yana iter. Bu Arşimet ilkesidir ve her gemi için geçerlidir. Pilot kapağı kapatır; telsizi, havayı ve contaları kontrol eder.
+m4jiu1	Suyu içeri almak
+1c8dpay	Pilot, safra tanklarının üstündeki vanaları açar. Hava dışarı kaçar, su alttaki açıklıklardan içeri girer. Araç artık yana ittiği sudan biraz daha ağırdır ve yavaşça batar. Açıklıklar açık kalır, bu yüzden tankın içindeki su dışarıdaki kadar kuvvetli bastırır. Safra tanklarının hafif ve ince olabilmesinin nedeni budur.
+1cmtok1	Asılı kalmak
+qh70mr	Şimdi ince işi küçük denge tankı yapar. Araç tam olarak yana ittiği su kadar ağır olana dek içeri biraz su alır ya da dışarı biraz su pompalar. O zaman ne batar ne yükselir ve bir resifin yanında durabilir. Gerisini küçük iticiler düzeltir. Tuzlu su onu tatlı sudan yaklaşık 200 kg daha fazla taşır, bu yüzden her denizde yeniden dengelenir.
+j81tlg	Basınç altında
+1wu1cso	Her 10 m su yaklaşık 1 bar ekler. 300 m'de su, 2,1 m'lik bu küreye yaklaşık 1.065 tonun ağırlığıyla bastırır. Kürede bu yük bütün duvara eşit dağılır. Düz bir duvar ise içeri doğru bükülürdü. İnsanların bir kürede ya da uçları yuvarlak bir tüpte oturmasının nedeni budur. Soldaki toplar, aynı havanın aşağı inerken nasıl sıkıştığını gösterir.
+39950o	Normal basınçta solumak
+ffb1ba	Kürenin içinde basınç, yüzeydeki gibi kalır. Tüpler oksijen ekler: kurallar kişi başına saatte yaklaşık 28 litre hesaplar. Bir fan, havayı CO₂'yi tutan bir maddenin içinden üfler, çünkü fazla CO₂ tehlikelidir. Bir dalgıç ise havayı suyun basıncında solur. Uzun ya da derin bir dalıştan sonra yavaşça ve duraklayarak çıkmalıdır. Bu mürettebat ise doğrudan yukarı çıkabilir.
+1gwgqbl	Yukarı her zaman bir yol var
+3fhwqd	Pilot denge suyunu dışarı pompalar ve iticilerle aracı yukarı iter. Yüzeye yakınken basınçlı hava safra tanklarını boşaltır. Bütün güç kesilirse pilot ağır bir ağırlığı bırakır ve araç kendiliğinden yükselir. Bu yollar birbirine bağlı değildir, yani tek bir arıza aracı aşağıda tutamaz. Bir ağa ya da batığa takılırsa, yaklaşık 96 saatlik hava yardım edenlere zaman kazandırır.
+qivv7o	Ana gemi
+ym9e81	hava dolu
+l3awbw	Araç yüzer
+1h8o0v	Hava kaçar
+g8zuj4	Altı açık
+bpzgao	(büyütülmüş)
+10433k	Biraz içeri ya da dışarı
+zauodo	0 m: 1 bar
+vfne3y	100 m: 11 bar
+15d6z6s	200 m: 21 bar
+1wf3efq	300 m: 31 bar
+dfx82b	Küre yükü
+1a7ae5v	eşit dağıtır
+6uitz	Düz duvarlar
+pmggyc	içeri bükülür
+ne5n4t	Dalgıç yavaşça
+vp8j0	çıkmalıdır
+sbcz2r	İçeride normal basınç
+1j9sga8	Oksijen girer
+i8xxv1	CO₂ tutulur
+1u4gtsm	1 İticiler
+13e18nt	2 Tanklara
+u9xyr9	hava
+ik0rts	3 Ağırlığı bırak
+1ufz429	R. C. Smith and K. S. Baker, Optical properties of the clearest natural waters, Applied Optics 20 (1981)
+81jdz1	En berrak deniz suyunda her ışık renginin ne kadar hızlı zayıfladığı; derinlik laboratuvarında kullanıldı.
+r6a6su	Saydam küresi {D} m genişliğinde olan bir keşif denizaltısı, {r} kg/m³ yoğunluğundaki deniz suyunda {z} m'ye dalıyor. Su, bir yandan bakınca gördüğün daireye kaç tonun ağırlığıyla bastırır? g = {g} m/s² al.
+1q05b56	Basınç: {r} × {g} × {z} = {p} MPa.
+rev6pl	Dairenin alanı: π/4 × {D}² = {A} m².
+1w8ym7y	Kuvvet: {p} × {A} = {F} MN.
+12w0ess	Ağırlık olarak: {F} × 1000 ÷ {g} = {m} t.
+z8ubt	Aynı kuvvet öbür yandan da bastırır, bu yüzden aracı itmez. Duvarı sıkıştırır.
+13yuogc	{m} t ağırlığındaki bir keşif denizaltısı tatlı suda ({a} kg/m³) asılı duruyor. Şimdi {b} kg/m³ yoğunluğundaki suda dalıyor. Yeniden asılı kalmak için kaç kilo ek denge suyuna ihtiyacı var?
+12ksebt	Araç {k} ÷ {a} = {V} m³ suyu yana iter.
+1xqgfoe	Tuzlu suda bu hacim {V} × {b} = {L} kg gelir.
+1ctpr3a	Kaldırma kuvveti {L} − {k} = {d} kg arttı, yani araç {d} kg su almalıdır.
+ph0de	Yüklü bir gemi de aynısını yaşar: denizde, nehirdekinden biraz daha yüksek yüzer.
+1di7q91	Bir keşif denizaltısı {V} m³ deniz suyunu yana iter ({r} t/m³). Mürettebatı ve boş denge tankıyla {M} t gelir. Asılı kalması için denge tankı kaç litre deniz suyu almalıdır?
+1s3hcyw	Kaldırma kuvveti: {V} × {r} = {L} t.
+1om55z	Eksik ağırlık: {L} − {M} t = {d} kg.
+1h65oka	Bir litre deniz suyu {r} kg gelir: {d} ÷ {r} = {x} litre.
+h5sriv	20 kg daha ağır bir ziyaretçi sonucu değiştirir. Bu yüzden pilot dalıştan önce herkesin kilosunu sorar.
+1318siu	Bir keşif denizaltısı {n} kişi taşır ve {h} saatlik oksijen bulundurmalıdır. Kurallar, normal basınçta kişi başına saatte {u} litre hesaplar. Tüpler {P} bara kadar doldurulur. Tüpler toplam kaç litrelik olmalıdır?
+111dxjo	Oksijen: {n} × {h} × {u} = normal basınçta {O} litre.
+7bmc36	{P} barda aynı gaz yaklaşık {P} kat daha az yer kaplar: {O} ÷ {P} = {x} litre.
+1vklo9n	Bu biraz fazla basit: bir tüp tamamen boşaltılamaz ve yüksek basınçtaki gaz ideal davranmaz. Gerçek araçlar daha fazlasını taşır.
+i0tgik	kırmızı
+jc9giz	turuncu
+1let6x	sarı
+b5mm4	yeşil
+10cd4ul	mavi
+beefd8	En berrak deniz suyunda tek renkli ışık ({c}), metre başına K = {K} ile zayıflar. z derinliğinde kalan pay e^(−K × z) kadardır. Hangi derinlikte %{P} kalır?
+18m5i4c	e^(−K × z) = {P} ÷ 100 olduğunda %{P} kalır.
+1vt46o6	Yani K × z = ln(100 ÷ {P}) = {n}.
+1aeox0q	z = {n} ÷ {K} = {x} m.
+1clxy4b	Önce kırmızı kaybolur, en derine mavi iner. Derin denizin mavi görünmesinin, dalgıçların ve keşif denizaltılarının lamba taşımasının nedeni budur.
+7091dn	Mürettebat sağlam bir kürede otururken safra tankı neden ince olabilir?
+ijkhbj	Tankın altı açıktır, su içeriden de bastırır
+lmiz6n	Tank hava doludur ve yükü bu hava taşır
+1l6q565	Tank daha aşağıdadır, su orada daha az bastırır
+hskg6e	İki yanda basınç eşitse tankın duvarı neredeyse hiç yük taşımaz.
+1n841ea	Araç çok yavaş batıyor, ama pilot asılı kalmak istiyor. Ne işe yarar?
+14kgb0y	Denge tankına daha fazla su almak
+bgg3a	Denge tankından biraz su pompalamak
+1ij1wc5	Safra tanklarının vanalarını açmak
+1mrf97e	Araç biraz fazla ağır. Denge tankında daha az su onu hafifletir, ta ki ağırlık ile kaldırma kuvveti eşitlenene kadar.
+17pdcrj	200 m'de su, hava basıncının üstüne ne kadar bastırır?
+e5ruwb	Yaklaşık 2 bar
+11m5z4r	Yaklaşık 200 bar
+1mr6hx3	Yaklaşık 20 bar
+wfnlu3	Her 10 m yaklaşık 1 bar ekler, yani 200 m yaklaşık 20 bar ekler.
+oha0l9	Derine dalan bir dalgıç doğrudan çıkamazken bu mürettebat neden çıkabilir?
+4uo99d	Normal basınçta hava solurlar
+1et8p7v	Yanlarında çok daha fazla oksijen vardır
+1imr5js	Bir dalgıçtan daha yavaş yükselirler
+13b2nh5	Kürenin içindeki basınç değişmediği için vücutları hiç fazladan gaz almadı.
+1f7is1m	Sudaki basınç
+15ablk0	Su, üstündeki bütün suyun ağırlığıyla bastırır: basınç, yoğunluk çarpı g çarpı derinliktir. Denizin ne kadar geniş olduğu önemli değildir, yalnızca ne kadar derinde olduğun önemlidir. Basınç her yöne etki eder, yukarı doğru da. Bir cismin altında, üstündekinden biraz daha yüksektir; Arşimet'in bulduğu kaldırma kuvveti bu farktır.
+3kpbgf	Suyun içindeki her şeyi yukarı itmesi. Yana itilen suyun ağırlığı kadardır.
+v8lf9k	Burada: aracı, yana ittiği su kadar ağır yapmak.
+1uy6o9t	Vana
+1r44hqg	Bir boruyu ya da açıklığı açıp kapatan musluk.
+3ccet7	Bir aracı yukarı, aşağı ya da yana iten küçük pervane.
+oxr0cd	K_c, z_d
+1i88vjm	bir ışık renginin ne kadar hızlı zayıfladığı (metre başına) ve derinlik (m)
+1l6boe7	V_o, n_p, t_h, P_o
+18aokhc	oksijen tüplerinin hacmi (litre), araçtaki kişi sayısı, saat ve tüplerdeki basınç (bar)
+yktngl	Keşif denizaltıları
+1ya8ck3	Bir küreye etki eden basınç ve kuvvet
+11xt7zz	p = ρ · g · z_d
+1c7s27y	kuvvet = p · π/4 · D²
+xffyjm	Bir metrekare tabanlı ve z_d derinliğindeki bir su sütununun kütlesi ρ · z_d'dir ve ağırlığı o metrekareye biner. Kürede basınç her yerde duvara dik etki eder. Yalnızca aynı yöne bakan parçaları toplarsan, geriye basınç çarpı o yandan gördüğün daire kalır.
+1y7cdvv	Asılı kalmak için denge suyu
+9lb19k	denge suyu (t) = ρ · ∇ − denge suyu olmadan kütle
+zqjqqn	Araç, kütlesi yana ittiği suyun kütlesine (ρ · ∇) eşit olduğunda asılı kalır. Yoğunluktaki Δρ değişimi, kaldırma kuvvetini Δρ · ∇ kadar değiştirir; bu yüzden daha çok ya da daha az tuzlu suda yeniden dengelenmelidir.
+nvtp3s	Yedek oksijen
+1o1327k	V_o = 28.3 · n_p · t_h / P_o
+12qctz	IMO kılavuzu, normal basınçta kişi başına saatte 28,3 litre hesaplar. P_o barda aynı gaz yaklaşık P_o kat daha az yer kaplar. Tüpte kalan gaz hesaba katılmaz.
+18b1zm6	Su altında ışık
+suu13q	kalan ışık = e^(−K_c · z_d)
+1aho0g4	Her metre su, kendisine ulaşan ışığın aynı payını alır. Bu, her yıl aynı yüzdeyi yitiren bir şey gibi üstel bir eğri verir. K_c renkten renge çok değişir.
+19d4ccc	Kırmızı
+vrisqz	Turuncu
+1ofl561	Sarı
+1azd270	Yeşil
+1svzzzh	Mavi
+1k91psu	Araç asılı kalıyor
+14cuvz1	Araç batıyor
+14x2gtr	Araç yükseliyor
+m3bp68	Keşif denizaltısı {z} m derinlikte. {w}.
+19lcs43	Suyun basıncı
+137bddg	Üstündeki havayla birlikte
+fy4sej	Küreye etki eden kuvvet
+ou3zni	Şunun ağırlığı kadar
+ta2hlx	Yüzeydeki bir litre hava şuna iner
+lktzck	Aracın ağırlığı
+md0yb5	Kaldırma kuvveti
+7ghijr	Ağırlık ile kaldırma kuvveti eşit. Son birkaç kiloyu iticiler düzeltebilir.
+1c2ptv8	Araç {k} kg fazla ağır. Denge tankından biraz su pompala.
+108fz27	Araç {k} kg fazla hafif, bu yüzden yükseliyor. Bu, hiç güç olmadan da işe yarar.
+lreut9	Araç {k} kg fazla hafif. Denge tankına biraz su al.
+1p7siz	Tatlı su daha hafiftir, bu yüzden aracı yaklaşık 200 kg daha az taşır. Aynı denge ayarı artık uymaz.
+1pj5jvp	Burada neredeyse yalnızca mavi ışık kaldı. Lambalar olmadan kırmızı bir balık siyah görünür.
+tg5lvq	Kırmızı ışık neredeyse bitti: kırmızı bir balık neredeyse siyah görünür. Aracın lambaları renkleri geri getirir.
+1czr7hs	Basınç: p = ρ · g · z = {r} × {g} × {z} ÷ 1000 = {p} kPa, yani {b} bar.
+ezxuky	Küreye baktığında gördüğün daire π/4 × D² = {A} m²dir. Ona etki eden kuvvet p × alan = {F} MN.
+n5u5s1	Kaldırma kuvveti: araç {V} m³ suyu yana iter ve bu su {V} × {r} = {L} kg gelir.
+1bidx2d	Ağırlık: araç, mürettebat ve {l} litre denge suyu birlikte {W} kg gelir.
+mb1zcv	Işık: kırmızı ışıktan kalan pay e^(−K × z), metre başına K = {k} ile: {T}.
+raixy8	Dene: 300 m'ye kadar in
+11gbyif	Bir derinlik seç ve suyun basınca, ışığa ve renklere ne yaptığını gör. Sonra aracı asılı tutan denge suyu miktarını bul, önce denizde, sonra bir gölde.
+7v8l4z	Su
+8xnd8y	Denizde
+xv0oeg	Bir gölde
+116jetl	Ağırlığı bırak
+zdtw6w	Denge tankındaki su
+2pa3f5	Gün ışığından kalan renkler
+1y6up19	Araç ve ağırlıkları örnektir: 8 ton, 300 litrelik bir denge tankı ve 250 kg bırakma ağırlığı. Işık, en berrak okyanus suyu için hesaplanır; çoğu denizde renkler daha erken kaybolur. Suyun ve aracın derinde biraz sıkışması hesaba katılmaz.
+1y1yg6s	Keşif denizaltısı (submersible)
+sook1o	Su altında çalışan ve bir ana gemiye ihtiyaç duyan küçük araç: gemi onu taşır, suya indirip çıkarır ve yakınında kalır. Bir denizaltı ise tek başına seyredebilir.
+1fv58t	Basınç teknesi
+1hbgfbr	Bir denizaltının, suyun basıncını içerideki insanlardan uzak tutan sağlam kabuğu. En iyi biçim küredir.
+s0sh6f	Keşif denizaltısının altında, pilotun bırakabildiği ağır parça. O olmadan araç sudan hafiftir ve güç olmasa bile yükselir.
+1jxsrek	Dekompresyon
+1rq62es	Yüksek basınçtan normal basınca yavaşça dönmek; böylece dalgıcın vücudunun aldığı gaz, kabarcık oluşturmadan çıkabilir.
+1io7l32	Her metrekareye etki eden kuvvet. Çoğu zaman bar ile verilir: çevremizdeki hava yaklaşık 1 bar ile bastırır.
+zbmbch	Küçük itici
+1up09c5	Dalış derinliği
+1e3250g	Burada neredeyse yalnızca mavi ışık kaldı. Lamba ışığındaki kırmızı balık kırmızıdır, yanındaki aynı balık ise siyah görünür.
+uy52ed	Kırmızı ışık neredeyse bitti. İki kırmızı balığı karşılaştır: rengi yalnızca aracın lambaları geri getirir.
