@@ -6946,3 +6946,169 @@ m385fc	Kaynaktan dümen suyuna
 bxyoeo	Bataryalar
 1bpah41	Batarya
 1nwu3ao	Bataryayla gitmek
+14oldxx	Mürettebat
+kckmia	Kendi kendine giden gemiler
+8clhkj	Yeni değil, ama yine de
+26dem3	Makineler gemide uzun zamandır yardım ediyor. Otomatik pilotlar 1920’lerden beri gemileri rotasında tutuyor ve birçok gemide makine dairesi geceleri boş. Yeni olan şu: denizi gözleyen, yolunu planlayan ve başkalarından kendi başına kaçınan bir gemi. Mürettebatsız küçük ölçüm tekneleri şimdiden denizde çalışıyor ve karadan izleniyor. Büyük yük gemileri daha işin başında. 2026’da hiçbiri ülkeler arasında bu şekilde yük taşımıyordu.
+12pabch	İşi kim yapıyor?
+1s9nlqd	Üç cevap var: gemideki insanlar, karadaki insanlar ya da geminin kendisi. Bu hep aynı kalmak zorunda değil. Gemi açık denizde rotasını kendi tutabilir, kıyıya yakın yerde karadan biri onu yönetebilir, limanda ise mürettebat gemide olabilir. İşten işe de değişebilir: gözcülüğü gemi yapar, makineye ise bir insan bakar. Yani soru, bir geminin otonom olup olmadığı değil, hangi işin ne zaman otonom olduğudur.
+c4ot44	Bir gemi nasıl görür?
+1evpv3e	Her sensör bir şeyi kaçırır. Radar karanlıkta ve siste çalışır, ama küçük bir ahşap tekne pek görünmez. AIS, geminin adını, yerini ve rotasını bildiren bir radyo mesajıdır. Bunu göndermeyen tekneler gizli kalır ve mesaj yanlış da olabilir. Kamera insanların gördüğünü görür, yani siste ya da güneş alçaktayken pek bir şey görmez. Lidar lazer ışığıyla ölçer: çok hassastır ama yalnızca yakında işe yarar ve sis onu zayıflatır. Mikrofonlar ses işaretlerini dinler.
+2vuorq	Tek bir resim oluşturmak
+2ce726	Bilgisayar bütün tespitleri üst üste koyar. Radar mesafeyi iyi bilir, kamera ise yönü. İkisi birlikte bir yeri tek başlarına yapabileceklerinden daha iyi belirler. Biri bozulursa diğerleri devam eder. Anlaşamadıklarında iş zorlaşır: radar bir şey gösterir, kamera hiçbir şey görmez. Tekne mi, dalga mı? Dikkatli bir gemi, emin olana kadar tehlikeyi gerçek sayar. Yavaşlar ve bir insana sorar.
+m9a8uj	İnsanlar için yazılmış kurallar
+1wvu2qk	Mürettebatsız bir gemi de çatışmayı önleme kurallarına her gemi gibi uymak zorundadır. Ama bu kurallar insanlar için yazılmıştır. “Yeterince erken” davranmayı ve “iyi denizciliği” isterler. Bu kaç dakika eder? Bir programa sayı gerekir. Öteki gemiler de onun ne yaptığını anlayabilmelidir, bu yüzden erken ve belirgin dönmelidir. Kuralları, yol kuralları dersinde deneyebilirsin.
+1hktd05	Karadaki insanlar
+6gt99f	Uzaktan işletim merkezinde denizci eğitimi almış insanlar gemileri ekranlardan izler, bazen her biri birkaç gemiyi birden. Geminin yalpasını hissetmezler ve yalnızca sensörlerin gönderdiğini görürler. Saatlerce sessizce izleyen biri, birden her şeyi anlamak zorunda kalır. Bağlantı da yavaşlayabilir ya da kopabilir. Bu yüzden her geminin önceden planlanmış bir güvenli durumu vardır: yavaşlar, yerinde durur ya da demir atar ve alarm verir.
+19yxnt6	Sorumlu kim?
+1f9vahf	Her zaman bir insan. 2026’da dünya ülkeleri bu tür yük gemileri için ilk güvenlik kodunda anlaştı. Kod şimdilik gönüllü. Her geminin her an tek bir insan kaptanı olduğunu ve bu kaptanın araya girip kontrolü alabileceğini söylüyor. Gemide insan varsa kaptan da gemidedir. Kimse yoksa kaptan karada olabilir. Bilgisayar gemiyi yönetebilir, ama suçlanamaz ya da mahkemeye çıkamaz.
+14au4le	Zor olan ne?
+hvm7cn	Mürettebat dümen tutmaktan çok daha fazlasını yapar. Yangını kim söndürür, pervaneye dolanan halatı kim keser, sudaki birini kim çıkarır? Tehlikedeki insanlara yardım görevi sürer, bu yüzden bu gemilerin bunun için bir planı olmalıdır. Ağ üzerinden yönetilen bir gemi saldırganlara karşı da korunmalıdır. Peki işler? Bazı işler denizden karaya geçiyor, yeni işler de ekleniyor. Kaç işin gideceğini ya da geleceğini henüz kimse söyleyemez. Aralık 2026’da kontrol edildi.
+1bzwpcp	Rotayı tutar
+9f3obd	Gece makine dairesi
+1sxk9mn	Yolunu kendi planlar
+jsn7c5	Karadan
+1h08dln	Geminin kendisi
+1ujtn9e	Açık deniz
+2jagiq	Kıyıya yakın
+ty82ka	Limana giriş
+1s6dmy6	Kamera
+1y7icyd	Lidar
+az02u	Ahşap tekneyi zor görür
+1m9dpjd	Yalnızca mesaj gönderenler
+y0mkvm	Siste pek görmez
+zqxdfc	Yalnızca yakında
+6fe46z	Aynı şeyi görüyorlar
+1o247jl	Farklı şey görüyorlar
+xlba1m	Tek gemi, tek yer
+p1mstj	Yavaşla, bir insana sor
+n1j5c5	“Yeterince erken”
+10um8q	Kaç dakika?
+iqyezs	“İyi denizcilik”
+16q0sdg	Hangi sayı?
+xkapd9	Burada mı?
+13f91gy	Uzaktan işletim merkezi
+phmdo9	Bağlantı koptu
+96kzd9	Güvenli durum
+erpgzd	Mürettebat gemide
+12tfhl0	Kaptan gemide
+1xszqyf	Gemide kimse yok
+pzc9rt	Kaptan karada olabilir
+2adqos	Pervanede halat
+1b4zjqj	Sudaki insan
+4g5w6q	Siber saldırı
+1c6jf8l	IMO Kararı MSC.595(111), Uluslararası Otonom Su Üstü Gemileri Güvenlik Kodu (MASS Kodu)
+1oohknu	Otonom yük gemileri için dünya güvenlik kodu, 1 Temmuz 2026’dan beri gönüllü.
+wekus7	S. Thombre ve diğerleri, Sensors and AI Techniques for Situational Awareness in Autonomous Ships: A Review (IEEE, 2022)
+jy9jjy	Her sensörün neyi iyi yaptığı ve nasıl birleştirildikleri.
+13dswrk	Bir gemi {V} knot hızla gidiyor ve karadan yönetiliyor. Bir görüntü karaya {a} saniyede ulaşıyor, bir komutun geri gelmesi de aynı süreyi alıyor. Operatörün anlayıp karar vermesi {b} saniye sürüyor. Gemi komuta uymadan önce ne kadar yol alır?
+4bza2x	Hız = {V} × {k} = {v} m/s.
+cjovia	Süre = {n} × {a} + {b} = {T} saniye.
+10yd0g6	Mesafe = {v} × {T} = {x} m.
+rnjhcu	İnsan, bağlantıdan çok daha fazla zaman alır. Ekranda net bir görüntü, daha hızlı bir uydudan daha çok işe yarar.
+1dpdiqw	İki gemi {A} ve {B} knot hızla doğrudan birbirine doğru gidiyor. Otonom olan, ötekini {d} deniz mili uzakta görüyor ve operatörünü çağırıyor. Operatörün kontrolü alması {h} dakika sürüyor. Karşılaşmalarına kaç dakika kalır? Eksi bir sonuç, çok geç olduğu anlamına gelir.
+19p8o1l	Birbirlerine {A} + {B} = {C} knot hızla yaklaşırlar.
+12amehe	Karşılaşmaya kadar geçen süre = {d} ÷ {C} × 60 = {m} dakika.
+10nx9wi	Operatöre kalan = {m} − {h} = {x} dakika.
+2e1n6z	Bu yüzden bir gemi, bir insanı beklerken kendi başına güvenli bir şey yapabilmelidir.
+18jglh7	Radar belli bir küçük tekneyi {n} durumun {a} tanesinde buluyor, kamera ise {n} durumun {b} tanesinde. Birbirlerinden bağımsız olarak yanıldıklarını varsay. {n} durumun kaçında en az biri tekneyi bulur?
+1qwa2zg	Radar {n} durumun {p} tanesinde, kamera {n} durumun {q} tanesinde kaçırır.
+b38b12	İkisi birden {n} durumun {p} × {q} ÷ {n} = {z} tanesinde kaçırır.
+1lttm4j	En az biri {n} − {z} = {x} durumda bulur.
+hti12k	Dikkat: şiddetli yağmur ikisini aynı anda zorlar. O zaman bağımsız yanılmazlar ve gerçek sonuç daha kötüdür.
+dvo1qk	{l} m boyundaki bir tekne, {d} deniz mili uzakta yan duruyor. Kamera bir kenardan öbürüne {g}° görüyor ve bu yönde {n} pikseli var. Tekne görüntüde kaç piksel genişliğindedir?
+3oy4fd	Mesafe = {d} × {M} = {r} m.
+15k8z5y	Açı = {l} ÷ {r} × {k} = {u}°.
+1vp7syq	Piksel = {u} ÷ {g} × {n} = {x}.
+pbeksz	Yalnızca birkaç pikselle bir bilgisayar tekneyi dalgadan zor ayırır. Yakınlaştıran bir kamera daha çok ayrıntı görür, ama denizin daha küçük bir bölümünü.
+j8k0cg	Bir operatör {n} gemiyi izliyor. Her biri saatte {a} alarm veriyor ve her alarm {m} dakika sürüyor. Saatin yüzde kaçı alarmlara gider?
+uq6nc	Bir saatteki iş = {n} × {a} × {m} = {z} dakika.
+1og05c	Saatin payı = {z} ÷ 60 × 100 = %{x}.
+1kyjc4z	%100’den fazlası yapılamaz: alarmlar beklemede kalır.
+1nmxfkm	Ortalama olarak yapılabilir. Ama alarmlar sıra beklemez: aynı anda iki tane bile sorundur.
+8d8hts	Küçük bir ahşap tekne AIS göndermiyor. Açık bir günde onu en iyi hangi sensör bulur?
+1hhiohv	Bir kamera
+61t3h2	AIS yalnızca gönderenleri gösterir. Radar ahşaptan neredeyse hiç yankı almaz. Hava açık olduğu sürece kamera tekneyi iyi görür.
+1ceeh16	Radar ileride bir şey gösteriyor, ama kamera hiçbir şey görmüyor. Otonom bir gemi ne yapmalı?
+1au2nux	Daha yeni olduğu için kameraya güvenmeli
+ous5sq	İkisinin ortalamasını almalı
+139gdxw	Yavaşlayıp bir insana sormalı
+purzte	Hangisinin doğru olduğunu bilmiyor. Öğrenene kadar tehlike gerçekmiş gibi davranır.
+1hpvi4e	Gemide kimse yok. Gemiden kim sorumlu?
+1czbyv5	Karada olabilen bir insan kaptan
+17rehtv	Yazılımı yapan şirket
+r8le0g	Hiç kimse, çünkü gemi karar veriyor
+rgmqku	2026 kodu, her an araya girip kontrolü alabilecek tek bir insan kaptan ister.
+12y808w	Karayla bağlantı kopuyor. İyi planlanmış bir gemi ne yapar?
+1cj4r48	Hiçbir şey olmamış gibi devam eder
+d12hd2	Bütün sistemlerini kapatır
+199ybis	Güvenli durumuna geçer
+1ebqxex	Ne yapılacağı önceden planlanır: örneğin yavaşlar, yerinde durur ya da demirler ve alarm verir.
+ekrdtt	Mürettebatsız bir gemi için hangi yol kuralları geçerlidir?
+y72hcx	Robotlar için özel kurallar
+z6qoda	Hiçbiri, ötekiler ondan uzak durur
+1wim2jy	Bütün öteki gemilerle aynı kurallar
+xrdil5	Öteki gemiler dümende kimin olduğunu göremez. Aynı kurallara göre, erken ve belirgin davranmalıdır.
+gmti5d	Olasılık: ikisi birden yanıldığında
+1b76caq	Bir sensör bir tekneyi 10 kerede 1, öteki 5 kerede 1 kaçırıyorsa, ikisi birden 50 kerede 1 kaçırır: olasılıkları çarparsın. Bu yüzden iki farklı sensör birlikte, tek bir sensörden çok daha iyidir. Bu yalnızca bağımsız yanılırlarsa geçerlidir. Aynı sisteki iki kameranın ikisi de kördür.
+1jzloyj	Sensör
+1vaqgqa	Kamera ya da termometre gibi, bir şeyi ölçen ya da gören aygıt.
+1s6vyrm	Isı kamerası
+12yv8f9	Işık yerine sıcaklığı gören kamera. Sıcak bir vücut, geceleri de soğuk suyun önünde belli olur.
+buimbb	Piksel
+pkthce	Dijital bir resmin tek bir noktası.
+7yq6uu	τ_l, τ_o
+yxpzim	u_1, u_2
+2maim3	l_o, r_o
+1i51t1y	θ_c, n_x
+1paqesz	bir mesajın tek yön süresi ve operatöre gereken süre (s)
+cqqsby	birinci ve ikinci sensörün bir nesneyi bulma olasılığı, 0 ile 1 arası
+8z82mm	bir nesnenin genişliği ve uzaklığı (m)
+1xb4l7e	kameranın bir kenardan öbürüne gördüğü açı (derece) ve o yöndeki piksel sayısı
+1p9u0lk	Karadan komut gelmeden alınan yol
+1ykoxuc	mesafe = v · (2 · τ_l + τ_o)
+1s7c3jr	Görüntü karaya gider, komut geri gelir, bu yüzden bağlantının gecikmesi iki kez sayılır. Arada bir insan anlayıp karar vermelidir.
+11tt524	İki sensör birlikte
+pel3kr	en az birinin bulma olasılığı = 1 − (1 − u_1) · (1 − u_2)
+1ux98of	Nesne ancak ikisi de kaçırırsa gözden kaçar. Bağımsız yanılıyorlarsa bu iki olasılık çarpılır. İkisini aynı anda zorlayan kötü hava, gerçek olasılığı küçültür.
+1eewf3b	Kamera görüntüsündeki boyut
+js5e2v	piksel = 57.3 · l_o / r_o · n_x / θ_c
+lqco5e	Küçük bir açıda genişliğin uzaklığa bölümü, açının radyan değeridir ve bir radyan 57,3 derecedir. Pikseller kameranın gördüğü açıya eşit dağılır.
+1o3qjh5	Burnun arkasındaki gemi
+1pccjg0	AIS’i olmayan ahşap tekne
+19vt5pp	Kayıp konteyner, suda alçakta
+tcu6s4	Açık gün
+1ondeqq	Yoğun sis
+t4ryht	Dalgalı deniz
+zh5abl	Otonom gemi
+f28dnm	kaçırıyor
+4cvnsr	emin değil
+7rn3pg	biliyor
+1ffoslx	Gemi buradaki her şeyi biliyor
+vfcj9i	Ama listeye bak: 5 nesneden {n} tanesini yalnızca bir sensör görüyor. O bozulursa gemi onları kaybeder.
+1xbqely	Ve her birini en az iki sensör görüyor.
+ms5zp7	Gemi emin değil
+5zeywy	Tek bir zayıf tespit yetmez. Yavaşlamalı, yeniden bakmalı ve bir insana sormalı.
+k1q4b0	Gemi bir şeyi kaçırıyor ve bunu bilmiyor
+77puhv	Bunu yalnızca sen görebiliyorsun, çünkü çizim gerçek denizi gösteriyor. Gemide kimse fark etmezdi. Bu yüzden gemi, hangi sensörlerin çalıştığını ve havanın ne kadar kapalı olduğunu bilmeli ve zamanında yavaşlamalı.
+1nc1n97	Tehlike: gemi, yük gemisinden habersiz
+1nmtu8y	Dümdüz ilerlemeye devam ediyor. İki gemi aynı yere aynı anda varır.
+11zqt3d	Dene: gemi ne görüyor?
+5l35ho	Otonom bir gemi suda beş şeyle karşılaşıyor. Havayı seç, sonra sensörleri bozulmuş gibi kapat. Hangileri olmadan da idare edebilir?
+448m26	Çalışan sensörler
+1vvudfc	Çizim neyi gösteriyor
+1oo6olr	Gerçek deniz
+ytwugi	Geminin bildikleri
+1r5mp7z	Siste gemiler birbirini göremez, bu yüzden kimse rotasını korumak zorunda değildir: ikisi de güvenli hızla gider ve çok dikkatli olur (Kural 19).
+1f0x5ef	Yük gemisi sağdan geliyor. Kurallar ne diyor?
+ruz7su	Yeşil nokta: gemi biliyor. Sarı: emin değil. Kırmızı: kaçırıyor. Mavi halka: radar, çizildiğinden çok daha uzağı görür. Yeşil halka: lidarın ulaştığı yer.
+37lwtn	Kendi basit örneğimiz, ölçüm değil. Gerçek sensörler farklıdır ve mesafeler ölçekli değildir. Soru işareti zayıf bir tespit demektir. Birbirini tutan iki zayıf tespiti bir kesin tespit sayıyoruz.
+1bpasrw	Yeni enerji ve akıllı gemiler
+1ugpjh0	Otonom gemi (MASS)
+x3adca	İşinin bir kısmını ya da tamamını, az ya da çok, insan olmadan yapabilen gemi. MASS, İngilizce “maritime autonomous surface ship” sözcüklerinin kısaltmasıdır.
+5xva27	Geminin işlerinin bir kısmının ya da tamamının izlenebildiği ya da yapılabildiği, gemiden uzakta, genellikle karada bir yer.
+1r9wgrj	Kısa lazer ışığı çakmalarıyla mesafe ölçen aygıt. Çok hassastır, ama yalnızca kısa mesafede.
+1ar6lq1	Sensör birleştirme
+18pylx4	Birkaç sensörün gördüklerini tek bir resimde birleştirmek, böylece her biri ötekinin kaçırdığını tamamlar.
+mlq9l	Güvenli durum
+1g8wcvk	Otonom bir geminin, artık sınırları içinde çalışamadığında önceden yapılmış bir plana göre yaptığı şey. Örneğin yavaşlar, yerinde durur ya da demirler.

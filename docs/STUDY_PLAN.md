@@ -261,6 +261,14 @@ Built 27 December 2026, as session 2 of [PLAN_NEW_ENERGY.md](PLAN_NEW_ENERGY.md)
 - **Not in the lab:** the weight and room of the tanks, a reserve, and gas that escapes unburnt. The page says so for the first two, and the third is in the text on LNG.
 - **Still open:** someone who works with ship fuels should read the lesson; the EU values should be read in the regulation itself; native speakers should read the terms, above all "well-to-wake".
 
+## Added after the plan: ships that sail themselves
+
+Built 27 December 2026, as session 3 of [PLAN_NEW_ENERGY.md](PLAN_NEW_ENERGY.md), which lists the sources. Eight steps, the sensor lab (five sensors, five things on the water, four kinds of weather, and the crossing from the rules of the road), five worked examples (distance sailed before an order arrives, time left to take over, two sensors together, pixels on a camera picture, alarms per operator), five check questions, three formulas and five glossary words. The two newest lessons now have their own topic, "New energy and smart ships".
+
+- **Simplified on purpose:** what each sensor sees is our own simple scale (nothing, perhaps, sure), and the lab says so. No reliable source gave ranges that hold for every ship.
+- **Left out:** the number of jobs, the year of the first unmanned engine rooms, and names of real ships.
+- **Test:** `tools/tests/smart.test.mjs`.
+
 ## Content review of 26 December 2026
 
 Hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claude, not by an independent expert. Four statements were wrong or misleading and are corrected: a radar transponder answers X-band radar only; fishing vessels must not hinder anyone in a narrow channel (Rule 9 (c)); the 7 seconds between waves belong to 16 knots, not 8; VHF reaches about 15 to 20 miles between two large ships, not 20 to 30. The tests now check all four.

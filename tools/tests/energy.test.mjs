@@ -41,7 +41,7 @@ near('1 litre of oil against 60 kg', 40.2 * 0.97 / 3.6 * 0.47 / 0.92 / 0.8 / 0.1
 near('85% by battery', 0.92 * 0.92 * 100, 85, 0.5); near('25% by liquid hydrogen', 33.3 * 0.49 / (55 + 11.5) * 100, 25, 1); ok('EU figures', s.includes('132 g of greenhouse gas') && s.includes('about 91 g for marine diesel'));
 ok('model note', s.includes('47% of the energy in a fuel reaches the propeller through an engine, 49% through a fuel cell and 92% from a battery, of which 80% is used')); near('fuel cell', FL.E.hyd[2], 0.49, 0); near('engine', FL.E.oil[2], 0.47, 0);
 // wired in
-ok('nine steps', /\benergy: 9\b/.test(s)); ok('in the list', /'environment', 'energy'/.test(s)); ok('the lab is on the page', s.includes('<sc-if value="{{fll.on}}"') && s.includes('fll: fuelLab(this, s)'));
+ok('nine steps', /\benergy: 9\b/.test(s)); ok('in the list', /\['energy', 'smart'\]/.test(s)); ok('the lab is on the page', s.includes('<sc-if value="{{fll.on}}"') && s.includes('fll: fuelLab(this, s)'));
 for (const w of s.match(/id: 'energy', cls[^\]]*words: \[([^\]]*)\]/)[1].match(/[\w-]+/g)) ok('glossary ' + w, new RegExp(`id: ["']${w}["']`).test(s), w);
 { const keys = new Set([...s.matchAll(/\{\{an\.l\.(ce_\w+)\}\}/g)].map((m) => m[1])), defs = new Set([...s.matchAll(/\b(ce_\w+): t\(/g)].map((m) => m[1])); ok('labels', keys.size > 40, keys.size); near('labels used and defined', keys.size, defs.size, 0); for (const k of keys) ok('label ' + k, defs.has(k), k); }
 { const used = new Set([...cut('<!--SRC:fll-->', '<!--end SRC:fll-->').matchAll(/\{\{fll\.(\w+)/g)].map((m) => m[1])), code = cut('function fuelLab(', '\n}\n'); for (const k of used) ok('lab value ' + k, new RegExp(`\\b${k}\\b`).test(code), k); }

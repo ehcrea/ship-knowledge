@@ -100,6 +100,10 @@ SYMBOLS = [
     ('E_p, P_p', 'energy (kWh) and power (kW) at the propeller'),
     ('η_b, u_c, e_b', 'part of the battery\'s energy that reaches the propeller, part of the battery that is used, and energy per kilogram (kWh/kg)'),
     ('H_k, η_f, g_f', 'energy in a kilogram of fuel (kWh/kg), part of it that reaches the propeller, and greenhouse gas per megajoule (g/MJ)'),
+    ('τ_l, τ_o', 'time a message takes one way, and time the operator needs (s)'),
+    ('u_1, u_2', 'chance that the first and the second sensor find an object, from 0 to 1'),
+    ('l_o, r_o', 'width of an object and its distance (m)'),
+    ('θ_c, n_x', 'angle a camera sees from side to side (degrees), and its number of pixels in that direction'),
     ('H, e', 'energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)'),
 ]
 
@@ -297,6 +301,15 @@ SHEET = [
         ('Distance by radar', ['distance = c · t_e / 2'],
          'The pulse travels out and back at the speed of light, so half the time counts. One nautical mile takes 12.4 millionths of a second.',
          'navigation'),
+        ('Sailed before an order from shore arrives', ['distance = v · (2 · τ_l + τ_o)'],
+         'The picture travels to the shore and the order travels back, so the delay of the link counts twice. In between, a person has to understand and decide.',
+         'smart'),
+        ('Two sensors together', ['chance that at least one finds it = 1 − (1 − u_1) · (1 − u_2)'],
+         'The object is missed only if both miss it. If they fail independently, those two chances are multiplied. Bad weather that troubles both at once makes the real chance smaller.',
+         'smart'),
+        ('Size on a camera picture', ['pixels = 57.3 · l_o / r_o · n_x / θ_c'],
+         'For a small angle, width divided by distance is the angle in radians, and one radian is 57.3 degrees. The pixels are spread evenly over the angle that the camera sees.',
+         'smart'),
     ]),
     ('Tides and passage planning', [
         ('Height of the tide', ['h_t = h_l + r_t · (1 − cos(180° · t_l / D_t)) / 2'],

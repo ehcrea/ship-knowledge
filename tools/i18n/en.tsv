@@ -277,6 +277,23 @@ fvtsi7	Wind again
 afgh9r	In port a ship still needs electricity for light, pumps, cooling and kitchens. Usually her own engines make it, right beside the town. With shore power she plugs in, and they can stop. From 2030, container and passenger ships over 5,000 GT must do this in the main ports of the EU, with some exceptions. It helps the climate most when the electricity on land is clean.
 16u10vs	Which ship, which energy?
 tlnwmk	There is no single winner. For a short crossing a battery is hard to beat. On longer trips a battery soon gets too heavy, and a ship may mix it with an engine or a fuel cell. For an ocean she needs a fuel she can carry for weeks, and the wind can help. Sailing slower helps every ship. Try it yourself in the fuel lab below. These facts were checked in December 2026; this subject changes fast.
+kckmia	Ships that sail themselves
+8clhkj	Nothing new, and yet
+26dem3	Machines have helped on board for a long time. Autopilots have held ships on course since the 1920s, and on many ships the engine room is empty at night. What is new: a ship that watches the sea, plans her way and avoids others by herself. Small survey vessels without a crew already work at sea, watched from shore. Big cargo ships are only at the start. In 2026 none of them traded between countries that way.
+12pabch	Who does the work?
+1s9nlqd	There are three answers: people on board, people on shore, or the ship herself. It need not be the same all the time. The ship may keep her own course on the open sea, let somebody on shore steer near the coast, and have a crew on board in port. It can also differ for each job: she keeps the lookout, while a person looks after the engine. So the question is not whether a ship is autonomous, but which job, and when.
+c4ot44	How a ship sees
+1evpv3e	Every sensor misses something. Radar works in the dark and in fog, but a small wooden boat hardly shows. AIS is a radio message with a ship's name, place and course. Boats that do not send it stay hidden, and it can be wrong. A camera sees what people see, so not much in fog or in a low sun. Lidar measures with laser light: very exact, but only close by, and fog weakens it. Microphones listen for sound signals.
+2vuorq	Making one picture
+2ce726	The computer lays all sightings on top of each other. Radar knows the distance well, a camera the direction. Together they fix one place better than either could alone. If one breaks down, the others go on. It gets hard when they disagree: radar shows something, the camera sees nothing. Is it a boat or a wave? A careful ship believes the danger until she knows better. She slows down and asks a person.
+m9a8uj	Rules written for people
+1wvu2qk	A ship without a crew must follow the same collision rules as every other ship. But those rules were written for people. They ask for action “in ample time” and for “good seamanship”. How many minutes is that? A program needs a number. And other ships must be able to read what she does, so she should turn early and clearly. You can practise the rules in the lesson on the rules of the road.
+1hktd05	The people on shore
+6gt99f	In a remote operations centre, people with a seafarer's training watch the ships on screens, sometimes several each. They do not feel the ship roll and see only what the sensors send. Someone who has watched quietly for hours must suddenly understand everything. And the link can be slow or break. So each ship has a safe state, planned beforehand: she slows down, holds her place or drops the anchor, and raises the alarm.
+19yxnt6	Who is responsible?
+1f9vahf	Always a person. In 2026 the countries of the world agreed on a first safety code for such cargo ships. It is voluntary for now. It says that every ship has one human master at any moment, who can step in and take over. If there are people on board, the master is on board too. If there is nobody, the master may be on shore. A computer can steer, but it cannot be blamed or go to court.
+14au4le	What is hard
+hvm7cn	A crew does far more than steer. Who puts out a fire, cuts a rope from the propeller or pulls a person out of the water? The duty to help people in danger stays, so these ships need a plan for it. A ship steered through a network must also be guarded against attackers. And the jobs? Some work moves from sea to shore, and new work is added. Nobody can say yet how many jobs will go or come. Checked in December 2026.
 t3iggs	Tides and passage planning
 1x2b2g4	Why the sea rises and falls
 11ubm8m	The Moon pulls hardest on the side of the Earth that faces it and least on the far side. The water bulges on both sides, and the Earth turns under the bulges. Most coasts get high water about every 12 hours and 25 minutes. When the Sun pulls along the same line, the tide is larger: spring tide. At half moon it is smaller: neap tide.
@@ -1446,6 +1463,42 @@ jbosqc	Liquid fuel and wind
 qu55oz	Short crossing
 1k53iij	Longer trip
 1czvskt	Across an ocean
+1bzwpcp	Steers a course
+9f3obd	Engine room at night
+1sxk9mn	Plans her own way
+14oldxx	The crew
+jsn7c5	On shore
+1h08dln	The ship herself
+1ujtn9e	Open sea
+2jagiq	Near the coast
+ty82ka	Entering port
+waxzhg	AIS
+1s6dmy6	Camera
+1y7icyd	Lidar
+az02u	Hardly sees a wooden boat
+1m9dpjd	Only ships that send
+y0mkvm	Not much in fog
+zqxdfc	Only close by
+6fe46z	They agree
+1o247jl	They disagree
+xlba1m	One ship, one place
+p1mstj	Slow down, ask a person
+n1j5c5	“In ample time”
+10um8q	How many minutes?
+iqyezs	“Good seamanship”
+16q0sdg	Which number?
+xkapd9	Turn here?
+13f91gy	Remote operations centre
+phmdo9	Link lost
+96kzd9	Safe state
+erpgzd	Crew on board
+12tfhl0	Master on board
+1xszqyf	Nobody on board
+pzc9rt	Master may be on shore
+448v09	Fire
+2adqos	Rope in the propeller
+1b4zjqj	Person in the water
+4g5w6q	Cyber attack
 zbzpc1	The {ship} is shorter than a bus ({len}).
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
@@ -1758,6 +1811,10 @@ is3v3i	University of Southampton, The Future of Batteries in the Marine Sector
 12r80hh	How much of the electricity reaches the propeller of a battery ferry.
 1djrkpd	U.S. Department of Energy, technical targets and program records on hydrogen
 1uaj4jn	Electricity needed to make hydrogen and to cool it until it is liquid.
+1c6jf8l	IMO Resolution MSC.595(111), International Code of Safety for Maritime Autonomous Surface Ships (MASS Code)
+1oohknu	The world safety code for autonomous cargo ships, voluntary since 1 July 2026.
+wekus7	S. Thombre and others, Sensors and AI Techniques for Situational Awareness in Autonomous Ships: A Review (IEEE, 2022)
+jy9jjy	What each sensor is good at, and how they are combined.
 1nsks44	IMO Resolution MSC.137(76)
 1jy8ovl	Standards for ship manoeuvrability: turning circle, stopping and keeping course.
 1ml92vm	IACS Unified Requirement A1
@@ -2365,6 +2422,31 @@ zhsho6	The real saving depends on the route: a rotor needs wind from the side.
 zx522x	Energy = {m} × {h} = {E} MJ.
 1kt3aqz	Greenhouse gas = {E} × {g} ÷ {M} = {a} t.
 n0wbtz	Nothing but water leaves the ship, yet the climate pays. Hydrogen made with clean electricity avoids most of this.
+13dswrk	A ship sails at {V} knots and is steered from shore. A picture takes {a} seconds to reach the shore, and an order takes just as long to come back. The operator needs {b} seconds to understand and decide. How far does the ship sail before she obeys?
+4bza2x	Speed = {V} × {k} = {v} m/s.
+cjovia	Time = {n} × {a} + {b} = {T} seconds.
+10yd0g6	Distance = {v} × {T} = {x} m.
+rnjhcu	The person takes far longer than the link. A clear picture on the screen helps more than a faster satellite.
+1dpdiqw	Two ships sail straight towards each other at {A} and {B} knots. The autonomous one sees the other at {d} nautical miles and calls her operator, who needs {h} minutes to take over. How many minutes are left until they meet? A negative answer means that it is too late.
+19p8o1l	They come closer at {A} + {B} = {C} knots.
+12amehe	Time until they meet = {d} ÷ {C} × 60 = {m} minutes.
+10nx9wi	Left for the operator = {m} − {h} = {x} minutes.
+2e1n6z	This is why a ship must be able to do something safe by herself while she waits for a person.
+18jglh7	Radar finds a certain small boat in {a} of {n} cases, a camera in {b} of {n}. Suppose that they fail independently of each other. In how many of {n} cases does at least one of them find the boat?
+1qwa2zg	Radar misses it in {p} of {n} cases, the camera in {q} of {n}.
+b38b12	Both miss it in {p} × {q} ÷ {n} = {z} of {n} cases.
+1lttm4j	At least one finds it in {n} − {z} = {x} cases.
+hti12k	Be careful: heavy rain bothers both at once. Then they do not fail independently, and the real result is worse.
+dvo1qk	A boat of {l} m lies across the view at {d} nautical miles. The camera sees {g}° from side to side and has {n} pixels in that direction. How many pixels wide is the boat in the picture?
+3oy4fd	Distance = {d} × {M} = {r} m.
+15k8z5y	Angle = {l} ÷ {r} × {k} = {u}°.
+1vp7syq	Pixels = {u} ÷ {g} × {n} = {x}.
+pbeksz	With only a few pixels a computer can hardly tell a boat from a wave. A camera that zooms in sees more detail, but a smaller part of the sea.
+j8k0cg	One operator watches {n} ships. Each gives {a} alarms an hour, and each alarm takes {m} minutes. What part of the hour goes to alarms, in percent?
+uq6nc	Work in one hour = {n} × {a} × {m} = {z} minutes.
+1og05c	Part of the hour = {z} ÷ 60 × 100 = {x}%.
+1kyjc4z	More than 100% cannot be done: alarms are left waiting.
+1nmxfkm	It can be done on average. But alarms do not wait their turn: two at once are a problem already.
 d007hf	A ballast tank of {V} m³ must be aired before anyone may test it. The fan blows in {Q} m³ an hour, and the ship asks for {n} air changes. How many hours must the fan run?
 16cc03x	Air needed: {V} × {n} = {A} m³.
 2fkv0l	Time: {A} ÷ {Q} = {T} hours.
@@ -2559,6 +2641,29 @@ wj1ebk	The chart shows 8 m and the tide is 3 m high. How deep is the water?
 1upyp20	8 m
 1mwzijs	11 m
 1mss8ad	The chart gives the depth below chart datum. The height of the tide comes on top.
+8d8hts	A small wooden boat sends no AIS. Which sensor finds her best on a clear day?
+1hhiohv	A camera
+61t3h2	AIS shows only those that send. Radar gets hardly any echo from wood. A camera sees her well, as long as the weather is clear.
+1ceeh16	Radar shows something ahead, but the camera sees nothing. What should an autonomous ship do?
+1au2nux	Trust the camera, because it is newer
+ous5sq	Take the average of the two
+139gdxw	Slow down and ask a person
+purzte	She does not know which one is right. Until she does, she acts as if the danger is real.
+1hpvi4e	Nobody is on board. Who is responsible for the ship?
+1czbyv5	A human master, who may be on shore
+17rehtv	The company that wrote the software
+r8le0g	Nobody, because the ship decides
+rgmqku	The code of 2026 asks for one human master at any moment, who can step in and take over.
+12y808w	The link to the shore breaks. What does a well-planned ship do?
+1cj4r48	Sail on as if nothing happened
+d12hd2	Switch off all her systems
+199ybis	Go into her safe state
+1ebqxex	What to do is planned beforehand: for example, she slows down, holds her place or anchors, and raises the alarm.
+ekrdtt	Which rules of the road count for a ship without a crew?
+y72hcx	Special rules for robots
+z6qoda	None, others keep clear of her
+1wim2jy	The same as for every other ship
+xrdil5	Other ships cannot see who is steering. She must act by the same rules, early and clearly.
 fzkk4k	Why does an ocean ship not simply sail on batteries?
 jujwl7	Salt air would empty them within days
 29o6p5	They would weigh more than she can carry
@@ -3124,6 +3229,8 @@ tkweud	Distance from speed and time
 1ef2xia	Light and radio waves travel 300,000 km in one second. Time how long a signal takes, multiply by the speed, and you know the distance. Radar does it with an echo, and GPS with the time a signal needs from a satellite.
 1ddr7ml	Fast water, low pressure
 1oamxl4	Where water flows faster, its pressure is lower: Bernoulli's principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.
+gmti5d	Chance: when both must fail
+1b76caq	If one sensor misses a boat 1 time in 10 and another 1 time in 5, both miss her 1 time in 50: you multiply the chances. That is why two different sensors together are so much better than one. It works only if they fail independently. Two cameras in the same fog are both blind.
 1nkrzu8	Energy, power and efficiency
 mi00pq	Power says how fast energy is used: 1 kilowatt for 1 hour is 1 kilowatt-hour (kWh), or 3.6 megajoules. Efficiency is the part of the energy that does the work you want. The rest usually becomes heat. A long chain of steps loses a bit in each one, so you multiply the efficiencies.
 146ds1t	Energy density
@@ -3314,6 +3421,12 @@ hqrq5z	Rate of turn
 pineil	How many degrees the heading changes in a minute.
 se65av	Drift angle
 1mw9sca	The angle between where the ship points and where she moves.
+1jzloyj	Sensor
+1vaqgqa	A device that measures or sees something, such as a camera or a thermometer.
+1s6vyrm	Heat camera
+12yv8f9	A camera that sees warmth instead of light. A warm body stands out against cold water, also at night.
+buimbb	Pixel
+pkthce	One dot of a digital picture.
 1h6hv53	Megawatt-hour (MWh)
 887mmq	An amount of energy: 1,000 kilowatts for one hour. A home uses a few of them in a year.
 17rsokf	A tiny charged particle. When electrons move through a wire, that is an electric current.
@@ -3633,6 +3746,14 @@ zj3h6q	energy (kWh) and power (kW) at the propeller
 1iyhkrx	part of the battery's energy that reaches the propeller, part of the battery that is used, and energy per kilogram (kWh/kg)
 1q3vwv9	H_k, η_f, g_f
 5856m8	energy in a kilogram of fuel (kWh/kg), part of it that reaches the propeller, and greenhouse gas per megajoule (g/MJ)
+7yq6uu	τ_l, τ_o
+1paqesz	time a message takes one way, and time the operator needs (s)
+yxpzim	u_1, u_2
+cqqsby	chance that the first and the second sensor find an object, from 0 to 1
+2maim3	l_o, r_o
+8z82mm	width of an object and its distance (m)
+1i51t1y	θ_c, n_x
+1xb4l7e	angle a camera sees from side to side (degrees), and its number of pixels in that direction
 1idmw6a	H, e
 1f94bda	energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)
 18o0vug	Hydrostatics
@@ -3795,7 +3916,6 @@ sweqhc	Each pair of legs is one track spacing longer than the pair before: 2 · 
 12q0tia	Strength of a signal
 15k3ged	strength (W/m²) = P_s / (4 · π · r_s²)
 1jkp8gv	The power spreads evenly over a sphere with the area 4 · π · r_s². At twice the distance, a quarter is left.
-448v09	Fire
 1stnlof	CO₂ for a closed space
 b0lrbm	mass = V_g · f_g / v_g
 16fuvgk	The gas must fill a set share of the space: 40% for an engine room. Divide that volume by the volume of one kilogram of gas.
@@ -3848,6 +3968,15 @@ h2sdqe	The line of sight touches the Earth and makes a right angle with the radi
 n8915v	Distance by radar
 t3kzqm	distance = c · t_e / 2
 1pj719n	The pulse travels out and back at the speed of light, so half the time counts. One nautical mile takes 12.4 millionths of a second.
+1p9u0lk	Sailed before an order from shore arrives
+1ykoxuc	distance = v · (2 · τ_l + τ_o)
+1s7c3jr	The picture travels to the shore and the order travels back, so the delay of the link counts twice. In between, a person has to understand and decide.
+11tt524	Two sensors together
+pel3kr	chance that at least one finds it = 1 − (1 − u_1) · (1 − u_2)
+1ux98of	The object is missed only if both miss it. If they fail independently, those two chances are multiplied. Bad weather that troubles both at once makes the real chance smaller.
+1eewf3b	Size on a camera picture
+js5e2v	pixels = 57.3 · l_o / r_o · n_x / θ_c
+lqco5e	For a small angle, width divided by distance is the angle in radians, and one radian is 57.3 degrees. The pixels are spread evenly over the angle that the camera sees.
 1bwa0fs	Height of the tide
 13kpcsr	h_t = h_l + r_t · (1 − cos(180° · t_l / D_t)) / 2
 bjbckc	The Moon passes at a steady rate, so to a first approximation the water rises and falls as a cosine wave. From low to high water is half a wave, 180°. The rule of twelfths is this curve in round numbers.
@@ -4382,10 +4511,41 @@ ahck1w	Weight of the batteries
 1ms3o1u	Distance
 fd8coi	{e} on the {s}: {p} of what she can carry. {m}.
 1yvdrx8	Example ships, not real ones. Only the fuel itself is counted, without its tank and without a reserve. We assume that 47% of the energy in a fuel reaches the propeller through an engine, 49% through a fuel cell and 92% from a battery, of which 80% is used. The coloured part shows weight or room, whichever is larger.
+1o3qjh5	Ship behind the headland
+1pccjg0	Wooden boat without AIS
+19vt5pp	Lost container, low in the water
+tcu6s4	Clear day
+1ondeqq	Thick fog
+t4ryht	Rough sea
+zh5abl	Autonomous ship
+f28dnm	misses it
+4cvnsr	not sure
+7rn3pg	knows it
+1ffoslx	She knows about everything here
+vfcj9i	But look at the list: {n} of the 5 are seen by one sensor only. If that one fails, the ship loses them.
+1xbqely	And at least two sensors see each of them.
+ms5zp7	She is not sure
+5zeywy	One weak sighting is not enough. She should slow down, look again and ask a person.
+k1q4b0	She misses something, and does not know it
+77puhv	Only you can see that, because the drawing shows the real sea. On board nobody would notice. That is why she must know which sensors work and how thick the weather is, and slow down in time.
+1nc1n97	Danger: she does not know about the cargo ship
+1nmtu8y	She keeps going straight ahead. Both ships reach the same place at the same time.
+11zqt3d	Try it: what does the ship see?
+5l35ho	An autonomous ship meets five things on the water. Choose the weather, then switch sensors off as if they had broken. Which ones can she do without?
+sk09wz	Weather
+448m26	Sensors that work
+1vvudfc	What the drawing shows
+1oo6olr	The real sea
+ytwugi	What the ship knows
+1r5mp7z	In fog the ships cannot see each other, so nobody has to hold her course: both sail at a safe speed and take great care (Rule 19).
+1f0x5ef	The cargo ship comes from the right. What do the rules say?
+ruz7su	Green dot: she knows it. Yellow: not sure. Red: she misses it. Blue ring: radar, which reaches much further than drawn. Green ring: how far the lidar reaches.
+37lwtn	Our own simple example, not a measurement. Real sensors differ, and distances are not to scale. A question mark means a weak sighting. We count two weak sightings that agree as one sure sighting.
 qsectb	Handling a ship
 9q2gnl	Cargo and stability
 1c643yw	Building and upkeep
 83i2jh	Work and safety at sea
+1bpasrw	New energy and smart ships
 oc6u0c	about {m} m long
 twhpxu	Drawing and 3D model
 1itxx3z	Why does a ship made of steel float?
@@ -4807,7 +4967,6 @@ khu223	Lower the sails
 zskltr	Make the lines fast
 3ywr4q	Show me
 1gslb2z	Vessel
-sk09wz	Weather
 k361qr	From behind
 zyy234	On board
 1yfqacl	Sails
@@ -5170,7 +5329,6 @@ g00ad6	Magnetic variation
 1g4habe	The angle between true north and magnetic north. It differs from place to place and changes slowly over the years. The chart gives it.
 3ib3kk	Autopilot
 1fk92ym	Steers the ship by itself on a set heading or along a planned track, moving the rudder in small steps. A person takes over in busy or narrow waters.
-waxzhg	AIS
 rhxd0l	Automatic identification system: a radio on every large ship that sends its name, position, course and speed every few seconds. Other ships and the coast see them on their screens.
 14osp2d	GMDSS
 6i5k5e	Global Maritime Distress and Safety System: the radios, satellite links and rules that let a ship in trouble raise the alarm from anywhere and reach the rescue services.
@@ -5241,6 +5399,14 @@ btihow	Rotor sail
 3lfws5	An engine that can run on two kinds of fuel, for example methanol and oil.
 m385fc	Well-to-wake
 14sci0t	All greenhouse gas of a fuel, from making and carrying it to using it on board. Counting only what the ship puts out can make a fuel look cleaner than it is.
+1ugpjh0	Autonomous ship (MASS)
+x3adca	A ship that can do some or all of her work without people, to a greater or lesser degree. MASS stands for maritime autonomous surface ship.
+5xva27	A place away from the ship, usually on shore, from which some or all of her work can be watched or done.
+1r9wgrj	A device that measures distance with short flashes of laser light. Very exact, but only over a short range.
+1ar6lq1	Sensor fusion
+18pylx4	Putting what several sensors see together into one picture, so that each makes up for what another misses.
+mlq9l	Safe state (fallback state)
+1g8wcvk	What an autonomous ship does, by a plan made beforehand, when she can no longer work within her limits. For example, she slows down, holds her place or anchors.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”

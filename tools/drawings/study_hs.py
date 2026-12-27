@@ -80,6 +80,18 @@ CHK = {
         ('The chart shows 8 m and the tide is 3 m high. How deep is the water?', ['11 m', '5 m', '8 m'],
          'The chart gives the depth below chart datum. The height of the tide comes on top.'),
     ],
+    'smart': [
+        ('A small wooden boat sends no AIS. Which sensor finds her best on a clear day?', ['A camera', 'AIS', 'Radar'],
+         'AIS shows only those that send. Radar gets hardly any echo from wood. A camera sees her well, as long as the weather is clear.'),
+        ('Radar shows something ahead, but the camera sees nothing. What should an autonomous ship do?', ['Slow down and ask a person', 'Trust the camera, because it is newer', 'Take the average of the two'],
+         'She does not know which one is right. Until she does, she acts as if the danger is real.'),
+        ('Nobody is on board. Who is responsible for the ship?', ['A human master, who may be on shore', 'The company that wrote the software', 'Nobody, because the ship decides'],
+         'The code of 2026 asks for one human master at any moment, who can step in and take over.'),
+        ('The link to the shore breaks. What does a well-planned ship do?', ['Go into her safe state', 'Sail on as if nothing happened', 'Switch off all her systems'],
+         'What to do is planned beforehand: for example, she slows down, holds her place or anchors, and raises the alarm.'),
+        ('Which rules of the road count for a ship without a crew?', ['The same as for every other ship', 'Special rules for robots', 'None, others keep clear of her'],
+         'Other ships cannot see who is steering. She must act by the same rules, early and clearly.'),
+    ],
     'energy': [
         ('Why does an ocean ship not simply sail on batteries?', ['They would weigh more than she can carry', 'Salt air would empty them within days', 'Electric motors are too weak for a big ship'],
          'For an ocean she needs thousands of times the energy of a short ferry crossing. Batteries hold little energy for their weight.'),
@@ -379,6 +391,7 @@ PHYS = {
     'engine': ('Energy and efficiency', 'Energy is never lost, it only changes form. The energy in the fuel becomes heat, and the engine turns part of that heat into work. Efficiency is the useful part divided by all of it: about 50% here, and roughly 25 to 40% in a car.'),
     'navigation': ('Distance from speed and time', 'Light and radio waves travel 300,000 km in one second. Time how long a signal takes, multiply by the speed, and you know the distance. Radar does it with an echo, and GPS with the time a signal needs from a satellite.'),
     'tides': ('Fast water, low pressure', 'Where water flows faster, its pressure is lower: Bernoulli\'s principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.'),
+    'smart': ('Chance: when both must fail', 'If one sensor misses a boat 1 time in 10 and another 1 time in 5, both miss her 1 time in 50: you multiply the chances. That is why two different sensors together are so much better than one. It works only if they fail independently. Two cameras in the same fog are both blind.'),
     'energy': ('Energy, power and efficiency', 'Power says how fast energy is used: 1 kilowatt for 1 hour is 1 kilowatt-hour (kWh), or 3.6 megajoules. Efficiency is the part of the energy that does the work you want. The rest usually becomes heat. A long chain of steps loses a bit in each one, so you multiply the efficiencies.'),
     'environment': ('Energy density', 'Fuel stores energy. How much fits in one cubic metre depends on the energy per kilogram and on the density. Hydrogen has three times the energy of oil per kilogram, but it is so light that a cubic metre of it, even as a liquid, holds less than a quarter.'),
     'damage': ('Archimedes\' principle', 'The upward push of the water equals the weight of the water pushed aside. A flooded space pushes no water aside. The ship weighs as much as before, so the rest of the hull must go deeper to push aside the same amount.'),
@@ -520,6 +533,11 @@ PREP = {
         ('Wheel-over point', 'The place where the rudder must go over to end up on the new course.'),
         ('Rate of turn', 'How many degrees the heading changes in a minute.'),
         ('Drift angle', 'The angle between where the ship points and where she moves.'),
+    ],
+    'smart': [
+        ('Sensor', 'A device that measures or sees something, such as a camera or a thermometer.'),
+        ('Heat camera', 'A camera that sees warmth instead of light. A warm body stands out against cold water, also at night.'),
+        ('Pixel', 'One dot of a digital picture.'),
     ],
     'energy': [
         ('Megawatt-hour (MWh)', 'An amount of energy: 1,000 kilowatts for one hour. A home uses a few of them in a year.'),

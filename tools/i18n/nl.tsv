@@ -6946,3 +6946,169 @@ m385fc	Van bron tot kielzog
 bxyoeo	Batterijen
 1bpah41	Een batterij
 1nwu3ao	Varen op batterijen
+14oldxx	De bemanning
+kckmia	Schepen die zelf varen
+8clhkj	Niets nieuws, en toch
+26dem3	Machines helpen al lang aan boord. Stuurautomaten houden schepen al sinds de jaren 1920 op koers, en op veel schepen is de machinekamer ’s nachts leeg. Wat nieuw is: een schip dat op de zee let, zijn weg plant en anderen zelf ontwijkt. Kleine meetvaartuigen zonder bemanning werken al op zee, bewaakt vanaf de wal. Grote vrachtschepen staan nog aan het begin. In 2026 voer er geen enkel zo tussen landen.
+12pabch	Wie doet het werk?
+1s9nlqd	Er zijn drie antwoorden: mensen aan boord, mensen aan wal, of het schip zelf. Dat hoeft niet altijd hetzelfde te zijn. Het schip kan op open zee zelf koers houden, dicht bij de kust door iemand aan wal worden gestuurd en in de haven een bemanning aan boord hebben. Het kan ook per taak verschillen: het schip houdt uitkijk, terwijl een mens voor de motor zorgt. De vraag is dus niet of een schip autonoom is, maar welke taak, en wanneer.
+c4ot44	Hoe een schip ziet
+1evpv3e	Elke sensor mist iets. Radar werkt in het donker en in mist, maar een kleine houten boot is nauwelijks te zien. AIS is een radiobericht met de naam, de plaats en de koers van een schip. Boten die het niet uitzenden blijven verborgen, en het bericht kan fout zijn. Een camera ziet wat mensen zien, dus weinig in mist of bij een lage zon. Lidar meet met laserlicht: heel nauwkeurig, maar alleen dichtbij, en mist verzwakt het. Microfoons luisteren naar geluidsseinen.
+2vuorq	Eén beeld maken
+2ce726	De computer legt alle waarnemingen over elkaar. Radar weet de afstand goed, een camera de richting. Samen bepalen ze een plaats beter dan elk alleen. Valt er een uit, dan gaan de andere door. Lastig wordt het als ze het niet eens zijn: de radar toont iets, de camera ziet niets. Is het een boot of een golf? Een voorzichtig schip gaat uit van gevaar tot het beter weet. Het mindert vaart en vraagt het aan een mens.
+m9a8uj	Regels voor mensen
+1wvu2qk	Een schip zonder bemanning moet dezelfde regels tegen aanvaringen volgen als elk ander schip. Maar die regels zijn voor mensen geschreven. Ze vragen om “ruim op tijd” te handelen en om “goed zeemanschap”. Hoeveel minuten is dat? Een programma heeft een getal nodig. En andere schepen moeten kunnen zien wat het schip doet, dus het moet vroeg en duidelijk draaien. In de les over de verkeersregels op zee kun je de regels oefenen.
+1hktd05	De mensen aan wal
+6gt99f	In een centrum voor bediening op afstand houden mensen met een zeemansopleiding de schepen op schermen in de gaten, soms meerdere tegelijk. Ze voelen het schip niet slingeren en zien alleen wat de sensoren sturen. Wie uren rustig heeft gekeken, moet plotseling alles begrijpen. En de verbinding kan traag zijn of wegvallen. Daarom heeft elk schip een veilige toestand die vooraf is gepland: het mindert vaart, blijft op zijn plaats of gaat voor anker, en slaat alarm.
+19yxnt6	Wie is verantwoordelijk?
+1f9vahf	Altijd een mens. In 2026 werden de landen van de wereld het eens over een eerste veiligheidscode voor zulke vrachtschepen. Die is voorlopig vrijwillig. Er staat in dat elk schip op elk moment één menselijke kapitein heeft, die kan ingrijpen en het overnemen. Zijn er mensen aan boord, dan is de kapitein dat ook. Is er niemand, dan mag de kapitein aan wal zijn. Een computer kan sturen, maar je kunt hem niet de schuld geven of voor de rechter brengen.
+14au4le	Wat moeilijk is
+hvm7cn	Een bemanning doet veel meer dan sturen. Wie blust een brand, snijdt een touw uit de schroef of haalt iemand uit het water? De plicht om mensen in gevaar te helpen blijft, dus deze schepen hebben daar een plan voor nodig. Een schip dat via een netwerk wordt gestuurd, moet ook tegen aanvallers worden beschermd. En de banen? Een deel van het werk gaat van zee naar de wal, en er komt nieuw werk bij. Niemand kan al zeggen hoeveel banen er verdwijnen of bijkomen. Gecontroleerd in december 2026.
+1bzwpcp	Houdt koers
+9f3obd	Machinekamer ’s nachts
+1sxk9mn	Plant zelf zijn weg
+jsn7c5	Aan wal
+1h08dln	Het schip zelf
+1ujtn9e	Open zee
+2jagiq	Dicht bij de kust
+ty82ka	Haven binnenvaren
+1s6dmy6	Camera
+1y7icyd	Lidar
+az02u	Ziet houten boot amper
+1m9dpjd	Alleen wie uitzendt
+y0mkvm	Weinig in mist
+zqxdfc	Alleen dichtbij
+6fe46z	Ze zijn het eens
+1o247jl	Ze zijn het oneens
+xlba1m	Eén schip, één plaats
+p1mstj	Vaart minderen, mens vragen
+n1j5c5	“Ruim op tijd”
+10um8q	Hoeveel minuten?
+iqyezs	“Goed zeemanschap”
+16q0sdg	Welk getal?
+xkapd9	Hier draaien?
+13f91gy	Centrum aan wal
+phmdo9	Verbinding weg
+96kzd9	Veilige toestand
+erpgzd	Bemanning aan boord
+12tfhl0	Kapitein aan boord
+1xszqyf	Niemand aan boord
+pzc9rt	Kapitein mag aan wal
+2adqos	Touw in de schroef
+1b4zjqj	Mens in het water
+4g5w6q	Cyberaanval
+1c6jf8l	IMO-resolutie MSC.595(111), internationale veiligheidscode voor autonome oppervlakteschepen (MASS-code)
+1oohknu	De wereldwijde veiligheidscode voor autonome vrachtschepen, vrijwillig sinds 1 juli 2026.
+wekus7	S. Thombre en anderen, Sensors and AI Techniques for Situational Awareness in Autonomous Ships: A Review (IEEE, 2022)
+jy9jjy	Waar elke sensor goed in is, en hoe ze worden gecombineerd.
+13dswrk	Een schip vaart {V} knopen en wordt vanaf de wal bestuurd. Een beeld doet er {a} seconden over naar de wal, en een opdracht terug even lang. De operator heeft {b} seconden nodig om het te begrijpen en te beslissen. Hoe ver vaart het schip voordat het gehoorzaamt?
+4bza2x	Snelheid = {V} × {k} = {v} m/s.
+cjovia	Tijd = {n} × {a} + {b} = {T} seconden.
+10yd0g6	Afstand = {v} × {T} = {x} m.
+rnjhcu	De mens kost veel meer tijd dan de verbinding. Een duidelijk beeld op het scherm helpt meer dan een snellere satelliet.
+1dpdiqw	Twee schepen varen met {A} en {B} knopen recht op elkaar af. Het autonome schip ziet het andere op {d} zeemijl en roept zijn operator, die {h} minuten nodig heeft om het over te nemen. Hoeveel minuten blijven er over tot ze elkaar treffen? Een negatief antwoord betekent dat het te laat is.
+19p8o1l	Ze naderen elkaar met {A} + {B} = {C} knopen.
+12amehe	Tijd tot ze elkaar treffen = {d} ÷ {C} × 60 = {m} minuten.
+10nx9wi	Over voor de operator = {m} − {h} = {x} minuten.
+2e1n6z	Daarom moet een schip zelf iets veiligs kunnen doen terwijl het op een mens wacht.
+18jglh7	Radar vindt een bepaalde kleine boot in {a} van de {n} gevallen, een camera in {b} van de {n}. Neem aan dat ze onafhankelijk van elkaar falen. In hoeveel van de {n} gevallen vindt minstens een van beide de boot?
+1qwa2zg	Radar mist de boot in {p} van de {n} gevallen, de camera in {q} van de {n}.
+b38b12	Beide missen de boot in {p} × {q} ÷ {n} = {z} van de {n} gevallen.
+1lttm4j	Minstens een vindt de boot in {n} − {z} = {x} gevallen.
+hti12k	Pas op: zware regen hindert beide tegelijk. Dan falen ze niet onafhankelijk, en is het echte resultaat slechter.
+dvo1qk	Een boot van {l} m ligt dwars op {d} zeemijl afstand. De camera ziet {g}° van links naar rechts en heeft {n} pixels in die richting. Hoeveel pixels breed is de boot op het beeld?
+3oy4fd	Afstand = {d} × {M} = {r} m.
+15k8z5y	Hoek = {l} ÷ {r} × {k} = {u}°.
+1vp7syq	Pixels = {u} ÷ {g} × {n} = {x}.
+pbeksz	Met maar een paar pixels kan een computer een boot nauwelijks van een golf onderscheiden. Een camera die inzoomt ziet meer details, maar een kleiner deel van de zee.
+j8k0cg	Een operator houdt {n} schepen in de gaten. Elk geeft {a} alarmen per uur, en elk alarm kost {m} minuten. Welk deel van het uur gaat op aan alarmen, in procenten?
+uq6nc	Werk in één uur = {n} × {a} × {m} = {z} minuten.
+1og05c	Deel van het uur = {z} ÷ 60 × 100 = {x}%.
+1kyjc4z	Meer dan 100% kan niet: er blijven alarmen wachten.
+1nmxfkm	Gemiddeld lukt het. Maar alarmen wachten niet op hun beurt: twee tegelijk is al een probleem.
+8d8hts	Een kleine houten boot zendt geen AIS uit. Welke sensor vindt haar het best op een heldere dag?
+1hhiohv	Een camera
+61t3h2	AIS toont alleen wie uitzendt. Radar krijgt van hout nauwelijks een echo. Een camera ziet de boot goed, zolang het weer helder is.
+1ceeh16	De radar toont iets vooruit, maar de camera ziet niets. Wat moet een autonoom schip doen?
+1au2nux	Op de camera vertrouwen, want die is nieuwer
+ous5sq	Het gemiddelde van beide nemen
+139gdxw	Vaart minderen en een mens vragen
+purzte	Het schip weet niet welke gelijk heeft. Tot het dat weet, handelt het alsof het gevaar echt is.
+1hpvi4e	Er is niemand aan boord. Wie is verantwoordelijk voor het schip?
+1czbyv5	Een menselijke kapitein, die aan wal mag zijn
+17rehtv	Het bedrijf dat de software heeft geschreven
+r8le0g	Niemand, want het schip beslist zelf
+rgmqku	De code van 2026 vraagt op elk moment om één menselijke kapitein, die kan ingrijpen en het overnemen.
+12y808w	De verbinding met de wal valt weg. Wat doet een goed gepland schip?
+1cj4r48	Doorvaren alsof er niets is gebeurd
+d12hd2	Al zijn systemen uitschakelen
+199ybis	Naar zijn veilige toestand gaan
+1ebqxex	Wat er dan gebeurt is vooraf gepland: het schip mindert bijvoorbeeld vaart, blijft op zijn plaats of ankert, en slaat alarm.
+ekrdtt	Welke verkeersregels gelden voor een schip zonder bemanning?
+y72hcx	Speciale regels voor robots
+z6qoda	Geen, anderen blijven uit de buurt
+1wim2jy	Dezelfde als voor elk ander schip
+xrdil5	Andere schepen kunnen niet zien wie er stuurt. Het schip moet volgens dezelfde regels handelen, vroeg en duidelijk.
+gmti5d	Kans: als beide moeten falen
+1b76caq	Als de ene sensor een boot 1 op de 10 keer mist en de andere 1 op de 5 keer, dan missen beide haar 1 op de 50 keer: je vermenigvuldigt de kansen. Daarom zijn twee verschillende sensoren samen zoveel beter dan één. Het werkt alleen als ze onafhankelijk falen. Twee camera’s in dezelfde mist zijn allebei blind.
+1jzloyj	Sensor
+1vaqgqa	Een apparaat dat iets meet of ziet, zoals een camera of een thermometer.
+1s6vyrm	Warmtecamera
+12yv8f9	Een camera die warmte ziet in plaats van licht. Een warm lichaam valt op tegen koud water, ook ’s nachts.
+buimbb	Pixel
+pkthce	Eén puntje van een digitaal beeld.
+7yq6uu	τ_l, τ_o
+yxpzim	u_1, u_2
+2maim3	l_o, r_o
+1i51t1y	θ_c, n_x
+1paqesz	tijd die een bericht enkele reis kost, en tijd die de operator nodig heeft (s)
+cqqsby	kans dat de eerste en de tweede sensor een voorwerp vinden, van 0 tot 1
+8z82mm	breedte van een voorwerp en de afstand ernaartoe (m)
+1xb4l7e	hoek die een camera van links naar rechts ziet (graden), en het aantal pixels in die richting
+1p9u0lk	Afgelegd voordat een opdracht van de wal aankomt
+1ykoxuc	afstand = v · (2 · τ_l + τ_o)
+1s7c3jr	Het beeld gaat naar de wal en de opdracht komt terug, dus de vertraging telt twee keer. Daartussen moet een mens begrijpen en beslissen.
+11tt524	Twee sensoren samen
+pel3kr	kans dat minstens een het vindt = 1 − (1 − u_1) · (1 − u_2)
+1ux98of	Het voorwerp wordt alleen gemist als beide het missen. Als ze onafhankelijk falen, vermenigvuldig je die twee kansen. Slecht weer dat beide tegelijk hindert, maakt de echte kans kleiner.
+1eewf3b	Grootte op een camerabeeld
+js5e2v	pixels = 57.3 · l_o / r_o · n_x / θ_c
+lqco5e	Bij een kleine hoek is breedte gedeeld door afstand de hoek in radialen, en één radiaal is 57,3 graden. De pixels zijn gelijk verdeeld over de hoek die de camera ziet.
+1o3qjh5	Schip achter de landtong
+1pccjg0	Houten boot zonder AIS
+19vt5pp	Verloren container, laag in het water
+tcu6s4	Heldere dag
+1ondeqq	Dichte mist
+t4ryht	Ruwe zee
+zh5abl	Autonoom schip
+f28dnm	mist het
+4cvnsr	niet zeker
+7rn3pg	weet het
+1ffoslx	Het schip weet van alles hier
+vfcj9i	Maar kijk naar de lijst: {n} van de 5 worden door maar één sensor gezien. Valt die uit, dan raakt het schip ze kwijt.
+1xbqely	En minstens twee sensoren zien ze allemaal.
+ms5zp7	Het schip is niet zeker
+5zeywy	Eén zwakke waarneming is niet genoeg. Het moet vaart minderen, nog eens kijken en een mens vragen.
+k1q4b0	Het schip mist iets, en weet dat niet
+77puhv	Alleen jij kunt dat zien, omdat de tekening de echte zee toont. Aan boord zou niemand het merken. Daarom moet het schip weten welke sensoren werken en hoe slecht het zicht is, en op tijd vaart minderen.
+1nc1n97	Gevaar: het schip weet niets van het vrachtschip
+1nmtu8y	Het blijft rechtdoor varen. Beide schepen komen op hetzelfde moment op dezelfde plaats.
+11zqt3d	Probeer het: wat ziet het schip?
+5l35ho	Een autonoom schip komt vijf dingen op het water tegen. Kies het weer en zet dan sensoren uit, alsof ze kapot zijn. Welke kan het schip missen?
+448m26	Sensoren die werken
+1vvudfc	Wat de tekening toont
+1oo6olr	De echte zee
+ytwugi	Wat het schip weet
+1r5mp7z	In mist kunnen de schepen elkaar niet zien, dus niemand hoeft koers te houden: beide varen met een veilige snelheid en zijn heel voorzichtig (regel 19).
+1f0x5ef	Het vrachtschip komt van rechts. Wat zeggen de regels?
+ruz7su	Groene stip: het schip weet het. Geel: niet zeker. Rood: het mist het. Blauwe ring: radar, die veel verder reikt dan getekend. Groene ring: hoe ver de lidar reikt.
+37lwtn	Ons eigen eenvoudige voorbeeld, geen meting. Echte sensoren verschillen, en de afstanden zijn niet op schaal. Een vraagteken betekent een zwakke waarneming. Twee zwakke waarnemingen die overeenkomen tellen we als één zekere.
+1bpasrw	Nieuwe energie en slimme schepen
+1ugpjh0	Autonoom schip (MASS)
+x3adca	Een schip dat een deel van zijn werk of al zijn werk in meer of mindere mate zonder mensen kan doen. MASS staat voor het Engelse “maritime autonomous surface ship”.
+5xva27	Een plek buiten het schip, meestal aan wal, vanwaar een deel van het werk of al het werk kan worden bewaakt of gedaan. Hier kort: centrum aan wal.
+1r9wgrj	Een apparaat dat afstand meet met korte flitsen laserlicht. Heel nauwkeurig, maar alleen over een korte afstand.
+1ar6lq1	Sensorfusie
+18pylx4	Wat meerdere sensoren zien samenvoegen tot één beeld, zodat elk aanvult wat een ander mist.
+mlq9l	Veilige toestand (fallback state)
+1g8wcvk	Wat een autonoom schip volgens een vooraf gemaakt plan doet als het niet meer binnen zijn grenzen kan werken. Het mindert bijvoorbeeld vaart, blijft op zijn plaats of gaat voor anker.
