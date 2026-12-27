@@ -3,6 +3,7 @@
 // so tools/build.py can write plain HTML that search engines and link previews can read.
 import fs from 'node:fs';
 import vm from 'node:vm';
+import path from 'node:path';
 
 const src = fs.readFileSync(process.argv[2], 'utf8');
 const logic = src.match(/<script[^>]*data-dc-script[^>]*>([\s\S]*?)<\/script>/)[1];
@@ -15,6 +16,7 @@ const ctx = {
 };
 ctx.window = ctx;
 vm.createContext(ctx);
+for (const l of ['tr', 'nl', 'de']) vm.runInContext(fs.readFileSync(path.join(path.dirname(process.argv[2]), '../../lang', l + '.js'), 'utf8'), ctx); // tools/i18n/embed.py
 vm.runInContext(logic + '\n;globalThis.__sk = { SHIPS, GLOSS, LANGS, lessonsData, seoText, t, setLang: (l) => { LANG = l; } };', ctx);
 const K = ctx.__sk;
 

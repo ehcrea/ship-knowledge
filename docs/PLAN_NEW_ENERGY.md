@@ -1,0 +1,162 @@
+# Plan: new energy and smart ships
+
+Written on 27 December 2026. Session 1 is built; the rest is not. It adds two lessons, a fuel lab and three vessels, and later one or two exercises in "Set sail!".
+The rules of [PLAN_SHIPS_2D_3D.md](PLAN_SHIPS_2D_3D.md), [PLAN_SET_SAIL.md](PLAN_SET_SAIL.md) and [STUDY_PLAN.md](STUDY_PLAN.md) still apply.
+
+## 1. Why
+
+| | On the site now |
+|---|---|
+| Methanol, ammonia, hydrogen | One step in "Ships and the environment", one line about methanol in the engine lesson |
+| Batteries as the main power | Only in the submarine and the submersible |
+| Fuel cells, wind assistance, shore power | Nothing |
+| Ships that sail with fewer people, or none | Nothing |
+
+## 2. Decisions, with the default used if you don't mind
+
+| Question | Default |
+|---|---|
+| Name | "New energy and smart ships", not "Future ships": much of it already sails |
+| How sure is it? | Each technology carries one of three labels: **in use**, **first ships**, **being studied** |
+| Where on the site? | The lessons in "How it works", the vessels among the ships, and one page part that links them. No new menu tab: the menu is full |
+| Which fuel is best? | The site does not choose. It shows what each one costs in room, weight, safety and clean electricity |
+| Names of real ships | Not in the lessons, as elsewhere on the site. They stay in this plan as sources |
+| Rules under discussion | Left out until they are adopted (see section 8) |
+| Nuclear power | One sentence: used in navy ships and some icebreakers, being studied for cargo ships |
+| Military drones | Left out |
+
+## 3. First: room for it (session 1)
+
+`app.js` is 1,552 kB compressed, with a limit of 1,562. It holds the Turkish, Dutch and German texts for every visitor: **about 652 kB**.
+
+- Each language gets a file of its own, fetched only by those who need it. English needs none.
+- Expected first load: about 900 kB in English and 1,120 kB in the other languages, instead of 1,552 kB for everyone.
+- Pages in `/tr/`, `/nl/` and `/de/` must never show English first, so the language file loads before the page is drawn. Changing the language
+  fetches the new file, and if that fails the page stays as it is and says so.
+- Offline use: the language of the visit is saved, and another one when it is first used.
+- Nothing else changes for the visitor. This is worth doing even without the rest of this plan.
+
+**Built on 27 December 2026.** `tools/i18n/embed.py` writes `lang/tr.js`, `lang/nl.js` and `lang/de.js`; `tools/tests/lang.test.mjs` checks them.
+Measured with `gzip -9`: 875 kB in English (it was 1,522) and about 1,090 kB in the other languages. Only the languages someone reads are kept for offline use.
+
+## 4. Lesson "Clean energy on board" (session 2)
+
+| Step | What it shows |
+|---|---|
+| 1. A tank full of energy | Why oil won: a lot of energy in little room. What a ship needs for one crossing and for one ocean |
+| 2. Batteries | Charged from shore, no smoke, very little is lost. Heavy, so good for short, regular crossings |
+| 3. A fuel cell | Hydrogen and oxygen make electricity, water and heat, without burning. Animated: gas in, electrons round the circuit, water out |
+| 4. Storing hydrogen | As gas under high pressure, or as a liquid at −253 °C. Light, but it needs much room; it leaks and burns easily |
+| 5. Methanol and ammonia | Liquids that are easier to carry. Methanol still gives CO₂; ammonia gives none at the funnel but is very poisonous |
+| 6. Where does it come from? | Hydrogen from natural gas or from clean electricity: the same gas, a very different climate effect |
+| 7. Wind again | Rotor sails, wing sails and kites, and why a turning cylinder pulls. They save fuel; they rarely replace the engine |
+| 8. In port | Shore power: the engines stop beside the town |
+| 9. Which ship, which energy? | The fuel lab |
+
+**The fuel lab.** Choose a voyage and an energy source; the drawing fills the ship with the tanks or batteries needed. It shows room, weight, how much of
+the cargo is lost, CO₂ at the funnel, and one sentence with the verdict. First numbers, from the values already used in the environment lesson:
+
+| Voyage | Energy at the propeller | Battery at 110 Wh/kg |
+|---|---|---|
+| Crossing of 5 nautical miles, 2 MW, 10 knots | 1 MWh | 1.4 MWh, 12 t |
+| Ferry, 35 nautical miles, 8 MW, 25 knots | 11 MWh | 15 MWh, 138 t |
+| Coaster, 800 nautical miles, 2.2 MW, 12 knots | 147 MWh | 199 MWh, 1,800 t |
+| Container ship, 11,000 nautical miles, 35 MW, 18 knots | 21,400 MWh | 29,000 MWh, **264,000 t**: more than such a ship can carry |
+
+(8% lost between battery and propeller, and 80% of the battery used.) Compared with the same energy as marine diesel, the fuel alone, without its tank, takes about 1.7 times
+the room as LNG, 2.4 as methanol, 3 as ammonia, 4 as liquid hydrogen and 12 as hydrogen gas at 350 bar. The tanks add to that; the lab says so and does
+not hide it in one number.
+
+Also: worked examples (size of a battery, tonnes of hydrogen for a crossing, charging power in port, fuel saved by a rotor), formulas, check questions and
+glossary words, as in the other lessons. The step "New fuels need room" stays and links here.
+
+## 5. Lesson "Ships that sail themselves" (session 3)
+
+| Step | What it shows |
+|---|---|
+| 1. Nothing new, and yet | From autopilot and unmanned engine rooms to ships that plan their own way |
+| 2. Who does the work? | People on board, people on shore, or the ship herself. This can differ for each task, and change during one voyage |
+| 3. How a ship sees | Radar, AIS, cameras, lidar and sound, and what each one misses: a small boat without AIS, fog, spray, a low sun |
+| 4. Making one picture | Several sensors, one object: how they are combined, and what happens when they disagree |
+| 5. The rules of the road | Written for people: "good seamanship" and "in ample time" are hard to turn into a program. Links to that lesson |
+| 6. The people on shore | A remote operations centre, one operator with several ships, a slow or broken link, and the safe state she then goes to |
+| 7. Who is responsible? | A human master, on board or not. The world code of 2026 |
+| 8. What is hard | Fire, a rope in the propeller, a person in the water, mooring, cyber attacks. And what happens to jobs at sea, told fairly |
+
+**Small lab:** the same crossing situation in clear weather, in fog and with one sensor broken. The visitor turns sensors on and off and sees which objects
+the ship still knows about. It uses the situations of the rules lesson, so no second set of rules is written.
+
+## 6. Three vessels in 2D and 3D (sessions 4 and 5)
+
+Our own designs with typical sizes; no copied shapes or names. They become vessels 51 to 53.
+
+| Vessel | What makes her worth it |
+|---|---|
+| **Hydrogen ferry**, about 80 m, double-ended, cars and passengers | Liquid hydrogen tank high in the open air, vent mast, fuel cell room, battery room, charging tower |
+| **Cargo ship with rotor sails**, about 180 m | Rotors that can tilt for bridges and cranes, methanol tanks with the empty safety space around them, shore power connection |
+| **Uncrewed survey vessel**, about 20 m | No bridge windows, sensor mast, winch with an underwater robot, a small place for a crew in harbour |
+
+Improving the 2D drawing first, then the 3D model with the shared ship builder, as in earlier sessions. The rotors turn in 3D, unless reduced motion is on.
+
+## 7. Limits
+
+| Compressed | Limit |
+|---|---|
+| First load after session 1 | 950 kB in English, 1,180 kB in another language |
+| First load after all sessions | 1,050 kB in English, 1,310 kB in another language |
+| Each lesson with lab, drawings and questions, English | 35 kB |
+| Each vessel in 2D, with texts | 10 kB |
+| Each 3D model | 40,000 triangles, 150 ms, loaded on demand |
+
+## 8. Facts
+
+**Checked on 27 December 2026**
+
+| Subject | What was found |
+|---|---|
+| World code for autonomous ships | The MASS Code, resolution MSC.595(111), was adopted in May 2026 and took effect on 1 July 2026. It is voluntary and for cargo ships. A mandatory one is planned for 1 January 2032 at the earliest. The master stays responsible, on board or not: [IMO](https://www.imo.org/en/mediacentre/hottopics/pages/autonomous-shipping.aspx), [DNV](https://www.dnv.com/news/2026/imo-mcs-111-new-mass-code-adopted/) |
+| How common are they? | IMO: no autonomous or remotely controlled SOLAS cargo ship trades internationally yet (same IMO page) |
+| Uncrewed survey vessels | In use: [12 m](https://www.fugro.com/news/business-news/2023/fugro-blue-essence-completes-worlds-first-fully-remote-offshore-wind-rov-inspection) and [21 m](https://oceaninfinity.com/wp-content/uploads/2023/08/OI-ARMADA21-Spec-Sheet-2023.pdf), run from shore |
+| Liquid hydrogen ferry | In service since 2023 with 400 kW of fuel cells and a tank for 4 t: [Ballard](https://blog.ballard.com/marine/norled-hydra-operational-milestones-ballard-fcwave) |
+| Hydrogen gas ferry | Passengers since July 2024; 360 kW, 246 kg at 250 bar: [report for the US Department of Energy](https://www.sandia.gov/app/uploads/sites/273/2025/02/Sea-Change-DOE-Report.pdf) |
+| Large battery ferry | About 40 MWh, 130 m, in service since October 2026: [New Mobility](https://newmobility.news/en/2026/10/27/worlds-largest-electric-ferry-makes-waves-but-range-remains-challenge/) |
+| Ammonia | First ocean ship with an ammonia engine delivered in June 2026: [Safety4Sea, with DNV figures](https://safety4sea.com/dnv-15-new-orders-or-alternative-fueled-vessels-in-june-2026/) |
+| Rotor sails | 8.2% less fuel in one year on a tanker, checked independently: [Wikipedia](https://en.wikipedia.org/wiki/Maersk_Pelican). Ships fitted: [list of the wind ship association](https://www.wind-ship.org/vessel-list/) |
+| Batteries for ships | 77 to 168 Wh/kg, depending on the type: [one maker's data](https://corvusenergy.com/wp-content/uploads/2019/04/datasheets_Corvus-Energy_Dolphin-NxtGen-ESS-Energy_2025.02.23.pdf). The lab uses 110 |
+| Shore power | From 2030, container and passenger ships over 5,000 GT must use it in the main EU ports, with exceptions: [European Commission](https://transport.ec.europa.eu/transport-modes/maritime/decarbonising-maritime-transport-fueleu-maritime_en) |
+
+**Still to check before building**
+- How much room the *tanks* add. One table gives 2.3 to 7.6 times an oil tank, but which number belongs to which fuel could not be read.
+- The climate effect of each fuel from source to propeller, and how much clean electricity each one needs. Step 6 shows only the order until this is found.
+- The efficiency of fuel cells and engines used in the lab (50% and 47 to 48% are assumed above).
+- Whether the 2026 code still uses IMO's older "four degrees" of autonomy, and what it says about the collision rules. The lesson does not mention the degrees until
+  this is read in the resolution itself.
+- Whether a well-known small container ship in Norway now sails with nobody on board. Reports disagree, so it is left out.
+
+**Left out:** the IMO Net-Zero Framework, a world price on CO₂. The vote planned for 4 December 2026
+[did not take place](https://marineinsight360.com/news/imo-drops-4-december-net-zero-vote-carbon-price-talks-slip).
+
+**This section ages faster than the rest.** Both lessons show the month in which the facts were checked. Look at them once a year: the labels of section 2,
+the code for autonomous ships, shore power and the Net-Zero Framework.
+
+## 9. Sessions
+
+| # | Result | Size of the work |
+|---|---|---|
+| 1 | Each visitor loads one language only; the site is much lighter. **Done** | Medium |
+| 2 | Lesson "Clean energy on board", with the fuel lab | Large |
+| 3 | Lesson "Ships that sail themselves", with the sensor lab | Medium |
+| 4 | The hydrogen ferry in 2D and 3D | Medium |
+| 5 | The cargo ship with rotor sails and the uncrewed survey vessel in 2D and 3D | Large |
+| 6 | Optional: exercises in "Set sail!", such as watching over a ship from shore and taking over in time | Large |
+
+Each session can go live on its own. After session 3 the subject is complete, so that is a good moment to decide about the vessels. Session 6 is only
+planned in detail if the first five are liked. Session 5 of the submersible plan (sea life) is separate and can go before or after any of these.
+
+## 10. Checks
+
+- All 24 existing test files, plus one for the language files (every text present, right language first, failed load, offline) and one for each lesson
+  with its lab, worked out a second way.
+- The model test covers the new vessels, including that every 3D number exists in 2D.
+- Looked at on a wide screen and at phone size, in four languages, with reduced motion.
+- Worth asking for: someone who works with ship fuels, and a navigator, to read the two lessons.
