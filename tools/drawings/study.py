@@ -271,6 +271,8 @@ SRC = {
     'STEW': ('R. H. Stewart, Introduction to Physical Oceanography (Texas A&M University)', 'Free textbook about the sea.'),
     'FUEU': ('Regulation (EU) 2023/1805, FuelEU Maritime, Annex II', 'Greenhouse gas of each fuel from its source, and shore power in port.'),
     'IGF': ('IMO IGF Code, and the interim guidelines for methanol, fuel cells, hydrogen and ammonia', 'Safety rules for ships with these fuels.'),
+    'H1701': ('IMO MSC.1/Circ.1701', 'Interim guidelines for the safety of ships using hydrogen as fuel (2026).'),
+    'EMSAH': ('EMSA, Study investigating the safety of hydrogen as fuel on ships', 'Why the tank, the valves and the vent mast stand in the open air.'),
     'SBAT': ('University of Southampton, The Future of Batteries in the Marine Sector', 'How much of the electricity reaches the propeller of a battery ferry.'),
     'DOEH': ('U.S. Department of Energy, technical targets and program records on hydrogen', 'Electricity needed to make hydrogen and to cool it until it is liquid.'),
     'MASSC': ('IMO Resolution MSC.595(111), International Code of Safety for Maritime Autonomous Surface Ships (MASS Code)', 'The world safety code for autonomous cargo ships, voluntary since 1 July 2026.'),
@@ -315,6 +317,8 @@ carrier NSC RT
 pctc RVEH CSS WIND
 lpg IGC LGH
 fastcat HSC
+hydroferry IGF H1701 EMSAH
+submersible C981 BUSB
 research SPS R27
 wtiv JU WARR ISB
 pilotboat WB V23
