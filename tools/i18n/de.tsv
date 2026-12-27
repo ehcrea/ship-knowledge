@@ -6946,3 +6946,169 @@ m385fc	Von der Quelle bis zum Kielwasser
 bxyoeo	Batterien
 1bpah41	Eine Batterie
 1nwu3ao	Fahren mit Batterien
+14oldxx	Die Besatzung
+kckmia	Schiffe, die selbst fahren
+8clhkj	Nichts Neues, und doch
+26dem3	Maschinen helfen schon lange an Bord. Autopiloten halten Schiffe seit den 1920er-Jahren auf Kurs, und auf vielen Schiffen ist der Maschinenraum nachts leer. Neu ist ein Schiff, das die See beobachtet, seinen Weg plant und anderen selbst ausweicht. Kleine Vermessungsboote ohne Besatzung arbeiten schon auf See, von Land aus überwacht. Große Frachtschiffe stehen noch am Anfang. 2026 fuhr keines so zwischen verschiedenen Ländern.
+12pabch	Wer macht die Arbeit?
+1s9nlqd	Es gibt drei Antworten: Menschen an Bord, Menschen an Land oder das Schiff selbst. Das muss nicht immer gleich bleiben. Das Schiff kann auf offener See selbst Kurs halten, nahe der Küste von jemandem an Land gesteuert werden und im Hafen eine Besatzung an Bord haben. Es kann auch je nach Aufgabe anders sein: Das Schiff hält Ausguck, während ein Mensch sich um die Maschine kümmert. Die Frage ist also nicht, ob ein Schiff autonom ist, sondern welche Aufgabe und wann.
+c4ot44	Wie ein Schiff sieht
+1evpv3e	Jeder Sensor übersieht etwas. Radar funktioniert im Dunkeln und im Nebel, aber ein kleines Holzboot ist kaum zu sehen. AIS ist eine Funkmeldung mit Name, Ort und Kurs eines Schiffes. Boote, die sie nicht senden, bleiben verborgen, und die Meldung kann falsch sein. Eine Kamera sieht, was Menschen sehen, also wenig im Nebel oder bei tief stehender Sonne. Lidar misst mit Laserlicht: sehr genau, aber nur in der Nähe, und Nebel schwächt es. Mikrofone lauschen auf Schallsignale.
+2vuorq	Ein gemeinsames Bild
+2ce726	Der Computer legt alle Beobachtungen übereinander. Radar kennt die Entfernung gut, eine Kamera die Richtung. Zusammen bestimmen sie einen Ort besser als jedes allein. Fällt eines aus, machen die anderen weiter. Schwierig wird es, wenn sie sich widersprechen: Das Radar zeigt etwas, die Kamera sieht nichts. Ist es ein Boot oder eine Welle? Ein vorsichtiges Schiff glaubt an die Gefahr, bis es mehr weiß. Es fährt langsamer und fragt einen Menschen.
+m9a8uj	Regeln für Menschen
+1wvu2qk	Ein Schiff ohne Besatzung muss denselben Regeln gegen Zusammenstöße folgen wie jedes andere Schiff. Aber diese Regeln wurden für Menschen geschrieben. Sie verlangen, „frühzeitig“ zu handeln, und „gute Seemannschaft“. Wie viele Minuten sind das? Ein Programm braucht eine Zahl. Und andere Schiffe müssen erkennen können, was es tut, also soll es früh und deutlich drehen. In der Lektion über die Verkehrsregeln auf See kannst du die Regeln üben.
+1hktd05	Die Menschen an Land
+6gt99f	In einer Fernsteuerzentrale überwachen Menschen mit einer Seemannsausbildung die Schiffe auf Bildschirmen, manchmal mehrere zugleich. Sie spüren das Schiff nicht rollen und sehen nur, was die Sensoren senden. Wer stundenlang ruhig zugesehen hat, muss plötzlich alles verstehen. Und die Verbindung kann langsam sein oder abreißen. Darum hat jedes Schiff einen sicheren Zustand, der vorher geplant wird: Es fährt langsamer, hält seine Position oder ankert und schlägt Alarm.
+19yxnt6	Wer ist verantwortlich?
+1f9vahf	Immer ein Mensch. 2026 einigten sich die Länder der Welt auf einen ersten Sicherheitscode für solche Frachtschiffe. Er ist vorerst freiwillig. Er sagt, dass jedes Schiff zu jedem Zeitpunkt genau einen Menschen als Kapitän hat, der eingreifen und übernehmen kann. Sind Menschen an Bord, ist auch der Kapitän an Bord. Ist niemand da, darf der Kapitän an Land sein. Ein Computer kann steuern, aber er kann keine Schuld tragen und nicht vor Gericht stehen.
+14au4le	Was schwierig ist
+hvm7cn	Eine Besatzung tut viel mehr als steuern. Wer löscht ein Feuer, schneidet ein Seil aus dem Propeller oder zieht jemanden aus dem Wasser? Die Pflicht, Menschen in Gefahr zu helfen, bleibt, also brauchen diese Schiffe einen Plan dafür. Ein Schiff, das über ein Netzwerk gesteuert wird, muss auch gegen Angreifer geschützt werden. Und die Arbeitsplätze? Ein Teil der Arbeit zieht von der See an Land, und neue Arbeit kommt dazu. Noch kann niemand sagen, wie viele Stellen wegfallen oder entstehen. Geprüft im Dezember 2026.
+1bzwpcp	Hält den Kurs
+9f3obd	Maschinenraum nachts
+1sxk9mn	Plant selbst den Weg
+jsn7c5	An Land
+1h08dln	Das Schiff selbst
+1ujtn9e	Offene See
+2jagiq	Nahe der Küste
+ty82ka	Einlaufen in den Hafen
+1s6dmy6	Kamera
+1y7icyd	Lidar
+az02u	Sieht Holzboot kaum
+1m9dpjd	Nur wer sendet
+y0mkvm	Wenig im Nebel
+zqxdfc	Nur in der Nähe
+6fe46z	Sie sind sich einig
+1o247jl	Sie widersprechen sich
+xlba1m	Ein Schiff, ein Ort
+p1mstj	Langsamer, Mensch fragen
+n1j5c5	„Frühzeitig“
+10um8q	Wie viele Minuten?
+iqyezs	„Gute Seemannschaft“
+16q0sdg	Welche Zahl?
+xkapd9	Hier drehen?
+13f91gy	Fernsteuerzentrale
+phmdo9	Verbindung weg
+96kzd9	Sicherer Zustand
+erpgzd	Besatzung an Bord
+12tfhl0	Kapitän an Bord
+1xszqyf	Niemand an Bord
+pzc9rt	Kapitän darf an Land sein
+2adqos	Seil im Propeller
+1b4zjqj	Mensch im Wasser
+4g5w6q	Cyberangriff
+1c6jf8l	IMO-Entschließung MSC.595(111), internationaler Sicherheitscode für autonome Überwasserschiffe (MASS-Code)
+1oohknu	Der weltweite Sicherheitscode für autonome Frachtschiffe, freiwillig seit dem 1. Juli 2026.
+wekus7	S. Thombre und andere, Sensors and AI Techniques for Situational Awareness in Autonomous Ships: A Review (IEEE, 2022)
+jy9jjy	Was jeder Sensor gut kann und wie man sie verbindet.
+13dswrk	Ein Schiff fährt {V} Knoten und wird von Land gesteuert. Ein Bild braucht {a} Sekunden bis an Land, ein Befehl zurück genauso lange. Der Operator braucht {b} Sekunden, um zu verstehen und zu entscheiden. Wie weit fährt das Schiff, bevor es gehorcht?
+4bza2x	Geschwindigkeit = {V} × {k} = {v} m/s.
+cjovia	Zeit = {n} × {a} + {b} = {T} Sekunden.
+10yd0g6	Strecke = {v} × {T} = {x} m.
+rnjhcu	Der Mensch braucht viel länger als die Verbindung. Ein klares Bild auf dem Schirm hilft mehr als ein schnellerer Satellit.
+1dpdiqw	Zwei Schiffe fahren mit {A} und {B} Knoten direkt aufeinander zu. Das autonome sieht das andere in {d} Seemeilen Entfernung und ruft seinen Operator, der {h} Minuten zum Übernehmen braucht. Wie viele Minuten bleiben, bis sie sich treffen? Eine negative Antwort bedeutet, dass es zu spät ist.
+19p8o1l	Sie nähern sich mit {A} + {B} = {C} Knoten.
+12amehe	Zeit bis zum Treffen = {d} ÷ {C} × 60 = {m} Minuten.
+10nx9wi	Bleibt für den Operator = {m} − {h} = {x} Minuten.
+2e1n6z	Darum muss ein Schiff selbst etwas Sicheres tun können, während es auf einen Menschen wartet.
+18jglh7	Radar findet ein bestimmtes kleines Boot in {a} von {n} Fällen, eine Kamera in {b} von {n}. Nimm an, dass sie unabhängig voneinander versagen. In wie vielen von {n} Fällen findet mindestens eines von beiden das Boot?
+1qwa2zg	Das Radar übersieht es in {p} von {n} Fällen, die Kamera in {q} von {n}.
+b38b12	Beide übersehen es in {p} × {q} ÷ {n} = {z} von {n} Fällen.
+1lttm4j	Mindestens eines findet es in {n} − {z} = {x} Fällen.
+hti12k	Vorsicht: Starker Regen stört beide zugleich. Dann versagen sie nicht unabhängig, und das echte Ergebnis ist schlechter.
+dvo1qk	Ein Boot von {l} m liegt quer in {d} Seemeilen Entfernung. Die Kamera sieht {g}° von links nach rechts und hat {n} Pixel in dieser Richtung. Wie viele Pixel breit ist das Boot im Bild?
+3oy4fd	Entfernung = {d} × {M} = {r} m.
+15k8z5y	Winkel = {l} ÷ {r} × {k} = {u}°.
+1vp7syq	Pixel = {u} ÷ {g} × {n} = {x}.
+pbeksz	Mit nur wenigen Pixeln kann ein Computer ein Boot kaum von einer Welle unterscheiden. Eine Kamera, die heranzoomt, sieht mehr Einzelheiten, aber einen kleineren Teil der See.
+j8k0cg	Ein Operator überwacht {n} Schiffe. Jedes gibt {a} Alarme pro Stunde, und jeder Alarm kostet {m} Minuten. Welcher Teil der Stunde geht für Alarme drauf, in Prozent?
+uq6nc	Arbeit in einer Stunde = {n} × {a} × {m} = {z} Minuten.
+1og05c	Teil der Stunde = {z} ÷ 60 × 100 = {x} %.
+1kyjc4z	Mehr als 100 % geht nicht: Alarme bleiben liegen.
+1nmxfkm	Im Durchschnitt ist es zu schaffen. Aber Alarme warten nicht, bis sie dran sind: Schon zwei zugleich sind ein Problem.
+8d8hts	Ein kleines Holzboot sendet kein AIS. Welcher Sensor findet es an einem klaren Tag am besten?
+1hhiohv	Kamera
+61t3h2	AIS zeigt nur, wer sendet. Radar bekommt von Holz kaum ein Echo. Eine Kamera sieht das Boot gut, solange das Wetter klar ist.
+1ceeh16	Das Radar zeigt voraus etwas, aber die Kamera sieht nichts. Was soll ein autonomes Schiff tun?
+1au2nux	Der Kamera vertrauen, weil sie neuer ist
+ous5sq	Den Mittelwert von beiden nehmen
+139gdxw	Langsamer fahren und einen Menschen fragen
+purzte	Es weiß nicht, wer recht hat. Bis es das weiß, handelt es, als wäre die Gefahr echt.
+1hpvi4e	Niemand ist an Bord. Wer ist für das Schiff verantwortlich?
+1czbyv5	Ein Mensch als Kapitän, der an Land sein darf
+17rehtv	Die Firma, die die Software geschrieben hat
+r8le0g	Niemand, weil das Schiff entscheidet
+rgmqku	Der Code von 2026 verlangt zu jedem Zeitpunkt genau einen Menschen als Kapitän, der eingreifen und übernehmen kann.
+12y808w	Die Verbindung zum Land reißt ab. Was tut ein gut geplantes Schiff?
+1cj4r48	Weiterfahren, als wäre nichts passiert
+d12hd2	Alle Systeme abschalten
+199ybis	In den sicheren Zustand gehen
+1ebqxex	Was zu tun ist, wird vorher geplant: Es fährt zum Beispiel langsamer, hält seine Position oder ankert und schlägt Alarm.
+ekrdtt	Welche Verkehrsregeln gelten für ein Schiff ohne Besatzung?
+y72hcx	Besondere Regeln für Roboter
+z6qoda	Keine, andere halten Abstand
+1wim2jy	Dieselben wie für jedes andere Schiff
+xrdil5	Andere Schiffe können nicht sehen, wer steuert. Es muss nach denselben Regeln handeln, früh und deutlich.
+gmti5d	Wahrscheinlichkeit: wenn beide versagen müssen
+1b76caq	Wenn ein Sensor ein Boot 1-mal in 10 Fällen übersieht und ein anderer 1-mal in 5, dann übersehen es beide 1-mal in 50: Du multiplizierst die Wahrscheinlichkeiten. Darum sind zwei verschiedene Sensoren zusammen so viel besser als einer. Es klappt nur, wenn sie unabhängig versagen. Zwei Kameras im selben Nebel sind beide blind.
+1jzloyj	Sensor
+1vaqgqa	Ein Gerät, das etwas misst oder sieht, zum Beispiel eine Kamera oder ein Thermometer.
+1s6vyrm	Wärmekamera
+12yv8f9	Eine Kamera, die Wärme statt Licht sieht. Ein warmer Körper hebt sich vom kalten Wasser ab, auch nachts.
+buimbb	Pixel
+pkthce	Ein Punkt eines digitalen Bildes.
+7yq6uu	τ_l, τ_o
+yxpzim	u_1, u_2
+2maim3	l_o, r_o
+1i51t1y	θ_c, n_x
+1paqesz	Zeit einer Nachricht für einen Weg und Zeit, die der Operator braucht (s)
+cqqsby	Wahrscheinlichkeit, dass der erste und der zweite Sensor ein Objekt finden, von 0 bis 1
+8z82mm	Breite eines Objekts und seine Entfernung (m)
+1xb4l7e	Winkel, den eine Kamera von links nach rechts sieht (Grad), und die Zahl der Pixel in dieser Richtung
+1p9u0lk	Gefahrene Strecke, bevor ein Befehl von Land ankommt
+1ykoxuc	Strecke = v · (2 · τ_l + τ_o)
+1s7c3jr	Das Bild geht an Land, und der Befehl kommt zurück, also zählt die Verzögerung zweimal. Dazwischen muss ein Mensch verstehen und entscheiden.
+11tt524	Zwei Sensoren zusammen
+pel3kr	Wahrscheinlichkeit, dass mindestens einer es findet = 1 − (1 − u_1) · (1 − u_2)
+1ux98of	Das Objekt wird nur übersehen, wenn beide es übersehen. Versagen sie unabhängig, multipliziert man diese beiden Wahrscheinlichkeiten. Schlechtes Wetter, das beide zugleich stört, macht die echte Wahrscheinlichkeit kleiner.
+1eewf3b	Größe im Kamerabild
+js5e2v	Pixel = 57.3 · l_o / r_o · n_x / θ_c
+lqco5e	Bei einem kleinen Winkel ist Breite geteilt durch Entfernung der Winkel in Radiant, und ein Radiant sind 57,3 Grad. Die Pixel verteilen sich gleichmäßig über den Winkel, den die Kamera sieht.
+1o3qjh5	Schiff hinter der Landzunge
+1pccjg0	Holzboot ohne AIS
+19vt5pp	Verlorener Container, tief im Wasser
+tcu6s4	Klarer Tag
+1ondeqq	Dichter Nebel
+t4ryht	Raue See
+zh5abl	Autonomes Schiff
+f28dnm	übersieht es
+4cvnsr	nicht sicher
+7rn3pg	weiß es
+1ffoslx	Das Schiff weiß von allem hier
+vfcj9i	Aber sieh dir die Liste an: {n} von 5 sieht nur ein einziger Sensor. Fällt er aus, verliert das Schiff sie.
+1xbqely	Und mindestens zwei Sensoren sehen jedes davon.
+ms5zp7	Das Schiff ist nicht sicher
+5zeywy	Eine schwache Beobachtung reicht nicht. Es soll langsamer fahren, noch einmal hinsehen und einen Menschen fragen.
+k1q4b0	Das Schiff übersieht etwas und weiß es nicht
+77puhv	Nur du kannst das sehen, weil die Zeichnung die echte See zeigt. An Bord würde es niemand merken. Darum muss das Schiff wissen, welche Sensoren arbeiten und wie schlecht die Sicht ist, und rechtzeitig langsamer fahren.
+1nc1n97	Gefahr: Das Schiff weiß nichts vom Frachtschiff
+1nmtu8y	Es fährt weiter geradeaus. Beide Schiffe kommen zur selben Zeit an denselben Ort.
+11zqt3d	Probier es aus: Was sieht das Schiff?
+5l35ho	Ein autonomes Schiff trifft auf fünf Dinge im Wasser. Wähle das Wetter und schalte dann Sensoren aus, als wären sie kaputt. Auf welche kann es verzichten?
+448m26	Sensoren, die arbeiten
+1vvudfc	Was die Zeichnung zeigt
+1oo6olr	Die echte See
+ytwugi	Was das Schiff weiß
+1r5mp7z	Im Nebel können die Schiffe einander nicht sehen, also muss niemand Kurs halten: Beide fahren mit sicherer Geschwindigkeit und sind sehr vorsichtig (Regel 19).
+1f0x5ef	Das Frachtschiff kommt von rechts. Was sagen die Regeln?
+ruz7su	Grüner Punkt: Das Schiff weiß es. Gelb: nicht sicher. Rot: Es übersieht es. Blauer Ring: Radar, das viel weiter reicht als gezeichnet. Grüner Ring: wie weit das Lidar reicht.
+37lwtn	Unser eigenes einfaches Beispiel, keine Messung. Echte Sensoren unterscheiden sich, und die Entfernungen sind nicht maßstäblich. Ein Fragezeichen bedeutet eine schwache Beobachtung. Zwei schwache Beobachtungen, die übereinstimmen, zählen wir als eine sichere.
+1bpasrw	Neue Energie und smarte Schiffe
+1ugpjh0	Autonomes Schiff (MASS)
+x3adca	Ein Schiff, das einen Teil seiner Arbeit oder die ganze Arbeit mehr oder weniger ohne Menschen tun kann. MASS steht für das englische „maritime autonomous surface ship“.
+5xva27	Ein Ort außerhalb des Schiffes, meist an Land, von dem aus ein Teil der Arbeit oder die ganze Arbeit überwacht oder getan werden kann.
+1r9wgrj	Ein Gerät, das Entfernungen mit kurzen Blitzen aus Laserlicht misst. Sehr genau, aber nur auf kurze Entfernung.
+1ar6lq1	Sensorfusion
+18pylx4	Was mehrere Sensoren sehen, zu einem Bild zusammenfügen, damit jeder ergänzt, was ein anderer übersieht.
+mlq9l	Sicherer Zustand (Fallback State)
+1g8wcvk	Was ein autonomes Schiff nach einem vorher gemachten Plan tut, wenn es nicht mehr innerhalb seiner Grenzen arbeiten kann. Es fährt zum Beispiel langsamer, hält seine Position oder ankert.

@@ -1,6 +1,6 @@
 # Plan: new energy and smart ships
 
-Written on 27 December 2026. Session 1 is built; the rest is not. It adds two lessons, a fuel lab and three vessels, and later one or two exercises in "Set sail!".
+Written on 27 December 2026. Sessions 1, 2 and 3 are built; the rest is not. It adds two lessons, a fuel lab and three vessels, and later one or two exercises in "Set sail!".
 The rules of [PLAN_SHIPS_2D_3D.md](PLAN_SHIPS_2D_3D.md), [PLAN_SET_SAIL.md](PLAN_SET_SAIL.md) and [STUDY_PLAN.md](STUDY_PLAN.md) still apply.
 
 ## 1. Why
@@ -149,13 +149,23 @@ Improving the 2D drawing first, then the 3D model with the shared ship builder, 
 **This section ages faster than the rest.** Both lessons show the month in which the facts were checked. Look at them once a year: the labels of section 2,
 the code for autonomous ships, shore power and the Net-Zero Framework.
 
+### Autonomous ships, read again for session 3 (27 December 2026)
+
+From [IMO resolution MSC.595(111)](https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.595(111).pdf), adopted 21 May 2026, in effect 1 July 2026, voluntary. The [IMO](https://www.imo.org/en/mediacentre/hottopics/pages/autonomous-shipping.aspx) plans a mandatory code for 1 January 2032 at the earliest.
+
+- It has no "four degrees" but modes of operation (4.22), which may change during a voyage (8.6.1).
+- One human master is responsible at any time and can step in; the master may be on shore, but is on board if other people are (8.7.3, 14.2.1).
+- The fallback state is planned beforehand (4.12, 8.4), also for a lost link (17.2.9). The examples in the lesson (slow down, hold her place, anchor) are ours.
+- The ship must follow the collision rules (16.2) and still help people in danger (21). Remote operators need at least seafarers' training (14.2.2). One centre may run several ships (5.9.4).
+- Sensors: [review by Thombre and others](https://research.aalto.fi/en/publications/sensors-and-ai-techniques-for-situational-awareness-in-autonomous/); wooden boats and radar: [NTSB](https://www.ntsb.gov/advocacy/safety-alerts/Pages/SA-087.aspx); who must send AIS: [IMO](https://www.imo.org/en/ourwork/safety/pages/ais.aspx).
+
 ## 9. Sessions
 
 | # | Result | Size of the work |
 |---|---|---|
 | 1 | Each visitor loads one language only; the site is much lighter. **Done** | Medium |
 | 2 | Lesson "Clean energy on board", with the fuel lab. **Done** | Large |
-| 3 | Lesson "Ships that sail themselves", with the sensor lab | Medium |
+| 3 | Lesson "Ships that sail themselves", with the sensor lab. **Done** | Medium |
 | 4 | The hydrogen ferry in 2D and 3D | Medium |
 | 5 | The cargo ship with rotor sails and the uncrewed survey vessel in 2D and 3D | Large |
 | 6 | Optional: exercises in "Set sail!", such as watching over a ship from shore and taking over in time | Large |
