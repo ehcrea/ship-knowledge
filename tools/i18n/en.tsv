@@ -1510,6 +1510,61 @@ iumml1	This vessel
 1i84mn4	Person
 1cf15s3	Length overall of this ship.
 1fpxt5y	Typical length overall for this type of vessel. The drawings are not to scale.
+qsectb	Handling a ship
+9q2gnl	Cargo and stability
+1c643yw	Building and upkeep
+83i2jh	Work and safety at sea
+1bpasrw	New energy and smart ships
+oc6u0c	about {m} m long
+twhpxu	Drawing and 3D model
+1itxx3z	Why does a ship made of steel float?
+1cu43y4	Because most of it is air. A ship sinks into the water until it has pushed aside its own weight in water. Then the push from below equals the weight, and it stops sinking.
+1mtqkon	Why do big ships have a bulb under the bow?
+1fhv493	The bulb makes a wave of its own, just ahead of the wave of the bow. The two partly cancel each other. The ship pushes up less water, and burns less fuel.
+1rkn3j1	Bulk carrier
+1u4fol	Why is the bottom of a ship often red?
+yibxak	The paint under water keeps weed and barnacles away. For a long time that paint was made with red-brown copper compounds. Other colours exist now, but red has stayed common.
+1iq1t66	How does a ship stop without brakes?
+xbtrmh	It turns its propeller the other way, or turns the blades. Even then a big loaded ship can need a few kilometres to stop, so the crew must think far ahead.
+hbc5d8	Is it the anchor or the chain that holds a ship?
+hkltew	Both. A long part of the chain lies on the seabed, so it pulls the anchor flat along the bottom. That is how the anchor digs in. With too little chain, it breaks out.
+19ustsh	Can a yacht sail against the wind?
+zt7nzd	Not straight into it. But it can sail at about 45° to the wind, first on one side and then on the other. In a zigzag it gets there.
+9l5yyd	What is the circle with a line on the side of a ship?
+f5anyy	It is the load line mark. It shows how deep the ship may lie in the water. Anyone on the quay can see whether too much has been loaded.
+5epayn	Why does an empty ship carry water?
+ygqfoa	An empty ship floats too high: its propeller comes near the surface, and the wind catches it. Sea water in the ballast tanks brings it down and keeps it steady.
+1crwbzk	Ballast
+oe0xb	Free, in your browser, no account
+dwx7a6	See how ships work
+fsj4hy	Open up {n} ships and boats, watch short animations, and take the wheel yourself.
+wjhsmc	Explore the ships
+1gqk3mc	Surprise me
+dqd1tl	A container ship, cut open to show the holds, off a coast with a lighthouse.
+v2zmlq	Where do you want to start?
+zogd1	Just curious
+30qjp	Look around, guess and play.
+1d7i9g1	All ships in pictures
+bjtl2i	Sail a yacht in 3D
+1xt58xn	Test yourself in the quiz
+qwk1tw	At school
+hr7d3p	Short lessons with questions, and a worksheet to print.
+sh2icp	All lessons
+1xl296i	Studying or working at sea
+1rsyxgs	Formulas, worked examples and the machinery itself.
+ple90q	Formula sheet
+6cvt25	Exam mode
+1add8u9	An engine room in 3D
+1vpnfz5	Why is that?
+1l8brba	Guess first, then open the answer.
+8g4z9t	Look inside a ship
+1lct7jj	All {n} ships
+lwi2qh	Watch how it works
+1esghix	All {n} lessons
+maq8ic	Type of ship
+1ojwctb	All ships
+1mksjyj	Longest first
+1l6v2l0	The drawings are all the same width. The orange bar shows the real length: a full bar is an aircraft carrier of 330 m.
 5azw98	Leave the harbour
 1ap07tu	Set the sails
 3xk7mf	Find the trim
@@ -1766,6 +1821,16 @@ ypniv1	R. Burcher and L. Rydill, Concepts in Submarine Design (Cambridge Univers
 luc46k	IMO Intact Stability Code 2008 (IS Code), Part A, 2.3
 14zdd80	HSC Code 2000
 1ol6mw	International Code of Safety for High-Speed Craft.
+kuzu23	IMO IGF Code, and the interim guidelines for methanol, fuel cells, hydrogen and ammonia
+8zoog	Safety rules for ships with these fuels.
+ztdewj	IMO MSC.1/Circ.1701
+1o1cacf	Interim guidelines for the safety of ships using hydrogen as fuel (2026).
+1plrx2i	EMSA, Study investigating the safety of hydrogen as fuel on ships
+1jx5jpo	Why the tank, the valves and the vent mast stand in the open air.
+cviyuj	IMO MSC/Circ.981
+n12vdf	Guidelines for the design, construction and operation of passenger submersible craft.
+1q19wft	R. F. Busby, Manned Submersibles (Office of the Oceanographer of the Navy, 1976)
+uh3gu6	Textbook: pressure hulls, ballast, life support and the history of small submersibles.
 8y4pzh	IMO Special Purpose Ships Code 2008 (SPS Code)
 1emco8z	Safety on ships that carry scientists, trainees or other special staff.
 7d547p	Workboat Code Edition 3, UK Maritime and Coastguard Agency
@@ -1791,10 +1856,6 @@ t6iecc	Textbook: propellers, cavitation, noise and vibration.
 yu2015	Steering gear: how fast and how far it must turn the rudder.
 1eye6xm	M. W. C. Oosterveld and P. van Oossanen, Further computer-analyzed data of the Wageningen B-screw series, International Shipbuilding Progress 22 (1975)
 v6ecry	The tests behind the lab: thrust and torque of a whole family of propellers.
-cviyuj	IMO MSC/Circ.981
-n12vdf	Guidelines for the design, construction and operation of passenger submersible craft.
-1q19wft	R. F. Busby, Manned Submersibles (Office of the Oceanographer of the Navy, 1976)
-uh3gu6	Textbook: pressure hulls, ballast, life support and the history of small submersibles.
 1ufz429	R. C. Smith and K. S. Baker, Optical properties of the clearest natural waters, Applied Optics 20 (1981)
 81jdz1	How fast each colour of light fades in the clearest sea water; used in the depth lab.
 1q2dcgs	NOAA Ocean Service and Ocean Exploration, Ocean facts
@@ -1805,8 +1866,6 @@ va5ikk	Free textbook about the sea.
 12gyevn	The speed of sound used in this lesson.
 1p4l1mq	Regulation (EU) 2023/1805, FuelEU Maritime, Annex II
 ncn5kl	Greenhouse gas of each fuel from its source, and shore power in port.
-kuzu23	IMO IGF Code, and the interim guidelines for methanol, fuel cells, hydrogen and ammonia
-8zoog	Safety rules for ships with these fuels.
 is3v3i	University of Southampton, The Future of Batteries in the Marine Sector
 12r80hh	How much of the electricity reaches the propeller of a battery ferry.
 1djrkpd	U.S. Department of Energy, technical targets and program records on hydrogen
@@ -4154,8 +4213,6 @@ tw1sn6	Twelve situations at sea, seen from above. You steer the orange vessel. E
 1v0k560	Previous situation
 1cfydm0	Next situation
 152lspa	Study
-ple90q	Formula sheet
-6cvt25	Exam mode
 ulcpvo	Every formula the lessons, labs and worked examples use, with its symbols and where it comes from. Open a lesson to see the idea at work, and its worked examples to practise it.
 15lh58w	Symbols and units
 1e5ooy8	Where it comes from
@@ -4233,7 +4290,6 @@ bzcap6	All holds alike
 1il3a23	The ship is a box 180 m long and 32 m wide, with seven holds of 20 m. She weighs 9,000 t empty, and carries 1,500 t of fuel and stores aft. The lab shows the loads in still water; at sea the waves add to them, which is why the allowed values leave a margin.
 vwvx7p	Start from:
 1u9upig	Cargo in each hold
-1crwbzk	Ballast
 ki7ld1	The ship from the side, bow to the right, floating at {a} m aft and {f} m forward
 1vin2vi	Loading condition
 gg1tqj	Draught aft
@@ -4541,58 +4597,6 @@ ytwugi	What the ship knows
 1f0x5ef	The cargo ship comes from the right. What do the rules say?
 ruz7su	Green dot: she knows it. Yellow: not sure. Red: she misses it. Blue ring: radar, which reaches much further than drawn. Green ring: how far the lidar reaches.
 37lwtn	Our own simple example, not a measurement. Real sensors differ, and distances are not to scale. A question mark means a weak sighting. We count two weak sightings that agree as one sure sighting.
-qsectb	Handling a ship
-9q2gnl	Cargo and stability
-1c643yw	Building and upkeep
-83i2jh	Work and safety at sea
-1bpasrw	New energy and smart ships
-oc6u0c	about {m} m long
-twhpxu	Drawing and 3D model
-1itxx3z	Why does a ship made of steel float?
-1cu43y4	Because most of it is air. A ship sinks into the water until it has pushed aside its own weight in water. Then the push from below equals the weight, and it stops sinking.
-1mtqkon	Why do big ships have a bulb under the bow?
-1fhv493	The bulb makes a wave of its own, just ahead of the wave of the bow. The two partly cancel each other. The ship pushes up less water, and burns less fuel.
-1rkn3j1	Bulk carrier
-1u4fol	Why is the bottom of a ship often red?
-yibxak	The paint under water keeps weed and barnacles away. For a long time that paint was made with red-brown copper compounds. Other colours exist now, but red has stayed common.
-1iq1t66	How does a ship stop without brakes?
-xbtrmh	It turns its propeller the other way, or turns the blades. Even then a big loaded ship can need a few kilometres to stop, so the crew must think far ahead.
-hbc5d8	Is it the anchor or the chain that holds a ship?
-hkltew	Both. A long part of the chain lies on the seabed, so it pulls the anchor flat along the bottom. That is how the anchor digs in. With too little chain, it breaks out.
-19ustsh	Can a yacht sail against the wind?
-zt7nzd	Not straight into it. But it can sail at about 45° to the wind, first on one side and then on the other. In a zigzag it gets there.
-9l5yyd	What is the circle with a line on the side of a ship?
-f5anyy	It is the load line mark. It shows how deep the ship may lie in the water. Anyone on the quay can see whether too much has been loaded.
-5epayn	Why does an empty ship carry water?
-ygqfoa	An empty ship floats too high: its propeller comes near the surface, and the wind catches it. Sea water in the ballast tanks brings it down and keeps it steady.
-oe0xb	Free, in your browser, no account
-dwx7a6	See how ships work
-fsj4hy	Open up {n} ships and boats, watch short animations, and take the wheel yourself.
-wjhsmc	Explore the ships
-1gqk3mc	Surprise me
-dqd1tl	A container ship, cut open to show the holds, off a coast with a lighthouse.
-v2zmlq	Where do you want to start?
-zogd1	Just curious
-30qjp	Look around, guess and play.
-1d7i9g1	All ships in pictures
-bjtl2i	Sail a yacht in 3D
-1xt58xn	Test yourself in the quiz
-qwk1tw	At school
-hr7d3p	Short lessons with questions, and a worksheet to print.
-sh2icp	All lessons
-1xl296i	Studying or working at sea
-1rsyxgs	Formulas, worked examples and the machinery itself.
-1add8u9	An engine room in 3D
-1vpnfz5	Why is that?
-1l8brba	Guess first, then open the answer.
-8g4z9t	Look inside a ship
-1lct7jj	All {n} ships
-lwi2qh	Watch how it works
-1esghix	All {n} lessons
-maq8ic	Type of ship
-1ojwctb	All ships
-1mksjyj	Longest first
-1l6v2l0	The drawings are all the same width. The orange bar shows the real length: a full bar is an aircraft carrier of 330 m.
 1omqhoh	{i} of {n}
 z566ko	Part {n} on the {ship}
 mbtrw5	Glossary
@@ -4738,6 +4742,7 @@ tshoxh	All words
 pckhfd	See it on the {ship}
 1k72qkl	See it on the {ship} ({view})
 h9zs5d	Sail it
+dp2f1r	How clean energy on board works
 foo2qb	Link copied
 867cs4	Copy link to this part
 1hrtni0	Loading the 3D model…
@@ -6394,6 +6399,54 @@ suhc7e	Cabins, galley and mess, with the wheelhouse on top. On gas carriers it i
 c3qisq	The main engine and generators, below the accommodation.
 1awskat	An enclosed lifeboat on a ramp at the stern, launched by letting it slide and drop into the sea.
 grzybp	Seawater ballast under the cargo tanks keeps the ship deep enough when it sails empty.
+# ship hydroferry
+17mmzbp	Hydrogen ferry
+185g4sw	Double-ended car ferry on liquid hydrogen
+t4vrbx	Car ferries
+4b39j7	This ferry crosses a fjord or a strait many times a day. Fuel cells make her electricity from liquid hydrogen, batteries help with the peaks, and both ends are alike, so she never has to turn round. This is our own design, with sizes that are typical for such ferries.
+eg1gv8	Length and width
+1vkka6w	82 m × 17 m
+1c7bg79	Room for
+1trysl8	about 80 cars and 290 passengers
+1nvuqxv	about 4 tonnes, at −253 °C
+505hnc	Fuel cells
+r605mg	about 400 kW
+1btvn5	Liquid hydrogen tank
+1icjy2y	Holds about 4 tonnes of hydrogen as a liquid, at about −253 °C. It is a tank inside a tank: the vacuum between the two walls keeps the heat out, as in a vacuum flask. It stands on the top deck, in the open air, so leaked hydrogen can rise and blow away.
+1d46335	Tank connection space
+sm2l88	A gastight room at the end of the tank, for the valves and the equipment that warms the liquid until it is a gas. If something leaks here, it stays in this room and does not reach the rest of the ship.
+9vrfjh	Hydrogen vent mast
+itexhv	If the pressure in the tank gets too high, hydrogen leaves through this tall pipe. It comes out high above the people, away from doors and air intakes. The height is checked with calculations, also for the case that the gas catches fire.
+saawgi	Hydrogen filling station
+1gf2n3j	Here the hose from a tank truck or a filling tower on the quay is connected. The station is on open deck, because a small leak can then blow away.
+3a9s9q	Fuel cell room
+h38nkw	Fuel cells make electricity from hydrogen and oxygen from the air, without burning. Only water and heat remain. They like a steady load, so the batteries take the peaks.
+1el3ndq	Fans of the fuel cell room
+1me11a4	Hydrogen is the lightest gas and collects under a ceiling. These fans keep blowing fresh air through the room and take the air out at the top.
+1ce5jrd	Battery room
+63m3nw	Big battery packs help when the ferry speeds up, brakes or moors, and are filled again when little power is needed. They stand in their own room, with cooling and their own fire protection.
+sdi2o7	Charging socket
+snnt0s	At the quay a charging tower plugs in here and fills the batteries while cars drive on and off.
+j1xtk0	Electric motors
+1ad0el7	An electric motor above each thruster turns its propeller. The electricity comes from the fuel cells, the batteries or the backup generators.
+3unyx4	Turning thrusters
+aagrnd	One under each end of the ship. They turn all the way round, so they push and steer at the same time. The ferry needs no rudder.
+4w525n	Backup generators
+9wm5qm	Diesel generators for when there is no hydrogen or a fuel cell stands still. So the ferry can always reach a quay.
+825xi6	Open vehicle deck
+m0ti4h	Cars and trucks drive on at one end and off at the other. Nobody has to turn round or drive backwards. The open ends and sides let in plenty of fresh air.
+1m9sghk	Ramps at both ends
+41lagn	The ramp at the front goes down onto the quay, the other stays up. On the way back they change roles.
+1gjndez	Passenger lounge
+11lzkl6	Seats with a view for the passengers, between the vehicle deck and the hydrogen on the roof.
+1w2nhnk	Wheelhouse for both directions
+1jdhsts	It stands in the middle and has windows all round. The captain has controls for both directions and only turns to the other side for the way back.
+1gf0uz9	Evacuation slides and rafts
+qxt9lv	Slides unfold from the deck down to large rafts, so that everybody can leave the ship quickly. They are far from the hydrogen tank.
+11qbe0i	Rescue boat
+ohnmet	A small, fast boat to pick up someone who fell overboard. A davit lowers it into the water.
+1csn5h3	Gas and flame detectors
+jgddwt	You cannot smell hydrogen, and its flame is almost invisible in daylight. So sensors keep watch: when they find gas or a flame, the valves close by themselves.
 # ship fastcat
 ttmcdv	Fast ferry
 vtgltd	High-speed catamaran ferry
@@ -6807,7 +6860,6 @@ xckguy	Tanks for drilling mud and brine. Agitators keep the heavy liquid mixed d
 nqu9qw	Hoses lowered from the platform are connected here, a different colour-coded connection for each liquid and powder.
 m4d6oq	Tugger winches
 zvgm1f	Small winches for pulling cargo into place on deck, so nobody has to push it by hand.
-11qbe0i	Rescue boat
 1mhmtej	A fast rescue boat, launched by its own davit to pick up anyone who falls into the sea.
 m33a74	Diesel-electric engine room
 1dcv2w4	Several diesel generators make electricity for the thrusters. Only as many run as the job needs, which saves fuel.

@@ -7112,3 +7112,54 @@ x3adca	İşinin bir kısmını ya da tamamını, az ya da çok, insan olmadan ya
 18pylx4	Birkaç sensörün gördüklerini tek bir resimde birleştirmek, böylece her biri ötekinin kaçırdığını tamamlar.
 mlq9l	Güvenli durum
 1g8wcvk	Otonom bir geminin, artık sınırları içinde çalışamadığında önceden yapılmış bir plana göre yaptığı şey. Örneğin yavaşlar, yerinde durur ya da demirler.
+ztdewj	IMO MSC.1/Circ.1701
+1o1cacf	Yakıt olarak hidrojen kullanan gemilerin güvenliği için geçici kılavuz (2026).
+1plrx2i	EMSA, Study investigating the safety of hydrogen as fuel on ships
+1jx5jpo	Tank, vanalar ve tahliye direği neden açık havada durur.
+dp2f1r	Gemide temiz enerji nasıl çalışır
+17mmzbp	Hidrojenli feribot
+185g4sw	Sıvı hidrojenle çalışan, iki ucu aynı arabalı feribot
+t4vrbx	Arabalı feribotlar
+4b39j7	Bu feribot her gün defalarca bir fiyordu ya da boğazı geçer. Yakıt hücreleri sıvı hidrojenden elektrik üretir, bataryalar yük arttığında yardım eder. İki ucu da aynı olduğu için hiç dönmesi gerekmez. Bu bizim kendi tasarımımız; ölçüleri bu tür feribotlar için tipiktir.
+eg1gv8	Uzunluk ve genişlik
+1vkka6w	82 m × 17 m
+1trysl8	yaklaşık 80 araba ve 290 yolcu
+1nvuqxv	yaklaşık 4 ton, −253 °C’de
+r605mg	yaklaşık 400 kW
+1btvn5	Sıvı hidrojen tankı
+1icjy2y	Yaklaşık −253 °C’de, sıvı halde 4 ton kadar hidrojen taşır. İç içe iki tanktan oluşur: iki duvar arasındaki vakum, termosta olduğu gibi ısıyı dışarıda tutar. En üst güvertede, açık havada durur; böylece sızan hidrojen yükselip dağılabilir.
+1d46335	Tank bağlantı bölmesi
+sm2l88	Tankın ucunda, gaz sızdırmaz bir bölme. Vanalar ve sıvıyı gaz olana kadar ısıtan donanım buradadır. Burada bir sızıntı olursa bu bölmede kalır, geminin geri kalanına ulaşmaz.
+9vrfjh	Hidrojen tahliye direği
+itexhv	Tanktaki basınç çok yükselirse hidrojen bu uzun borudan çıkar. İnsanların çok üstünde, kapılardan ve hava girişlerinden uzakta dışarı verilir. Yüksekliği, gazın alev alması durumu da düşünülerek hesaplarla kontrol edilir.
+saawgi	Hidrojen dolum istasyonu
+1gf2n3j	Rıhtımdaki tankerin ya da dolum kulesinin hortumu buraya bağlanır. İstasyon açık güvertededir, çünkü böylece küçük bir sızıntı dağılıp gider.
+3a9s9q	Yakıt hücresi odası
+h38nkw	Yakıt hücreleri hidrojenden ve havadaki oksijenden, yanma olmadan elektrik üretir. Geriye yalnızca su ve ısı kalır. Sabit yükte daha iyi çalışırlar; ani güç ihtiyacını bataryalar karşılar.
+1el3ndq	Yakıt hücresi odasının fanları
+1me11a4	Hidrojen en hafif gazdır ve tavanın altında birikir. Bu fanlar odadan sürekli temiz hava geçirir ve havayı en üstten dışarı atar.
+1ce5jrd	Batarya odası
+63m3nw	Büyük batarya paketleri feribot hızlanırken, yavaşlarken ya da yanaşırken yardım eder; az güç gerektiğinde yeniden dolar. Soğutması ve yangın koruması olan ayrı bir odada dururlar.
+sdi2o7	Şarj prizi
+snnt0s	Rıhtımdaki şarj kulesi buraya bağlanır ve arabalar inip binerken bataryaları doldurur.
+j1xtk0	Elektrik motorları
+1ad0el7	Her iticinin üstündeki elektrik motoru onun pervanesini döndürür. Elektrik yakıt hücrelerinden, bataryalardan ya da yedek jeneratörlerden gelir.
+3unyx4	Dönebilen iticiler
+aagrnd	Geminin her iki ucunun altında bir tane vardır. Tam tur dönebildikleri için gemiyi hem iter hem de yönlendirirler. Feribotun dümene ihtiyacı yoktur.
+4w525n	Yedek jeneratörler
+9wm5qm	Hidrojen olmadığında ya da bir yakıt hücresi durduğunda kullanılan dizel jeneratörler. Böylece feribot her zaman bir rıhtıma ulaşabilir.
+825xi6	Açık araç güvertesi
+m0ti4h	Arabalar ve kamyonlar bir uçtan biner, öbür uçtan iner. Kimsenin dönmesi ya da geri gitmesi gerekmez. Açık uçlar ve yanlar bol temiz hava sağlar.
+1m9sghk	İki uçtaki rampalar
+41lagn	Öndeki rampa rıhtıma iner, öbürü yukarıda kalır. Dönüş yolunda görev değiştirirler.
+1gjndez	Yolcu salonu
+11lzkl6	Araç güvertesi ile çatıdaki hidrojen arasında, yolcular için manzaralı koltuklar.
+1w2nhnk	İki yöne bakan köprüüstü
+1jdhsts	Ortada durur ve her yanı penceredir. Kaptanın iki yön için de kumandası vardır; dönüş yolunda yalnızca öbür tarafa döner.
+1gf0uz9	Tahliye kaydırakları ve can salları
+qxt9lv	Kaydıraklar güverteden büyük can sallarına doğru açılır; böylece herkes gemiyi hızla terk edebilir. Hidrojen tankından uzaktadırlar.
+ohnmet	Denize düşen birini almak için küçük, hızlı bir bot. Bir mataforayla suya indirilir.
+1csn5h3	Gaz ve alev dedektörleri
+jgddwt	Hidrojenin kokusu yoktur ve alevi gün ışığında neredeyse görünmez. Bu yüzden sensörler nöbet tutar: gaz ya da alev bulduklarında vanalar kendiliğinden kapanır.
+505hnc	Yakıt hücreleri
+1c7bg79	Kapasite

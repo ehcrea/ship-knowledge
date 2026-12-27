@@ -7112,3 +7112,54 @@ x3adca	Een schip dat een deel van zijn werk of al zijn werk in meer of mindere m
 18pylx4	Wat meerdere sensoren zien samenvoegen tot één beeld, zodat elk aanvult wat een ander mist.
 mlq9l	Veilige toestand (fallback state)
 1g8wcvk	Wat een autonoom schip volgens een vooraf gemaakt plan doet als het niet meer binnen zijn grenzen kan werken. Het mindert bijvoorbeeld vaart, blijft op zijn plaats of gaat voor anker.
+ztdewj	IMO MSC.1/Circ.1701
+1o1cacf	Voorlopige richtlijnen voor de veiligheid van schepen die op waterstof varen (2026).
+1plrx2i	EMSA, Study investigating the safety of hydrogen as fuel on ships
+1jx5jpo	Waarom de tank, de kleppen en de afblaasmast in de open lucht staan.
+dp2f1r	Zo werkt schone energie aan boord
+17mmzbp	Waterstofveerboot
+185g4sw	Dubbeleindige autoveerboot op vloeibare waterstof
+t4vrbx	Autoveerboten
+4b39j7	Deze veerboot steekt elke dag vele malen een fjord of zeestraat over. Brandstofcellen maken stroom uit vloeibare waterstof en accu’s helpen bij de pieken. Beide uiteinden zijn gelijk, dus ze hoeft nooit te keren. Dit is ons eigen ontwerp, met maten die bij zulke veerboten passen.
+eg1gv8	Lengte en breedte
+1vkka6w	82 m × 17 m
+1trysl8	ongeveer 80 auto’s en 290 passagiers
+1nvuqxv	ongeveer 4 ton, bij −253 °C
+r605mg	ongeveer 400 kW
+1btvn5	Tank voor vloeibare waterstof
+1icjy2y	Bevat ongeveer 4 ton vloeibare waterstof van ongeveer −253 °C. Het is een tank in een tank: het vacuüm tussen de twee wanden houdt de warmte buiten, net als in een thermosfles. De tank staat op het bovenste dek in de open lucht, zodat gelekte waterstof kan opstijgen en wegwaaien.
+1d46335	Aansluitruimte van de tank
+sm2l88	Een gasdichte ruimte aan het eind van de tank, met de kleppen en de apparatuur die de vloeistof opwarmt tot gas. Als hier iets lekt, blijft het in deze ruimte en komt het niet in de rest van het schip.
+9vrfjh	Afblaasmast voor waterstof
+itexhv	Als de druk in de tank te hoog wordt, gaat er waterstof door deze hoge pijp naar buiten. Het komt hoog boven de mensen vrij, ver van deuren en luchtinlaten. De hoogte wordt met berekeningen gecontroleerd, ook voor het geval dat het gas vlam vat.
+saawgi	Vulstation voor waterstof
+1gf2n3j	Hier wordt de slang van een tankwagen of een vultoren op de kade aangesloten. Het station staat op het open dek, want dan kan een klein lek wegwaaien.
+3a9s9q	Brandstofcelruimte
+h38nkw	Brandstofcellen maken stroom uit waterstof en zuurstof uit de lucht, zonder verbranding. Alleen water en warmte blijven over. Ze werken het liefst gelijkmatig, dus de accu’s vangen de pieken op.
+1el3ndq	Ventilatoren van de brandstofcelruimte
+1me11a4	Waterstof is het lichtste gas en verzamelt zich onder een plafond. Deze ventilatoren blazen steeds frisse lucht door de ruimte en voeren de lucht bovenaan af.
+1ce5jrd	Accuruimte
+63m3nw	Grote accupakketten helpen als de veerboot optrekt, afremt of aanlegt en worden weer geladen als er weinig vermogen nodig is. Ze staan in een eigen ruimte, met koeling en eigen brandbeveiliging.
+sdi2o7	Laadaansluiting
+snnt0s	Aan de kade maakt een laadtoren hier contact en laadt de accu’s terwijl auto’s op en af rijden.
+j1xtk0	Elektromotoren
+1ad0el7	Boven elke schroefunit zit een elektromotor die de schroef laat draaien. De stroom komt van de brandstofcellen, de accu’s of de reservegeneratoren.
+3unyx4	Draaibare schroefunits
+aagrnd	Onder elk uiteinde van het schip zit er één. Ze kunnen helemaal ronddraaien, dus ze duwen en sturen tegelijk. De veerboot heeft geen roer nodig.
+4w525n	Reservegeneratoren
+9wm5qm	Dieselgeneratoren voor als er geen waterstof is of een brandstofcel stilstaat. Zo kan de veerboot altijd een kade bereiken.
+825xi6	Open autodek
+m0ti4h	Auto’s en vrachtwagens rijden aan het ene eind op en aan het andere eind eraf. Niemand hoeft te keren of achteruit te rijden. Door de open uiteinden en zijkanten komt veel frisse lucht binnen.
+1m9sghk	Kleppen aan beide uiteinden
+41lagn	De klep aan de voorkant gaat omlaag op de kade, de andere blijft omhoog. Op de terugweg wisselen ze van rol.
+1gjndez	Passagierssalon
+11lzkl6	Zitplaatsen met uitzicht voor de passagiers, tussen het autodek en de waterstof op het dak.
+1w2nhnk	Stuurhuis voor beide richtingen
+1jdhsts	Het staat in het midden en heeft rondom ramen. De kapitein heeft bediening voor beide richtingen en draait zich voor de terugweg gewoon om.
+1gf0uz9	Evacuatieglijbanen en reddingsvlotten
+qxt9lv	Vanaf het dek klappen glijbanen uit naar grote vlotten, zodat iedereen snel van boord kan. Ze staan ver van de waterstoftank.
+ohnmet	Een kleine, snelle boot om iemand op te pikken die overboord is gevallen. Een davit laat hem in het water zakken.
+1csn5h3	Gas- en vlamdetectoren
+jgddwt	Waterstof ruik je niet en de vlam is bij daglicht bijna onzichtbaar. Daarom houden sensoren de wacht: als ze gas of een vlam vinden, sluiten de kleppen vanzelf.
+505hnc	Brandstofcellen
+1c7bg79	Plaats voor

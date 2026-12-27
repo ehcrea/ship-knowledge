@@ -7112,3 +7112,54 @@ x3adca	Ein Schiff, das einen Teil seiner Arbeit oder die ganze Arbeit mehr oder 
 18pylx4	Was mehrere Sensoren sehen, zu einem Bild zusammenfügen, damit jeder ergänzt, was ein anderer übersieht.
 mlq9l	Sicherer Zustand (Fallback State)
 1g8wcvk	Was ein autonomes Schiff nach einem vorher gemachten Plan tut, wenn es nicht mehr innerhalb seiner Grenzen arbeiten kann. Es fährt zum Beispiel langsamer, hält seine Position oder ankert.
+ztdewj	IMO MSC.1/Circ.1701
+1o1cacf	Vorläufige Richtlinien für die Sicherheit von Schiffen, die mit Wasserstoff fahren (2026).
+1plrx2i	EMSA, Study investigating the safety of hydrogen as fuel on ships
+1jx5jpo	Warum Tank, Ventile und Abblasemast im Freien stehen.
+dp2f1r	So funktioniert saubere Energie an Bord
+17mmzbp	Wasserstofffähre
+185g4sw	Doppelendfähre für Autos mit flüssigem Wasserstoff
+t4vrbx	Autofähren
+4b39j7	Diese Fähre überquert jeden Tag viele Male einen Fjord oder eine Meerenge. Brennstoffzellen machen aus flüssigem Wasserstoff Strom, Batterien helfen bei Spitzen. Beide Enden sind gleich, deshalb muss sie nie wenden. Das ist unser eigener Entwurf mit Maßen, die für solche Fähren typisch sind.
+eg1gv8	Länge und Breite
+1vkka6w	82 m × 17 m
+1trysl8	etwa 80 Autos und 290 Fahrgäste
+1nvuqxv	etwa 4 Tonnen, bei −253 °C
+r605mg	etwa 400 kW
+1btvn5	Tank für flüssigen Wasserstoff
+1icjy2y	Fasst etwa 4 Tonnen flüssigen Wasserstoff bei etwa −253 °C. Es ist ein Tank im Tank: Das Vakuum zwischen den beiden Wänden hält die Wärme draußen, wie in einer Thermoskanne. Er steht auf dem obersten Deck im Freien, damit ausgetretener Wasserstoff aufsteigen und verwehen kann.
+1d46335	Anschlussraum des Tanks
+sm2l88	Ein gasdichter Raum am Ende des Tanks, mit den Ventilen und der Anlage, die die Flüssigkeit erwärmt, bis sie zu Gas wird. Wenn hier etwas austritt, bleibt es in diesem Raum und gelangt nicht ins übrige Schiff.
+9vrfjh	Abblasemast für Wasserstoff
+itexhv	Wenn der Druck im Tank zu hoch wird, entweicht Wasserstoff durch dieses hohe Rohr. Er tritt hoch über den Menschen aus, weit weg von Türen und Lufteinlässen. Die Höhe wird mit Berechnungen geprüft, auch für den Fall, dass sich das Gas entzündet.
+saawgi	Füllstation für Wasserstoff
+1gf2n3j	Hier wird der Schlauch von einem Tankwagen oder einem Füllturm am Kai angeschlossen. Die Station steht auf dem offenen Deck, denn dort kann ein kleines Leck verwehen.
+3a9s9q	Brennstoffzellenraum
+h38nkw	Brennstoffzellen machen Strom aus Wasserstoff und dem Sauerstoff der Luft, ohne Verbrennung. Übrig bleiben nur Wasser und Wärme. Am besten arbeiten sie gleichmäßig, deshalb übernehmen die Batterien die Spitzen.
+1el3ndq	Lüfter des Brennstoffzellenraums
+1me11a4	Wasserstoff ist das leichteste Gas und sammelt sich unter der Decke. Diese Lüfter blasen ständig frische Luft durch den Raum und führen die Luft ganz oben ab.
+1ce5jrd	Batterieraum
+63m3nw	Große Batteriepakete helfen, wenn die Fähre beschleunigt, bremst oder anlegt, und werden wieder geladen, wenn wenig Leistung nötig ist. Sie stehen in einem eigenen Raum mit Kühlung und eigenem Brandschutz.
+sdi2o7	Ladeanschluss
+snnt0s	Am Kai schließt sich hier ein Ladeturm an und lädt die Batterien, während Autos auf und von Bord fahren.
+j1xtk0	Elektromotoren
+1ad0el7	Über jedem Ruderpropeller sitzt ein Elektromotor, der den Propeller dreht. Der Strom kommt von den Brennstoffzellen, den Batterien oder den Ersatzgeneratoren.
+3unyx4	Ruderpropeller
+aagrnd	Unter jedem Ende des Schiffes sitzt einer. Sie drehen sich ganz herum, deshalb schieben und steuern sie zugleich. Die Fähre braucht kein Ruder.
+4w525n	Ersatzgeneratoren
+9wm5qm	Dieselgeneratoren für den Fall, dass Wasserstoff fehlt oder eine Brennstoffzelle stillsteht. So erreicht die Fähre immer einen Kai.
+825xi6	Offenes Fahrzeugdeck
+m0ti4h	Autos und Lastwagen fahren an einem Ende auf und am anderen wieder herunter. Niemand muss wenden oder rückwärtsfahren. Durch die offenen Enden und Seiten kommt viel frische Luft herein.
+1m9sghk	Rampen an beiden Enden
+41lagn	Die vordere Rampe senkt sich auf den Kai, die andere bleibt oben. Auf dem Rückweg tauschen sie die Rollen.
+1gjndez	Fahrgastsalon
+11lzkl6	Sitzplätze mit Aussicht für die Fahrgäste, zwischen dem Fahrzeugdeck und dem Wasserstoff auf dem Dach.
+1w2nhnk	Steuerhaus für beide Richtungen
+1jdhsts	Es steht in der Mitte und hat ringsum Fenster. Der Kapitän hat Bedienpulte für beide Richtungen und dreht sich für den Rückweg einfach um.
+1gf0uz9	Evakuierungsrutschen und Rettungsinseln
+qxt9lv	Vom Deck entfalten sich Rutschen zu großen Rettungsinseln, damit alle das Schiff schnell verlassen können. Sie sind weit weg vom Wasserstofftank.
+ohnmet	Ein kleines, schnelles Boot, um jemanden aufzunehmen, der über Bord gefallen ist. Ein Davit lässt es zu Wasser.
+1csn5h3	Gas- und Flammenmelder
+jgddwt	Wasserstoff riechst du nicht, und seine Flamme ist bei Tageslicht fast unsichtbar. Deshalb passen Sensoren auf: Wenn sie Gas oder eine Flamme finden, schließen sich die Ventile von selbst.
+505hnc	Brennstoffzellen
+1c7bg79	Platz für

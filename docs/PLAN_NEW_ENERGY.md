@@ -166,7 +166,7 @@ From [IMO resolution MSC.595(111)](https://wwwcdn.imo.org/localresources/en/Know
 | 1 | Each visitor loads one language only; the site is much lighter. **Done** | Medium |
 | 2 | Lesson "Clean energy on board", with the fuel lab. **Done** | Large |
 | 3 | Lesson "Ships that sail themselves", with the sensor lab. **Done** | Medium |
-| 4 | The hydrogen ferry in 2D and 3D | Medium |
+| 4 | The hydrogen ferry in 2D and 3D. **Done** | Medium |
 | 5 | The cargo ship with rotor sails and the uncrewed survey vessel in 2D and 3D | Large |
 | 6 | Optional: exercises in "Set sail!", such as watching over a ship from shore and taking over in time | Large |
 
