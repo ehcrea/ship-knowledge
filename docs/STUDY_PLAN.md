@@ -253,6 +253,14 @@ Built 26 December 2026, as session 3 of [PLAN_SUBMERSIBLE.md](PLAN_SUBMERSIBLE.m
 - **Test:** `tools/tests/ocean.test.mjs`.
 - **Still open:** a marine biologist or oceanographer should read the lesson; native speakers should read the names of the animals.
 
+## Added after the plan: clean energy on board
+
+Built 27 December 2026, as session 2 of [PLAN_NEW_ENERGY.md](PLAN_NEW_ENERGY.md), which lists the sources. Nine steps, the fuel lab (four example ships, six energy sources), five worked examples (133 in all), two sets of formulas, five check questions and six glossary words.
+
+- **Test:** `tools/tests/energy.test.mjs`.
+- **Not in the lab:** the weight and room of the tanks, a reserve, and gas that escapes unburnt. The page says so for the first two, and the third is in the text on LNG.
+- **Still open:** someone who works with ship fuels should read the lesson; the EU values should be read in the regulation itself; native speakers should read the terms, above all "well-to-wake".
+
 ## Content review of 26 December 2026
 
 Hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claude, not by an independent expert. Four statements were wrong or misleading and are corrected: a radar transponder answers X-band radar only; fishing vessels must not hinder anyone in a narrow channel (Rule 9 (c)); the 7 seconds between waves belong to 16 knots, not 8; VHF reaches about 15 to 20 miles between two large ships, not 20 to 30. The tests now check all four.

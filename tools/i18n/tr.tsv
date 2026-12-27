@@ -6758,3 +6758,191 @@ r8z8if	Bir mercan resifinin üstünde küçük bir keşif denizaltısı, 3D olar
 3iz3oz	Yüzeyden derinlik
 11e4wu5	Derinlik sabit
 1w6n5dl	Bu dil yüklenemedi. Bağlantını kontrol et ve dili yeniden seç.
+1f1uylv	Gemide temiz enerji
+1o56wru	Bir depo dolusu enerji
+q1ttrm	Petrol denizde kazandı, çünkü küçük bir depo çok enerji taşır. Bir litresi gemiyi yaklaşık 60 kg batarya kadar uzağa götürür. Örnek feribotumuza kısa bir geçiş için pervanede yaklaşık 1 megavatsaat (MWh) gerekir. Büyük bir konteyner gemisine bir okyanus için 20.000 MWh'den fazlası gerekir. Yani soru yalnızca hangi enerjinin temiz olduğu değil, ne kadar yer ve ağırlık tuttuğudur.
+1q181o3	Bataryalı feribot rıhtımda şarj olur. Pervaneleri elektrik motorları döndürür; duman yoktur, gürültü azdır. Kıyıdan gelen elektriğin yaklaşık %85'i pervaneye ulaşır. Bir makine ise yakıtındaki enerjinin yarısından azını harekete çevirir. Ama bataryalar ağırdır, bu yüzden kısa ve düzenli seferlere uygundur. Şimdiye kadarki en büyük bataryalı feribot 130 m uzunluğundadır ve yaklaşık 40 MWh taşır.
+p7rzo4	Yakıt hücresi
+1vta774	Yakıt hücresi, hidrojen ve oksijenden yakmadan elektrik üretir. Bir tarafta hidrojen ayrılır: küçük, yüklü çekirdekleri ince bir katmandan geçer, ama elektronlar telden gitmek zorundadır. Akım budur. Öbür tarafta havadaki oksijenle buluşup su olurlar. Gemilerdeki bir yakıt hücresi enerjinin en çok yarısı kadarını elektriğe çevirir. Gerisi ısıdır.
+1sdja0r	Hidrojeni saklamak
+1y7v6uv	Hidrojenin kilogramında çok, litresinde çok az enerji vardır. Bu yüzden 250 bar veya daha yüksek basınçla sağlam tüplere doldurulur ya da −253 °C'ye kadar soğutulup sıvı yapılır. Sıvıya, arasında vakum olan iç içe iki depo gerekir. Hidrojen çok küçük aralıklardan sızar ve kolay tutuşur. Bu yüzden depo çoğu zaman açık havada durur ve yüksek bir havalandırma direği vardır. İlk birkaç feribot onu kullanıyor.
+1h6ngpc	Metanol ve amonyak
+1ydyym8	Bunları taşımak hidrojenden kolaydır. Metanol normal sıcaklıkta sıvıdır. Kolay yanar, bu yüzden deposunun çevresinde boş bir güvenlik bölmesi vardır. Yine de CO₂ çıkarır. Amonyak −33 °C'de sıvı olur ve içinde karbon yoktur, ama solumak öldürebilir; bu yüzden sızıntılar hemen fark edilmelidir. Birçok gemi şimdiden metanol kullanabiliyor. Amonyak makineli ilk okyanus gemisi 2026'da teslim edildi.
+15ivpk3	Nereden geliyor?
+vcjn9p	Hidrojen doğada nadiren hazır bulunur: üretilmesi gerekir. Çoğu doğal gazdan yapılır ve bu CO₂ çıkarır. AB böyle hidrojenin her megajulü için 132 g, gemi dizeli için yaklaşık 91 g sera gazı sayar. Temiz elektrikle yapılırsa çok daha iyidir, ama yolda çok enerji kaybolur. Metanol ve amonyakta da aynı sorun var; bu yüzden bir yakıtın nasıl yapıldığını hep sor.
+fvtsi7	Yeniden rüzgâr
+1m43j55	Rotor yelken, bir motorun döndürdüğü yüksek bir silindirdir. Bir tarafında rüzgâra yardım eder, öbür tarafında onu yavaşlatır. Hızlı tarafta basınç daha düşüktür, bu yüzden silindir o yana çekilir. Rüzgâr yandan gelince bu yön ileridir. Bir tankerde iki rotor bir yılda yakıtın yaklaşık %8'ini kazandırdı. Kanat yelkenler ve uçurtmalar da işe yarar. Hepsi makineye yardım eder; onun yerini nadiren alır.
+1nhhi45	Limanda
+afgh9r	Gemi limanda da ışık, pompalar, soğutma ve mutfak için elektrik ister. Bunu genellikle kendi makineleri, kentin hemen yanında üretir. Kıyı elektriğiyle fişe takılır ve makineler durabilir. 2030'dan itibaren 5.000 GT'den büyük konteyner ve yolcu gemileri, bazı istisnalarla, AB'nin ana limanlarında bunu yapmak zorunda. Karadaki elektrik temizse iklime en çok o zaman yarar.
+16u10vs	Hangi gemiye hangi enerji?
+tlnwmk	Tek bir kazanan yok. Kısa geçişte bataryayı geçmek zordur. Daha uzun yolda batarya kısa sürede fazla ağır olur; gemi onu makine veya yakıt hücresiyle birlikte kullanabilir. Okyanus için haftalarca taşıyabileceği bir yakıt gerekir ve rüzgâr yardım edebilir. Daha yavaş gitmek her gemiye yarar. Aşağıdaki yakıt laboratuvarında kendin dene. Bu bilgiler Aralık 2026'da kontrol edildi; bu konu hızla değişiyor.
+1svefpd	1 litre petrol
+1t56ese	Yaklaşık 60 kg
+1wulnsp	batarya
+zi0abv	Pervanede
+5ix1i8	aynı iş
+ylv9n8	Kısa bir geçiş:
+hnftl0	1 MWh
+1ai2r7i	Bir okyanus:
+7m4w37	20.000 MWh'den fazla
+jtpxy5	Kullanımda
+1rsol94	Rıhtımda şarj
+17jh05u	Motor
+que41a	İlk gemiler
+r6jrob	İnce katman
+f8i8f5	Su ve ısı
+ejdzy7	Gaz olarak:
+153p0ij	250 bar veya fazlası
+1sd2sf8	Sıvı olarak:
+1i4g51y	−253 °C
+13vt3cp	Vakum yalıtır
+3cttba	Boş güvenlik bölmesi
+1vqn735	Normal sıcaklıkta
+ti0dc4	Çok zehirli
+1qpuo8r	−33 °C'de sıvı
+19irek9	Doğal gazdan
+1tmlyhx	Temiz elektrikten
+atttjo	Pervaneye ulaşan
+1e7dz8b	Temiz elektrik
+5stzeh	Bataryayla
+1qpfq4g	Sıvı hidrojenle
+smuzdo	100
+134h1me	85
+11zxi8w	25
+1pu0qrx	Dönen silindirler
+1s6qjuy	Yaklaşık %8 daha az yakıt
+1t2mpi6	Çekiş
+1oomfq	Kentin yanında
+bvnyb0	makine gürültüsü yok
+19ktsbr	Kıyı elektriği
+i6j45d	Makineler durdu
+1shfzzk	Batarya veya karma
+jbosqc	Sıvı yakıt ve rüzgâr
+qu55oz	Kısa geçiş
+1k53iij	Daha uzun yol
+1czvskt	Okyanus aşırı
+1p4l1mq	(AB) 2023/1805 sayılı Tüzük, FuelEU Maritime, Ek II
+ncn5kl	Her yakıtın kaynağından itibaren sera gazı ve limanda kıyı elektriği.
+kuzu23	IMO IGF Kodu ve metanol, yakıt hücresi, hidrojen ve amonyak için geçici kılavuzlar
+8zoog	Bu yakıtları kullanan gemiler için güvenlik kuralları.
+is3v3i	Southampton Üniversitesi, The Future of Batteries in the Marine Sector
+12r80hh	Bataryalı bir feribotta elektriğin ne kadarının pervaneye ulaştığı.
+1djrkpd	ABD Enerji Bakanlığı, hidrojenle ilgili teknik hedefler ve program kayıtları
+1uaj4jn	Hidrojen üretmek ve sıvı olana kadar soğutmak için gereken elektrik.
+1t2rk9x	Bir feribotun {V} knot hızla {D} deniz millik bir geçiş için pervanelerde {P} kW güce ihtiyacı var. Bataryadan çıkanın %92'si pervanelere ulaşıyor ve bataryanın yalnızca %80'i kullanılabiliyor. Batarya kilogram başına {k} kWh tutuyor. Kaç ton ağırlığındadır?
+1sfni8s	Süre = {D} ÷ {V} = {t} saat.
+1n6c1df	Pervanelerdeki enerji = {P} × {t} = {E} kWh.
+1tr3gqt	Bataryanın büyüklüğü = {E} ÷ {a} ÷ {b} = {B} kWh.
+hlq4x3	Ağırlık = {B} ÷ {k} = {x} t.
+7zoq1m	Bataryayı her seferde sonuna kadar boşaltmak onu çabuk yıpratırdı.
+1y97s43	Yakıt hücreli bir feribotun bir gün için pervanelerde {E} MWh enerjiye ihtiyacı var. Hidrojendeki enerjinin %{p} kadarı oraya ulaşıyor. Bir kilogram hidrojende {h} kWh var. Bir günde kaç kilogram kullanır?
+gjyw95	Hidrojendeki enerji = {E} × 1000 ÷ {e} = {a} kWh.
+wq6kdv	Kütle = {a} ÷ {h} = {x} kg.
+1y79ane	Sıvı olarak ({r} kg/m³) bu, depo hariç {V} m³ eder.
+k8awt2	Bataryalı bir feribot rıhtımda {T} dakika kalıyor ve bataryasına {E} MWh geri doldurması gerekiyor. Kıyıdan gelen elektriğin %92'si bataryaya giriyor. Rıhtım ne kadar güç vermelidir?
+mcfwq0	Kıyıdan alınan elektrik = {E} ÷ {e} = {a} MWh.
+gutp7i	Süre = {T} ÷ 60 = {h} saat.
+166do9m	Güç = {a} ÷ {h} = {x} MW.
+1bqku9t	Bu, binlerce evin kullandığı kadardır; bu yüzden bazı rıhtımların, iki gemi arasında dolan kendi bataryası vardır.
+pi4j8e	Bir tanker günde {F} t akaryakıt yakıyor ve yılda {d} gün denizde. Rotor yelkenler bunun %{s} kadarını kazandırıyor. Her ton {k} t CO₂ çıkarıyor. Bir yılda kaç ton CO₂ önlenir?
+ftjvrm	Bir yıllık yakıt = {F} × {d} = {a} t.
+6c9rwu	Tasarruf = {a} t × %{s} = {x} t.
+j9p65y	CO₂ = {x} × {k} = {c} t.
+zhsho6	Gerçek tasarruf rotaya bağlıdır: rotor yandan rüzgâr ister.
+1f6wwj2	Bir feribot günde {m} kg hidrojen kullanıyor. Hidrojen doğal gazdan yapılıyor. Kaynağından itibaren sayılırsa bu, her megajul (MJ) için {g} g sera gazıdır. Bir kilogramda {h} MJ var. Bu, bir günde kaç ton sera gazı eder?
+zx522x	Enerji = {m} × {h} = {E} MJ.
+1kt3aqz	Sera gazı = {E} × {g} ÷ {M} = {a} t.
+n0wbtz	Gemiden sudan başka bir şey çıkmaz, ama bedelini iklim öder. Temiz elektrikle yapılan hidrojen bunun çoğunu önler.
+fzkk4k	Bir okyanus gemisi neden sadece bataryayla gitmez?
+jujwl7	Tuzlu hava onları birkaç günde boşaltırdı
+29o6p5	Geminin taşıyabileceğinden ağır olurlardı
+1mbjlxs	Elektrik motorları büyük bir gemi için zayıftır
+se5wco	Bir okyanus için, kısa bir feribot geçişinin binlerce katı enerji gerekir. Bataryalar ağırlıklarına göre az enerji tutar.
+1m89f6p	Hidrojenle çalışan bir yakıt hücresinden ne çıkar?
+10ywmvy	Su ve ılık hava
+1v6nwkl	CO₂ ve su
+1r7w8wo	Hiçbir şey
+t841c6	Hidrojen ile oksijen birleşip su olur. Hidrojende karbon yoktur, bu yüzden CO₂ oluşamaz.
+1nezuee	Bir feribot doğal gazdan yapılmış hidrojenle gidiyor. Bu iklim için ne kadar iyi?
+45oyke	Çok iyi: gemiden yalnızca su çıkar
+5wlpgy	Nereden geldiği fark etmez
+kx2y46	İyi değil: üretimi çok CO₂ çıkarır
+14l90s2	Kaynağından itibaren sayılırsa böyle hidrojen, birim enerji başına gemi dizelinden daha çok sera gazı çıkarır.
+1afkumi	Bir geminin rotor yelkenleri var. Rüzgâr hangi yönden gelirse en çok yardım eder?
+qayit0	Tam önden
+14brur	Tam arkadan
+q5f7kh	Çekiş rüzgâra diktir. Rüzgâr yandan gelince ileriyi gösterir.
+1fug2i5	Amonyakta karbon yoktur. Mürettebat yine de neden çok dikkatli davranır?
+cxl8pa	Soğuyunca patlar
+hzm3k0	Solumak öldürebilir
+ubdixj	Çeliği birkaç saatte yer
+14ryoa6	Küçük bir sızıntı bile tehlikelidir; bu yüzden gaz dedektörleri, ayrı bölmeler ve koruyucu giysiler gerekir.
+1nkrzu8	Enerji, güç ve verim
+mi00pq	Güç, enerjinin ne kadar hızlı kullanıldığını söyler: 1 saat boyunca 1 kilovat, 1 kilovatsaat (kWh) yani 3,6 megajuldür. Verim, enerjinin istediğin işi yapan kısmıdır. Gerisi genellikle ısı olur. Uzun bir zincirde her adımda biraz kaybolur, bu yüzden verimler çarpılır.
+1h6hv53	Megavatsaat (MWh)
+887mmq	Bir enerji miktarı: bir saat boyunca 1.000 kilovat. Bir ev yılda birkaç tane kullanır.
+17rsokf	Çok küçük, yüklü bir parçacık. Elektronlar bir telde hareket edince elektrik akımı olur.
+16zgo4f	CO₂ gibi, sıcaklığı Dünya'nın yakınında tutan bir gaz.
+e2zut2	E_p, P_p
+zj3h6q	pervanedeki enerji (kWh) ve güç (kW)
+1erslnu	η_b, u_c, e_b
+1iyhkrx	bataryadaki enerjinin pervaneye ulaşan kısmı, bataryanın kullanılan kısmı ve kilogram başına enerji (kWh/kg)
+1q3vwv9	H_k, η_f, g_f
+5856m8	bir kilogram yakıttaki enerji (kWh/kg), bunun pervaneye ulaşan kısmı ve megajul başına sera gazı (g/MJ)
+1nruokp	Bir sefer için batarya
+zrdyef	E_p = P_p · D / V_k
+19o82uq	batarya (kWh) = E_p / (η_b · u_c)
+myw31b	kütle (kg) = batarya / e_b
+156mc3p	Güç çarpı süre, pervanedeki enerjiyi verir. Bunu önce yoldaki kayıp için η_b ≈ 0,92 değerine, sonra bataryanın kullanılan kısmı olan u_c ≈ 0,8 değerine böl.
+wdnyqk	Aynı sefer için yakıt
+hi88ge	kütle (kg) = E_p / (η_f · H_k)
+1kyeo75	sera gazı (t) = kütle · 3,6 · H_k · g_f / 10⁶
+wrpx7y	Bir makine veya yakıt hücresi enerjinin yaklaşık yarısını pervaneye ulaştırır, η_f ≈ 0,47 ile 0,49. Bir kWh 3,6 MJ eder. g_f değeri, yakıtın kaynağından gemiye kadar her şeyi sayar.
+13bqp40	Küçük feribot
+1nkpad4	Büyük feribot
+16vgigv	Sıvı hidrojen
+150lxm0	Bu rahatça sığar
+p32dul	Taşıyabildiğinin yalnızca küçük bir kısmını alır.
+1pmucgx	Sığar, ama yükten çalar
+1l1cfrq	Gemi her seferde yükünün belirgin bir kısmından vazgeçmek zorundadır.
+1nu10ct	Yükün büyük bir kısmını alır
+1vrxsz0	Her seferde bunu kabul edecek armatör azdır.
+dexuk8	İmkânsız
+3lwzhv	Bu, bütün geminin taşıyabileceğinden fazla.
+jaaz1s	Alışılmış seçim, ama içindeki karbonun hepsi bacadan çıkar.
+i7xs5d	CO₂ daha azdır, ama yanmadan kaçan gaz iklimi güçlü biçimde ısıtır.
+1h9n1qq	Saklaması kolaydır. Ancak temiz enerjiyle yapıldığında temizdir.
+y5z46o	İçinde karbon yoktur, ama çok zehirlidir. Ne kadar temiz olduğunu nasıl yapıldığı belirler.
+1ikn0j2	Hidrojenin kendisi hafiftir. Yalıtımlı deposu değildir: gerçekte depo, içindekinden çok daha ağırdır ve ek yer ister.
+126mhxk	Bacadan hiçbir şey çıkmaz. Bir sonraki seferden önce yeniden şarj olması gerekir.
+1d9022a	Denizdeki süre
+ry4lva	{n} gün
+1ilzbeo	{n} saat
+rex72u	Pervanedeki enerji
+ahck1w	Bataryaların ağırlığı
+86u9sf	Yakıtın ağırlığı
+1s0pf17	Tuttuğu yer
+18muc75	Taşıyabildiği ağırlıktaki payı
+92m5l9	Yük alanındaki payı
+1w0sku6	Bacadan çıkan CO₂
+151zlgv	Dene: yakıt laboratuvarı
+1ulr97p	Bir gemi ve enerji kaynağı seç, sonra mesafeyi değiştir. Geminin ne kadarını doldurduğunu izle. Batarya nerede iyi bir fikir olmaktan çıkıyor?
+1hpnc96	Enerji kaynağı
+1ms3o1u	Mesafe
+fd8coi	{s}, {e}: taşıyabildiğinin {p} kadarı. {m}.
+1yvdrx8	Bunlar örnek gemilerdir, gerçek değildir. Yalnızca yakıtın kendisi sayılır; deposu ve yedek pay sayılmaz. Yakıttaki enerjinin makineyle %47'sinin, yakıt hücresiyle %49'unun, bataryadan ise %92'sinin pervaneye ulaştığını ve bataryanın %80'inin kullanıldığını varsayıyoruz. Renkli kısım, ağırlık ve yerden hangisi büyükse onu gösterir.
+gkp37f	Yakıt hücresi
+muf4ws	Çoğu zaman hidrojen olan bir yakıttan ve havadaki oksijenden, yakmadan elektrik üreten aygıt.
+13opodl	Elektroliz
+gddgrc	Suyu elektrikle hidrojen ve oksijene ayırmak.
+btihow	Rotor yelken
+3cx2d7	Güvertede, bir motorun döndürdüğü yüksek silindir. Yandan esen rüzgârda gemiyi ileri çeker.
+1y5nh40	Limandaki gemiye karadan verilen elektrik; böylece geminin kendi makineleri durabilir.
+1vln6lk	Çift yakıtlı makine
+3lfws5	İki tür yakıtla çalışabilen makine, örneğin metanol ve petrol.
+m385fc	Kaynaktan dümen suyuna
+14sci0t	Bir yakıtın üretiminden taşınmasına ve gemide kullanılmasına kadar bütün sera gazı. Yalnızca geminin çıkardığını saymak, bir yakıtı olduğundan temiz gösterebilir.
+1epcqmz	Elektrik akımı
+bxyoeo	Bataryalar
+1bpah41	Batarya
+1nwu3ao	Bataryayla gitmek

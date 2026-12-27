@@ -59,7 +59,7 @@ the cargo is lost, CO₂ at the funnel, and one sentence with the verdict. First
 | Voyage | Energy at the propeller | Battery at 110 Wh/kg |
 |---|---|---|
 | Crossing of 5 nautical miles, 2 MW, 10 knots | 1 MWh | 1.4 MWh, 12 t |
-| Ferry, 35 nautical miles, 8 MW, 25 knots | 11 MWh | 15 MWh, 138 t |
+| Ferry, 35 nautical miles, 8 MW, 17 knots | 16 MWh | 22 MWh, 203 t |
 | Coaster, 800 nautical miles, 2.2 MW, 12 knots | 147 MWh | 199 MWh, 1,800 t |
 | Container ship, 11,000 nautical miles, 35 MW, 18 knots | 21,400 MWh | 29,000 MWh, **264,000 t**: more than such a ship can carry |
 
@@ -125,10 +125,20 @@ Improving the 2D drawing first, then the 3D model with the shared ship builder, 
 | Batteries for ships | 77 to 168 Wh/kg, depending on the type: [one maker's data](https://corvusenergy.com/wp-content/uploads/2019/04/datasheets_Corvus-Energy_Dolphin-NxtGen-ESS-Energy_2025.02.23.pdf). The lab uses 110 |
 | Shore power | From 2030, container and passenger ships over 5,000 GT must use it in the main EU ports, with exceptions: [European Commission](https://transport.ec.europa.eu/transport-modes/maritime/decarbonising-maritime-transport-fueleu-maritime_en) |
 
-**Still to check before building**
-- How much room the *tanks* add. One table gives 2.3 to 7.6 times an oil tank, but which number belongs to which fuel could not be read.
-- The climate effect of each fuel from source to propeller, and how much clean electricity each one needs. Step 6 shows only the order until this is found.
-- The efficiency of fuel cells and engines used in the lab (50% and 47 to 48% are assumed above).
+**Found for session 2, on the same day**
+
+| Subject | What was used |
+|---|---|
+| Battery ferry | 92% from shore to battery and 92% from battery to propeller, together about 85%: [University of Southampton](https://www.southampton.ac.uk/~assets/doc/smmi/The%20Future%20of%20Batteries%20in%20the%20Marine%20Sector.pdf) |
+| Fuel cell | About 53% at best: [Ballard](https://www.ballard.com/wp-content/uploads/2024/11/FCwave_20241008.pdf). With an electric drive of about 92%: 49% to the propeller |
+| Engine | 47% to the propeller for every fuel, our own round value (medium-speed engines reach 46 to 47.6%) |
+| Greenhouse gas from the source | Hydrogen from natural gas 132 g for each MJ, marine diesel about 91 g. Read in search summaries of [guidance on FuelEU Maritime](https://transport.ec.europa.eu/document/download/d4426ccc-ef46-4292-8b6d-5bf7a620f5ba_en?filename=fueleu_guidance_document_for_shipping_companies_2025-10-08.pdf&prefLang=nl); **the table in the regulation itself was not opened** |
+| Clean electricity to liquid hydrogen | About 55 kWh for a kilogram ([US Department of Energy](https://www.energy.gov/eere/fuelcells/doe-technical-targets-hydrogen-production-electrolysis/)) and 10 to 13 to make it liquid ([same](https://www.hydrogen.energy.gov/pdfs/19001_hydrogen_liquefaction_costs.pdf)): about 25 of 100 units reach the propeller |
+| The four ships of the lab | Our own example values, not real ships |
+
+**Still open**
+- How much room the *tanks* add: still not settled. The lab counts the fuel only, and says so.
+- The climate effect from source to propeller of ammonia, and of the fuels made with clean electricity. Step 6 gives numbers only for hydrogen from natural gas and marine diesel.
 - Whether the 2026 code still uses IMO's older "four degrees" of autonomy, and what it says about the collision rules. The lesson does not mention the degrees until
   this is read in the resolution itself.
 - Whether a well-known small container ship in Norway now sails with nobody on board. Reports disagree, so it is left out.
@@ -144,7 +154,7 @@ the code for autonomous ships, shore power and the Net-Zero Framework.
 | # | Result | Size of the work |
 |---|---|---|
 | 1 | Each visitor loads one language only; the site is much lighter. **Done** | Medium |
-| 2 | Lesson "Clean energy on board", with the fuel lab | Large |
+| 2 | Lesson "Clean energy on board", with the fuel lab. **Done** | Large |
 | 3 | Lesson "Ships that sail themselves", with the sensor lab | Medium |
 | 4 | The hydrogen ferry in 2D and 3D | Medium |
 | 5 | The cargo ship with rotor sails and the uncrewed survey vessel in 2D and 3D | Large |
