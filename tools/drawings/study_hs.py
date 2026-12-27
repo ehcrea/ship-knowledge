@@ -80,6 +80,18 @@ CHK = {
         ('The chart shows 8 m and the tide is 3 m high. How deep is the water?', ['11 m', '5 m', '8 m'],
          'The chart gives the depth below chart datum. The height of the tide comes on top.'),
     ],
+    'energy': [
+        ('Why does an ocean ship not simply sail on batteries?', ['They would weigh more than she can carry', 'Salt air would empty them within days', 'Electric motors are too weak for a big ship'],
+         'For an ocean she needs thousands of times the energy of a short ferry crossing. Batteries hold little energy for their weight.'),
+        ('What leaves a fuel cell that runs on hydrogen?', ['Water and warm air', 'CO₂ and water', 'Nothing at all'],
+         'Hydrogen and oxygen join to make water. There is no carbon in hydrogen, so no CO₂ can form.'),
+        ('A ferry sails on hydrogen made from natural gas. How good is that for the climate?', ['Not good: making it releases much CO₂', 'Very good: only water leaves the ship', 'It makes no difference where it comes from'],
+         'Counted from the source, such hydrogen gives more greenhouse gas per unit of energy than marine diesel.'),
+        ('A ship has rotor sails. From which side does the wind help her most?', ['From the side', 'From straight ahead', 'From straight behind'],
+         'The pull is at right angles to the wind. With the wind from the side, it points forwards.'),
+        ('Ammonia holds no carbon. Why are crews still very careful with it?', ['Breathing it can kill', 'It explodes when it gets cold', 'It eats through steel within hours'],
+         'Even a small leak is dangerous, so gas detectors, separate rooms and protective suits are needed.'),
+    ],
     'environment': [
         ('A cook wants to throw a plastic bag overboard, 100 miles from land. Is that allowed?', ['No, plastic may never go into the sea', 'Yes, beyond 12 nautical miles from land', 'Yes, if it is ground into small pieces'],
          'Plastic does not rot. It breaks into ever smaller pieces that animals eat, so no distance is far enough.'),
@@ -367,6 +379,7 @@ PHYS = {
     'engine': ('Energy and efficiency', 'Energy is never lost, it only changes form. The energy in the fuel becomes heat, and the engine turns part of that heat into work. Efficiency is the useful part divided by all of it: about 50% here, and roughly 25 to 40% in a car.'),
     'navigation': ('Distance from speed and time', 'Light and radio waves travel 300,000 km in one second. Time how long a signal takes, multiply by the speed, and you know the distance. Radar does it with an echo, and GPS with the time a signal needs from a satellite.'),
     'tides': ('Fast water, low pressure', 'Where water flows faster, its pressure is lower: Bernoulli\'s principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.'),
+    'energy': ('Energy, power and efficiency', 'Power says how fast energy is used: 1 kilowatt for 1 hour is 1 kilowatt-hour (kWh), or 3.6 megajoules. Efficiency is the part of the energy that does the work you want. The rest usually becomes heat. A long chain of steps loses a bit in each one, so you multiply the efficiencies.'),
     'environment': ('Energy density', 'Fuel stores energy. How much fits in one cubic metre depends on the energy per kilogram and on the density. Hydrogen has three times the energy of oil per kilogram, but it is so light that a cubic metre of it, even as a liquid, holds less than a quarter.'),
     'damage': ('Archimedes\' principle', 'The upward push of the water equals the weight of the water pushed aside. A flooded space pushes no water aside. The ship weighs as much as before, so the rest of the hull must go deeper to push aside the same amount.'),
     'resist': ('Power', 'Power is work per second: force times distance, divided by time, which is force times speed. A cyclist feels the same. Going twice as fast takes far more than twice the effort, because the resistance grows as well.'),
@@ -507,6 +520,11 @@ PREP = {
         ('Wheel-over point', 'The place where the rudder must go over to end up on the new course.'),
         ('Rate of turn', 'How many degrees the heading changes in a minute.'),
         ('Drift angle', 'The angle between where the ship points and where she moves.'),
+    ],
+    'energy': [
+        ('Megawatt-hour (MWh)', 'An amount of energy: 1,000 kilowatts for one hour. A home uses a few of them in a year.'),
+        ('Electron', 'A tiny charged particle. When electrons move through a wire, that is an electric current.'),
+        ('Greenhouse gas', 'A gas that keeps warmth near the Earth, such as CO₂.'),
     ],
     'environment': [
         ('Bilge water', 'Water that collects at the bottom of the engine room, mixed with leaked oil.'),

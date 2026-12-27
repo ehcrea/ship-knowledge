@@ -258,6 +258,25 @@ bdf8bw	Cleaner smoke
 pba4ty	To cut CO₂, ships try other fuels. All of them need bigger tanks for the same energy, even without the insulation. The CO₂ here is only what leaves the funnel. Making ammonia or hydrogen can release a lot of it, unless clean electricity is used. Ammonia is also poisonous, and LNG that escapes unburnt warms the climate strongly.
 vr1zhn	Slower is cleaner
 rjmspj	Sailing 10% slower takes about 27% less power. The trip lasts longer, so about 19% of the fuel and the CO₂ is saved. Most large ships get a rating from A to E each year for the CO₂ they make per tonne they can carry and per mile. After three years with a D, or one with an E, the owner must make a plan to improve.
+1f1uylv	Clean energy on board
+1o56wru	A tank full of energy
+q1ttrm	Oil won at sea because a small tank holds a lot of energy. One litre moves a ship as far as about 60 kg of batteries. Our example ferry needs about 1 megawatt-hour (MWh) at the propeller for a short crossing. A big container ship needs more than 20,000 MWh for an ocean. So the question is not only which energy is clean, but also how much room and weight it takes.
+1nwu3ao	Sailing on batteries
+1q181o3	A battery ferry charges at the quay. Electric motors turn the propellers, with no smoke and little noise. About 85% of the electricity from the shore reaches the propeller. An engine turns less than half of the energy in its fuel into motion. But batteries are heavy, so they suit short, regular crossings. The largest battery ferry so far, 130 m long, carries about 40 MWh.
+p7rzo4	A fuel cell
+1vta774	A fuel cell makes electricity from hydrogen and oxygen, without burning. On one side hydrogen splits: its small, charged cores pass through a thin layer, but the electrons have to take the wire. That is the current. On the other side they meet oxygen from the air and become water. A marine fuel cell turns up to about half of the energy into electricity. The rest is heat.
+1sdja0r	Storing hydrogen
+1y7v6uv	Hydrogen holds a lot of energy per kilogram, but very little per litre. So it is pressed into strong bottles, at 250 bar or more, or cooled to −253 °C until it is liquid. The liquid needs a tank within a tank, with a vacuum between. Hydrogen leaks through tiny gaps and catches fire easily. That is why the tank often stands in the open air, with a tall vent mast. The first few ferries use it.
+1h6ngpc	Methanol and ammonia
+1ydyym8	These are easier to carry than hydrogen. Methanol is a liquid at normal temperature. It burns easily, so an empty safety space surrounds the tank. It still gives CO₂. Ammonia becomes liquid at −33 °C and holds no carbon, but breathing it can kill, so leaks must be found at once. Many ships can already use methanol. The first ocean ship with an ammonia engine was delivered in 2026.
+15ivpk3	Where does it come from?
+vcjn9p	Hydrogen is rarely found ready to use: it has to be made. Most is made from natural gas, and that releases CO₂. The EU counts 132 g of greenhouse gas for each megajoule of such hydrogen, and about 91 g for marine diesel. Made with clean electricity it is far better, but much energy is lost on the way. Methanol and ammonia have the same problem, so always ask how a fuel was made.
+fvtsi7	Wind again
+1m43j55	A rotor sail is a tall cylinder that a motor turns. On one side it helps the wind along, on the other it slows it down. The faster side has a lower pressure, so the cylinder is pulled that way. With wind from the side, that is forwards. On one tanker two rotors saved about 8% of the fuel in a year. Wing sails and kites work too. They all help the engine; they rarely replace it.
+1nhhi45	In port
+afgh9r	In port a ship still needs electricity for light, pumps, cooling and kitchens. Usually her own engines make it, right beside the town. With shore power she plugs in, and they can stop. From 2030, container and passenger ships over 5,000 GT must do this in the main ports of the EU, with some exceptions. It helps the climate most when the electricity on land is clean.
+16u10vs	Which ship, which energy?
+tlnwmk	There is no single winner. For a short crossing a battery is hard to beat. On longer trips a battery soon gets too heavy, and a ship may mix it with an engine or a fuel cell. For an ocean she needs a fuel she can carry for weeks, and the wind can help. Sailing slower helps every ship. Try it yourself in the fuel lab below. These facts were checked in December 2026; this subject changes fast.
 t3iggs	Tides and passage planning
 1x2b2g4	Why the sea rises and falls
 11ubm8m	The Moon pulls hardest on the side of the Earth that faces it and least on the far side. The water bulges on both sides, and the Earth turns under the bulges. Most coasts get high water about every 12 hours and 25 minutes. When the Sun pulls along the same line, the tide is larger: spring tide. At half moon it is smaller: neap tide.
@@ -1378,6 +1397,55 @@ z5armz	Tube worms
 2hw890	measures
 15lcxn7	Water samples
 1cdskmy	Robot on a cable
+1svefpd	1 litre of oil
+1t56ese	About 60 kg
+1wulnsp	of batteries
+zi0abv	The same work
+5ix1i8	at the propeller
+ylv9n8	A short crossing:
+hnftl0	1 MWh
+1ai2r7i	An ocean:
+7m4w37	over 20,000 MWh
+jtpxy5	In use
+1rsol94	Charging at the quay
+bxyoeo	Battery packs
+17jh05u	Motor
+que41a	First ships
+1epcqmz	Electric current
+r6jrob	Thin layer
+f8i8f5	Water and heat
+ejdzy7	As a gas:
+153p0ij	250 bar or more
+1sd2sf8	As a liquid:
+1i4g51y	−253 °C
+13vt3cp	Vacuum keeps it cold
+dfrguj	Vent mast
+3cttba	Empty safety space
+1vqn735	At normal temperature
+ti0dc4	Very poisonous
+1qpuo8r	Liquid at −33 °C
+19irek9	From natural gas
+1tmlyhx	From clean electricity
+atttjo	What reaches the propeller
+1e7dz8b	Clean electricity
+5stzeh	By battery
+1qpfq4g	By liquid hydrogen
+smuzdo	100
+134h1me	85
+11zxi8w	25
+1pu0qrx	Turning cylinders
+1s6qjuy	About 8% less fuel
+1t2mpi6	Pull
+1oomfq	No engine noise
+bvnyb0	beside the town
+19ktsbr	Shore power
+i6j45d	Engines stopped
+1bpah41	A battery
+1shfzzk	Battery, or mixed
+jbosqc	Liquid fuel and wind
+qu55oz	Short crossing
+1k53iij	Longer trip
+1czvskt	Across an ocean
 zbzpc1	The {ship} is shorter than a bus ({len}).
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
@@ -1682,6 +1750,14 @@ jr8rey	Short, checked answers about the sea.
 va5ikk	Free textbook about the sea.
 7jtj1z	K. V. Mackenzie, Nine-term equation for sound speed in the oceans, Journal of the Acoustical Society of America 70 (1981)
 12gyevn	The speed of sound used in this lesson.
+1p4l1mq	Regulation (EU) 2023/1805, FuelEU Maritime, Annex II
+ncn5kl	Greenhouse gas of each fuel from its source, and shore power in port.
+kuzu23	IMO IGF Code, and the interim guidelines for methanol, fuel cells, hydrogen and ammonia
+8zoog	Safety rules for ships with these fuels.
+is3v3i	University of Southampton, The Future of Batteries in the Marine Sector
+12r80hh	How much of the electricity reaches the propeller of a battery ferry.
+1djrkpd	U.S. Department of Energy, technical targets and program records on hydrogen
+1uaj4jn	Electricity needed to make hydrogen and to cool it until it is liquid.
 1nsks44	IMO Resolution MSC.137(76)
 1jy8ovl	Standards for ship manoeuvrability: turning circle, stopping and keeping course.
 1ml92vm	IACS Unified Requirement A1
@@ -2265,6 +2341,30 @@ sr5s0r	A float of {m} kg hangs still near the surface, where the water is {a} kg
 1x2wlcv	Volume at 2,000 m: {m} × 1000 ÷ {b} = {V2} litres.
 19zwcn0	Difference: {V1} − {V2} litres = {x} ml.
 fqa4he	The float does this by pumping oil from a rubber bladder outside into its body. The water also squeezes the float itself a little, so in reality the pump has less to do.
+1t2rk9x	A ferry needs {P} kW at the propellers for a crossing of {D} nautical miles at {V} knots. 92% of what leaves the battery reaches the propellers, and only 80% of the battery may be used. The battery holds {k} kWh per kilogram. How many tonnes does it weigh?
+1sfni8s	Time = {D} ÷ {V} = {t} hours.
+1n6c1df	Energy at the propellers = {P} × {t} = {E} kWh.
+1tr3gqt	Size of the battery = {E} ÷ {a} ÷ {b} = {B} kWh.
+hlq4x3	Weight = {B} ÷ {k} = {x} t.
+7zoq1m	Emptying a battery completely on every trip would wear it out quickly.
+1y97s43	A ferry with fuel cells needs {E} MWh at the propellers for a day. {p}% of the energy in the hydrogen reaches them. One kilogram of hydrogen holds {h} kWh. How many kilograms does she use in a day?
+gjyw95	Energy in the hydrogen = {E} × 1000 ÷ {e} = {a} kWh.
+wq6kdv	Mass = {a} ÷ {h} = {x} kg.
+1y79ane	As a liquid ({r} kg/m³) that is {V} m³, without the tank.
+k8awt2	A battery ferry lies at the quay for {T} minutes and must put {E} MWh back into her battery. 92% of the electricity from the shore ends up in the battery. How much power must the quay deliver?
+mcfwq0	Electricity from the shore = {E} ÷ {e} = {a} MWh.
+gutp7i	Time = {T} ÷ 60 = {h} hours.
+166do9m	Power = {a} ÷ {h} = {x} MW.
+1bqku9t	That is as much as thousands of homes use, so some quays have a battery of their own that fills up between two ships.
+pi4j8e	A tanker burns {F} t of fuel oil a day and is at sea {d} days a year. Rotor sails save {s}% of it. Each tonne gives {k} t of CO₂. How many tonnes of CO₂ does she save in a year?
+ftjvrm	Fuel in a year = {F} × {d} = {a} t.
+6c9rwu	Saved = {s}% of {a} = {x} t.
+j9p65y	CO₂ = {x} × {k} = {c} t.
+zhsho6	The real saving depends on the route: a rotor needs wind from the side.
+1f6wwj2	A ferry uses {m} kg of hydrogen a day. It is made from natural gas. Counted from the source, that is {g} g of greenhouse gas for each megajoule (MJ). One kilogram holds {h} MJ. How many tonnes of greenhouse gas is that in a day?
+zx522x	Energy = {m} × {h} = {E} MJ.
+1kt3aqz	Greenhouse gas = {E} × {g} ÷ {M} = {a} t.
+n0wbtz	Nothing but water leaves the ship, yet the climate pays. Hydrogen made with clean electricity avoids most of this.
 d007hf	A ballast tank of {V} m³ must be aired before anyone may test it. The fan blows in {Q} m³ an hour, and the ship asks for {n} air changes. How many hours must the fan run?
 16cc03x	Air needed: {V} × {n} = {A} m³.
 2fkv0l	Time: {A} ÷ {Q} = {T} hours.
@@ -2459,6 +2559,30 @@ wj1ebk	The chart shows 8 m and the tide is 3 m high. How deep is the water?
 1upyp20	8 m
 1mwzijs	11 m
 1mss8ad	The chart gives the depth below chart datum. The height of the tide comes on top.
+fzkk4k	Why does an ocean ship not simply sail on batteries?
+jujwl7	Salt air would empty them within days
+29o6p5	They would weigh more than she can carry
+1mbjlxs	Electric motors are too weak for a big ship
+se5wco	For an ocean she needs thousands of times the energy of a short ferry crossing. Batteries hold little energy for their weight.
+1m89f6p	What leaves a fuel cell that runs on hydrogen?
+10ywmvy	Water and warm air
+1v6nwkl	CO₂ and water
+1r7w8wo	Nothing at all
+t841c6	Hydrogen and oxygen join to make water. There is no carbon in hydrogen, so no CO₂ can form.
+1nezuee	A ferry sails on hydrogen made from natural gas. How good is that for the climate?
+45oyke	Very good: only water leaves the ship
+5wlpgy	It makes no difference where it comes from
+kx2y46	Not good: making it releases much CO₂
+14l90s2	Counted from the source, such hydrogen gives more greenhouse gas per unit of energy than marine diesel.
+1afkumi	A ship has rotor sails. From which side does the wind help her most?
+qayit0	From straight ahead
+14brur	From straight behind
+q5f7kh	The pull is at right angles to the wind. With the wind from the side, it points forwards.
+1fug2i5	Ammonia holds no carbon. Why are crews still very careful with it?
+cxl8pa	It explodes when it gets cold
+hzm3k0	Breathing it can kill
+ubdixj	It eats through steel within hours
+14ryoa6	Even a small leak is dangerous, so gas detectors, separate rooms and protective suits are needed.
 r3s109	A cook wants to throw a plastic bag overboard, 100 miles from land. Is that allowed?
 1mxbtg	Yes, beyond 12 nautical miles from land
 48zk37	Yes, if it is ground into small pieces
@@ -3000,6 +3124,8 @@ tkweud	Distance from speed and time
 1ef2xia	Light and radio waves travel 300,000 km in one second. Time how long a signal takes, multiply by the speed, and you know the distance. Radar does it with an echo, and GPS with the time a signal needs from a satellite.
 1ddr7ml	Fast water, low pressure
 1oamxl4	Where water flows faster, its pressure is lower: Bernoulli's principle. Hold two sheets of paper close together and blow between them: they move towards each other. In the same way the fast water under a ship draws her down.
+1nkrzu8	Energy, power and efficiency
+mi00pq	Power says how fast energy is used: 1 kilowatt for 1 hour is 1 kilowatt-hour (kWh), or 3.6 megajoules. Efficiency is the part of the energy that does the work you want. The rest usually becomes heat. A long chain of steps loses a bit in each one, so you multiply the efficiencies.
 146ds1t	Energy density
 15gnvpl	Fuel stores energy. How much fits in one cubic metre depends on the energy per kilogram and on the density. Hydrogen has three times the energy of oil per kilogram, but it is so light that a cubic metre of it, even as a liquid, holds less than a quarter.
 qrcjkj	Archimedes' principle
@@ -3188,6 +3314,11 @@ hqrq5z	Rate of turn
 pineil	How many degrees the heading changes in a minute.
 se65av	Drift angle
 1mw9sca	The angle between where the ship points and where she moves.
+1h6hv53	Megawatt-hour (MWh)
+887mmq	An amount of energy: 1,000 kilowatts for one hour. A home uses a few of them in a year.
+17rsokf	A tiny charged particle. When electrons move through a wire, that is an electric current.
+1d4qlil	Greenhouse gas
+16zgo4f	A gas that keeps warmth near the Earth, such as CO₂.
 18xl4qv	Bilge water
 9e73ch	Water that collects at the bottom of the engine room, mixed with leaked oil.
 14dn5vt	Special area
@@ -3196,7 +3327,6 @@ se65av	Drift angle
 xr6ygi	Gases from burning sulphur. They harm the lungs and make rain acid.
 w8hh4	Nitrogen oxides (NOₓ)
 eqhh9t	Gases that form from the air itself in a hot engine. They cause smog.
-1d4qlil	Greenhouse gas
 1knb8ml	A gas that keeps heat in the atmosphere, such as CO₂ or methane, the main part of LNG.
 smo6ob	Tonne-mile
 g0t1k1	One tonne carried over one nautical mile: a measure of transport work.
@@ -3497,6 +3627,12 @@ oxr0cd	K_c, z_d
 f5pdaj	temperature of sea water (°C), grams of salt in a kilogram, and speed of sound (m/s)
 1l6boe7	V_o, n_p, t_h, P_o
 18aokhc	volume of the oxygen bottles (litres), people on board, hours, and pressure in the bottles (bar)
+e2zut2	E_p, P_p
+zj3h6q	energy (kWh) and power (kW) at the propeller
+1erslnu	η_b, u_c, e_b
+1iyhkrx	part of the battery's energy that reaches the propeller, part of the battery that is used, and energy per kilogram (kWh/kg)
+1q3vwv9	H_k, η_f, g_f
+5856m8	energy in a kilogram of fuel (kWh/kg), part of it that reaches the propeller, and greenhouse gas per megajoule (g/MJ)
 1idmw6a	H, e
 1f94bda	energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)
 18o0vug	Hydrostatics
@@ -3794,6 +3930,15 @@ wy22lh	yearly rating: CO₂ · 10⁶ / (capacity · D)
 aj36bf	Tank for the same energy
 19bwfs6	V₂ = V₁ · ρ₁ · H₁ / (ρ₂ · H₂)
 yblafz	The energy in a tank is V·ρ·H. Set it equal for both fuels and solve for V₂. Insulation and empty safety spaces come on top.
+1nruokp	Battery for a trip
+zrdyef	E_p = P_p · D / V_k
+19o82uq	battery (kWh) = E_p / (η_b · u_c)
+myw31b	mass (kg) = battery / e_b
+156mc3p	Power times time gives the energy at the propeller. Divide by what is lost on the way, η_b ≈ 0.92, and by the part of the battery that is used, u_c ≈ 0.8.
+wdnyqk	Fuel for the same trip
+hi88ge	mass (kg) = E_p / (η_f · H_k)
+1kyeo75	greenhouse gas (t) = mass · 3.6 · H_k · g_f / 10⁶
+wrpx7y	An engine or a fuel cell brings about half of the energy to the propeller, η_f ≈ 0.47 to 0.49. One kWh is 3.6 MJ. The value g_f counts everything from the source of the fuel to the ship.
 2w9yzy	Longitudinal strength
 y5yqyb	Load, shear force and bending moment
 16lvo4l	q(x) = b(x) − w(x)
@@ -4202,6 +4347,41 @@ kcgjh9	Day
 1q292yo	The sea at {z} m: {w}.
 1khh1sl	300 m: our submersible stops here
 f9gzxv	The picture is stretched near the surface, and the animals are not to scale. They move about, so each one is drawn at an example depth. The temperature is an example of a warm sea.
+13bqp40	Small ferry
+1nkpad4	Large ferry
+zqwyuu	Coaster
+x0jipu	Container ship
+16vgigv	Liquid hydrogen
+150lxm0	This fits easily
+p32dul	It takes only a small part of what she can carry.
+1pmucgx	It fits, but costs cargo
+1l1cfrq	She has to give up a clear part of her cargo, on every trip.
+1nu10ct	It takes a large part of her cargo
+1vrxsz0	Few owners would accept that on every trip.
+dexuk8	Impossible
+3lwzhv	It is more than the whole ship can carry.
+jaaz1s	The usual choice, but all its carbon goes up the funnel.
+i7xs5d	Less CO₂, but gas that escapes unburnt warms the climate strongly.
+1h9n1qq	Easy to store. It is clean only when it is made with clean energy.
+y5z46o	There is no carbon in it, but it is very poisonous. How it was made decides how clean it is.
+1ikn0j2	The hydrogen itself is light. Its insulated tank is not: in reality the tank weighs far more than what is in it and needs extra room.
+126mhxk	Nothing leaves a funnel. She must charge again before the next trip.
+1d9022a	Time at sea
+ry4lva	{n} days
+1ilzbeo	{n} hours
+rex72u	Energy at the propeller
+ahck1w	Weight of the batteries
+86u9sf	Weight of the fuel
+1s0pf17	Room it takes
+18muc75	Part of the weight she can carry
+92m5l9	Part of her cargo room
+1w0sku6	CO₂ from the funnel
+151zlgv	Try it: the fuel lab
+1ulr97p	Choose a ship and an energy source, then change the distance. Watch how much of the ship it fills. Where does the battery stop being a good idea?
+1hpnc96	Energy source
+1ms3o1u	Distance
+fd8coi	{e} on the {s}: {p} of what she can carry. {m}.
+1yvdrx8	Example ships, not real ones. Only the fuel itself is counted, without its tank and without a reserve. We assume that 47% of the energy in a fuel reaches the propeller through an engine, 49% through a fuel cell and 92% from a battery, of which 80% is used. The coloured part shows weight or room, whichever is larger.
 qsectb	Handling a ship
 9q2gnl	Cargo and stability
 1c643yw	Building and upkeep
@@ -4664,7 +4844,6 @@ rg26bb	Keel force
 amfx9j	The ship from above, with her bow up, her rudder, the push of the bow thruster and how fast she turns. The full arrow is the true wind.
 5tl0e3	Wind dial: the boat in the middle with her bow up. The full arrow is the true wind, the open arrow the wind on board. No boat can sail in the shaded part.
 y8hfud	Map of the bay, north up
-zqwyuu	Coaster
 15qjyrw	Harbour tug
 1oi1r36	Tanker
 1l75yap	ahead {n}%
@@ -5051,6 +5230,17 @@ l3y4xs	Bioluminescence
 veucxr	Light made by a living thing. In the twilight zone about 80% of the animals in the open water can do it.
 1julzo2	Marine snow
 jbkqxt	Bits of dead plants and animals that sink from the upper water like snow. Many animals of the deep sea live on it.
+gkp37f	Fuel cell
+muf4ws	A device that makes electricity from a fuel, often hydrogen, and oxygen from the air, without burning it.
+13opodl	Electrolysis
+gddgrc	Splitting water into hydrogen and oxygen with electricity.
+btihow	Rotor sail
+3cx2d7	A tall cylinder on deck that a motor turns. In a wind from the side it pulls the ship forward.
+1y5nh40	Electricity from land for a ship in port, so that her own engines can stop.
+1vln6lk	Dual-fuel engine
+3lfws5	An engine that can run on two kinds of fuel, for example methanol and oil.
+m385fc	Well-to-wake
+14sci0t	All greenhouse gas of a fuel, from making and carrying it to using it on board. Counting only what the ship puts out can make a fuel look cleaner than it is.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”
@@ -5130,7 +5320,6 @@ t3ystl	The left-hand side of the ship when you look forward. At night it shows a
 ob4cpi	Starboard side
 rs3ai4	The right-hand side of the ship when you look forward. At night it shows a green sidelight. Seen from ahead it is on your left; seen from astern, on your right.
 # ship container
-x0jipu	Container ship
 18dstwo	Open container ship “Nedlloyd Europa”
 1b7gm9e	An open-top container ship: the holds have no hatch covers, so containers stand in cell guides from the tanktop to high above deck. Every box has an address: bay, row and tier.
 serueh	Capacity
@@ -5583,7 +5772,6 @@ u47a4z	Tank covers
 b3v7kd	Tank domes
 1h6qn8i	The opening on top of each tank, where the cargo pipes, pumps and measuring gear go in.
 15g3ocv	The pipe connections at mid-length where the shore loading arms are coupled to load or discharge the gas.
-dfrguj	Vent mast
 1m2cbzg	A tall pipe for releasing gas from the tanks safely, high above the deck, if the pressure gets too high.
 1usys30	Crew cabins, galley and mess, with the wheelhouse on top, far aft away from the cargo.
 6xox2w	Carries the exhaust gases away from the deck. On steam-driven gas tankers the boilers burn the boil-off gas from the cargo.

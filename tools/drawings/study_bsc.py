@@ -97,6 +97,9 @@ SYMBOLS = [
     ('K_c, z_d', 'how fast one colour of light fades (per metre) and depth (m)'),
     ('T_s, S_s, c_s', 'temperature of sea water (°C), grams of salt in a kilogram, and speed of sound (m/s)'),
     ('V_o, n_p, t_h, P_o', 'volume of the oxygen bottles (litres), people on board, hours, and pressure in the bottles (bar)'),
+    ('E_p, P_p', 'energy (kWh) and power (kW) at the propeller'),
+    ('η_b, u_c, e_b', 'part of the battery\'s energy that reaches the propeller, part of the battery that is used, and energy per kilogram (kWh/kg)'),
+    ('H_k, η_f, g_f', 'energy in a kilogram of fuel (kWh/kg), part of it that reaches the propeller, and greenhouse gas per megajoule (g/MJ)'),
     ('H, e', 'energy per tonne of fuel (GJ/t) and CO₂ per tonne-mile (g)'),
 ]
 
@@ -372,6 +375,12 @@ SHEET = [
         ('Tank for the same energy', ['V₂ = V₁ · ρ₁ · H₁ / (ρ₂ · H₂)'],
          'The energy in a tank is V·ρ·H. Set it equal for both fuels and solve for V₂. Insulation and empty safety spaces come on top.',
          'environment'),
+        ('Battery for a trip', ['E_p = P_p · D / V_k', 'battery (kWh) = E_p / (η_b · u_c)', 'mass (kg) = battery / e_b'],
+         'Power times time gives the energy at the propeller. Divide by what is lost on the way, η_b ≈ 0.92, and by the part of the battery that is used, u_c ≈ 0.8.',
+         'energy'),
+        ('Fuel for the same trip', ['mass (kg) = E_p / (η_f · H_k)', 'greenhouse gas (t) = mass · 3.6 · H_k · g_f / 10⁶'],
+         'An engine or a fuel cell brings about half of the energy to the propeller, η_f ≈ 0.47 to 0.49. One kWh is 3.6 MJ. The value g_f counts everything from the source of the fuel to the ship.',
+         'energy'),
     ]),
     ('Longitudinal strength', [
         ('Load, shear force and bending moment', ['q(x) = b(x) − w(x)', 'F(x) = ∫₀ˣ q dx', 'M(x) = ∫₀ˣ F dx'],
@@ -607,7 +616,7 @@ S2_HOOKS = [
     ("s.view === 'about' ? t('About') :", " s.view === 'study' ? t('Study') :"),
     (": s.view === 'about' && !q ? t('What this site is, who made it, and where to find more.')", " : s.view === 'study' && !q ? t('A formula sheet with every formula behind the lessons and labs, exam mode with a marked test drawn from all the worked examples, and your own progress.')"),
     ("tab('sail', t('Set sail!')),", " tab('study', t('Study')),"),
-    ("['view', 'ship', 'face', 'part', 'gTerm', 'lesson', 'lstep', 'sx', 'h3d'", ", 'sTab'"),
+    ("['view', 'ship', 'face', 'part', 'gTerm', 'lesson', 'lstep', 'sx', 'dive', 'h3d'", ", 'sTab'"),
     ("isAbout: s.view === 'about' && !q,", " isStudy: s.view === 'study' && !q, st: studyBlock(this, s),"),
     ("componentDidUpdate(prevProps, prevState){", " progWatch(this);"),
     ("componentDidMount(){", " progWatch(this);"),
