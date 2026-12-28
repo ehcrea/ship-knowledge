@@ -1,6 +1,6 @@
 # Plan: new energy and smart ships
 
-Written on 27 December 2026. Sessions 1 to 5 are built; session 6 is not. It adds two lessons, a fuel lab and three vessels, and later one or two exercises in "Set sail!".
+Written on 27 December 2026. All six sessions are built. The plan added two lessons, a fuel lab, three vessels and two exercises in "Set sail!".
 The rules of [PLAN_SHIPS_2D_3D.md](PLAN_SHIPS_2D_3D.md), [PLAN_SET_SAIL.md](PLAN_SET_SAIL.md) and [STUDY_PLAN.md](STUDY_PLAN.md) still apply.
 
 ## 1. Why
@@ -21,7 +21,7 @@ The rules of [PLAN_SHIPS_2D_3D.md](PLAN_SHIPS_2D_3D.md), [PLAN_SET_SAIL.md](PLAN
 | Where on the site? | The lessons in "How it works", the vessels among the ships, and one page part that links them. No new menu tab: the menu is full |
 | Which fuel is best? | The site does not choose. It shows what each one costs in room, weight, safety and clean electricity |
 | Names of real ships | Not in the lessons, as elsewhere on the site. They stay in this plan as sources |
-| Rules under discussion | Left out until they are adopted (see section 8) |
+| Rules under discussion | Left out until they are adopted (see section 9) |
 | Nuclear power | One sentence: used in navy ships and some icebreakers, being studied for cargo ships |
 | Military drones | Left out |
 
@@ -98,7 +98,85 @@ Our own designs with typical sizes; no copied shapes or names. They become vesse
 
 Improving the 2D drawing first, then the 3D model with the shared ship builder, as in earlier sessions. The rotors turn in 3D, unless reduced motion is on.
 
-## 7. Limits
+## 7. Two exercises in "Set sail!" (session 6)
+
+They become exercises 18 and 19 of the bay. Both use the coaster that is already there, so no new ship is needed. As in the other exercises there is
+no score, a mistake is explained in one sentence, and "Show me" does the whole exercise with the same controls as the player.
+
+### Exercise 18: Watch from shore (lesson "Ships that sail themselves")
+
+You sit in a control centre on land. The coaster sails west by herself at about 9 knots. You see her camera picture, the map and a small panel: who is
+steering (**Ship** or **You**), the link, and what her sensors know about each vessel.
+
+| Step | What happens | What you do | What it shows |
+|---|---|---|---|
+| 1. Let her work | A vessel she knows well comes from starboard. She turns behind it by herself and returns to her course | Nothing: watch | Most of the watch is watching, and that is hard work too |
+| 2. Take over | A small boat comes from starboard. It sends no AIS and her radar does not keep it. Only the camera shows it. She does not react | Press **Take over**, turn to starboard in time, pass behind the boat | The person on shore is there for what the ship misses. Early and clearly, as the rules ask |
+| 3. The link breaks | The picture stands still and the controls do nothing for about 20 seconds. She follows the plan made beforehand: she slows down and keeps her course | Wait, then take over when the picture is back | A lost link is expected, and planned for |
+| 4. Hand back | The water is clear | Bring her back to her course and press **Give back** | Who steers must be clear at every moment |
+
+At the end she tells how long before the meeting you turned, and how far away the boat stayed.
+
+**Measured on 28 December 2026 with the game's own coaster** (8.9 knots, a boat at 6 knots from starboard, in calm water without wind; least distance to her hull):
+
+| Order given before the meeting | Turn 60° to starboard | Engine full astern | Only stop the engine |
+|---|---|---|---|
+| 180 s | 385 m | 402 m | 82 m |
+| 120 s | 196 m | 146 m | 20 m |
+| 90 s | 108 m | 54 m | hits |
+| 60 s | 32 m | hits | hits |
+| 45 s | 3 m | hits | hits |
+
+So the boat must be in sight at least three minutes before the meeting, the hint comes at about 150 seconds, and passing at less than 50 m
+counts as too close. These are numbers for the game, not rules for real ships. Fog in the game leaves about 230 m of sight, some 40 seconds: too late.
+The exercise therefore always has clear weather, and its last text tells about the fog.
+
+### Exercise 19: Let the rotor help (lesson "Clean energy on board")
+
+The coaster gets one rotor sail, 18 m high and 3 m wide, only in this exercise and as a choice when sailing freely. Wind: 20 knots.
+
+| Step | What you do | What it shows |
+|---|---|---|
+| 1. Engine only | Sail at 8 knots with the wind from the side, rotor off. The game notes the engine's push | The starting point |
+| 2. Start the rotor | Spin it up and ease the engine until she sails 8 knots again | The same speed with much less engine |
+| 3. Turn into the wind | Steer into the wind | The rotor now only holds her back: stop it |
+
+A first sum (lift 7 and drag 2 times the pressure of the wind on the rotor's front) gives about 23 kN, half of the 44 kN she needs at 8 knots, with the wind
+from the side; 10% at 30° from ahead; and a brake of 14 kN straight into the wind. With 12 knots of wind it is about a fifth. The exercise must say that this is one
+good moment, not a year: a tanker saved about 8% in a year.
+
+**Read before building (28 December 2026):** [a wind tunnel test](https://repository.tudelft.nl/record/uuid:ae200352-5d8b-4551-900b-3d316cc5fd49) of a rotor 1 m wide gives a lift of about 6 when its surface moves
+three times as fast as the wind; [a calculation at full size](https://wumtia.soton.ac.uk/wp-content/uploads/2025/10/RINA-Wind-Propulsion-Paper-Jones_Prince_Hudson_Cocks_sent.pdf) gives a lift of about 9 and a drag of about 2. Both were read from the figures.
+The game keeps 7 and 2, between the two.
+
+### How it is built
+
+- `tools/game/sail.js`: a second helmsman for the ship herself, what her sensors know about each vessel (`seen`), the link (`link`), one more force and one
+  more moving part for the rotor. The rotor turns in the picture, but stands still with reduced motion. The yacht, the tug and the tanker keep their numbers.
+- Two more buttons, only in these exercises: **Take over / Give back** and **Rotor on / off**. Also by key, by touch and on a controller.
+- The state "Ship / You", the link and the rotor are told in words and to screen readers, not by colour alone.
+- The words "remote operations centre" and "fallback state" are already in the glossary; both lessons get a button to their exercise.
+- The link to shore is simplified: there is no delay in normal use, one ship per operator, and the ship's own decisions follow a simple rule.
+- **Exercise 18 is built first.** If the two together pass a limit, exercise 19 is left out and reported.
+
+| Compressed | Limit |
+|---|---|
+| `game/sail.js`, loaded on demand (now 89 kB) | 99 kB |
+| First load | 2 kB more in English, 4 kB more in another language |
+| Drawing time of the coaster | Not more than 10% above today, measured in the same way |
+
+**Tests:** the scripted sailor finishes both exercises; doing nothing in step 2 leads to a collision; a turn at 45 seconds is judged too late; buttons do
+nothing while the link is broken; the ship passes behind the first vessel by herself; the rotor's push is worked out a second way at five wind angles; all
+older exercises give the same results as before. Looked at in full screen and at phone size in four languages.
+
+**Built on 28 December 2026.** `game/sail.js` is 94 kB; the first load and the drawing time are practically unchanged. In the finished exercise:
+
+- Taking over 140 s before the meeting leaves 280 m to the small boat, 100 s 159 m, 60 s 54 m (only just enough), 50 s and less is too late. If nobody takes over, the boat
+  passes within a few metres or is hit, and the exercise says why.
+- At 8 knots the engine has to push with 49 kN alone and 26 kN with the rotor, which pulls with 23 kN. Into the wind it brakes with 7 kN or more.
+- The first step runs at four times the speed, because one only watches.
+
+## 8. Limits
 
 | Compressed | Limit |
 |---|---|
@@ -108,7 +186,7 @@ Improving the 2D drawing first, then the 3D model with the shared ship builder, 
 | Each vessel in 2D, with texts | 10 kB |
 | Each 3D model | 40,000 triangles, 150 ms, loaded on demand |
 
-## 8. Facts
+## 9. Facts
 
 **Checked on 27 December 2026**
 
@@ -165,7 +243,7 @@ From [IMO resolution MSC.595(111)](https://wwwcdn.imo.org/localresources/en/Know
 - Methanol, [MSC.1/Circ.1621](https://wwwcdn.imo.org/localresources/fr/Documents/MSC.1-Circ.1621.pdf): an empty safety space round the tank, except against the outer plating below the lowest waterline, another methanol tank or the pump room; gas without oxygen above the methanol; double-walled pipes; sensors for leaks; filling station on open deck with trays. A revision was prepared in September 2026; look again when it is adopted.
 - Uncrewed survey vessels of 21 to 24 m: diesel generators and electric motors, robots launched through a well in the hull, several echo sounders, run from shore ([Marine Technology News](https://www.marinetechnologynews.com/news/autonomy-inside-building-ocean-608366), [RINA](https://www.rina.org.uk/res/SIG%20SHIPS%20of%202024%20Reach%20Remote%201.pdf)). 4 to 5 knots while surveying was given for a 9 m vessel ([Baird](https://www.bairdmaritime.com/work-boat-world/specialised-fields/unmanned-craft-non-naval/vessel-review-argus-versatile-hybrid-survey-and-inspection-usv-for-norways-argeo/)).
 
-## 9. Sessions
+## 10. Sessions
 
 | # | Result | Size of the work |
 |---|---|---|
@@ -173,13 +251,13 @@ From [IMO resolution MSC.595(111)](https://wwwcdn.imo.org/localresources/en/Know
 | 2 | Lesson "Clean energy on board", with the fuel lab. **Done** | Large |
 | 3 | Lesson "Ships that sail themselves", with the sensor lab. **Done** | Medium |
 | 4 | The hydrogen ferry in 2D and 3D. **Done** | Medium |
-| 5 | The cargo ship with rotor sails and the uncrewed survey vessel in 2D and 3D | Large |
-| 6 | Optional: exercises in "Set sail!", such as watching over a ship from shore and taking over in time | Large |
+| 5 | The cargo ship with rotor sails and the uncrewed survey vessel in 2D and 3D. **Done** | Large |
+| 6 | Optional: two exercises in "Set sail!", "Watch from shore" and "Let the rotor help" (section 7). **Done** | Large |
 
-Each session can go live on its own. After session 3 the subject is complete, so that is a good moment to decide about the vessels. Session 6 is only
-planned in detail if the first five are liked. Session 5 of the submersible plan (sea life) is separate and can go before or after any of these.
+Each session can go live on its own. After session 3 the subject is complete, so that is a good moment to decide about the vessels. Session 6 is
+the last one of this plan. Session 5 of the submersible plan (sea life) is separate and can go before or after any of these.
 
-## 10. Checks
+## 11. Checks
 
 - All 24 existing test files, plus one for the language files (every text present, right language first, failed load, offline) and one for each lesson
   with its lab, worked out a second way.

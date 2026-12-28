@@ -7243,3 +7243,39 @@ pa51n2	Im Hafen wird hier ein Kabel vom Kai eingesteckt. Dann können die Genera
 4e7fjc	Fünf Laderäume für trockene Ladung wie Getreide. Das Schiff hat keine eigenen Kräne: Der Hafen belädt und entlädt es. Die Rotoren stehen an den Seiten, damit die Luken frei bleiben.
 1hcek13	Hier kommt Meerwasser hinein, wenn das Schiff leer fährt. Es hält das Schiff tief genug im Wasser und stabil.
 c8s1lu	Im Notfall schnallt sich die ganze Besatzung an, und das Boot rutscht vom Heck ins Meer, weg vom Schiff.
+1cytsbh	Von Land aus zusehen
+1h8ly6w	Lass den Rotor helfen
+8ibona	Sie steuert sich selbst.
+1a508nx	Sie dreht von selbst nach Steuerbord, um hinter dem anderen Schiff vorbeizufahren.
+99wso3	Sie steuert sich selbst. Übernimm zuerst das Steuer.
+u85ogd	Keine Verbindung. Sie hält ihren Kurs und wird langsamer.
+cka4p2	Die Verbindung ist wieder da. Übernimm das Steuer.
+1llng12	Du siehst aus einer Zentrale an Land zu. Dieses Kümo fährt von selbst nach Westen und weiß von dem Schlepper, der von rechts kommt. Sieh, was es tut. Die Zeit läuft viermal so schnell.
+xhyqed	Von rechts kommt ein kleines Boot. Nur die Kamera zeigt es, deshalb wird sie nicht ausweichen. Übernimm rechtzeitig das Steuer, drehe nach Steuerbord und fahre hinter ihm vorbei.
+1l4p6fc	Die Verbindung ist abgerissen: Das Bild steht still, und deine Bedienung bewirkt nichts. Warte, bis sie wieder da ist, und übernimm dann das Steuer.
+1o13ryb	Steuere zurück auf Kurs 270° und gib ihr das Steuer zurück.
+13ydxte	Du hast {a} Minuten vor der Begegnung gedreht, und das kleine Boot blieb {b} m von ihrer Seite entfernt. Sie weicht nur dem aus, was ihre Sensoren melden. Deshalb muss jemand weiter hinsehen und früh übernehmen. Im Nebel würde die Kamera das Boot zu spät zeigen. Darum braucht so ein Schiff einen Plan für schlechte Sicht und für eine abgerissene Verbindung.
+17qvasv	Das Kümo hat ein Rotorsegel auf dem Bug, aber es steht still. Der Wind kommt von der Seite. Bringe das Schiff nur mit der Maschine auf 8 Knoten und halte diese Geschwindigkeit.
+itmjtr	Starte den Rotor. Nimm dann die Maschine zurück, bis das Schiff wieder 8 Knoten hält.
+16fab77	Lass den Rotor an und drehe nach Backbord, bis der Wind von vorn kommt.
+14winwm	Von vorn drückt der Wind den Rotor nur zurück. Stoppe den Rotor.
+13mrd9x	Um 8 Knoten zu halten, musste die Maschine mit {a} kN schieben. Mit dem Rotor reichten {b} kN, denn der Rotor zog mit {c} kN. Gegen den Wind bremste er das Schiff mit {d} kN. Das war ein guter Moment mit starkem Wind von der Seite. Über ein ganzes Jahr hilft der Wind viel weniger: Ein Tanker mit zwei Rotorsegeln sparte etwa 8 % seines Kraftstoffs. Auch der kleine Motor, der den Rotor dreht, braucht Leistung.
+1aewuur	Niemand hat das Steuer übernommen. Sie wich nicht aus, denn ihre Sensoren hatten das kleine Boot nicht gemeldet.
+1wgzo3n	Du hast zu spät gedreht: Das kleine Boot kam zu nah. Bei einem schweren Schiff dauert es ein bis zwei Minuten, bis eine Drehung es zur Seite bringt.
+ltbyq8	ja
+r90oai	nein
+1o2fw5y	Funk (AIS)
+sd7qsz	Rotor
+35v0hp	Ihr das Steuer zurückgeben
+2vedy6	Das Steuer übernehmen
+17u3mc6	Den Rotor stoppen
+1kwb4aw	Den Rotor starten
+kosqkf	Zurückgeben
+1tm85n4	Übernehmen
+z0og1a	Rotor aus
+1vwe5w4	Rotor an
+xot5fb	Wer steuert
+rucvac	Rotorsegel mitführen
+qlranx	Übernehmen oder zurückgeben: Q oder Taste B am Controller.
+rxsd77	Rotor an oder aus: B oder Taste B am Controller.
+x4ude	Sie dreht nicht ab. Übernimm jetzt das Steuer!

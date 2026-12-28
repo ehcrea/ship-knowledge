@@ -1582,6 +1582,8 @@ b3kfgr	Who gives way?
 1vhf878	Use the bow thruster
 owg6cv	Drive a harbour tug
 kquiy1	Stop a tanker in time
+1cytsbh	Watch from shore
+1h8ly6w	Let the rotor help
 6h8ior	The game could not be loaded. Check your connection.
 13l5gd4	Loading the game…
 982hh6	Try again
@@ -4839,6 +4841,12 @@ g2p6cy	The engines are stopped. Her propellers still steer her a little, like ru
 1gznlvy	Going astern. A tug steers just as well this way.
 1itmnov	She lies still. Turn her on the spot, or start the engines.
 8btppe	Her two propellers push in different directions, so she turns on the spot.
+8ibona	She steers herself.
+1a508nx	She turns to starboard by herself, to pass behind the other vessel.
+x4ude	She does not turn. Take over now!
+99wso3	She steers herself. Take over first.
+u85ogd	No link. She keeps her course and slows down.
+cka4p2	The link is back. Take over.
 1o3xyzo	She lies still. She has no bow thruster: in a harbour, tugs turn her.
 xtpm93	The ship has run aground. Go astern, or start again.
 d2gdgq	The water is getting shallow. This ship needs {n} m, and the harbour is not deep enough for her: turn towards darker water.
@@ -4921,12 +4929,28 @@ ren95i	She turned right round in {a} seconds and moved only {b} m while she did 
 wu0ekj	This loaded tanker weighs about 50,000 tonnes. The marker is 1,600 m ahead. Hold her course and stop the engine in good time.
 i9wi1h	Bring her to a stop within 150 m of the marker. Use the engine astern when you need it. Time ×4 makes the wait shorter.
 10yskz9	You stopped the engine {a} m before the marker at {v} knots, and {c} minutes later she lay still. She weighs about ten times as much as the coaster, but her engine is only about five times as strong. Even with the engine full astern she needs about 1,000 m to stop from 10 knots. So her crew plan every stop long before, and tugs help her in the harbour.
+1llng12	You watch from a control room on shore. This coaster sails west by herself and knows about the tug that comes from the right. See what she does. The time runs four times as fast.
+xhyqed	A small boat comes from the right. Only the camera shows it, so she will not turn away. Take over in good time, turn to starboard and pass behind it.
+1l4p6fc	The link is broken: the picture stands still and your controls do nothing. Wait until it is back, then take over.
+1o13ryb	Steer back towards 270° and give the steering back to her.
+13ydxte	You turned {a} minutes before the meeting, and the small boat stayed {b} m away from her side. She avoids only what her sensors tell her, so somebody has to keep looking and take over early. In fog the camera would show the boat too late. That is why such a ship needs a plan for bad sight and for a broken link.
+17qvasv	The coaster has a rotor sail on her bow, but it stands still. The wind comes from the side. Bring her to 8 knots with the engine alone, and hold that speed.
+itmjtr	Start the rotor. Then ease the engine until she holds 8 knots again.
+16fab77	Leave the rotor on and turn to port until the wind comes from ahead.
+14winwm	From ahead the wind only pushes the rotor back. Stop the rotor.
+13mrd9x	To hold 8 knots the engine had to push with {a} kN. With the rotor {b} kN was enough, because the rotor pulled with {c} kN. Into the wind it held her back with {d} kN. This was one good moment, with a strong wind from the side. Over a whole year the wind helps much less: a tanker with two rotor sails saved about 8% of her fuel. A small motor also needs power to turn the rotor.
 4qnh1n	You crossed ahead of her, so she had to look out for you. Turn away early and clearly, and pass behind her stern.
 64u3pi	That was too close. Turn away earlier, so that the other crew can see what you do.
 1j9pk8t	You have right of way here, so hold your course: if you turn, the other boat cannot tell what you will do.
+1aewuur	Nobody took over. She did not turn away, because her sensors had not told her about the small boat.
+1wgzo3n	You turned too late: the small boat came too close. A heavy ship needs a minute or two before a turn moves her aside.
 6vpdb	That is how it is done
 8c2x8	Demonstration
 ntlf0f	Distance: {n} m
+ltbyq8	yes
+r90oai	no
+1o2fw5y	Radio (AIS)
+sd7qsz	Rotor
 r2pvor	Chain: {n} m, {x} times the depth
 xd8vv6	Start the exercise again
 1p7lcgc	Now you
@@ -4976,6 +5000,10 @@ khu223	Lower the sails
 1bgea4	Let go the lines
 zskltr	Make the lines fast
 3ywr4q	Show me
+35v0hp	Give the steering back to her
+2vedy6	Take over the steering
+17u3mc6	Stop the rotor
+1kwb4aw	Start the rotor
 1gslb2z	Vessel
 k361qr	From behind
 zyy234	On board
@@ -4983,6 +5011,10 @@ zyy234	On board
 4zezbm	Reef in
 2dmu17	Reef out
 12bghr0	Lines
+kosqkf	Give back
+1tm85n4	Take over
+z0og1a	Rotor off
+1vwe5w4	Rotor on
 19wckv0	Turn on the spot
 1f8z21e	Take the wheel
 hwzf3r	Steer with the two arrows, or drag sideways on the picture. The lever on the right works the engine.
@@ -5023,6 +5055,9 @@ y8hfud	Map of the bay, north up
 fh0g2u	All controls
 6nj4eg	Keys and controller
 18nz86k	To look around, drag with the right mouse button, or with two fingers in full screen. There the mouse wheel zooms too. Changing the view turns the picture straight again.
+xot5fb	Who steers
+btihow	Rotor sail
+rucvac	Carry a rotor sail
 ky4lc5	Stop
 d99kfm	Anchor and lines
 6qqtkh	Less chain
@@ -5041,6 +5076,8 @@ lr6alx	Drag sideways on the picture to steer. Let go, and she steadies on her co
 nvj5k0	Keys: ← and → steer, ↑ and ↓ run the engine ahead and astern, 0 stops it, C changes the view, U changes the weather, J the time of day, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, P pauses, Backspace starts again. Click the picture first.
 qp96f1	Keys: ← and → steer, ↑ and ↓ run the engine ahead and astern, 0 stops it, 1 and 2 push the bow to port and to starboard, C changes the view, U changes the weather, J the time of day, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, P pauses, Backspace starts again. Click the picture first.
 7mv4q2	Keys: ← and → steer, ↑ and ↓ pull the sheets in and let them out, Shift and N run the engine ahead and astern, 0 stops it, H hoists or lowers the sails, R and T reef, L is sail help, C changes the view, U changes the weather, J the time of day, V shows wind and forces, X speeds up the time, F is full screen, O is sound, E shows the exercises, G shows how an exercise is done, K drops and lifts the anchor, M makes the lines fast, P pauses, Backspace starts again. Click the picture first.
+qlranx	Take over or give back: Q, or button B on a controller.
+rxsd77	Rotor on or off: B, or button B on a controller.
 1a0ysht	The sailing is simplified but true to the lessons, and does not replace training. Nothing about the exercises is stored.
 16nz4sv	She floats beside the mother ship, held up by the air in her ballast tanks. Let the air out to dive.
 d54ccw	Water fills the ballast tanks and she goes down.
@@ -5402,7 +5439,6 @@ gkp37f	Fuel cell
 muf4ws	A device that makes electricity from a fuel, often hydrogen, and oxygen from the air, without burning it.
 13opodl	Electrolysis
 gddgrc	Splitting water into hydrogen and oxygen with electricity.
-btihow	Rotor sail
 3cx2d7	A tall cylinder on deck that a motor turns. In a wind from the side it pulls the ship forward.
 1y5nh40	Electricity from land for a ship in port, so that her own engines can stop.
 1vln6lk	Dual-fuel engine

@@ -7243,3 +7243,39 @@ pa51n2	Limanda rıhtımdan gelen kablo buraya takılır. O zaman jeneratörler d
 4e7fjc	Tahıl gibi kuru yükler için beş ambar. Geminin kendi vinci yoktur: yükleme ve boşaltmayı liman yapar. Rotorlar yanlarda durur; böylece ambar ağızları açık kalır.
 1hcek13	Gemi boş giderken buraya deniz suyu alınır. Bu su gemiyi yeterince derinde ve dengede tutar.
 c8s1lu	Acil durumda bütün mürettebat kemerlerini bağlar; filika kıçtan denize kayar ve gemiden uzaklaşır.
+1cytsbh	Karadan izle
+1h8ly6w	Rotor yardım etsin
+8ibona	Gemi kendi kendine dümen tutuyor.
+1a508nx	Öbür teknenin arkasından geçmek için kendi kendine sancağa dönüyor.
+99wso3	Gemi kendi kendine dümen tutuyor. Önce kumandayı al.
+u85ogd	Bağlantı yok. Gemi rotasını koruyor ve yavaşlıyor.
+cka4p2	Bağlantı geri geldi. Kumandayı al.
+1llng12	Karadaki bir kontrol odasından izliyorsun. Bu koster kendi kendine batıya gidiyor ve sağdan gelen römorkörü biliyor. Ne yaptığına bak. Zaman dört kat hızlı akıyor.
+xhyqed	Sağdan küçük bir tekne geliyor. Onu yalnızca kamera gösteriyor, bu yüzden gemi kaçınmayacak. Kumandayı erkenden al, sancağa dön ve teknenin arkasından geç.
+1l4p6fc	Bağlantı koptu: görüntü duruyor ve kumandaların işe yaramıyor. Bağlantı geri gelene kadar bekle, sonra kumandayı al.
+1o13ryb	270° rotasına geri dön ve dümeni gemiye geri ver.
+13ydxte	Karşılaşmadan {a} dakika önce döndün ve küçük tekne geminin bordasından {b} m uzakta kaldı. Gemi yalnızca algılayıcılarının bildirdiği şeylerden kaçınır. Bu yüzden birinin sürekli izlemesi ve kumandayı erken alması gerekir. Siste kamera tekneyi çok geç gösterirdi. Böyle bir geminin kötü görüş ve kopan bağlantı için bir planı olması bu yüzden gerekir.
+17qvasv	Kosterin pruvasında bir rotor yelken var, ama duruyor. Rüzgâr yandan geliyor. Gemiyi yalnızca makineyle 8 knota çıkar ve bu hızı koru.
+itmjtr	Rotoru çalıştır. Sonra gemi yeniden 8 knotta kalana kadar makineyi azalt.
+16fab77	Rotoru açık bırak ve rüzgâr önden gelene kadar iskeleye dön.
+14winwm	Önden gelen rüzgâr rotoru yalnızca geri iter. Rotoru durdur.
+13mrd9x	Makine 8 knotu korumak için {a} kN ile itmek zorundaydı. Rotorla {b} kN yetti, çünkü rotor {c} kN ile çekti. Rüzgâra karşı ise gemiyi {d} kN ile yavaşlattı. Bu, yandan gelen güçlü rüzgârla iyi bir andı. Bütün bir yılda rüzgâr çok daha az yardım eder: iki rotor yelkenli bir tanker yakıtının yaklaşık %8'ini kurtardı. Rotoru döndüren küçük motor da güç ister.
+1aewuur	Kimse kumandayı almadı. Gemi kaçınmadı, çünkü algılayıcıları küçük tekneyi ona bildirmemişti.
+1wgzo3n	Çok geç döndün: küçük tekne çok yaklaştı. Ağır bir geminin yana kayması, dönmeye başladıktan sonra bir iki dakika sürer.
+ltbyq8	var
+r90oai	yok
+1o2fw5y	Radyo (AIS)
+sd7qsz	Rotor
+35v0hp	Dümeni gemiye geri ver
+2vedy6	Kumandayı al
+17u3mc6	Rotoru durdur
+1kwb4aw	Rotoru çalıştır
+kosqkf	Geri ver
+1tm85n4	Kumandayı al
+z0og1a	Rotoru kapat
+1vwe5w4	Rotoru aç
+xot5fb	Dümende kim var
+rucvac	Rotor yelken taşı
+qlranx	Kumandayı al veya geri ver: Q ya da oyun kolunda B düğmesi.
+rxsd77	Rotoru aç veya kapat: B ya da oyun kolunda B düğmesi.
+x4ude	Gemi dönmüyor. Kumandayı şimdi al!

@@ -232,6 +232,8 @@ Each has a **"Show me"** button: an autopilot sails it while the wheel and sheet
 | 15 | Use the bow thruster | Coaster: turn her at rest, stop the turn, then feel how little it does at speed | `docking` |
 | 16 | Drive a harbour tug | Tug: turn right round on the spot, full ahead to 10 knots, then full astern until she lies still | `docking` |
 | 17 | Stop a tanker in time | Tanker: stop the engine early enough to lie still within 150 m of a marker 1,600 m ahead | `propulsion` |
+| 18 | Watch from shore | Coaster that sails herself: watch her avoid a tug, take over for a small boat only the camera shows, wait out a broken link, give the steering back | `smart` |
+| 19 | Let the rotor help | Coaster with a rotor sail: 8 knots with the engine alone, the same with the rotor, then see it brake into the wind | `energy` |
 
 Free sailing is always available, from the berth, in the bay, or at anchor.
 
@@ -442,3 +444,16 @@ The drive and the steering are stand-ins until session 2. `?saildebug` shows the
   full screen, the words do not. The rudder scale runs to the largest angle of the vessel, not to a fixed 35 degrees.
 
 **Changed on 26 December 2026:** in full screen the map stands on the left, above the speed and wind display. Only where there is no room for it there, on a low wide screen, does it stay beside the buttons on the right. While the start box ("Take the wheel") is open, the map is hidden; it appears when the box closes.
+
+### Session 12 (28 December 2026): a ship watched from shore, and a rotor sail
+
+Planned in section 7 of `PLAN_NEW_ENERGY.md`, which also has the measured numbers.
+
+- **She steers herself:** `S.auto` holds who steers, her course, the link and the plan for a lost link; `selfSail()` works her rudder and engine, `hand()`
+  gives the steering to the player and back. She avoids only vessels marked `known`. Vessels marked `keep` hold their course and stay up to 2 km away.
+- **Shore picture:** the camera on the bridge looks a little higher, so the vessel stays in sight under the message; on an upright phone it also turns towards it.
+  Without a link the last picture and the instruments stand still.
+- **Hits** are now measured to the side of a ship, not to her middle. The yacht keeps the old rule.
+- **Rotor:** `rotorForce()`; Q takes over or gives back, B starts or stops the rotor. The rotor can also be put on the coaster when sailing freely.
+- **What is simplified:** no delay on the link, one ship for one person, one simple rule for giving way, and the power to spin the rotor is told but not counted.
+  In the picture the rotor turns more slowly than a real one, so that the eye can follow it.
