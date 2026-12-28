@@ -6752,7 +6752,6 @@ obmxhj	Dönme ve yana kayma
 1rt9kh5	Sancağa kay
 qdvq5l	Resim
 14jh0sq	Safra tanklarındaki hava aracı yüzdürür, su ise alçalmasını sağlar. İnce ayarı denge tankı yapar: içinde doğru miktarda su varsa araç olduğu yerde asılı durur. Denge yardımı açıkken bunu ekip senin için yapar. İki yardımcıyı da kapatıp dene.
-19rydoq	Tuşlar: ← ve → döndürür, ↑ ve ↓ ana iticileri çalıştırır, 0 onları durdurur, R ve V (ya da Page Up ve Page Down) yükseltir ve alçaltır, 1 ve 2 yana kaydırır, B havayı bırakır ya da tanklara hava basar, T ve G denge suyunu alır ve dışarı pompalar, H derinliği korur, L lambalardır, C görünümü değiştirir, F tam ekrandır, P duraklatır, Backspace yeniden başlatır. Önce resme tıkla. Oyun kolu: sol çubuk döndürür ve ilerletir, sağ çubuk yükseltir, alçaltır ve yana kaydırır.
 1n6mvc3	Burası hayali bir yer ve dalış basitleştirildi. Eski yük gemisi temizlendi ve resif olması için bilerek batırıldı.
 r8z8if	Bir mercan resifinin üstünde küçük bir keşif denizaltısı, 3D olarak. Puan yok: aracı aşağı indir ve etrafa bak.
 3iz3oz	Yüzeyden derinlik
@@ -7279,3 +7278,50 @@ rucvac	Rotor yelken taşı
 qlranx	Kumandayı al veya geri ver: Q ya da oyun kolunda B düğmesi.
 rxsd77	Rotoru aç veya kapat: B ya da oyun kolunda B düğmesi.
 x4ude	Gemi dönmüyor. Kumandayı şimdi al!
+1kjxdzs	Dal ve asılı kal
+jv4pzx	Resif duvarını izle
+r90jky	Batığa bak
+iwvm02	Su örnekleri al
+a4g4aa	Kaplumbağayı filme al
+gshf6m	Safra tanklarındaki havayı bırak ve suyun altına in.
+jlruoe	15 m'ye in ve orada dur.
+ln9so4	Şimdi iki yardımcı da kapalı ve araç fazla ağır. Asılı kalana kadar denge suyunu dışarı pompala.
+1omwv6i	Yana ittiği su kadar ağır olan bir araç, motor çalışmadan olduğu yerde kalır. Birkaç litre denge suyu farkı yaratır. Artık kum kaldırmadan saatlerce bir resife bakabilir.
+xygg1u	Resif iskele tarafında. Onun boyunca işarete kadar git ve mercanlardan uzak dur.
+q9u6un	Duvar kıvrılıyor. Bir sonraki işarete kadar onu izle.
+cm8xsu	Son işarete kadar devam et.
+ir0322	Dur ve aracın hareketsiz kalmasını bekle.
+1i6528t	Duvarı hiç dokunmadan izledin. Buradaki mercanlar, iskeletlerini yıllar boyunca yavaş yavaş kuran hayvanlardır. Tek bir çarpma, büyümesi uzun yıllar süren bir şeyi kırabilir.
+ekejs6	Eski gemi ileride, mavinin içinde yatıyor. Lambaları yak.
+152qrae	Batığın yanındaki işarete git, dur ve lambalarını ona çevir.
+15jegf2	Şimdi baş tarafına yakın işarete git, dur ve ona bir kez daha bak.
+1praxpz	Lambaların ışığında pas kızarır, mercanlar renklerine kavuşur. Lambalar, suyun yukarıdan gelen ışıktan aldığı kırmızıyı geri getirir. Işıkları yalnızca birkaç metreye ulaşır, bu yüzden yavaşça yaklaşmak gerekir.
+10wkyfg	78 m'ye in ve su sıcaklığını izle.
+oivkex	Dur ve ilk şişeyi kapat.
+xbvkg2	46 m'ye, sıcak suya geri çık.
+1q85xth	Dur ve ikinci şişeyi kapat.
+1wtuzpb	Şişeler iki ucu açık olarak iner ve doğru derinlikte kapatılır. Aşağıda su {a} °C, yukarıda {b} °C idi. Alttaki suyun her metreküpü {c} kg daha ağırdır, bu yüzden iki tabaka neredeyse hiç karışmaz. Aralarındaki basamak termoklindir.
+16ergoy	Yeşil deniz kaplumbağasını bul. Arkasından yavaşça yaklaş.
+t0wech	Onu 8 ile 20 m arası uzaklıktan on saniye filme al. Fazla yaklaşırsan yüzüp gider.
+1l9o07x	Onu rahat bırak. Ana geminin yanındaki işarete yavaşça çık.
+mqfymm	Yüzey boş. Tanklara hava bas ve yukarı çık.
+po0rmf	Rahat bırakılan bir hayvan yaşamını sürdürür; filme almak istediğin de budur. Kaplumbağanın nefes almak için yukarı çıkması gerekir, bu yüzden hiçbir zaman üstünde durma. Sen duraklamadan yukarı çıkabildin, çünkü kürenin içindeki hava normal basınçta kaldı.
+52pk53	Araç resife değdi, bu yüzden dalış burada bitiyor. Mercanlar kolay kırılır ve yavaş büyür. Duvardan yaklaşık 8 m uzakta kal ve erken dön.
+r6uw4v	Araç batığa değdi, bu yüzden dalış burada bitiyor. Çelik kenarlar ve eski halatlar bir aracı sıkıştırabilir. Daha erken dur ve yavaşça yaklaş.
+mm55hr	Bir yeşil deniz kaplumbağası! Hava solur, bu yüzden dalışlar arasında yukarı çıkar.
+1d26kbs	Bir resif mantası. Geniş ağzıyla sudan plankton süzer.
+1acygge	Bir balık sürüsü. Sana yol açar, sonra yeniden toplanır.
+12o7kjg	Denizanaları. Biraz yüzerler ama onları çoğunlukla akıntı taşır.
+1v00mfj	“Derinlik sabit” ve “Denge yardımı”nı yeniden kapat: bu kez kendin yapacaksın.
+1jw2zbz	Biraz yüksel, 15 m'ye doğru geri dön.
+1xioxss	Biraz alçal, 15 m'ye doğru geri dön.
+1qmy5ny	Fazla yakın: yüzüp uzaklaşıyor. Dur ve önden gitmesine izin ver.
+1bwbazi	Baş tarafını batığa çevir.
+1df78k5	Bu derinlikte değil. Adım sana yerini söylüyor.
+ek7q73	Araç asılı kalana kadar bekle; böylece şişe yalnızca tek bir derinlikten su alır.
+xvym54	Film: {n} / 10 sn
+1oghwu8	Dalışa devam
+1e66eb8	Serbest dalış
+1dbbmvd	Su şişesini kapat
+ihw791	Şişeyi kapat
+1naj9pb	Tuşlar: ← ve → döndürür, ↑ ve ↓ ana iticileri çalıştırır, 0 onları durdurur, R ve V (ya da Page Up ve Page Down) yükseltir ve alçaltır, 1 ve 2 yana kaydırır, B havayı bırakır ya da tanklara hava basar, T ve G denge suyunu alır ve dışarı pompalar, H derinliği korur, L lambalardır, C görünümü değiştirir, F tam ekrandır, E alıştırmaları gösterir, M bir alıştırmanın nasıl yapıldığını gösterir, K su şişesini kapatır, P duraklatır, Backspace yeniden başlatır. Önce resme tıkla. Oyun kolu: sol çubuk döndürür ve ilerletir, sağ çubuk yükseltir, alçaltır ve yana kaydırır.

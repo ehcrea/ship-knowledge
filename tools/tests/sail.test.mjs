@@ -327,7 +327,7 @@ for (const twa of [-90, 45, 170]) for (const reef of [0, 2]) {
   within(F.FLEET.tanker.P.m / F.FLEET.coaster.P.m, 9, 12, 'about ten times as heavy'); within(F.FLEET.tanker.P.thrust / F.FLEET.coaster.P.thrust, 4.5, 5.5, 'about five times the push');
 }
 // Every lesson that offers exercises, and every exercise it offers, exists
-{ const T = PAGE.match(/const TRY_SAIL = (\{.*?\});/)[1]; for (const [l, ids] of Object.entries(eval('(' + T + ')'))) { ok(new RegExp('LESSON_N = \\{[^}]*\\b' + l + ': \\d').test(PAGE), l + ' exists'); for (const id of ids) ok(id === 'dive' || SAIL.exIds().includes(id), id + ' exists'); } }
+{ const T = PAGE.match(/const TRY_SAIL = (\{.*?\});/)[1]; for (const [l, ids] of Object.entries(eval('(' + T + ')'))) { ok(new RegExp('LESSON_N = \\{[^}]*\\b' + l + ': \\d').test(PAGE), l + ' exists'); for (const id of ids) ok(id === 'dive' || SAIL.exIds().includes(id) || PAGE.match(/DX = \(\) => \((\{.*?\})\)/)[1].includes(id + ': '), id + ' exists'); } }
 // Automatic quality: steps down when slow, climbs back at a steady 16.7 ms, and undoes steps that bring nothing
 {
   const go = (A, ft, secs) => { for (let i = 0; i < secs * 60; i++) { A.ft = typeof ft === 'function' ? ft(A) : ft; SAIL.autoQ(A, 1 / 60); } return A; };

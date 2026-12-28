@@ -1584,6 +1584,11 @@ owg6cv	Drive a harbour tug
 kquiy1	Stop a tanker in time
 1cytsbh	Watch from shore
 1h8ly6w	Let the rotor help
+1kjxdzs	Dive and hang still
+jv4pzx	Follow the reef wall
+r90jky	Look at the wreck
+iwvm02	Take water samples
+a4g4aa	Film the turtle
 6h8ior	The game could not be loaded. Check your connection.
 13l5gd4	Loading the game…
 982hh6	Try again
@@ -5050,8 +5055,6 @@ y8hfud	Map of the bay, north up
 1l75yap	ahead {n}%
 1ihe2sl	astern {n}%
 1bicsne	off
-143qms3	What you learned
-1vl3lhq	Open the lesson
 fh0g2u	All controls
 6nj4eg	Keys and controller
 18nz86k	To look around, drag with the right mouse button, or with two fingers in full screen. There the mouse wheel zooms too. Changing the view turns the picture straight again.
@@ -5079,6 +5082,50 @@ qp96f1	Keys: ← and → steer, ↑ and ↓ run the engine ahead and astern, 0 s
 qlranx	Take over or give back: Q, or button B on a controller.
 rxsd77	Rotor on or off: B, or button B on a controller.
 1a0ysht	The sailing is simplified but true to the lessons, and does not replace training. Nothing about the exercises is stored.
+143qms3	What you learned
+1vl3lhq	Open the lesson
+gshf6m	Let the air out of the ballast tanks, and go under.
+jlruoe	Go down to 15 m and stop there.
+ln9so4	Now both helpers are off, and she is too heavy. Pump out trim water until she hangs still.
+1omwv6i	A craft that weighs as much as the water she pushes aside stays where she is, without any engine. A few litres of trim water make the difference. Now she can look at a reef for hours without stirring up sand.
+xygg1u	The reef is on your port side. Sail along it to the marker, and keep clear of the corals.
+q9u6un	The wall bends. Follow it to the next marker.
+cm8xsu	Go on to the last marker.
+ir0322	Stop, and let her lie still.
+1i6528t	You followed the wall without touching it. The corals here are animals that build their skeletons slowly, year after year. One bump can break what took many years to grow.
+ekejs6	The old ship lies ahead in the blue. Switch on the lamps.
+152qrae	Sail to the marker beside her, stop, and turn your lamps towards her.
+15jegf2	Now go to the marker near her bow, stop, and look at her once more.
+1praxpz	In the lamplight the rust turns red and the corals get their colours back. The lamps bring the red light that the water has taken away on its long way down. They only reach a few metres, so one must come close, and slowly.
+10wkyfg	Go down to 78 m and watch the water temperature.
+oivkex	Stop, and close the first bottle.
+xbvkg2	Go up to 46 m, back into the warm water.
+1q85xth	Stop, and close the second bottle.
+1wtuzpb	The bottles go down open at both ends and are closed at the right depth. Below, the water was {a} °C, above {b} °C. The lower water is {c} kg heavier for each cubic metre, so the two layers hardly mix. The step between them is the thermocline.
+16ergoy	Find the green turtle. Come up behind her slowly.
+t0wech	Film her for ten seconds, from 8 to 20 m away. If you come too close, she swims off.
+1l9o07x	Leave her in peace. Go up slowly to the marker beside the mother ship.
+mqfymm	The surface is clear. Blow the tanks and come up.
+po0rmf	An animal that is left alone goes on with its life, and that is what you want to film. A turtle also has to come up to breathe, so never stay above her. You could come up without stops, because the air in the sphere kept its normal pressure.
+52pk53	She touched the reef, so the dive stops here. Corals break easily and grow slowly. Stay about 8 m from the wall, and turn away early.
+r6uw4v	She touched the wreck, so the dive stops here. Steel edges and old ropes can hold a craft fast. Stop earlier, and come closer slowly.
+mm55hr	A green turtle! She breathes air, so she comes up between dives.
+1d26kbs	A reef manta ray. She filters plankton from the water with her wide mouth.
+1acygge	A school of fish. They make way for you and close up again.
+12o7kjg	Jellyfish. They swim a little, but mostly the current carries them.
+1v00mfj	Switch off “Keep depth” and “Trim help” again: this time you do it yourself.
+1jw2zbz	Go up a little, back towards 15 m.
+1xioxss	Go down a little, back towards 15 m.
+1qmy5ny	Too close: she swims away. Stop, and let her go ahead.
+1bwbazi	Turn your bow towards the wreck.
+1df78k5	Not at this depth. The step tells you where.
+ek7q73	Wait until she hangs still, so that the bottle takes water from one depth only.
+xvym54	Film: {n} of 10 s
+kxxksr	Balance
+ypu2pu	floats
+1k50z6l	balanced
+1oghwu8	Dive on
+1e66eb8	Dive freely
 16nz4sv	She floats beside the mother ship, held up by the air in her ballast tanks. Let the air out to dive.
 d54ccw	Water fills the ballast tanks and she goes down.
 pqrtm4	Air pushes the water out of the ballast tanks. It grows on the way up, because the pressure falls.
@@ -5098,8 +5145,6 @@ jowjoj	Colder, heavier water begins here, and it lifts her more. She needs a lit
 19xuyt	She is too heavy, so the thrusters hold her up. Pump out trim water.
 m9dnb	The water has taken away the red light. Switch on the lamps, and the colours come back.
 1541e6q	She hangs still: she weighs as much as the water she pushes aside.
-ypu2pu	floats
-1k50z6l	balanced
 15mwhld	Mother ship: {n} m, course {c}
 1cwzwno	Go up
 ikr0w0	Up
@@ -5109,6 +5154,8 @@ ikr0w0	Up
 ahr688	Blow air into the ballast tanks
 1d0s7av	Dive
 wtamqk	Surface
+1dbbmvd	Close the water bottle
+ihw791	Close bottle
 1ohpa0o	Lamps
 1a2m47y	Hold the depth
 11e4wu5	Keep depth
@@ -5121,7 +5168,6 @@ kt71uq	Main thrusters
 wy1bls	Above the bottom
 10mxooe	Battery
 z9u2i	Trim water
-kxxksr	Balance
 13t8sfr	Turn with the two arrows, go up and down with the buttons on the right, and sail ahead with the lever. You can also drag on the picture. When you let go, she keeps her depth.
 1qne7lq	Start the dive
 186hb75	Look around first
@@ -5134,7 +5180,7 @@ obmxhj	Turn and move sideways
 1rt9kh5	Move to starboard
 qdvq5l	Picture
 14jh0sq	Air in the ballast tanks makes her float, and water in them lets her go down. The trim tank does the fine work: with the right amount of water in it, she hangs still. With trim help on, the crew does that for you. Try it with both helpers off.
-19rydoq	Keys: ← and → turn, ↑ and ↓ work the main thrusters, 0 stops them, R and V (or Page Up and Page Down) go up and down, 1 and 2 move her sideways, B lets the air out or blows the tanks, T and G take in and pump out trim water, H holds the depth, L is the lamps, C changes the view, F is full screen, P pauses, Backspace starts again. Click the picture first. Controller: the left stick turns and drives, the right stick goes up, down and sideways.
+1naj9pb	Keys: ← and → turn, ↑ and ↓ work the main thrusters, 0 stops them, R and V (or Page Up and Page Down) go up and down, 1 and 2 move her sideways, B lets the air out or blows the tanks, T and G take in and pump out trim water, H holds the depth, L is the lamps, C changes the view, F is full screen, E shows the exercises, M shows how an exercise is done, K closes a water bottle, P pauses, Backspace starts again. Click the picture first. Controller: the left stick turns and drives, the right stick goes up, down and sideways.
 1n6mvc3	The place is made up, and the diving is simplified. The old cargo ship was cleaned and sunk on purpose, to become a reef.
 1mucpah	FRONT VIEW
 5r5wp0	REAR VIEW
