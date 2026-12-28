@@ -7163,3 +7163,83 @@ ohnmet	Denize düşen birini almak için küçük, hızlı bir bot. Bir matafora
 jgddwt	Hidrojenin kokusu yoktur ve alevi gün ışığında neredeyse görünmez. Bu yüzden sensörler nöbet tutar: gaz ya da alev bulduklarında vanalar kendiliğinden kapanır.
 505hnc	Yakıt hücreleri
 1c7bg79	Kapasite
+7hvl	EMSA, Potential of Wind-Assisted Propulsion for Shipping (2023)
+1rgzfqp	Yük gemileri için rotor yelkenler ve başka yelkenler: nasıl çalışırlar, ne kadar tasarruf sağlarlar ve hangi kurallar geçerlidir.
+vj91k6	IMO MSC.1/Circ.1621
+14oc611	Yakıt olarak metanol veya etanol kullanan gemilerin güvenliği için geçici kılavuz (2020).
+1px3mzy	Bir gemi mürettebatsız nasıl gider
+1ho6znq	İnsansız araştırma teknesi
+1s5403o	İçinde kimse olmadan deniz tabanının haritasını çıkaran küçük bir tekne. Kıyıdaki kontrol merkezinde çalışan insanlar onu izler ve gerekirse kumandayı alır. Köprüüstü ve penceresi yoktur. Bu bizim kendi tasarımımızdır; ölçüleri böyle tekneler için tipiktir.
+hxu8wn	21 m × 6 m
+18jzg5a	Denizdeki mürettebat
+atzx8g	yok; kıyıdaki bir ekip izler ve yönetir
+fn8o5y	dizel jeneratörler, aküler ve elektrik motorları
+ail1rf	Ölçüm yaparkenki hız
+g2uikc	4 ila 5 knot
+w52lqo	Sensör direği
+1y5wjeo	Teknede gözcülük yapacak kimse yoktur, bu işi sensörler yapar. Bu direğin tepesinde dururlar; orada hiçbir şey görüşlerini kapatmaz. Direk, her teknenin gece göstermesi gereken seyir fenerlerini de taşır.
+16l7mhu	Radyo dalgaları gönderir ve yankısını dinler. Gemileri, şamandıraları ve kıyıyı bulur; siste ve karanlıkta da.
+xgfgua	Gündüz ve ısı kameraları
+mxee18	Bir kamera gündüz renkleri ve şekilleri görür. Öteki ısıyı görür; böylece gece küçük bir tekneyi ya da bir insanı bulur. Görüntüler kıyıdaki insanlara gider.
+3lxyem	Uydu antenleri
+12nc1u7	Kıyıdaki kontrol merkeziyle bağlantı. Oradaki insanlar tekneyi sürekli izler ve kumandayı alabilir. Bağlantı koparsa tekne önceden yapılmış bir planı uygular: örneğin yavaşlar ya da güvenli bir yerde bekler.
+1ww88uy	Teknedeki bilgisayarlar
+9yp0ty	Radarın, kameraların ve konum alıcılarının gördüklerini birleştirir, tekneyi hattında tutar ve kıyıdakileri uyarır. Önemli bilgisayarlardan ikişer tane vardır.
+1msb67k	İskandil cihazı
+w2vh48	Deniz tabanına yelpaze gibi ses demetleri gönderir ve yankıların süresini ölçer. Her geçişte geniş bir şeridin haritası çıkar. Bu tekne tam da bunun için buradadır.
+5za8ap	Ses hızı sondası
+ealm70	Ses denizin her yerinde aynı hızla ilerlemez: sıcaklık, tuz ve derinlik hızı değiştirir. Bu sonda ince bir kabloyla aşağı iner ve bunu ölçer; böylece haritadaki derinlikler doğru olur.
+k14tzm	Gövdeden geçen kuyu
+btskkl	Teknenin ortasında, güverteden denize inen açık bir kuyu. Robot buradan aşağı iner. Tekne en az ortasında sallanır ve buradaki su, yanındaki sudan daha sakindir.
+1l9ypls	Sualtı robotu
+rtngpi	Bir boru hattına, kabloya ya da batığa yakından bakmak için deniz tabanına dalar. Kameraları, lambaları ve küçük pervaneleri vardır. Onu kıyıdaki bir pilot yönetir.
+ktotjq	Robot vinci ve kablosu
+7qqvkz	Robotu indirir ve yeniden kaldırır. Kablo aşağıya elektrik taşır, yukarıya görüntü getirir.
+92v810	Elektrik üreten iki motor. Biri durursa öteki tekneyi eve getirir.
+ubud4q	Kısa süre çok güç gerektiğinde yardım ederler; bir jeneratör durursa bilgisayarları ve sensörleri çalıştırmaya devam ederler.
+f2d4kr	Pervaneleri döndürürler. Elektrik motorları sessiz çalışır ve bu önemlidir: teknenin gürültüsü yankıları duymayı zorlaştırır.
+1ljiy2r	Pervaneler ve dümenler
+g8pdwy	Yan yana ikişer tane. Biri bozulursa öteki tekneyi yürütmeye ve yönlendirmeye devam eder.
+dysy2a	Baş tarafta, enine bir tünelin içindeki pervane. İki ana pervaneyle birlikte, robot aşağıdayken tekneyi aynı yerde tutar.
+5dpqek	Liman için kumanda yeri
+14cbvmo	Dümeni ve kolları olan küçük bir koltuk. Kalabalık bir limanda ya da bir denemede kaptan tekneyi buradan yönetebilir. Denizde koltuk boş kalır.
+1k9w6iy	Rotor yelkenli gemi
+1sd2seb	Rotor yelkenli yük gemisi
+7j6op4	Bu gemi okyanuslar arasında kuru yük taşır. Rüzgâr, dönen dört rotor yelkenle ona yardım eder; motoru metanolle de çalışabilir. Bu bizim kendi tasarımımızdır; ölçüleri böyle gemiler için tipiktir.
+1hzztna	180 m × 30 m
+vscvyx	Rotor yelkenler
+1brprru	4 adet, her biri 24 m yüksek ve 4 m geniş
+1tfwq54	metanol veya petrol yakıtı
+9h5igo	Rüzgârın sağladığı tasarruf
+aea14x	bir yılda yakıtın yaklaşık %8'i; iki rotorlu bir tankerde ölçüldü
+1i7ike9	Dönen dört uzun silindir; 24 m yüksek, 4 m geniş. Dönen bir silindirin yanından geçen rüzgâr onu yana, rüzgâra dik yönde çeker. Bu çekiş geminin ilerlemesine yardım eder; motor daha az zorlanır.
+1f44ky7	Uç plakaları
+1r22r6x	Her rotorun tepesindeki geniş disk. Havanın uçtan kaçmasını önler; böylece rotor daha güçlü çeker.
+hu965i	Yatırılabilen ayaklar
+1qxz5g3	Ayaktaki hidrolik silindirler rotoru ambar ağızlarının yanına yatırır. Böylece alçak bir köprü ya da limandaki vinçler için yer açılır.
+1d7qaa0	Rotorun kulesi ve motoru
+1tmidk5	İçeride dönmeyen çelik bir kule durur. Rotor ona yataklarla asılıdır. Bir elektrik motoru rotoru saniyede yaklaşık üç tura kadar döndürür. Rüzgârın geri verdiğinden çok daha az güç harcar.
+mct4mz	Rüzgâr sensörü
+1f6ubd5	Rüzgârın ne kadar sert ve nereden estiğini ölçer. Sonra bir bilgisayar her rotorun hızını ve hangi yöne döneceğini seçer. Rüzgâr tam karşıdan gelirse rotorlar yardım etmez; o zaman dururlar.
+b4bjrl	Rotor kumandalı köprüüstü
+sdu5gj	Ekranlar vardiya zabitine her rotorun ne kadar çektiğini gösterir. Rotorlar görüşün küçük bir bölümünü kapatır; bu yüzden kameralar ve radar gözcülüğe yardım eder.
+bye3o5	Metanol tankı
+7nihgp	Metanol normal sıcaklıkta sıvıdır; bu yüzden depolanması hidrojenden kolaydır. Aynı enerji için petrol yakıtının iki katından fazla yer kaplar. Üstündeki boşluğu oksijensiz bir gaz doldurur; böylece tankta hiçbir şey yanamaz.
+1tcclzf	Tankın çevresindeki boş güvenlik alanı
+8i2umf	Koferdam denen bu alan boş kalır. Tank sızdırırsa metanol burada kalır ve sensörler alarm verir. Ayrıca yan bölmedeki bir yangını tanktan uzak tutar.
+le6bne	Metanol pompa odası
+9829w7	Metanolü motora gönderen pompalar. Yakıt yolda başka bir borunun içindeki borudan akar; böylece bir sızıntı hem tutulur hem fark edilir.
+myq93c	Metanol dolum istasyonu
+158a2r9	Yeni metanol buradan bir hortumla gemiye alınır; geminin iki yanında da vardır. Açık güvertededir, böylece buhar dağılır; bir tava damlaları tutar. Metanol zehirlidir: mürettebat koruyucu giysi giyer.
+m5u3ox	Tank tahliye direği
+1gulppj	Tank doldurulurken metanolün üstündeki gaz bu direkten çıkar; güvertenin çok üstünde ve insanlardan uzakta.
+12aaesz	İki yakıtlı motor
+bqe0bh	Metanol ya da petrol yakıtı yakar. Metanol bu motorda kolay tutuşmaz; bu yüzden onu tutuşturmak için biraz petrol yakıtı püskürtülür.
+sd7ffl	Pervane ve dümen
+qgdu6b	Rüzgârın yardımıyla pervaneye daha az güç gerekir. Rotorlar gemiyi biraz yana da iter; dümen onu rotasında tutar.
+1ulmjyx	Kıyı elektriği bağlantısı
+pa51n2	Limanda rıhtımdan gelen kablo buraya takılır. O zaman jeneratörler durabilir: kentin yanında ne duman ne gürültü olur.
+99ppvm	Ambarlar ve ambar kapakları
+4e7fjc	Tahıl gibi kuru yükler için beş ambar. Geminin kendi vinci yoktur: yükleme ve boşaltmayı liman yapar. Rotorlar yanlarda durur; böylece ambar ağızları açık kalır.
+1hcek13	Gemi boş giderken buraya deniz suyu alınır. Bu su gemiyi yeterince derinde ve dengede tutar.
+c8s1lu	Acil durumda bütün mürettebat kemerlerini bağlar; filika kıçtan denize kayar ve gemiden uzaklaşır.

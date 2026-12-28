@@ -1,6 +1,6 @@
 # Plan: new energy and smart ships
 
-Written on 27 December 2026. Sessions 1, 2 and 3 are built; the rest is not. It adds two lessons, a fuel lab and three vessels, and later one or two exercises in "Set sail!".
+Written on 27 December 2026. Sessions 1 to 5 are built; session 6 is not. It adds two lessons, a fuel lab and three vessels, and later one or two exercises in "Set sail!".
 The rules of [PLAN_SHIPS_2D_3D.md](PLAN_SHIPS_2D_3D.md), [PLAN_SET_SAIL.md](PLAN_SET_SAIL.md) and [STUDY_PLAN.md](STUDY_PLAN.md) still apply.
 
 ## 1. Why
@@ -116,7 +116,7 @@ Improving the 2D drawing first, then the 3D model with the shared ship builder, 
 |---|---|
 | World code for autonomous ships | The MASS Code, resolution MSC.595(111), was adopted in May 2026 and took effect on 1 July 2026. It is voluntary and for cargo ships. A mandatory one is planned for 1 January 2032 at the earliest. The master stays responsible, on board or not: [IMO](https://www.imo.org/en/mediacentre/hottopics/pages/autonomous-shipping.aspx), [DNV](https://www.dnv.com/news/2026/imo-mcs-111-new-mass-code-adopted/) |
 | How common are they? | IMO: no autonomous or remotely controlled SOLAS cargo ship trades internationally yet (same IMO page) |
-| Uncrewed survey vessels | In use: [12 m](https://www.fugro.com/news/business-news/2023/fugro-blue-essence-completes-worlds-first-fully-remote-offshore-wind-rov-inspection) and [21 m](https://oceaninfinity.com/wp-content/uploads/2023/08/OI-ARMADA21-Spec-Sheet-2023.pdf), run from shore |
+| Uncrewed survey vessels | In use: [12 m](https://www.fugro.com/news/business-news/2023/fugro-blue-essence-completes-worlds-first-fully-remote-offshore-wind-rov-inspection) and [21 m](https://www.marinetechnologynews.com/news/autonomy-inside-building-ocean-608366), run from shore |
 | Liquid hydrogen ferry | In service since 2023 with 400 kW of fuel cells and a tank for 4 t: [Ballard](https://blog.ballard.com/marine/norled-hydra-operational-milestones-ballard-fcwave) |
 | Hydrogen gas ferry | Passengers since July 2024; 360 kW, 246 kg at 250 bar: [report for the US Department of Energy](https://www.sandia.gov/app/uploads/sites/273/2025/02/Sea-Change-DOE-Report.pdf) |
 | Large battery ferry | About 40 MWh, 130 m, in service since October 2026: [New Mobility](https://newmobility.news/en/2026/10/27/worlds-largest-electric-ferry-makes-waves-but-range-remains-challenge/) |
@@ -158,6 +158,12 @@ From [IMO resolution MSC.595(111)](https://wwwcdn.imo.org/localresources/en/Know
 - The fallback state is planned beforehand (4.12, 8.4), also for a lost link (17.2.9). The examples in the lesson (slow down, hold her place, anchor) are ours.
 - The ship must follow the collision rules (16.2) and still help people in danger (21). Remote operators need at least seafarers' training (14.2.2). One centre may run several ships (5.9.4).
 - Sensors: [review by Thombre and others](https://research.aalto.fi/en/publications/sensors-and-ai-techniques-for-situational-awareness-in-autonomous/); wooden boats and radar: [NTSB](https://www.ntsb.gov/advocacy/safety-alerts/Pages/SA-087.aspx); who must send AIS: [IMO](https://www.imo.org/en/ourwork/safety/pages/ais.aspx).
+
+### Rotor sails, methanol and survey vessels, read for session 5 (28 December 2026)
+
+- Rotor sails: 24 x 4 m is a common size, also on a foot that tilts to lay the rotor down; about 180 to 225 turns a minute; 40 to 160 kW to spin one ([EMSA](https://www.emsa.europa.eu/opr-documents/download/7664/5078/23.html), [maker's brochure](https://www.norsepower.com/app/uploads/2024/04/Norsepower-Brochure-screen-version-78_proofread.pdf)). The page gives the 8% measured on a tanker, not the maker's own 5 to 25%.
+- Methanol, [MSC.1/Circ.1621](https://wwwcdn.imo.org/localresources/fr/Documents/MSC.1-Circ.1621.pdf): an empty safety space round the tank, except against the outer plating below the lowest waterline, another methanol tank or the pump room; gas without oxygen above the methanol; double-walled pipes; sensors for leaks; filling station on open deck with trays. A revision was prepared in September 2026; look again when it is adopted.
+- Uncrewed survey vessels of 21 to 24 m: diesel generators and electric motors, robots launched through a well in the hull, several echo sounders, run from shore ([Marine Technology News](https://www.marinetechnologynews.com/news/autonomy-inside-building-ocean-608366), [RINA](https://www.rina.org.uk/res/SIG%20SHIPS%20of%202024%20Reach%20Remote%201.pdf)). 4 to 5 knots while surveying was given for a 9 m vessel ([Baird](https://www.bairdmaritime.com/work-boat-world/specialised-fields/unmanned-craft-non-naval/vessel-review-argus-versatile-hybrid-survey-and-inspection-usv-for-norways-argeo/)).
 
 ## 9. Sessions
 

@@ -7163,3 +7163,83 @@ ohnmet	Een kleine, snelle boot om iemand op te pikken die overboord is gevallen.
 jgddwt	Waterstof ruik je niet en de vlam is bij daglicht bijna onzichtbaar. Daarom houden sensoren de wacht: als ze gas of een vlam vinden, sluiten de kleppen vanzelf.
 505hnc	Brandstofcellen
 1c7bg79	Plaats voor
+7hvl	EMSA, Potential of Wind-Assisted Propulsion for Shipping (2023)
+1rgzfqp	Rotorzeilen en andere zeilen voor vrachtschepen: hoe ze werken, wat ze besparen en welke regels gelden.
+vj91k6	IMO MSC.1/Circ.1621
+14oc611	Voorlopige richtlijnen voor de veiligheid van schepen die op methanol of ethanol varen (2020).
+1px3mzy	Zo vaart een schip zonder bemanning
+1ho6znq	Onbemand meetvaartuig
+1s5403o	Een klein vaartuig dat de zeebodem in kaart brengt zonder iemand aan boord. Mensen in een controlecentrum aan de wal houden het in de gaten en kunnen het overnemen. Het heeft geen brug en geen ramen. Dit is ons eigen ontwerp, met maten die typisch zijn voor zulke vaartuigen.
+hxu8wn	21 m × 6 m
+18jzg5a	Bemanning op zee
+atzx8g	geen; een team aan de wal kijkt mee en stuurt
+fn8o5y	dieselgeneratoren, accu's en elektromotoren
+ail1rf	Snelheid tijdens het meten
+g2uikc	4 tot 5 knopen
+w52lqo	Sensormast
+1y5wjeo	Er is niemand aan boord om uit te kijken, dus doen sensoren dat. Ze staan hoog in deze mast, waar niets hun zicht belemmert. De mast draagt ook de navigatielichten die elk vaartuig 's nachts moet tonen.
+16l7mhu	Zendt radiogolven uit en luistert naar de echo. Zo vindt hij schepen, boeien en de kust, ook in mist en in het donker.
+xgfgua	Dag- en warmtecamera's
+mxee18	De ene camera ziet overdag kleuren en vormen. De andere ziet warmte en vindt zo 's nachts een klein bootje of een mens. De beelden gaan naar de mensen aan de wal.
+3lxyem	Satellietantennes
+12nc1u7	De verbinding met het controlecentrum aan de wal. De mensen daar volgen het vaartuig de hele tijd en kunnen het overnemen. Valt de verbinding weg, dan volgt het vaartuig een plan dat vooraf is gemaakt: bijvoorbeeld langzamer varen of wachten op een veilige plek.
+1ww88uy	Computers aan boord
+9yp0ty	Ze voegen samen wat radar, camera's en plaatsbepaling zien, houden het vaartuig op zijn lijn en waarschuwen de mensen aan de wal. Belangrijke computers zijn er dubbel.
+1msb67k	Echolood
+w2vh48	Zendt een waaier van geluidsbundels naar de zeebodem en meet hoelang de echo's wegblijven. Elke keer brengt hij een brede strook in kaart. Daar is dit vaartuig voor gemaakt.
+5za8ap	Geluidssnelheidssonde
+ealm70	Geluid gaat niet overal in zee even snel: warmte, zout en diepte veranderen de snelheid. Deze sonde gaat aan een dunne kabel naar beneden en meet dat, zodat de dieptes op de kaart kloppen.
+k14tzm	Schacht door de romp
+btskkl	Een open schacht midden in het vaartuig, van het dek tot de zee. Hierdoor gaat de robot naar beneden. In het midden beweegt het vaartuig het minst, en het water is er rustiger dan ernaast.
+1l9ypls	Onderwaterrobot
+rtngpi	Hij duikt naar de zeebodem om een pijpleiding, een kabel of een wrak van dichtbij te bekijken. Hij heeft camera's, lampen en kleine schroeven. Een piloot aan de wal bestuurt hem.
+ktotjq	Lier en kabel van de robot
+7qqvkz	Laat de robot zakken en hijst hem weer op. De kabel brengt stroom naar beneden en beelden naar boven.
+92v810	Twee motoren die elektriciteit maken. Valt er een uit, dan brengt de andere het vaartuig thuis.
+ubud4q	Ze helpen als er even veel vermogen nodig is, en houden de computers en sensoren aan de gang als een generator stopt.
+f2d4kr	Ze draaien de schroeven. Elektromotoren zijn stil, en dat is belangrijk: door lawaai van het vaartuig zijn de echo's slechter te horen.
+1ljiy2r	Schroeven en roeren
+g8pdwy	Van elk twee, naast elkaar. Valt er een uit, dan houdt de andere het vaartuig varend en bestuurbaar.
+dysy2a	Een schroef in een tunnel dwars door de boeg. Samen met de twee hoofdschroeven houdt hij het vaartuig op zijn plek terwijl de robot beneden is.
+5dpqek	Stuurplaats voor de haven
+14cbvmo	Een kleine stoel met een stuurwiel en hendels. In een drukke haven of bij een test kan een schipper hier sturen. Op zee blijft de stoel leeg.
+1k9w6iy	Rotorzeilschip
+1sd2seb	Vrachtschip met rotorzeilen
+7j6op4	Dit schip brengt droge lading over de oceanen. De wind helpt met vier draaiende rotorzeilen, en de motor kan op methanol lopen. Dit is ons eigen ontwerp, met maten die typisch zijn voor zulke schepen.
+1hzztna	180 m × 30 m
+vscvyx	Rotorzeilen
+1brprru	4, elk 24 m hoog en 4 m breed
+1tfwq54	methanol of olie
+9h5igo	Bespaard door de wind
+aea14x	ongeveer 8% van de brandstof in één jaar, gemeten op een tanker met twee rotors
+1i7ike9	Vier hoge cilinders, 24 m hoog en 4 m breed, die draaien. Wind die langs een draaiende cilinder waait, trekt hem opzij, dwars op de wind. Die trek helpt het schip vooruit, zodat de motor minder hard hoeft te werken.
+1f44ky7	Eindplaten
+1r22r6x	De brede schijf boven op elke rotor. Die voorkomt dat lucht over het uiteinde wegglipt, zodat de rotor harder trekt.
+hu965i	Kantelbare voeten
+1qxz5g3	Hydraulische cilinders in de voet leggen de rotor neer naast de luiken. Zo komt er ruimte voor een lage brug, of voor de kranen in de haven.
+1d7qaa0	Toren en motor van de rotor
+1tmidk5	Binnenin staat een stalen toren die niet draait. De rotor hangt er met lagers aan. Een elektromotor laat de rotor draaien, tot ongeveer drie keer per seconde. Dat kost veel minder vermogen dan de wind teruggeeft.
+mct4mz	Windsensor
+1f6ubd5	Meet hoe hard de wind waait en waar hij vandaan komt. Een computer kiest dan de snelheid en de draairichting van elke rotor. Bij wind recht van voren helpen de rotors niet, dus dan staan ze stil.
+b4bjrl	Stuurhuis met rotorbediening
+sdu5gj	Schermen laten de stuurman zien hoe hard elke rotor trekt. De rotors verbergen een klein deel van het uitzicht, daarom helpen camera's en radar bij het uitkijken.
+bye3o5	Methanoltank
+7nihgp	Methanol is vloeibaar bij gewone temperaturen en dus makkelijker op te slaan dan waterstof. Voor dezelfde energie heeft het meer dan twee keer zoveel ruimte nodig als olie. Een gas zonder zuurstof vult de ruimte erboven, zodat er in de tank niets kan branden.
+1tcclzf	Lege veiligheidsruimte rond de tank
+8i2umf	Deze ruimte, een kofferdam, blijft leeg. Als de tank lekt, blijft de methanol hierin en slaan sensoren alarm. De ruimte houdt ook een brand ernaast weg bij de tank.
+le6bne	Methanolpompkamer
+9829w7	De pompen die methanol naar de motor sturen. Onderweg loopt de brandstof door een pijp in een andere pijp, zodat een lek wordt opgevangen en opgemerkt.
+myq93c	Methanolvulstation
+158a2r9	Hier brengt een slang nieuwe methanol aan boord, aan beide kanten van het schip. Het station staat op het open dek, zodat damp kan wegwaaien, en een bak vangt druppels op. Methanol is giftig: de bemanning draagt beschermende kleding.
+m5u3ox	Ontluchtingsmast van de tank
+1gulppj	Als de tank wordt gevuld, gaat het gas boven de methanol door deze mast naar buiten, hoog boven het dek en ver van mensen.
+12aaesz	Motor voor twee brandstoffen
+bqe0bh	Verbrandt methanol of olie. Methanol ontbrandt in deze motor niet makkelijk, dus wordt er wat olie ingespoten om het aan te steken.
+sd7ffl	Schroef en roer
+qgdu6b	Met hulp van de wind heeft de schroef minder vermogen nodig. De rotors duwen het schip ook een beetje opzij; het roer houdt het op koers.
+1ulmjyx	Walstroomaansluiting
+pa51n2	In de haven wordt hier een kabel van de kade ingestoken. Dan kunnen de generatoren uit: geen rook en geen lawaai naast de stad.
+99ppvm	Laadruimen en luiken
+4e7fjc	Vijf ruimen voor droge lading, zoals graan. Het schip heeft geen eigen kranen: de haven laadt en lost het. De rotors staan aan de zijkanten, zodat de luiken vrij blijven.
+1hcek13	Hier gaat zeewater in als het schip leeg vaart. Het houdt het schip diep genoeg in het water, en stabiel.
+c8s1lu	In een noodgeval gaat de hele bemanning in de riemen zitten en glijdt de boot van de achtersteven in zee, weg van het schip.

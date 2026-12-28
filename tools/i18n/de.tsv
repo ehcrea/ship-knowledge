@@ -7163,3 +7163,83 @@ ohnmet	Ein kleines, schnelles Boot, um jemanden aufzunehmen, der über Bord gefa
 jgddwt	Wasserstoff riechst du nicht, und seine Flamme ist bei Tageslicht fast unsichtbar. Deshalb passen Sensoren auf: Wenn sie Gas oder eine Flamme finden, schließen sich die Ventile von selbst.
 505hnc	Brennstoffzellen
 1c7bg79	Platz für
+7hvl	EMSA, Potential of Wind-Assisted Propulsion for Shipping (2023)
+1rgzfqp	Rotorsegel und andere Segel für Frachtschiffe: wie sie funktionieren, was sie sparen und welche Regeln gelten.
+vj91k6	IMO MSC.1/Circ.1621
+14oc611	Vorläufige Richtlinien für die Sicherheit von Schiffen, die mit Methanol oder Ethanol fahren (2020).
+1px3mzy	So fährt ein Schiff ohne Besatzung
+1ho6znq	Unbemanntes Vermessungsschiff
+1s5403o	Ein kleines Schiff, das den Meeresboden kartiert, ohne dass jemand an Bord ist. Menschen in einem Kontrollzentrum an Land beobachten es und können die Steuerung übernehmen. Es hat keine Brücke und keine Fenster. Das ist unser eigener Entwurf mit Maßen, die für solche Schiffe typisch sind.
+hxu8wn	21 m × 6 m
+18jzg5a	Besatzung auf See
+atzx8g	keine; ein Team an Land beobachtet und steuert
+fn8o5y	Dieselgeneratoren, Batterien und Elektromotoren
+ail1rf	Geschwindigkeit beim Vermessen
+g2uikc	4 bis 5 Knoten
+w52lqo	Sensormast
+1y5wjeo	Niemand an Bord kann Ausguck halten, deshalb tun das Sensoren. Sie stehen hoch oben an diesem Mast, wo ihnen nichts die Sicht nimmt. Der Mast trägt auch die Positionslichter, die jedes Schiff nachts zeigen muss.
+16l7mhu	Sendet Funkwellen aus und lauscht auf das Echo. So findet es Schiffe, Tonnen und die Küste, auch bei Nebel und im Dunkeln.
+xgfgua	Tages- und Wärmebildkameras
+mxee18	Eine Kamera sieht bei Tag Farben und Formen. Die andere sieht Wärme und findet so nachts ein kleines Boot oder einen Menschen. Die Bilder gehen an die Menschen an Land.
+3lxyem	Satellitenantennen
+12nc1u7	Die Verbindung zum Kontrollzentrum an Land. Die Menschen dort verfolgen das Schiff die ganze Zeit und können übernehmen. Fällt die Verbindung aus, folgt das Schiff einem vorher gemachten Plan: zum Beispiel langsamer fahren oder an einem sicheren Ort warten.
+1ww88uy	Computer an Bord
+9yp0ty	Sie fügen zusammen, was Radar, Kameras und Positionsempfänger sehen, halten das Schiff auf seiner Linie und warnen die Menschen an Land. Wichtige Computer gibt es doppelt.
+1msb67k	Echolot
+w2vh48	Sendet einen Fächer aus Schallstrahlen zum Meeresboden und misst die Zeit bis zum Echo. Jede Fahrt kartiert einen breiten Streifen. Genau dafür ist dieses Schiff da.
+5za8ap	Schallgeschwindigkeitssonde
+ealm70	Schall ist nicht überall im Meer gleich schnell: Wärme, Salz und Tiefe ändern das. Diese Sonde geht an einem dünnen Kabel hinunter und misst es, damit die Tiefen auf der Karte stimmen.
+k14tzm	Schacht durch den Rumpf
+btskkl	Ein offener Schacht in der Mitte des Schiffes, vom Deck bis ins Meer. Durch ihn geht der Roboter hinunter. In der Mitte bewegt sich das Schiff am wenigsten, und das Wasser ist ruhiger als daneben.
+1l9ypls	Unterwasserroboter
+rtngpi	Er taucht zum Meeresboden, um eine Pipeline, ein Kabel oder ein Wrack aus der Nähe anzusehen. Er hat Kameras, Lampen und kleine Propeller. Ein Pilot an Land steuert ihn.
+ktotjq	Winde und Kabel des Roboters
+7qqvkz	Lässt den Roboter hinunter und holt ihn wieder herauf. Das Kabel bringt Strom nach unten und Bilder nach oben.
+92v810	Zwei Motoren, die Strom erzeugen. Fällt einer aus, bringt der andere das Schiff nach Hause.
+ubud4q	Sie helfen, wenn kurz viel Leistung gebraucht wird, und halten Computer und Sensoren am Laufen, wenn ein Generator ausfällt.
+f2d4kr	Sie drehen die Propeller. Elektromotoren laufen leise, und das ist wichtig: Lärm vom Schiff macht die Echos schwerer hörbar.
+1ljiy2r	Propeller und Ruder
+g8pdwy	Von jedem zwei, nebeneinander. Fällt eines aus, hält das andere das Schiff in Fahrt und steuerbar.
+dysy2a	Ein Propeller in einem Tunnel quer durch den Bug. Zusammen mit den zwei Hauptpropellern hält er das Schiff auf der Stelle, während der Roboter unten ist.
+5dpqek	Steuerstand für den Hafen
+14cbvmo	Ein kleiner Sitz mit Steuerrad und Hebeln. In einem vollen Hafen oder bei einem Test kann ein Schiffsführer von hier steuern. Auf See bleibt der Sitz leer.
+1k9w6iy	Rotorsegelschiff
+1sd2seb	Frachtschiff mit Rotorsegeln
+7j6op4	Dieses Schiff bringt trockene Ladung über die Ozeane. Der Wind hilft ihm mit vier drehenden Rotorsegeln, und sein Motor kann mit Methanol laufen. Das ist unser eigener Entwurf mit Maßen, die für solche Schiffe typisch sind.
+1hzztna	180 m × 30 m
+vscvyx	Rotorsegel
+1brprru	4, jedes 24 m hoch und 4 m breit
+1tfwq54	Methanol oder Öl
+9h5igo	Vom Wind gespart
+aea14x	etwa 8 % des Kraftstoffs in einem Jahr, gemessen auf einem Tanker mit zwei Rotoren
+1i7ike9	Vier hohe Zylinder, 24 m hoch und 4 m breit, die sich drehen. Wind, der an einem drehenden Zylinder vorbeiweht, zieht ihn zur Seite, quer zum Wind. Dieser Zug hilft dem Schiff voran, und der Motor muss weniger leisten.
+1f44ky7	Endscheiben
+1r22r6x	Die breite Scheibe oben auf jedem Rotor. Sie verhindert, dass Luft über das Ende entweicht, und der Rotor zieht stärker.
+hu965i	Kippbare Füße
+1qxz5g3	Hydraulikzylinder im Fuß legen den Rotor neben die Luken. Das schafft Platz für eine niedrige Brücke oder für die Kräne im Hafen.
+1d7qaa0	Turm und Motor des Rotors
+1tmidk5	Innen steht ein Stahlturm, der sich nicht dreht. Der Rotor hängt mit Lagern daran. Ein Elektromotor dreht den Rotor, bis zu etwa drei Mal in der Sekunde. Er braucht viel weniger Leistung, als der Wind zurückgibt.
+mct4mz	Windsensor
+1f6ubd5	Misst, wie stark der Wind weht und woher er kommt. Ein Computer wählt dann für jeden Rotor Drehzahl und Drehrichtung. Bei Wind genau von vorn helfen die Rotoren nicht, dann stehen sie still.
+b4bjrl	Steuerhaus mit Rotorsteuerung
+sdu5gj	Bildschirme zeigen dem Wachoffizier, wie stark jeder Rotor zieht. Die Rotoren verdecken einen kleinen Teil der Sicht, deshalb helfen Kameras und Radar beim Ausguck.
+bye3o5	Methanoltank
+7nihgp	Methanol ist bei normalen Temperaturen flüssig und deshalb leichter zu lagern als Wasserstoff. Für dieselbe Energie braucht es mehr als doppelt so viel Platz wie Öl. Ein Gas ohne Sauerstoff füllt den Raum darüber, damit im Tank nichts brennen kann.
+1tcclzf	Leerer Sicherheitsraum um den Tank
+8i2umf	Dieser Raum, ein Kofferdamm, bleibt leer. Wenn der Tank leckt, bleibt das Methanol hier drin und Sensoren schlagen Alarm. Er hält auch ein Feuer nebenan vom Tank fern.
+le6bne	Methanol-Pumpenraum
+9829w7	Die Pumpen, die Methanol zum Motor schicken. Unterwegs fließt der Kraftstoff durch ein Rohr in einem anderen Rohr, so wird ein Leck aufgefangen und bemerkt.
+myq93c	Methanol-Füllstation
+158a2r9	Hier bringt ein Schlauch neues Methanol an Bord, auf jeder Seite des Schiffes. Die Station steht auf dem offenen Deck, damit Dampf verweht, und eine Wanne fängt Tropfen auf. Methanol ist giftig: Die Besatzung trägt Schutzkleidung.
+m5u3ox	Entlüftungsmast des Tanks
+1gulppj	Wenn der Tank gefüllt wird, entweicht das Gas über dem Methanol durch diesen Mast, hoch über dem Deck und weg von Menschen.
+12aaesz	Motor für zwei Kraftstoffe
+bqe0bh	Verbrennt Methanol oder Öl. Methanol entzündet sich in diesem Motor nicht leicht, deshalb wird ein wenig Öl eingespritzt, um es zu zünden.
+sd7ffl	Propeller und Ruder
+qgdu6b	Mit Hilfe des Windes braucht der Propeller weniger Leistung. Die Rotoren drücken das Schiff auch etwas zur Seite; das Ruder hält es auf Kurs.
+1ulmjyx	Landstromanschluss
+pa51n2	Im Hafen wird hier ein Kabel vom Kai eingesteckt. Dann können die Generatoren stehen: kein Rauch und kein Lärm neben der Stadt.
+99ppvm	Laderäume und Lukendeckel
+4e7fjc	Fünf Laderäume für trockene Ladung wie Getreide. Das Schiff hat keine eigenen Kräne: Der Hafen belädt und entlädt es. Die Rotoren stehen an den Seiten, damit die Luken frei bleiben.
+1hcek13	Hier kommt Meerwasser hinein, wenn das Schiff leer fährt. Es hält das Schiff tief genug im Wasser und stabil.
+c8s1lu	Im Notfall schnallt sich die ganze Besatzung an, und das Boot rutscht vom Heck ins Meer, weg vom Schiff.

@@ -1827,6 +1827,14 @@ ztdewj	IMO MSC.1/Circ.1701
 1o1cacf	Interim guidelines for the safety of ships using hydrogen as fuel (2026).
 1plrx2i	EMSA, Study investigating the safety of hydrogen as fuel on ships
 1jx5jpo	Why the tank, the valves and the vent mast stand in the open air.
+7hvl	EMSA, Potential of Wind-Assisted Propulsion for Shipping (2023)
+1rgzfqp	Rotor sails and other sails for cargo ships: how they work, what they save and which rules apply.
+vj91k6	IMO MSC.1/Circ.1621
+14oc611	Interim guidelines for the safety of ships using methanol or ethanol as fuel (2020).
+1c6jf8l	IMO Resolution MSC.595(111), International Code of Safety for Maritime Autonomous Surface Ships (MASS Code)
+1oohknu	The world safety code for autonomous cargo ships, voluntary since 1 July 2026.
+wekus7	S. Thombre and others, Sensors and AI Techniques for Situational Awareness in Autonomous Ships: A Review (IEEE, 2022)
+jy9jjy	What each sensor is good at, and how they are combined.
 cviyuj	IMO MSC/Circ.981
 n12vdf	Guidelines for the design, construction and operation of passenger submersible craft.
 1q19wft	R. F. Busby, Manned Submersibles (Office of the Oceanographer of the Navy, 1976)
@@ -1870,10 +1878,6 @@ is3v3i	University of Southampton, The Future of Batteries in the Marine Sector
 12r80hh	How much of the electricity reaches the propeller of a battery ferry.
 1djrkpd	U.S. Department of Energy, technical targets and program records on hydrogen
 1uaj4jn	Electricity needed to make hydrogen and to cool it until it is liquid.
-1c6jf8l	IMO Resolution MSC.595(111), International Code of Safety for Maritime Autonomous Surface Ships (MASS Code)
-1oohknu	The world safety code for autonomous cargo ships, voluntary since 1 July 2026.
-wekus7	S. Thombre and others, Sensors and AI Techniques for Situational Awareness in Autonomous Ships: A Review (IEEE, 2022)
-jy9jjy	What each sensor is good at, and how they are combined.
 1nsks44	IMO Resolution MSC.137(76)
 1jy8ovl	Standards for ship manoeuvrability: turning circle, stopping and keeping course.
 1ml92vm	IACS Unified Requirement A1
@@ -4743,6 +4747,7 @@ pckhfd	See it on the {ship}
 1k72qkl	See it on the {ship} ({view})
 h9zs5d	Sail it
 dp2f1r	How clean energy on board works
+1px3mzy	How a ship sails without a crew
 foo2qb	Link copied
 867cs4	Copy link to this part
 1hrtni0	Loading the 3D model…
@@ -6168,6 +6173,47 @@ wfarfu	Doors in the bottom of the hopper. At the dump site they open and the loa
 113ujun	Bow coupling and rainbow nozzle
 jyz6cq	A connection at the bow for a floating pipeline to pump the load ashore, and a nozzle that sprays it in an arc. Spraying is called rainbowing.
 1jnitr3	The machinery space with the main engines, which drive the propellers and the dredge pumps.
+# ship usv
+1ho6znq	Uncrewed survey vessel
+1qpapnb	Research vessels
+1s5403o	A small vessel that maps the sea bed with nobody on board. People in a control centre on shore watch her and can take over. She has no bridge and no windows. This is our own design, with sizes that are typical for such vessels.
+eg1gv8	Length and width
+hxu8wn	21 m × 6 m
+18jzg5a	Crew at sea
+atzx8g	none; a team on shore watches and steers
+fn8o5y	diesel generators, batteries and electric motors
+ail1rf	Speed while surveying
+g2uikc	4 to 5 knots
+w52lqo	Sensor mast
+1y5wjeo	There is nobody on board to look out, so sensors do it. They stand high on this mast, where nothing blocks their view. The mast also carries the navigation lights that every vessel must show at night.
+16l7mhu	Sends out radio waves and listens for the echo. It finds ships, buoys and the coast, also in fog and in the dark.
+xgfgua	Day and heat cameras
+mxee18	One camera sees colours and shapes by day. The other sees heat, so it finds a small boat or a person at night. The pictures go to the people on shore.
+3lxyem	Satellite antennas
+12nc1u7	The link with the control centre on shore. People there follow the vessel all the time and can take over. If the link fails, the vessel follows a plan made before: for example slow down, or wait at a safe place.
+1ww88uy	Computers on board
+9yp0ty	They put together what radar, cameras and position receivers see, keep the vessel on her line and warn the people on shore. Important computers are there twice.
+1msb67k	Echo sounder
+w2vh48	Sends a fan of sound beams to the sea bed and times the echoes. Each pass maps a wide strip. That is the reason this vessel is here.
+5za8ap	Sound speed probe
+ealm70	Sound does not travel at the same speed everywhere in the sea: warmth, salt and depth change it. This probe goes down on a thin cable and measures it, so the depths on the map are right.
+k14tzm	Well through the hull
+btskkl	An open shaft in the middle of the vessel, from deck to sea. The robot goes down through it. In the middle the vessel moves least, and the water is calmer than beside her.
+1l9ypls	Underwater robot
+rtngpi	It dives to the sea bed to look closely at a pipeline, a cable or a wreck. It has cameras, lamps and small propellers. A pilot on shore steers it.
+ktotjq	Robot winch and cable
+7qqvkz	Lowers the robot and lifts it again. The cable carries electricity down and brings pictures back up.
+1ocxowr	Diesel generators
+92v810	Two engines that make electricity. If one stops, the other brings the vessel home.
+1gngdbq	Batteries
+ubud4q	They help when much power is needed for a short time, and keep the computers and sensors working if a generator stops.
+j1xtk0	Electric motors
+f2d4kr	They turn the propellers. Electric motors run quietly, and that matters: noise from the vessel makes the echoes harder to hear.
+1ljiy2r	Propellers and rudders
+g8pdwy	Two of each, side by side. If one fails, the other keeps the vessel moving and steering.
+dysy2a	A propeller in a tunnel across the bow. With the two main propellers it holds the vessel in one place while the robot is below.
+5dpqek	Controls for the harbour
+14cbvmo	A small seat with a wheel and levers. In a busy harbour, or for a test, a skipper can steer from here. At sea the seat stays empty.
 # ship cableship
 1cnyom0	Cable ship
 8sa49m	Cable laying ship
@@ -6219,7 +6265,6 @@ dcbxof	Engine rooms (gas turbines)
 # ship submersible
 92fn8h	Exploration submersible
 10ynar5	Three-person exploration submersible
-1qpapnb	Research vessels
 1ad3ft8	A submersible is a small submarine that needs a mother ship to carry her, lift her into the water and stay near. The crew looks out through a clear sphere, breathes ordinary air and can stop beside a reef or a wreck. She works down to about 300 m, far deeper than ordinary divers go.
 18ow4gq	1 pilot and 2 passengers
 9y7ou3	Greatest depth
@@ -6237,7 +6282,6 @@ xwxtc5	Light panels that give her a smooth outside and protect the equipment. Th
 7z4cad	Side floats with ballast tanks
 9so1nl	At the surface these tanks hold air and carry her high in the water. To dive, the valves on top let the air out and water comes in from below.
 15nc1z5	A small, strong tank. By letting in or pumping out a little water, the pilot makes her exactly as heavy as the water she pushes aside. Then she neither sinks nor rises.
-1gngdbq	Batteries
 20fl47	Battery cells in strong tubes. They feed the thrusters, the lamps and the equipment for a dive of several hours.
 157fjom	Two electric propellers at the stern. Together they push her ahead or astern; one stronger than the other turns her.
 5l4jt4	Upright and side thrusters
@@ -6282,7 +6326,6 @@ jxp6mv	Racks with spare torpedoes and missiles, ready to load into the tubes.
 1wbk27d	Bow sonar and torpedo tubes
 ow60i8	Torpedo tubes in the bow, and the sonar around them that listens for ships and submarines.
 yni58o	Hundreds of large battery cells that power the submarine when it is submerged.
-1ocxowr	Diesel generators
 7hdd4g	Diesel engines driving generators that recharge the batteries while snorkelling.
 y8bxoa	Electric propulsion motor
 1jma635	The electric motor that turns the propeller, almost silently.
@@ -6404,7 +6447,6 @@ grzybp	Seawater ballast under the cargo tanks keeps the ship deep enough when it
 185g4sw	Double-ended car ferry on liquid hydrogen
 t4vrbx	Car ferries
 4b39j7	This ferry crosses a fjord or a strait many times a day. Fuel cells make her electricity from liquid hydrogen, batteries help with the peaks, and both ends are alike, so she never has to turn round. This is our own design, with sizes that are typical for such ferries.
-eg1gv8	Length and width
 1vkka6w	82 m × 17 m
 1c7bg79	Room for
 1trysl8	about 80 cars and 290 passengers
@@ -6427,7 +6469,6 @@ h38nkw	Fuel cells make electricity from hydrogen and oxygen from the air, withou
 63m3nw	Big battery packs help when the ferry speeds up, brakes or moors, and are filled again when little power is needed. They stand in their own room, with cooling and their own fire protection.
 sdi2o7	Charging socket
 snnt0s	At the quay a charging tower plugs in here and fills the batteries while cars drive on and off.
-j1xtk0	Electric motors
 1ad0el7	An electric motor above each thruster turns its propeller. The electricity comes from the fuel cells, the batteries or the backup generators.
 3unyx4	Turning thrusters
 aagrnd	One under each end of the ship. They turn all the way round, so they push and steer at the same time. The ferry needs no rudder.
@@ -6899,6 +6940,47 @@ lrm25h	Degaussing cables
 6w69m3	Electric cables all round the hull. Their current cancels the ship’s own magnetic field, so mines that react to magnetism stay quiet.
 dxj4bp	Low-magnetic engines
 ri5for	Diesels built largely from non-magnetic metals and set on soft mounts, so the ship is quiet as well as non-magnetic.
+# ship rotorship
+1k9w6iy	Rotor sail ship
+1sd2seb	Cargo ship with rotor sails
+7j6op4	This ship carries dry cargo across the oceans. The wind helps her with four spinning rotor sails, and her engine can run on methanol. This is our own design, with sizes that are typical for such ships.
+1hzztna	180 m × 30 m
+vscvyx	Rotor sails
+1brprru	4, each 24 m high and 4 m wide
+1tfwq54	methanol or oil
+9h5igo	Saved by the wind
+aea14x	about 8% of the fuel in one year, measured on a tanker with two rotors
+1i7ike9	Four tall cylinders, 24 m high and 4 m wide, that spin. Wind that blows past a spinning cylinder pulls it to one side, at right angles to the wind. That pull helps the ship forward, so the engine can work less hard.
+1f44ky7	End plates
+1r22r6x	The wide disc on top of each rotor. It stops air from slipping over the end, so the rotor pulls harder.
+hu965i	Tilting feet
+1qxz5g3	Hydraulic cylinders in the foot lay the rotor down beside the hatches. This makes room for a low bridge, or for the cranes in port.
+1d7qaa0	Tower and motor of the rotor
+1tmidk5	Inside stands a steel tower that does not turn. The rotor hangs on it on bearings. An electric motor spins the rotor, up to about three turns a second. It uses far less power than the wind gives back.
+mct4mz	Wind sensor
+1f6ubd5	Measures how hard the wind blows, and from where. A computer then chooses the speed of each rotor and which way it turns. In wind from straight ahead the rotors do not help, so they stop.
+b4bjrl	Wheelhouse with rotor control
+sdu5gj	Screens show the officer how much each rotor pulls. The rotors hide a small part of the view, so cameras and radar help with the look-out.
+bye3o5	Methanol tank
+7nihgp	Methanol is liquid at normal temperatures, so it is easier to store than hydrogen. For the same energy it needs more than twice the room of oil. A gas without oxygen fills the space above it, so nothing can burn in the tank.
+1tcclzf	Empty safety space round the tank
+8i2umf	This space, called a cofferdam, stays empty. If the tank leaks, the methanol stays in here and sensors give the alarm. It also keeps a fire next door away from the tank.
+le6bne	Methanol pump room
+9829w7	The pumps that send methanol to the engine. On its way the fuel runs through a pipe inside another pipe, so a leak is caught and noticed.
+myq93c	Methanol filling station
+158a2r9	Here a hose brings new methanol on board, at either side of the ship. It is on open deck, so vapour can blow away, and a tray catches drops. Methanol is poisonous: the crew wears protective clothing.
+m5u3ox	Tank vent mast
+1gulppj	When the tank is filled, the gas above the methanol leaves through this mast, high above the deck and away from people.
+12aaesz	Engine for two fuels
+bqe0bh	Burns methanol or oil. Methanol does not catch fire easily in this engine, so a little oil is sprayed in to light it.
+sd7ffl	Propeller and rudder
+qgdu6b	With help from the wind the propeller needs less power. The rotors also push the ship a little to the side; the rudder holds her on course.
+1ulmjyx	Shore power connection
+pa51n2	In port a cable from the quay is plugged in here. Then the generators can stop: no smoke and no noise beside the town.
+99ppvm	Cargo holds and hatch covers
+4e7fjc	Five holds for dry cargo, such as grain. The ship has no cranes of her own: the port loads and unloads her. The rotors stand at the sides, so the hatches stay free.
+1hcek13	Sea water goes in here when the ship sails empty. It keeps her deep enough in the water, and stable.
+c8s1lu	In an emergency the whole crew straps in and the boat slides off the stern into the sea, away from the ship.
 # ship coaster
 81pt1v	Short-sea general cargo ship (coaster)
 1d6yar7	Short-sea shipping
