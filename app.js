@@ -1316,7 +1316,7 @@ function wordsIn(text){
   return GLOSS.map((g) => { const m = g.re.exec(text); return m ? [m.index, g] : null; }).filter(Boolean)
     .sort((a, b) => a[0] - b[0]).slice(0, 3).map((x) => x[1]);
 }
-/*i18n*/const I18N_FILES = {"tr": "lang/tr.js?v=4ef703f8e4", "nl": "lang/nl.js?v=9cd28f60e6", "de": "lang/de.js?v=07560af988"};/*endi18n*/
+/*i18n*/const I18N_FILES = {"tr": "lang/tr.js?v=e202b283e5", "nl": "lang/nl.js?v=2b59a06ed5", "de": "lang/de.js?v=13167ab5da"};/*endi18n*/
 const LANGS = [['en', 'English', 'EN'], ['tr', 'Türkçe', 'TR'], ['nl', 'Nederlands', 'NL'], ['de', 'Deutsch', 'DE']];
 let LANG = 'en';
 // Translations are keyed by a short hash of the English text (FNV-1a), so changed English falls back to English.
@@ -1472,7 +1472,7 @@ function centreView(face){
 }
 // The animated lessons. Each step's drawing is set by classes on the svg: rN = step N reached, cN = step N current.
 // Which exercises of the sailing game show what a lesson teaches
-const TRY_SAIL = { dive: ['dive'], ocean: ['dive'], mooring: ['alongside'], docking: ['alongside', 'bow', 'spin'], lights: ['giveway', 'night'], propulsion: ['berth', 'stop', 'arrive'], anchoring: ['anchor'], stability: ['reef'], turning: ['round', 'berth'], sailing: ['sails', 'trim', 'points', 'tack', 'gybe', 'upwind', 'reef'] };
+const TRY_SAIL = { smart: ['watch'], energy: ['rotor'], dive: ['dive'], ocean: ['dive'], mooring: ['alongside'], docking: ['alongside', 'bow', 'spin'], lights: ['giveway', 'night'], propulsion: ['berth', 'stop', 'arrive'], anchoring: ['anchor'], stability: ['reef'], turning: ['round', 'berth'], sailing: ['sails', 'trim', 'points', 'tack', 'gybe', 'upwind', 'reef'] };
 const LESSON_N = { mooring: 5, docking: 4, lights: 9, propulsion: 6, anchoring: 4, cargo: 4, stability: 4, jackup: 4, locks: 4, anchorhandling: 4, tankcargo: 4, roro: 4, helideck: 4, pilot: 4, trawl: 4, stowage: 4, loadline: 4, shipbuild: 4, materials: 4, turning: 4, sailing: 5, hydro: 5, resist: 5, damage: 5, environment: 6, tides: 6, motions: 6, hogsag: 6, magnet: 5, corrosion: 7, navigation: 8, engine: 9, fire: 9, radio: 9, propeller: 8, enclosed: 9, lifeboats: 10, dive: 6, ocean: 7, energy: 9, smart: 8 };
 function lessonsData(){
   return [
@@ -1937,7 +1937,7 @@ function lessonsBlock(){
 // The games are not in the page's script: game/sail.js (the bay) and game/dive.js (the dive) are fetched when a visitor opens them.
 // sail.py fills in the files and the names of the exercises. Until a game is there, this stands in for it.
 const SAIL = (() => {
-  const FILES = {"sail": "game/sail.js?v=d463b54983", "dive": "game/dive.js?v=3b2c8e128f"}, EX = () => ({ berth: t('Leave the harbour'), sails: t('Set the sails'), trim: t('Find the trim'), points: t('Points of sail'), tack: t('Tack'), gybe: t('Gybe with care'), upwind: t('Sail to windward'), reef: t('Too much wind'), anchor: t('Drop the anchor'), giveway: t('Who gives way?'), alongside: t('Back alongside'), night: t('Night entry'), stop: t('Stop a heavy ship'), round: t('Turn a heavy ship'), bow: t('Use the bow thruster'), spin: t('Drive a harbour tug'), arrive: t('Stop a tanker in time') }), got = {}; let core = null, dive = null, change = () => {}, want = null, bad = false, busy = '';
+  const FILES = {"sail": "game/sail.js?v=5a2dce0e4d", "dive": "game/dive.js?v=3b2c8e128f"}, EX = () => ({ berth: t('Leave the harbour'), sails: t('Set the sails'), trim: t('Find the trim'), points: t('Points of sail'), tack: t('Tack'), gybe: t('Gybe with care'), upwind: t('Sail to windward'), reef: t('Too much wind'), anchor: t('Drop the anchor'), giveway: t('Who gives way?'), alongside: t('Back alongside'), night: t('Night entry'), stop: t('Stop a heavy ship'), round: t('Turn a heavy ship'), bow: t('Use the bow thruster'), spin: t('Drive a harbour tug'), arrive: t('Stop a tanker in time'), watch: t('Watch from shore'), rotor: t('Let the rotor help') }), got = {}; let core = null, dive = null, change = () => {}, want = null, bad = false, busy = '';
   const get = (f) => got[f] || (got[f] = new Promise((ok, no) => { const s = document.createElement('script'); s.src = (window.SK_BASE || '../../') + FILES[f]; s.onload = ok; s.onerror = () => { delete got[f]; s.remove(); no(new Error(f)); }; document.head.appendChild(s); }));
   function load(under) { // the dive borrows its tools from the bay, and the craft from the 3D models
     if (busy || (under ? dive : core)) return; busy = under ? 'dive' : 'sail'; bad = false;
