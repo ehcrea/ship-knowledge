@@ -24,7 +24,7 @@
       if (vn ? dot(n, vn.reduce((a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]])) < 0 : ref && dot(n, sub(c, ref)) < 0) n = n.map((v) => -v);
       let rad = 0; for (const p of pts) rad = Math.max(rad, (p[0] - c[0]) ** 2 + (p[1] - c[1]) ** 2 + (p[2] - c[2]) ** 2);
       polys.push({ ex: o.ex || exOf(o, c), p: pts, c, n, flip: dot(raw, n) < 0, n0: o.n || 0, co: hex(o.co), ci: hex(o.ci || o.co), tag: o.tag || 0, a: o.a || 1, hw: o.hw, cap: !!o.cap, nl: !!o.nl, cut: !!o.cut,
-        sm: o.sm || '', lim: o.lim, vn, mt: o.mt == null ? MATS[o.co] || PAINT : o.mt, r: Math.sqrt(rad) });
+        sm: o.sm || '', lim: o.lim, vn, tu: o.tu || 0, mt: o.mt == null ? MATS[o.co] || PAINT : o.mt, r: Math.sqrt(rad) });
     }
     return { polys, add };
   }
@@ -409,7 +409,7 @@
   }
   const KIT = { CLEAR, form, shell, bulkhead, floor, house, funnel, engine, boat, crane, moor, anchors, twin, stern, tanks, lines, manifold, deckrail, fore, thruster, freefall, hatch, box, GLASS, HEX, INK, KEEL, MATS, MATTE, METAL, PAINT, PALE, SEABLUE, builder, clamp, cross, decking, dot, finish, gear, hex, hex0, norm, panes, plating, screw, shapes, soft, steps, sub, wing, yard };
   const model = (id) => BUILT[id] || (BUILT[id] = finish(MODELS[id]()));
-  const V = { yaw: -0.72, pitch: 0.4, zoom: 1, part: 0, hover: 0, numbers: true, peel: 0, spread: 0, spreadTo: 0, cv: null, ui: null, gl: null, M: null, dirty: false, dots: [], cw: 1000, ch: 560, name: String, pick: () => {} };
+  const V = { yaw: -0.72, pitch: 0.4, zoom: 1, part: 0, hover: 0, numbers: true, peel: 0, spread: 0, spreadTo: 0, ra: 0, whirl: null, until: 0, cv: null, ui: null, gl: null, M: null, dirty: false, dots: [], cw: 1000, ch: 560, name: String, pick: () => {} };
   const hidden = (n) => V.M.tag[n] && V.M.tag[n] <= V.peel;
   function cam(w, h) {
     const M = V.M, TT = V.at || M.T, cy = Math.cos(V.yaw), sy = Math.sin(V.yaw), cp = Math.cos(V.pitch), sp = Math.sin(V.pitch);
@@ -435,7 +435,7 @@
     for (const k of ['fill', 'caps', 'holes', 'lines']) {
       let len = 0, cap = 0, f, h, w, u, cw, iw, ex, tg; // the buffer as floats, shorts, words and bytes; and the plate's own values
       const room = (n) => { const b = new ArrayBuffer(n * SIZE), o = new Uint8Array(b); if (u) o.set(u.subarray(0, len * SIZE)); u = o; f = new Float32Array(b); h = new Int16Array(b); w = new Int32Array(b); cap = n; };
-      const plate = (q, tag) => { cw = q.co[0] | q.co[1] << 8 | q.co[2] << 16 | q.mt << 24; iw = q.ci[0] | q.ci[1] << 8 | q.ci[2] << 16 | q.n0 << 24; ex = q.ex; tg = tag * 1000; };
+      const plate = (q, tag) => { cw = q.co[0] | q.co[1] << 8 | q.co[2] << 16 | (q.mt | q.tu << 3) << 24; iw = q.ci[0] | q.ci[1] << 8 | q.ci[2] << 16 | q.n0 << 24; ex = q.ex; tg = tag * 1000; };
       const put = (p, n) => {
         if (len === cap) room(len * 2);
         const a = len * 10, b = len * 20; len++;
@@ -458,8 +458,8 @@
     return out;
   }
   const PEEL = 'if(vm.y>.5&&vm.y<peel+.5||vm.y<-.5&&-vm.y>peel+.5)discard;';
-  const VS = 'attribute vec3 p,e;attribute vec4 n,co,ci;uniform mat4 M,L;uniform mat3 Rv;uniform vec3 tv;uniform float spread,off;varying vec3 vn,vp,vs,vo,vco,vci;varying vec3 vm;'
-    + 'void main(){vec3 w=p+e*spread;gl_Position=M*vec4(w,1.);vn=Rv*n.xyz;vp=Rv*w+tv;vs=(L*vec4(w,1.)).xyz;vo=(L*vec4(n.xyz*off,0.)).xyz;vco=co.rgb;vci=ci.rgb;vm=vec3(ci.a*255.,floor(n.w*32.767+.5),co.a*255.);}';
+  const VS = 'attribute vec3 p,e;attribute vec4 n,co,ci;uniform mat4 M,L;uniform mat3 Rv;uniform vec3 tv;uniform vec2 rc[5];uniform float spread,off,ra;varying vec3 vn,vp,vs,vo,vco,vci;varying vec3 vm;'
+    + 'void main(){float a=floor(co.a*255.+.5),i=floor(a/8.);vec3 w=p,q=n.xyz;if(i>.5){vec2 c=rc[int(i)];float s=sin(ra),k=cos(ra);mat2 t=mat2(k,s,-s,k);w.xz=c+t*(w.xz-c);q.xz=t*q.xz;}w+=e*spread;gl_Position=M*vec4(w,1.);vn=Rv*q;vp=Rv*w+tv;vs=(L*vec4(w,1.)).xyz;vo=(L*vec4(q*off,0.)).xyz;vco=co.rgb;vci=ci.rgb;vm=vec3(ci.a*255.,floor(n.w*32.767+.5),a-i*8.);}';
   const FS = 'varying vec3 vn,vp,vs,vo,vco,vci;varying vec3 vm;uniform float sel,hov,peel,alpha,ns;uniform vec4 fixc;uniform vec3 lv,uv;uniform sampler2D sh;'
     + 'float lit(vec3 q){if(ns<1.)return 1.;q=q*.5+.5;if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)return 1.;vec2 t=q.xy*ns-.5,b=floor(t),f=t-b;float a=0.;'
     + 'for(int i=-1;i<3;i++)for(int j=-1;j<3;j++){float d=dot(texture2D(sh,(b+vec2(float(i),float(j))+.5)/ns),vec4(1.,1./255.,1./65025.,1./16581375.));'
@@ -479,7 +479,7 @@
     const make = (fs) => {
       const pr = gl.createProgram(); gl.attachShader(pr, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, fs)); AT.forEach((a, i) => gl.bindAttribLocation(pr, i, a)); gl.linkProgram(pr);
       if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return null;
-      const un = {}; for (const u of ['M', 'L', 'Rv', 'tv', 'off', 'sel', 'hov', 'peel', 'alpha', 'fixc', 'spread', 'ns', 'lv', 'uv', 'sh']) un[u] = gl.getUniformLocation(pr, u);
+      const un = {}; for (const u of ['M', 'L', 'Rv', 'tv', 'off', 'sel', 'hov', 'peel', 'alpha', 'fixc', 'spread', 'ns', 'lv', 'uv', 'sh', 'rc', 'ra']) un[u] = gl.getUniformLocation(pr, u);
       return { pr, un };
     };
     const main = make(FS); if (!main) return null;
@@ -516,6 +516,7 @@
     V.dirty = false;
     const cv = V.cv, G = V.gl, M = V.M; if (!cv || !cv.isConnected || !G || !M) return;
     const { gl, shade } = G, buf = buffers(G, M), w = cv.width, h = cv.height, C = cam(w, h), S = lamp(M, shade ? shade.n : 1);
+    const axes = (un) => { if (M.turn) { gl.uniform2fv(un.rc, [0, 0].concat(...M.turn, [0, 0, 0, 0, 0, 0, 0, 0]).slice(0, 10)); gl.uniform1f(un.ra, V.ra); } };
     const run = (k, mode) => {
       const [b, n] = buf[k]; if (!n) return;
       gl.bindBuffer(gl.ARRAY_BUFFER, b);
@@ -526,14 +527,14 @@
     if (shade) {
       const un = shade.prog.un; gl.useProgram(shade.prog.pr); gl.bindFramebuffer(gl.FRAMEBUFFER, shade.fb); gl.viewport(0, 0, shade.n, shade.n); gl.disable(gl.BLEND);
       gl.clearColor(1, 1, 1, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-      gl.uniformMatrix4fv(un.M, false, S.m); gl.uniformMatrix4fv(un.L, false, S.m); gl.uniform1f(un.peel, V.peel); gl.uniform1f(un.spread, V.spread);
+      gl.uniformMatrix4fv(un.M, false, S.m); gl.uniformMatrix4fv(un.L, false, S.m); gl.uniform1f(un.peel, V.peel); gl.uniform1f(un.spread, V.spread); axes(un);
       run('fill', gl.TRIANGLES); gl.bindFramebuffer(gl.FRAMEBUFFER, null);
     }
     const un = G.main.un, R = C.Rm, turn = (v) => R.map((q) => dot(q, v)), tv = turn(V.at || M.T).map((v) => -v); tv[2] -= M.D; gl.useProgram(G.main.pr);
     gl.viewport(0, 0, w, h); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     gl.uniformMatrix4fv(un.M, false, mvp(C, w, h)); gl.uniformMatrix4fv(un.L, false, S.m); gl.uniform1f(un.off, S.off); gl.uniform1f(un.ns, shade ? shade.n : 0); gl.uniform1i(un.sh, 0);
     gl.uniformMatrix3fv(un.Rv, false, [R[0][0], R[1][0], R[2][0], R[0][1], R[1][1], R[2][1], R[0][2], R[1][2], R[2][2]]); gl.uniform3fv(un.tv, tv); gl.uniform3fv(un.lv, turn(S.dir)); gl.uniform3fv(un.uv, turn([0, 1, 0]));
-    gl.uniform1f(un.sel, V.part || -9); gl.uniform1f(un.hov, V.hover || -9); gl.uniform1f(un.peel, V.peel); gl.uniform1f(un.spread, V.spread);
+    gl.uniform1f(un.sel, V.part || -9); gl.uniform1f(un.hov, V.hover || -9); gl.uniform1f(un.peel, V.peel); gl.uniform1f(un.spread, V.spread); axes(un);
     gl.enable(gl.BLEND); gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(1, 2);
     gl.uniform1f(un.alpha, 1); gl.uniform4f(un.fixc, 0, 0, 0, 0);
@@ -603,7 +604,20 @@
     const H = V.nar ? M.narrow : M.home;
     Object.assign(V, { yaw: H.yaw, pitch: H.pitch, zoom: 1, at: null });
   }
+  const still = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function whirl() {
+    const M = V.M; if (!M || !M.turn || still()) return;
+    V.until = performance.now() + 5000; if (V.whirl === M) return;
+    V.whirl = M; const t0 = performance.now(); let last = t0;
+    const step = (t) => {
+      const left = V.until - t; if (V.whirl !== M) return;
+      if (V.M !== M || !V.cv || !V.cv.isConnected || left <= 0) { V.whirl = null; return; }
+      V.ra = (V.ra + Math.max(0, Math.min(50, t - last)) * 0.003 * Math.max(0, Math.min(1, left / 1200, (t - t0) / 700))) % (2 * Math.PI); last = t; draw(); requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
   function spin() {
+    if (still()) return;
     const cv = V.cv, t0 = performance.now(), y1 = V.yaw;
     const step = (t) => { const f = Math.min(1, (t - t0) / 900), e2 = 1 - Math.pow(1 - f, 3); V.yaw = y1 + 0.5 * (1 - e2); draw(); if (f < 1 && V.cv === cv) requestAnimationFrame(step); };
     requestAnimationFrame(step);
@@ -612,7 +626,7 @@
     V.cv = cv; V.gl = setup(cv);
     const pts = new Map(); let pinch = null, moved = 0;
     cv.addEventListener('pointerdown', (e) => {
-      try { cv.setPointerCapture(e.pointerId); } catch (er) { /* a pointer the browser does not track */ } pts.set(e.pointerId, [e.clientX, e.clientY]); moved = 0;
+      try { cv.setPointerCapture(e.pointerId); } catch (er) { /* a pointer the browser does not track */ } pts.set(e.pointerId, [e.clientX, e.clientY]); moved = 0; whirl();
       if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), z: V.zoom }; }
       cv.style.cursor = 'grabbing';
     });
@@ -664,7 +678,7 @@
         requestAnimationFrame(step);
       }
       size();
-      if (fresh) spin();
+      if (fresh) { spin(); whirl(); }
     },
     zoomBy(f) { V.zoom = f ? Math.max(0.6, Math.min(5, V.zoom * f)) : 1; redraw(); },
     reset() { if (V.M) home(); redraw(); },
