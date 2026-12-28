@@ -1,6 +1,6 @@
 # Plan: an exploration submersible and the ocean below
 
-Written on 26 December 2026. Session 1 (the vehicle in 2D and 3D, with her page), session 2 (the lesson on diving, with the depth lab) session 3 (the ocean below, with the animals) and session 4 (the dive: the place, the craft and her steering) are built; session 5 is not. It adds one vehicle, two lessons and a dive in "Set sail!".
+Written on 26 December 2026. Session 1 (the vehicle in 2D and 3D, with her page), session 2 (the lesson on diving, with the depth lab), session 3 (the ocean below, with the animals), session 4 (the dive: the place, the craft and her steering) and session 5 (life and exercises, 28 December 2026) are built. It adds one vehicle, two lessons and a dive in "Set sail!".
 The rules of [PLAN_SHIPS_2D_3D.md](PLAN_SHIPS_2D_3D.md) and [PLAN_SET_SAIL.md](PLAN_SET_SAIL.md) still apply.
 
 ## 1. Why
@@ -113,6 +113,14 @@ Not tried yet: a real phone and a real game controller.
   **4** take a water sample below the thermocline · **5** film the turtle from a distance, come up slowly and meet the mother ship.
 - "Show me" for each, as in the other exercises. Links to and from both lessons.
 - If she touches the reef, she stops, and one sentence says why corals must not be touched.
+
+**Built in session 5.** Everything is in `tools/game/dive.js`: the animals in `LIFE`, `SCHOOLS`, `JELLY` and `roam`, the exercises in `EX`, their words in `exWords`,
+"Show me" in `PILOT`. The addresses are `#sail/dive/hang`, `wall`, `wreck`, `sample` and `film`. The dive's file grew from about 23 to 33 kB compressed.
+- The turtle swims at about 0.5 m/s, as measured on green turtles ([MEPS 2009](https://int-res.com/abstracts/meps/v386/p275-286)); her size follows
+  [NOAA](https://www.fisheries.noaa.gov/species/green-turtle), and the manta's follows the [Manta Trust](https://mantatrust.org/mobula-alfredi).
+- Water bottles go down open at both ends and are closed at the chosen depth ([NOAA Ocean Exploration](https://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex2101-features-ctd/)).
+- The 8 to 20 m for filming, and the distance at which an animal swims aside, are choices of the game. No source gave one figure, so the texts do not call it a rule.
+- Not tried yet: a real phone, a real game controller, and a check of the translations by native speakers.
 
 ## 7. Limits
 

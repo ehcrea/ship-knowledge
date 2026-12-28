@@ -1316,7 +1316,7 @@ function wordsIn(text){
   return GLOSS.map((g) => { const m = g.re.exec(text); return m ? [m.index, g] : null; }).filter(Boolean)
     .sort((a, b) => a[0] - b[0]).slice(0, 3).map((x) => x[1]);
 }
-/*i18n*/const I18N_FILES = {"tr": "lang/tr.js?v=e202b283e5", "nl": "lang/nl.js?v=2b59a06ed5", "de": "lang/de.js?v=13167ab5da"};/*endi18n*/
+/*i18n*/const I18N_FILES = {"tr": "lang/tr.js?v=321726dea7", "nl": "lang/nl.js?v=a99ac5be4b", "de": "lang/de.js?v=de4f26f22e"};/*endi18n*/
 const LANGS = [['en', 'English', 'EN'], ['tr', 'Türkçe', 'TR'], ['nl', 'Nederlands', 'NL'], ['de', 'Deutsch', 'DE']];
 let LANG = 'en';
 // Translations are keyed by a short hash of the English text (FNV-1a), so changed English falls back to English.
@@ -1438,7 +1438,7 @@ function readHash(){
   if (h[0] === 'ships') return { view: 'ships', query: '' };
   if (h[0] === 'learn' && !h[1]) return { view: 'lessons', query: '' };
   if (h[0] === 'quiz') return { quiz: true };
-  if (h[0] === 'sail') return { view: 'sail', query: '', dive: h[1] === 'dive', sx: SAIL.exIds().includes(h[1]) ? h[1] : null };
+  if (h[0] === 'sail') return { view: 'sail', query: '', dive: h[1] === 'dive', dx: h[1] === 'dive' && SAIL.diveIds().includes(h[2]) ? h[2] : null, sx: SAIL.exIds().includes(h[1]) ? h[1] : null };
   if (h[0] === 'learn') { const id = LESSON_N[h[1]] ? h[1] : 'mooring', n = parseInt(h[2], 10); return { view: 'learn', lesson: id, lstep: n > 0 ? Math.min(n, LESSON_N[id]) - 1 : 0, lplay: true, lend: false, query: '' }; }
   if (h[0] === 'about') return { view: 'about', query: '' };/*STAB*/ if (h[0] === 'study') return { view: 'study', sTab: h[1] === 'exam' || h[1] === 'progress' ? h[1] : 'formulas', query: '' };/*end STAB*/
   if (h[0] === 'glossary') return { view: 'glossary', gTerm: GLOSS.some((g) => g.id === h[1]) ? h[1] : null, query: '' };
@@ -1472,7 +1472,7 @@ function centreView(face){
 }
 // The animated lessons. Each step's drawing is set by classes on the svg: rN = step N reached, cN = step N current.
 // Which exercises of the sailing game show what a lesson teaches
-const TRY_SAIL = { smart: ['watch'], energy: ['rotor'], dive: ['dive'], ocean: ['dive'], mooring: ['alongside'], docking: ['alongside', 'bow', 'spin'], lights: ['giveway', 'night'], propulsion: ['berth', 'stop', 'arrive'], anchoring: ['anchor'], stability: ['reef'], turning: ['round', 'berth'], sailing: ['sails', 'trim', 'points', 'tack', 'gybe', 'upwind', 'reef'] };
+const TRY_SAIL = { smart: ['watch'], energy: ['rotor'], dive: ['dive', 'hang', 'film'], ocean: ['wall', 'wreck', 'sample'], mooring: ['alongside'], docking: ['alongside', 'bow', 'spin'], lights: ['giveway', 'night'], propulsion: ['berth', 'stop', 'arrive'], anchoring: ['anchor'], stability: ['reef'], turning: ['round', 'berth'], sailing: ['sails', 'trim', 'points', 'tack', 'gybe', 'upwind', 'reef'] };
 const LESSON_N = { mooring: 5, docking: 4, lights: 9, propulsion: 6, anchoring: 4, cargo: 4, stability: 4, jackup: 4, locks: 4, anchorhandling: 4, tankcargo: 4, roro: 4, helideck: 4, pilot: 4, trawl: 4, stowage: 4, loadline: 4, shipbuild: 4, materials: 4, turning: 4, sailing: 5, hydro: 5, resist: 5, damage: 5, environment: 6, tides: 6, motions: 6, hogsag: 6, magnet: 5, corrosion: 7, navigation: 8, engine: 9, fire: 9, radio: 9, propeller: 8, enclosed: 9, lifeboats: 10, dive: 6, ocean: 7, energy: 9, smart: 8 };
 function lessonsData(){
   return [
@@ -1842,7 +1842,7 @@ function navRow(show){ arrowRow(document.querySelector('.sk-navrow'), show); }
 function rowScroll(sel, d){ const sc = document.querySelector(sel); if (sc) sc.scrollBy({ left: d * Math.max(160, sc.clientWidth * 0.7) }); }
 function lessonScroll(d){ rowScroll('.sk-lessons', d); }
 function startChain(){ if (!window.__skChain && document.querySelector('svg.an-anch')) { window.__skChain = true; requestAnimationFrame(chainTick); } }
-function hashOf(s){/*STAB*/ if (s.view === 'study') return '#study' + (s.sTab === 'exam' || s.sTab === 'progress' ? '/' + s.sTab : '');/*end STAB*/ if (s.view === 'home') return ''; if (s.view === 'ships') return '#ships'; if (s.view === 'lessons') return '#learn'; if (s.view === 'quiz') return '#quiz'; if (s.view === 'sail') return '#sail' + (s.dive ? '/dive' : s.sx ? '/' + s.sx : ''); if (s.view === 'learn') return '#learn/' + s.lesson + (s.lstep ? '/' + (s.lstep + 1) : ''); if (s.view === 'about') return '#about'; if (s.view === 'glossary') return '#glossary' + (s.gTerm ? '/' + s.gTerm : ''); return '#' + SHIPS[s.ship].id + (s.face !== 'side' ? '/' + s.face : '') + (H3D.has(SHIPS[s.ship].id) && s.h3d && s.face === 'side' ? '/3d' : '') + '/' + s.part; }
+function hashOf(s){/*STAB*/ if (s.view === 'study') return '#study' + (s.sTab === 'exam' || s.sTab === 'progress' ? '/' + s.sTab : '');/*end STAB*/ if (s.view === 'home') return ''; if (s.view === 'ships') return '#ships'; if (s.view === 'lessons') return '#learn'; if (s.view === 'quiz') return '#quiz'; if (s.view === 'sail') return '#sail' + (s.dive ? '/dive' + (s.dx ? '/' + s.dx : '') : s.sx ? '/' + s.sx : ''); if (s.view === 'learn') return '#learn/' + s.lesson + (s.lstep ? '/' + (s.lstep + 1) : ''); if (s.view === 'about') return '#about'; if (s.view === 'glossary') return '#glossary' + (s.gTerm ? '/' + s.gTerm : ''); return '#' + SHIPS[s.ship].id + (s.face !== 'side' ? '/' + s.face : '') + (H3D.has(SHIPS[s.ship].id) && s.h3d && s.face === 'side' ? '/3d' : '') + '/' + s.part; }
 // Length overall in metres; true = this exact ship, false = typical for the type.
 const LEN = { capricorn: [118.55, true], container: [266, true], ferry: [215, true], tanker: [180], ahts: [75], fishing: [24],
   jackup: [70], drillship: [230], semisub: [120], cranevessel: [200], fpso: [300], pipelay: [200], bulk: [230], vlcc: [328],
@@ -1937,17 +1937,18 @@ function lessonsBlock(){
 // The games are not in the page's script: game/sail.js (the bay) and game/dive.js (the dive) are fetched when a visitor opens them.
 // sail.py fills in the files and the names of the exercises. Until a game is there, this stands in for it.
 const SAIL = (() => {
-  const FILES = {"sail": "game/sail.js?v=5a2dce0e4d", "dive": "game/dive.js?v=3b2c8e128f"}, EX = () => ({ berth: t('Leave the harbour'), sails: t('Set the sails'), trim: t('Find the trim'), points: t('Points of sail'), tack: t('Tack'), gybe: t('Gybe with care'), upwind: t('Sail to windward'), reef: t('Too much wind'), anchor: t('Drop the anchor'), giveway: t('Who gives way?'), alongside: t('Back alongside'), night: t('Night entry'), stop: t('Stop a heavy ship'), round: t('Turn a heavy ship'), bow: t('Use the bow thruster'), spin: t('Drive a harbour tug'), arrive: t('Stop a tanker in time'), watch: t('Watch from shore'), rotor: t('Let the rotor help') }), got = {}; let core = null, dive = null, change = () => {}, want = null, bad = false, busy = '';
+  const FILES = {"sail": "game/sail.js?v=2285e4ca0c", "dive": "game/dive.js?v=154aa93403"}, EX = () => ({ berth: t('Leave the harbour'), sails: t('Set the sails'), trim: t('Find the trim'), points: t('Points of sail'), tack: t('Tack'), gybe: t('Gybe with care'), upwind: t('Sail to windward'), reef: t('Too much wind'), anchor: t('Drop the anchor'), giveway: t('Who gives way?'), alongside: t('Back alongside'), night: t('Night entry'), stop: t('Stop a heavy ship'), round: t('Turn a heavy ship'), bow: t('Use the bow thruster'), spin: t('Drive a harbour tug'), arrive: t('Stop a tanker in time'), watch: t('Watch from shore'), rotor: t('Let the rotor help') }), DX = () => ({ hang: t('Dive and hang still'), wall: t('Follow the reef wall'), wreck: t('Look at the wreck'), sample: t('Take water samples'), film: t('Film the turtle') }), got = {}; let core = null, dive = null, change = () => {}, want = null, wantD = null, bad = false, busy = '';
   const get = (f) => got[f] || (got[f] = new Promise((ok, no) => { const s = document.createElement('script'); s.src = (window.SK_BASE || '../../') + FILES[f]; s.onload = ok; s.onerror = () => { delete got[f]; s.remove(); no(new Error(f)); }; document.head.appendChild(s); }));
   function load(under) { // the dive borrows its tools from the bay, and the craft from the 3D models
     if (busy || (under ? dive : core)) return; busy = under ? 'dive' : 'sail'; bad = false;
     Promise.all([get('sail'), ...(under ? [get('dive'), H3D.mesh('submersible')] : [])]).then(([, , mesh]) => {
       if (!core) { core = window.SKGAME.sail(t, TOUCH); core.onChange(change); if (want) core.exercise(want); }
-      if (under && !dive) { dive = window.SKGAME.dive(t, core.kit, mesh); dive.onChange(change); }
+      if (under && !dive) { dive = window.SKGAME.dive(t, core.kit, mesh); dive.onChange(change); if (wantD) dive.exercise(wantD); }
     }).catch(() => { bad = true; }).then(() => { busy = ''; change(); });
   }
   return {
-    exIds: () => Object.keys(EX()), title: (id) => EX()[id], exNow: () => (core ? core.exNow() : want ? { id: want } : null),
+    exIds: () => Object.keys(EX()), title: (id) => EX()[id] || DX()[id], diveIds: () => Object.keys(DX()), diveNow: () => (dive ? (dive.exNow() || {}).id || null : wantD),
+    dive(id) { if (!dive) wantD = id; else if (id ? (dive.exNow() || {}).id !== id : dive.exNow()) dive.exercise(id); }, exNow: () => (core ? core.exNow() : want ? { id: want } : null),
     exercise(id) { if (core) core.exercise(id); else want = id; }, onChange(fn) { change = fn; if (core) core.onChange(fn); if (dive) dive.onChange(fn); },
     // After each render of the page: fetch what it shows, and let the games find their place in it, or stop
     sync() {
@@ -4061,7 +4062,7 @@ class Component extends DCLogic {
       window.__skHash = true;
       window.addEventListener('hashchange', () => {
         const me = window.__skInst, h = readHash();
-        if (!h || location.hash === hashOf(me.state)) return; me.__back = true; setTimeout(() => { me.__back = false; }, 60); if (h.view === 'sail' && !h.dive) SAIL.exercise(h.sx);
+        if (!h || location.hash === hashOf(me.state)) return; me.__back = true; setTimeout(() => { me.__back = false; }, 60); if (h.view === 'sail') { if (h.dive) SAIL.dive(h.dx); else SAIL.exercise(h.sx); }
         if (h.quiz) me.newQ({ view: 'quiz', query: '' }); else me.setState(h.view === 'learn' ? Object.assign({ lnonce: me.state.lnonce + 1 }, h) : h);
       });
     }
@@ -4192,7 +4193,7 @@ class Component extends DCLogic {
     this.setState({ lang });
   }
   // A link straight to the 3D model: draw it after the first render.
-  componentDidMount(){/*STAB*/ progWatch(this);/*end STAB*/ H3D.sync(this.state, (SHIPS[this.state.ship] || {}).id, (n) => (this.__h3names || [])[n - 1] || String(n), (n) => this.setState({ part: n, hover: null }), (id, ok) => this.setState(ok ? { h3err: null, h3tick: id } : { h3d: false, h3err: id })); SAIL.onChange(() => this.setState((p) => ({ sailTick: (p.sailTick || 0) + 1, sx: (SAIL.exNow() || {}).id || null }))); SAIL.sync(); { const h = readHash(); if (h && h.sx) SAIL.exercise(h.sx); } }
+  componentDidMount(){/*STAB*/ progWatch(this);/*end STAB*/ H3D.sync(this.state, (SHIPS[this.state.ship] || {}).id, (n) => (this.__h3names || [])[n - 1] || String(n), (n) => this.setState({ part: n, hover: null }), (id, ok) => this.setState(ok ? { h3err: null, h3tick: id } : { h3d: false, h3err: id })); SAIL.onChange(() => this.setState((p) => ({ sailTick: (p.sailTick || 0) + 1, sx: (SAIL.exNow() || {}).id || null, dx: SAIL.diveNow() }))); SAIL.sync(); { const h = readHash(); if (h && h.sx) SAIL.exercise(h.sx); if (h && h.dx) SAIL.dive(h.dx); } }
   componentDidUpdate(prevProps, prevState){/*STAB*/ progWatch(this);/*end STAB*/
     const st = this.state;
     H3D.sync(st, (SHIPS[st.ship] || {}).id, (n) => (this.__h3names || [])[n - 1] || String(n), (n) => this.setState({ part: n, hover: null }), (id, ok) => this.setState(ok ? { h3err: null, h3tick: id } : { h3d: false, h3err: id }));
@@ -4488,7 +4489,7 @@ class Component extends DCLogic {
         const is = {}; LS.forEach((x) => { is[x.id] = x.id === L.id; });
         const nav = (off) => 'min-height:44px;min-width:44px;padding:0 12px;border-radius:8px;border:1px solid #0B2233;background:#FFFDF8;color:#0B2233;font:inherit;font-size:18px;font-weight:700;' + (off ? 'opacity:.35;cursor:default;' : '');
         return { is, cls, title: L.title, stepOf: tf('Step {n} of {m}', { n: i + 1, m: n }), h: L.steps[i][0], p: L.steps[i][1], l: anLabels(),
-          hasTry: !!TRY_SAIL[L.id], tryLabel: t('Try it in Set sail!'), tries: (TRY_SAIL[L.id] || []).map((id) => ({ href: '#sail/' + id, label: id === 'dive' ? t('Dive with the submersible') : SAIL.title(id) })),
+          hasTry: !!TRY_SAIL[L.id], tryLabel: t('Try it in Set sail!'), tries: (TRY_SAIL[L.id] || []).map((id) => ({ href: '#sail/' + (SAIL.diveIds().includes(id) ? 'dive/' : '') + id, label: id === 'dive' ? t('Dive with the submersible') : SAIL.title(id) })),
           lessonsLabel: t('Lessons'), lsPrev: () => lessonScroll(-1), lsNext: () => lessonScroll(1), lsPrevLabel: t('Show earlier lessons'), lsNextLabel: t('Show more lessons'), stepsLabel: t('Steps'), wordsLabel: t('Words in this lesson:'), refs: refsOf(L.id), hasRefs: refsOf(L.id).length > 0, //STUDY
           note: t('The animations are simplified to show the idea. They are not to scale, and they are no substitute for proper training.'),
           allLabel: t('All lessons'), topic: topicName(topicOf(L.id)), afterLabel: t('Next lesson'), after: lessonCard(LS.find((x) => x.id === LESSON_ORDER[(LESSON_ORDER.indexOf(L.id) + 1) % LESSON_ORDER.length])),

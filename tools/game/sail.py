@@ -19,7 +19,7 @@ P = os.path.join(ROOT, 'design', 'project', 'Main.dc.html')
 read = lambda f: open(os.path.join(HERE, f), encoding='utf-8').read().strip()
 
 GAMES = {
-    'sail': ('t, TOUCH', read('sail.js') + '\n' + read('sail_page.js') + '\nSAIL.block = sailBlock;\nreturn SAIL;'),
+    'sail': ('t, TOUCH', read('sail.js') + '\n' + read('sail_page.js') + '\nSAIL.block = sailBlock;\nSAIL.kit.exPanel = exPanel;\nreturn SAIL;'),
     'dive': ('t, K, MESH', read('dive.js') + '\nreturn DIVE;'),
 }
 os.makedirs(os.path.join(ROOT, 'game'), exist_ok=True)
@@ -30,15 +30,15 @@ for f, (args, js) in GAMES.items():
     files[f] = f'game/{f}.js?v=' + hashlib.sha1(js.encode('utf-8')).hexdigest()[:10]
 
 # the names of the exercises, for the addresses and the links under the lessons
-ask = "const w = {}; new Function('window', require('fs').readFileSync(process.argv[1], 'utf8'))(w); const S = w.SKGAME.sail((x) => x, false), W = S.exWords(null); console.log(JSON.stringify(S.exIds().map((id) => [id, W[id][0]])));"
-names = json.loads(subprocess.run(['node', '-e', ask, os.path.join(ROOT, 'game', 'sail.js')], capture_output=True, text=True, check=True).stdout)
-ex = '{ ' + ', '.join(f"{i}: t('" + n.replace("'", "\\'") + "')" for i, n in names) + ' }'
+ask = "const w = {}, fs = require('fs'), f = (p) => new Function('window', fs.readFileSync(p, 'utf8'))(w), t = (x) => x; f(process.argv[1]); f(process.argv[2]); const S = w.SKGAME.sail(t, false), D = w.SKGAME.dive(t, S.kit, null); console.log(JSON.stringify([S, D].map((G) => { const W = G.exWords(null); return G.exIds().map((id) => [id, W[id][0]]); })));"
+names = json.loads(subprocess.run(['node', '-e', ask] + [os.path.join(ROOT, 'game', f + '.js') for f in ('sail', 'dive')], capture_output=True, text=True, check=True).stdout)
+ex, dx = ['{ ' + ', '.join(f"{i}: t('" + n.replace("'", "\\'") + "')" for i, n in q) + ' }' for q in names]
 
-js = read('loader.js').replace('/*FILES*/', json.dumps(files)).replace('/*EX*/', ex)
+js = read('loader.js').replace('/*FILES*/', json.dumps(files)).replace('/*EX*/', ex).replace('/*DX*/', dx)
 s = open(P, encoding='utf-8').read()
 s = re.sub(r'/\*sail\*/.*?/\*end sail\*/\n', '', s, flags=re.S)
 anchor = '/*STUDY*/\n'
 assert s.count(anchor) == 1
 s = s.replace(anchor, '/*sail*/\n' + js + '\n/*end sail*/\n' + anchor)
 open(P, 'w', encoding='utf-8').write(s)
-print('wrote', ', '.join(f'game/{f}.js' for f in GAMES), '-', len(names), 'exercises')
+print('wrote', ', '.join(f'game/{f}.js' for f in GAMES), '-', len(names[0]), 'and', len(names[1]), 'exercises')
