@@ -169,9 +169,9 @@ CHK = {
     'dive': [
         ('Why can a ballast tank be thin, while the crew sit in a strong sphere?', ['The tank is open below, so water presses inside too', 'The tank is filled with air, which carries the load', 'The tank sits lower, where the water presses less'],
          'With equal pressure on both sides, the wall of the tank has almost nothing to carry.'),
-        ('She sinks very slowly, but the pilot wants to hang still. What helps?', ['Taking more water into the trim tank', 'Pumping some water out of the trim tank', 'Opening the valves of the ballast tanks'],
+        ('She sinks very slowly, but the pilot wants to hang still. What helps?', ['Pumping some water out of the trim tank', 'Taking more water into the trim tank', 'Opening the valves of the ballast tanks'],
          'She is a little too heavy. Less water in the trim tank makes her lighter, until weight and lift are equal.'),
-        ('How strongly does the water press at 200 m, above the pressure of the air?', ['With about 2 bar', 'With about 200 bar', 'With about 20 bar'],
+        ('How strongly does the water press at 200 m, above the pressure of the air?', ['With about 20 bar', 'With about 2 bar', 'With about 200 bar'],
          'Every 10 m adds about 1 bar, so 200 m adds about 20.'),
         ('Why may this crew come straight up, while a deep diver may not?', ['They breathe air at normal pressure', 'They carry much more oxygen along', 'They rise more slowly than a diver does'],
          'Their bodies never took up extra gas, because the pressure in the sphere did not change.'),
