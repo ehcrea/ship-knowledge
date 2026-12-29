@@ -7325,3 +7325,99 @@ xvym54	Film: {n} / 10 sn
 1dbbmvd	Su şişesini kapat
 ihw791	Şişeyi kapat
 1naj9pb	Tuşlar: ← ve → döndürür, ↑ ve ↓ ana iticileri çalıştırır, 0 onları durdurur, R ve V (ya da Page Up ve Page Down) yükseltir ve alçaltır, 1 ve 2 yana kaydırır, B havayı bırakır ya da tanklara hava basar, T ve G denge suyunu alır ve dışarı pompalar, H derinliği korur, L lambalardır, C görünümü değiştirir, F tam ekrandır, E alıştırmaları gösterir, M bir alıştırmanın nasıl yapıldığını gösterir, K su şişesini kapatır, P duraklatır, Backspace yeniden başlatır. Önce resme tıkla. Oyun kolu: sol çubuk döndürür ve ilerletir, sağ çubuk yükseltir, alçaltır ve yana kaydırır.
+1lr35u4	Bir halat koptuğunda
+13bjjmh	Gergin bir halat uzamıştır ve enerji doludur. Koparsa iki ucu da geriye savrulur ve bir uç saniyede 200 metreden hızlı gidebilir. Buna geri tepme (snap-back) denir ve öldürebilir. Halat bir makaranın çevresinden dönüyorsa ucu geniş bir yay çizerek savrulur. Tam olarak nereye gideceğini kimse söyleyemez. Bu yüzden halatlar gerginken bağlama güvertesinin tamamı tehlikeli bölge sayılır.
+1iaiblm	Bağlama güvertesinde güvende
+17dvp5j	Gergin halatlardan iyice uzak dur, üzerlerinden asla atlama ve bir halkanın içinde durma. 2015'te bir gaz tankerinde bir bağlama halatı koptu ve güvenli diye işaretlenmiş bir yerde duran bir zabiti ağır yaraladı. Çekme kuvveti, halatın dayanması gereken kuvvetin dörtte birinden azdı. Halat içten yıpranmıştı ve kılıfı hasarı gizliyordu. Bu yüzden halatlar kontrol edilir, kayıtları tutulur ve zamanında değiştirilir.
+t5pw2o	Akan sıvı
+16ofcna	Yarı dolu bir tankta gemi yatarken yüzey düz kalır, bu yüzden sıvı alçak tarafa akar. Bu, G yükselmiş gibi etki yapar ve GM küçülür. En önemlisi yüzeyin genişliğidir: ortaya konan bir perde etkinin yalnızca dörtte birini bırakır. Bu yüzden tanklar bölünür ve mümkünse ya dolu ya da boş tutulur. Açık bir araç güvertesindeki su da aynı nedenle tehlikelidir.
+uzqxuy	GZ eğrisi
+1bzd02w	Her açı için doğrultucu moment kolunu hesapla, GZ eğrisini elde edersin. Bu eğri, aşağıdaki laboratuvarda yer alan dökme yük gemisine ait: ambarlarda tahıl, güvertede tomruk var. Eğri, GM'yi gösteren bir eğimle başlar ve 34°'de en yüksektir. 57°'de yeniden sıfırdır. Oraya kadar, onu iten bir şey kalmayınca gemi geri doğrulur. Bunun ötesinde alabora olur.
+148uj98	Yavaş itiş ve ani rüzgâr
+15m87jn	Yavaşça artan rüzgâr gemiyi, doğrultucu moment kolu itişe eşit olana kadar yatırır: burada 12°. Aynı itiş aniden gelirse gemi hız kazanır ve 22°'ye kadar savrulur. Eğrinin altındaki alan, geminin karşılayabileceği enerjidir. Yeşil alan mavi alan kadar olunca durur. Bu yüzden zabitler yalnızca GM'ye değil, eğrinin tamamına bakar.
+eb19y6	Kurallar ne ister?
+cpefbm	IMO'nun stabilite kodu, yük gemilerinin eğrisi için en düşük değerleri belirler: 30°'ye kadar olan alan, 40°'ye kadar olan alan, ikisinin arasındaki alan, doğrultucu moment kolu, en yüksek noktanın açısı ve GM. Alanlar metre-radyan cinsindendir. İkinci bir kontrol, güçlü rüzgârı ve dalgalardaki yalpayı hesaba katar. Yükleme bilgisayarı gemi kalkmadan önce bunların hepsini kontrol eder.
+v30aas	Meyil mi, loll mu?
+1i4pojs	Yana yatan bir gemide meyil olabilir: ağırlık eşit dağılmamıştır. Ya da G, M'nin biraz üstündedir ve gemi, genişleyen su hattı onu tutana kadar bir yana düşer. Buna loll denir ve gemi öbür yana devrilebilir. Ağırlığı yüksek tarafa taşımak meyli giderir, ama loll durumundaki bir gemiyi alabora edebilir. Onun G'sinin alçalması gerekir: alttaki tanklar, alçak taraftan başlayarak teker teker doldurulur.
+ongi00	Boş geminin G noktasını bulmak
+1c99xox	Yüklü geminin G'sini bilmek için önce boş geminin G'sini bilmelisin. Bu yüzden tersane bir deney yapar. Sakin suda, bilinen bir ağırlık güverte boyunca yana kaydırılır. Gemi birkaç derece yatar ve uzun sarkaçlar açıyı gösterir. Bu, GM'yi verir. Teknenin şekli M'nin yüksekliğini verir; aradaki fark, G'nin omurgadan yüksekliğidir.
+admfzb	Gergin halat
+1ccs378	Halat kopar
+i0y34	200 m/s'den hızlı
+1enpjgk	Tüm güverte: tehlike
+1ikcvtr	Halkada durma
+c23b2v	Üzerinden atlama
+3e40a5	İçten yıpranmış
+ad1acu	Tek geniş tank
+162syhd	G yükselmiş gibi olur
+1b0hfa2	Perdeyle bölünmüş
+9w5fvl	Yalnızca dörtte biri kalır
+yavtz4	En büyük GZ 34°'de
+h55xl8	57°'de sıfır
+bu0k4u	Ötesinde alabora olur
+zda5kr	Eğim GM'dir
+1n1quur	Yavaş itiş: 12°'de durur
+17usc1k	Ani itiş: 22°
+18yuorz	30°'ye kadar alan: 0,055
+19wrrq7	40°'ye kadar alan: 0,090
+1b3jhec	30° ile 40° arası: 0,030
+1hzvd2u	GZ en az 0,20 m
+10rx0gp	En yüksek: 25° ya da üstü
+zgeclb	GM en az 0,15 m
+9g2227	Meyil: ağırlık bir yanda
+smlopy	Ağırlığı dengele
+113dmn1	Loll: G, M'nin üstünde
+xfi3l8	Alt tankları doldur, G insin
+15e3zwy	w ağırlığını d kadar kaydır
+1x8je8b	φ açısını oku
+bid0rc	GM = w·d ÷ (Δ·tan φ)
+eq6e8a	KG = KM − GM
+gmwz1	IMO MSC.1/Circ.1619
+2yp7z3	Bağlama düzenlerinin tasarımı için kılavuz: bağlama alanları olası geri tepme bölgesi sayılır.
+knscnx	MAIB raporu 13/2017
+y0r4b0	2015'te bir gaz tankerinde bağlama halatıyla yaşanan kaza ve ondan çıkarılan dersler.
+dy8fey	Halatlar geriliyor. Bağlama güvertesinin hangi bölümü tehlikelidir?
+dne9a5	Nerede durursan dur, tamamı
+1xnvm1p	Yalnızca halatın tam altındaki şerit
+6ehx5n	Yalnızca rıhtıma en yakın taraf
+1tc2i2h	Kopan halat geriye savrulur ve bir makaranın çevresinde ucu geniş bir yay çizer. Tam olarak nereye gideceğini kimse söyleyemez.
+1t06wvn	Bir bağlama halatı dışarıdan sağlam görünüyor. Neden yine de erken kopabilir?
+9vsn7c	Kılıfının içinde yıpranmış olabilir
+15nf3u	Yaşlandıkça güçlenir ve sertleşir
+1wky7y7	Yüzdüğü için hiç yeterince ıslanmaz
+wvy909	Bükülme ve çekilme, içteki lifleri kimsenin göremediği yerde yıpratır. Bu yüzden kullanımı kaydedilir ve halat zamanında değiştirilir.
+zcarmp	Geniş bir tank yarı dolu. Serbest yüzey etkisini en çok ne azaltır?
+1s9xchm	Tankı alçaltan bir tavan
+1ckr204	Aynı ağırlıkta, daha koyu kıvamlı bir sıvı
+19nydrr	Genişliğini ikiye bölen bir perde
+nsjnio	En çok genişlik önemlidir. İki yarının toplam etkisi, tek geniş tankın etkisinin yalnızca dörtte biridir.
+b36pb4	Rüzgâr bir gemiyi yavaşça 12°'ye yatırıyor. Aynı itiş birden gelirse ne olur?
+1e997ha	Yine 12°'de durur, sadece daha çabuk
+1j0vcbj	Önce 12°'yi epeyce aşar
+1xks8c5	12°'nin epeyce altında kalır
+1m92yc	Yolda hız kazanır ve eğri bu enerjiyi karşılayana kadar yatmayı sürdürür.
+y5oetn	GZ eğrisinin neresinde gemi artık geri doğrulmaz?
+k6gpen	Yeniden sıfıra düştüğü yerde
+7mtwwa	En yüksek olduğu yerde
+57f2xk	Daha yavaş artmaya başladığı yerde
+r5ilaf	Oraya kadar biraz doğrultucu moment kolu kalır. Ötesinde aynı iki kuvvet gemiyi devirir.
+1x3wnkk	G, M'nin biraz üstünde ve gemi sancağa yatıyor. Mürettebat önce ne yapar?
+sp42ue	Sancak tarafındaki alt tankı doldurur
+19uc9hn	Ağırlığı iskele tarafına taşır
+1fo9xjl	İskele tarafındaki alt tankı doldurur
+72eces	G'nin alçalması gerekir. Yüksek taraftaki ağırlık gemiyi iskeleye devirebilir ve gemi alabora olabilir.
+2tqjtf	Tersane boş geminin G noktasını nasıl bulur?
+1etcc4e	Ağırlık kaydırıp açıyı ölçer
+17rmfg2	Gemiyi kuru havuzda tartar
+127pdjh	Draft işaretlerini okur
+1iumk5g	Yatma açısı GM'yi, teknenin şekli de M'nin yüksekliğini verir. Aradaki fark G'nin yüksekliğidir.
+18r1sce	Metre-radyan
+1wfelgn	GZ eğrisinin altındaki alanın birimi: metre çarpı açı. Bir radyan 57,3°'dir.
+wge7d7	Geri tepme (snap-back)
+bjwywx	Yük altında kopan bir halatın savrulması. İki uç da büyük bir kuvvetle geriye fırlar ve öldürebilir. Bu yüzden herkes gergin halatlardan uzak durur.
+13h9aux	Serbest yüzey etkisi
+yzlt13	Gemi yatınca yarı dolu bir tanktaki sıvı alçak tarafa akar. Bu, ağırlık merkezi yükselmiş gibi gemiyi daha az dengeli yapar.
+j04jry	Loll açısı
+v5c9sb	Ağırlık merkezi metasantrın biraz üstündeyken geminin yana yatıp durduğu açı. Gemi öbür yana devrilebilir. Çözüm ağırlığı aşağı indirmektir, yüksek tarafa taşımak değil.
+94h4z1	Meyil deneyi
+2gk1n8	Sakin suda yapılan bir deney: bilinen bir ağırlık güverte boyunca yana kaydırılır ve küçük yatma açısı ölçülür. Boş geminin ağırlık merkezinin yüksekliğini verir.

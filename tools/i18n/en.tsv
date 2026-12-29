@@ -15,6 +15,10 @@ j9qrbg	The head line leads forward from the bow and the stern line aft from the 
 ey8ddq	Breast lines run almost straight across to the quay. They keep the ship close in when wind or current tries to push it off.
 19ygd1n	All fast, and kept tended
 108vg56	With every line fast the ship is held in all directions, even when the wind blows it off the quay. The crew keep checking the lines, because the ship rises and falls with the tide and with loading.
+1lr35u4	When a line breaks
+13bjjmh	A tight line is stretched and full of energy. If it breaks, both ends whip back, and an end can go faster than 200 metres a second. This is called snap-back, and it can kill. Where the line runs around a roller, its end swings in a wide arc. Nobody can say exactly where it will go, so the whole mooring deck counts as a danger zone while lines are tight.
+1iaiblm	Safe on the mooring deck
+17dvp5j	Keep well away from tight lines, and never step over one or stand in a loop. In 2015 a mooring line broke on a gas tanker and badly hurt an officer, in a place that was marked as safe. The pull was less than a quarter of what the line was made for. It had worn out inside, where its cover hid the damage. So lines are checked, recorded and replaced in time.
 1gtw93a	Docking
 1294oqc	Slow approach
 otljx8	The ship comes towards the berth at dead slow speed, at a small angle, with the bow pointing in. A big ship cannot stop quickly, and it cannot move sideways on its own rudder.
@@ -83,6 +87,18 @@ wfqhs6	The righting lever
 30t43j	Weight down through G and buoyancy up through B now act along two different lines. Together they turn the ship back upright. The distance between the two lines is the righting lever, GZ. The height of M above G, the metacentric height GM, shows how strongly the ship comes back.
 2xsslg	G too high
 1cy0rc4	Heavy weights stacked high, such as deck cargo or ice on the superstructure, raise G. Once G is above M, the same two forces turn the ship further over instead of back, and she can capsize. Loose liquid sloshing in half-full tanks has a similar effect. That is why heavy cargo goes low, and the officers check the stability before sailing.
+t5pw2o	Liquid that runs
+16ofcna	In a half-full tank the surface stays level while the ship leans, so the liquid runs to the low side. This works as if G had risen, and GM gets smaller. The breadth of the surface matters most: a wall down the middle leaves only a quarter of the effect. That is why tanks are divided, and kept full or empty where possible. Water on an open car deck is dangerous for the same reason.
+uzqxuy	The GZ curve
+1bzd02w	Work out the righting lever for every angle, and you get the GZ curve. This one is for the bulk carrier in the lab below, with grain in the holds and logs on deck. It starts with a slope that shows GM, and it is highest at 34°. At 57° it is back to zero. Up to there, she comes back when nothing pushes her any more. Beyond it, she capsizes.
+148uj98	A slow push and a gust
+15m87jn	Wind that grows slowly heels her until the righting lever is as large as the push: 12° here. If the same push comes suddenly, she picks up speed and swings on, to 22°. The area under the curve is the energy she can take up. She stops when the green area is as large as the blue one. So officers look at the whole curve and not only at GM.
+eb19y6	What the rules ask
+cpefbm	The IMO stability code sets lowest values for the curve of a cargo ship: the area up to 30°, the area up to 40°, the area between the two, the righting lever, the angle of its highest point, and GM. Areas are in metre-radians. A second check counts with strong wind and rolling in waves. The loading computer tests all this before the ship sails.
+v30aas	List or loll?
+1i4pojs	A ship that leans may have a list: weight that is not evenly spread. Or G lies just above M, and she falls to one side until the wider waterline holds her. That is a loll, and she may flop over to the other side. Moving weight to the high side cures a list, but it can capsize a ship with a loll. She needs G lower: fill low tanks one at a time, starting on the low side.
+ongi00	Finding G of an empty ship
+1c99xox	To know G with cargo, you must first know G of the empty ship. So the shipyard does a test. In calm water, a known weight is moved across the deck. The ship leans a few degrees, and long pendulums show the angle. That gives GM. The shape of the hull gives the height of M, and what is left is the height of G above the keel.
 166m0x	How a jack-up rig works
 mwjrqx	Towed to the site
 ugub4w	A jack-up drilling rig has no engines to sail far. Tugs tow it to the drilling site like a barge, with its legs raised high above the floating hull.
@@ -1499,6 +1515,37 @@ pzc9rt	Master may be on shore
 2adqos	Rope in the propeller
 1b4zjqj	Person in the water
 4g5w6q	Cyber attack
+admfzb	Tight line
+1ccs378	It breaks
+i0y34	Faster than 200 m/s
+1enpjgk	Whole deck: danger
+1ikcvtr	Never in a loop
+c23b2v	Not over a tight line
+3e40a5	Worn out inside
+ad1acu	One wide tank
+162syhd	Works as if G rises
+1b0hfa2	Divided by a wall
+9w5fvl	Only a quarter is left
+yavtz4	Largest GZ at 34°
+h55xl8	Zero at 57°
+bu0k4u	Beyond this she capsizes
+zda5kr	The slope is GM
+1n1quur	Slow push: she stops at 12°
+17usc1k	Sudden push: 22°
+18yuorz	Area up to 30°: 0.055
+19wrrq7	Area up to 40°: 0.090
+1b3jhec	From 30° to 40°: 0.030
+1hzvd2u	GZ of 0.20 m or more
+10rx0gp	Highest at 25° or more
+zgeclb	GM of 0.15 m or more
+9g2227	List: weight on one side
+smlopy	Even out the weight
+113dmn1	Loll: G above M
+xfi3l8	Fill low tanks to lower G
+15e3zwy	Move weight w by d
+1x8je8b	Read the angle φ
+bid0rc	GM = w·d ÷ (Δ·tan φ)
+eq6e8a	KG = KM − GM
 zbzpc1	The {ship} is shorter than a bus ({len}).
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
@@ -1715,6 +1762,10 @@ rhip1p	COLREGs 1972, Part C, Rules 20 to 31
 loxwa2	Sound and light signals.
 1j4znk1	OCIMF, Mooring Equipment Guidelines (MEG4)
 mnuinh	Design and safe use of mooring lines, winches and fittings.
+gmwz1	IMO MSC.1/Circ.1619
+2yp7z3	Guidelines on the design of mooring arrangements: mooring areas count as possible snap-back zones.
+knscnx	MAIB report 13/2017
+y0r4b0	The accident with the mooring line on a gas tanker in 2015, and what was learned from it.
 utch6f	SOLAS, Chapter III
 1bfnuqo	Life-saving appliances and arrangements.
 1a8jyvs	LSA Code
@@ -2831,6 +2882,16 @@ ivxoql	Each line may stay on the same bollard for only a few hours
 1h4japd	The ship rises and falls with the tide and with loading
 fzipd6	The propeller keeps turning and pushes her along the quay
 d2isl0	As the ship moves up and down, lines go slack or too tight, so they must be tended.
+dy8fey	Lines are being pulled tight. Which part of the mooring deck is dangerous?
+dne9a5	All of it, wherever you stand
+1xnvm1p	Only the strip right under the line
+6ehx5n	Only the side nearest to the quay
+1tc2i2h	A line that breaks whips back, and around a roller its end swings in a wide arc. Nobody can say exactly where it will go.
+1t06wvn	A mooring line looks good from outside. Why can it still break too soon?
+9vsn7c	It can be worn out inside its cover
+15nf3u	It gets stronger and stiffer with age
+1wky7y7	It floats, so it never gets wet enough
+wvy909	Bending and pulling wear out the fibres inside, where nobody can see them. So its use is recorded and it is replaced in time.
 1ashd56	Why does a big ship need help to move sideways onto a berth?
 1gjcf6b	Her engine cannot go astern near a quay
 iebxaf	Her rudder cannot push her sideways
@@ -2998,6 +3059,31 @@ ftmj65	More of the hull goes under water on the low side, so B moves that way.
 1o8k1nj	The ship comes upright faster
 1oxfycf	The ship sinks deeper but stays upright
 16ewdp9	With G above M, weight and buoyancy turn the ship further over instead of back.
+zcarmp	A wide tank is half full. What takes away most of the free surface effect?
+1s9xchm	A roof that makes the tank less high
+1ckr204	A thicker liquid that is just as heavy
+19nydrr	A wall that splits its breadth in two
+nsjnio	The breadth counts most. Two halves together have only a quarter of the effect of one wide tank.
+b36pb4	The wind heels a ship slowly to 12°. What happens if the same push comes all at once?
+1e997ha	She stops at 12°, only sooner
+1j0vcbj	She first swings well past 12°
+1xks8c5	She stays well below 12°
+1m92yc	She picks up speed on the way and swings on, until the curve has taken up that energy.
+y5oetn	Where on the GZ curve does the ship no longer come back upright?
+k6gpen	Where it falls back to zero
+7mtwwa	Where it is at its highest
+57f2xk	Where it starts to grow slower
+r5ilaf	Until there, some righting lever is left. Beyond it, the same two forces turn her over.
+1x3wnkk	G lies just above M, and the ship leans to starboard. What does the crew do first?
+sp42ue	Fill a low tank on the starboard side
+19uc9hn	Move weight across to the port side
+1fo9xjl	Fill a low tank on the port side
+72eces	She needs G lower. Weight on the high side can make her flop over to port, and she may capsize.
+2tqjtf	How does a shipyard find G of the empty ship?
+1etcc4e	It moves a weight and measures the heel
+17rmfg2	It weighs her in the dry dock
+127pdjh	It reads her draught marks
+1iumk5g	The heel gives GM, and the shape of the hull gives the height of M. The difference is the height of G.
 fh41aj	How does a jack-up rig get to a new drilling site?
 cz40ku	It sails on its own engines
 p4f8ke	It walks on its legs
@@ -3556,6 +3642,8 @@ weuldg	GZ
 1whxuqo	The righting lever: the sideways distance between weight and buoyancy when the ship is heeled. Like the arm of a seesaw, a longer one turns her back harder.
 7zi9eg	Free surface
 1dzk1m9	Liquid sloshing in a half-full tank moves to the low side and works like a higher G.
+18r1sce	Metre-radian
+1wfelgn	The unit of the area under the GZ curve: metres times angle. One radian is 57.3°.
 11p7q0p	Buoyancy along the ship
 5tsrnl	The water pushes up on every metre of the bottom. Where the ship floats deeper, it pushes harder.
 ixw06h	Shear force
@@ -5499,6 +5587,14 @@ x3adca	A ship that can do some or all of her work without people, to a greater o
 18pylx4	Putting what several sensors see together into one picture, so that each makes up for what another misses.
 mlq9l	Safe state (fallback state)
 1g8wcvk	What an autonomous ship does, by a plan made beforehand, when she can no longer work within her limits. For example, she slows down, holds her place or anchors.
+wge7d7	Snap-back
+bjwywx	The whip of a rope that breaks under load. Both ends fly back with great force and can kill, so everyone keeps away from tight lines.
+13h9aux	Free surface effect
+yzlt13	Liquid in a half-full tank runs to the low side when the ship leans. This makes her less stable, as if her centre of gravity had risen.
+j04jry	Angle of loll
+v5c9sb	The angle at which a ship comes to rest when her centre of gravity lies just above the metacentre. She can flop over to the other side. The cure is to bring weight lower, not to move it to the high side.
+94h4z1	Inclining experiment
+2gk1n8	A test in calm water: a known weight is moved across the deck and the small heel is measured. It gives the height of the centre of gravity of the empty ship.
 # ship capricorn
 16hn1xl	Multi-purpose
 754h93	Multi-purpose ship “Capricorn”

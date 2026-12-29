@@ -160,6 +160,8 @@ REFS = {
     ],
     'mooring': [
         ('OCIMF, Mooring Equipment Guidelines (MEG4)', 'Design and safe use of mooring lines, winches and fittings.'),
+        ('IMO MSC.1/Circ.1619', 'Guidelines on the design of mooring arrangements: mooring areas count as possible snap-back zones.'),
+        ('MAIB report 13/2017', 'The accident with the mooring line on a gas tanker in 2015, and what was learned from it.'),
     ],
     'lifeboats': [
         ('SOLAS, Chapter III', 'Life-saving appliances and arrangements.'),

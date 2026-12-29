@@ -109,3 +109,52 @@ def install(lid, after, svg, css, entry, labels_js, n):
     s = re.sub(r"(const LESSON_N = \{[^}]*?)( \};)", r'\1, %s: %d\2' % (lid, n), s, count=1)
     open(P, 'w', encoding='utf-8').write(s)
     print(lid, 'lesson written')
+
+
+def scene_css(sel, pfx, first, last, n):
+    """Extra scenes that cover the older picture of a hand-written lesson: each shows only in its own step."""
+    return (','.join(f'{sel} .o{k}' for k in range(first, last + 1)) + ',' + f'{sel} .{pfx}-sc{{opacity:0}}'
+            + ','.join(f'{sel}.c{k} .{pfx}-s{k}' for k in range(first, last + 1)) + '{opacity:1}'
+            + ''.join(f'{sel}.c{k} .o{k}{{animation:an-fade .9s ease-out var(--d,0s) both}}' for k in range(first, last + 1)))
+
+
+def extend(lid, svg, css, steps, labels_js, terms, n, ms=None, words=()):
+    """Add steps to a hand-written lesson: scenes at the end of its drawing, CSS, steps, labels, glossary words, step count.
+
+    Everything sits between X:<lid> markers, so running a script again replaces it."""
+    s = open(P, encoding='utf-8').read()
+    a, b = f'/*X:{lid}*/', f'/*end X:{lid}*/'
+    ha, hb = f'<!--X:{lid}-->', f'<!--end X:{lid}-->'
+
+    def drop(t, x, y):
+        while x in t:
+            i = t.index(x)
+            t = t[:i] + t[t.index(y, i) + len(y):]
+        return t
+    s = drop(drop(s, ha, hb), a, b)
+    i = s.index('{{an.is.%s}}' % lid)
+    j = s.index('</svg>', i)
+    s = s[:j] + ha + svg + hb + s[j:]
+    j = s.index('</style>', s.index('<style id="sklearn">'))
+    s = s[:j] + a + css + b + s[j:]
+    i = s.index("{ id: '%s', cls" % lid, s.index('function lessonsData(){'))
+    line = s[i:s.index('\n', i)]
+    new = line
+    if ms:
+        new = re.sub(r'ms: \d+', f'ms: {ms}', new)
+    have = re.search(r'words: \[(.*?)\]', new).group(1)
+    add = [w for w in words if f"'{w}'" not in have]
+    if add:
+        new = new.replace(have, have + ''.join(f", '{w}'" for w in add), 1)
+    s = s[:i] + new + s[i + len(line):]
+    j = s.index('] }', i)
+    s = s[:j].rstrip() + a + ',\n      ' + ',\n      '.join(steps) + b + s[j:]
+    e = s.index(' };\n}\n', s.index('function anLabels(){'))
+    body = s[:e].rstrip()
+    s = body + a + ('' if _ends_comma(body) else ',') + '\n    ' + labels_js + ',' + b + s[e:]
+    e = s.index('\n];', s.index('const GLOSS = ['))
+    body = s[:e].rstrip()
+    s = body + a + ('' if _ends_comma(body) else ',') + '\n  ' + '\n  '.join(terms) + b + s[e:]
+    s = re.sub(r'(const LESSON_N = \{[^}]*?\b%s: )\d+' % lid, r'\g<1>%d' % n, s, count=1)
+    open(P, 'w', encoding='utf-8').write(s)
+    print(lid, 'lesson extended to', n, 'steps')
