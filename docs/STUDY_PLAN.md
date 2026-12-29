@@ -277,7 +277,7 @@ Hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claud
 
 Hobbyists 9, high school 8 (8.5 after the correction), bachelor 8 out of 10; again by Claude, not by an independent expert. Two questions in the submersible lesson marked a wrong answer as right. They are corrected, and the tests now hold a list of right answers that a sum or a direction decides.
 
-- **Still open:** more depth in the other 16 lessons with only four steps; weather routing and piracy; a check by a ship's officer or lecturer and by native speakers.
+- **Still open:** more depth in the other 16 lessons with only four steps; piracy; a check by a ship's officer or lecturer and by native speakers.
 
 ## Added after that review: stability and snap-back
 
@@ -297,6 +297,16 @@ Built 29 December 2026: a lesson of nine steps on watches, the body clock, six o
 - **Left out:** the exceptions to the hours of rest that a flag state may allow.
 - **Test:** `tools/tests/watch.test.mjs`.
 - **Still open:** a ship's officer should read the lesson; native speakers should read the terms, above all near miss, microsleep and safety management system.
+
+## Added after that: weather and the route
+
+Built 29 December 2026: a lesson of nine steps on the best way across, the great circle, the weather map, wind and waves, heavy weather, tropical storms, how sure a forecast is, a loss in 2015, and the choices a master has. It has five check questions, five worked examples, four formulas and seven glossary words.
+
+- **Sources:** Met Office (Beaufort scale, wind around lows and highs), NOAA Mariners Weather Log of April 2006 (highest wave), IMO MSC.1/Circ.1228 and A.528(13), NTSB MAR-17/01 (the loss; the ship is not named). The forecast errors of 2025 come from a news article on the NHC report, because the NHC site refuses automated reading.
+- **Simplified:** adding the speed of a storm to its wind is a rough sum; the two routes of step 1 are made up; the map of step 8 is a sketch. The lesson says so.
+- **Left out:** the "1-2-3 rule" for hurricanes, which the NHC no longer endorses according to search results from its own guide; and fuel savings by weather routeing, because the sources differ a lot.
+- **Test:** `tools/tests/weather.test.mjs`.
+- **Still open:** a ship's officer should read the lesson; native speakers should read the terms, above all weather routeing, significant wave height and dangerous semicircle.
 
 ## Not planned
 
