@@ -7325,3 +7325,99 @@ xvym54	Film: {n} von 10 s
 1dbbmvd	Wasserflasche schließen
 ihw791	Flasche zu
 1naj9pb	Tasten: ← und → drehen, ↑ und ↓ steuern die Hauptantriebe, 0 stoppt sie, R und V (oder Bild auf und Bild ab) steigen und sinken, 1 und 2 versetzen das Boot seitwärts, B lässt die Luft heraus oder bläst die Tanks leer, T und G nehmen Regelwasser auf und pumpen es ab, H hält die Tiefe, L schaltet die Lampen, C wechselt die Ansicht, F ist Vollbild, E zeigt die Übungen, M zeigt, wie eine Übung geht, K schließt eine Wasserflasche, P macht eine Pause, die Rücktaste beginnt neu. Klicke zuerst auf das Bild. Controller: Der linke Stick dreht und fährt, der rechte steigt, sinkt und fährt seitwärts.
+1lr35u4	Wenn eine Leine bricht
+13bjjmh	Eine straffe Leine ist gedehnt und voller Energie. Bricht sie, schlagen beide Enden zurück, und ein Ende kann schneller als 200 Meter pro Sekunde werden. Das heißt Snap-back und kann tödlich sein. Läuft die Leine um eine Rolle, schwingt ihr Ende in einem weiten Bogen. Niemand kann genau sagen, wohin es fliegt. Deshalb gilt das ganze Festmacherdeck als Gefahrenzone, solange Leinen straff sind.
+1iaiblm	Sicher auf dem Festmacherdeck
+17dvp5j	Halte dich weit weg von straffen Leinen, steig nie über eine hinweg und stell dich nie in eine Schlinge. 2015 brach auf einem Gastanker eine Festmacherleine. Ein Offizier wurde schwer verletzt, an einer Stelle, die als sicher markiert war. Der Zug war kleiner als ein Viertel dessen, wofür die Leine gebaut war. Sie war innen verschlissen, und ihr Mantel verdeckte den Schaden. Deshalb werden Leinen geprüft, erfasst und rechtzeitig ersetzt.
+t5pw2o	Flüssigkeit, die wegläuft
+16ofcna	In einem halbvollen Tank bleibt die Oberfläche waagerecht, während sich das Schiff neigt. Die Flüssigkeit läuft also zur tiefen Seite. Das wirkt, als wäre G gestiegen, und GM wird kleiner. Am meisten zählt die Breite der Oberfläche: Eine Wand in der Mitte lässt nur ein Viertel der Wirkung übrig. Deshalb werden Tanks geteilt und möglichst voll oder leer gehalten. Wasser auf einem offenen Autodeck ist aus demselben Grund gefährlich.
+uzqxuy	Die GZ-Kurve
+1bzd02w	Berechne den aufrichtenden Hebelarm für jeden Winkel, und du erhältst die GZ-Kurve. Diese gehört zum Massengutfrachter im Labor unten, mit Getreide in den Laderäumen und Rundholz an Deck. Sie beginnt mit einer Steigung, die GM zeigt, und ist bei 34° am höchsten. Bei 57° ist sie wieder null. Bis dahin richtet sich das Schiff wieder auf, wenn nichts mehr drückt. Darüber hinaus kentert es.
+148uj98	Langsamer Druck und eine Bö
+15m87jn	Wind, der langsam zunimmt, neigt das Schiff, bis der aufrichtende Hebelarm so groß ist wie der Druck: hier 12°. Kommt derselbe Druck plötzlich, nimmt das Schiff Schwung auf und neigt sich weiter bis 22°. Die Fläche unter der Kurve ist die Energie, die es aufnehmen kann. Es stoppt, wenn die grüne Fläche so groß ist wie die blaue. Deshalb schauen Offiziere auf die ganze Kurve und nicht nur auf GM.
+eb19y6	Was die Regeln verlangen
+cpefbm	Der Stabilitätscode der IMO legt Mindestwerte für die Kurve eines Frachtschiffs fest: die Fläche bis 30°, die Fläche bis 40°, die Fläche dazwischen, den aufrichtenden Hebelarm, den Winkel des höchsten Punkts und GM. Flächen stehen in Meterradiant. Eine zweite Prüfung rechnet mit starkem Wind und Rollen im Seegang. Der Ladungsrechner prüft das alles, bevor das Schiff ausläuft.
+v30aas	Schlagseite oder Loll?
+1i4pojs	Ein Schiff, das schief liegt, kann Schlagseite haben: Das Gewicht ist ungleich verteilt. Oder G liegt knapp über M, und das Schiff fällt zu einer Seite, bis die breitere Wasserlinie es hält. Das heißt Loll, und das Schiff kann zur anderen Seite umschlagen. Gewicht zur hohen Seite zu bringen behebt Schlagseite, kann ein Schiff mit Loll aber zum Kentern bringen. Hier muss G tiefer: Fülle tiefe Tanks einen nach dem anderen und beginne auf der tiefen Seite.
+ongi00	G des leeren Schiffs finden
+1c99xox	Um G mit Ladung zu kennen, musst du zuerst G des leeren Schiffs kennen. Dafür macht die Werft einen Versuch. In ruhigem Wasser wird ein bekanntes Gewicht quer über das Deck verschoben. Das Schiff neigt sich um ein paar Grad, und lange Pendel zeigen den Winkel. Das ergibt GM. Die Form des Rumpfs ergibt die Höhe von M, und was übrig bleibt, ist die Höhe von G über dem Kiel.
+admfzb	Straffe Leine
+1ccs378	Sie bricht
+i0y34	Schneller als 200 m/s
+1enpjgk	Ganzes Deck: Gefahr
+1ikcvtr	Nie in eine Schlinge
+c23b2v	Nicht übersteigen
+3e40a5	Innen verschlissen
+ad1acu	Ein breiter Tank
+162syhd	Wirkt, als stiege G
+1b0hfa2	Durch eine Wand geteilt
+9w5fvl	Nur ein Viertel bleibt
+yavtz4	Größtes GZ bei 34°
+h55xl8	Null bei 57°
+bu0k4u	Danach kentert das Schiff
+zda5kr	Die Steigung ist GM
+1n1quur	Langsam: Stopp bei 12°
+17usc1k	Plötzlich: 22°
+18yuorz	Fläche bis 30°: 0,055
+19wrrq7	Fläche bis 40°: 0,090
+1b3jhec	Von 30° bis 40°: 0,030
+1hzvd2u	GZ mindestens 0,20 m
+10rx0gp	Höchster Wert ab 25°
+zgeclb	GM mindestens 0,15 m
+9g2227	Schlagseite: Last seitlich
+smlopy	Gewicht ausgleichen
+113dmn1	Loll: G über M
+xfi3l8	Tiefe Tanks füllen: G sinkt
+15e3zwy	Gewicht w um d verschieben
+1x8je8b	Winkel φ ablesen
+bid0rc	GM = w·d ÷ (Δ·tan φ)
+eq6e8a	KG = KM − GM
+gmwz1	IMO MSC.1/Circ.1619
+2yp7z3	Richtlinien für die Gestaltung von Festmacheinrichtungen: Festmachbereiche gelten als mögliche Snap-back-Zonen.
+knscnx	MAIB-Bericht 13/2017
+y0r4b0	Der Unfall mit der Festmacherleine auf einem Gastanker 2015 und was daraus gelernt wurde.
+dy8fey	Leinen werden straff gezogen. Welcher Teil des Festmacherdecks ist gefährlich?
+dne9a5	Das ganze, egal wo du stehst
+1xnvm1p	Nur der Streifen direkt unter der Leine
+6ehx5n	Nur die Seite, die dem Kai am nächsten ist
+1tc2i2h	Eine Leine, die bricht, schlägt zurück, und um eine Rolle schwingt ihr Ende in einem weiten Bogen. Niemand kann genau sagen, wohin es fliegt.
+1t06wvn	Eine Festmacherleine sieht von außen gut aus. Warum kann sie trotzdem zu früh brechen?
+9vsn7c	Sie kann in ihrem Mantel verschlissen sein
+15nf3u	Sie wird mit dem Alter stärker und steifer
+1wky7y7	Sie schwimmt und wird daher nie nass genug
+wvy909	Biegen und Ziehen verschleißen die Fasern innen, wo sie niemand sieht. Deshalb wird ihr Einsatz erfasst und sie wird rechtzeitig ersetzt.
+zcarmp	Ein breiter Tank ist halb voll. Was nimmt am meisten von der Wirkung der freien Oberfläche weg?
+1s9xchm	Eine Decke, die den Tank niedriger macht
+1ckr204	Eine zähere Flüssigkeit, die gleich schwer ist
+19nydrr	Eine Wand, die die Breite halbiert
+nsjnio	Am meisten zählt die Breite. Zwei Hälften haben zusammen nur ein Viertel der Wirkung eines breiten Tanks.
+b36pb4	Der Wind neigt ein Schiff langsam auf 12°. Was passiert, wenn derselbe Druck auf einmal kommt?
+1e997ha	Es stoppt bei 12°, nur früher
+1j0vcbj	Es schwingt zuerst weit über 12° hinaus
+1xks8c5	Es bleibt deutlich unter 12°
+1m92yc	Es nimmt unterwegs Schwung auf und neigt sich weiter, bis die Kurve diese Energie aufgenommen hat.
+y5oetn	Wo auf der GZ-Kurve richtet sich das Schiff nicht mehr auf?
+k6gpen	Wo sie auf null zurückfällt
+7mtwwa	Wo sie am höchsten ist
+57f2xk	Wo sie langsamer zu steigen beginnt
+r5ilaf	Bis dahin bleibt etwas aufrichtender Hebelarm übrig. Danach drehen dieselben zwei Kräfte das Schiff um.
+1x3wnkk	G liegt knapp über M, und das Schiff neigt sich nach Steuerbord. Was tut die Besatzung zuerst?
+sp42ue	Einen tiefen Tank an Steuerbord füllen
+19uc9hn	Gewicht nach Backbord bringen
+1fo9xjl	Einen tiefen Tank an Backbord füllen
+72eces	G muss tiefer. Gewicht auf der hohen Seite kann das Schiff nach Backbord umschlagen lassen, und es kann kentern.
+2tqjtf	Wie findet eine Werft G des leeren Schiffs?
+1etcc4e	Sie verschiebt ein Gewicht und misst die Neigung
+17rmfg2	Sie wiegt das Schiff im Trockendock
+127pdjh	Sie liest die Tiefgangsmarken ab
+1iumk5g	Die Neigung ergibt GM, und die Form des Rumpfs ergibt die Höhe von M. Der Unterschied ist die Höhe von G.
+18r1sce	Meterradiant
+1wfelgn	Die Einheit der Fläche unter der GZ-Kurve: Meter mal Winkel. Ein Radiant ist 57,3°.
+wge7d7	Snap-back (zurückschlagende Leine)
+bjwywx	Das Zurückschlagen einer Leine, die unter Last bricht. Beide Enden fliegen mit großer Kraft zurück und können töten. Deshalb halten sich alle von straffen Leinen fern.
+13h9aux	Wirkung der freien Oberfläche
+yzlt13	Flüssigkeit in einem halbvollen Tank läuft zur tiefen Seite, wenn sich das Schiff neigt. Dadurch wird es weniger stabil, als wäre sein Schwerpunkt gestiegen.
+j04jry	Loll-Winkel
+v5c9sb	Der Winkel, bei dem ein Schiff zur Ruhe kommt, wenn sein Schwerpunkt knapp über dem Metazentrum liegt. Es kann zur anderen Seite umschlagen. Abhilfe schafft Gewicht weiter unten, nicht auf der hohen Seite.
+94h4z1	Krängungsversuch
+2gk1n8	Ein Versuch in ruhigem Wasser: Ein bekanntes Gewicht wird quer über das Deck verschoben und die kleine Neigung gemessen. Er ergibt die Höhe des Schwerpunkts des leeren Schiffs.

@@ -273,7 +273,20 @@ Built 27 December 2026, as session 3 of [PLAN_NEW_ENERGY.md](PLAN_NEW_ENERGY.md)
 
 Hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claude, not by an independent expert. Four statements were wrong or misleading and are corrected: a radar transponder answers X-band radar only; fishing vessels must not hinder anyone in a narrow channel (Rule 9 (c)); the 7 seconds between waves belong to 16 knots, not 8; VHF reaches about 15 to 20 miles between two large ships, not 20 to 30. The tests now check all four.
 
-- **Still open:** more depth in the 17 lessons with only four steps, above all stability; crew fatigue, weather and safety management; a check by a ship's officer or lecturer and by native speakers.
+## Content review of 28 December 2026
+
+Hobbyists 9, high school 8 (8.5 after the correction), bachelor 8 out of 10; again by Claude, not by an independent expert. Two questions in the submersible lesson marked a wrong answer as right. They are corrected, and the tests now hold a list of right answers that a sum or a direction decides.
+
+- **Still open:** more depth in the other 16 lessons with only four steps; crew fatigue, weather and safety management; a check by a ship's officer or lecturer and by native speakers.
+
+## Added after that review: stability and snap-back
+
+Built 29 December 2026. The stability lesson went from four steps to ten: free surface, the GZ curve, a slow push and a gust, the criteria of the IS Code, list or loll, and the inclining experiment. The mooring lesson went from five steps to seven: what happens when a line breaks, and staying safe on the mooring deck. Seven check questions and four glossary words are new.
+
+- **The numbers:** the curve is that of the lab's own ship with its preset "Grain and logs on deck", so a visitor can find it again there.
+- **Sources for snap-back:** MAIB report 13/2017 and IMO MSC.1/Circ.1619 and 1620.
+- **Left out:** the wind pressure of the weather criterion, because we could not read it in the IMO text; and when to fill the tank on the high side of a ship with a loll, because sources differ.
+- **Test:** `tools/tests/stability.test.mjs`.
 
 ## Not planned
 

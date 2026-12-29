@@ -49,6 +49,11 @@ const FACTS = [
   ['cargo', 'Too much cargo in the middle', 'Sagging'],
   ['lights', 'At night you see only another ship', 'Her port side'],
   ['lights', 'You hear one short blast', 'Turning to starboard'],
+  ['stability', 'A wide tank is half full', 'A wall that splits its breadth in two'],
+  ['stability', 'The wind heels a ship slowly', 'She first swings well past 12°'],
+  ['stability', 'Where on the GZ curve', 'Where it falls back to zero'],
+  ['stability', 'G lies just above M', 'Fill a low tank on the starboard side'],
+  ['mooring', 'Lines are being pulled tight', 'All of it, wherever you stand'],
 ];
 {
   const chkOf = new Function('t', code + '; return chkOf;')((x) => x);

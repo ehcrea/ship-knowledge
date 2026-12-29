@@ -7325,3 +7325,99 @@ xvym54	Film: {n} van 10 s
 1dbbmvd	Sluit de waterfles
 ihw791	Fles dicht
 1naj9pb	Toetsen: ← en → draaien, ↑ en ↓ bedienen de hoofdschroeven, 0 zet ze stil, R en V (of Page Up en Page Down) gaan omhoog en omlaag, 1 en 2 schuiven haar opzij, B laat de lucht eruit of blaast de tanks leeg, T en G nemen trimwater in en pompen het weg, H houdt de diepte, L is voor de lampen, C verandert het beeld, F is volledig scherm, E toont de oefeningen, M laat zien hoe een oefening gaat, K sluit een waterfles, P pauzeert, Backspace begint opnieuw. Klik eerst op het beeld. Controller: de linkerstick draait en vaart, de rechterstick gaat omhoog, omlaag en opzij.
+1lr35u4	Als een tros breekt
+13bjjmh	Een strakke tros is uitgerekt en zit vol energie. Breekt hij, dan slaan beide einden terug, en een eind kan sneller gaan dan 200 meter per seconde. Dit heet snap-back, en het kan dodelijk zijn. Loopt de tros om een rol, dan zwaait het eind in een wijde boog. Niemand kan precies zeggen waar het heen gaat. Daarom geldt het hele meerdek als gevarenzone zolang er trossen strak staan.
+1iaiblm	Veilig op het meerdek
+17dvp5j	Blijf ver weg van strakke trossen, stap er nooit overheen en ga nooit in een lus staan. In 2015 brak een meertros op een gastanker. Een officier raakte zwaargewond, op een plek die als veilig was gemarkeerd. De trekkracht was minder dan een kwart van wat de tros moest kunnen houden. Hij was vanbinnen versleten, en de mantel verborg de schade. Daarom worden trossen gecontroleerd, geregistreerd en op tijd vervangen.
+t5pw2o	Vloeistof die wegloopt
+16ofcna	In een halfvolle tank blijft het oppervlak vlak terwijl het schip helt, dus de vloeistof loopt naar de lage kant. Dat werkt alsof G omhoog is gegaan, en GM wordt kleiner. De breedte van het oppervlak telt het meest: een schot in het midden laat maar een kwart van het effect over. Daarom worden tanks verdeeld en waar mogelijk vol of leeg gehouden. Water op een open autodek is om dezelfde reden gevaarlijk.
+uzqxuy	De GZ-kromme
+1bzd02w	Bereken de oprichtende arm voor elke hoek, en je krijgt de GZ-kromme. Deze hoort bij de bulkcarrier in het lab hieronder, met graan in de ruimen en boomstammen aan dek. Hij begint met een helling die GM laat zien, en is het hoogst bij 34°. Bij 57° is hij weer nul. Tot daar komt het schip terug als niets het meer duwt. Daarna kapseist het.
+148uj98	Een langzame duw en een windstoot
+15m87jn	Wind die langzaam toeneemt, laat het schip hellen tot de oprichtende arm even groot is als de duw: hier 12°. Komt dezelfde duw plotseling, dan krijgt het schip vaart en zwaait het door tot 22°. Het oppervlak onder de kromme is de energie die het schip kan opvangen. Het stopt als het groene vlak even groot is als het blauwe. Daarom kijken officieren naar de hele kromme en niet alleen naar GM.
+eb19y6	Wat de regels vragen
+cpefbm	De stabiliteitscode van de IMO geeft minimumwaarden voor de kromme van een vrachtschip: het oppervlak tot 30°, het oppervlak tot 40°, het oppervlak daartussen, de oprichtende arm, de hoek van het hoogste punt, en GM. Oppervlakken zijn in meterradialen. Een tweede controle rekent met harde wind en slingeren in golven. De laadcomputer controleert dit allemaal voordat het schip vertrekt.
+v30aas	Slagzij of loll?
+1i4pojs	Een schip dat scheef ligt, kan slagzij hebben: het gewicht is niet gelijk verdeeld. Of G ligt net boven M, en het schip valt naar één kant tot de bredere waterlijn het tegenhoudt. Dat heet loll, en het schip kan omslaan naar de andere kant. Gewicht naar de hoge kant brengen verhelpt slagzij, maar kan een schip met loll laten kapseizen. Dan moet G omlaag: vul lage tanks één voor één, te beginnen aan de lage kant.
+ongi00	G van een leeg schip vinden
+1c99xox	Om G met lading te kennen, moet je eerst G van het lege schip kennen. Daarom doet de werf een proef. In kalm water wordt een bekend gewicht dwars over het dek verplaatst. Het schip helt een paar graden, en lange slingers laten de hoek zien. Dat geeft GM. De vorm van de romp geeft de hoogte van M, en wat overblijft is de hoogte van G boven de kiel.
+admfzb	Strakke tros
+1ccs378	Hij breekt
+i0y34	Sneller dan 200 m/s
+1enpjgk	Hele dek: gevaar
+1ikcvtr	Nooit in een lus
+c23b2v	Stap er niet over
+3e40a5	Vanbinnen versleten
+ad1acu	Eén brede tank
+162syhd	Werkt alsof G stijgt
+1b0hfa2	Verdeeld door een schot
+9w5fvl	Maar een kwart blijft over
+yavtz4	Grootste GZ bij 34°
+h55xl8	Nul bij 57°
+bu0k4u	Daarna kapseist het schip
+zda5kr	De helling is GM
+1n1quur	Langzame duw: stopt bij 12°
+17usc1k	Plotselinge duw: 22°
+18yuorz	Oppervlak tot 30°: 0,055
+19wrrq7	Oppervlak tot 40°: 0,090
+1b3jhec	Van 30° tot 40°: 0,030
+1hzvd2u	GZ van 0,20 m of meer
+10rx0gp	Hoogste bij 25° of meer
+zgeclb	GM van 0,15 m of meer
+9g2227	Slagzij: gewicht opzij
+smlopy	Verdeel het gewicht
+113dmn1	Loll: G boven M
+xfi3l8	Vul lage tanks: G omlaag
+15e3zwy	Verplaats gewicht w over d
+1x8je8b	Lees de hoek φ af
+bid0rc	GM = w·d ÷ (Δ·tan φ)
+eq6e8a	KG = KM − GM
+gmwz1	IMO MSC.1/Circ.1619
+2yp7z3	Richtlijnen voor het ontwerp van meerinrichtingen: meergebieden gelden als mogelijke snap-backzones.
+knscnx	MAIB-rapport 13/2017
+y0r4b0	Het ongeval met de meertros op een gastanker in 2015, en wat ervan is geleerd.
+dy8fey	Trossen worden strak getrokken. Welk deel van het meerdek is gevaarlijk?
+dne9a5	Het hele dek, waar je ook staat
+1xnvm1p	Alleen de strook recht onder de tros
+6ehx5n	Alleen de kant het dichtst bij de kade
+1tc2i2h	Een tros die breekt, slaat terug, en om een rol zwaait het eind in een wijde boog. Niemand kan precies zeggen waar het heen gaat.
+1t06wvn	Een meertros ziet er vanbuiten goed uit. Waarom kan hij toch te vroeg breken?
+9vsn7c	Hij kan binnen zijn mantel versleten zijn
+15nf3u	Hij wordt met de jaren sterker en stijver
+1wky7y7	Hij drijft, dus hij wordt nooit nat genoeg
+wvy909	Buigen en trekken verslijten de vezels vanbinnen, waar niemand ze ziet. Daarom wordt het gebruik bijgehouden en wordt de tros op tijd vervangen.
+zcarmp	Een brede tank is halfvol. Wat neemt het meeste van het vrije-vloeistofeffect weg?
+1s9xchm	Een dak dat de tank lager maakt
+1ckr204	Een dikkere vloeistof die even zwaar is
+19nydrr	Een schot dat de breedte in tweeën deelt
+nsjnio	De breedte telt het meest. Twee helften samen hebben maar een kwart van het effect van één brede tank.
+b36pb4	De wind laat een schip langzaam tot 12° hellen. Wat gebeurt er als dezelfde duw in één keer komt?
+1e997ha	Het stopt bij 12°, alleen eerder
+1j0vcbj	Het zwaait eerst ver voorbij 12°
+1xks8c5	Het blijft ruim onder 12°
+1m92yc	Het krijgt onderweg vaart en zwaait door tot de kromme die energie heeft opgevangen.
+y5oetn	Waar op de GZ-kromme komt het schip niet meer overeind?
+k6gpen	Waar hij terugvalt naar nul
+7mtwwa	Waar hij het hoogst is
+57f2xk	Waar hij langzamer begint te stijgen
+r5ilaf	Tot daar is er nog wat oprichtende arm over. Daarna draaien dezelfde twee krachten het schip om.
+1x3wnkk	G ligt net boven M, en het schip helt naar stuurboord. Wat doet de bemanning eerst?
+sp42ue	Een lage tank aan stuurboord vullen
+19uc9hn	Gewicht naar bakboord verplaatsen
+1fo9xjl	Een lage tank aan bakboord vullen
+72eces	G moet omlaag. Gewicht aan de hoge kant kan het schip naar bakboord laten omslaan, en dan kan het kapseizen.
+2tqjtf	Hoe vindt een werf G van het lege schip?
+1etcc4e	Ze verplaatst een gewicht en meet de helling
+17rmfg2	Ze weegt het schip in het droogdok
+127pdjh	Ze leest de diepgangsmerken af
+1iumk5g	De helling geeft GM, en de vorm van de romp geeft de hoogte van M. Het verschil is de hoogte van G.
+18r1sce	Meterradiaal
+1wfelgn	De eenheid van het oppervlak onder de GZ-kromme: meter keer hoek. Eén radiaal is 57,3°.
+wge7d7	Snap-back (terugslaande tros)
+bjwywx	Het terugslaan van een tros die onder spanning breekt. Beide einden vliegen met grote kracht terug en kunnen dodelijk zijn. Daarom blijft iedereen weg van strakke trossen.
+13h9aux	Vrije-vloeistofeffect
+yzlt13	Vloeistof in een halfvolle tank loopt naar de lage kant als het schip helt. Daardoor wordt het schip minder stabiel, alsof het zwaartepunt omhoog is gegaan.
+j04jry	Loll-hoek
+v5c9sb	De hoek waarbij een schip tot rust komt als het zwaartepunt net boven het metacentrum ligt. Het kan omslaan naar de andere kant. De oplossing is gewicht lager brengen, niet naar de hoge kant.
+94h4z1	Hellingproef
+2gk1n8	Een proef in kalm water: een bekend gewicht wordt dwars over het dek verplaatst en de kleine helling wordt gemeten. Zo vind je de hoogte van het zwaartepunt van het lege schip.
