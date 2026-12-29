@@ -156,7 +156,7 @@ const LESSON_TOPICS = [
   ['Handling a ship', ['mooring', 'docking', 'engine', 'propulsion', 'propeller', 'resist', 'turning', 'anchoring', 'lights', 'locks', 'pilot', 'navigation', 'tides', 'motions']],
   ['Cargo and stability', ['cargo', 'stability', 'hydro', 'damage', 'loadline', 'stowage', 'tankcargo', 'roro']],
   ['Building and upkeep', ['shipbuild', 'hogsag', 'materials', 'corrosion', 'magnet']],
-  ['Work and safety at sea', ['fire', 'enclosed', 'lifeboats', 'radio', 'dive', 'ocean', 'jackup', 'anchorhandling', 'trawl', 'helideck', 'environment']],
+  ['Work and safety at sea', ['watch', 'fire', 'enclosed', 'lifeboats', 'radio', 'dive', 'ocean', 'jackup', 'anchorhandling', 'trawl', 'helideck', 'environment']],
   ['New energy and smart ships', ['energy', 'smart']],
   ['Sailing', ['sailing']]];
 const topicName = (n) => [t('Handling a ship'), t('Cargo and stability'), t('Building and upkeep'), t('Work and safety at sea'), t('New energy and smart ships'), t('Sailing')][n];
