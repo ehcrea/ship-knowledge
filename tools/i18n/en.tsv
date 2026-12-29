@@ -340,6 +340,25 @@ kyilkr	Radar
 1jkzcpx	GPS and similar systems send time signals. From at least four satellites a receiver works out where it is, most of the time to within about 10 metres. But the signals are weak. They can be drowned out, which is jamming, or faked, which is spoofing. Then the screen shows the ship in the wrong place, sometimes even on land.
 kpznv2	Trust it, but check it
 jaug2m	The ship's position shows on an electronic chart, on top of the planned track. That is convenient, and it makes people careless. So the officer checks it in another way: a bearing, a radar distance, the depth under the keel. If they agree, sail on. If one does not, find out why before you go further.
+14k08y4	Weather and the route
+7erf6q	The best way across
+nda3iy	The shortest route is not always the fastest. In this example it is 3,000 miles, but in the storm the ship makes only 12 knots: 250 hours. The way round is 300 miles longer. There she makes 15 knots and arrives after 220 hours, with less fuel and less damage. Choosing the route by the weather is called weather routeing. Advisers ashore can help, but the master decides.
+mc8cyf	The shortest way is a curve
+yn7kq8	The Earth is round, and a flat chart stretches it. From Japan to California, the straight line on this chart is about 4,650 miles. The curve is shorter: about 4,420 miles. It is called a great circle, and a string pulled tight over a globe shows it. But it climbs to almost 48° north, and there the winter storms are waiting.
+127so62	Reading the weather map
+tc1u46	Lines on the map join places with the same air pressure: isobars. Where they lie close together, the wind is strong. North of the equator the wind turns anticlockwise around a low, and clockwise around a high. In the south it is the other way round. So stand with your back to the wind: in the north the low is on your left. Outside the tropics, lows often move east.
+bbut6a	Wind makes waves
+4pqa4e	Sailors give the wind a number, its force on the Beaufort scale. On the open sea, force 4 makes waves of about 1 m, force 6 about 3 m, a gale of force 8 about 5.5 m and a storm of force 10 about 9 m. The waves need hours to grow, and they stay for a while when the wind drops. These are typical heights. A single wave can be about twice as high.
+155x2yr	When the sea gets too heavy
+387lh	Waves push against the bow and slow the ship down. They can also roll her so hard that cargo breaks loose. For a ship of 200 m, the IMO guidance gives a warning: watch out for waves longer than 160 m and higher than 8 m, above all from behind. The cure is to slow down or to change course. More power only makes it worse.
+1d8k7pp	Tropical storms
+1hr1m21	Hurricanes, typhoons and cyclones are the same kind of storm. Say the wind around the eye blows at 70 knots and the storm moves at 12. On the right side of its path the two add up to about 82 knots. On the left about 58 are left. That holds north of the equator; in the south the left side is the dangerous one. Ships keep out of the whole area with gales, 34 knots or more.
+gt8d77	How sure is the forecast?
+73wg13	A forecast gets less certain with every day. In 2025, forecasts of where Atlantic storms would go were wrong by 20 nautical miles on average after 12 hours, 53 after two days and 162 after five. For a single storm it can be much more. So leave plenty of room, and look at each new forecast. Many ships help: they send their own weather reports ashore.
+1ccpymy	A storm that was not avoided
+1qd0k	In 2015 a cargo ship with 33 people on board sank in a hurricane near the Bahamas. Nobody survived. The storm data that the captain used was almost 12 hours old at an important moment, although newer data had reached the bridge. Officers had doubts about the route. There was a safer way, longer, behind the islands. The report also names an open hatch, a failed engine and a company that did not watch closely enough.
+rk2qst	Four good answers
+busxqv	Before sailing, the officers study the weather and plan a route with room to turn away. At sea they look at every new forecast. If a storm comes near, there are four good answers: go round it, slow down and let it pass ahead, wait in a safe place, and look again. Arriving a day late is annoying. It is never worth a ship or her crew.
 rqq2c2	How a ship's engine works
 ffm2r9	From engine to propeller
 1smp5cp	Most large cargo ships have one big diesel engine near the stern. It is joined straight to the propeller shaft, without a gearbox, and makes only about 100 turns a minute. That is slow, but a large propeller works best when it turns slowly. The push of the propeller comes back along the shaft, and the thrust block passes it to the hull.
@@ -1612,6 +1631,53 @@ a9ub3u	Sleep: the only cure
 15v5tjq	A nap: 20 minutes
 xokr9o	Coffee: for a while
 4sh6ol	Say it in time
+no3zcr	3,000 miles at 12 knots: 250 hours
+1e4io3w	3,300 miles at 15 knots: 220 hours
+1ub0i34	Made-up example
+1qtmr7d	Constant course: 4,650 miles
+c4aqj8	Great circle: 4,420 miles
+193rgu3	Japan
+1mqo3tj	California
+1dcndpd	Low
+1gq8xlp	High
+1m53o96	often moves east
+43nlgs	Back to the wind:
+1yremr3	the low is on your left
+1d1erxr	North of the equator
+1exw7vs	Force 4
+1fhvf9q	Force 6
+12hbwbl	Force 8: gale
+1yulaag	Force 10: storm
+gquxqz	1 m
+1xer9o1	3 m
+1r6q8zi	5.5 m
+197lhkz	9 m
+14gax92	The highest wave: up to about twice as high
+cry806	Ship: 200 m
+8flim6	Waves: 160 m long, 8 m high
+13xuslk	Slow down or change course
+f9qsuf	58 knots
+1dlwwec	82 knots
+jqkjui	Less bad side
+evtl1e	Dangerous side
+1z029c5	Gale: keep out
+suqe5d	Path of the storm
+1hpuye5	12 hours
+ple9yg	2 days
+1l7ldvv	5 days
+wwekdl	20 miles
+bhb8hb	53 miles
+1rbtdge	162 miles
+157lh03	Average miss of the forecast
+12mubvb	Now
+9rse3y	On the screen: 12 hours old
+1bkljx3	Where the storm was
+qq46sy	A safer way
+5l0lv9	Sketch, not to scale
+1xnjizj	Go round
+1elf3p0	Slow down
+3a6qio	Wait
+168u4gy	Look again
 zbzpc1	The {ship} is shorter than a bus ({len}).
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
@@ -1711,6 +1777,17 @@ eqaqf8	The weather criterion: wind from the side and rolling in waves.
 1afohl1	How searches and rescues at sea are organised: rescue centres, leading at the scene and search patterns.
 1nlfz6k	Recommendation ITU-R M.628
 5vci21	What a radar transponder must do: its dots on the radar, its height and its battery.
+1owsetl	IMO Resolution A.528(13)
+1letnzb	Recommendation on weather routeing: advice can help, but the final decision is always the master's.
+1mgxa9f	IMO Resolution A.893(21)
+zvvb9y	Guidelines for voyage planning, in which the weather is one of the first things to look at.
+qjbn8u	Section 4: which waves are dangerous for which ship, and how to get out of them.
+d67p08	Met Office, Beaufort wind force scale
+1ir8d1o	Wind speeds, and the wave heights that belong to them on the open sea.
+tq5x62	NHC Forecast Verification Report, 2025 season
+j1p77e	How far the forecasts of Atlantic storms were off.
+xypk7	NTSB report MAR-17/01
+1t5qfeq	The cargo ship that sank in a hurricane in 2015.
 d7sjlx	STCW Code, Section A-VIII/1
 2n1nja	The hours of rest that everyone on watch must get, and the records of them.
 1ze6xa	Maritime Labour Convention 2006, Standard A2.3
@@ -2638,6 +2715,31 @@ ywafaf	An officer drinks coffee with {c} mg of caffeine and goes to bed {h} hour
 1bvjvs0	{N} ÷ {d} = {x} watches.
 fv4c5d	With the alarm switched off it would be {N} ÷ ({a} × {b}) = {y} watches. In real life one cause, such as too little crew, often makes several safeguards fail at once.
 1bz84jw	watches
+1483ivw	Two ports both lie at {a}° N, {d}° of longitude apart. A ship can sail due east all the way, or follow the great circle. How many nautical miles shorter is the great circle?
+r2oz7c	Due east: {d} × {s} × cos {a}° = {p} miles.
+sxhw8e	Angle of the great circle: 2 × arcsin(cos {a}° × sin {h}°) = {g}°.
+1khaiyb	One degree is {s} miles: {g} × {s} = {G} miles.
+rzk4a8	Shorter: {p} − {G} = {x} miles.
+zetxuc	The gain grows with the latitude and the distance. But the great circle also goes closer to the pole, where storms and ice may wait.
+1jkud3v	A storm covers {P} miles of the route. In it, the ship can make only {v} knots. Going round adds {e} miles, but there she makes {V} knots. How many hours does going round save?
+k654kc	Through the storm: {P} ÷ {v} = {A} hours.
+14cbdwz	Round it: ({P} + {e}) ÷ {V} = {s} ÷ {V} = {B} hours.
+5kdqxd	Saved: {A} − {B} = {x} hours.
+1ktjq1	And that does not count the damage to ship and cargo that she avoids.
+1kdxr47	The centre of a tropical storm is {D} miles from a port and comes straight towards it at {c} knots. Gales reach {g} miles out from the centre. The forecast may be wrong by {e} miles. After how many hours must the ship be gone, if you count with the worst case?
+1h9j609	The gales may be nearer than you think: {D} − {g} − {e} = {s} miles.
+1sw34j6	{s} ÷ {c} = {x} hours.
+pyqq7w	The ship must have left well before that, because she also needs time to get out of its way.
+1kuvkcu	The wind around the eye of a storm blows at {u} knots, and the storm moves at {c} knots. The push of the wind grows with the square of its speed. How many times harder does the wind push on the dangerous side than on the other side?
+mqwtn	Dangerous side: {u} + {c} = {a} knots. Other side: {u} − {c} = {b} knots.
+2bbsta	{a} ÷ {b} = {q}, and {q}² = {x}.
+143vj0a	Real storms are less tidy than this sum, but the difference between the two sides is real.
+px1mt1	times
+3kbbb2	A ship is {D} miles from a strait and sails at {V} knots. A storm will leave the strait {h} hours after she would get there. She slows down, so that she arrives just then. The fuel for each mile grows with the square of the speed. How many percent of the fuel does she save on this stretch?
+5p5dnz	At full speed: {D} ÷ {V} = {T} hours. She may take {T} + {h} = {U} hours.
+10h6jgu	New speed: {D} ÷ {U} = {v} knots.
+15tol33	Fuel: ({v} ÷ {V})² of the old amount, so she saves {x}%.
+h74omn	Hurrying and then waiting would cost more fuel, and she would wait close to the storm.
 1lnhq8x	A free-fall lifeboat drops {h} m from its ramp to the sea. How fast does it hit the water, in km/h? Leave out the slide down the ramp and the air. Use g = {g} m/s².
 1r3zf0h	Energy of height becomes energy of motion: v = √(2 × {g} × {h}) = {v} m/s.
 12whokb	In km/h: {v} × {c} = {k}.
@@ -2712,6 +2814,30 @@ wwis75	Stop it and say on channel 16 that it was false
 xdc0gc	Switch the radio off and hope nobody noticed
 1531r23	Wait until the coast station calls you about it
 nnne3z	Others may already be on their way. Switching off looks like a ship that has sunk.
+gow2l8	Two routes cross the ocean. One is 300 miles longer, but avoids a storm. Which one is faster?
+k71ste	Always the shorter one
+g5g6s8	Always the one with less wind
+eaeqk3	It depends on the speed on each route
+1m5bgbu	Time is distance divided by speed. In high waves a ship loses so much speed that the longer way can win.
+h35cqz	You stand on deck in the North Atlantic with your back to the wind. Where is the centre of the low?
+hqeq2k	On your left
+109mjih	On your right
+exg0uo	Straight ahead of you
+8jhggy	North of the equator the wind turns anticlockwise around a low. In the south it would be on your right.
+6bcu0g	The forecast says waves of 5 m. How high can a single wave be?
+14yqiuk	About 10 m
+9jj6pv	Exactly 5 m
+14oj0wn	No more than 6 m
+1plxtz9	The forecast gives the average of the highest third of the waves. The highest single wave can be about twice that.
+fjvhxe	North of the equator, a hurricane moves north. On which side of its path is the wind strongest?
+1c959lh	On the west side
+yt4udf	On the east side
+vh06yn	Equally strong on both
+1hdtz70	Looking the way the storm goes, east is on the right. There the wind and the movement of the storm add up.
+8gw7x6	High waves come from behind and the ship rolls more and more. What should the master do?
+zomu12	Speed up to get away from them
+4nj93n	Keep on and wait until it stops
+1c2pjn7	Another speed or course changes how the ship meets the waves, and the rhythm is broken.
 2abgo	A well-rested officer stands the watch from midnight to 6. When is it hardest to stay awake?
 1dotvfr	In the first hour
 1uj6wds	Between 3 and 5 o'clock
@@ -2822,7 +2948,6 @@ ksu7x7	When the Moon is half full and high in the sky
 4tqbcj	In summer, when the Sun stands highest
 659nnq	At new moon and full moon both pull along one line. That is the spring tide. It has nothing to do with the season.
 1nj2rm9	A ship has little water under her keel. What helps most quickly?
-1elf3p0	Slow down
 ojgdmu	Speed up to get past sooner
 7wlyn2	Turn the rudder from side to side
 1vebhf2	Squat grows with the square of the speed. At half the speed only a quarter of it is left, so she rises again.
@@ -3444,6 +3569,8 @@ yo7lyh	A current in a coil makes a magnetic field, and turning the current round
 1ailn7e	Radio waves and light are the same kind of wave and travel equally fast. The waves of marine VHF are about 2 m long. Such short waves hardly bend round the Earth. Long waves follow the ground much farther, which is why medium wave reaches beyond the horizon.
 1hxi0pg	Heat flows faster into water
 1iw3781	Water conducts heat about 25 times better than still air, so water of 10 °C cools you far faster than air of 10 °C. A suit works because the air in its foam and in your clothes conducts badly. Feel it yourself: a metal spoon and a wooden one in the same room are equally warm, but the metal feels colder.
+bcfo24	Why the wind turns
+1fvx34y	Air flows from high to low pressure, but it does not get there in a straight line. The Earth turns under the moving air. Seen from the ground, the air bends to the right in the north and to the left in the south: the Coriolis effect. That is why wind goes round a low instead of filling it at once. At the equator there is no such effect, and tropical storms do not form there.
 10uut2p	Halving again and again
 kh3s39	About half of the caffeine in your blood disappears in 5 to 6 hours, and half of the rest in the next 5 to 6. So after 11 hours about a quarter is left. This is called a half-life. Radioactive substances decay in the same way, and you can use the same formula: what is left = start × 0.5^(time ÷ half-life).
 184dbys	Rusting uses up oxygen
@@ -3557,6 +3684,14 @@ r6v0ls	Painter
 1kp5g7v	How far a ship leans: trim is to the bow or stern, list is to one side.
 80wx5p	Hypothermia
 1y3xxwg	The inside of the body has cooled below 35 °C. Thinking and moving get worse, and later the heart fails.
+14v3uoi	Air pressure
+i5glsn	The weight of the air above you, pressing on everything.
+cnm4wj	An area where the air pressure is lower than around it, often with wind and rain.
+gqs1q5	An area where the air pressure is higher than around it, often with calm weather.
+1us2v22	Eye
+19o606t	The calm centre of a tropical storm.
+1a6vnvu	Gale
+12lhc08	Strong wind of 34 to 40 knots, 63 to 74 km/h.
 19m76ql	Rota
 bn2bjk	The plan of who works when.
 6xgxqd	Sleep debt
@@ -3957,6 +4092,14 @@ ww2fsh	h_d, v_d
 zpa7is	volume of a closed space (m³), fresh air from a fan (m³/h) and number of air changes
 gce68b	o_0, o_1, o_a
 1szycpw	oxygen in a closed space at the start and at the end, and in fresh air (20.9%)
+ots7xq	φ_1, φ_2, d_g
+n32mbk	latitudes of two places, and the angle between them seen from the centre of the Earth (°)
+1iuhb0d	u_r, u_t, W_r, W_l
+ec6nok	wind around the eye, speed of the storm, wind on the right and on the left of its path (knots)
+1ezn9n8	α_e
+xrlkl0	angle between the bow and the waves: 0° from ahead, 180° from behind (°)
+alb3bt	M_f
+pf36aw	mass of fuel used (t)
 1qhp6rv	S_n, S_g, D_z
 1oaeg2o	sleep needed and sleep got in a day, and sleep debt (hours)
 q4dv7l	T_q, T_m
@@ -4236,6 +4379,21 @@ pel3kr	chance that at least one finds it = 1 − (1 − u_1) · (1 − u_2)
 1eewf3b	Size on a camera picture
 js5e2v	pixels = 57.3 · l_o / r_o · n_x / θ_c
 lqco5e	For a small angle, width divided by distance is the angle in radians, and one radian is 57.3 degrees. The pixels are spread evenly over the angle that the camera sees.
+x9hb84	Weather and routes
+un437x	Great circle distance
+75bsyb	cos d_g = sin φ_1 · sin φ_2 + cos φ_1 · cos φ_2 · cos Δλ
+a9yqsa	distance = 60 · d_g
+1dlkp0b	d_g is an angle in degrees, and one degree is 60 nautical miles. This takes the Earth as a perfect sphere; the error is less than about half a percent.
+wfe74	Wind on the two sides of a storm
+14oocj	W_r = u_r + u_t
+1du71tm	W_l = u_r − u_t
+1u0w37y	A simple sum for a storm north of the equator. In a real storm friction, its shape and the weather around it change the result.
+1y0ysnj	Speed at which waves from behind can carry the ship along
+b8dejt	V = 1.8 · √L / cos(180° − α_e)
+1d8kcgr	V in knots, L in metres, from IMO MSC.1/Circ.1228. It holds for 135° < α_e < 225°. Above this speed the ship can start surfing and suddenly turn sideways.
+v7eyvw	Fuel for a stretch
+1h372ii	M_f ∝ V² · distance
+1h51u2h	Power grows about with the cube of the speed and time falls with it, so fuel per mile grows with the square. Wind, waves and very low speeds spoil this rule.
 1bwa0fs	Height of the tide
 13kpcsr	h_t = h_l + r_t · (1 − cos(180° · t_l / D_t)) / 2
 bjbckc	The Moon passes at a steady rate, so to a first approximation the water rises and falls as a cosine wave. From low to high water is half a wave, 180°. The rule of twelfths is this curve in round numbers.
@@ -5673,6 +5831,20 @@ rhxd0l	Automatic identification system: a radio on every large ship that sends i
 zrse1	Bridge navigational watch alarm system: an alarm that checks every few minutes that the officer on watch is awake, and calls other officers if no one answers.
 1le9ie1	Voyage data recorder (VDR)
 1sz8e1u	The ship's “black box”: it records the position, radar, alarms, radio calls and voices on the bridge, so accident investigators can find out what happened.
+16b4hs6	Weather routeing
+zkeq3s	Choosing a route and a speed by the weather that is expected, so that the voyage is safe and uses little time and fuel.
+16aqbhe	Great circle
+vnjk1r	The shortest way between two places on the round Earth. On most sea charts it looks like a curve.
+g0yxhz	Isobar
+1rmtp2d	A line on a weather map that joins places with the same air pressure. Lines close together mean strong wind.
+qdt0fd	Beaufort scale
+1a1bozi	A scale for the strength of the wind, from 0 for calm to 12 for a hurricane. Force 8 is a gale, 34 to 40 knots.
+1dvye9o	Significant wave height
+12scehp	The average height of the highest third of the waves. Forecasts use it. A single wave can be about twice as high.
+fegbxk	Tropical cyclone
+194r0e0	A storm that gets its energy from warm sea water and turns around a calm eye. It is called a hurricane in the Atlantic and a typhoon in the west of the Pacific.
+ffnwdr	Dangerous semicircle
+m4pnqf	The half of a tropical cyclone where the wind is strongest and pushes a ship into the path of the storm: right of its path in the north, left in the south.
 ji2c34	Safety on board
 1cptjgc	Breathing apparatus
 1l7exl9	A mask with a cylinder of compressed air on the back, so that a person can breathe in smoke. The cylinder lasts about 30 minutes.

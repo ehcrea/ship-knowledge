@@ -29,6 +29,7 @@ from study_radio import RAD_EX, RAD_EX_COUNT
 from study_lifeboats import LFB_EX, LFB_EX_COUNT
 from study_enclosed import ENC_EX, ENC_EX_COUNT
 from study_watch import WAT_EX, WAT_EX_COUNT
+from study_weather import WEA_EX, WEA_EX_COUNT
 from study_propeller import PRL_CODE, PRL_EX, PRL_EX_COUNT, PRL_TPL
 from study_dive import DPL_CODE, DPL_EX, DPL_EX_COUNT, DPL_TPL
 from study_ocean import OCL_CODE, OCL_EX, OCL_EX_COUNT, OCL_TPL
@@ -99,6 +100,14 @@ REFS = {
         ('SOLAS, Chapter IV', 'The radios ships must carry in each sea area, and the watch they must keep.'),
         ('IAMSAR Manual', 'How searches and rescues at sea are organised: rescue centres, leading at the scene and search patterns.'),
         ('Recommendation ITU-R M.628', 'What a radar transponder must do: its dots on the radar, its height and its battery.'),
+    ],
+    'weather': [
+        ('IMO Resolution A.528(13)', 'Recommendation on weather routeing: advice can help, but the final decision is always the master\'s.'),
+        ('IMO Resolution A.893(21)', 'Guidelines for voyage planning, in which the weather is one of the first things to look at.'),
+        ('IMO MSC.1/Circ.1228, Revised Guidance to the Master for Avoiding Dangerous Situations in Adverse Weather and Sea Conditions', 'Section 4: which waves are dangerous for which ship, and how to get out of them.'),
+        ('Met Office, Beaufort wind force scale', 'Wind speeds, and the wave heights that belong to them on the open sea.'),
+        ('NHC Forecast Verification Report, 2025 season', 'How far the forecasts of Atlantic storms were off.'),
+        ('NTSB report MAR-17/01', 'The cargo ship that sank in a hurricane in 2015.'),
     ],
     'watch': [
         ('STCW Code, Section A-VIII/1', 'The hours of rest that everyone on watch must get, and the records of them.'),
@@ -482,16 +491,16 @@ function exOf(id) {
             t('Oil expands as it warms, so a real cargo is measured with a correction to the volume at 15 °C.')], ans: m, dec: 0, unit: 't' }; }
     ]
   };
-  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id), exCavFat(id), exProtect(id), exNavigation(id), exEngine(id), exFire(id), exRadio(id), exPropeller(id), exDive(id), exOcean(id), exEnergy(id), exSmart(id), exEnclosed(id), exWatch(id), exLifeboats(id));
+  return (E[id] || []).concat(exMore(id), exHydro(id), exResist(id), exDamage(id), exEnviron(id), exHandling(id), exTides(id), exMotions(id), exCavFat(id), exProtect(id), exNavigation(id), exEngine(id), exFire(id), exRadio(id), exPropeller(id), exDive(id), exOcean(id), exEnergy(id), exSmart(id), exEnclosed(id), exWatch(id), exWeather(id), exLifeboats(id));
 }
 """
 
-EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'propeller', 'enclosed', 'watch', 'lifeboats', 'dive', 'ocean', 'energy', 'smart']
-EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT + CAV_EX_COUNT + PRO_EX_COUNT + NAV_EX_COUNT + ENG_EX_COUNT + FIR_EX_COUNT + RAD_EX_COUNT + PRL_EX_COUNT + DPL_EX_COUNT + OCL_EX_COUNT + FLL_EX_COUNT + SNL_EX_COUNT + ENC_EX_COUNT + WAT_EX_COUNT + LFB_EX_COUNT
+EX_LESSONS = ['stability', 'loadline', 'cargo', 'hogsag', 'stowage', 'tankcargo', 'hydro', 'damage', 'resist', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'propeller', 'enclosed', 'watch', 'weather', 'lifeboats', 'dive', 'ocean', 'energy', 'smart']
+EX_COUNT = 14 + EX_MORE_COUNT + HYD_EX_COUNT + RSL_EX_COUNT + DMG_EX_COUNT + ENV_EX_COUNT + HND_EX_COUNT + TID_EX_COUNT + MOT_EX_COUNT + CAV_EX_COUNT + PRO_EX_COUNT + NAV_EX_COUNT + ENG_EX_COUNT + FIR_EX_COUNT + RAD_EX_COUNT + PRL_EX_COUNT + DPL_EX_COUNT + OCL_EX_COUNT + FLL_EX_COUNT + SNL_EX_COUNT + ENC_EX_COUNT + WAT_EX_COUNT + WEA_EX_COUNT + LFB_EX_COUNT
 
 
 def ex_js():
-    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n' + CAV_EX.strip() + '\n' + PRO_EX.strip() + '\n' + NAV_EX.strip() + '\n' + ENG_EX.strip() + '\n' + FIR_EX.strip() + '\n' + RAD_EX.strip() + '\n' + PRL_EX.strip() + '\n' + DPL_EX.strip() + '\n' + OCL_EX.strip() + '\n' + FLL_EX.strip() + '\n' + SNL_EX.strip() + '\n' + ENC_EX.strip() + '\n' + WAT_EX.strip() + '\n' + LFB_EX.strip() + '\n'
+    return EX_JS.strip() + '\n' + EX_MORE.strip() + '\n' + HYD_EX.strip() + '\n' + RSL_EX.strip() + '\n' + DMG_EX.strip() + '\n' + ENV_EX.strip() + '\n' + HND_EX.strip() + '\n' + TID_EX.strip() + '\n' + MOT_EX.strip() + '\n' + CAV_EX.strip() + '\n' + PRO_EX.strip() + '\n' + NAV_EX.strip() + '\n' + ENG_EX.strip() + '\n' + FIR_EX.strip() + '\n' + RAD_EX.strip() + '\n' + PRL_EX.strip() + '\n' + DPL_EX.strip() + '\n' + OCL_EX.strip() + '\n' + FLL_EX.strip() + '\n' + SNL_EX.strip() + '\n' + ENC_EX.strip() + '\n' + WAT_EX.strip() + '\n' + WEA_EX.strip() + '\n' + LFB_EX.strip() + '\n'
 
 
 def hs_js():
@@ -562,7 +571,7 @@ function hsBlock(comp, s) {
       all, score: tf('You got {n} of {m} right.', { n: nRight, m: qs.length }), scoreTip: nRight === qs.length ? t('Well done.') : t('Go through the steps of the lesson again, then try once more.'),
       retry: () => comp.setState((p) => ({ chk: Object.assign({}, p.chk, { [L.id]: [] }) })), retryLabel: t('Try again'),
       prog: progNote(L.id), print: () => hsPrint(L, qs, phys), printLabel: t('Print a worksheet'), printTip: t('Lesson, questions and a page of answers for the teacher.') },
-    prepOn: prep.length > 0, prepAlone: ['lights', 'damage', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'enclosed', 'watch', 'lifeboats'].includes(L.id), prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
+    prepOn: prep.length > 0, prepAlone: ['lights', 'damage', 'environment', 'propulsion', 'anchoring', 'turning', 'tides', 'motions', 'corrosion', 'magnet', 'navigation', 'engine', 'fire', 'radio', 'enclosed', 'watch', 'weather', 'lifeboats'].includes(L.id), prepH: t('Before you start: key words'), prep: prep.map(([w, d]) => ({ w, d })) };
 }
 """
 
