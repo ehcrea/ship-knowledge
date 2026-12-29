@@ -154,7 +154,7 @@ JS = r"""/*HOME*/
 const picOf = (kind, id) => (typeof window !== 'undefined' && window.SK_BASE || '') + 'pics/' + kind + '/' + id + '.webp';
 const LESSON_TOPICS = [
   ['Handling a ship', ['mooring', 'docking', 'engine', 'propulsion', 'propeller', 'resist', 'turning', 'anchoring', 'lights', 'locks', 'pilot', 'navigation', 'tides', 'motions', 'weather']],
-  ['Cargo and stability', ['cargo', 'stability', 'hydro', 'damage', 'loadline', 'stowage', 'tankcargo', 'roro']],
+  ['Cargo and stability', ['cargo', 'stability', 'hydro', 'damage', 'loadline', 'stowage', 'tankcargo', 'roro', 'securing']],
   ['Building and upkeep', ['shipbuild', 'hogsag', 'materials', 'corrosion', 'magnet']],
   ['Work and safety at sea', ['watch', 'fire', 'enclosed', 'lifeboats', 'radio', 'dive', 'ocean', 'jackup', 'anchorhandling', 'trawl', 'helideck', 'environment']],
   ['New energy and smart ships', ['energy', 'smart']],

@@ -7760,3 +7760,173 @@ fegbxk	Tropikal siklon
 194r0e0	Enerjisini ılık deniz suyundan alan ve sakin bir göz çevresinde dönen fırtına. Atlantik'te kasırga, Büyük Okyanus'un batısında tayfun denir.
 ffnwdr	Tehlikeli yarım daire
 m4pnqf	Tropikal siklonun, rüzgârın en güçlü olduğu ve gemiyi fırtınanın yoluna ittiği yarısı: kuzeyde yolunun sağı, güneyde solu.
+e882q1	Yükü yerinde tutmak
+xvrnc	Yük neden kaymak ister
+110epq4	Denizdeki bir gemi bir yandan öbür yana yalpalar. Diyelim ki 20° yana yattı. O zaman gemideki her şeyin ağırlığının yaklaşık üçte biri yana çeker. 30 tonluk bir konteyner için bu yaklaşık 10 ton eder. Sallanma buna daha da ekler, en çok da güvertenin yukarısında. Bu yüzden gemi yola çıkmadan önce her şey bağlanır. Buna yük bağlama ya da laşing denir.
+p6czua	Tutunma yetmez
+1rhsof9	Çok ağır bir şey bile kayabilir. Kurallar, ıslak çelik ile çelik arasında hiç tutunma olmadığını varsayar. Kuru çelikte, güverte yaklaşık 6° yattığında kutunun kayacağını hesaba katarlar; kauçuk ya da ahşapta yaklaşık 17°. Bu yüzden ağır yükün altına ahşap ya da kauçuk altlık konur. Çok işe yararlar ama bir gemi bundan daha fazla yatabilir. Gerisini bağlar yapmalıdır.
+1ypmgvu	Bir yığın nasıl bir arada durur
+17ulsdz	Bir konteynerin sekiz köşesinin her birinde sağlam bir çelik blok vardır. Twistlock'lar iki kutunun arasında durur: takılır, çevrilir, kilitlenir. Çoğunlukla çapraz konan uzun bağlama çubukları, alt katları güverteye ya da bir bağlama köprüsüne bağlar. Büyük gemilerde ilk üç ile beş kata ulaşırlar. Daha yukarıda yalnızca twistlock'lar tutar. Yığının altındaki bir kutu çökerse bütün yığın devrilebilir.
+so71bg	Gerçek ağırlık
+mv0tdh	Ağır kutular en alta konur. Üstteki ağır bir kutu, altındaki her şeyi zorlar. Ama planlamacı bunu ancak kâğıttaki ağırlık doğruysa iyi yapabilir. Bu yüzden Temmuz 2016'dan beri dolu her konteynerin ağırlığı doğrulanmalıdır: ya dolu kutu tartılır ya da içine giren her şey tartılıp boş kutunun ağırlığı eklenir. Doğrulanmış ağırlığı yoksa gemiye yüklenemez.
+1cw5pj0	Kamyonlar ve treylerler
+1q4m3mz	Feribotta kamyonlar da bağlanır. El freni çekilir, tekerleklere takoz konabilir. Sonra zincirler ya da kayışlar kamyondaki sağlam noktalardan güverteye uzanır; en iyisi 30° ile 60° arasında bir açıdır. Genel olarak her biri en az 100 kN, yani yaklaşık 10 tonun ağırlığını taşımalıdır. Çekicisi olmayan bir treyler sehpaya oturur, çünkü çoğu treylerin ayakları deniz için yapılmamıştır.
+13pwo4e	Kaç bağ gerekir?
+o4v1g2	Basit bir pratik kural vardır. Bir yandaki bağların taşıyabileceği yükleri topla. Toplam en az yükün ağırlığı kadar olmalıdır; öbür yanda da aynı şekilde. 40 tonluk bir makine yaklaşık 400 kN ağırlığındadır. 100 kN'luk bağlarla bu, her yanda dört bağ eder. 60°'den dik bağlar burada sayılmaz: kaymayı pek önlemezler.
+1shgev5	Fazla stabilite yükü zorlar
+8658cc	Çok stabil bir gemi hızla doğrulur. Kulağa güvenli gelir ama yükü zorlar. Örneğimizde bir gemi her iki yana 16° yalpalıyor ve bir konteyner, geminin çevresinde döndüğü noktadan 40 m yukarıda duruyor. Gidip gelme 15 saniye sürerse yana itme, ağırlığının neredeyse yarısıdır. 28 saniyede yaklaşık üçte biridir. Bu yüzden zabitler bir denge arar: yeterince stabil, ama aşırı değil.
+2jlovn	2019'da bir gece
+18zmui3	Ocak 2019'da çok büyük bir gemi, Hollanda adalarının kuzeyinde 342 konteyner kaybetti. Rüzgâr 8 kuvvetine ulaştı ve 6,5 m'lik dalgalar yandan geldi. Araştırmacılar birbirine eklenebilen dört tehlike saydı: sert yalpalayan çok stabil bir gemi, altında az su, konteynerlere kadar fışkıran su ve tekneye çarpan dalgalar. Kayıplar nadirdir: 2025'te 280 milyon konteynerin yaklaşık 1.480'i.
+1adrbmh	Dört iyi alışkanlık
+pm0707	Böyle yük taşıyan bir gemide, yükün nasıl bağlanacağını anlatan bir kitap bulunur: yük bağlama el kitabı. Onu dört alışkanlık işe yarar kılar. Yüklemeden önce bağları planla. Yola çıkmadan önce kontrol et. Yolda yeniden bak ve gevşeyenleri sık. Ağır denizde yavaşla ya da rotayı değiştir. 2026'dan beri de konteyner kaybeden bir kaptan, bunu yakındaki gemilere ve en yakın kıyı devletine bildirmek zorundadır.
+qjh4px	Gemi 20° yatıyor
+1ispsvo	Ağırlık: 30 t
+sq34hy	Yana çekiş: 10 t
+1uep0v8	Çelik, ıslak
+1mhswsh	Çelik, kuru
+oh11cd	Kauçuk ya da ahşap
+1tusnep	hemen kayar
+11pnpw1	yaklaşık 6°'de kayar
+10pyfc5	yaklaşık 17°'de kayar
+kucyll	Kuralların hesaba kattığı
+5ucyqs	Twistlock: tak, çevir, kilitli
+1czz2cg	Çapraz bağlama çubukları
+d1yr1o	Yukarıda: yalnız twistlock
+1nepxo2	Üst kutu
+1i2a5gr	Alt kutu
+1myc54b	Ağır altta
+1uwonuv	Ağır üstte
+1a0tti1	Yüklemeden önce tartılır
+kbydfd	El freni çekili
+4tezq9	Takoz
+1tod4ga	Sehpa
+t5anrh	30° - 60°
+v7adj9	Her zincir: en az 100 kN
+16aww0d	40 t
+bryt5i	4 × 100 kN
+oyz2x1	sayılır
+127ldbi	çok dik
+1jjt57p	Çok stabil: 15 saniye
+1u7x87i	Daha az stabil: 28 saniye
+1czk1gp	4,7 m/s²
+k9ft1q	3,3 m/s²
+hahkcc	1  Sert yalpa
+1xa4rnn	2  Altta az su
+13gaf4c	3  Su fışkırır
+h93o2c	4  Dalgalar çarpar
+10jek2g	Sık
+16099zp	IMO MSC.1/Circ.1623, CSS Kodu değişiklikleri (2020)
+1knyk63	Ek 13: pratik kural, sürtünme, bağların dayanımı ve tam hesap.
+uyyue3	IMO Kararı MSC.479(102)
+2w53ut	Ro-ro gemilerinde karayolu araçlarını bağlama kılavuzu: bağların dayanımı, sayısı ve açıları, frenler ve sehpalar.
+1dgjbez	SOLAS, Bölüm V, Kural 31 ve 32
+b8rt28	2026'dan beri: kaybolan konteynerler bildirilmeli ve bildirimde neler bulunmalı.
+cpwke5	Hollanda Güvenlik Kurulu, Safe container transport north of the Wadden Islands (2020)
+1a8ot5v	2019'da 342 konteynerin kaybı; dalgalarda model gemi deneyleriyle birlikte.
+63d957	World Shipping Council, Containers Lost at Sea, 2026 update
+10o28yo	Her yıl kaç konteynerin kaybolduğu.
+t76twv	{m} t'luk bir sandık, çelik güvertede ahşabın üzerinde duruyor; sürtünme {u}. Gemi {a}° yana yatıyor. Kaymaması için bağların güverte boyunca kaç kN tutması gerekir?
+138y29p	Ağırlık: {m} × {g} = {W} kN.
+x6ndr0	Güverte boyunca çekiş: {W} × sin {a}° = {D} kN.
+iua7kq	Sürtünme {u} × {W} × cos {a}° = {G} kN tutar.
+ka2xjo	Bağlara kalan: {D} − {G} = {x} kN.
+yz40ky	Bu, yatıp öylece duran bir gemi için geçerlidir. Yalpalayan bir gemi daha fazlasını ekler.
+1q4b1a6	{m} t'luk bir makine, {B} kN'da kopan zincirlerle bağlanıyor. Bir zincirin azami bağlama yükü bunun yarısıdır. Pratik kurala göre her yanda kaç zincir gerekir?
+z4d8n	Bir zincir {B} ÷ 2 = {L} kN taşıyabilir.
+1j2rf4m	Ağırlık: {m} × {g} = {W} kN. Her yan bunun tamamını taşıyabilmelidir.
+14q39o0	{W} ÷ {L} = {q}; yani her yanda {x} zincir.
+1k7hq71	Her zaman yukarı yuvarla. 60°'den dik zincirler sayılmaz.
+1qj44vz	zincir
+12dgrm4	{m} t'luk bir yük ahşabın üzerinde duruyor (sürtünme {u}). Denizde {a} m/s² ile yana itiliyor. Her bağın azami bağlama yükü {M} kN'dur ve güverteyle {al}° açı yapar. 1,5 güvenlik katsayısı kullan. Kaymaya karşı her yanda kaç bağ gerekir? Rüzgârı ve suyu hesaba katma.
+1ewzk6h	Yana itme: {m} × {a} = {F} kN.
+1kpol6u	Sürtünme {u} × {m} × {g} = {G} kN tutar; geriye {S} kN kalır.
+1jthjyp	Bir bağ {M} ÷ 1,5 = {C} kN sayılır.
+12us44d	{al}° açıda {u} × sin {al}° + cos {al}° = {k} katsayısıyla çalışır: {C} × {k} = {h} kN.
+1ptilig	{S} ÷ {h} = {q}; yani her yanda {x}.
+hevajr	Yük devrilebilir de. Bunun ayrıca kontrol edilmesi gerekir.
+k81ev4	bağ
+1tfxju4	Yüksek bir sandık {b} m genişliğinde; ağırlık merkezi ortada, güverteden {h} m yukarıda. Kayamıyor. Hiçbir şey onu bağlamıyorsa hangi yanal ivmede devrilmeye başlar?
+80zwpx	Ağırlığı onu genişliğinin yarısı kadar bir kolla tutar: {b} ÷ 2 = {e} m.
+1amf520	İtme {h} m'lik bir kolla çalışır. a × {h} = {g} × {e} olduğunda devrilir.
+b1ycpr	a = {g} × {e} ÷ {h} = {x} m/s².
+5hkxh6	IMO yöntemi, 100 m'lik bir gemi için gemideki yere göre 5 ile 7,4 m/s² arasını hesaba katar.
+1dldqxq	Bir gemi her iki yana {A}° yalpalıyor; gidip gelmesi {T} saniye sürüyor. Bir konteyner, geminin çevresinde döndüğü noktadan {h} m yukarıda duruyor. Tabanı boyunca en büyük yanal ivme nedir?
+j4ozcf	Yalpanın sonunda yerçekimi taban boyunca {g} × sin {A}° = {G} m/s² ile çeker.
+1uz431p	Sallanma: 2π ÷ {T} = saniyede {o} ve {A}° = {p} rad.
+1qyipgk	Sallanma {o}² × {p} × {h} = {s} m/s² ekler.
+ywd37i	Toplam: {G} + {s} = {x} m/s².
+vk3dcn	Yalpa periyodu yarıya inerse ikinci bölüm dört katına çıkar. Gemi ayrıca inip çıkar; bu da ekler.
+13ufh5f	Bir gemi 20° yana yatıyor. Bir konteynerin ağırlığının ne kadarı onu yana çeker?
+1l6sl84	Yaklaşık üçte biri
+1gwgvc2	Neredeyse hiçbiri
+v8mcei	Tamamı
+nfj1h	20°'nin sinüsü 0,34'tür. 30 tonluk bir kutu için bu yaklaşık 10 ton eder.
+nym9p1	Ağır bir çelik yükün altına neden ahşap ya da kauçuk altlık konur?
+1tl65ny	Çok daha iyi tutunma sağlarlar
+xqpy6z	Yükü hafifletirler
+s4mwol	Güverteyi temiz tutarlar
+1fygedh	Çelik çeliğe pek tutunmaz, ıslakken hiç tutunmaz. Ahşap ve kauçuk çok daha iyi tutar ama bağlar yine de gerekir.
+y4ewlp	60 tonluk bir makine yaklaşık 600 kN ağırlığındadır. Bir bağ 100 kN taşıyabilir. Pratik kurala göre kaç bağ gerekir?
+1nv41v8	Her yanda altı
+pix854	Toplam altı, her yanda üç
+y8otbq	Her yanda iki
+1v3oaiv	Her yan bütün ağırlığı taşıyabilmelidir, çünkü gemi iki yana da yalpalar.
+vwej18	Bir yığındaki en ağır konteyner nereye konur?
+1wssa4m	En alta
+1pl9f20	En üste
+t1rs7a	Ortaya
+1hkfz3m	Üstteki ağır bir kutu, altındaki her twistlock'u ve çubuğu zorlar ve geminin stabilitesini azaltır.
+1iyiwni	İki gemi eşit açıyla yalpalıyor. Biri 15 saniyede, öbürü 28 saniyede. Hangisinde yük daha çok zorlanır?
+xtyukb	15 saniye süren gemide
+tzwimr	28 saniye süren gemide
+2xklju	İkisinde de aynı
+1h5aib8	Gemi ne kadar hızlı geri dönerse itme o kadar serttir. Çok stabil bir gemi hızlı yalpalar.
+dw0xoa	Eğik düzlemde ağırlık
+1vc3hef	Eğik bir düzlemde bir cismin ağırlığı ikiye ayrılır. Biri onu düzleme bastırır: ağırlık × açının kosinüsü. Öbürü düzlem boyunca aşağı çeker: ağırlık × açının sinüsü. Sürtünme onu en fazla μ × birinci bölüm kadar tutar. Yani açının tanjantı μ'den büyük olunca kaymaya başlar. Dene: bir kitabın üzerine madeni para koy ve bir yanını kaldır. Paranın kaydığı açıyı ölçersen μ'yü bilirsin.
+15xzubi	Yalpa
+1y1uq89	Geminin bir yandan öbür yana sallanması.
+hhi2bd	İki yüzey arasındaki tutunma; bir şey cismi çektiğinde onu geri tutar.
+9pp8ph	Kilonewton (kN)
+14rtrx0	Bir kuvvet birimi. 1 tonun ağırlığı yaklaşık 10 kN'dur.
+zlg58z	Bir yığındaki konteyner katlarından biri.
+siqd56	Gerdirme
+ewd9uj	İki vidalı bir somun. Çevrilince bağı gerer.
+1hk1akw	F_y, a_y
+1u5r36x	μ_d, g
+118iya1	MSL, CS
+13h9nyu	α_l, n_b
+15g6xnw	b_t, h_g
+1ptma8x	φ_r, h_r
+pf38tt	yükü yana iten kuvvet (kN) ve ivme (m/s²)
+5f7f29	yük ile güverte arasındaki sürtünme (birimsiz) ve yerçekimi, 9,81 m/s²
+1ngv2wo	bir bağın azami bağlama yükü ve hesapta sayılabilecek kısmı (kN)
+1otw4dt	bağ ile güverte arasındaki açı (°) ve bir yandaki bağ sayısı
+1yichdd	yükün genişliği ve ağırlık merkezinin güverteden yüksekliği (m)
+19xcd93	her iki yana yalpa (rad) ve geminin çevresinde döndüğü noktadan yükseklik (m)
+1hcqbvw	Bağlar için pratik kural
+17xeihk	Σ MSL (bir yan) ≥ m · g
+1q7u5gc	CSS Kodu, Ek 13'ten. Her gemi ve gemideki her yer için, yerçekimi kadar güçlü bir yana itme varsayar. Sürtünme ve açılar hesaba katılmaz; 60°'den dik bağlar sayılmaz.
+1wy5t1	Kaymaya karşı bağlar
+kz97qr	F_y = m · a_y
+8u54pv	F_y ≤ μ_d · m · g + n_b · CS · (μ_d · sin α_l + cos α_l)
+bnggs7	CS = MSL / 1,5
+zd9pcf	Bir bağ iki kez yardım eder: yükü geri çeker ve onu güverteye bastırarak sürtünmeyi artırır. 1,5 katsayısı, bağların hepsinin eşit çekmemesini karşılar. Açık güvertede F_y'ye rüzgâr ve su da eklenir.
+eo2eqg	Bir yükün devrilmesi
+1cr5gpz	a_y = g · b_t / (2 · h_g)
+1oq5bz	Alt kenar çevresindeki momentler: m · a_y itmesi h_g yüksekliğinde, m · g ağırlığı genişliğin yarısında etki eder. Bu ivmede bağlanmamış bir yük devrilmeye başlar.
+aj5d61	Yalpada yanal ivme
+1adcm84	a_y = g · sin φ_r + (2π / T_r)² · φ_r · h_r
+1sep0z9	Sinüs dalgası izleyen bir yalpanın sonundaki en büyük değer. Birinci bölüm eğik güverte boyunca yerçekimi, ikincisi sallanmadır. İnip çıkma hesaba katılmaz.
+bcdvhj	Twistlock
+8i4d27	İki konteynerin köşeleri arasındaki çelik kilit. Konisi çevrilince üst kutu alttakine kilitlenir.
+1hjj546	Bağlama çubuğu
+3tmtw4	Güvertedeki bir konteyneri gemiye bağlayan uzun çelik çubuk. Alt ucundaki gerdirme onu gerer.
+19fb7br	Azami bağlama yükü
+kma1ow	Bir bağın taşıyabileceği en büyük yük, kilonewton olarak. Zincirde kopma yükünün yarısıdır. Kısaltması: MSL.
+139lch3	Doğrulanmış brüt ağırlık
+xetcy3	Dolu bir konteynerin doğrulanmış ağırlığı: kutu ve içindeki her şey. Bu olmadan konteyner yüklenemez. Kısaltması: VGM.
+17kd0ae	Çekicisi ayrıldığında treylerin ön tarafını taşıyan sağlam ayaklık.
+sdvp4u	Tekerlek takozu
+tk45sr	Aracın kaçmaması için tekerleğe dayanan kama.
+15l7j9b	Yük bağlama el kitabı
+1ko8b5h	Bu geminin yükünün nasıl ve hangi donanımla bağlanacağını anlatan, gemideki kitap.
