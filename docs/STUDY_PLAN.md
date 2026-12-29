@@ -308,6 +308,16 @@ Built 29 December 2026: a lesson of nine steps on the best way across, the great
 - **Test:** `tools/tests/weather.test.mjs`.
 - **Still open:** a ship's officer should read the lesson; native speakers should read the terms, above all weather routeing, significant wave height and dangerous semicircle.
 
+## Added after that: keeping the cargo in place
+
+Built 29 December 2026: a lesson of nine steps on why cargo moves, grip, how a stack holds together, the true weight, trucks and trailers, how many lashings, stiff ships, a loss in 2019, and four good habits. It has five check questions, five worked examples, four formulas and seven glossary words. The short lessons on container stowage and ro-ro loading stay as they are; this one explains the forces behind both.
+
+- **Sources:** IMO MSC.1/Circ.1623 (CSS Code, Annex 13), IMO MSC.479(102) for road vehicles, SOLAS VI/2 for the checked weight, the Dutch Safety Board report of 2020 (the ship is not named in the lesson), the IMO briefing of 9 January 2026 on reporting lost containers, and the World Shipping Council figures for 2025.
+- **Simplified:** the sum for a rolling ship leaves out going up and down; the ship of step 7 is an example, not the ship of 2019. Friction uses the careful values of the IMO, not measured ones. The lesson or its formulas say so.
+- **Left out:** parametric rolling, which belongs with ship motions, and cargo that turns liquid, such as wet ore.
+- **Test:** `tools/tests/securing.test.mjs`.
+- **Still open:** a ship's officer should read the lesson; native speakers should read the terms, above all maximum securing load, trestle and cargo securing manual.
+
 ## Not planned
 
 - Calculating the motions of a real ship in waves: it needs more than a box model to be honest. Step 3.4 explains the ideas only.

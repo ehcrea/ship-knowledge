@@ -144,6 +144,25 @@ ghgudo	Driven on board
 1fyo0gy	Ramps inside the ship lead to the decks above and below. On many ships some decks can be raised or lowered, to make room for tall trucks and machinery.
 1qitnzv	Lashed and closed
 sn89ae	Every vehicle is lashed to the deck with straps or chains, so it cannot shift when the ship rolls at sea. Then the ramp is raised, closing the stern watertight, and the ship sails.
+e882q1	Keeping the cargo in place
+xvrnc	Why cargo wants to move
+110epq4	A ship at sea rolls from side to side. Say she leans over to 20°. Then about a third of the weight of everything on board pulls sideways. For a container of 30 tonnes that is about 10 tonnes. The swinging adds more on top, above all high on deck. So before she sails, everything is tied down. This is called lashing or securing.
+p6czua	Grip is not enough
+1rhsof9	Even something very heavy can slide. The rules count on no grip at all between wet steel and steel. On dry steel, they count on a box sliding when the deck leans about 6°, and on rubber or wood at about 17°. That is why wood or rubber mats go under heavy cargo. They help a lot, but a ship can roll further than that. Lashings must do the rest.
+1ypmgvu	How a stack holds together
+17ulsdz	A container has a strong steel block in each of its eight corners. Twistlocks sit between two boxes: put in, turned, locked. Long lashing bars, often crossed, tie the lower layers to the deck or to a lashing bridge. On big ships they reach the first three to five layers. Higher up, only the twistlocks hold. If one box low in the stack gives way, the whole stack can fall.
+so71bg	The true weight
+mv0tdh	Heavy boxes belong at the bottom. One on top strains everything below it. But the planner can only get this right if the weight on paper is true. So since July 2016, the weight of every packed container must be checked: put the full box on a scale, or weigh everything that goes in and add the empty box. Without a checked weight, it may not be loaded.
+1cw5pj0	Trucks and trailers
+1q4m3mz	On a ferry, trucks are tied down too. The parking brake goes on, and chocks can block the wheels. Then chains or straps run from strong points on the truck to the deck, best at an angle between 30° and 60°. In general each must hold at least 100 kN, the weight of about 10 tonnes. A trailer without its truck rests on a trestle, because most trailer legs are not made for the sea.
+13pwo4e	How many lashings?
+o4v1g2	There is a simple rule of thumb. Add up what the lashings on one side may carry. That must be at least the weight of the cargo, and the same on the other side. A machine of 40 tonnes weighs about 400 kN. With lashings of 100 kN, that makes four on each side. Lashings steeper than 60° do not count here: they hardly stop it from sliding.
+1shgev5	Too stable is hard on the cargo
+8658cc	A very stable ship snaps upright quickly. That sounds safe, but it strains the cargo. In our example a ship rolls 16° to each side, and a container stands 40 m above the point she rolls around. If she rolls there and back in 15 seconds, the push sideways is almost half its weight. In 28 seconds it is about a third. So officers look for a balance: stable enough, but not too much.
+2jlovn	A night in 2019
+18zmui3	In January 2019 a very large ship lost 342 containers north of the Dutch islands. The wind reached force 8, and waves of 6.5 m came from the side. Investigators named four dangers that can add up: a very stable ship that rolls hard, little water under her, water shooting up to the containers, and waves hitting the hull. Losses are rare: about 1,480 of 280 million containers in 2025.
+1adrbmh	Four good habits
+pm0707	A ship that carries cargo like this has a book on how to tie it down: the cargo securing manual. Four habits make it work. Plan the lashings before loading. Check them before sailing. Look again on the way, and tighten what has come loose. In heavy seas, slow down or change course. And since 2026, a master who loses containers must report it to ships nearby and to the nearest coast.
 okl1j5	Turning a ship
 1m19j3r	Rudder over
 zymj6l	A ship going ahead turns with her rudder. When the rudder is put hard over, the water flowing past it pushes the stern sideways, so at first the stern swings out, away from the turn.
@@ -1678,6 +1697,45 @@ qq46sy	A safer way
 1elf3p0	Slow down
 3a6qio	Wait
 168u4gy	Look again
+qjh4px	The ship leans 20°
+1ispsvo	Weight: 30 t
+sq34hy	Pull sideways: 10 t
+1uep0v8	Steel, wet
+1mhswsh	Steel, dry
+oh11cd	Rubber or wood
+1tusnep	slides at once
+11pnpw1	slides at about 6°
+10pyfc5	slides at about 17°
+kucyll	What the rules count on
+5ucyqs	Twistlock: put in, turn, locked
+1czz2cg	Lashing bars, crossed
+d1yr1o	Higher up: only twistlocks
+1nepxo2	Upper box
+1i2a5gr	Lower box
+1myc54b	Heavy box low
+1uwonuv	Heavy box high
+1a0tti1	Weighed before loading
+kbydfd	Parking brake on
+4tezq9	Chock
+1tod4ga	Trestle
+t5anrh	30° to 60°
+v7adj9	Each chain: at least 100 kN
+16aww0d	40 t
+bryt5i	4 × 100 kN
+k361qr	From behind
+oyz2x1	counts
+127ldbi	too steep
+1jjt57p	Very stable: 15 seconds
+1u7x87i	Less stable: 28 seconds
+1czk1gp	4.7 m/s²
+k9ft1q	3.3 m/s²
+hahkcc	1  Hard rolling
+1xa4rnn	2  Little water below
+13gaf4c	3  Water shoots up
+h93o2c	4  Waves hit the hull
+8icj76	Plan
+oqqg2v	Check
+10jek2g	Tighten
 zbzpc1	The {ship} is shorter than a bus ({len}).
 xl0ugl	The {ship} is about as long as a football pitch ({len}).
 jj2x6o	The {ship} is about {n} football pitches long ({len}).
@@ -1777,6 +1835,18 @@ eqaqf8	The weather criterion: wind from the side and rolling in waves.
 1afohl1	How searches and rescues at sea are organised: rescue centres, leading at the scene and search patterns.
 1nlfz6k	Recommendation ITU-R M.628
 5vci21	What a radar transponder must do: its dots on the radar, its height and its battery.
+16099zp	IMO MSC.1/Circ.1623, amendments to the CSS Code (2020)
+1knyk63	Annex 13: the rule of thumb, friction, the strength of lashings and the full calculation.
+uyyue3	IMO Resolution MSC.479(102)
+2w53ut	Guidelines for securing road vehicles on ro-ro ships: strength, number and angles of lashings, brakes and trestles.
+13259up	SOLAS, Chapter VI, Regulation 2
+y2lkfz	The weight of every packed container must be checked before it is loaded.
+1dgjbez	SOLAS, Chapter V, Regulations 31 and 32
+b8rt28	Since 2026: lost containers must be reported, and what the report must say.
+cpwke5	Dutch Safety Board, Safe container transport north of the Wadden Islands (2020)
+1a8ot5v	The loss of 342 containers in 2019, with tests of a model ship in waves.
+63d957	World Shipping Council, Containers Lost at Sea, 2026 update
+10o28yo	How many containers are lost each year.
 1owsetl	IMO Resolution A.528(13)
 1letnzb	Recommendation on weather routeing: advice can help, but the final decision is always the master's.
 1mgxa9f	IMO Resolution A.893(21)
@@ -1900,8 +1970,6 @@ aeg2su	Strength and direction of the Earth's field at any place.
 10o8rpp	Stowing and securing cargo so it cannot shift at sea.
 xhpr3b	IMDG Code
 bu5gho	International Maritime Dangerous Goods Code: packing, marking and stowing dangerous goods.
-13259up	SOLAS, Chapter VI, Regulation 2
-y2lkfz	The weight of every packed container must be checked before it is loaded.
 1dm2o72	IMO MSC/Circ.608/Rev.1
 j3fntx	Interim guidelines for open-top container ships.
 fehrun	SOLAS, Chapter II-1, Part B-1
@@ -2740,6 +2808,37 @@ px1mt1	times
 10h6jgu	New speed: {D} ÷ {U} = {v} knots.
 15tol33	Fuel: ({v} ÷ {V})² of the old amount, so she saves {x}%.
 h74omn	Hurrying and then waiting would cost more fuel, and she would wait close to the storm.
+t76twv	A crate of {m} t stands on wood on a steel deck, with friction {u}. The ship leans over to {a}°. How many kN must the lashings hold, along the deck, to stop it from sliding?
+138y29p	Weight: {m} × {g} = {W} kN.
+x6ndr0	Pull along the deck: {W} × sin {a}° = {D} kN.
+iua7kq	Friction holds {u} × {W} × cos {a}° = {G} kN.
+ka2xjo	Left for the lashings: {D} − {G} = {x} kN.
+yz40ky	This is a ship that leans and stays still. A rolling ship adds more.
+1q4b1a6	A machine of {m} t is tied down with chains that break at {B} kN. The maximum securing load of a chain is half of that. How many chains does the rule of thumb ask for on each side?
+z4d8n	One chain may carry {B} ÷ 2 = {L} kN.
+1j2rf4m	Weight: {m} × {g} = {W} kN. Each side must be able to carry all of it.
+14q39o0	{W} ÷ {L} = {q}, so {x} chains on each side.
+1k7hq71	Always round up. Chains steeper than 60° do not count.
+1qj44vz	chains
+12dgrm4	A load of {m} t stands on wood (friction {u}). At sea it is pushed sideways with {a} m/s². Each lashing has a maximum securing load of {M} kN and makes an angle of {al}° with the deck. Count with a safety factor of 1.5. How many lashings are needed on each side against sliding? Leave out wind and water.
+1ewzk6h	Push sideways: {m} × {a} = {F} kN.
+1kpol6u	Friction holds {u} × {m} × {g} = {G} kN, so {S} kN is left.
+1jthjyp	One lashing counts for {M} ÷ 1.5 = {C} kN.
+12us44d	At {al}° it works with the factor {u} × sin {al}° + cos {al}° = {k}: {C} × {k} = {h} kN.
+1ptilig	{S} ÷ {h} = {q}, so {x} on each side.
+hevajr	The load may also tip over. That needs a check of its own.
+k81ev4	lashings
+1tfxju4	A tall crate is {b} m wide, and its centre of gravity is in the middle, {h} m above the deck. It cannot slide. At what sideways acceleration does it start to tip over, if nothing ties it down?
+80zwpx	Its weight holds it down with a lever of half its width: {b} ÷ 2 = {e} m.
+1amf520	The push works with a lever of {h} m. It tips when a × {h} = {g} × {e}.
+b1ycpr	a = {g} × {e} ÷ {h} = {x} m/s².
+5hkxh6	For a ship of 100 m, the IMO method counts on 5 to 7.4 m/s², depending on the place on board.
+1dldqxq	A ship rolls {A}° to each side, there and back in {T} seconds. A container stands {h} m above the point she rolls around. What is the greatest sideways acceleration along its floor?
+j4ozcf	At the end of the roll, gravity pulls along the floor with {g} × sin {A}° = {G} m/s².
+1uz431p	Swing: 2π ÷ {T} = {o} per second, and {A}° = {p} rad.
+1qyipgk	The swing adds {o}² × {p} × {h} = {s} m/s².
+ywd37i	Together: {G} + {s} = {x} m/s².
+vk3dcn	Half the roll period makes the second part four times as large. The ship also goes up and down, which adds more.
 1lnhq8x	A free-fall lifeboat drops {h} m from its ramp to the sea. How fast does it hit the water, in km/h? Leave out the slide down the ramp and the air. Use g = {g} m/s².
 1r3zf0h	Energy of height becomes energy of motion: v = √(2 × {g} × {h}) = {v} m/s.
 12whokb	In km/h: {v} × {c} = {k}.
@@ -2814,6 +2913,31 @@ wwis75	Stop it and say on channel 16 that it was false
 xdc0gc	Switch the radio off and hope nobody noticed
 1531r23	Wait until the coast station calls you about it
 nnne3z	Others may already be on their way. Switching off looks like a ship that has sunk.
+13ufh5f	A ship leans over to 20°. How much of a container's weight pulls it sideways?
+1gwgvc2	Almost nothing
+1l6sl84	About a third
+v8mcei	All of it
+nfj1h	The sine of 20° is 0.34. For a box of 30 tonnes that is about 10 tonnes.
+nym9p1	Why do wood or rubber mats go under a heavy steel load?
+1tl65ny	They give much more grip
+xqpy6z	They make the load lighter
+s4mwol	They keep the deck clean
+1fygedh	Steel on steel hardly grips, and not at all when wet. Wood and rubber grip much better, but lashings are still needed.
+y4ewlp	A machine of 60 tonnes weighs about 600 kN. One lashing may carry 100 kN. How many does the rule of thumb ask for?
+1nv41v8	Six on each side
+pix854	Six in all, three on each side
+y8otbq	Two on each side
+1v3oaiv	Each side must be able to carry the whole weight, because the ship rolls both ways.
+vwej18	Where does the heaviest container in a stack belong?
+1pl9f20	At the top
+t1rs7a	In the middle
+1wssa4m	At the bottom
+1hkfz3m	A heavy box on top strains every twistlock and bar below it, and makes the ship less stable.
+1iyiwni	Two ships roll equally far. One takes 15 seconds, the other 28. On which one is the cargo strained more?
+xtyukb	On the one that takes 15 seconds
+tzwimr	On the one that takes 28 seconds
+2xklju	On both the same
+1h5aib8	The faster the ship swings back, the harder the push. A very stable ship rolls quickly.
 gow2l8	Two routes cross the ocean. One is 300 miles longer, but avoids a storm. Which one is faster?
 k71ste	Always the shorter one
 g5g6s8	Always the one with less wind
@@ -3569,6 +3693,8 @@ yo7lyh	A current in a coil makes a magnetic field, and turning the current round
 1ailn7e	Radio waves and light are the same kind of wave and travel equally fast. The waves of marine VHF are about 2 m long. Such short waves hardly bend round the Earth. Long waves follow the ground much farther, which is why medium wave reaches beyond the horizon.
 1hxi0pg	Heat flows faster into water
 1iw3781	Water conducts heat about 25 times better than still air, so water of 10 °C cools you far faster than air of 10 °C. A suit works because the air in its foam and in your clothes conducts badly. Feel it yourself: a metal spoon and a wooden one in the same room are equally warm, but the metal feels colder.
+dw0xoa	Weight on a slope
+1vc3hef	On a slope, the weight of a body splits in two parts. One presses it onto the slope: weight × cos of the angle. The other pulls it down the slope: weight × sin of the angle. Friction holds it back with at most μ × the first part. So it starts to slide when tan of the angle is larger than μ. Try it: put a coin on a book and lift one side. Measure the angle at which the coin slides, and you know μ.
 bcfo24	Why the wind turns
 1fvx34y	Air flows from high to low pressure, but it does not get there in a straight line. The Earth turns under the moving air. Seen from the ground, the air bends to the right in the north and to the left in the south: the Coriolis effect. That is why wind goes round a low instead of filling it at once. At the equator there is no such effect, and tropical storms do not form there.
 10uut2p	Halving again and again
@@ -3684,6 +3810,14 @@ r6v0ls	Painter
 1kp5g7v	How far a ship leans: trim is to the bow or stern, list is to one side.
 80wx5p	Hypothermia
 1y3xxwg	The inside of the body has cooled below 35 °C. Thinking and moving get worse, and later the heart fails.
+15xzubi	Roll
+1y1uq89	The swinging of a ship from side to side.
+hhi2bd	The grip between two surfaces, which holds a body back when something pulls it along.
+9pp8ph	Kilonewton (kN)
+14rtrx0	A unit of force. The weight of 1 tonne is about 10 kN.
+zlg58z	One layer of containers in a stack.
+siqd56	Turnbuckle
+ewd9uj	A nut with two screws. Turning it pulls a lashing tight.
 14v3uoi	Air pressure
 i5glsn	The weight of the air above you, pressing on everything.
 cnm4wj	An area where the air pressure is lower than around it, often with wind and rain.
@@ -4100,6 +4234,18 @@ ec6nok	wind around the eye, speed of the storm, wind on the right and on the lef
 xrlkl0	angle between the bow and the waves: 0° from ahead, 180° from behind (°)
 alb3bt	M_f
 pf36aw	mass of fuel used (t)
+1hk1akw	F_y, a_y
+pf38tt	force (kN) and acceleration (m/s²) that push cargo sideways
+1u5r36x	μ_d, g
+5f7f29	friction between cargo and deck (no unit), and gravity, 9.81 m/s²
+118iya1	MSL, CS
+1ngv2wo	maximum securing load of a lashing, and what may be counted on in a calculation (kN)
+13h9nyu	α_l, n_b
+1otw4dt	angle between a lashing and the deck (°), and number of lashings on one side
+15g6xnw	b_t, h_g
+1yichdd	width of a load and height of its centre of gravity above the deck (m)
+1ptma8x	φ_r, h_r
+19xcd93	roll to each side (rad), and height above the point the ship rolls around (m)
 1qhp6rv	S_n, S_g, D_z
 1oaeg2o	sleep needed and sleep got in a day, and sleep debt (hours)
 q4dv7l	T_q, T_m
@@ -4513,6 +4659,20 @@ j1nifa	Pumping time
 rhehvy	slot = BB RR TT
 15d9spu	Σ m (stack) ≤ allowed stack weight
 1cd9i99	Bay along the ship, row across it from the centre line (odd to starboard, even to port), tier upwards (02, 04 … in the hold, 82 and up on deck). The hatch cover and the corner posts limit what a stack may weigh.
+1hcqbvw	Rule of thumb for lashings
+17xeihk	Σ MSL (one side) ≥ m · g
+1q7u5gc	From the CSS Code, Annex 13. It takes a push sideways as strong as gravity itself, for any ship and any place on board. Friction is left out, and so are the angles; lashings steeper than 60° do not count.
+1wy5t1	Lashings against sliding
+kz97qr	F_y = m · a_y
+8u54pv	F_y ≤ μ_d · m · g + n_b · CS · (μ_d · sin α_l + cos α_l)
+bnggs7	CS = MSL / 1.5
+zd9pcf	A lashing helps twice: it pulls the load back, and it presses it onto the deck, which adds friction. The factor 1.5 covers lashings that do not all pull equally. On an open deck, wind and water come on top of F_y.
+eo2eqg	Tipping of a load
+1cr5gpz	a_y = g · b_t / (2 · h_g)
+1oq5bz	Moments around the lower edge: the push m · a_y works at the height h_g, the weight m · g at half the width. At this acceleration a loose load starts to tip.
+aj5d61	Sideways acceleration in a roll
+1adcm84	a_y = g · sin φ_r + (2π / T_r)² · φ_r · h_r
+1sep0z9	The largest value, at the end of a roll that follows a sine wave. The first part is gravity along the sloping deck, the second is the swing. Going up and down is left out.
 13cn9g1	Done
 i71d6o	{n} steps
 2u9im	{a} of {n} steps
@@ -4608,7 +4768,6 @@ zj68st	Not yet. Check your steps, or open the worked solution.
 yk46mk	Answer: {a}
 120f4v4	Worked examples
 14zo1qx	Exam-style questions on this lesson. Work each one out on paper first, then check your answer. The worked solution shows every step. New numbers gives you the same question again with different values.
-oqqg2v	Check
 1hfi8eb	New numbers
 1dtkazo	Show fewer examples
 1qxhfpw	Show all {n} worked examples
@@ -5163,7 +5322,6 @@ foo2qb	Link copied
 twwlv9	The 3D model could not be loaded. Check your connection, then choose 3D model again.
 wiwy1x	Drawing
 cms19o	Section
-8icj76	Plan
 156lxlv	3D model
 icvydn	Peel away
 rcgk2q	Complete
@@ -5412,7 +5570,6 @@ zskltr	Make the lines fast
 17u3mc6	Stop the rotor
 1kwb4aw	Start the rotor
 1gslb2z	Vessel
-k361qr	From behind
 zyy234	On board
 1yfqacl	Sails
 4zezbm	Reef in
@@ -5845,6 +6002,19 @@ fegbxk	Tropical cyclone
 194r0e0	A storm that gets its energy from warm sea water and turns around a calm eye. It is called a hurricane in the Atlantic and a typhoon in the west of the Pacific.
 ffnwdr	Dangerous semicircle
 m4pnqf	The half of a tropical cyclone where the wind is strongest and pushes a ship into the path of the storm: right of its path in the north, left in the south.
+bcdvhj	Twistlock
+8i4d27	A steel lock between the corners of two containers. Turning its cone locks the upper box to the lower one.
+1hjj546	Lashing bar
+3tmtw4	A long steel bar that ties a container on deck to the ship. A turnbuckle at its lower end pulls it tight.
+19fb7br	Maximum securing load
+kma1ow	The most that a lashing may carry, in kilonewtons. For a chain it is half the load at which it breaks. Short: MSL.
+139lch3	Verified gross mass
+xetcy3	The checked weight of a packed container: the box and everything in it. Without it, the container may not be loaded. Short: VGM.
+17kd0ae	A strong stand that holds up the front of a trailer when its truck has driven off.
+sdvp4u	Wheel chock
+tk45sr	A wedge against a wheel, so that a vehicle cannot roll away.
+15l7j9b	Cargo securing manual
+1ko8b5h	The book on board that says how the cargo of this ship must be tied down, and with which equipment.
 ji2c34	Safety on board
 1cptjgc	Breathing apparatus
 1l7exl9	A mask with a cylinder of compressed air on the back, so that a person can breathe in smoke. The cylinder lasts about 30 minutes.
