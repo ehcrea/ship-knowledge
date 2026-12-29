@@ -277,7 +277,7 @@ Hobbyists 9, high school 8.5, bachelor 8 out of 10; the review was made by Claud
 
 Hobbyists 9, high school 8 (8.5 after the correction), bachelor 8 out of 10; again by Claude, not by an independent expert. Two questions in the submersible lesson marked a wrong answer as right. They are corrected, and the tests now hold a list of right answers that a sum or a direction decides.
 
-- **Still open:** more depth in the other 16 lessons with only four steps; crew fatigue, weather and safety management; a check by a ship's officer or lecturer and by native speakers.
+- **Still open:** more depth in the other 16 lessons with only four steps; weather routing and piracy; a check by a ship's officer or lecturer and by native speakers.
 
 ## Added after that review: stability and snap-back
 
@@ -287,6 +287,16 @@ Built 29 December 2026. The stability lesson went from four steps to ten: free s
 - **Sources for snap-back:** MAIB report 13/2017 and IMO MSC.1/Circ.1619 and 1620.
 - **Left out:** the wind pressure of the weather criterion, because we could not read it in the IMO text; and when to fill the tank on the high side of a ship with a loll, because sources differ.
 - **Test:** `tools/tests/stability.test.mjs`.
+
+## Added after that: awake on watch
+
+Built 29 December 2026: a lesson of nine steps on watches, the body clock, six on and six off, what tiredness does, a grounding, hours of rest, the watch alarm, safety management and what helps. It has five check questions, five worked examples, four formulas and six glossary words.
+
+- **Sources:** IMO MSC.1/Circ.1598 (fatigue), MAIB report 8/2014 (the grounding, and the STCW hours of rest it quotes), the Project Horizon report of 2012, IMO MSC.128(75) (alarm times), the ISM Code. The ship of the accident is not named.
+- **Simplified:** the curve of the body clock is a sketch; the failure rates in the example on safeguards are made up, and the text says so.
+- **Left out:** the exceptions to the hours of rest that a flag state may allow.
+- **Test:** `tools/tests/watch.test.mjs`.
+- **Still open:** a ship's officer should read the lesson; native speakers should read the terms, above all near miss, microsleep and safety management system.
 
 ## Not planned
 
